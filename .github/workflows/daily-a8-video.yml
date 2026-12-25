@@ -1,33 +1,33 @@
-name: Daily A8 Stickman Video Pipeline
+name: Twice-Daily Viral A8 YouTube Pipeline
 
 on:
   schedule:
-    # Runs daily at 13:00 UTC (6:30 PM IST)
-    - cron: "0 13 * * *"
+    # Runs 2 times a day: 05:00 UTC (10:30 AM IST) & 17:00 UTC (10:30 PM IST)
+    - cron: "0 5,17 * * *"
   workflow_dispatch:
     inputs:
-      niche:
-        description: "Optional niche ID (e.g. psychology-habits, survival-thriller, dark-history-weird)"
-        required: false
-        default: ""
-      topic:
-        description: "Optional custom topic"
-        required: false
-        default: ""
       ratio:
         description: "Aspect ratio (16:9 or 9:16)"
         required: false
         default: "16:9"
+      topic:
+        description: "Optional custom topic (overrides viral scan)"
+        required: false
+        default: ""
       voice:
         description: "Kokoro voice ID"
         required: false
         default: "am_michael"
+      privacy:
+        description: "YouTube upload privacy (public, unlisted, private)"
+        required: false
+        default: "public"
 
 permissions:
   contents: write
 
 jobs:
-  produce-daily-video:
+  viral-scan-produce-and-publish:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -43,28 +43,38 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install FFmpeg & TTS dependencies
+      - name: Install FFmpeg, TTS & YouTube API dependencies
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
-          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy
+          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy google-api-python-client google-auth
 
-      - name: Cache & download Kokoro v1.0 models
+      - name: Download Kokoro v1.0 models
         run: |
           mkdir -p "$HOME/.cache/kokoro-onnx"
           curl -fL -o "$HOME/.cache/kokoro-onnx/kokoro-v1.0.onnx" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           curl -fL -o "$HOME/.cache/kokoro-onnx/voices-v1.0.bin" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 
-      - name: Select today's top-niche topic
+      - name: Scan YouTube top 10 viral videos & rate them
+        id: viral
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          SCAN_OUT=$(node scripts/scan-youtube-viral.mjs)
+          echo "$SCAN_OUT"
+          SELECTED=$(echo "$SCAN_OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.selectedTopic)")
+          REPORT=$(echo "$SCAN_OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.reportPath)")
+          echo "selected_topic=$SELECTED" >> "$GITHUB_OUTPUT"
+          echo "report_path=$REPORT" >> "$GITHUB_OUTPUT"
+
+      - name: Create episode workspace for top-rated topic
         id: topic
         run: |
-          ARGS="--ratio ${{ github.event.inputs.ratio || '16:9' }} --style A8"
-          if [ -n "${{ github.event.inputs.niche }}" ]; then
-            ARGS="$ARGS --niche ${{ github.event.inputs.niche }}"
+          TOPIC="${{ github.event.inputs.topic }}"
+          if [ -z "$TOPIC" ]; then
+            TOPIC="${{ steps.viral.outputs.selected_topic }}"
           fi
-          if [ -n "${{ github.event.inputs.topic }}" ]; then
-            ARGS="$ARGS --topic \"${{ github.event.inputs.topic }}\""
-          fi
-          OUT=$(eval node scripts/daily-pipeline.mjs next-topic $ARGS)
+          RATIO="${{ github.event.inputs.ratio || '16:9' }}"
+          OUT=$(node scripts/daily-pipeline.mjs next-topic --ratio "$RATIO" --style A8 --topic "$TOPIC")
           echo "$OUT"
           EP_DIR=$(echo "$OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.episodeDir)")
           EP_ID=$(echo "$OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.brief.id)")
@@ -73,7 +83,7 @@ jobs:
           echo "ep_id=$EP_ID" >> "$GITHUB_OUTPUT"
           echo "topic=$TOPIC_STR" >> "$GITHUB_OUTPUT"
 
-      - name: Generate voiceover & word-aligned subtitles
+      - name: Generate Kokoro voiceover & word-aligned subtitles
         env:
           KOKORO_MODEL_PATH: ${{ env.HOME }}/.cache/kokoro-onnx/kokoro-v1.0.onnx
           KOKORO_VOICES_PATH: ${{ env.HOME }}/.cache/kokoro-onnx/voices-v1.0.bin
@@ -81,9 +91,9 @@ jobs:
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
           TOPIC="${{ steps.topic.outputs.topic }}"
           cat > "$EP_DIR/script.txt" <<EOF
-          Most people overlook this: $TOPIC.
-          Here is what actually happens beneath the surface.
-          And once you see the pattern, you can change the outcome today.
+          Most people scroll right past this: $TOPIC.
+          Here is the hidden mechanism that actually drives it.
+          Once you see how it works, you will never look at it the same way again.
           EOF
           python3 scripts/tts-voiceover.py \
             --text-file "$EP_DIR/script.txt" \
@@ -91,7 +101,7 @@ jobs:
             --voice "${{ github.event.inputs.voice || 'am_michael' }}" \
             --align
 
-      - name: Generate A8 Studio Ghibli video clips via APIMart
+      - name: Generate A8 Studio Ghibli animated clips via APIMart
         env:
           API_MART_KEY: ${{ secrets.API_MART_KEY }}
         run: |
@@ -102,12 +112,12 @@ jobs:
           ART="Full-bleed hand-inked 2D cel animation, warm sunlit gouache scenery with delicate dry-brush grain, hard-edged cel shadows, edge-to-edge picture, no borders or text."
 
           node scripts/generate-a8-apimart.mjs \
-            --prompt "$CHAR $ART SCENE: Opening visual hook for $TOPIC. The stick figure notices a striking problem in a sunlit room, pauses, and leans in." \
+            --prompt "$CHAR $ART SCENE: Opening visual hook for $TOPIC. The stick figure notices a striking clue in a sunlit room, pauses, and leans in." \
             --aspect "$RATIO" --resolution 720p --duration 6 \
             --output "$EP_DIR/renders/a8_clips/clip1.mp4"
 
           node scripts/generate-a8-apimart.mjs \
-            --prompt "$CHAR $ART SCENE: Action beat explaining $TOPIC. The stick figure walks around a wooden desk and interacts with a clear visual prop showing the cause and effect." \
+            --prompt "$CHAR $ART SCENE: Action beat explaining $TOPIC. The stick figure walks around a wooden desk and interacts with a clear visual prop showing cause and effect." \
             --aspect "$RATIO" --resolution 720p --duration 6 \
             --output "$EP_DIR/renders/a8_clips/clip2.mp4"
 
@@ -129,7 +139,27 @@ jobs:
             --out "$EP_DIR/renders/final-a8.mp4"
           node scripts/daily-pipeline.mjs mark --episode "${{ steps.topic.outputs.ep_id }}" --status rendered
 
-      - name: Upload rendered video artifact
+      - name: Post video to YouTube (when OAuth secrets are configured)
+        if: ${{ secrets.YOUTUBE_CLIENT_ID != '' && secrets.YOUTUBE_CLIENT_SECRET != '' && secrets.YOUTUBE_REFRESH_TOKEN != '' }}
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          EP_DIR="${{ steps.topic.outputs.ep_dir }}"
+          TOPIC="${{ steps.topic.outputs.topic }}"
+          RATIO="${{ github.event.inputs.ratio || '16:9' }}"
+          TAG_EXTRA=""
+          if [ "$RATIO" = "9:16" ]; then TAG_EXTRA=",Shorts"; fi
+          python3 scripts/upload-youtube.py \
+            --video "$EP_DIR/renders/final-a8.mp4" \
+            --title "$TOPIC" \
+            --description "Animated in Studio Ghibli stickman style. #animation #stickman #explainer" \
+            --tags "stickman,animation,studio ghibli,viral,explainer$TAG_EXTRA" \
+            --privacy "${{ github.event.inputs.privacy || 'public' }}"
+          node scripts/daily-pipeline.mjs mark --episode "${{ steps.topic.outputs.ep_id }}" --status published
+
+      - name: Upload rendered video & viral radar artifacts
         uses: actions/upload-artifact@v4
         with:
           name: a8-episode-${{ steps.topic.outputs.ep_id }}
@@ -137,11 +167,12 @@ jobs:
             ${{ steps.topic.outputs.ep_dir }}/renders/final-a8.mp4
             ${{ steps.topic.outputs.ep_dir }}/renders/voiceover.srt
             ${{ steps.topic.outputs.ep_dir }}/brief.json
+            ${{ steps.viral.outputs.report_path }}
 
-      - name: Commit episode history
+      - name: Commit episode history & viral radar report
         run: |
           git config user.name "Daily Stickman Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add episodes/history.json episodes/*/brief.json episodes/*/production-prompt.md
-          git diff --cached --quiet || git commit -m "chore: log daily A8 episode ${{ steps.topic.outputs.ep_id }}"
+          git add episodes/history.json episodes/viral-radar-*.json episodes/*/brief.json episodes/*/production-prompt.md
+          git diff --cached --quiet || git commit -m "chore: twice-daily A8 episode ${{ steps.topic.outputs.ep_id }}"
           git push
