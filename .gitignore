@@ -1,0 +1,7 @@
+.agents/
+episodes/*/renders/frames_*/
+episodes/*/renders/*.wav
+episodes/*/renders/*.mp4
+episodes/*/renders/*.tmp.*
+__pycache__/
+*.pyc

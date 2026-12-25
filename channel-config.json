@@ -1,0 +1,41 @@
+{
+  "channelName": "Daily Stickman Studio",
+  "defaultEngine": "A",
+  "defaultStyle": "A8",
+  "defaultLanguage": "en",
+  "formats": {
+    "longForm": {
+      "ratio": "16:9",
+      "targetDurationSec": 300,
+      "sampleDurationSec": 20
+    },
+    "shorts": {
+      "ratio": "9:16",
+      "targetDurationSec": 55,
+      "sampleDurationSec": 15
+    }
+  },
+  "dailySchedule": {
+    "longFormPerDay": 1,
+    "shortsPerDay": 1,
+    "rotateNiches": true
+  },
+  "videoGeneration": {
+    "provider": "google-flow",
+    "alternatives": ["apimart", "deeptime"],
+    "a8ReferenceImage": "/home/antigravity/stickman-video-director/skills/directing-stickman-videos/assets/a8/coastal-courier-style.jpg",
+    "note": "A8 Studio Ghibli uses Model Engine (A) video generation (Google Flow Ingredients/Text-to-Video, or APIMart/DeepTime APIs), then stitches clips with Kokoro TTS, captions, and SFX via FFmpeg."
+  },
+  "audio": {
+    "preferredTtsProvider": "kokoro-onnx",
+    "defaultVoice": "am_michael",
+    "recommendedVoices": ["am_michael", "af_heart", "af_bella", "am_adam", "bm_george", "bf_emma"],
+    "ttsScript": "scripts/tts-voiceover.py",
+    "wordAlignment": "faster-whisper"
+  },
+  "thumbnails": {
+    "enabled": true,
+    "kit": "directing-stickman-videos/T01-T20"
+  },
+  "skillRuntimePath": "/home/antigravity/stickman-video-director/skills/directing-stickman-videos"
+}

@@ -1,0 +1,146 @@
+{
+  "niches": [
+    {
+      "id": "psychology-habits",
+      "name": "Psychology, Habits & Cognitive Biases",
+      "rpmTier": "High",
+      "recommendedStyles": [
+        "A8",
+        "B9",
+        "B2",
+        "B1"
+      ],
+      "defaultStyle": "A8",
+      "bestRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "hookFormula": "Most people think [common belief], but your brain actually [counter-intuitive mechanism].",
+      "topicSeeds": [
+        "Why Your Brain Procrastinates Even When You Care (The Amygdala Hijack)",
+        "The Zeigarnik Effect: Why Unfinished Tasks Drain Your Focus",
+        "7 Micro-Habits That Quietly Rewire Your Dopamine Baseline",
+        "The Spotlight Effect: Why Nobody Is Judging You As Much As You Think",
+        "Why Willpower Always Fails by 4 PM (Decision Fatigue Explained)"
+      ]
+    },
+    {
+      "id": "survival-thriller",
+      "name": "Survival Rules, Disasters & Urban Thrillers",
+      "rpmTier": "High (High Retention)",
+      "recommendedStyles": [
+        "A8",
+        "B4",
+        "B3"
+      ],
+      "defaultStyle": "A8",
+      "bestRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "hookFormula": "If you ever see [eerie/dangerous sign] at 2 AM, do NOT [instinctive mistake].",
+      "topicSeeds": [
+        "What To Do If You Wake Up Trapped in a Sinking Car",
+        "5 Silent Signs a Rip Current Is Pulling You Out to Sea",
+        "How to Survive a Sudden Elevator Free-Fall (Myth vs Physics)",
+        "What Happens If You Get Lost in an Underground Cave System",
+        "The 3-Second Rule That Saves Lives in a Building Fire"
+      ]
+    },
+    {
+      "id": "dark-history-weird",
+      "name": "Strange History, Scams & Untold Stories",
+      "rpmTier": "Medium-High",
+      "recommendedStyles": [
+        "A8",
+        "B6",
+        "A5",
+        "B8"
+      ],
+      "defaultStyle": "A8",
+      "bestRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "hookFormula": "In [year], one guy convinced an entire city of [absurd lie]\u2014and almost got away with it.",
+      "topicSeeds": [
+        "The Man Who Sold the Eiffel Tower Twice",
+        "The 1904 Olympic Marathon That Was Pure Chaos",
+        "How a Fake Country Fooled Wall Street Bankers",
+        "The Great Emu War: When Australia Lost to Birds",
+        "The Ancient Greek King Who Turned Everything Into Regret (King Midas)"
+      ]
+    },
+    {
+      "id": "science-tech-explainers",
+      "name": "Science, AI & Mind-Bending Explainers",
+      "rpmTier": "Very High",
+      "recommendedStyles": [
+        "A8",
+        "B1",
+        "B5",
+        "A2"
+      ],
+      "defaultStyle": "A8",
+      "bestRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "hookFormula": "Right now, [invisible system] is doing something impossible inside your [device/body].",
+      "topicSeeds": [
+        "How GPS Knows Your Location to Within Meters Using Relativity",
+        "Why Quantum Computers Break Normal Encryption (Explained Simply)",
+        "What Actually Happens Inside Your Body During 24 Hours Without Sleep",
+        "How Noise-Canceling Headphones Erase Sound With More Sound",
+        "Why Planes Don't Fly in Straight Lines on a Map"
+      ]
+    },
+    {
+      "id": "retro-mysteries",
+      "name": "Curious Facts, Mysteries & Late-Night Signals",
+      "rpmTier": "Medium-High",
+      "recommendedStyles": [
+        "A8",
+        "B3",
+        "A6"
+      ],
+      "defaultStyle": "A8",
+      "bestRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "hookFormula": "At 3:14 AM, [unexplained phenomenon] happened\u2014and scientists still argue about why.",
+      "topicSeeds": [
+        "Why Deep-Sea Fish Look Like Aliens (Pressure & Bioluminescence)",
+        "The Phantom Island That Appeared on Google Maps for Years",
+        "Why Humans Evolved to Fear the Uncanny Valley",
+        "The Mysterious Hum Heard by Only 2% of People Worldwide",
+        "How Animals Sense Earthquakes Hours Before Humans Do"
+      ]
+    },
+    {
+      "id": "modern-life-philosophy",
+      "name": "Modern Life, Digital Habits & Life Choices",
+      "rpmTier": "Medium-High",
+      "recommendedStyles": [
+        "A8",
+        "B10",
+        "B7",
+        "A4"
+      ],
+      "defaultStyle": "A8",
+      "bestRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "hookFormula": "You have 1,440 minutes today. Watch where 300 of them quietly disappear.",
+      "topicSeeds": [
+        "One More Scroll: The Night That Vanished at 11:47 PM",
+        "The Unopened Message That Changed Everything",
+        "Leveling Up in Real Life vs Grinding in Games",
+        "Why Waiting for the 'Perfect Time' Costs You Years",
+        "Two Choices at the Crossroads (Pixel Fable)"
+      ]
+    }
+  ]
+}
