@@ -1,0 +1,112 @@
+{
+  "video_id": "sample-voyager-3scene",
+  "topic": "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
+  "category": "space_facts",
+  "category_label": "Space Facts",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 30,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-26T06:05:57.930Z",
+  "updated_at": "2026-12-26T06:10:47Z",
+  "approval_status": "pending_human_approval",
+  "ready_for_upload": false,
+  "published": false,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 3,
+    "verified_count": 3,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
+    "description": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral. Engineers seized a planetary alignment of Jupiter, Saturn, Uranus, and Neptune that occurs only once every 176 years. By slingshotting around each giant world\u2019s gravity, Voyager cut decades off the travel time to the outer solar system.\n\nCategory: Space Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#SpaceFacts #Astronomy #Cosmos #NASA",
+    "tags": [
+      "space facts",
+      "astronomy documentary",
+      "nasa",
+      "astrophysics",
+      "cosmos",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#SpaceFacts",
+      "#Astronomy",
+      "#Cosmos",
+      "#NASA"
+    ],
+    "categoryId": "28"
+  },
+  "title": "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
+  "description": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral. Engineers seized a planetary alignment of Jupiter, Saturn, Uranus, and Neptune that occurs only once every 176 years. By slingshotting around each giant world\u2019s gravity, Voyager cut decades off the travel time to the outer solar system.\n\nCategory: Space Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#SpaceFacts #Astronomy #Cosmos #NASA",
+  "tags": [
+    "space facts",
+    "astronomy documentary",
+    "nasa",
+    "astrophysics",
+    "cosmos",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#SpaceFacts",
+    "#Astronomy",
+    "#Cosmos",
+    "#NASA"
+  ],
+  "categoryId": "28",
+  "citations_summary": {
+    "total_citations": 3,
+    "verified_scenes": 3,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "NASA Jet Propulsion Laboratory (JPL) Voyager Mission",
+      "NASA JPL Power Systems Documentation",
+      "NASA JPL Voyager Interstellar Mission"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Voyager 2 launched August 20, 1977 and Voyager 1 launched September 5, 1977 for the 176-year alignment",
+        "source": "NASA Jet Propulsion Laboratory (JPL) Voyager Mission",
+        "date_or_metric": "Aug 20 & Sep 5, 1977; 176-yr cycle"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Three RTGs fueled by plutonium-238 lose roughly 4 watts of electrical power per year",
+        "source": "NASA JPL Power Systems Documentation",
+        "date_or_metric": "~4 W/year decay"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Both Voyager spacecraft operate nearly 50 years after 1977 launch as humanity\u2019s farthest objects",
+        "source": "NASA JPL Voyager Interstellar Mission",
+        "date_or_metric": "1977-present (>49 yrs)"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/sample-voyager-3scene.json",
+    "script_json": "scripts/sample-voyager-3scene.json",
+    "metadata_json": "renders/sample-voyager-3scene/metadata.json",
+    "timestamps": "audio/sample-voyager-3scene/timestamps.json",
+    "shots": "shots/sample-voyager-3scene/shots.json",
+    "raw_dir": "renders/sample-voyager-3scene/raw",
+    "graded_dir": "renders/sample-voyager-3scene/graded",
+    "final_mp4": "renders/sample-voyager-3scene/final.mp4",
+    "captions_srt": "renders/sample-voyager-3scene/captions.srt",
+    "thumbnail_png": "renders/sample-voyager-3scene/thumbnail.png",
+    "qc_report": "renders/sample-voyager-3scene/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/sample-voyager-3scene/qc_report.json",
+    "checked_at": "2026-12-26T06:10:47Z",
+    "duration_sec": 39.875,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  }
+}

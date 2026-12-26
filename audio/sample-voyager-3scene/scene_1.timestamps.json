@@ -1,0 +1,138 @@
+{
+  "video_id": "sample-voyager-3scene",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/sample-voyager-3scene/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 10.16,
+  "duration_sec": 10.16,
+  "narration": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral.",
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "In the late summer of 1977, NASA launched Voyager 2 on August 20, and Voyager 1 on September",
+      "start": 0.0,
+      "end": 7.9
+    },
+    {
+      "text": "5 from Cape Canaveral.",
+      "start": 7.9,
+      "end": 9.6
+    }
+  ],
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "the",
+      "start": 0.08,
+      "end": 0.18
+    },
+    {
+      "word": "late",
+      "start": 0.18,
+      "end": 0.36
+    },
+    {
+      "word": "summer",
+      "start": 0.36,
+      "end": 0.66
+    },
+    {
+      "word": "of",
+      "start": 0.66,
+      "end": 0.92
+    },
+    {
+      "word": "1977,",
+      "start": 0.92,
+      "end": 1.98
+    },
+    {
+      "word": "NASA",
+      "start": 2.92,
+      "end": 3.2
+    },
+    {
+      "word": "launched",
+      "start": 3.2,
+      "end": 3.82
+    },
+    {
+      "word": "Voyager",
+      "start": 3.82,
+      "end": 4.0
+    },
+    {
+      "word": "2",
+      "start": 4.0,
+      "end": 4.68
+    },
+    {
+      "word": "on",
+      "start": 4.68,
+      "end": 5.02
+    },
+    {
+      "word": "August",
+      "start": 5.02,
+      "end": 5.36
+    },
+    {
+      "word": "20,",
+      "start": 5.36,
+      "end": 5.72
+    },
+    {
+      "word": "and",
+      "start": 6.4,
+      "end": 6.42
+    },
+    {
+      "word": "Voyager",
+      "start": 6.42,
+      "end": 6.68
+    },
+    {
+      "word": "1",
+      "start": 6.68,
+      "end": 7.24
+    },
+    {
+      "word": "on",
+      "start": 7.24,
+      "end": 7.64
+    },
+    {
+      "word": "September",
+      "start": 7.64,
+      "end": 7.9
+    },
+    {
+      "word": "5",
+      "start": 7.9,
+      "end": 8.58
+    },
+    {
+      "word": "from",
+      "start": 8.58,
+      "end": 8.84
+    },
+    {
+      "word": "Cape",
+      "start": 8.84,
+      "end": 9.02
+    },
+    {
+      "word": "Canaveral.",
+      "start": 9.02,
+      "end": 9.6
+    }
+  ]
+}

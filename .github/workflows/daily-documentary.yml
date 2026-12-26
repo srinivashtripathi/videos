@@ -1,0 +1,305 @@
+name: Twice-Daily Documentary Facts Pipeline
+
+on:
+  schedule:
+    # Runs 2 times a day: 05:00 UTC (10:30 AM IST) & 17:00 UTC (10:30 PM IST)
+    - cron: "0 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      category:
+        description: "Documentary category (world_facts, scientific_facts, space_facts, geopolitical_facts, world_history, ancient_civilizations)"
+        required: false
+        default: ""
+      topic:
+        description: "Optional custom documentary topic (overrides queue/viral scan)"
+        required: false
+        default: ""
+      video_id:
+        description: "Optional explicit video_id"
+        required: false
+        default: ""
+      aspect:
+        description: "Aspect ratio (16:9 or 9:16)"
+        required: false
+        default: "16:9"
+        type: choice
+        options:
+          - "16:9"
+          - "9:16"
+      scenes:
+        description: "Optional target scene count (leave blank for default)"
+        required: false
+        default: ""
+      duration:
+        description: "Target duration in seconds (default 300 for 5-min documentary)"
+        required: false
+        default: "300"
+      voice:
+        description: "Kokoro TTS voice ID"
+        required: false
+        default: "am_michael"
+      burn_captions:
+        description: "Burn captions.srt directly into final.mp4"
+        required: false
+        default: false
+        type: boolean
+      allow_flagged:
+        description: "Allow Step B to synthesize voiceover when claims are flagged for review"
+        required: false
+        default: false
+        type: boolean
+      approve_video_id:
+        description: "MANUAL PUBLISH ONLY: set video_id to approve & upload to YouTube (skips production)"
+        required: false
+        default: ""
+      artifact_run_id:
+        description: "Workflow run ID containing documentary-<approve_video_id> artifact (if publishing from CI artifact)"
+        required: false
+        default: ""
+      human_approved_flagged:
+        description: "Explicit human sign-off for episodes with requires_human_review=true"
+        required: false
+        default: false
+        type: boolean
+      privacy:
+        description: "YouTube upload privacy (public, unlisted, private)"
+        required: false
+        default: "public"
+        type: choice
+        options:
+          - "public"
+          - "unlisted"
+          - "private"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  produce-documentary:
+    if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.approve_video_id == '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg and documentary pipeline dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub pyyaml
+
+      - name: Download Kokoro v1.0 TTS models
+        run: |
+          mkdir -p "$HOME/.cache/kokoro-onnx"
+          curl -fL -o "$HOME/.cache/kokoro-onnx/kokoro-v1.0.onnx" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -fL -o "$HOME/.cache/kokoro-onnx/voices-v1.0.bin" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Scan viral documentary radar (optional YouTube API with queue fallback)
+        id: viral
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          ARGS=()
+          if [ -n "${{ github.event.inputs.category }}" ]; then
+            ARGS+=(--category "${{ github.event.inputs.category }}")
+          fi
+          SCAN_OUT=$(node scripts/scan-youtube-viral.mjs "${ARGS[@]}")
+          echo "$SCAN_OUT"
+          REPORT=$(echo "$SCAN_OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.reportPath || '')")
+          echo "report_path=$REPORT" >> "$GITHUB_OUTPUT"
+
+      - name: "Step A: Draft & verify documentary script (scripts/step_a_draft_verify.mjs)"
+        id: step_a
+        env:
+          QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
+        run: |
+          ARGS=()
+          if [ -n "${{ github.event.inputs.video_id }}" ]; then
+            ARGS+=(--video-id "${{ github.event.inputs.video_id }}")
+          fi
+          if [ -n "${{ github.event.inputs.category }}" ]; then
+            ARGS+=(--category "${{ github.event.inputs.category }}")
+          fi
+          if [ -n "${{ github.event.inputs.topic }}" ]; then
+            ARGS+=(--topic "${{ github.event.inputs.topic }}")
+          fi
+          if [ -n "${{ github.event.inputs.scenes }}" ]; then
+            ARGS+=(--scenes "${{ github.event.inputs.scenes }}")
+          fi
+          DUR="${{ github.event.inputs.duration || '300' }}"
+          ARGS+=(--duration "$DUR")
+
+          OUT=$(node scripts/step_a_draft_verify.mjs "${ARGS[@]}")
+          echo "$OUT"
+          VID=$(echo "$OUT" | node -e "const txt=require('fs').readFileSync(0,'utf8'); const m=txt.match(/\{[\s\S]*\}/); const d=JSON.parse(m?m[0]:txt); console.log(d.video_id || d.videoId || '');")
+          if [ -z "$VID" ]; then
+            echo "Failed to determine video_id from Step A output" >&2
+            exit 1
+          fi
+          echo "video_id=$VID" >> "$GITHUB_OUTPUT"
+
+      - name: "Step B: Kokoro voiceover & faster-whisper alignment (scripts/step_b_voiceover.py)"
+        id: step_b
+        run: |
+          VID="${{ steps.step_a.outputs.video_id }}"
+          VOICE="${{ github.event.inputs.voice || 'am_michael' }}"
+          ARGS=(--video-id "$VID" --voice "$VOICE")
+          if [ "${{ github.event.inputs.allow_flagged }}" = "true" ]; then
+            ARGS+=(--allow-flagged)
+          fi
+          python3 scripts/step_b_voiceover.py "${ARGS[@]}"
+
+      - name: "Step C: Multi-angle photorealistic shot plan (scripts/step_c_shots.py)"
+        id: step_c
+        env:
+          QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
+        run: |
+          VID="${{ steps.step_a.outputs.video_id }}"
+          ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
+          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT"
+
+      - name: "Step D: Photorealistic render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
+        id: step_d
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          VID="${{ steps.step_a.outputs.video_id }}"
+          ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
+          ARGS=(--video-id "$VID" --aspect "$ASPECT")
+          if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
+            ARGS+=(--burn-captions)
+          fi
+          python3 scripts/step_d_render_qc.py "${ARGS[@]}"
+
+      - name: Upload documentary renders & pipeline metadata artifacts
+        if: always() && steps.step_a.outputs.video_id != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentary-${{ steps.step_a.outputs.video_id }}
+          path: |
+            renders/${{ steps.step_a.outputs.video_id }}/final.mp4
+            renders/${{ steps.step_a.outputs.video_id }}/captions.srt
+            renders/${{ steps.step_a.outputs.video_id }}/thumbnail.png
+            renders/${{ steps.step_a.outputs.video_id }}/qc_report.json
+            renders/${{ steps.step_a.outputs.video_id }}/metadata.json
+            scripts/${{ steps.step_a.outputs.video_id }}.json
+            shots/${{ steps.step_a.outputs.video_id }}/shots.json
+            audio/${{ steps.step_a.outputs.video_id }}/timestamps.json
+            ${{ steps.viral.outputs.report_path }}
+          if-no-files-found: warn
+
+      - name: Commit queue, scripts, shots, audio timestamps, and render metadata (no heavy media binaries)
+        if: always() && steps.step_a.outputs.video_id != ''
+        run: |
+          git config user.name "Documentary Pipeline Bot"
+          git config user.email "actions@users.noreply.github.com"
+          VID="${{ steps.step_a.outputs.video_id }}"
+          git add -f topics/queue.json || true
+          git add "scripts/${VID}.json" "shots/${VID}/shots.json" "audio/${VID}/timestamps.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
+          git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
+          git add episodes/viral-radar-*.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "chore: documentary draft & QC awaiting human approval (${VID})"
+          git push
+
+      - name: Pause for human approval notice (automated runs NEVER auto-publish)
+        if: always() && steps.step_a.outputs.video_id != ''
+        run: |
+          VID="${{ steps.step_a.outputs.video_id }}"
+          {
+            echo "## Documentary Render Ready — Human Approval Required"
+            echo ""
+            echo "- **Video ID:** \`${VID}\`"
+            echo "- **Run ID (for artifact publish):** \`${{ github.run_id }}\`"
+            echo "- **Auto-Publish:** Disabled (\`approval_status: pending_human_approval\`)"
+            echo ""
+            echo "### Next Steps"
+            echo "1. Download artifact \`documentary-${VID}\` and inspect \`final.mp4\`, \`captions.srt\`, \`thumbnail.png\`, and \`qc_report.json\`."
+            echo "2. Verify factual citations & neutrality notes in \`scripts/${VID}.json\`."
+            echo "3. To publish, run **Workflow Dispatch** on \`Twice-Daily Documentary Facts Pipeline\` with:"
+            echo "   - \`approve_video_id\`: \`${VID}\`"
+            echo "   - \`artifact_run_id\`: \`${{ github.run_id }}\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  approve-and-publish:
+    if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.approve_video_id != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12 and Google YouTube API client
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install YouTube API dependencies
+        run: |
+          python3 -m pip install -q google-api-python-client google-auth
+
+      - name: Download documentary artifact if artifact_run_id is provided
+        if: ${{ github.event.inputs.artifact_run_id != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VID="${{ github.event.inputs.approve_video_id }}"
+          mkdir -p "renders/${VID}"
+          gh run download "${{ github.event.inputs.artifact_run_id }}" \
+            -n "documentary-${VID}" \
+            -D "/tmp/doc_artifact_${VID}"
+          cp -rn "/tmp/doc_artifact_${VID}/"* . || true
+          if [ ! -f "renders/${VID}/final.mp4" ] && [ -f "/tmp/doc_artifact_${VID}/final.mp4" ]; then
+            cp -n "/tmp/doc_artifact_${VID}/"* "renders/${VID}/" || true
+          fi
+
+      - name: Mark metadata.json explicitly approved by human dispatch
+        run: |
+          VID="${{ github.event.inputs.approve_video_id }}"
+          META="renders/${VID}/metadata.json"
+          if [ ! -f "$META" ]; then
+            echo "Missing $META — cannot approve or upload." >&2
+            exit 1
+          fi
+          python3 - <<'PY'
+          import json, os, pathlib
+          vid = os.environ["VID"]
+          meta_path = pathlib.Path(f"renders/{vid}/metadata.json")
+          data = json.loads(meta_path.read_text(encoding="utf-8"))
+          data["approval_status"] = "approved"
+          data["ready_for_upload"] = True
+          data["approved_by"] = os.environ.get("GITHUB_ACTOR", "workflow_dispatch")
+          meta_path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+          PY
+        env:
+          VID: ${{ github.event.inputs.approve_video_id }}
+
+      - name: Publish approved video to YouTube via gated upload-youtube.py
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          VID="${{ github.event.inputs.approve_video_id }}"
+          ARGS=(--metadata-json "renders/${VID}/metadata.json" --privacy "${{ github.event.inputs.privacy || 'public' }}")
+          if [ "${{ github.event.inputs.human_approved_flagged }}" = "true" ]; then
+            ARGS+=(--human-approved-flagged)
+          fi
+          python3 scripts/upload-youtube.py "${ARGS[@]}"
+
+      - name: Commit published metadata status
+        run: |
+          VID="${{ github.event.inputs.approve_video_id }}"
+          git config user.name "Documentary Pipeline Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add "renders/${VID}/metadata.json" topics/queue.json || true
+          git diff --cached --quiet || git commit -m "chore: mark documentary ${VID} approved and published"
+          git push

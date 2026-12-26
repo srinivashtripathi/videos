@@ -1,43 +1,143 @@
 #!/usr/bin/env node
 /**
- * Scan YouTube for viral videos, rate the top 10 by velocity, engagement, and
- * A8 stickman storytelling fit, and pick the #1 unused topic.
+ * Scan YouTube for viral documentary videos across the 6 permitted channel categories:
+ *   - world_facts (World Facts)
+ *   - scientific_facts (Scientific Facts)
+ *   - space_facts (Space Facts)
+ *   - geopolitical_facts (Geopolitical / Political Facts)
+ *   - world_history (World History)
+ *   - ancient_civilizations (Ancient Civilizations)
  *
- * Uses YOUTUBE_API_KEY (YouTube Data API v3) when available, with a graceful
- * fallback to curated top-niche viral seeds if no API key is configured.
+ * Uses YOUTUBE_API_KEY (YouTube Data API v3) when configured, and gracefully
+ * falls back to curated topics in topics/queue.json when YOUTUBE_API_KEY is absent
+ * or an API request fails.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const CONFIG_PATH = path.join(ROOT, 'channel-config.json');
+const NICHES_PATH = path.join(ROOT, 'niches', 'top-niches.json');
+const QUEUE_PATH = path.join(ROOT, 'topics', 'queue.json');
 const EPISODES_DIR = path.join(ROOT, 'episodes');
 const HISTORY_PATH = path.join(EPISODES_DIR, 'history.json');
-const NICHES_PATH = path.join(ROOT, 'niches', 'top-niches.json');
 
-const SEARCH_QUERIES = [
-  'marvel anime fight animation',
-  'cartoon character anime battle',
-  'spider man vs venom anime fight',
-  'ben 10 anime battle',
-  'marvel vs dc anime fight',
-  'samurai jack anime fight',
+const ALLOWED_CATEGORIES = [
+  'world_facts',
+  'scientific_facts',
+  'space_facts',
+  'geopolitical_facts',
+  'world_history',
+  'ancient_civilizations',
 ];
 
-function loadJson(p, fallback = null) {
-  if (!fs.existsSync(p)) return fallback;
-  return JSON.parse(fs.readFileSync(p, 'utf8'));
+const CATEGORY_SEARCH_MAP = {
+  world_facts: {
+    label: 'World Facts',
+    queries: [
+      'world geography infrastructure facts documentary',
+      'deep ocean challenger deep facts documentary',
+      'global engineering marvels documentary',
+    ],
+    keywords: ['ocean', 'trench', 'earth', 'cable', 'arctic', 'seed vault', 'geography', 'planet', 'infrastructure', 'world'],
+  },
+  scientific_facts: {
+    label: 'Scientific Facts',
+    queries: [
+      'scientific discovery physics biology documentary',
+      'how atomic clocks relativity work documentary',
+      'extreme biology hydrothermal vents documentary',
+    ],
+    keywords: ['science', 'physics', 'biology', 'relativity', 'quantum', 'radiation', 'cell', 'chemical', 'experiment', 'scientist'],
+  },
+  space_facts: {
+    label: 'Space Facts',
+    queries: [
+      'james webb space telescope discovery documentary',
+      'voyager interstellar space documentary',
+      'saturn titan astronomy documentary',
+    ],
+    keywords: ['space', 'galaxy', 'jwst', 'webb', 'voyager', 'nasa', 'cosmos', 'planet', 'moon', 'telescope', 'interstellar', 'orbit'],
+  },
+  geopolitical_facts: {
+    label: 'Geopolitical / Political Facts',
+    queries: [
+      'geopolitics maritime chokepoints trade documentary',
+      'international treaties bretton woods documentary',
+      'global borders trade routes geopolitics documentary',
+    ],
+    keywords: ['treaty', 'strait', 'geopolitics', 'maritime', 'trade', 'border', 'currency', 'sovereignty', 'unclos', 'conference'],
+  },
+  world_history: {
+    label: 'World History',
+    queries: [
+      'world history turning points engineering documentary',
+      'industrial revolution infrastructure history documentary',
+      'printing press navigation history documentary',
+    ],
+    keywords: ['century', 'history', 'industrial', 'printing', 'navigation', 'london', 'archive', 'revolution', '1455', '1858', '1759'],
+  },
+  ancient_civilizations: {
+    label: 'Ancient Civilizations',
+    queries: [
+      'ancient civilizations archaeology engineering documentary',
+      'antikythera mechanism ancient technology documentary',
+      'indus valley petra ancient cities documentary',
+    ],
+    keywords: ['ancient', 'bce', 'archaeology', 'bronze', 'antikythera', 'indus', 'mohenjo', 'petra', 'roman', 'mesopotamia', 'egypt'],
+  },
+};
+
+const EXCLUDED_NOISE_TERMS = [
+  'gameplay', 'fortnite', 'minecraft', 'roblox', 'anime', 'cartoon',
+  'stickman', 'ghibli', 'reaction', 'prank', 'tiktok compilation', 'shorts challenge',
+];
+
+function loadJson(filePath, fallback = null) {
+  if (!fs.existsSync(filePath)) return fallback;
+  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
 }
 
 function parseArgs(argv) {
   const args = {};
   for (let i = 0; i < argv.length; i++) {
-    if (argv[i].startsWith('--') && argv[i + 1] && !argv[i + 1].startsWith('--')) {
-      args[argv[i].slice(2)] = argv[++i];
-    } else if (argv[i].startsWith('--')) {
-      args[argv[i].slice(2)] = true;
+    const token = argv[i];
+    if (token.startsWith('--') && argv[i + 1] && !argv[i + 1].startsWith('--')) {
+      args[token.slice(2)] = argv[++i];
+    } else if (token.startsWith('--')) {
+      args[token.slice(2)] = true;
     }
   }
   return args;
+}
+
+function slugify(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 52);
+}
+
+function classifyCategory(title, defaultCategory = 'world_facts') {
+  const lower = String(title || '').toLowerCase();
+  let bestCat = defaultCategory;
+  let bestHits = 0;
+  for (const cat of ALLOWED_CATEGORIES) {
+    const kws = CATEGORY_SEARCH_MAP[cat].keywords;
+    const hits = kws.reduce((sum, kw) => sum + (lower.includes(kw) ? 1 : 0), 0);
+    if (hits > bestHits) {
+      bestHits = hits;
+      bestCat = cat;
+    }
+  }
+  return bestCat;
+}
+
+function isDocumentaryCandidate(title) {
+  const lower = String(title || '').toLowerCase();
+  if (!lower) return false;
+  return !EXCLUDED_NOISE_TERMS.some((term) => lower.includes(term));
 }
 
 function scoreVideo(v) {
@@ -51,61 +151,43 @@ function scoreVideo(v) {
   const engagementRate = views > 0 ? (likes + comments * 3) / views : 0;
 
   const title = (v.title || '').toLowerCase();
-  const storyKeywords = ['vs', 'fight', 'battle', 'anime', 'marvel', 'spider', 'iron man', 'thor', 'hulk', 'ben 10', 'cartoon', 'power', 'who wins'];
-  const adaptabilityBonus = storyKeywords.reduce((acc, kw) => acc + (title.includes(kw) ? 4 : 0), 0);
+  const docKeywords = [
+    'documentary', 'explained', 'history', 'science', 'space', 'ancient',
+    'universe', 'ocean', 'treaty', 'discovery', 'how', 'inside', 'secret',
+  ];
+  const categoryFitBonus = docKeywords.reduce((acc, kw) => acc + (title.includes(kw) ? 2.5 : 0), 0);
 
-  // Normalized 0..100 composite viral score
   const velocityScore = Math.min(55, Math.log10(Math.max(10, viewsPerHour)) * 11);
   const engagementScore = Math.min(25, engagementRate * 400);
-  const storyScore = Math.min(20, 8 + adaptabilityBonus);
-  const totalScore = Math.round((velocityScore + engagementScore + storyScore) * 10) / 10;
+  const documentaryScore = Math.min(20, 6 + categoryFitBonus);
+  const totalScore = Math.round((velocityScore + engagementScore + documentaryScore) * 10) / 10;
 
   return {
     ...v,
+    category: v.category || classifyCategory(v.title),
     ageHours: Math.round(ageHours * 10) / 10,
     viewsPerHour: Math.round(viewsPerHour),
-    engagementRate: Math.round(engagementRate * 10000) / 100, // percent
+    engagementRate: Math.round(engagementRate * 10000) / 100,
     viralScore: totalScore,
   };
 }
 
-async function fetchYouTubePopular(apiKey, regionCode = 'US') {
-  const url = new URL('https://www.googleapis.com/youtube/v3/videos');
-  url.searchParams.set('part', 'snippet,statistics');
-  url.searchParams.set('chart', 'mostPopular');
-  url.searchParams.set('regionCode', regionCode);
-  url.searchParams.set('maxResults', '25');
-  url.searchParams.set('key', apiKey);
-
-  const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error(`YouTube mostPopular HTTP ${res.status}`);
-  const data = await res.json();
-  return (data.items || []).map((it) => ({
-    videoId: it.id,
-    title: it.snippet?.title || '',
-    channelTitle: it.snippet?.channelTitle || '',
-    publishedAt: it.snippet?.publishedAt || '',
-    categoryId: it.snippet?.categoryId || '',
-    viewCount: Number(it.statistics?.viewCount || 0),
-    likeCount: Number(it.statistics?.likeCount || 0),
-    commentCount: Number(it.statistics?.commentCount || 0),
-    source: `mostPopular:${regionCode}`,
-  }));
-}
-
-async function fetchYouTubeNicheSearch(apiKey, query) {
-  const publishedAfter = new Date(Date.now() - 7 * 24 * 3600_000).toISOString();
+async function fetchYouTubeNicheSearch(apiKey, query, categoryHint) {
+  const publishedAfter = new Date(Date.now() - 21 * 24 * 3600_000).toISOString();
   const sUrl = new URL('https://www.googleapis.com/youtube/v3/search');
   sUrl.searchParams.set('part', 'snippet');
   sUrl.searchParams.set('type', 'video');
   sUrl.searchParams.set('order', 'viewCount');
+  sUrl.searchParams.set('relevanceLanguage', 'en');
   sUrl.searchParams.set('publishedAfter', publishedAfter);
-  sUrl.searchParams.set('maxResults', '8');
+  sUrl.searchParams.set('maxResults', '6');
   sUrl.searchParams.set('q', query);
   sUrl.searchParams.set('key', apiKey);
 
   const sRes = await fetch(sUrl, { signal: AbortSignal.timeout(20000) });
-  if (!sRes.ok) return [];
+  if (!sRes.ok) {
+    throw new Error(`YouTube search HTTP ${sRes.status}`);
+  }
   const sData = await sRes.json();
   const ids = (sData.items || []).map((i) => i.id?.videoId).filter(Boolean);
   if (!ids.length) return [];
@@ -116,49 +198,146 @@ async function fetchYouTubeNicheSearch(apiKey, query) {
   vUrl.searchParams.set('key', apiKey);
 
   const vRes = await fetch(vUrl, { signal: AbortSignal.timeout(20000) });
-  if (!vRes.ok) return [];
+  if (!vRes.ok) {
+    throw new Error(`YouTube videos HTTP ${vRes.status}`);
+  }
   const vData = await vRes.json();
-  return (vData.items || []).map((it) => ({
-    videoId: it.id,
-    title: it.snippet?.title || '',
-    channelTitle: it.snippet?.channelTitle || '',
-    publishedAt: it.snippet?.publishedAt || '',
-    categoryId: it.snippet?.categoryId || '',
-    viewCount: Number(it.statistics?.viewCount || 0),
-    likeCount: Number(it.statistics?.likeCount || 0),
-    commentCount: Number(it.statistics?.commentCount || 0),
-    source: `search:${query}`,
-  }));
+  return (vData.items || [])
+    .filter((it) => isDocumentaryCandidate(it.snippet?.title))
+    .map((it) => {
+      const title = it.snippet?.title || '';
+      const category = classifyCategory(title, categoryHint);
+      return {
+        videoId: it.id,
+        queueVideoId: `${category.slice(0, 2)}-${slugify(title)}`,
+        title,
+        category,
+        channelTitle: it.snippet?.channelTitle || '',
+        publishedAt: it.snippet?.publishedAt || '',
+        categoryId: it.snippet?.categoryId || '',
+        viewCount: Number(it.statistics?.viewCount || 0),
+        likeCount: Number(it.statistics?.likeCount || 0),
+        commentCount: Number(it.statistics?.commentCount || 0),
+        source: `youtube_search:${categoryHint}`,
+      };
+    });
+}
+
+function buildQueueFallback(filterCategory, usedTopics) {
+  const queueData = loadJson(QUEUE_PATH, { topics: [] });
+  const topics = Array.isArray(queueData?.topics) ? queueData.topics : [];
+
+  const queued = topics.filter((t) => {
+    if (!ALLOWED_CATEGORIES.includes(t.category)) return false;
+    if (filterCategory && t.category !== filterCategory) return false;
+    if (t.status && t.status !== 'queued') return false;
+    return true;
+  });
+
+  // Interleave categories so top10 showcases breadth across all 6 documentary categories
+  const byCategory = new Map();
+  for (const cat of ALLOWED_CATEGORIES) byCategory.set(cat, []);
+  for (const item of queued) {
+    byCategory.get(item.category)?.push(item);
+  }
+
+  const interleaved = [];
+  let added = true;
+  let round = 0;
+  while (added) {
+    added = false;
+    for (const cat of ALLOWED_CATEGORIES) {
+      const bucket = byCategory.get(cat) || [];
+      if (round < bucket.length) {
+        interleaved.push(bucket[round]);
+        added = true;
+      }
+    }
+    round++;
+  }
+
+  const mapped = interleaved.map((item, idx) => {
+    const alreadyUsed = usedTopics.has((item.topic || '').toLowerCase());
+    return {
+      videoId: null,
+      queueVideoId: item.video_id,
+      title: item.topic,
+      category: item.category,
+      channelTitle: CATEGORY_SEARCH_MAP[item.category]?.label || item.category,
+      hook: item.hook || '',
+      sourceNotes: item.source_notes || '',
+      targetDurationSec: Number(item.target_duration_sec || 300),
+      publishedAt: new Date().toISOString(),
+      viewCount: 0,
+      likeCount: 0,
+      commentCount: 0,
+      viralScore: Math.round((88 - idx * 0.4 - (alreadyUsed ? 15 : 0)) * 10) / 10,
+      source: 'topics/queue.json',
+    };
+  });
+
+  if (mapped.length > 0) {
+    return mapped.slice(0, 10);
+  }
+
+  // Secondary fallback to niches/top-niches.json only if topics/queue.json has no matching queued items
+  const niches = loadJson(NICHES_PATH, { niches: [] })?.niches || [];
+  const seeds = [];
+  for (const n of niches) {
+    if (!ALLOWED_CATEGORIES.includes(n.id)) continue;
+    if (filterCategory && n.id !== filterCategory) continue;
+    for (const t of n.topicSeeds || []) {
+      seeds.push({
+        videoId: null,
+        queueVideoId: `${n.id.slice(0, 2)}-${slugify(t)}`,
+        title: t,
+        category: n.id,
+        channelTitle: n.name,
+        publishedAt: new Date().toISOString(),
+        viewCount: 0,
+        likeCount: 0,
+        commentCount: 0,
+        viralScore: 76.0,
+        source: `niche-seed:${n.id}`,
+      });
+    }
+  }
+  return seeds.slice(0, 10);
 }
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
+  const filterCategory = args.category || null;
+  if (filterCategory && !ALLOWED_CATEGORIES.includes(filterCategory)) {
+    console.error(`Invalid --category "${filterCategory}". Allowed: ${ALLOWED_CATEGORIES.join(', ')}`);
+    process.exit(1);
+  }
+
+  const config = loadJson(CONFIG_PATH, {});
   const apiKey = process.env.YOUTUBE_API_KEY || '';
   const history = loadJson(HISTORY_PATH, { episodes: [] });
-  const usedTopics = new Set(history.episodes.map((e) => (e.topic || '').toLowerCase()));
+  const usedTopics = new Set((history.episodes || []).map((e) => String(e.topic || '').toLowerCase()));
 
+  const targetCategories = filterCategory ? [filterCategory] : ALLOWED_CATEGORIES;
   let candidates = [];
   let mode = 'youtube_data_api_v3';
 
   if (apiKey) {
     try {
-      const popular = await fetchYouTubePopular(apiKey, args.region || 'US');
-      candidates.push(...popular);
-      // Scan 2 rotating niche queries per run to keep quota low
-      const daySlot = Math.floor(Date.now() / (12 * 3600_000));
-      for (let k = 0; k < 2; k++) {
-        const q = SEARCH_QUERIES[(daySlot + k) % SEARCH_QUERIES.length];
-        const found = await fetchYouTubeNicheSearch(apiKey, q);
+      const slot = Math.floor(Date.now() / (12 * 3600_000));
+      for (const cat of targetCategories) {
+        const queries = CATEGORY_SEARCH_MAP[cat].queries;
+        const query = queries[slot % queries.length];
+        const found = await fetchYouTubeNicheSearch(apiKey, query, cat);
         candidates.push(...found);
       }
     } catch (err) {
-      mode = `fallback_error:${err.message}`;
+      mode = `fallback_topics_queue_error:${err.message}`;
     }
   } else {
-    mode = 'fallback_no_youtube_api_key';
+    mode = 'fallback_topics_queue_no_youtube_api_key';
   }
 
-  // Deduplicate by videoId
   const byId = new Map();
   for (const c of candidates) {
     if (c.videoId && !byId.has(c.videoId)) byId.set(c.videoId, c);
@@ -170,40 +349,33 @@ async function main() {
     .slice(0, 10);
 
   if (ranked.length === 0) {
-    // Fallback to curated top-niches seeds if YOUTUBE_API_KEY is not configured
-    const niches = loadJson(NICHES_PATH, { niches: [] }).niches || [];
-    const fallbackSeeds = [];
-    for (const n of niches) {
-      for (const t of n.topicSeeds || []) {
-        fallbackSeeds.push({
-          videoId: null,
-          title: t,
-          channelTitle: n.name,
-          publishedAt: new Date().toISOString(),
-          viewCount: 0,
-          likeCount: 0,
-          commentCount: 0,
-          viralScore: 80.0,
-          source: `niche-seed:${n.id}`,
-        });
-      }
+    if (mode === 'youtube_data_api_v3') {
+      mode = 'fallback_topics_queue_empty_api_results';
     }
-    ranked = fallbackSeeds.slice(0, 10);
+    ranked = buildQueueFallback(filterCategory, usedTopics);
   }
 
-  const picked = ranked.find((v) => !usedTopics.has((v.title || '').toLowerCase())) || ranked[0];
+  const picked = ranked.find((v) => !usedTopics.has(String(v.title || '').toLowerCase())) || ranked[0];
   const dateStr = new Date().toISOString().slice(0, 10);
   const reportPath = path.join(EPISODES_DIR, `viral-radar-${dateStr}.json`);
-  fs.mkdirSync(EPISODES_DIR, { recursive: true });
+
   const report = {
     scannedAt: new Date().toISOString(),
+    channelName: config.channelName || 'Chronicle & Cosmos Documentary',
     mode,
+    categoriesScanned: targetCategories,
     top10: ranked,
     selectedTopic: picked?.title || '',
+    selectedCategory: picked?.category || targetCategories[0],
+    selectedVideoId: picked?.queueVideoId || (picked?.title ? slugify(picked.title) : null),
     selectedSourceVideoId: picked?.videoId || null,
     selectedViralScore: picked?.viralScore || 0,
   };
-  fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n', 'utf8');
+
+  if (!args['no-report']) {
+    fs.mkdirSync(EPISODES_DIR, { recursive: true });
+    fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n', 'utf8');
+  }
 
   console.log(JSON.stringify({ reportPath, ...report }, null, 2));
 }

@@ -1,0 +1,275 @@
+#!/usr/bin/env python3
+"""
+Documentary Pipeline Orchestrator (Strict Order: Step A -> Step B -> Step C -> Step D).
+
+Usage:
+  python3 scripts/run_pipeline.py [--video-id <id>] [--category <cat>] [--topic "<text>"]
+                                  [--scenes <n>] [--duration <sec>] [--aspect 16:9|9:16]
+                                  [--allow-flagged] [--burn-captions] [--skip-media-api]
+
+Stops cleanly after Step D, printing a Human-Approval Summary and exact publish commands.
+NEVER uploads automatically to YouTube.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+import time
+from pathlib import Path
+from typing import Any
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def run_step(step_label: str, cmd: list[str]) -> str:
+    print(f"\n[PIPELINE] Running {step_label}: {' '.join(cmd)}", flush=True)
+    proc = subprocess.Popen(
+        cmd,
+        cwd=str(REPO_ROOT),
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        bufsize=1,
+    )
+    assert proc.stdout is not None
+    lines: list[str] = []
+    for line in proc.stdout:
+        sys.stdout.write(line)
+        sys.stdout.flush()
+        lines.append(line)
+    rc = proc.wait()
+    output = "".join(lines)
+    if rc != 0:
+        raise subprocess.CalledProcessError(rc, cmd, output=output)
+    return output
+
+
+def extract_video_id_from_output(output: str) -> str | None:
+    # Try parsing trailing/embedded JSON objects in stdout
+    dec = json.JSONDecoder()
+    for idx, ch in enumerate(output):
+        if ch == "{":
+            try:
+                obj, _ = dec.raw_decode(output[idx:])
+                if isinstance(obj, dict):
+                    vid = obj.get("video_id") or obj.get("videoId")
+                    if isinstance(vid, str) and vid.strip():
+                        return vid.strip()
+            except json.JSONDecodeError:
+                continue
+    return None
+
+
+def find_newest_script_video_id(since_epoch: float) -> str | None:
+    scripts_dir = REPO_ROOT / "scripts"
+    candidates = []
+    for p in scripts_dir.glob("*.json"):
+        if p.stat().st_mtime >= since_epoch - 1.0:
+            candidates.append((p.stat().st_mtime, p.stem))
+    if candidates:
+        candidates.sort(reverse=True)
+        return candidates[0][1]
+    return None
+
+
+def print_flagged_halt_summary(video_id: str) -> None:
+    script_path = REPO_ROOT / "scripts" / f"{video_id}.json"
+    if not script_path.exists():
+        return
+    try:
+        data = json.loads(script_path.read_text(encoding="utf-8"))
+    except Exception:
+        return
+    vs = data.get("verification_summary") or {}
+    print("\n" + "=" * 72, file=sys.stderr)
+    print(f"[HUMAN REVIEW HALT] Step B halted on flagged claims for video_id='{video_id}'", file=sys.stderr)
+    print(
+        f"Verification summary: total={vs.get('total_scenes')}, verified={vs.get('verified_count')}, "
+        f"flagged={vs.get('flagged_count')}, requires_human_review={vs.get('requires_human_review')}",
+        file=sys.stderr,
+    )
+    for sc in data.get("scenes") or []:
+        if sc.get("verification_flag") != "verified":
+            print(
+                f"  - {sc.get('scene_id')}: {sc.get('title')} | notes: {sc.get('review_notes')}",
+                file=sys.stderr,
+            )
+    print(
+        f"\nInspect {script_path} and re-run with --allow-flagged if you wish to synthesize and render for review:\n"
+        f"  python3 scripts/run_pipeline.py --video-id {video_id} --allow-flagged",
+        file=sys.stderr,
+    )
+    print("=" * 72, file=sys.stderr)
+
+
+def print_human_approval_summary(video_id: str, aspect: str) -> None:
+    script_path = REPO_ROOT / "scripts" / f"{video_id}.json"
+    qc_path = REPO_ROOT / "renders" / video_id / "qc_report.json"
+    meta_path = REPO_ROOT / "renders" / video_id / "metadata.json"
+
+    script_data: dict[str, Any] = json.loads(script_path.read_text(encoding="utf-8")) if script_path.exists() else {}
+    qc_data: dict[str, Any] = json.loads(qc_path.read_text(encoding="utf-8")) if qc_path.exists() else {}
+    meta_data: dict[str, Any] = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+
+    vs = script_data.get("verification_summary") or meta_data.get("verification_summary") or {}
+    requires_review = bool(vs.get("requires_human_review", False))
+    final_info = qc_data.get("final") or {}
+    flagged_scenes = [
+        sc for sc in (script_data.get("scenes") or [])
+        if sc.get("verification_flag") != "verified"
+    ]
+
+    approve_cmd = (
+        f'python3 -c \'import json, pathlib; '
+        f'p = pathlib.Path("renders/{video_id}/metadata.json"); '
+        f'd = json.loads(p.read_text(encoding="utf-8")); '
+        f'd["approval_status"] = "approved"; '
+        f'd["ready_for_upload"] = True; '
+        f'p.write_text(json.dumps(d, indent=2) + "\\n", encoding="utf-8")\''
+    )
+    upload_cmd = f"python3 scripts/upload-youtube.py --metadata-json renders/{video_id}/metadata.json"
+    if requires_review:
+        upload_cmd += " --human-approved-flagged"
+
+    print("\n" + "=" * 78)
+    print("DOCUMENTARY PIPELINE COMPLETE — PAUSED FOR HUMAN APPROVAL")
+    print("=" * 78)
+    print(f"Video ID          : {video_id}")
+    print(f"Category          : {script_data.get('category', meta_data.get('category', ''))}")
+    print(f"Topic             : {script_data.get('topic', meta_data.get('topic', ''))}")
+    print(f"Aspect / Size     : {aspect} ({qc_data.get('target_resolution', 'unknown')})")
+    print(f"Final Duration    : {final_info.get('duration_sec', 'unknown')}s")
+    print(f"QC Passed         : {qc_data.get('passed', False)}")
+    print(f"Photorealism Audit: {(qc_data.get('photorealism_audit') or {}).get('passed', False)}")
+    print(
+        f"Fact Verification : total={vs.get('total_scenes')}, verified={vs.get('verified_count')}, "
+        f"flagged={vs.get('flagged_count')}, requires_human_review={requires_review}"
+    )
+    if flagged_scenes:
+        print("Flagged Scenes    :")
+        for sc in flagged_scenes:
+            print(f"  * {sc.get('scene_id')}: {sc.get('review_notes')}")
+    print("Artifacts         :")
+    print(f"  - Video         : renders/{video_id}/final.mp4")
+    print(f"  - Captions      : renders/{video_id}/captions.srt")
+    print(f"  - Thumbnail     : renders/{video_id}/thumbnail.png")
+    print(f"  - QC Report     : renders/{video_id}/qc_report.json")
+    print(f"  - Metadata      : renders/{video_id}/metadata.json (approval_status={meta_data.get('approval_status')}, published={meta_data.get('published')})")
+    print("\nTo approve & publish to YouTube after manual review:")
+    print(f"  1. Approve metadata:\n     {approve_cmd}")
+    print(f"  2. Publish video:\n     {upload_cmd}")
+    print("=" * 78)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Run strict Step A -> Step B -> Step C -> Step D documentary pipeline.")
+    parser.add_argument("--video-id", help="Explicit video_id to draft/process")
+    parser.add_argument("--category", help="Documentary category (world_facts, scientific_facts, space_facts, geopolitical_facts, world_history, ancient_civilizations)")
+    parser.add_argument("--topic", help="Custom documentary topic")
+    parser.add_argument("--scenes", type=int, help="Target scene count")
+    parser.add_argument("--duration", type=int, help="Target duration in seconds")
+    parser.add_argument("--aspect", default="16:9", choices=["16:9", "9:16"], help="Video aspect ratio (default: 16:9)")
+    parser.add_argument("--voice", default="am_michael", help="Kokoro voice ID (default: am_michael)")
+    parser.add_argument("--speed", type=float, default=1.0, help="Kokoro speech speed (default: 1.0)")
+    parser.add_argument("--allow-flagged", action="store_true", help="Allow Step B to synthesize scenes flagged for human review")
+    parser.add_argument("--burn-captions", action="store_true", help="Burn captions.srt into final.mp4 during Step D")
+    parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD / HF_TOKEN APIs in Step D")
+    parser.add_argument("--skip-align", action="store_true", help="Skip faster-whisper alignment in Step B")
+    parser.add_argument("--offline", action="store_true", help="Force deterministic offline mode in Step C")
+    args = parser.parse_args()
+
+    # Step A: Draft & Verify
+    t0 = time.time()
+    step_a_cmd = ["node", str(REPO_ROOT / "scripts" / "step_a_draft_verify.mjs")]
+    if args.video_id:
+        step_a_cmd.extend(["--video-id", args.video_id])
+    if args.category:
+        step_a_cmd.extend(["--category", args.category])
+    if args.topic:
+        step_a_cmd.extend(["--topic", args.topic])
+    if args.scenes is not None:
+        step_a_cmd.extend(["--scenes", str(args.scenes)])
+    if args.duration is not None:
+        step_a_cmd.extend(["--duration", str(args.duration)])
+    if args.aspect:
+        step_a_cmd.extend(["--aspect", args.aspect])
+
+    try:
+        step_a_out = run_step("Step A (scripts/step_a_draft_verify.mjs)", step_a_cmd)
+    except subprocess.CalledProcessError as exc:
+        print(f"Step A failed with exit code {exc.returncode}", file=sys.stderr)
+        return exc.returncode
+
+    video_id = args.video_id or extract_video_id_from_output(step_a_out) or find_newest_script_video_id(t0)
+    if not video_id:
+        print("Could not determine video_id produced by Step A.", file=sys.stderr)
+        return 1
+
+    script_path = REPO_ROOT / "scripts" / f"{video_id}.json"
+    if not script_path.exists():
+        print(f"Step A did not write expected script file: {script_path}", file=sys.stderr)
+        return 1
+
+    # Step B: Voiceover & Timestamps
+    step_b_cmd = [
+        sys.executable,
+        str(REPO_ROOT / "scripts" / "step_b_voiceover.py"),
+        "--video-id", video_id,
+        "--voice", args.voice,
+        "--speed", str(args.speed),
+    ]
+    if args.allow_flagged:
+        step_b_cmd.append("--allow-flagged")
+    if args.skip_align:
+        step_b_cmd.append("--skip-align")
+
+    try:
+        run_step("Step B (scripts/step_b_voiceover.py)", step_b_cmd)
+    except subprocess.CalledProcessError as exc:
+        print_flagged_halt_summary(video_id)
+        print(f"Step B exited with code {exc.returncode}", file=sys.stderr)
+        return exc.returncode
+
+    # Step C: Multi-Angle Photorealistic Shot Planning
+    step_c_cmd = [
+        sys.executable,
+        str(REPO_ROOT / "scripts" / "step_c_shots.py"),
+        "--video-id", video_id,
+        "--aspect", args.aspect,
+    ]
+    if args.offline:
+        step_c_cmd.append("--offline")
+
+    try:
+        run_step("Step C (scripts/step_c_shots.py)", step_c_cmd)
+    except subprocess.CalledProcessError as exc:
+        print(f"Step C failed with exit code {exc.returncode}", file=sys.stderr)
+        return exc.returncode
+
+    # Step D: Render, Grade, Captions, Thumbnail & Automated QC
+    step_d_cmd = [
+        sys.executable,
+        str(REPO_ROOT / "scripts" / "step_d_render_qc.py"),
+        "--video-id", video_id,
+        "--aspect", args.aspect,
+    ]
+    if args.burn_captions:
+        step_d_cmd.append("--burn-captions")
+    if args.skip_media_api:
+        step_d_cmd.append("--skip-media-api")
+
+    try:
+        run_step("Step D (scripts/step_d_render_qc.py)", step_d_cmd)
+    except subprocess.CalledProcessError as exc:
+        print(f"Step D failed with exit code {exc.returncode}", file=sys.stderr)
+        return exc.returncode
+
+    print_human_approval_summary(video_id, args.aspect)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,645 @@
+{
+  "video_id": "sample-voyager-3scene",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 39.889,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/sample-voyager-3scene/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 10.16,
+      "duration_sec": 10.16,
+      "narration": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral.",
+      "segments": [
+        {
+          "text": "In the late summer of 1977, NASA launched Voyager 2 on August 20, and Voyager 1 on September",
+          "start": 0.0,
+          "end": 7.9,
+          "global_start": 0.0,
+          "global_end": 7.9
+        },
+        {
+          "text": "5 from Cape Canaveral.",
+          "start": 7.9,
+          "end": 9.6,
+          "global_start": 7.9,
+          "global_end": 9.6
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 0.0,
+          "global_end": 0.08
+        },
+        {
+          "word": "the",
+          "start": 0.08,
+          "end": 0.18,
+          "global_start": 0.08,
+          "global_end": 0.18
+        },
+        {
+          "word": "late",
+          "start": 0.18,
+          "end": 0.36,
+          "global_start": 0.18,
+          "global_end": 0.36
+        },
+        {
+          "word": "summer",
+          "start": 0.36,
+          "end": 0.66,
+          "global_start": 0.36,
+          "global_end": 0.66
+        },
+        {
+          "word": "of",
+          "start": 0.66,
+          "end": 0.92,
+          "global_start": 0.66,
+          "global_end": 0.92
+        },
+        {
+          "word": "1977,",
+          "start": 0.92,
+          "end": 1.98,
+          "global_start": 0.92,
+          "global_end": 1.98
+        },
+        {
+          "word": "NASA",
+          "start": 2.92,
+          "end": 3.2,
+          "global_start": 2.92,
+          "global_end": 3.2
+        },
+        {
+          "word": "launched",
+          "start": 3.2,
+          "end": 3.82,
+          "global_start": 3.2,
+          "global_end": 3.82
+        },
+        {
+          "word": "Voyager",
+          "start": 3.82,
+          "end": 4.0,
+          "global_start": 3.82,
+          "global_end": 4.0
+        },
+        {
+          "word": "2",
+          "start": 4.0,
+          "end": 4.68,
+          "global_start": 4.0,
+          "global_end": 4.68
+        },
+        {
+          "word": "on",
+          "start": 4.68,
+          "end": 5.02,
+          "global_start": 4.68,
+          "global_end": 5.02
+        },
+        {
+          "word": "August",
+          "start": 5.02,
+          "end": 5.36,
+          "global_start": 5.02,
+          "global_end": 5.36
+        },
+        {
+          "word": "20,",
+          "start": 5.36,
+          "end": 5.72,
+          "global_start": 5.36,
+          "global_end": 5.72
+        },
+        {
+          "word": "and",
+          "start": 6.4,
+          "end": 6.42,
+          "global_start": 6.4,
+          "global_end": 6.42
+        },
+        {
+          "word": "Voyager",
+          "start": 6.42,
+          "end": 6.68,
+          "global_start": 6.42,
+          "global_end": 6.68
+        },
+        {
+          "word": "1",
+          "start": 6.68,
+          "end": 7.24,
+          "global_start": 6.68,
+          "global_end": 7.24
+        },
+        {
+          "word": "on",
+          "start": 7.24,
+          "end": 7.64,
+          "global_start": 7.24,
+          "global_end": 7.64
+        },
+        {
+          "word": "September",
+          "start": 7.64,
+          "end": 7.9,
+          "global_start": 7.64,
+          "global_end": 7.9
+        },
+        {
+          "word": "5",
+          "start": 7.9,
+          "end": 8.58,
+          "global_start": 7.9,
+          "global_end": 8.58
+        },
+        {
+          "word": "from",
+          "start": 8.58,
+          "end": 8.84,
+          "global_start": 8.58,
+          "global_end": 8.84
+        },
+        {
+          "word": "Cape",
+          "start": 8.84,
+          "end": 9.02,
+          "global_start": 8.84,
+          "global_end": 9.02
+        },
+        {
+          "word": "Canaveral.",
+          "start": 9.02,
+          "end": 9.6,
+          "global_start": 9.02,
+          "global_end": 9.6
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/sample-voyager-3scene/scene_2.wav",
+      "start_sec": 10.16,
+      "end_sec": 27.147,
+      "duration_sec": 16.987,
+      "narration": "Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics. Each Voyager draws power from three radioisotope thermoelectric generators fueled by decaying plutonium-238 oxide.",
+      "segments": [
+        {
+          "text": "Far Beyond Mars, Sunlight is far too dim for solar panels to run spacecraft electronics.",
+          "start": 0.0,
+          "end": 6.02,
+          "global_start": 10.16,
+          "global_end": 16.18
+        },
+        {
+          "text": "Each Voyager draws power from three radioisotope thermoelectric generators,",
+          "start": 7.22,
+          "end": 11.96,
+          "global_start": 17.38,
+          "global_end": 22.12
+        },
+        {
+          "text": "fueled by decaying plutonium-238 oxide.",
+          "start": 11.96,
+          "end": 16.16,
+          "global_start": 22.12,
+          "global_end": 26.32
+        }
+      ],
+      "words": [
+        {
+          "word": "Far",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 10.16,
+          "global_end": 10.38
+        },
+        {
+          "word": "Beyond",
+          "start": 0.22,
+          "end": 0.64,
+          "global_start": 10.38,
+          "global_end": 10.8
+        },
+        {
+          "word": "Mars,",
+          "start": 0.64,
+          "end": 0.98,
+          "global_start": 10.8,
+          "global_end": 11.14
+        },
+        {
+          "word": "Sunlight",
+          "start": 1.68,
+          "end": 2.12,
+          "global_start": 11.84,
+          "global_end": 12.28
+        },
+        {
+          "word": "is",
+          "start": 2.12,
+          "end": 2.32,
+          "global_start": 12.28,
+          "global_end": 12.48
+        },
+        {
+          "word": "far",
+          "start": 2.32,
+          "end": 2.58,
+          "global_start": 12.48,
+          "global_end": 12.74
+        },
+        {
+          "word": "too",
+          "start": 2.58,
+          "end": 2.9,
+          "global_start": 12.74,
+          "global_end": 13.06
+        },
+        {
+          "word": "dim",
+          "start": 2.9,
+          "end": 3.2,
+          "global_start": 13.06,
+          "global_end": 13.36
+        },
+        {
+          "word": "for",
+          "start": 3.2,
+          "end": 3.46,
+          "global_start": 13.36,
+          "global_end": 13.62
+        },
+        {
+          "word": "solar",
+          "start": 3.46,
+          "end": 3.74,
+          "global_start": 13.62,
+          "global_end": 13.9
+        },
+        {
+          "word": "panels",
+          "start": 3.74,
+          "end": 4.22,
+          "global_start": 13.9,
+          "global_end": 14.38
+        },
+        {
+          "word": "to",
+          "start": 4.22,
+          "end": 4.58,
+          "global_start": 14.38,
+          "global_end": 14.74
+        },
+        {
+          "word": "run",
+          "start": 4.58,
+          "end": 4.76,
+          "global_start": 14.74,
+          "global_end": 14.92
+        },
+        {
+          "word": "spacecraft",
+          "start": 4.76,
+          "end": 5.14,
+          "global_start": 14.92,
+          "global_end": 15.3
+        },
+        {
+          "word": "electronics.",
+          "start": 5.14,
+          "end": 6.02,
+          "global_start": 15.3,
+          "global_end": 16.18
+        },
+        {
+          "word": "Each",
+          "start": 7.22,
+          "end": 7.23,
+          "global_start": 17.38,
+          "global_end": 17.39
+        },
+        {
+          "word": "Voyager",
+          "start": 7.22,
+          "end": 7.58,
+          "global_start": 17.38,
+          "global_end": 17.74
+        },
+        {
+          "word": "draws",
+          "start": 7.58,
+          "end": 8.2,
+          "global_start": 17.74,
+          "global_end": 18.36
+        },
+        {
+          "word": "power",
+          "start": 8.2,
+          "end": 8.52,
+          "global_start": 18.36,
+          "global_end": 18.68
+        },
+        {
+          "word": "from",
+          "start": 8.52,
+          "end": 9.0,
+          "global_start": 18.68,
+          "global_end": 19.16
+        },
+        {
+          "word": "three",
+          "start": 9.0,
+          "end": 9.3,
+          "global_start": 19.16,
+          "global_end": 19.46
+        },
+        {
+          "word": "radioisotope",
+          "start": 9.3,
+          "end": 10.64,
+          "global_start": 19.46,
+          "global_end": 20.8
+        },
+        {
+          "word": "thermoelectric",
+          "start": 10.64,
+          "end": 11.52,
+          "global_start": 20.8,
+          "global_end": 21.68
+        },
+        {
+          "word": "generators,",
+          "start": 11.52,
+          "end": 11.96,
+          "global_start": 21.68,
+          "global_end": 22.12
+        },
+        {
+          "word": "fueled",
+          "start": 11.96,
+          "end": 13.0,
+          "global_start": 22.12,
+          "global_end": 23.16
+        },
+        {
+          "word": "by",
+          "start": 13.0,
+          "end": 13.32,
+          "global_start": 23.16,
+          "global_end": 23.48
+        },
+        {
+          "word": "decaying",
+          "start": 13.32,
+          "end": 13.66,
+          "global_start": 23.48,
+          "global_end": 23.82
+        },
+        {
+          "word": "plutonium",
+          "start": 13.66,
+          "end": 14.2,
+          "global_start": 23.82,
+          "global_end": 24.36
+        },
+        {
+          "word": "-238",
+          "start": 14.2,
+          "end": 15.48,
+          "global_start": 24.36,
+          "global_end": 25.64
+        },
+        {
+          "word": "oxide.",
+          "start": 15.48,
+          "end": 16.16,
+          "global_start": 25.64,
+          "global_end": 26.32
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/sample-voyager-3scene/scene_3.wav",
+      "start_sec": 27.147,
+      "end_sec": 39.889,
+      "duration_sec": 12.742,
+      "narration": "Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way galaxy for billions of years.",
+      "segments": [
+        {
+          "text": "Long after their plutonium batteries cool into silence around the 2030, both spacecraft",
+          "start": 0.0,
+          "end": 6.52,
+          "global_start": 27.147,
+          "global_end": 33.667
+        },
+        {
+          "text": "will continue coasting quietly around the Milky Way galaxy for billions of years.",
+          "start": 6.52,
+          "end": 12.16,
+          "global_start": 33.667,
+          "global_end": 39.307
+        }
+      ],
+      "words": [
+        {
+          "word": "Long",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 27.147,
+          "global_end": 27.327
+        },
+        {
+          "word": "after",
+          "start": 0.18,
+          "end": 0.48,
+          "global_start": 27.327,
+          "global_end": 27.627
+        },
+        {
+          "word": "their",
+          "start": 0.48,
+          "end": 0.78,
+          "global_start": 27.627,
+          "global_end": 27.927
+        },
+        {
+          "word": "plutonium",
+          "start": 0.78,
+          "end": 1.12,
+          "global_start": 27.927,
+          "global_end": 28.267
+        },
+        {
+          "word": "batteries",
+          "start": 1.12,
+          "end": 1.92,
+          "global_start": 28.267,
+          "global_end": 29.067
+        },
+        {
+          "word": "cool",
+          "start": 1.92,
+          "end": 2.38,
+          "global_start": 29.067,
+          "global_end": 29.527
+        },
+        {
+          "word": "into",
+          "start": 2.38,
+          "end": 2.72,
+          "global_start": 29.527,
+          "global_end": 29.867
+        },
+        {
+          "word": "silence",
+          "start": 2.72,
+          "end": 3.24,
+          "global_start": 29.867,
+          "global_end": 30.387
+        },
+        {
+          "word": "around",
+          "start": 3.24,
+          "end": 3.7,
+          "global_start": 30.387,
+          "global_end": 30.847
+        },
+        {
+          "word": "the",
+          "start": 3.7,
+          "end": 3.86,
+          "global_start": 30.847,
+          "global_end": 31.007
+        },
+        {
+          "word": "2030,",
+          "start": 3.86,
+          "end": 4.64,
+          "global_start": 31.007,
+          "global_end": 31.787
+        },
+        {
+          "word": "both",
+          "start": 5.36,
+          "end": 5.94,
+          "global_start": 32.507,
+          "global_end": 33.087
+        },
+        {
+          "word": "spacecraft",
+          "start": 5.94,
+          "end": 6.52,
+          "global_start": 33.087,
+          "global_end": 33.667
+        },
+        {
+          "word": "will",
+          "start": 6.52,
+          "end": 7.08,
+          "global_start": 33.667,
+          "global_end": 34.227
+        },
+        {
+          "word": "continue",
+          "start": 7.08,
+          "end": 7.52,
+          "global_start": 34.227,
+          "global_end": 34.667
+        },
+        {
+          "word": "coasting",
+          "start": 7.52,
+          "end": 8.18,
+          "global_start": 34.667,
+          "global_end": 35.327
+        },
+        {
+          "word": "quietly",
+          "start": 8.18,
+          "end": 8.5,
+          "global_start": 35.327,
+          "global_end": 35.647
+        },
+        {
+          "word": "around",
+          "start": 8.5,
+          "end": 9.18,
+          "global_start": 35.647,
+          "global_end": 36.327
+        },
+        {
+          "word": "the",
+          "start": 9.18,
+          "end": 9.4,
+          "global_start": 36.327,
+          "global_end": 36.547
+        },
+        {
+          "word": "Milky",
+          "start": 9.4,
+          "end": 9.52,
+          "global_start": 36.547,
+          "global_end": 36.667
+        },
+        {
+          "word": "Way",
+          "start": 9.52,
+          "end": 9.98,
+          "global_start": 36.667,
+          "global_end": 37.127
+        },
+        {
+          "word": "galaxy",
+          "start": 9.98,
+          "end": 10.36,
+          "global_start": 37.127,
+          "global_end": 37.507
+        },
+        {
+          "word": "for",
+          "start": 10.36,
+          "end": 11.12,
+          "global_start": 37.507,
+          "global_end": 38.267
+        },
+        {
+          "word": "billions",
+          "start": 11.12,
+          "end": 11.36,
+          "global_start": 38.267,
+          "global_end": 38.507
+        },
+        {
+          "word": "of",
+          "start": 11.36,
+          "end": 11.8,
+          "global_start": 38.507,
+          "global_end": 38.947
+        },
+        {
+          "word": "years.",
+          "start": 11.8,
+          "end": 12.16,
+          "global_start": 38.947,
+          "global_end": 39.307
+        }
+      ]
+    }
+  ]
+}

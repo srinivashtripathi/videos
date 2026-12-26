@@ -1,0 +1,109 @@
+{
+  "video_id": "e2e-antikythera-3scene",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "low-angle golden Mediterranean morning sunlight raking across rough-hewn limestone with long crisp shadows",
+      "character_cast": [
+        {
+          "cast_id": "greek_mechanician",
+          "role": "Hellenistic Bronze Instrument Maker",
+          "wardrobe": "Draped undyed wool himation over linen chiton",
+          "appearance": "Mediterranean craftsman in his forties filing fine triangular gear teeth, natural skin pores, candid expression",
+          "posture": "leaning carefully over calibrated brass calipers with steady weathered fingers"
+        },
+        {
+          "cast_id": "ct_researcher",
+          "role": "X-Ray Tomography Physicist",
+          "wardrobe": "Lab coat over button-down shirt, safety glasses",
+          "appearance": "Modern scientist in her thirties examining high-contrast bronze gear slices, natural skin pores, candid expression",
+          "posture": "brushing fine limestone grit off an oxidized bronze surface with a wooden-handled horsehair brush"
+        }
+      ],
+      "environment": "sun-drenched Mediterranean limestone colonnade with weathered chisel marks and oxidized bronze brackets, grounded in visual context of A Shipwreck Off Antikythera in 1900 \u2014 1900-1901; ~70-60 BCE wreck \u2014 In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of Antikythera and spotted bronze statues resting 45 met",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 12.358,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: A Shipwreck Off Antikythera in 1900 \u2014 1900-1901; ~70-60 BCE wreck \u2014 In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of Antikythera and spotted bronze statues resting 45 met. Setting: sun-drenched Mediterranean limestone colonnade with weathered chisel marks and oxidized bronze brackets, grounded in visual context of A Shipwreck Off Antikythera in 1900 \u2014 1900-1901; ~70-60 BCE wreck \u2014 In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of Antikythera and spotted bronze statues resting 45 met. Subjects: Hellenistic Bronze Instrument Maker wearing Draped undyed wool himation over linen chiton (Mediterranean craftsman in his forties filing fine triangular gear teeth, natural skin pores, candid expression, leaning carefully over calibrated brass calipers with steady weathered fingers); X-Ray Tomography Physicist wearing Lab coat over button-down shirt, safety glasses (Modern scientist in her thirties examining high-contrast bronze gear slices, natural skin pores, candid expression, brushing fine limestone grit off an oxidized bronze surface with a wooden-handled horsehair brush). Lighting & atmosphere: low-angle golden Mediterranean morning sunlight raking across rough-hewn limestone with long crisp shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "warm tungsten oil-lamp key light carving out weathered bronze patina against cool stone shadow",
+      "character_cast": [
+        {
+          "cast_id": "ct_researcher",
+          "role": "X-Ray Tomography Physicist",
+          "wardrobe": "Lab coat over button-down shirt, safety glasses",
+          "appearance": "Modern scientist in her thirties examining high-contrast bronze gear slices, natural skin pores, candid expression",
+          "posture": "brushing fine limestone grit off an oxidized bronze surface with a wooden-handled horsehair brush"
+        }
+      ],
+      "environment": "dim stone archival chamber lit by beeswax oil lamps, stacked papyrus rolls, and salt-stained amphorae, grounded in visual context of The Four-Year Olympiad Athletic Games Dial \u2014 4-year Olympiad dial \u2014 Nested beside the Metonic calendar sat a small four-sector dial engraved with the schedules of ancient Greek athletic festivals",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 8.987,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: The Four-Year Olympiad Athletic Games Dial \u2014 4-year Olympiad dial \u2014 Nested beside the Metonic calendar sat a small four-sector dial engraved with the schedules of ancient Greek athletic festivals. Setting: dim stone archival chamber lit by beeswax oil lamps, stacked papyrus rolls, and salt-stained amphorae, grounded in visual context of The Four-Year Olympiad Athletic Games Dial \u2014 4-year Olympiad dial \u2014 Nested beside the Metonic calendar sat a small four-sector dial engraved with the schedules of ancient Greek athletic festivals. Subjects: X-Ray Tomography Physicist wearing Lab coat over button-down shirt, safety glasses (Modern scientist in her thirties examining high-contrast bronze gear slices, natural skin pores, candid expression, brushing fine limestone grit off an oxidized bronze surface with a wooden-handled horsehair brush). Lighting & atmosphere: warm tungsten oil-lamp key light carving out weathered bronze patina against cool stone shadow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "diffused overcast daylight filtering through a colonnade roof opening with floating limestone dust",
+      "character_cast": [
+        {
+          "cast_id": "greek_mechanician",
+          "role": "Hellenistic Bronze Instrument Maker",
+          "wardrobe": "Draped undyed wool himation over linen chiton",
+          "appearance": "Mediterranean craftsman in his forties filing fine triangular gear teeth, natural skin pores, candid expression",
+          "posture": "surveying carved inscriptions from a slight crouch while holding a leather-bound field notebook"
+        },
+        {
+          "cast_id": "ct_researcher",
+          "role": "X-Ray Tomography Physicist",
+          "wardrobe": "Lab coat over button-down shirt, safety glasses",
+          "appearance": "Modern scientist in her thirties examining high-contrast bronze gear slices, natural skin pores, candid expression",
+          "posture": "leaning carefully over calibrated brass calipers with steady weathered fingers"
+        }
+      ],
+      "environment": "archaeological excavation trench at dawn with damp terracotta shards, taut string grids, and wooden sieves, grounded in visual context of Rewriting the History of Ancient Engineering \u2014 2nd century BCE \u2014 For centuries, historians assumed classical antiquity focused largely on abstract geometry and philosophy while leaving complex geared compu",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 12.166,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Rewriting the History of Ancient Engineering \u2014 2nd century BCE \u2014 For centuries, historians assumed classical antiquity focused largely on abstract geometry and philosophy while leaving complex geared compu. Setting: archaeological excavation trench at dawn with damp terracotta shards, taut string grids, and wooden sieves, grounded in visual context of Rewriting the History of Ancient Engineering \u2014 2nd century BCE \u2014 For centuries, historians assumed classical antiquity focused largely on abstract geometry and philosophy while leaving complex geared compu. Subjects: Hellenistic Bronze Instrument Maker wearing Draped undyed wool himation over linen chiton (Mediterranean craftsman in his forties filing fine triangular gear teeth, natural skin pores, candid expression, surveying carved inscriptions from a slight crouch while holding a leather-bound field notebook); X-Ray Tomography Physicist wearing Lab coat over button-down shirt, safety glasses (Modern scientist in her thirties examining high-contrast bronze gear slices, natural skin pores, candid expression, leaning carefully over calibrated brass calipers with steady weathered fingers). Lighting & atmosphere: diffused overcast daylight filtering through a colonnade roof opening with floating limestone dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

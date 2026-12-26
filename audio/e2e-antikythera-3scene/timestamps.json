@@ -1,0 +1,547 @@
+{
+  "video_id": "e2e-antikythera-3scene",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 33.511,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/e2e-antikythera-3scene/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 12.358,
+      "duration_sec": 12.358,
+      "narration": "In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of Antikythera and spotted bronze statues resting 45 meters underwater.",
+      "segments": [
+        {
+          "text": "In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of",
+          "start": 0.0,
+          "end": 6.44,
+          "global_start": 0.0,
+          "global_end": 6.44
+        },
+        {
+          "text": "Antikythera and spotted bronze statues resting 45 meters underwater.",
+          "start": 6.44,
+          "end": 11.58,
+          "global_start": 6.44,
+          "global_end": 11.58
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 0.0,
+          "global_end": 0.08
+        },
+        {
+          "word": "spring",
+          "start": 0.08,
+          "end": 0.32,
+          "global_start": 0.08,
+          "global_end": 0.32
+        },
+        {
+          "word": "1900,",
+          "start": 0.32,
+          "end": 1.24,
+          "global_start": 0.32,
+          "global_end": 1.24
+        },
+        {
+          "word": "Greek",
+          "start": 1.78,
+          "end": 2.02,
+          "global_start": 1.78,
+          "global_end": 2.02
+        },
+        {
+          "word": "sponge",
+          "start": 2.02,
+          "end": 2.4,
+          "global_start": 2.02,
+          "global_end": 2.4
+        },
+        {
+          "word": "divers",
+          "start": 2.4,
+          "end": 2.92,
+          "global_start": 2.4,
+          "global_end": 2.92
+        },
+        {
+          "word": "driven",
+          "start": 2.92,
+          "end": 3.4,
+          "global_start": 2.92,
+          "global_end": 3.4
+        },
+        {
+          "word": "by",
+          "start": 3.4,
+          "end": 3.76,
+          "global_start": 3.4,
+          "global_end": 3.76
+        },
+        {
+          "word": "storms",
+          "start": 3.76,
+          "end": 4.2,
+          "global_start": 3.76,
+          "global_end": 4.2
+        },
+        {
+          "word": "sheltered",
+          "start": 4.2,
+          "end": 4.74,
+          "global_start": 4.2,
+          "global_end": 4.74
+        },
+        {
+          "word": "off",
+          "start": 4.74,
+          "end": 5.18,
+          "global_start": 4.74,
+          "global_end": 5.18
+        },
+        {
+          "word": "the",
+          "start": 5.18,
+          "end": 5.34,
+          "global_start": 5.18,
+          "global_end": 5.34
+        },
+        {
+          "word": "rocky",
+          "start": 5.34,
+          "end": 5.54,
+          "global_start": 5.34,
+          "global_end": 5.54
+        },
+        {
+          "word": "island",
+          "start": 5.54,
+          "end": 6.22,
+          "global_start": 5.54,
+          "global_end": 6.22
+        },
+        {
+          "word": "of",
+          "start": 6.22,
+          "end": 6.44,
+          "global_start": 6.22,
+          "global_end": 6.44
+        },
+        {
+          "word": "Antikythera",
+          "start": 6.44,
+          "end": 7.28,
+          "global_start": 6.44,
+          "global_end": 7.28
+        },
+        {
+          "word": "and",
+          "start": 7.28,
+          "end": 7.8,
+          "global_start": 7.28,
+          "global_end": 7.8
+        },
+        {
+          "word": "spotted",
+          "start": 7.8,
+          "end": 8.12,
+          "global_start": 7.8,
+          "global_end": 8.12
+        },
+        {
+          "word": "bronze",
+          "start": 8.12,
+          "end": 8.58,
+          "global_start": 8.12,
+          "global_end": 8.58
+        },
+        {
+          "word": "statues",
+          "start": 8.58,
+          "end": 9.26,
+          "global_start": 8.58,
+          "global_end": 9.26
+        },
+        {
+          "word": "resting",
+          "start": 9.26,
+          "end": 9.88,
+          "global_start": 9.26,
+          "global_end": 9.88
+        },
+        {
+          "word": "45",
+          "start": 9.88,
+          "end": 10.56,
+          "global_start": 9.88,
+          "global_end": 10.56
+        },
+        {
+          "word": "meters",
+          "start": 10.56,
+          "end": 11.14,
+          "global_start": 10.56,
+          "global_end": 11.14
+        },
+        {
+          "word": "underwater.",
+          "start": 11.14,
+          "end": 11.58,
+          "global_start": 11.14,
+          "global_end": 11.58
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/e2e-antikythera-3scene/scene_2.wav",
+      "start_sec": 12.358,
+      "end_sec": 21.345,
+      "duration_sec": 8.987,
+      "narration": "Nested beside the Metonic calendar sat a small four-sector dial engraved with the schedules of ancient Greek athletic festivals.",
+      "segments": [
+        {
+          "text": "Nested beside the metonic calendar, sat a small four-sector dial engraved with the schedules",
+          "start": 0.0,
+          "end": 6.16,
+          "global_start": 12.358,
+          "global_end": 18.518
+        },
+        {
+          "text": "of ancient Greek athletic festivals.",
+          "start": 6.16,
+          "end": 8.3,
+          "global_start": 18.518,
+          "global_end": 20.658
+        }
+      ],
+      "words": [
+        {
+          "word": "Nested",
+          "start": 0.0,
+          "end": 0.32,
+          "global_start": 12.358,
+          "global_end": 12.678
+        },
+        {
+          "word": "beside",
+          "start": 0.32,
+          "end": 0.84,
+          "global_start": 12.678,
+          "global_end": 13.198
+        },
+        {
+          "word": "the",
+          "start": 0.84,
+          "end": 1.0,
+          "global_start": 13.198,
+          "global_end": 13.358
+        },
+        {
+          "word": "metonic",
+          "start": 1.0,
+          "end": 1.36,
+          "global_start": 13.358,
+          "global_end": 13.718
+        },
+        {
+          "word": "calendar,",
+          "start": 1.36,
+          "end": 1.86,
+          "global_start": 13.718,
+          "global_end": 14.218
+        },
+        {
+          "word": "sat",
+          "start": 2.52,
+          "end": 2.66,
+          "global_start": 14.878,
+          "global_end": 15.018
+        },
+        {
+          "word": "a",
+          "start": 2.66,
+          "end": 2.8,
+          "global_start": 15.018,
+          "global_end": 15.158
+        },
+        {
+          "word": "small",
+          "start": 2.8,
+          "end": 3.16,
+          "global_start": 15.158,
+          "global_end": 15.518
+        },
+        {
+          "word": "four",
+          "start": 3.16,
+          "end": 3.48,
+          "global_start": 15.518,
+          "global_end": 15.838
+        },
+        {
+          "word": "-sector",
+          "start": 3.48,
+          "end": 3.88,
+          "global_start": 15.838,
+          "global_end": 16.238
+        },
+        {
+          "word": "dial",
+          "start": 3.88,
+          "end": 4.28,
+          "global_start": 16.238,
+          "global_end": 16.638
+        },
+        {
+          "word": "engraved",
+          "start": 4.28,
+          "end": 4.9,
+          "global_start": 16.638,
+          "global_end": 17.258
+        },
+        {
+          "word": "with",
+          "start": 4.9,
+          "end": 5.6,
+          "global_start": 17.258,
+          "global_end": 17.958
+        },
+        {
+          "word": "the",
+          "start": 5.6,
+          "end": 5.72,
+          "global_start": 17.958,
+          "global_end": 18.078
+        },
+        {
+          "word": "schedules",
+          "start": 5.72,
+          "end": 6.16,
+          "global_start": 18.078,
+          "global_end": 18.518
+        },
+        {
+          "word": "of",
+          "start": 6.16,
+          "end": 6.56,
+          "global_start": 18.518,
+          "global_end": 18.918
+        },
+        {
+          "word": "ancient",
+          "start": 6.56,
+          "end": 6.88,
+          "global_start": 18.918,
+          "global_end": 19.238
+        },
+        {
+          "word": "Greek",
+          "start": 6.88,
+          "end": 7.32,
+          "global_start": 19.238,
+          "global_end": 19.678
+        },
+        {
+          "word": "athletic",
+          "start": 7.32,
+          "end": 7.68,
+          "global_start": 19.678,
+          "global_end": 20.038
+        },
+        {
+          "word": "festivals.",
+          "start": 7.68,
+          "end": 8.3,
+          "global_start": 20.038,
+          "global_end": 20.658
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/e2e-antikythera-3scene/scene_3.wav",
+      "start_sec": 21.345,
+      "end_sec": 33.511,
+      "duration_sec": 12.166,
+      "narration": "For centuries, historians assumed classical antiquity focused largely on abstract geometry and philosophy while leaving complex geared computation to later eras.",
+      "segments": [
+        {
+          "text": "For centuries, historians assumed classical antiquity focused largely on abstract geometry",
+          "start": 0.0,
+          "end": 6.4,
+          "global_start": 21.345,
+          "global_end": 27.745
+        },
+        {
+          "text": "and philosophy while leaving complex geared computation to later eras.",
+          "start": 6.4,
+          "end": 11.5,
+          "global_start": 27.745,
+          "global_end": 32.845
+        }
+      ],
+      "words": [
+        {
+          "word": "For",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 21.345,
+          "global_end": 21.465
+        },
+        {
+          "word": "centuries,",
+          "start": 0.12,
+          "end": 0.46,
+          "global_start": 21.465,
+          "global_end": 21.805
+        },
+        {
+          "word": "historians",
+          "start": 1.88,
+          "end": 1.89,
+          "global_start": 23.225,
+          "global_end": 23.235
+        },
+        {
+          "word": "assumed",
+          "start": 1.88,
+          "end": 2.24,
+          "global_start": 23.225,
+          "global_end": 23.585
+        },
+        {
+          "word": "classical",
+          "start": 2.24,
+          "end": 2.94,
+          "global_start": 23.585,
+          "global_end": 24.285
+        },
+        {
+          "word": "antiquity",
+          "start": 2.94,
+          "end": 3.44,
+          "global_start": 24.285,
+          "global_end": 24.785
+        },
+        {
+          "word": "focused",
+          "start": 3.44,
+          "end": 4.32,
+          "global_start": 24.785,
+          "global_end": 25.665
+        },
+        {
+          "word": "largely",
+          "start": 4.32,
+          "end": 4.94,
+          "global_start": 25.665,
+          "global_end": 26.285
+        },
+        {
+          "word": "on",
+          "start": 4.94,
+          "end": 5.46,
+          "global_start": 26.285,
+          "global_end": 26.805
+        },
+        {
+          "word": "abstract",
+          "start": 5.46,
+          "end": 5.86,
+          "global_start": 26.805,
+          "global_end": 27.205
+        },
+        {
+          "word": "geometry",
+          "start": 5.86,
+          "end": 6.4,
+          "global_start": 27.205,
+          "global_end": 27.745
+        },
+        {
+          "word": "and",
+          "start": 6.4,
+          "end": 7.02,
+          "global_start": 27.745,
+          "global_end": 28.365
+        },
+        {
+          "word": "philosophy",
+          "start": 7.02,
+          "end": 7.46,
+          "global_start": 28.365,
+          "global_end": 28.805
+        },
+        {
+          "word": "while",
+          "start": 7.46,
+          "end": 8.4,
+          "global_start": 28.805,
+          "global_end": 29.745
+        },
+        {
+          "word": "leaving",
+          "start": 8.4,
+          "end": 8.76,
+          "global_start": 29.745,
+          "global_end": 30.105
+        },
+        {
+          "word": "complex",
+          "start": 8.76,
+          "end": 9.42,
+          "global_start": 30.105,
+          "global_end": 30.765
+        },
+        {
+          "word": "geared",
+          "start": 9.42,
+          "end": 9.78,
+          "global_start": 30.765,
+          "global_end": 31.125
+        },
+        {
+          "word": "computation",
+          "start": 9.78,
+          "end": 10.22,
+          "global_start": 31.125,
+          "global_end": 31.565
+        },
+        {
+          "word": "to",
+          "start": 10.22,
+          "end": 10.86,
+          "global_start": 31.565,
+          "global_end": 32.205
+        },
+        {
+          "word": "later",
+          "start": 10.86,
+          "end": 11.06,
+          "global_start": 32.205,
+          "global_end": 32.405
+        },
+        {
+          "word": "eras.",
+          "start": 11.06,
+          "end": 11.5,
+          "global_start": 32.405,
+          "global_end": 32.845
+        }
+      ]
+    }
+  ]
+}

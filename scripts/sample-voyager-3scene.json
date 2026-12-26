@@ -1,0 +1,81 @@
+{
+  "video_id": "sample-voyager-3scene",
+  "topic": "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
+  "category": "space_facts",
+  "target_duration_sec": 30,
+  "created_at": "2026-12-26T06:05:57.930Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 3,
+    "verified_count": 3,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "jpl_director",
+      "role": "Deep Space Mission Flight Director",
+      "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+      "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room"
+    },
+    {
+      "cast_id": "plasma_scientist",
+      "role": "Interstellar Plasma Physicist",
+      "wardrobe": "Dark blazer over knit sweater",
+      "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "The Rare 1977 Planetary Grand Tour",
+      "narration": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral.",
+      "citations": [
+        {
+          "claim": "Voyager 2 launched August 20, 1977 and Voyager 1 launched September 5, 1977 for the 176-year alignment",
+          "source": "NASA Jet Propulsion Laboratory (JPL) Voyager Mission",
+          "date_or_metric": "Aug 20 & Sep 5, 1977; 176-yr cycle"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 10
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Plutonium Batteries Slowly Cooling Down",
+      "narration": "Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics. Each Voyager draws power from three radioisotope thermoelectric generators fueled by decaying plutonium-238 oxide.",
+      "citations": [
+        {
+          "claim": "Three RTGs fueled by plutonium-238 lose roughly 4 watts of electrical power per year",
+          "source": "NASA JPL Power Systems Documentation",
+          "date_or_metric": "~4 W/year decay"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 10
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Humanity’s Longest Running Space Mission",
+      "narration": "Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way galaxy for billions of years.",
+      "citations": [
+        {
+          "claim": "Both Voyager spacecraft operate nearly 50 years after 1977 launch as humanity’s farthest objects",
+          "source": "NASA JPL Voyager Interstellar Mission",
+          "date_or_metric": "1977-present (>49 yrs)"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 10
+    }
+  ]
+}

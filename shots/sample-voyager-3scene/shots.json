@@ -1,0 +1,109 @@
+{
+  "video_id": "sample-voyager-3scene",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 10.16,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral. Setting: low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral. Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 16.987,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics. Setting: high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics. Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 12.742,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way. Setting: aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way. Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

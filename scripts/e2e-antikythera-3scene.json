@@ -1,0 +1,81 @@
+{
+  "video_id": "e2e-antikythera-3scene",
+  "topic": "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
+  "category": "ancient_civilizations",
+  "target_duration_sec": 30,
+  "created_at": "2026-12-26T06:14:04.768Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 3,
+    "verified_count": 3,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "greek_mechanician",
+      "role": "Hellenistic Bronze Instrument Maker",
+      "wardrobe": "Draped undyed wool himation over linen chiton",
+      "appearance": "Mediterranean craftsman in his forties filing fine triangular gear teeth"
+    },
+    {
+      "cast_id": "ct_researcher",
+      "role": "X-Ray Tomography Physicist",
+      "wardrobe": "Lab coat over button-down shirt, safety glasses",
+      "appearance": "Modern scientist in her thirties examining high-contrast bronze gear slices"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "A Shipwreck Off Antikythera in 1900",
+      "narration": "In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of Antikythera and spotted bronze statues resting 45 meters underwater.",
+      "citations": [
+        {
+          "claim": "Sponge divers recovered the wreck off Antikythera in 1900-1901 dated ~70-60 BCE",
+          "source": "National Archaeological Museum Athens & Price (1974)",
+          "date_or_metric": "1900-1901; ~70-60 BCE wreck"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 10
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "The Four-Year Olympiad Athletic Games Dial",
+      "narration": "Nested beside the Metonic calendar sat a small four-sector dial engraved with the schedules of ancient Greek athletic festivals.",
+      "citations": [
+        {
+          "claim": "Subsidiary Olympiad dial tracked 4-year cycles for Olympic, Pythian, Nemean, and Isthmian games",
+          "source": "Nature (Freeth et al., 2008)",
+          "date_or_metric": "4-year Olympiad dial"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 10
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Rewriting the History of Ancient Engineering",
+      "narration": "For centuries, historians assumed classical antiquity focused largely on abstract geometry and philosophy while leaving complex geared computation to later eras.",
+      "citations": [
+        {
+          "claim": "Micro-CT scanning confirmed Hellenistic geared astronomical computation ~2nd century BCE",
+          "source": "National Archaeological Museum Athens / UCL Antikythera Project",
+          "date_or_metric": "2nd century BCE"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 10
+    }
+  ]
+}

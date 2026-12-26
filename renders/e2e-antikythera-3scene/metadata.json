@@ -1,0 +1,112 @@
+{
+  "video_id": "e2e-antikythera-3scene",
+  "topic": "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
+  "category": "ancient_civilizations",
+  "category_label": "Ancient Civilizations",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 30,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-26T06:14:04.768Z",
+  "updated_at": "2026-12-26T06:15:29Z",
+  "approval_status": "pending_human_approval",
+  "ready_for_upload": false,
+  "published": false,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 3,
+    "verified_count": 3,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
+    "description": "In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of Antikythera and spotted bronze statues resting 45 meters underwater. Excavated through 1901 with Greek Navy support, the Roman-era merchant wreck carried luxury marble sculptures, glass bowls, and amphorae dated roughly 70 to 60 BCE. Amid the haul sat an unremarkable green encrusted lump of corroded bronze.\n\nCategory: Ancient Civilizations\nPhotorealistic documentary script verified with primary institutional citations.\n\n#AncientCivilizations #Archaeology #AncientHistory #Documentary",
+    "tags": [
+      "ancient civilizations",
+      "archaeology documentary",
+      "ancient engineering",
+      "bronze age",
+      "antiquity",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#AncientCivilizations",
+      "#Archaeology",
+      "#AncientHistory",
+      "#Documentary"
+    ],
+    "categoryId": "27"
+  },
+  "title": "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
+  "description": "In spring 1900, Greek sponge divers driven by storms sheltered off the rocky island of Antikythera and spotted bronze statues resting 45 meters underwater. Excavated through 1901 with Greek Navy support, the Roman-era merchant wreck carried luxury marble sculptures, glass bowls, and amphorae dated roughly 70 to 60 BCE. Amid the haul sat an unremarkable green encrusted lump of corroded bronze.\n\nCategory: Ancient Civilizations\nPhotorealistic documentary script verified with primary institutional citations.\n\n#AncientCivilizations #Archaeology #AncientHistory #Documentary",
+  "tags": [
+    "ancient civilizations",
+    "archaeology documentary",
+    "ancient engineering",
+    "bronze age",
+    "antiquity",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#AncientCivilizations",
+    "#Archaeology",
+    "#AncientHistory",
+    "#Documentary"
+  ],
+  "categoryId": "27",
+  "citations_summary": {
+    "total_citations": 3,
+    "verified_scenes": 3,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "National Archaeological Museum Athens & Price (1974)",
+      "Nature (Freeth et al., 2008)",
+      "National Archaeological Museum Athens / UCL Antikythera Project"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Sponge divers recovered the wreck off Antikythera in 1900-1901 dated ~70-60 BCE",
+        "source": "National Archaeological Museum Athens & Price (1974)",
+        "date_or_metric": "1900-1901; ~70-60 BCE wreck"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Subsidiary Olympiad dial tracked 4-year cycles for Olympic, Pythian, Nemean, and Isthmian games",
+        "source": "Nature (Freeth et al., 2008)",
+        "date_or_metric": "4-year Olympiad dial"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Micro-CT scanning confirmed Hellenistic geared astronomical computation ~2nd century BCE",
+        "source": "National Archaeological Museum Athens / UCL Antikythera Project",
+        "date_or_metric": "2nd century BCE"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/e2e-antikythera-3scene.json",
+    "script_json": "scripts/e2e-antikythera-3scene.json",
+    "metadata_json": "renders/e2e-antikythera-3scene/metadata.json",
+    "timestamps": "audio/e2e-antikythera-3scene/timestamps.json",
+    "shots": "shots/e2e-antikythera-3scene/shots.json",
+    "raw_dir": "renders/e2e-antikythera-3scene/raw",
+    "graded_dir": "renders/e2e-antikythera-3scene/graded",
+    "final_mp4": "renders/e2e-antikythera-3scene/final.mp4",
+    "captions_srt": "renders/e2e-antikythera-3scene/captions.srt",
+    "thumbnail_png": "renders/e2e-antikythera-3scene/thumbnail.png",
+    "qc_report": "renders/e2e-antikythera-3scene/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/e2e-antikythera-3scene/qc_report.json",
+    "checked_at": "2026-12-26T06:15:29Z",
+    "duration_sec": 33.5,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  }
+}

@@ -1,35 +1,135 @@
 {
   "niches": [
     {
-      "id": "marvel-anime-fights",
-      "name": "Marvel Character Fights in Anime Style",
-      "rpmTier": "High (High Viral CTR)",
-      "recommendedStyles": ["A8"],
-      "defaultStyle": "A8",
+      "id": "world_facts",
+      "name": "World Facts",
+      "rpmTier": "High (Broad Evergreen Documentary)",
+      "visualMode": "photorealistic-documentary",
+      "defaultStyle": "photorealistic-documentary",
+      "defaultRatio": "16:9",
       "bestRatios": ["16:9", "9:16"],
-      "hookFormula": "If [Marvel Hero] fought [Villain] in a full-budget Japanese anime, here is how the battle would unfold.",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "27",
+      "hookFormula": "At [specific physical coordinate or metric], an overlooked planetary system quietly shapes [real-world global impact].",
+      "searchQueries": [
+        "world geography engineering facts documentary",
+        "deep ocean planetary facts documentary",
+        "global infrastructure documentary"
+      ],
       "topicSeeds": [
-        "Spider-Man vs Venom: Rainy Neon Shibuya Rooftop Anime Battle",
-        "Iron Man vs Ultron: Orbital Skyfall Anime Showdown",
-        "Thor vs Hulk: Thunderstruck Asgardian Arena Anime Fight",
-        "Wolverine vs Deadpool: Midnight Bamboo Forest Anime Duel",
-        "Doctor Strange vs Thanos: Shattered Mirror Dimension Anime Clash"
+        "Inside the Svalbard Global Seed Vault: Earth's Backup Hard Drive in the Arctic",
+        "Challenger Deep: What Really Exists 10,935 Meters Beneath the Pacific Ocean",
+        "The Invisible Subsea Cable Network Carrying 99 Percent of Intercontinental Internet Traffic"
       ]
     },
     {
-      "id": "cartoon-anime-crossovers",
-      "name": "Cartoon Legends Reimagined in Epic Anime Fights",
-      "rpmTier": "High (High Shareability)",
-      "recommendedStyles": ["A8"],
-      "defaultStyle": "A8",
+      "id": "scientific_facts",
+      "name": "Scientific Facts",
+      "rpmTier": "High (STEM & Educational CPM)",
+      "visualMode": "photorealistic-documentary",
+      "defaultStyle": "photorealistic-documentary",
+      "defaultRatio": "16:9",
       "bestRatios": ["16:9", "9:16"],
-      "hookFormula": "Everyone remembers [Cartoon Hero], but in an anime-style deathbattle, their true power breaks everything.",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28",
+      "hookFormula": "In [year], researchers measured [surprising empirical phenomenon], overturning what textbooks assumed about [scientific domain].",
+      "searchQueries": [
+        "scientific breakthroughs explained documentary",
+        "physics biology extremophiles documentary",
+        "how relativity and atomic clocks work documentary"
+      ],
       "topicSeeds": [
-        "Ben 10 (Alien X) vs Thanos: Cosmic Reality Anime Battle",
-        "Samurai Jack vs Aku: Burning Dojo Final Anime Duel",
-        "Avatar Aang vs Fire Lord Ozai: Lightning & Fire Anime Breakdown",
-        "Teen Titans Raven vs Scarlet Witch: Dark Magic Anime Clash",
-        "Danny Phantom vs Ghost Rider: Midnight Highway Anime Fight"
+        "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean Floor",
+        "How Einstein's Relativity Keeps GPS Accurate Within Meters Every Day",
+        "Melanin and Extreme Radiation: How Fungi Colonized the Chernobyl Reactor Walls"
+      ]
+    },
+    {
+      "id": "space_facts",
+      "name": "Space Facts",
+      "rpmTier": "High (High Watch-Time Retention)",
+      "visualMode": "photorealistic-documentary",
+      "defaultStyle": "photorealistic-documentary",
+      "defaultRatio": "16:9",
+      "bestRatios": ["16:9", "9:16"],
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28",
+      "hookFormula": "[Spacecraft or telescope] at [exact distance or orbit] captured [verified measurement] across [cosmic timescale].",
+      "searchQueries": [
+        "james webb space telescope discoveries documentary",
+        "voyager interstellar space documentary",
+        "saturn moon titan cassini documentary"
+      ],
+      "topicSeeds": [
+        "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
+        "How the James Webb Space Telescope Sees Light From 300 Million Years After the Big Bang",
+        "Saturn's Moon Titan: Liquid Methane Rivers Under a Thick Orange Haze"
+      ]
+    },
+    {
+      "id": "geopolitical_facts",
+      "name": "Geopolitical / Political Facts",
+      "rpmTier": "Premium (Finance & Policy Audience)",
+      "visualMode": "photorealistic-documentary",
+      "defaultStyle": "photorealistic-documentary",
+      "defaultRatio": "16:9",
+      "bestRatios": ["16:9", "9:16"],
+      "neutralityRequired": true,
+      "youtubeCategoryId": "25",
+      "hookFormula": "Since [explicit treaty date], [geographic chokepoint or international institution] has governed [verified global share or rule].",
+      "searchQueries": [
+        "geopolitics maritime chokepoints documentary",
+        "bretton woods international treaties documentary",
+        "global trade governance history documentary"
+      ],
+      "topicSeeds": [
+        "The Strait of Malacca: Geography, Treaties, and Global Maritime Trade",
+        "The 1944 Bretton Woods Conference: How 44 Nations Designed Post-War Global Finance",
+        "The 1959 Antarctic Treaty: How Seven Territorial Claims Were Frozen for Science"
+      ]
+    },
+    {
+      "id": "world_history",
+      "name": "World History",
+      "rpmTier": "High (Long-Form Documentary Watch-Time)",
+      "visualMode": "photorealistic-documentary",
+      "defaultStyle": "photorealistic-documentary",
+      "defaultRatio": "16:9",
+      "bestRatios": ["16:9", "9:16"],
+      "neutralityRequired": true,
+      "youtubeCategoryId": "27",
+      "hookFormula": "In [explicit year and city], [documented turning point] forced engineers, scholars, or states to transform [historical system].",
+      "searchQueries": [
+        "world history turning points documentary",
+        "industrial revolution engineering history documentary",
+        "navigation printing history documentary"
+      ],
+      "topicSeeds": [
+        "1455 Mainz: How Metal Movable Type Transformed Information Across Europe",
+        "London 1858: How a Summer Crisis Forced Joseph Bazalgette to Engineer Modern Sewers",
+        "The Longitude Problem: How John Harrison's 1759 Sea Watch Solved Open-Ocean Navigation"
+      ]
+    },
+    {
+      "id": "ancient_civilizations",
+      "name": "Ancient Civilizations",
+      "rpmTier": "High (Evergreen Archaeology & History)",
+      "visualMode": "photorealistic-documentary",
+      "defaultStyle": "photorealistic-documentary",
+      "defaultRatio": "16:9",
+      "bestRatios": ["16:9", "9:16"],
+      "neutralityRequired": false,
+      "youtubeCategoryId": "27",
+      "hookFormula": "Dated to [BCE/CE era], archaeological evidence at [site] reveals how [civilization] engineered [physical achievement].",
+      "searchQueries": [
+        "ancient civilizations archaeology documentary",
+        "antikythera mechanism bronze age engineering documentary",
+        "indus valley petra hydraulics documentary"
+      ],
+      "topicSeeds": [
+        "Mohenjo-daro 2500 BCE: Standardized Bricks and Urban Sanitation in the Indus Valley",
+        "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
+        "Petra's Hidden Hydraulics: How the Nabataeans Captured Flash Floods in the Desert"
       ]
     }
   ]

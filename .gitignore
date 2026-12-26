@@ -1,7 +1,20 @@
 .agents/
+__pycache__/
+*.pyc
+*.pyo
+
+# Legacy episode render binaries
 episodes/*/renders/frames_*/
 episodes/*/renders/*.wav
 episodes/*/renders/*.mp4
 episodes/*/renders/*.tmp.*
-__pycache__/
-*.pyc
+
+# Documentary pipeline heavy media binaries (keep JSON/SRT/scripts/workflows tracked)
+audio/*/*.wav
+renders/*/raw/
+renders/*/graded/
+renders/*/_assembly_tmp/
+renders/*/*.mp4
+renders/*/*.wav
+renders/*/*.tmp.*
+*.concat.txt

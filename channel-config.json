@@ -1,41 +1,141 @@
 {
-  "channelName": "Daily Stickman Studio",
-  "defaultEngine": "A",
-  "defaultStyle": "A8",
+  "channelName": "Chronicle & Cosmos Documentary",
+  "mode": "photorealistic-documentary",
+  "visualStyle": "photorealistic-cinema-documentary",
   "defaultLanguage": "en",
+  "defaultAspectRatio": "16:9",
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16"
+  ],
+  "allowedCategories": [
+    "world_facts",
+    "scientific_facts",
+    "space_facts",
+    "geopolitical_facts",
+    "world_history",
+    "ancient_civilizations"
+  ],
+  "categories": {
+    "world_facts": {
+      "label": "World Facts",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "27"
+    },
+    "scientific_facts": {
+      "label": "Scientific Facts",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "space_facts": {
+      "label": "Space Facts",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "geopolitical_facts": {
+      "label": "Geopolitical / Political Facts",
+      "neutralityRequired": true,
+      "youtubeCategoryId": "25"
+    },
+    "world_history": {
+      "label": "World History",
+      "neutralityRequired": true,
+      "youtubeCategoryId": "27"
+    },
+    "ancient_civilizations": {
+      "label": "Ancient Civilizations",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "27"
+    }
+  },
   "formats": {
     "longForm": {
       "ratio": "16:9",
+      "resolution": "1920x1080",
+      "fps": 24,
       "targetDurationSec": 300,
-      "sampleDurationSec": 20
+      "sampleDurationSec": 30
     },
     "shorts": {
       "ratio": "9:16",
+      "resolution": "1080x1920",
+      "fps": 24,
       "targetDurationSec": 55,
       "sampleDurationSec": 15
     }
   },
   "dailySchedule": {
-    "longFormPerDay": 1,
-    "shortsPerDay": 1,
-    "rotateNiches": true
+    "runsPerDay": 2,
+    "cronUtc": "0 5,17 * * *",
+    "longFormPerDay": 2,
+    "shortsPerDay": 0,
+    "rotateCategories": true
+  },
+  "photorealism": {
+    "mode": "photorealistic-cinema-documentary",
+    "requireMultiAngle": true,
+    "noConsecutiveDuplicateCameraAngle": true,
+    "requirePhotorealismAudit": true,
+    "disallowSyntheticAndIllustratedTerms": true,
+    "allowedCameraAngles": [
+      "wide establishing",
+      "over-the-shoulder",
+      "low-angle heroic",
+      "Dutch/high-angle overview",
+      "tracking dolly",
+      "macro/insert detail",
+      "rack-focus cutaway"
+    ],
+    "allowedLensMm": [
+      24,
+      35,
+      50,
+      85
+    ]
   },
   "videoGeneration": {
-    "provider": "google-flow",
-    "alternatives": ["apimart", "deeptime"],
-    "a8ReferenceImage": "/home/antigravity/stickman-video-director/skills/directing-stickman-videos/assets/a8/coastal-courier-style.jpg",
-    "note": "A8 Studio Ghibli uses Model Engine (A) video generation (Google Flow Ingredients/Text-to-Video, or APIMart/DeepTime APIs), then stitches clips with Kokoro TTS, captions, and SFX via FFmpeg."
+    "mode": "photorealistic-documentary",
+    "providers": [
+      "media-tool-cmd",
+      "huggingface-inference",
+      "procedural-photorealistic-renderer"
+    ],
+    "note": "Photorealistic cinema documentary pipeline (16:9 default, 9:16 supported) using Step A->B->C->D with Kokoro TTS, faster-whisper alignment, multi-angle photorealistic rendering, FFmpeg grading/QC, and mandatory human approval before YouTube upload."
   },
   "audio": {
     "preferredTtsProvider": "kokoro-onnx",
     "defaultVoice": "am_michael",
-    "recommendedVoices": ["am_michael", "af_heart", "af_bella", "am_adam", "bm_george", "bf_emma"],
-    "ttsScript": "scripts/tts-voiceover.py",
-    "wordAlignment": "faster-whisper"
+    "recommendedVoices": [
+      "am_michael",
+      "am_adam",
+      "bm_george",
+      "af_bella",
+      "bf_emma"
+    ],
+    "ttsScript": "scripts/step_b_voiceover.py",
+    "wordAlignment": "faster-whisper",
+    "whisperModel": "base.en"
   },
-  "thumbnails": {
-    "enabled": true,
-    "kit": "directing-stickman-videos/T01-T20"
+  "editorialGuardrails": {
+    "factVerificationRequired": true,
+    "neutralityRequiredCategories": [
+      "geopolitical_facts",
+      "world_history"
+    ],
+    "requireExplicitDatesForHistoryAndGeopolitics": true,
+    "haltOnFlaggedClaimsByDefault": true
   },
-  "skillRuntimePath": "/home/antigravity/stickman-video-director/skills/directing-stickman-videos"
+  "publishing": {
+    "requireHumanApproval": true,
+    "autoUpload": false,
+    "defaultApprovalStatus": "pending_human_approval",
+    "requireQcPass": true,
+    "uploadScript": "scripts/upload-youtube.py"
+  },
+  "pipelineOrder": [
+    "scripts/step_a_draft_verify.mjs",
+    "scripts/step_b_voiceover.py",
+    "scripts/step_c_shots.py",
+    "scripts/step_d_render_qc.py"
+  ]
 }
