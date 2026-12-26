@@ -181,6 +181,45 @@ jobs:
           fi
           python3 scripts/step_d_render_qc.py "${ARGS[@]}"
 
+      - name: Auto-publish verified & QC-passed video to YouTube
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          PRIVACY: ${{ github.event.inputs.privacy || 'public' }}
+        run: |
+          VID="${{ steps.step_a.outputs.video_id }}"
+          if [ -z "$YOUTUBE_CLIENT_ID" ] || [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_REFRESH_TOKEN" ]; then
+            echo "YouTube OAuth secrets not set; skipping automatic upload."
+            exit 0
+          fi
+          export VID
+          SHOULD_UPLOAD=$(python3 - <<'PY'
+          import json, os, pathlib
+          vid = os.environ["VID"]
+          meta_path = pathlib.Path(f"renders/{vid}/metadata.json")
+          meta = json.loads(meta_path.read_text(encoding="utf-8"))
+          qc_ok = bool(meta.get("qc_passed") is True)
+          vs = meta.get("verification_summary") or {}
+          flagged = bool(vs.get("requires_human_review")) or int(vs.get("flagged_count") or 0) > 0
+          if qc_ok and not flagged:
+              meta["approval_status"] = "approved"
+              meta["ready_for_upload"] = True
+              meta["approved_by"] = "auto_qc_gate"
+              meta_path.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+              print("true")
+          else:
+              print("false")
+          PY
+          )
+          if [ "$SHOULD_UPLOAD" = "true" ]; then
+            python3 scripts/upload-youtube.py \
+              --metadata-json "renders/${VID}/metadata.json" \
+              --privacy "$PRIVACY"
+          else
+            echo "Skipped auto-upload for ${VID}: QC failed or claims flagged for human review."
+          fi
+
       - name: Upload documentary renders & pipeline metadata artifacts
         if: always() && steps.step_a.outputs.video_id != ''
         uses: actions/upload-artifact@v4
@@ -208,26 +247,19 @@ jobs:
           git add "scripts/${VID}.json" "shots/${VID}/shots.json" "audio/${VID}/timestamps.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
           git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
           git add episodes/viral-radar-*.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "chore: documentary draft & QC awaiting human approval (${VID})"
+          git diff --cached --quiet || git commit -m "chore: documentary pipeline run (${VID})"
           git push
 
-      - name: Pause for human approval notice (automated runs NEVER auto-publish)
+      - name: Pipeline run summary
         if: always() && steps.step_a.outputs.video_id != ''
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           {
-            echo "## Documentary Render Ready — Human Approval Required"
+            echo "## Documentary Pipeline Summary"
             echo ""
             echo "- **Video ID:** \`${VID}\`"
-            echo "- **Run ID (for artifact publish):** \`${{ github.run_id }}\`"
-            echo "- **Auto-Publish:** Disabled (\`approval_status: pending_human_approval\`)"
-            echo ""
-            echo "### Next Steps"
-            echo "1. Download artifact \`documentary-${VID}\` and inspect \`final.mp4\`, \`captions.srt\`, \`thumbnail.png\`, and \`qc_report.json\`."
-            echo "2. Verify factual citations & neutrality notes in \`scripts/${VID}.json\`."
-            echo "3. To publish, run **Workflow Dispatch** on \`Twice-Daily Documentary Facts Pipeline\` with:"
-            echo "   - \`approve_video_id\`: \`${VID}\`"
-            echo "   - \`artifact_run_id\`: \`${{ github.run_id }}\`"
+            echo "- **Run ID:** \`${{ github.run_id }}\`"
+            echo "- Verified & QC-passed episodes are automatically published to YouTube. Flagged episodes remain \`pending_human_approval\` until reviewed."
           } >> "$GITHUB_STEP_SUMMARY"
 
   approve-and-publish:
