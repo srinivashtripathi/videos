@@ -115,52 +115,36 @@ def print_human_approval_summary(video_id: str, aspect: str) -> None:
     meta_data: dict[str, Any] = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
 
     vs = script_data.get("verification_summary") or meta_data.get("verification_summary") or {}
-    requires_review = bool(vs.get("requires_human_review", False))
     final_info = qc_data.get("final") or {}
-    flagged_scenes = [
-        sc for sc in (script_data.get("scenes") or [])
-        if sc.get("verification_flag") != "verified"
-    ]
-
-    approve_cmd = (
-        f'python3 -c \'import json, pathlib; '
-        f'p = pathlib.Path("renders/{video_id}/metadata.json"); '
-        f'd = json.loads(p.read_text(encoding="utf-8")); '
-        f'd["approval_status"] = "approved"; '
-        f'd["ready_for_upload"] = True; '
-        f'p.write_text(json.dumps(d, indent=2) + "\\n", encoding="utf-8")\''
-    )
-    upload_cmd = f"python3 scripts/upload-youtube.py --metadata-json renders/{video_id}/metadata.json"
-    if requires_review:
-        upload_cmd += " --human-approved-flagged"
+    qc_passed = bool(qc_data.get("passed", False))
+    auto_approved = qc_passed and meta_data.get("approval_status") == "approved"
 
     print("\n" + "=" * 78)
-    print("DOCUMENTARY PIPELINE COMPLETE — PAUSED FOR HUMAN APPROVAL")
+    print("DOCUMENTARY PIPELINE COMPLETE — AUTO-APPROVED ON QC PASS")
     print("=" * 78)
     print(f"Video ID          : {video_id}")
     print(f"Category          : {script_data.get('category', meta_data.get('category', ''))}")
     print(f"Topic             : {script_data.get('topic', meta_data.get('topic', ''))}")
     print(f"Aspect / Size     : {aspect} ({qc_data.get('target_resolution', 'unknown')})")
     print(f"Final Duration    : {final_info.get('duration_sec', 'unknown')}s")
-    print(f"QC Passed         : {qc_data.get('passed', False)}")
+    print(f"QC Passed         : {qc_passed}")
+    print(f"Auto-Approved     : {auto_approved}")
     print(f"Photorealism Audit: {(qc_data.get('photorealism_audit') or {}).get('passed', False)}")
     print(
         f"Fact Verification : total={vs.get('total_scenes')}, verified={vs.get('verified_count')}, "
-        f"flagged={vs.get('flagged_count')}, requires_human_review={requires_review}"
+        f"flagged={vs.get('flagged_count')}"
     )
-    if flagged_scenes:
-        print("Flagged Scenes    :")
-        for sc in flagged_scenes:
-            print(f"  * {sc.get('scene_id')}: {sc.get('review_notes')}")
     print("Artifacts         :")
     print(f"  - Video         : renders/{video_id}/final.mp4")
     print(f"  - Captions      : renders/{video_id}/captions.srt")
     print(f"  - Thumbnail     : renders/{video_id}/thumbnail.png")
     print(f"  - QC Report     : renders/{video_id}/qc_report.json")
-    print(f"  - Metadata      : renders/{video_id}/metadata.json (approval_status={meta_data.get('approval_status')}, published={meta_data.get('published')})")
-    print("\nTo approve & publish to YouTube after manual review:")
-    print(f"  1. Approve metadata:\n     {approve_cmd}")
-    print(f"  2. Publish video:\n     {upload_cmd}")
+    print(f"  - Metadata      : renders/{video_id}/metadata.json (approval_status={meta_data.get('approval_status')}, ready_for_upload={meta_data.get('ready_for_upload')})")
+    if qc_passed:
+        print("\nUpload to YouTube (auto-approved, no human review required):")
+        print(f"  python3 scripts/upload-youtube.py --metadata-json renders/{video_id}/metadata.json")
+    else:
+        print("\nQC failed — fix issues and re-run Step D before upload.")
     print("=" * 78)
 
 

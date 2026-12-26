@@ -995,96 +995,70 @@ def audit_video_artifacts(
 
 
 def audit_guardrails_and_gates(repo: Path, sample_video_id: str, report: AuditReport) -> None:
-    # 1. Verify upload-youtube.py approval & QC & flagged-review gates
+    # 1. Verify upload-youtube.py QC-only gate (no human approval required)
     upload_script = repo / "scripts" / "upload-youtube.py"
     final_mp4 = repo / "renders" / sample_video_id / "final.mp4"
     meta_path = repo / "renders" / sample_video_id / "metadata.json"
 
     if upload_script.exists() and final_mp4.exists() and meta_path.exists():
-        # Case 1: unapproved (pending_human_approval) must be refused
+        # Case 1: upload proceeds when QC passes, regardless of approval_status
         proc1 = run_cmd(
             [sys.executable, str(upload_script), "--video", str(final_mp4), "--metadata-json", str(meta_path)],
             cwd=repo,
         )
         out1 = (proc1.stdout + "\n" + proc1.stderr).strip()
-        refused_pending = proc1.returncode != 0 and ("approval" in out1.lower() or "pending" in out1.lower() or "approved" in out1.lower())
+        uploads_on_qc_pass = proc1.returncode == 0 or ("YOUTUBE_CLIENT_ID" in out1)
         report.add(
-            "gate.upload_refuses_pending_approval",
-            refused_pending,
+            "gate.upload_proceeds_on_qc_pass",
+            uploads_on_qc_pass,
             f"rc={proc1.returncode}, output={out1[:220]}",
             "render-and-qc",
         )
 
         with tempfile.TemporaryDirectory() as tmpdir:
-            # Case 2: approved=True, but requires_human_review=True without --human-approved-flagged
-            tmp_meta = Path(tmpdir) / "metadata_flagged.json"
-            meta_copy = json.loads(meta_path.read_text(encoding="utf-8"))
-            meta_copy["approval_status"] = "approved"
-            vs = dict(meta_copy.get("verification_summary") or {})
-            vs["requires_human_review"] = True
-            vs["flagged_count"] = max(1, int(vs.get("flagged_count", 0)))
-            meta_copy["verification_summary"] = vs
-            tmp_meta.write_text(json.dumps(meta_copy, indent=2), encoding="utf-8")
-
-            proc2 = run_cmd(
-                [sys.executable, str(upload_script), "--video", str(final_mp4), "--metadata-json", str(tmp_meta)],
-                cwd=repo,
-            )
-            out2 = (proc2.stdout + "\n" + proc2.stderr).strip()
-            refused_flagged = proc2.returncode != 0 and ("review" in out2.lower() or "flagged" in out2.lower())
-            report.add(
-                "gate.upload_refuses_unreviewed_flagged",
-                refused_flagged,
-                f"rc={proc2.returncode}, output={out2[:220]}",
-                "render-and-qc",
-            )
-
-            # Case 3: approved=True, requires_human_review=False, but qc_passed=False
+            # Case 2: failed QC is refused even if approval_status=approved
             tmp_meta_qc = Path(tmpdir) / "metadata_bad_qc.json"
             meta_qc = json.loads(meta_path.read_text(encoding="utf-8"))
             meta_qc["approval_status"] = "approved"
             meta_qc["qc_passed"] = False
             if isinstance(meta_qc.get("qc_report"), dict):
                 meta_qc["qc_report"]["passed"] = False
-            vs2 = dict(meta_qc.get("verification_summary") or {})
-            vs2["requires_human_review"] = False
-            meta_qc["verification_summary"] = vs2
             tmp_meta_qc.write_text(json.dumps(meta_qc, indent=2), encoding="utf-8")
 
-            proc3 = run_cmd(
+            proc2 = run_cmd(
                 [sys.executable, str(upload_script), "--video", str(final_mp4), "--metadata-json", str(tmp_meta_qc)],
                 cwd=repo,
             )
-            out3 = (proc3.stdout + "\n" + proc3.stderr).strip()
-            refused_qc = proc3.returncode != 0 and ("qc" in out3.lower())
+            out2 = (proc2.stdout + "\n" + proc2.stderr).strip()
+            refused_qc = proc2.returncode != 0 and ("qc" in out2.lower())
             report.add(
                 "gate.upload_refuses_failed_qc",
                 refused_qc,
-                f"rc={proc3.returncode}, output={out3[:220]}",
+                f"rc={proc2.returncode}, output={out2[:220]}",
                 "render-and-qc",
             )
 
-            # Case 4: valid approved + QC passed + --human-approved-flagged passes gate and stops only at missing YouTube OAuth env
+            # Case 3: QC passed + valid metadata passes gate and stops only at missing YouTube OAuth env
             env_no_yt = {k: v for k, v in os.environ.items() if not k.startswith("YOUTUBE_")}
-            proc4 = subprocess.run(
-                [sys.executable, str(upload_script), "--video", str(final_mp4), "--metadata-json", str(tmp_meta), "--human-approved-flagged"],
+            proc3 = subprocess.run(
+                [sys.executable, str(upload_script), "--video", str(final_mp4), "--metadata-json", str(meta_path)],
                 cwd=str(repo),
                 env=env_no_yt,
                 text=True,
                 capture_output=True,
                 timeout=30,
             )
-            out4 = (proc4.stdout + "\n" + proc4.stderr).strip()
-            passed_gate_to_creds = ("HUMAN APPROVAL GATE BLOCKED" not in out4) and ("YOUTUBE_CLIENT_ID" in out4)
+            out3 = (proc3.stdout + "\n" + proc3.stderr).strip()
+            passed_gate_to_creds = ("UPLOAD GATE BLOCKED" not in out3) and ("YOUTUBE_CLIENT_ID" in out3)
             report.add(
-                "gate.upload_allows_explicitly_approved_metadata",
+                "gate.upload_allows_qc_passed_metadata",
                 passed_gate_to_creds,
-                f"rc={proc4.returncode}, output={out4[:200]}",
+                f"rc={proc3.returncode}, output={out3[:200]}",
                 "render-and-qc",
             )
     else:
         report.add(
-            "gate.upload_refuses_pending_approval",
+            "gate.upload_proceeds_on_qc_pass",
             False,
             f"Missing upload script or sample artifacts for {sample_video_id}",
             "render-and-qc",

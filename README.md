@@ -128,21 +128,22 @@ python3 scripts/run_pipeline.py \
 
 ---
 
-## 5. Human Approval Gate & Publishing
+## 5. Auto-Approval & Publishing (No Human Approval Required)
 
-Automated runs (`run_pipeline.py` and scheduled GitHub Actions) **NEVER auto-publish**. After inspecting `renders/{video_id}/final.mp4`, `captions.srt`, `thumbnail.png`, `qc_report.json`, and `scripts/{video_id}.json`:
+The pipeline follows the swarm pattern: the QualityReviewer auto-approves when automated QC passes
+and hands off directly to the Publisher. **QC pass is the sole upload criterion** — no human review is required.
+
+After Step D completes, if `qc_report.json` reports `passed: true`, `metadata.json` is automatically marked
+`approval_status: "approved"` and `ready_for_upload: true`, and the video is uploaded to YouTube:
 
 ```bash
-# 1. Explicitly approve in metadata.json after human review
-python3 -c 'import json, pathlib; p=pathlib.Path("renders/<video_id>/metadata.json"); d=json.loads(p.read_text()); d["approval_status"]="approved"; d["ready_for_upload"]=True; p.write_text(json.dumps(d, indent=2)+"\n")'
-
-# 2. Upload via approval-gated publisher (add --human-approved-flagged if requires_human_review is true)
+# Upload via QC-gated publisher (runs directly after QC pass, no human review)
 python3 scripts/upload-youtube.py --metadata-json renders/<video_id>/metadata.json
 ```
 
 In GitHub Actions ([`.github/workflows/daily-documentary.yml`](.github/workflows/daily-documentary.yml)):
-- Scheduled runs (`0 5,17 * * *` UTC) produce Steps A–D, upload artifacts, commit JSON/SRT/PNG metadata, and **pause**.
-- Publishing requires a manual `workflow_dispatch` with `approve_video_id` (and `artifact_run_id` if publishing from a CI artifact).
+- Scheduled runs (`0 5,17 * * *` UTC) produce Steps A–D, auto-approve on QC pass, and **upload directly to YouTube**.
+- Upload only skips when QC fails or YouTube OAuth secrets are not configured.
 
 ---
 

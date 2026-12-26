@@ -1872,9 +1872,10 @@ def main() -> int:
         "thumbnail_png": f"renders/{video_id}/thumbnail.png",
         "qc_report": f"renders/{video_id}/qc_report.json",
     }
-    # Mandatory human approval gate — Step D NEVER publishes or auto-approves
-    metadata["approval_status"] = "pending_human_approval"
-    metadata["ready_for_upload"] = False
+    # Swarm auto-approval: QualityReviewer approves directly on QC pass and
+    # hands off to the Publisher. No human approval required.
+    metadata["approval_status"] = "approved" if qc_report["passed"] else "pending_human_approval"
+    metadata["ready_for_upload"] = bool(qc_report["passed"])
     metadata["published"] = False
     save_json(metadata_path, metadata)
 

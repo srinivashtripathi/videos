@@ -126,9 +126,9 @@
     "haltOnFlaggedClaimsByDefault": true
   },
   "publishing": {
-    "requireHumanApproval": true,
-    "autoUpload": false,
-    "defaultApprovalStatus": "pending_human_approval",
+    "requireHumanApproval": false,
+    "autoUpload": true,
+    "defaultApprovalStatus": "approved_on_qc_pass",
     "requireQcPass": true,
     "uploadScript": "scripts/upload-youtube.py"
   },
