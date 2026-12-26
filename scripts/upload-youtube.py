@@ -243,9 +243,13 @@ def main() -> int:
     media = MediaFileUpload(str(video_path), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
     request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
 
-    response = None
-    while response is None:
-        _, response = request.next_chunk()
+    try:
+        response = None
+        while response is None:
+            _, response = request.next_chunk()
+    except Exception as exc:  # googleapiclient.errors.HttpError, network, auth, etc.
+        print(f"YouTube upload failed for {video_path}: {exc}", file=sys.stderr)
+        return 1
 
     yt_video_id = response.get("id")
     yt_url = f"https://www.youtube.com/watch?v={yt_video_id}"
