@@ -1,0 +1,948 @@
+{
+  "video_id": "sp-voyager-golden-record-interstellar",
+  "checked_at": "2026-12-26T10:13:34Z",
+  "aspect_ratio": "16:9",
+  "target_resolution": "1920x1080",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_1_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.25,
+      "expected_duration_sec": 9.253,
+      "duration_diff_sec": 0.003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_1_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.25,
+      "expected_duration_sec": 9.253,
+      "duration_diff_sec": 0.003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_1_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.25,
+      "expected_duration_sec": 9.254,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_2_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.4167,
+      "expected_duration_sec": 9.41,
+      "duration_diff_sec": 0.0067,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_2_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.4167,
+      "expected_duration_sec": 9.41,
+      "duration_diff_sec": 0.0067,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_2_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.4167,
+      "expected_duration_sec": 9.41,
+      "duration_diff_sec": 0.0067,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_3_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.6667,
+      "expected_duration_sec": 9.666,
+      "duration_diff_sec": 0.0007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_3_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.6667,
+      "expected_duration_sec": 9.666,
+      "duration_diff_sec": 0.0007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_3_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.6667,
+      "expected_duration_sec": 9.666,
+      "duration_diff_sec": 0.0007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_4_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.875,
+      "expected_duration_sec": 8.898,
+      "duration_diff_sec": 0.023,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_4_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.9167,
+      "expected_duration_sec": 8.898,
+      "duration_diff_sec": 0.0187,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_4_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.875,
+      "expected_duration_sec": 8.898,
+      "duration_diff_sec": 0.023,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_5_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.9583,
+      "expected_duration_sec": 9.929,
+      "duration_diff_sec": 0.0293,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_5_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.9167,
+      "expected_duration_sec": 9.929,
+      "duration_diff_sec": 0.0123,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_5_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.9167,
+      "expected_duration_sec": 9.929,
+      "duration_diff_sec": 0.0123,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_6_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.375,
+      "expected_duration_sec": 9.346,
+      "duration_diff_sec": 0.029,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_6_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.346,
+      "duration_diff_sec": 0.0127,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_6_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.346,
+      "duration_diff_sec": 0.0127,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_7_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.791,
+      "duration_diff_sec": 0.0007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_7_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.791,
+      "duration_diff_sec": 0.0007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_7_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.792,
+      "duration_diff_sec": 0.0003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_8_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.0,
+      "expected_duration_sec": 11.001,
+      "duration_diff_sec": 0.001,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_8_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.0,
+      "expected_duration_sec": 11.001,
+      "duration_diff_sec": 0.001,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_8_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.0,
+      "expected_duration_sec": 11.0,
+      "duration_diff_sec": 0.0,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_9_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.4167,
+      "expected_duration_sec": 11.406,
+      "duration_diff_sec": 0.0107,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_9_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.4167,
+      "expected_duration_sec": 11.406,
+      "duration_diff_sec": 0.0107,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_9_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.375,
+      "expected_duration_sec": 11.406,
+      "duration_diff_sec": 0.031,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_10_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.332,
+      "duration_diff_sec": 0.0013,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_10_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.332,
+      "duration_diff_sec": 0.0013,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_10_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.331,
+      "duration_diff_sec": 0.0023,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_11_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.8333,
+      "expected_duration_sec": 8.805,
+      "duration_diff_sec": 0.0283,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_11_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.805,
+      "duration_diff_sec": 0.0133,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_11_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.806,
+      "duration_diff_sec": 0.0143,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_12_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.8333,
+      "expected_duration_sec": 8.827,
+      "duration_diff_sec": 0.0063,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_12_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.8333,
+      "expected_duration_sec": 8.827,
+      "duration_diff_sec": 0.0063,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_12_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.8333,
+      "expected_duration_sec": 8.826,
+      "duration_diff_sec": 0.0073,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_13_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.25,
+      "expected_duration_sec": 9.253,
+      "duration_diff_sec": 0.003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_13_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.25,
+      "expected_duration_sec": 9.253,
+      "duration_diff_sec": 0.003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_13_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.25,
+      "expected_duration_sec": 9.254,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_14_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.4167,
+      "expected_duration_sec": 9.41,
+      "duration_diff_sec": 0.0067,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_14_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.4167,
+      "expected_duration_sec": 9.41,
+      "duration_diff_sec": 0.0067,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/graded/scene_14_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.4167,
+      "expected_duration_sec": 9.41,
+      "duration_diff_sec": 0.0067,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/final.mp4",
+    "duration_sec": 399.75,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": null,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 399.982,
+    "duration_diff_sec": 0.232,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -26.4,
+      "max_volume_db": -3.7,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 42
+  },
+  "render_backends": {
+    "scene_1_shot1": "craft_paper_scroll:scene_1",
+    "scene_1_shot2": "craft_paper_scroll:scene_1",
+    "scene_1_shot3": "craft_paper_scroll:scene_1",
+    "scene_2_shot1": "craft_paper_scroll:scene_2",
+    "scene_2_shot2": "craft_paper_scroll:scene_2",
+    "scene_2_shot3": "craft_paper_scroll:scene_2",
+    "scene_3_shot1": "craft_paper_scroll:scene_3",
+    "scene_3_shot2": "craft_paper_scroll:scene_3",
+    "scene_3_shot3": "craft_paper_scroll:scene_3",
+    "scene_4_shot1": "craft_paper_scroll:scene_4",
+    "scene_4_shot2": "craft_paper_scroll:scene_4",
+    "scene_4_shot3": "craft_paper_scroll:scene_4",
+    "scene_5_shot1": "craft_paper_scroll:scene_5",
+    "scene_5_shot2": "craft_paper_scroll:scene_5",
+    "scene_5_shot3": "craft_paper_scroll:scene_5",
+    "scene_6_shot1": "craft_paper_scroll:scene_6",
+    "scene_6_shot2": "craft_paper_scroll:scene_6",
+    "scene_6_shot3": "craft_paper_scroll:scene_6",
+    "scene_7_shot1": "craft_paper_scroll:scene_7",
+    "scene_7_shot2": "craft_paper_scroll:scene_7",
+    "scene_7_shot3": "craft_paper_scroll:scene_7",
+    "scene_8_shot1": "craft_paper_scroll:scene_8",
+    "scene_8_shot2": "craft_paper_scroll:scene_8",
+    "scene_8_shot3": "craft_paper_scroll:scene_8",
+    "scene_9_shot1": "craft_paper_scroll:scene_9",
+    "scene_9_shot2": "craft_paper_scroll:scene_9",
+    "scene_9_shot3": "craft_paper_scroll:scene_9",
+    "scene_10_shot1": "craft_paper_scroll:scene_10",
+    "scene_10_shot2": "craft_paper_scroll:scene_10",
+    "scene_10_shot3": "craft_paper_scroll:scene_10",
+    "scene_11_shot1": "craft_paper_scroll:scene_11",
+    "scene_11_shot2": "craft_paper_scroll:scene_11",
+    "scene_11_shot3": "craft_paper_scroll:scene_11",
+    "scene_12_shot1": "craft_paper_scroll:scene_12",
+    "scene_12_shot2": "craft_paper_scroll:scene_12",
+    "scene_12_shot3": "craft_paper_scroll:scene_12",
+    "scene_13_shot1": "craft_paper_scroll:scene_13",
+    "scene_13_shot2": "craft_paper_scroll:scene_13",
+    "scene_13_shot3": "craft_paper_scroll:scene_13",
+    "scene_14_shot1": "craft_paper_scroll:scene_14",
+    "scene_14_shot2": "craft_paper_scroll:scene_14",
+    "scene_14_shot3": "craft_paper_scroll:scene_14"
+  },
+  "captions": {
+    "cue_count": 133,
+    "path": "/home/runner/work/videos/videos/renders/sp-voyager-golden-record-interstellar/captions.srt"
+  }
+}

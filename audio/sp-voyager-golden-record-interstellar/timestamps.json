@@ -1,0 +1,6689 @@
+{
+  "video_id": "sp-voyager-golden-record-interstellar",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 399.982,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 27.76,
+      "duration_sec": 27.76,
+      "narration": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral. Engineers seized a planetary alignment of Jupiter, Saturn, Uranus, and Neptune that occurs only once every 176 years. By slingshotting around each giant world\u2019s gravity, Voyager cut decades off the travel time to the outer solar system.",
+      "segments": [
+        {
+          "text": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5",
+          "start": 0.0,
+          "end": 7.7,
+          "global_start": 0.0,
+          "global_end": 7.7
+        },
+        {
+          "text": "from Cape Canaveral.",
+          "start": 7.7,
+          "end": 8.68,
+          "global_start": 7.7,
+          "global_end": 8.68
+        },
+        {
+          "text": "Engineers seized a planetary alignment of Jupiter, Saturn, Uranus and Neptune that occurs",
+          "start": 9.54,
+          "end": 16.04,
+          "global_start": 9.54,
+          "global_end": 16.04
+        },
+        {
+          "text": "only once every 176 years.",
+          "start": 16.04,
+          "end": 18.92,
+          "global_start": 16.04,
+          "global_end": 18.92
+        },
+        {
+          "text": "By slingshotting around each giant world's gravity, Voyager cut decades off the travel",
+          "start": 19.74,
+          "end": 25.4,
+          "global_start": 19.74,
+          "global_end": 25.4
+        },
+        {
+          "text": "time to the outer solar system.",
+          "start": 25.4,
+          "end": 27.26,
+          "global_start": 25.4,
+          "global_end": 27.26
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 0.0,
+          "global_end": 0.08
+        },
+        {
+          "word": "the",
+          "start": 0.08,
+          "end": 0.16,
+          "global_start": 0.08,
+          "global_end": 0.16
+        },
+        {
+          "word": "late",
+          "start": 0.16,
+          "end": 0.34,
+          "global_start": 0.16,
+          "global_end": 0.34
+        },
+        {
+          "word": "summer",
+          "start": 0.34,
+          "end": 0.62,
+          "global_start": 0.34,
+          "global_end": 0.62
+        },
+        {
+          "word": "of",
+          "start": 0.62,
+          "end": 0.84,
+          "global_start": 0.62,
+          "global_end": 0.84
+        },
+        {
+          "word": "1977,",
+          "start": 0.84,
+          "end": 1.66,
+          "global_start": 0.84,
+          "global_end": 1.66
+        },
+        {
+          "word": "NASA",
+          "start": 2.6,
+          "end": 2.8,
+          "global_start": 2.6,
+          "global_end": 2.8
+        },
+        {
+          "word": "launched",
+          "start": 2.8,
+          "end": 3.34,
+          "global_start": 2.8,
+          "global_end": 3.34
+        },
+        {
+          "word": "Voyager",
+          "start": 3.34,
+          "end": 3.48,
+          "global_start": 3.34,
+          "global_end": 3.48
+        },
+        {
+          "word": "2",
+          "start": 3.48,
+          "end": 4.08,
+          "global_start": 3.48,
+          "global_end": 4.08
+        },
+        {
+          "word": "on",
+          "start": 4.08,
+          "end": 4.38,
+          "global_start": 4.08,
+          "global_end": 4.38
+        },
+        {
+          "word": "August",
+          "start": 4.38,
+          "end": 4.7,
+          "global_start": 4.38,
+          "global_end": 4.7
+        },
+        {
+          "word": "20",
+          "start": 4.7,
+          "end": 5.06,
+          "global_start": 4.7,
+          "global_end": 5.06
+        },
+        {
+          "word": "and",
+          "start": 5.06,
+          "end": 5.72,
+          "global_start": 5.06,
+          "global_end": 5.72
+        },
+        {
+          "word": "Voyager",
+          "start": 5.72,
+          "end": 5.94,
+          "global_start": 5.72,
+          "global_end": 5.94
+        },
+        {
+          "word": "1",
+          "start": 5.94,
+          "end": 6.5,
+          "global_start": 5.94,
+          "global_end": 6.5
+        },
+        {
+          "word": "on",
+          "start": 6.5,
+          "end": 6.86,
+          "global_start": 6.5,
+          "global_end": 6.86
+        },
+        {
+          "word": "September",
+          "start": 6.86,
+          "end": 7.1,
+          "global_start": 6.86,
+          "global_end": 7.1
+        },
+        {
+          "word": "5",
+          "start": 7.1,
+          "end": 7.7,
+          "global_start": 7.1,
+          "global_end": 7.7
+        },
+        {
+          "word": "from",
+          "start": 7.7,
+          "end": 7.96,
+          "global_start": 7.7,
+          "global_end": 7.96
+        },
+        {
+          "word": "Cape",
+          "start": 7.96,
+          "end": 8.14,
+          "global_start": 7.96,
+          "global_end": 8.14
+        },
+        {
+          "word": "Canaveral.",
+          "start": 8.14,
+          "end": 8.68,
+          "global_start": 8.14,
+          "global_end": 8.68
+        },
+        {
+          "word": "Engineers",
+          "start": 9.54,
+          "end": 9.82,
+          "global_start": 9.54,
+          "global_end": 9.82
+        },
+        {
+          "word": "seized",
+          "start": 9.82,
+          "end": 10.4,
+          "global_start": 9.82,
+          "global_end": 10.4
+        },
+        {
+          "word": "a",
+          "start": 10.4,
+          "end": 10.6,
+          "global_start": 10.4,
+          "global_end": 10.6
+        },
+        {
+          "word": "planetary",
+          "start": 10.6,
+          "end": 10.88,
+          "global_start": 10.6,
+          "global_end": 10.88
+        },
+        {
+          "word": "alignment",
+          "start": 10.88,
+          "end": 11.76,
+          "global_start": 10.88,
+          "global_end": 11.76
+        },
+        {
+          "word": "of",
+          "start": 11.76,
+          "end": 11.96,
+          "global_start": 11.76,
+          "global_end": 11.96
+        },
+        {
+          "word": "Jupiter,",
+          "start": 11.96,
+          "end": 12.2,
+          "global_start": 11.96,
+          "global_end": 12.2
+        },
+        {
+          "word": "Saturn,",
+          "start": 13.08,
+          "end": 13.22,
+          "global_start": 13.08,
+          "global_end": 13.22
+        },
+        {
+          "word": "Uranus",
+          "start": 14.22,
+          "end": 14.48,
+          "global_start": 14.22,
+          "global_end": 14.48
+        },
+        {
+          "word": "and",
+          "start": 14.48,
+          "end": 15.14,
+          "global_start": 14.48,
+          "global_end": 15.14
+        },
+        {
+          "word": "Neptune",
+          "start": 15.14,
+          "end": 15.15,
+          "global_start": 15.14,
+          "global_end": 15.15
+        },
+        {
+          "word": "that",
+          "start": 15.14,
+          "end": 15.82,
+          "global_start": 15.14,
+          "global_end": 15.82
+        },
+        {
+          "word": "occurs",
+          "start": 15.82,
+          "end": 16.04,
+          "global_start": 15.82,
+          "global_end": 16.04
+        },
+        {
+          "word": "only",
+          "start": 16.04,
+          "end": 16.54,
+          "global_start": 16.04,
+          "global_end": 16.54
+        },
+        {
+          "word": "once",
+          "start": 16.54,
+          "end": 16.8,
+          "global_start": 16.54,
+          "global_end": 16.8
+        },
+        {
+          "word": "every",
+          "start": 16.8,
+          "end": 17.2,
+          "global_start": 16.8,
+          "global_end": 17.2
+        },
+        {
+          "word": "176",
+          "start": 17.2,
+          "end": 17.92,
+          "global_start": 17.2,
+          "global_end": 17.92
+        },
+        {
+          "word": "years.",
+          "start": 17.92,
+          "end": 18.92,
+          "global_start": 17.92,
+          "global_end": 18.92
+        },
+        {
+          "word": "By",
+          "start": 19.74,
+          "end": 19.92,
+          "global_start": 19.74,
+          "global_end": 19.92
+        },
+        {
+          "word": "slingshotting",
+          "start": 19.92,
+          "end": 20.64,
+          "global_start": 19.92,
+          "global_end": 20.64
+        },
+        {
+          "word": "around",
+          "start": 20.64,
+          "end": 20.88,
+          "global_start": 20.64,
+          "global_end": 20.88
+        },
+        {
+          "word": "each",
+          "start": 20.88,
+          "end": 21.24,
+          "global_start": 20.88,
+          "global_end": 21.24
+        },
+        {
+          "word": "giant",
+          "start": 21.24,
+          "end": 21.66,
+          "global_start": 21.24,
+          "global_end": 21.66
+        },
+        {
+          "word": "world's",
+          "start": 21.66,
+          "end": 22.22,
+          "global_start": 21.66,
+          "global_end": 22.22
+        },
+        {
+          "word": "gravity,",
+          "start": 22.22,
+          "end": 22.58,
+          "global_start": 22.22,
+          "global_end": 22.58
+        },
+        {
+          "word": "Voyager",
+          "start": 23.42,
+          "end": 23.54,
+          "global_start": 23.42,
+          "global_end": 23.54
+        },
+        {
+          "word": "cut",
+          "start": 23.54,
+          "end": 24.02,
+          "global_start": 23.54,
+          "global_end": 24.02
+        },
+        {
+          "word": "decades",
+          "start": 24.02,
+          "end": 24.44,
+          "global_start": 24.02,
+          "global_end": 24.44
+        },
+        {
+          "word": "off",
+          "start": 24.44,
+          "end": 24.88,
+          "global_start": 24.44,
+          "global_end": 24.88
+        },
+        {
+          "word": "the",
+          "start": 24.88,
+          "end": 25.06,
+          "global_start": 24.88,
+          "global_end": 25.06
+        },
+        {
+          "word": "travel",
+          "start": 25.06,
+          "end": 25.4,
+          "global_start": 25.06,
+          "global_end": 25.4
+        },
+        {
+          "word": "time",
+          "start": 25.4,
+          "end": 25.78,
+          "global_start": 25.4,
+          "global_end": 25.78
+        },
+        {
+          "word": "to",
+          "start": 25.78,
+          "end": 26.06,
+          "global_start": 25.78,
+          "global_end": 26.06
+        },
+        {
+          "word": "the",
+          "start": 26.06,
+          "end": 26.16,
+          "global_start": 26.06,
+          "global_end": 26.16
+        },
+        {
+          "word": "outer",
+          "start": 26.16,
+          "end": 26.38,
+          "global_start": 26.16,
+          "global_end": 26.38
+        },
+        {
+          "word": "solar",
+          "start": 26.38,
+          "end": 26.78,
+          "global_start": 26.38,
+          "global_end": 26.78
+        },
+        {
+          "word": "system.",
+          "start": 26.78,
+          "end": 27.26,
+          "global_start": 26.78,
+          "global_end": 27.26
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_2.wav",
+      "start_sec": 27.76,
+      "end_sec": 55.99,
+      "duration_sec": 28.23,
+      "narration": "When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the moon Io. Until that moment, scientists assumed small rocky moons were geologically dead cold worlds. Tidal flexing from Jupiter\u2019s immense gravity keeps Io\u2019s interior molten, making it the most volcanically active body in the solar system.",
+      "segments": [
+        {
+          "text": "When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted",
+          "start": 0.0,
+          "end": 7.08,
+          "global_start": 27.76,
+          "global_end": 34.84
+        },
+        {
+          "text": "a glowing plume rising 300 kilometers above the moon EO.",
+          "start": 7.08,
+          "end": 11.38,
+          "global_start": 34.84,
+          "global_end": 39.14
+        },
+        {
+          "text": "Until that moment, scientists assumed small rocky moons were geologically dead cold worlds.",
+          "start": 12.08,
+          "end": 17.96,
+          "global_start": 39.84,
+          "global_end": 45.72
+        },
+        {
+          "text": "Tidal flexing from Jupiter's immense gravity keeps EO's interior molten, making it the",
+          "start": 18.8,
+          "end": 24.78,
+          "global_start": 46.56,
+          "global_end": 52.54
+        },
+        {
+          "text": "most volcanically active body in the solar system.",
+          "start": 24.78,
+          "end": 27.78,
+          "global_start": 52.54,
+          "global_end": 55.54
+        }
+      ],
+      "words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 27.76,
+          "global_end": 27.88
+        },
+        {
+          "word": "Voyager",
+          "start": 0.12,
+          "end": 0.3,
+          "global_start": 27.88,
+          "global_end": 28.06
+        },
+        {
+          "word": "1",
+          "start": 0.3,
+          "end": 0.88,
+          "global_start": 28.06,
+          "global_end": 28.64
+        },
+        {
+          "word": "swept",
+          "start": 0.88,
+          "end": 1.26,
+          "global_start": 28.64,
+          "global_end": 29.02
+        },
+        {
+          "word": "past",
+          "start": 1.26,
+          "end": 1.66,
+          "global_start": 29.02,
+          "global_end": 29.42
+        },
+        {
+          "word": "Jupiter",
+          "start": 1.66,
+          "end": 1.98,
+          "global_start": 29.42,
+          "global_end": 29.74
+        },
+        {
+          "word": "in",
+          "start": 1.98,
+          "end": 2.38,
+          "global_start": 29.74,
+          "global_end": 30.14
+        },
+        {
+          "word": "March",
+          "start": 2.38,
+          "end": 2.56,
+          "global_start": 30.14,
+          "global_end": 30.32
+        },
+        {
+          "word": "1979,",
+          "start": 2.56,
+          "end": 3.6,
+          "global_start": 30.32,
+          "global_end": 31.36
+        },
+        {
+          "word": "navigation",
+          "start": 4.4,
+          "end": 4.86,
+          "global_start": 32.16,
+          "global_end": 32.62
+        },
+        {
+          "word": "engineer",
+          "start": 4.86,
+          "end": 5.6,
+          "global_start": 32.62,
+          "global_end": 33.36
+        },
+        {
+          "word": "Linda",
+          "start": 5.6,
+          "end": 5.88,
+          "global_start": 33.36,
+          "global_end": 33.64
+        },
+        {
+          "word": "Morabito",
+          "start": 5.88,
+          "end": 6.64,
+          "global_start": 33.64,
+          "global_end": 34.4
+        },
+        {
+          "word": "spotted",
+          "start": 6.64,
+          "end": 7.08,
+          "global_start": 34.4,
+          "global_end": 34.84
+        },
+        {
+          "word": "a",
+          "start": 7.08,
+          "end": 7.26,
+          "global_start": 34.84,
+          "global_end": 35.02
+        },
+        {
+          "word": "glowing",
+          "start": 7.26,
+          "end": 7.48,
+          "global_start": 35.02,
+          "global_end": 35.24
+        },
+        {
+          "word": "plume",
+          "start": 7.48,
+          "end": 8.04,
+          "global_start": 35.24,
+          "global_end": 35.8
+        },
+        {
+          "word": "rising",
+          "start": 8.04,
+          "end": 8.8,
+          "global_start": 35.8,
+          "global_end": 36.56
+        },
+        {
+          "word": "300",
+          "start": 8.8,
+          "end": 9.52,
+          "global_start": 36.56,
+          "global_end": 37.28
+        },
+        {
+          "word": "kilometers",
+          "start": 9.52,
+          "end": 9.84,
+          "global_start": 37.28,
+          "global_end": 37.6
+        },
+        {
+          "word": "above",
+          "start": 9.84,
+          "end": 10.56,
+          "global_start": 37.6,
+          "global_end": 38.32
+        },
+        {
+          "word": "the",
+          "start": 10.56,
+          "end": 10.74,
+          "global_start": 38.32,
+          "global_end": 38.5
+        },
+        {
+          "word": "moon",
+          "start": 10.74,
+          "end": 10.92,
+          "global_start": 38.5,
+          "global_end": 38.68
+        },
+        {
+          "word": "EO.",
+          "start": 10.92,
+          "end": 11.38,
+          "global_start": 38.68,
+          "global_end": 39.14
+        },
+        {
+          "word": "Until",
+          "start": 12.08,
+          "end": 12.26,
+          "global_start": 39.84,
+          "global_end": 40.02
+        },
+        {
+          "word": "that",
+          "start": 12.26,
+          "end": 12.58,
+          "global_start": 40.02,
+          "global_end": 40.34
+        },
+        {
+          "word": "moment,",
+          "start": 12.58,
+          "end": 12.96,
+          "global_start": 40.34,
+          "global_end": 40.72
+        },
+        {
+          "word": "scientists",
+          "start": 13.38,
+          "end": 13.94,
+          "global_start": 41.14,
+          "global_end": 41.7
+        },
+        {
+          "word": "assumed",
+          "start": 13.94,
+          "end": 14.42,
+          "global_start": 41.7,
+          "global_end": 42.18
+        },
+        {
+          "word": "small",
+          "start": 14.42,
+          "end": 14.88,
+          "global_start": 42.18,
+          "global_end": 42.64
+        },
+        {
+          "word": "rocky",
+          "start": 14.88,
+          "end": 15.22,
+          "global_start": 42.64,
+          "global_end": 42.98
+        },
+        {
+          "word": "moons",
+          "start": 15.22,
+          "end": 15.64,
+          "global_start": 42.98,
+          "global_end": 43.4
+        },
+        {
+          "word": "were",
+          "start": 15.64,
+          "end": 16.06,
+          "global_start": 43.4,
+          "global_end": 43.82
+        },
+        {
+          "word": "geologically",
+          "start": 16.06,
+          "end": 16.8,
+          "global_start": 43.82,
+          "global_end": 44.56
+        },
+        {
+          "word": "dead",
+          "start": 16.8,
+          "end": 17.22,
+          "global_start": 44.56,
+          "global_end": 44.98
+        },
+        {
+          "word": "cold",
+          "start": 17.22,
+          "end": 17.52,
+          "global_start": 44.98,
+          "global_end": 45.28
+        },
+        {
+          "word": "worlds.",
+          "start": 17.52,
+          "end": 17.96,
+          "global_start": 45.28,
+          "global_end": 45.72
+        },
+        {
+          "word": "Tidal",
+          "start": 18.8,
+          "end": 19.22,
+          "global_start": 46.56,
+          "global_end": 46.98
+        },
+        {
+          "word": "flexing",
+          "start": 19.22,
+          "end": 19.78,
+          "global_start": 46.98,
+          "global_end": 47.54
+        },
+        {
+          "word": "from",
+          "start": 19.78,
+          "end": 19.94,
+          "global_start": 47.54,
+          "global_end": 47.7
+        },
+        {
+          "word": "Jupiter's",
+          "start": 19.94,
+          "end": 20.6,
+          "global_start": 47.7,
+          "global_end": 48.36
+        },
+        {
+          "word": "immense",
+          "start": 20.6,
+          "end": 20.84,
+          "global_start": 48.36,
+          "global_end": 48.6
+        },
+        {
+          "word": "gravity",
+          "start": 20.84,
+          "end": 21.34,
+          "global_start": 48.6,
+          "global_end": 49.1
+        },
+        {
+          "word": "keeps",
+          "start": 21.34,
+          "end": 22.04,
+          "global_start": 49.1,
+          "global_end": 49.8
+        },
+        {
+          "word": "EO's",
+          "start": 22.04,
+          "end": 22.7,
+          "global_start": 49.8,
+          "global_end": 50.46
+        },
+        {
+          "word": "interior",
+          "start": 22.7,
+          "end": 23.08,
+          "global_start": 50.46,
+          "global_end": 50.84
+        },
+        {
+          "word": "molten,",
+          "start": 23.08,
+          "end": 23.48,
+          "global_start": 50.84,
+          "global_end": 51.24
+        },
+        {
+          "word": "making",
+          "start": 24.18,
+          "end": 24.5,
+          "global_start": 51.94,
+          "global_end": 52.26
+        },
+        {
+          "word": "it",
+          "start": 24.5,
+          "end": 24.66,
+          "global_start": 52.26,
+          "global_end": 52.42
+        },
+        {
+          "word": "the",
+          "start": 24.66,
+          "end": 24.78,
+          "global_start": 52.42,
+          "global_end": 52.54
+        },
+        {
+          "word": "most",
+          "start": 24.78,
+          "end": 25.0,
+          "global_start": 52.54,
+          "global_end": 52.76
+        },
+        {
+          "word": "volcanically",
+          "start": 25.0,
+          "end": 25.74,
+          "global_start": 52.76,
+          "global_end": 53.5
+        },
+        {
+          "word": "active",
+          "start": 25.74,
+          "end": 26.12,
+          "global_start": 53.5,
+          "global_end": 53.88
+        },
+        {
+          "word": "body",
+          "start": 26.12,
+          "end": 26.56,
+          "global_start": 53.88,
+          "global_end": 54.32
+        },
+        {
+          "word": "in",
+          "start": 26.56,
+          "end": 26.86,
+          "global_start": 54.32,
+          "global_end": 54.62
+        },
+        {
+          "word": "the",
+          "start": 26.86,
+          "end": 26.96,
+          "global_start": 54.62,
+          "global_end": 54.72
+        },
+        {
+          "word": "solar",
+          "start": 26.96,
+          "end": 27.24,
+          "global_start": 54.72,
+          "global_end": 55.0
+        },
+        {
+          "word": "system.",
+          "start": 27.24,
+          "end": 27.78,
+          "global_start": 55.0,
+          "global_end": 55.54
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_3.wav",
+      "start_sec": 55.99,
+      "end_sec": 84.988,
+      "duration_sec": 28.998,
+      "narration": "While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptune in August 1989. There it photographed winds exceeding 2,000 kilometers per hour and nitrogen geysers erupting on freezing Triton. Voyager 2 remains the only spacecraft ever to visit all four outer giant planets.",
+      "segments": [
+        {
+          "text": "While Voyager 1 angled northward after examining Saturn's moon Titan in 1980, Voyager 2 continued",
+          "start": 0.0,
+          "end": 7.86,
+          "global_start": 55.99,
+          "global_end": 63.85
+        },
+        {
+          "text": "onward to Uranus in January 1986 and Neptune in August 1989.",
+          "start": 7.86,
+          "end": 13.66,
+          "global_start": 63.85,
+          "global_end": 69.65
+        },
+        {
+          "text": "There at four-graft winds exceeding 2,000 kilometers per hour and nitrogen geysers erupting",
+          "start": 14.62,
+          "end": 20.86,
+          "global_start": 70.61,
+          "global_end": 76.85
+        },
+        {
+          "text": "on freezing Triton.",
+          "start": 20.86,
+          "end": 22.0,
+          "global_start": 76.85,
+          "global_end": 77.99
+        },
+        {
+          "text": "Voyager 2 remains the only spacecraft ever to visit all four outer giant planets.",
+          "start": 22.76,
+          "end": 28.3,
+          "global_start": 78.75,
+          "global_end": 84.29
+        }
+      ],
+      "words": [
+        {
+          "word": "While",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 55.99,
+          "global_end": 56.09
+        },
+        {
+          "word": "Voyager",
+          "start": 0.1,
+          "end": 0.32,
+          "global_start": 56.09,
+          "global_end": 56.31
+        },
+        {
+          "word": "1",
+          "start": 0.32,
+          "end": 0.96,
+          "global_start": 56.31,
+          "global_end": 56.95
+        },
+        {
+          "word": "angled",
+          "start": 0.96,
+          "end": 1.58,
+          "global_start": 56.95,
+          "global_end": 57.57
+        },
+        {
+          "word": "northward",
+          "start": 1.58,
+          "end": 2.2,
+          "global_start": 57.57,
+          "global_end": 58.19
+        },
+        {
+          "word": "after",
+          "start": 2.2,
+          "end": 2.4,
+          "global_start": 58.19,
+          "global_end": 58.39
+        },
+        {
+          "word": "examining",
+          "start": 2.4,
+          "end": 3.08,
+          "global_start": 58.39,
+          "global_end": 59.07
+        },
+        {
+          "word": "Saturn's",
+          "start": 3.08,
+          "end": 3.68,
+          "global_start": 59.07,
+          "global_end": 59.67
+        },
+        {
+          "word": "moon",
+          "start": 3.68,
+          "end": 3.88,
+          "global_start": 59.67,
+          "global_end": 59.87
+        },
+        {
+          "word": "Titan",
+          "start": 3.88,
+          "end": 4.24,
+          "global_start": 59.87,
+          "global_end": 60.23
+        },
+        {
+          "word": "in",
+          "start": 4.24,
+          "end": 4.6,
+          "global_start": 60.23,
+          "global_end": 60.59
+        },
+        {
+          "word": "1980,",
+          "start": 4.6,
+          "end": 4.92,
+          "global_start": 60.59,
+          "global_end": 60.91
+        },
+        {
+          "word": "Voyager",
+          "start": 6.44,
+          "end": 6.45,
+          "global_start": 62.43,
+          "global_end": 62.44
+        },
+        {
+          "word": "2",
+          "start": 6.44,
+          "end": 6.98,
+          "global_start": 62.43,
+          "global_end": 62.97
+        },
+        {
+          "word": "continued",
+          "start": 6.98,
+          "end": 7.86,
+          "global_start": 62.97,
+          "global_end": 63.85
+        },
+        {
+          "word": "onward",
+          "start": 7.86,
+          "end": 8.22,
+          "global_start": 63.85,
+          "global_end": 64.21
+        },
+        {
+          "word": "to",
+          "start": 8.22,
+          "end": 8.56,
+          "global_start": 64.21,
+          "global_end": 64.55
+        },
+        {
+          "word": "Uranus",
+          "start": 8.56,
+          "end": 9.04,
+          "global_start": 64.55,
+          "global_end": 65.03
+        },
+        {
+          "word": "in",
+          "start": 9.04,
+          "end": 9.18,
+          "global_start": 65.03,
+          "global_end": 65.17
+        },
+        {
+          "word": "January",
+          "start": 9.18,
+          "end": 9.44,
+          "global_start": 65.17,
+          "global_end": 65.43
+        },
+        {
+          "word": "1986",
+          "start": 9.44,
+          "end": 10.56,
+          "global_start": 65.43,
+          "global_end": 66.55
+        },
+        {
+          "word": "and",
+          "start": 10.56,
+          "end": 11.68,
+          "global_start": 66.55,
+          "global_end": 67.67
+        },
+        {
+          "word": "Neptune",
+          "start": 11.68,
+          "end": 11.92,
+          "global_start": 67.67,
+          "global_end": 67.91
+        },
+        {
+          "word": "in",
+          "start": 11.92,
+          "end": 12.3,
+          "global_start": 67.91,
+          "global_end": 68.29
+        },
+        {
+          "word": "August",
+          "start": 12.3,
+          "end": 12.56,
+          "global_start": 68.29,
+          "global_end": 68.55
+        },
+        {
+          "word": "1989.",
+          "start": 12.56,
+          "end": 13.66,
+          "global_start": 68.55,
+          "global_end": 69.65
+        },
+        {
+          "word": "There",
+          "start": 14.62,
+          "end": 14.82,
+          "global_start": 70.61,
+          "global_end": 70.81
+        },
+        {
+          "word": "at",
+          "start": 14.82,
+          "end": 14.94,
+          "global_start": 70.81,
+          "global_end": 70.93
+        },
+        {
+          "word": "four",
+          "start": 14.94,
+          "end": 15.12,
+          "global_start": 70.93,
+          "global_end": 71.11
+        },
+        {
+          "word": "-graft",
+          "start": 15.12,
+          "end": 15.42,
+          "global_start": 71.11,
+          "global_end": 71.41
+        },
+        {
+          "word": "winds",
+          "start": 15.42,
+          "end": 15.76,
+          "global_start": 71.41,
+          "global_end": 71.75
+        },
+        {
+          "word": "exceeding",
+          "start": 15.76,
+          "end": 16.18,
+          "global_start": 71.75,
+          "global_end": 72.17
+        },
+        {
+          "word": "2",
+          "start": 16.18,
+          "end": 16.72,
+          "global_start": 72.17,
+          "global_end": 72.71
+        },
+        {
+          "word": ",000",
+          "start": 16.72,
+          "end": 17.2,
+          "global_start": 72.71,
+          "global_end": 73.19
+        },
+        {
+          "word": "kilometers",
+          "start": 17.2,
+          "end": 17.42,
+          "global_start": 73.19,
+          "global_end": 73.41
+        },
+        {
+          "word": "per",
+          "start": 17.42,
+          "end": 18.02,
+          "global_start": 73.41,
+          "global_end": 74.01
+        },
+        {
+          "word": "hour",
+          "start": 18.02,
+          "end": 18.44,
+          "global_start": 74.01,
+          "global_end": 74.43
+        },
+        {
+          "word": "and",
+          "start": 18.44,
+          "end": 18.86,
+          "global_start": 74.43,
+          "global_end": 74.85
+        },
+        {
+          "word": "nitrogen",
+          "start": 18.86,
+          "end": 19.18,
+          "global_start": 74.85,
+          "global_end": 75.17
+        },
+        {
+          "word": "geysers",
+          "start": 19.18,
+          "end": 19.94,
+          "global_start": 75.17,
+          "global_end": 75.93
+        },
+        {
+          "word": "erupting",
+          "start": 19.94,
+          "end": 20.86,
+          "global_start": 75.93,
+          "global_end": 76.85
+        },
+        {
+          "word": "on",
+          "start": 20.86,
+          "end": 21.02,
+          "global_start": 76.85,
+          "global_end": 77.01
+        },
+        {
+          "word": "freezing",
+          "start": 21.02,
+          "end": 21.34,
+          "global_start": 77.01,
+          "global_end": 77.33
+        },
+        {
+          "word": "Triton.",
+          "start": 21.34,
+          "end": 22.0,
+          "global_start": 77.33,
+          "global_end": 77.99
+        },
+        {
+          "word": "Voyager",
+          "start": 22.76,
+          "end": 23.08,
+          "global_start": 78.75,
+          "global_end": 79.07
+        },
+        {
+          "word": "2",
+          "start": 23.08,
+          "end": 23.68,
+          "global_start": 79.07,
+          "global_end": 79.67
+        },
+        {
+          "word": "remains",
+          "start": 23.68,
+          "end": 24.3,
+          "global_start": 79.67,
+          "global_end": 80.29
+        },
+        {
+          "word": "the",
+          "start": 24.3,
+          "end": 24.64,
+          "global_start": 80.29,
+          "global_end": 80.63
+        },
+        {
+          "word": "only",
+          "start": 24.64,
+          "end": 24.92,
+          "global_start": 80.63,
+          "global_end": 80.91
+        },
+        {
+          "word": "spacecraft",
+          "start": 24.92,
+          "end": 25.42,
+          "global_start": 80.91,
+          "global_end": 81.41
+        },
+        {
+          "word": "ever",
+          "start": 25.42,
+          "end": 26.0,
+          "global_start": 81.41,
+          "global_end": 81.99
+        },
+        {
+          "word": "to",
+          "start": 26.0,
+          "end": 26.2,
+          "global_start": 81.99,
+          "global_end": 82.19
+        },
+        {
+          "word": "visit",
+          "start": 26.2,
+          "end": 26.38,
+          "global_start": 82.19,
+          "global_end": 82.37
+        },
+        {
+          "word": "all",
+          "start": 26.38,
+          "end": 26.84,
+          "global_start": 82.37,
+          "global_end": 82.83
+        },
+        {
+          "word": "four",
+          "start": 26.84,
+          "end": 27.2,
+          "global_start": 82.83,
+          "global_end": 83.19
+        },
+        {
+          "word": "outer",
+          "start": 27.2,
+          "end": 27.52,
+          "global_start": 83.19,
+          "global_end": 83.51
+        },
+        {
+          "word": "giant",
+          "start": 27.52,
+          "end": 27.92,
+          "global_start": 83.51,
+          "global_end": 83.91
+        },
+        {
+          "word": "planets.",
+          "start": 27.92,
+          "end": 28.3,
+          "global_start": 83.91,
+          "global_end": 84.29
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_4.wav",
+      "start_sec": 84.988,
+      "end_sec": 111.682,
+      "duration_sec": 26.694,
+      "narration": "On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away. Across scattered rays of sunlight inside the lens, Earth appeared as a tiny bluish speck measuring less than one pixel wide. Shortly afterward, engineers powered off the cameras forever to conserve precious electrical power.",
+      "segments": [
+        {
+          "text": "On February 14, 1990, at astronomer Carl Sagan's urging, Voyager 1 turned its narrow-angle camera",
+          "start": 0.0,
+          "end": 8.2,
+          "global_start": 84.988,
+          "global_end": 93.188
+        },
+        {
+          "text": "backward from 6 billion kilometers away.",
+          "start": 8.2,
+          "end": 10.7,
+          "global_start": 93.188,
+          "global_end": 95.688
+        },
+        {
+          "text": "Across scattered rays of sunlight inside the lens, Earth appeared as a tiny, bluish speck",
+          "start": 11.78,
+          "end": 17.2,
+          "global_start": 96.768,
+          "global_end": 102.188
+        },
+        {
+          "text": "measuring less than one pixel wide.",
+          "start": 17.2,
+          "end": 19.46,
+          "global_start": 102.188,
+          "global_end": 104.448
+        },
+        {
+          "text": "Shortly afterward, engineers powered off the cameras forever to conserve precious electrical",
+          "start": 20.32,
+          "end": 25.46,
+          "global_start": 105.308,
+          "global_end": 110.448
+        },
+        {
+          "text": "power.",
+          "start": 25.46,
+          "end": 26.08,
+          "global_start": 110.448,
+          "global_end": 111.068
+        },
+        {
+          "text": "NASA Jet Propulsion Laboratory, NASA Jet Propulsion Laboratory, NASA Jet Propulsion Laboratory,",
+          "start": 26.08,
+          "end": 26.66,
+          "global_start": 111.068,
+          "global_end": 111.648
+        }
+      ],
+      "words": [
+        {
+          "word": "On",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 84.988,
+          "global_end": 85.108
+        },
+        {
+          "word": "February",
+          "start": 0.12,
+          "end": 0.32,
+          "global_start": 85.108,
+          "global_end": 85.308
+        },
+        {
+          "word": "14,",
+          "start": 0.32,
+          "end": 1.02,
+          "global_start": 85.308,
+          "global_end": 86.008
+        },
+        {
+          "word": "1990,",
+          "start": 1.46,
+          "end": 2.38,
+          "global_start": 86.448,
+          "global_end": 87.368
+        },
+        {
+          "word": "at",
+          "start": 3.0,
+          "end": 3.24,
+          "global_start": 87.988,
+          "global_end": 88.228
+        },
+        {
+          "word": "astronomer",
+          "start": 3.24,
+          "end": 3.58,
+          "global_start": 88.228,
+          "global_end": 88.568
+        },
+        {
+          "word": "Carl",
+          "start": 3.58,
+          "end": 4.16,
+          "global_start": 88.568,
+          "global_end": 89.148
+        },
+        {
+          "word": "Sagan's",
+          "start": 4.16,
+          "end": 4.7,
+          "global_start": 89.148,
+          "global_end": 89.688
+        },
+        {
+          "word": "urging,",
+          "start": 4.7,
+          "end": 5.06,
+          "global_start": 89.688,
+          "global_end": 90.048
+        },
+        {
+          "word": "Voyager",
+          "start": 5.7,
+          "end": 5.9,
+          "global_start": 90.688,
+          "global_end": 90.888
+        },
+        {
+          "word": "1",
+          "start": 5.9,
+          "end": 6.44,
+          "global_start": 90.888,
+          "global_end": 91.428
+        },
+        {
+          "word": "turned",
+          "start": 6.44,
+          "end": 6.72,
+          "global_start": 91.428,
+          "global_end": 91.708
+        },
+        {
+          "word": "its",
+          "start": 6.72,
+          "end": 7.02,
+          "global_start": 91.708,
+          "global_end": 92.008
+        },
+        {
+          "word": "narrow",
+          "start": 7.02,
+          "end": 7.3,
+          "global_start": 92.008,
+          "global_end": 92.288
+        },
+        {
+          "word": "-angle",
+          "start": 7.3,
+          "end": 7.66,
+          "global_start": 92.288,
+          "global_end": 92.648
+        },
+        {
+          "word": "camera",
+          "start": 7.66,
+          "end": 8.2,
+          "global_start": 92.648,
+          "global_end": 93.188
+        },
+        {
+          "word": "backward",
+          "start": 8.2,
+          "end": 8.62,
+          "global_start": 93.188,
+          "global_end": 93.608
+        },
+        {
+          "word": "from",
+          "start": 8.62,
+          "end": 9.0,
+          "global_start": 93.608,
+          "global_end": 93.988
+        },
+        {
+          "word": "6",
+          "start": 9.0,
+          "end": 9.3,
+          "global_start": 93.988,
+          "global_end": 94.288
+        },
+        {
+          "word": "billion",
+          "start": 9.3,
+          "end": 9.72,
+          "global_start": 94.288,
+          "global_end": 94.708
+        },
+        {
+          "word": "kilometers",
+          "start": 9.72,
+          "end": 10.0,
+          "global_start": 94.708,
+          "global_end": 94.988
+        },
+        {
+          "word": "away.",
+          "start": 10.0,
+          "end": 10.7,
+          "global_start": 94.988,
+          "global_end": 95.688
+        },
+        {
+          "word": "Across",
+          "start": 11.78,
+          "end": 11.79,
+          "global_start": 96.768,
+          "global_end": 96.778
+        },
+        {
+          "word": "scattered",
+          "start": 11.78,
+          "end": 12.26,
+          "global_start": 96.768,
+          "global_end": 97.248
+        },
+        {
+          "word": "rays",
+          "start": 12.26,
+          "end": 12.56,
+          "global_start": 97.248,
+          "global_end": 97.548
+        },
+        {
+          "word": "of",
+          "start": 12.56,
+          "end": 12.88,
+          "global_start": 97.548,
+          "global_end": 97.868
+        },
+        {
+          "word": "sunlight",
+          "start": 12.88,
+          "end": 13.22,
+          "global_start": 97.868,
+          "global_end": 98.208
+        },
+        {
+          "word": "inside",
+          "start": 13.22,
+          "end": 13.58,
+          "global_start": 98.208,
+          "global_end": 98.568
+        },
+        {
+          "word": "the",
+          "start": 13.58,
+          "end": 13.94,
+          "global_start": 98.568,
+          "global_end": 98.928
+        },
+        {
+          "word": "lens,",
+          "start": 13.94,
+          "end": 14.18,
+          "global_start": 98.928,
+          "global_end": 99.168
+        },
+        {
+          "word": "Earth",
+          "start": 14.9,
+          "end": 15.08,
+          "global_start": 99.888,
+          "global_end": 100.068
+        },
+        {
+          "word": "appeared",
+          "start": 15.08,
+          "end": 15.44,
+          "global_start": 100.068,
+          "global_end": 100.428
+        },
+        {
+          "word": "as",
+          "start": 15.44,
+          "end": 15.74,
+          "global_start": 100.428,
+          "global_end": 100.728
+        },
+        {
+          "word": "a",
+          "start": 15.74,
+          "end": 15.86,
+          "global_start": 100.728,
+          "global_end": 100.848
+        },
+        {
+          "word": "tiny,",
+          "start": 15.86,
+          "end": 16.2,
+          "global_start": 100.848,
+          "global_end": 101.188
+        },
+        {
+          "word": "bluish",
+          "start": 16.2,
+          "end": 16.72,
+          "global_start": 101.188,
+          "global_end": 101.708
+        },
+        {
+          "word": "speck",
+          "start": 16.72,
+          "end": 17.2,
+          "global_start": 101.708,
+          "global_end": 102.188
+        },
+        {
+          "word": "measuring",
+          "start": 17.2,
+          "end": 17.64,
+          "global_start": 102.188,
+          "global_end": 102.628
+        },
+        {
+          "word": "less",
+          "start": 17.64,
+          "end": 18.18,
+          "global_start": 102.628,
+          "global_end": 103.168
+        },
+        {
+          "word": "than",
+          "start": 18.18,
+          "end": 18.42,
+          "global_start": 103.168,
+          "global_end": 103.408
+        },
+        {
+          "word": "one",
+          "start": 18.42,
+          "end": 18.66,
+          "global_start": 103.408,
+          "global_end": 103.648
+        },
+        {
+          "word": "pixel",
+          "start": 18.66,
+          "end": 19.0,
+          "global_start": 103.648,
+          "global_end": 103.988
+        },
+        {
+          "word": "wide.",
+          "start": 19.0,
+          "end": 19.46,
+          "global_start": 103.988,
+          "global_end": 104.448
+        },
+        {
+          "word": "Shortly",
+          "start": 20.32,
+          "end": 20.54,
+          "global_start": 105.308,
+          "global_end": 105.528
+        },
+        {
+          "word": "afterward,",
+          "start": 20.54,
+          "end": 21.3,
+          "global_start": 105.528,
+          "global_end": 106.288
+        },
+        {
+          "word": "engineers",
+          "start": 21.8,
+          "end": 22.16,
+          "global_start": 106.788,
+          "global_end": 107.148
+        },
+        {
+          "word": "powered",
+          "start": 22.16,
+          "end": 22.74,
+          "global_start": 107.148,
+          "global_end": 107.728
+        },
+        {
+          "word": "off",
+          "start": 22.74,
+          "end": 23.0,
+          "global_start": 107.728,
+          "global_end": 107.988
+        },
+        {
+          "word": "the",
+          "start": 23.0,
+          "end": 23.18,
+          "global_start": 107.988,
+          "global_end": 108.168
+        },
+        {
+          "word": "cameras",
+          "start": 23.18,
+          "end": 23.48,
+          "global_start": 108.168,
+          "global_end": 108.468
+        },
+        {
+          "word": "forever",
+          "start": 23.48,
+          "end": 23.88,
+          "global_start": 108.468,
+          "global_end": 108.868
+        },
+        {
+          "word": "to",
+          "start": 23.88,
+          "end": 24.22,
+          "global_start": 108.868,
+          "global_end": 109.208
+        },
+        {
+          "word": "conserve",
+          "start": 24.22,
+          "end": 24.5,
+          "global_start": 109.208,
+          "global_end": 109.488
+        },
+        {
+          "word": "precious",
+          "start": 24.5,
+          "end": 25.06,
+          "global_start": 109.488,
+          "global_end": 110.048
+        },
+        {
+          "word": "electrical",
+          "start": 25.06,
+          "end": 25.46,
+          "global_start": 110.048,
+          "global_end": 110.448
+        },
+        {
+          "word": "power.",
+          "start": 25.46,
+          "end": 26.08,
+          "global_start": 110.448,
+          "global_end": 111.068
+        },
+        {
+          "word": "NASA",
+          "start": 26.08,
+          "end": 26.14,
+          "global_start": 111.068,
+          "global_end": 111.128
+        },
+        {
+          "word": "Jet",
+          "start": 26.14,
+          "end": 26.3,
+          "global_start": 111.128,
+          "global_end": 111.288
+        },
+        {
+          "word": "Propulsion",
+          "start": 26.3,
+          "end": 26.31,
+          "global_start": 111.288,
+          "global_end": 111.298
+        },
+        {
+          "word": "Laboratory,",
+          "start": 26.3,
+          "end": 26.31,
+          "global_start": 111.288,
+          "global_end": 111.298
+        },
+        {
+          "word": "NASA",
+          "start": 26.3,
+          "end": 26.31,
+          "global_start": 111.288,
+          "global_end": 111.298
+        },
+        {
+          "word": "Jet",
+          "start": 26.3,
+          "end": 26.31,
+          "global_start": 111.288,
+          "global_end": 111.298
+        },
+        {
+          "word": "Propulsion",
+          "start": 26.3,
+          "end": 26.52,
+          "global_start": 111.288,
+          "global_end": 111.508
+        },
+        {
+          "word": "Laboratory,",
+          "start": 26.52,
+          "end": 26.53,
+          "global_start": 111.508,
+          "global_end": 111.518
+        },
+        {
+          "word": "NASA",
+          "start": 26.52,
+          "end": 26.53,
+          "global_start": 111.508,
+          "global_end": 111.518
+        },
+        {
+          "word": "Jet",
+          "start": 26.52,
+          "end": 26.53,
+          "global_start": 111.508,
+          "global_end": 111.518
+        },
+        {
+          "word": "Propulsion",
+          "start": 26.52,
+          "end": 26.66,
+          "global_start": 111.508,
+          "global_end": 111.648
+        },
+        {
+          "word": "Laboratory,",
+          "start": 26.66,
+          "end": 26.67,
+          "global_start": 111.648,
+          "global_end": 111.658
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_5.wav",
+      "start_sec": 111.682,
+      "end_sec": 141.469,
+      "duration_sec": 29.787,
+      "narration": "For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began. On August 25, 2012, roughly 121 astronomical units from the Sun, Voyager 1\u2019s plasma instruments recorded solar wind particles vanish while galactic cosmic rays surged. Voyager 2 followed across the heliopause on November 5, 2018 at 119 astronomical units.",
+      "segments": [
+        {
+          "text": "For decades, nobody knew exactly where the Sun's magnetic bubble ended, and the cold",
+          "start": 0.0,
+          "end": 5.06,
+          "global_start": 111.682,
+          "global_end": 116.742
+        },
+        {
+          "text": "interstellar medium began.",
+          "start": 5.06,
+          "end": 6.62,
+          "global_start": 116.742,
+          "global_end": 118.302
+        },
+        {
+          "text": "On August 25, 2012, roughly 121 astronomical units from the Sun, Voyager 1 plasma instruments",
+          "start": 7.6,
+          "end": 15.48,
+          "global_start": 119.282,
+          "global_end": 127.162
+        },
+        {
+          "text": "recorded solar wind particles vanish, while galactic cosmic rays surged.",
+          "start": 15.48,
+          "end": 20.22,
+          "global_start": 127.162,
+          "global_end": 131.902
+        },
+        {
+          "text": "Voyager 2 followed across the Heliopause on November 5, 2018 at 119 astronomical units.",
+          "start": 21.24,
+          "end": 29.22,
+          "global_start": 132.922,
+          "global_end": 140.902
+        }
+      ],
+      "words": [
+        {
+          "word": "For",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 111.682,
+          "global_end": 111.802
+        },
+        {
+          "word": "decades,",
+          "start": 0.12,
+          "end": 0.34,
+          "global_start": 111.802,
+          "global_end": 112.022
+        },
+        {
+          "word": "nobody",
+          "start": 0.86,
+          "end": 1.32,
+          "global_start": 112.542,
+          "global_end": 113.002
+        },
+        {
+          "word": "knew",
+          "start": 1.32,
+          "end": 1.56,
+          "global_start": 113.002,
+          "global_end": 113.242
+        },
+        {
+          "word": "exactly",
+          "start": 1.56,
+          "end": 1.92,
+          "global_start": 113.242,
+          "global_end": 113.602
+        },
+        {
+          "word": "where",
+          "start": 1.92,
+          "end": 2.38,
+          "global_start": 113.602,
+          "global_end": 114.062
+        },
+        {
+          "word": "the",
+          "start": 2.38,
+          "end": 2.48,
+          "global_start": 114.062,
+          "global_end": 114.162
+        },
+        {
+          "word": "Sun's",
+          "start": 2.48,
+          "end": 2.94,
+          "global_start": 114.162,
+          "global_end": 114.622
+        },
+        {
+          "word": "magnetic",
+          "start": 2.94,
+          "end": 3.26,
+          "global_start": 114.622,
+          "global_end": 114.942
+        },
+        {
+          "word": "bubble",
+          "start": 3.26,
+          "end": 3.62,
+          "global_start": 114.942,
+          "global_end": 115.302
+        },
+        {
+          "word": "ended,",
+          "start": 3.62,
+          "end": 4.06,
+          "global_start": 115.302,
+          "global_end": 115.742
+        },
+        {
+          "word": "and",
+          "start": 4.52,
+          "end": 4.74,
+          "global_start": 116.202,
+          "global_end": 116.422
+        },
+        {
+          "word": "the",
+          "start": 4.74,
+          "end": 4.84,
+          "global_start": 116.422,
+          "global_end": 116.522
+        },
+        {
+          "word": "cold",
+          "start": 4.84,
+          "end": 5.06,
+          "global_start": 116.522,
+          "global_end": 116.742
+        },
+        {
+          "word": "interstellar",
+          "start": 5.06,
+          "end": 5.54,
+          "global_start": 116.742,
+          "global_end": 117.222
+        },
+        {
+          "word": "medium",
+          "start": 5.54,
+          "end": 6.14,
+          "global_start": 117.222,
+          "global_end": 117.822
+        },
+        {
+          "word": "began.",
+          "start": 6.14,
+          "end": 6.62,
+          "global_start": 117.822,
+          "global_end": 118.302
+        },
+        {
+          "word": "On",
+          "start": 7.6,
+          "end": 7.61,
+          "global_start": 119.282,
+          "global_end": 119.292
+        },
+        {
+          "word": "August",
+          "start": 7.6,
+          "end": 7.86,
+          "global_start": 119.282,
+          "global_end": 119.542
+        },
+        {
+          "word": "25,",
+          "start": 7.86,
+          "end": 8.22,
+          "global_start": 119.542,
+          "global_end": 119.902
+        },
+        {
+          "word": "2012,",
+          "start": 8.84,
+          "end": 9.54,
+          "global_start": 120.522,
+          "global_end": 121.222
+        },
+        {
+          "word": "roughly",
+          "start": 9.54,
+          "end": 10.62,
+          "global_start": 121.222,
+          "global_end": 122.302
+        },
+        {
+          "word": "121",
+          "start": 10.62,
+          "end": 11.04,
+          "global_start": 122.302,
+          "global_end": 122.722
+        },
+        {
+          "word": "astronomical",
+          "start": 11.04,
+          "end": 11.92,
+          "global_start": 122.722,
+          "global_end": 123.602
+        },
+        {
+          "word": "units",
+          "start": 11.92,
+          "end": 12.62,
+          "global_start": 123.602,
+          "global_end": 124.302
+        },
+        {
+          "word": "from",
+          "start": 12.62,
+          "end": 12.86,
+          "global_start": 124.302,
+          "global_end": 124.542
+        },
+        {
+          "word": "the",
+          "start": 12.86,
+          "end": 12.98,
+          "global_start": 124.542,
+          "global_end": 124.662
+        },
+        {
+          "word": "Sun,",
+          "start": 12.98,
+          "end": 13.3,
+          "global_start": 124.662,
+          "global_end": 124.982
+        },
+        {
+          "word": "Voyager",
+          "start": 14.14,
+          "end": 14.15,
+          "global_start": 125.822,
+          "global_end": 125.832
+        },
+        {
+          "word": "1",
+          "start": 14.14,
+          "end": 14.58,
+          "global_start": 125.822,
+          "global_end": 126.262
+        },
+        {
+          "word": "plasma",
+          "start": 14.58,
+          "end": 14.86,
+          "global_start": 126.262,
+          "global_end": 126.542
+        },
+        {
+          "word": "instruments",
+          "start": 14.86,
+          "end": 15.48,
+          "global_start": 126.542,
+          "global_end": 127.162
+        },
+        {
+          "word": "recorded",
+          "start": 15.48,
+          "end": 15.96,
+          "global_start": 127.162,
+          "global_end": 127.642
+        },
+        {
+          "word": "solar",
+          "start": 15.96,
+          "end": 16.46,
+          "global_start": 127.642,
+          "global_end": 128.142
+        },
+        {
+          "word": "wind",
+          "start": 16.46,
+          "end": 16.82,
+          "global_start": 128.142,
+          "global_end": 128.502
+        },
+        {
+          "word": "particles",
+          "start": 16.82,
+          "end": 17.26,
+          "global_start": 128.502,
+          "global_end": 128.942
+        },
+        {
+          "word": "vanish,",
+          "start": 17.26,
+          "end": 17.68,
+          "global_start": 128.942,
+          "global_end": 129.362
+        },
+        {
+          "word": "while",
+          "start": 18.22,
+          "end": 18.48,
+          "global_start": 129.902,
+          "global_end": 130.162
+        },
+        {
+          "word": "galactic",
+          "start": 18.48,
+          "end": 18.76,
+          "global_start": 130.162,
+          "global_end": 130.442
+        },
+        {
+          "word": "cosmic",
+          "start": 18.76,
+          "end": 19.4,
+          "global_start": 130.442,
+          "global_end": 131.082
+        },
+        {
+          "word": "rays",
+          "start": 19.4,
+          "end": 19.76,
+          "global_start": 131.082,
+          "global_end": 131.442
+        },
+        {
+          "word": "surged.",
+          "start": 19.76,
+          "end": 20.22,
+          "global_start": 131.442,
+          "global_end": 131.902
+        },
+        {
+          "word": "Voyager",
+          "start": 21.24,
+          "end": 21.54,
+          "global_start": 132.922,
+          "global_end": 133.222
+        },
+        {
+          "word": "2",
+          "start": 21.54,
+          "end": 22.1,
+          "global_start": 133.222,
+          "global_end": 133.782
+        },
+        {
+          "word": "followed",
+          "start": 22.1,
+          "end": 22.7,
+          "global_start": 133.782,
+          "global_end": 134.382
+        },
+        {
+          "word": "across",
+          "start": 22.7,
+          "end": 22.94,
+          "global_start": 134.382,
+          "global_end": 134.622
+        },
+        {
+          "word": "the",
+          "start": 22.94,
+          "end": 23.26,
+          "global_start": 134.622,
+          "global_end": 134.942
+        },
+        {
+          "word": "Heliopause",
+          "start": 23.26,
+          "end": 23.96,
+          "global_start": 134.942,
+          "global_end": 135.642
+        },
+        {
+          "word": "on",
+          "start": 23.96,
+          "end": 24.2,
+          "global_start": 135.642,
+          "global_end": 135.882
+        },
+        {
+          "word": "November",
+          "start": 24.2,
+          "end": 24.4,
+          "global_start": 135.882,
+          "global_end": 136.082
+        },
+        {
+          "word": "5,",
+          "start": 24.4,
+          "end": 25.06,
+          "global_start": 136.082,
+          "global_end": 136.742
+        },
+        {
+          "word": "2018",
+          "start": 25.48,
+          "end": 26.28,
+          "global_start": 137.162,
+          "global_end": 137.962
+        },
+        {
+          "word": "at",
+          "start": 26.28,
+          "end": 26.96,
+          "global_start": 137.962,
+          "global_end": 138.642
+        },
+        {
+          "word": "119",
+          "start": 26.96,
+          "end": 27.48,
+          "global_start": 138.642,
+          "global_end": 139.162
+        },
+        {
+          "word": "astronomical",
+          "start": 27.48,
+          "end": 28.44,
+          "global_start": 139.162,
+          "global_end": 140.122
+        },
+        {
+          "word": "units.",
+          "start": 28.44,
+          "end": 29.22,
+          "global_start": 140.122,
+          "global_end": 140.902
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_6.wav",
+      "start_sec": 141.469,
+      "end_sec": 169.507,
+      "duration_sec": 28.038,
+      "narration": "Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator lightbulb. Radio waves traveling at light speed require more than 22 hours each way between Pasadena and the spacecraft. Catching that whisper requires giant 70-meter dishes of NASA\u2019s Deep Space Network in California, Spain, and Australia.",
+      "segments": [
+        {
+          "text": "Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt",
+          "start": 0.0,
+          "end": 7.44,
+          "global_start": 141.469,
+          "global_end": 148.909
+        },
+        {
+          "text": "radio transmitter, comparable to a refrigerator light bulb.",
+          "start": 7.44,
+          "end": 10.76,
+          "global_start": 148.909,
+          "global_end": 152.229
+        },
+        {
+          "text": "Radio waves traveling at light speed require more than 22 hours each way between Pasadena",
+          "start": 11.62,
+          "end": 17.46,
+          "global_start": 153.089,
+          "global_end": 158.929
+        },
+        {
+          "text": "and the spacecraft.",
+          "start": 17.46,
+          "end": 18.28,
+          "global_start": 158.929,
+          "global_end": 159.749
+        },
+        {
+          "text": "Catching that whisper requires giant 70-meter dishes of NASA Deep Space Network in California,",
+          "start": 19.48,
+          "end": 25.3,
+          "global_start": 160.949,
+          "global_end": 166.769
+        },
+        {
+          "text": "Spain and Australia.",
+          "start": 26.14,
+          "end": 27.4,
+          "global_start": 167.609,
+          "global_end": 168.869
+        }
+      ],
+      "words": [
+        {
+          "word": "Now",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 141.469,
+          "global_end": 141.609
+        },
+        {
+          "word": "more",
+          "start": 0.14,
+          "end": 0.42,
+          "global_start": 141.609,
+          "global_end": 141.889
+        },
+        {
+          "word": "than",
+          "start": 0.42,
+          "end": 0.6,
+          "global_start": 141.889,
+          "global_end": 142.069
+        },
+        {
+          "word": "24",
+          "start": 0.6,
+          "end": 1.02,
+          "global_start": 142.069,
+          "global_end": 142.489
+        },
+        {
+          "word": "billion",
+          "start": 1.02,
+          "end": 1.68,
+          "global_start": 142.489,
+          "global_end": 143.149
+        },
+        {
+          "word": "kilometers",
+          "start": 1.68,
+          "end": 1.94,
+          "global_start": 143.149,
+          "global_end": 143.409
+        },
+        {
+          "word": "from",
+          "start": 1.94,
+          "end": 2.6,
+          "global_start": 143.409,
+          "global_end": 144.069
+        },
+        {
+          "word": "Earth,",
+          "start": 2.6,
+          "end": 2.9,
+          "global_start": 144.069,
+          "global_end": 144.369
+        },
+        {
+          "word": "Voyager",
+          "start": 3.84,
+          "end": 3.88,
+          "global_start": 145.309,
+          "global_end": 145.349
+        },
+        {
+          "word": "1",
+          "start": 3.88,
+          "end": 4.36,
+          "global_start": 145.349,
+          "global_end": 145.829
+        },
+        {
+          "word": "transmits",
+          "start": 4.36,
+          "end": 5.2,
+          "global_start": 145.829,
+          "global_end": 146.669
+        },
+        {
+          "word": "telemetry",
+          "start": 5.2,
+          "end": 5.76,
+          "global_start": 146.669,
+          "global_end": 147.229
+        },
+        {
+          "word": "using",
+          "start": 5.76,
+          "end": 6.36,
+          "global_start": 147.229,
+          "global_end": 147.829
+        },
+        {
+          "word": "a",
+          "start": 6.36,
+          "end": 6.5,
+          "global_start": 147.829,
+          "global_end": 147.969
+        },
+        {
+          "word": "22",
+          "start": 6.5,
+          "end": 6.84,
+          "global_start": 147.969,
+          "global_end": 148.309
+        },
+        {
+          "word": "-watt",
+          "start": 6.84,
+          "end": 7.44,
+          "global_start": 148.309,
+          "global_end": 148.909
+        },
+        {
+          "word": "radio",
+          "start": 7.44,
+          "end": 7.62,
+          "global_start": 148.909,
+          "global_end": 149.089
+        },
+        {
+          "word": "transmitter,",
+          "start": 7.62,
+          "end": 8.24,
+          "global_start": 149.089,
+          "global_end": 149.709
+        },
+        {
+          "word": "comparable",
+          "start": 8.9,
+          "end": 9.22,
+          "global_start": 150.369,
+          "global_end": 150.689
+        },
+        {
+          "word": "to",
+          "start": 9.22,
+          "end": 9.54,
+          "global_start": 150.689,
+          "global_end": 151.009
+        },
+        {
+          "word": "a",
+          "start": 9.54,
+          "end": 9.64,
+          "global_start": 151.009,
+          "global_end": 151.109
+        },
+        {
+          "word": "refrigerator",
+          "start": 9.64,
+          "end": 10.08,
+          "global_start": 151.109,
+          "global_end": 151.549
+        },
+        {
+          "word": "light",
+          "start": 10.08,
+          "end": 10.5,
+          "global_start": 151.549,
+          "global_end": 151.969
+        },
+        {
+          "word": "bulb.",
+          "start": 10.5,
+          "end": 10.76,
+          "global_start": 151.969,
+          "global_end": 152.229
+        },
+        {
+          "word": "Radio",
+          "start": 11.62,
+          "end": 11.82,
+          "global_start": 153.089,
+          "global_end": 153.289
+        },
+        {
+          "word": "waves",
+          "start": 11.82,
+          "end": 12.28,
+          "global_start": 153.289,
+          "global_end": 153.749
+        },
+        {
+          "word": "traveling",
+          "start": 12.28,
+          "end": 12.84,
+          "global_start": 153.749,
+          "global_end": 154.309
+        },
+        {
+          "word": "at",
+          "start": 12.84,
+          "end": 13.16,
+          "global_start": 154.309,
+          "global_end": 154.629
+        },
+        {
+          "word": "light",
+          "start": 13.16,
+          "end": 13.34,
+          "global_start": 154.629,
+          "global_end": 154.809
+        },
+        {
+          "word": "speed",
+          "start": 13.34,
+          "end": 13.76,
+          "global_start": 154.809,
+          "global_end": 155.229
+        },
+        {
+          "word": "require",
+          "start": 13.76,
+          "end": 14.46,
+          "global_start": 155.229,
+          "global_end": 155.929
+        },
+        {
+          "word": "more",
+          "start": 14.46,
+          "end": 14.98,
+          "global_start": 155.929,
+          "global_end": 156.449
+        },
+        {
+          "word": "than",
+          "start": 14.98,
+          "end": 15.16,
+          "global_start": 156.449,
+          "global_end": 156.629
+        },
+        {
+          "word": "22",
+          "start": 15.16,
+          "end": 15.54,
+          "global_start": 156.629,
+          "global_end": 157.009
+        },
+        {
+          "word": "hours",
+          "start": 15.54,
+          "end": 16.12,
+          "global_start": 157.009,
+          "global_end": 157.589
+        },
+        {
+          "word": "each",
+          "start": 16.12,
+          "end": 16.46,
+          "global_start": 157.589,
+          "global_end": 157.929
+        },
+        {
+          "word": "way",
+          "start": 16.46,
+          "end": 16.74,
+          "global_start": 157.929,
+          "global_end": 158.209
+        },
+        {
+          "word": "between",
+          "start": 16.74,
+          "end": 17.04,
+          "global_start": 158.209,
+          "global_end": 158.509
+        },
+        {
+          "word": "Pasadena",
+          "start": 17.04,
+          "end": 17.46,
+          "global_start": 158.509,
+          "global_end": 158.929
+        },
+        {
+          "word": "and",
+          "start": 17.46,
+          "end": 17.94,
+          "global_start": 158.929,
+          "global_end": 159.409
+        },
+        {
+          "word": "the",
+          "start": 17.94,
+          "end": 18.04,
+          "global_start": 159.409,
+          "global_end": 159.509
+        },
+        {
+          "word": "spacecraft.",
+          "start": 18.04,
+          "end": 18.28,
+          "global_start": 159.509,
+          "global_end": 159.749
+        },
+        {
+          "word": "Catching",
+          "start": 19.48,
+          "end": 19.8,
+          "global_start": 160.949,
+          "global_end": 161.269
+        },
+        {
+          "word": "that",
+          "start": 19.8,
+          "end": 20.04,
+          "global_start": 161.269,
+          "global_end": 161.509
+        },
+        {
+          "word": "whisper",
+          "start": 20.04,
+          "end": 20.28,
+          "global_start": 161.509,
+          "global_end": 161.749
+        },
+        {
+          "word": "requires",
+          "start": 20.28,
+          "end": 20.88,
+          "global_start": 161.749,
+          "global_end": 162.349
+        },
+        {
+          "word": "giant",
+          "start": 20.88,
+          "end": 21.48,
+          "global_start": 162.349,
+          "global_end": 162.949
+        },
+        {
+          "word": "70",
+          "start": 21.48,
+          "end": 22.02,
+          "global_start": 162.949,
+          "global_end": 163.489
+        },
+        {
+          "word": "-meter",
+          "start": 22.02,
+          "end": 22.4,
+          "global_start": 163.489,
+          "global_end": 163.869
+        },
+        {
+          "word": "dishes",
+          "start": 22.4,
+          "end": 22.74,
+          "global_start": 163.869,
+          "global_end": 164.209
+        },
+        {
+          "word": "of",
+          "start": 22.74,
+          "end": 23.2,
+          "global_start": 164.209,
+          "global_end": 164.669
+        },
+        {
+          "word": "NASA",
+          "start": 23.2,
+          "end": 23.42,
+          "global_start": 164.669,
+          "global_end": 164.889
+        },
+        {
+          "word": "Deep",
+          "start": 23.42,
+          "end": 23.84,
+          "global_start": 164.889,
+          "global_end": 165.309
+        },
+        {
+          "word": "Space",
+          "start": 23.84,
+          "end": 24.22,
+          "global_start": 165.309,
+          "global_end": 165.689
+        },
+        {
+          "word": "Network",
+          "start": 24.22,
+          "end": 24.58,
+          "global_start": 165.689,
+          "global_end": 166.049
+        },
+        {
+          "word": "in",
+          "start": 24.58,
+          "end": 24.88,
+          "global_start": 166.049,
+          "global_end": 166.349
+        },
+        {
+          "word": "California,",
+          "start": 24.88,
+          "end": 25.3,
+          "global_start": 166.349,
+          "global_end": 166.769
+        },
+        {
+          "word": "Spain",
+          "start": 26.14,
+          "end": 26.44,
+          "global_start": 167.609,
+          "global_end": 167.909
+        },
+        {
+          "word": "and",
+          "start": 26.44,
+          "end": 27.0,
+          "global_start": 167.909,
+          "global_end": 168.469
+        },
+        {
+          "word": "Australia.",
+          "start": 27.0,
+          "end": 27.4,
+          "global_start": 168.469,
+          "global_end": 168.869
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_7.wav",
+      "start_sec": 169.507,
+      "end_sec": 195.881,
+      "duration_sec": 26.374,
+      "narration": "Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics. Each Voyager draws power from three radioisotope thermoelectric generators fueled by decaying plutonium-238 oxide. Losing roughly four watts of output each year, engineers carefully shut down heaters and non-essential instruments to stretch the mission toward 2030.",
+      "segments": [
+        {
+          "text": "Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics.",
+          "start": 0.0,
+          "end": 5.62,
+          "global_start": 169.507,
+          "global_end": 175.127
+        },
+        {
+          "text": "Each Voyager draws power from three radioisotope thermoelectric generators",
+          "start": 6.8,
+          "end": 11.16,
+          "global_start": 176.307,
+          "global_end": 180.667
+        },
+        {
+          "text": "fueled by decaying plutonium-238 oxide. Losing roughly four watts of output each year,",
+          "start": 11.84,
+          "end": 18.84,
+          "global_start": 181.347,
+          "global_end": 188.347
+        },
+        {
+          "text": "engineers carefully shut down heaters and nonessential instruments to stretch the mission",
+          "start": 19.34,
+          "end": 24.24,
+          "global_start": 188.847,
+          "global_end": 193.747
+        },
+        {
+          "text": "toward 2030.",
+          "start": 24.24,
+          "end": 25.8,
+          "global_start": 193.747,
+          "global_end": 195.307
+        }
+      ],
+      "words": [
+        {
+          "word": "Far",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 169.507,
+          "global_end": 169.727
+        },
+        {
+          "word": "beyond",
+          "start": 0.22,
+          "end": 0.58,
+          "global_start": 169.727,
+          "global_end": 170.087
+        },
+        {
+          "word": "Mars,",
+          "start": 0.58,
+          "end": 0.9,
+          "global_start": 170.087,
+          "global_end": 170.407
+        },
+        {
+          "word": "sunlight",
+          "start": 1.56,
+          "end": 1.94,
+          "global_start": 171.067,
+          "global_end": 171.447
+        },
+        {
+          "word": "is",
+          "start": 1.94,
+          "end": 2.24,
+          "global_start": 171.447,
+          "global_end": 171.747
+        },
+        {
+          "word": "far",
+          "start": 2.24,
+          "end": 2.48,
+          "global_start": 171.747,
+          "global_end": 171.987
+        },
+        {
+          "word": "too",
+          "start": 2.48,
+          "end": 2.8,
+          "global_start": 171.987,
+          "global_end": 172.307
+        },
+        {
+          "word": "dim",
+          "start": 2.8,
+          "end": 3.1,
+          "global_start": 172.307,
+          "global_end": 172.607
+        },
+        {
+          "word": "for",
+          "start": 3.1,
+          "end": 3.34,
+          "global_start": 172.607,
+          "global_end": 172.847
+        },
+        {
+          "word": "solar",
+          "start": 3.34,
+          "end": 3.62,
+          "global_start": 172.847,
+          "global_end": 173.127
+        },
+        {
+          "word": "panels",
+          "start": 3.62,
+          "end": 4.02,
+          "global_start": 173.127,
+          "global_end": 173.527
+        },
+        {
+          "word": "to",
+          "start": 4.02,
+          "end": 4.3,
+          "global_start": 173.527,
+          "global_end": 173.807
+        },
+        {
+          "word": "run",
+          "start": 4.3,
+          "end": 4.48,
+          "global_start": 173.807,
+          "global_end": 173.987
+        },
+        {
+          "word": "spacecraft",
+          "start": 4.48,
+          "end": 4.86,
+          "global_start": 173.987,
+          "global_end": 174.367
+        },
+        {
+          "word": "electronics.",
+          "start": 4.86,
+          "end": 5.62,
+          "global_start": 174.367,
+          "global_end": 175.127
+        },
+        {
+          "word": "Each",
+          "start": 6.8,
+          "end": 6.82,
+          "global_start": 176.307,
+          "global_end": 176.327
+        },
+        {
+          "word": "Voyager",
+          "start": 6.82,
+          "end": 7.2,
+          "global_start": 176.327,
+          "global_end": 176.707
+        },
+        {
+          "word": "draws",
+          "start": 7.2,
+          "end": 7.74,
+          "global_start": 176.707,
+          "global_end": 177.247
+        },
+        {
+          "word": "power",
+          "start": 7.74,
+          "end": 8.06,
+          "global_start": 177.247,
+          "global_end": 177.567
+        },
+        {
+          "word": "from",
+          "start": 8.06,
+          "end": 8.46,
+          "global_start": 177.567,
+          "global_end": 177.967
+        },
+        {
+          "word": "three",
+          "start": 8.46,
+          "end": 8.74,
+          "global_start": 177.967,
+          "global_end": 178.247
+        },
+        {
+          "word": "radioisotope",
+          "start": 8.74,
+          "end": 9.98,
+          "global_start": 178.247,
+          "global_end": 179.487
+        },
+        {
+          "word": "thermoelectric",
+          "start": 9.98,
+          "end": 10.76,
+          "global_start": 179.487,
+          "global_end": 180.267
+        },
+        {
+          "word": "generators",
+          "start": 10.76,
+          "end": 11.16,
+          "global_start": 180.267,
+          "global_end": 180.667
+        },
+        {
+          "word": "fueled",
+          "start": 11.7,
+          "end": 12.06,
+          "global_start": 181.207,
+          "global_end": 181.567
+        },
+        {
+          "word": "by",
+          "start": 12.06,
+          "end": 12.44,
+          "global_start": 181.567,
+          "global_end": 181.947
+        },
+        {
+          "word": "decaying",
+          "start": 12.44,
+          "end": 12.8,
+          "global_start": 181.947,
+          "global_end": 182.307
+        },
+        {
+          "word": "plutonium",
+          "start": 12.8,
+          "end": 13.16,
+          "global_start": 182.307,
+          "global_end": 182.667
+        },
+        {
+          "word": "-238",
+          "start": 13.16,
+          "end": 14.38,
+          "global_start": 182.667,
+          "global_end": 183.887
+        },
+        {
+          "word": "oxide.",
+          "start": 14.38,
+          "end": 15.02,
+          "global_start": 183.887,
+          "global_end": 184.527
+        },
+        {
+          "word": "Losing",
+          "start": 16.22,
+          "end": 16.5,
+          "global_start": 185.727,
+          "global_end": 186.007
+        },
+        {
+          "word": "roughly",
+          "start": 16.5,
+          "end": 16.76,
+          "global_start": 186.007,
+          "global_end": 186.267
+        },
+        {
+          "word": "four",
+          "start": 16.76,
+          "end": 17.26,
+          "global_start": 186.267,
+          "global_end": 186.767
+        },
+        {
+          "word": "watts",
+          "start": 17.26,
+          "end": 17.56,
+          "global_start": 186.767,
+          "global_end": 187.067
+        },
+        {
+          "word": "of",
+          "start": 17.56,
+          "end": 17.8,
+          "global_start": 187.067,
+          "global_end": 187.307
+        },
+        {
+          "word": "output",
+          "start": 17.8,
+          "end": 18.14,
+          "global_start": 187.307,
+          "global_end": 187.647
+        },
+        {
+          "word": "each",
+          "start": 18.14,
+          "end": 18.46,
+          "global_start": 187.647,
+          "global_end": 187.967
+        },
+        {
+          "word": "year,",
+          "start": 18.46,
+          "end": 18.84,
+          "global_start": 187.967,
+          "global_end": 188.347
+        },
+        {
+          "word": "engineers",
+          "start": 19.34,
+          "end": 19.68,
+          "global_start": 188.847,
+          "global_end": 189.187
+        },
+        {
+          "word": "carefully",
+          "start": 19.68,
+          "end": 20.42,
+          "global_start": 189.187,
+          "global_end": 189.927
+        },
+        {
+          "word": "shut",
+          "start": 20.42,
+          "end": 20.7,
+          "global_start": 189.927,
+          "global_end": 190.207
+        },
+        {
+          "word": "down",
+          "start": 20.7,
+          "end": 21.04,
+          "global_start": 190.207,
+          "global_end": 190.547
+        },
+        {
+          "word": "heaters",
+          "start": 21.04,
+          "end": 21.62,
+          "global_start": 190.547,
+          "global_end": 191.127
+        },
+        {
+          "word": "and",
+          "start": 21.62,
+          "end": 22.04,
+          "global_start": 191.127,
+          "global_end": 191.547
+        },
+        {
+          "word": "nonessential",
+          "start": 22.04,
+          "end": 22.56,
+          "global_start": 191.547,
+          "global_end": 192.067
+        },
+        {
+          "word": "instruments",
+          "start": 22.56,
+          "end": 23.04,
+          "global_start": 192.067,
+          "global_end": 192.547
+        },
+        {
+          "word": "to",
+          "start": 23.04,
+          "end": 23.48,
+          "global_start": 192.547,
+          "global_end": 192.987
+        },
+        {
+          "word": "stretch",
+          "start": 23.48,
+          "end": 23.7,
+          "global_start": 192.987,
+          "global_end": 193.207
+        },
+        {
+          "word": "the",
+          "start": 23.7,
+          "end": 23.96,
+          "global_start": 193.207,
+          "global_end": 193.467
+        },
+        {
+          "word": "mission",
+          "start": 23.96,
+          "end": 24.24,
+          "global_start": 193.467,
+          "global_end": 193.747
+        },
+        {
+          "word": "toward",
+          "start": 24.24,
+          "end": 24.74,
+          "global_start": 193.747,
+          "global_end": 194.247
+        },
+        {
+          "word": "2030.",
+          "start": 24.74,
+          "end": 25.8,
+          "global_start": 194.247,
+          "global_end": 195.307
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_8.wav",
+      "start_sec": 195.881,
+      "end_sec": 228.883,
+      "duration_sec": 33.002,
+      "narration": "Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a modern smartphone. High-speed science measurements were originally stored on an eight-track digital magnetic tape recorder before being beamed home. When a telemetry chip glitched in November 2023, engineers patched 47-year-old assembly code from Earth and restored full science data by June 2024.",
+      "segments": [
+        {
+          "text": "Each probe operates on three dual-redundant onboard computers,",
+          "start": 0.0,
+          "end": 3.64,
+          "global_start": 195.881,
+          "global_end": 199.521
+        },
+        {
+          "text": "with roughly 69 kilobytes of total memory,",
+          "start": 4.46,
+          "end": 7.08,
+          "global_start": 200.341,
+          "global_end": 202.961
+        },
+        {
+          "text": "millions of times smaller than a modern smartphone.",
+          "start": 7.72,
+          "end": 10.36,
+          "global_start": 203.601,
+          "global_end": 206.241
+        },
+        {
+          "text": "High-speed science measurements were originally stored",
+          "start": 11.58,
+          "end": 14.42,
+          "global_start": 207.461,
+          "global_end": 210.301
+        },
+        {
+          "text": "on an eight-track digital magnetic tape recorder",
+          "start": 14.42,
+          "end": 17.58,
+          "global_start": 210.301,
+          "global_end": 213.461
+        },
+        {
+          "text": "before being beamed home.",
+          "start": 18.08,
+          "end": 19.28,
+          "global_start": 213.961,
+          "global_end": 215.161
+        },
+        {
+          "text": "When a telemetry chip glitched in November 2023,",
+          "start": 19.84,
+          "end": 23.32,
+          "global_start": 215.721,
+          "global_end": 219.201
+        },
+        {
+          "text": "engineers patched 47-year-old assembly code from Earth",
+          "start": 23.86,
+          "end": 27.96,
+          "global_start": 219.741,
+          "global_end": 223.841
+        },
+        {
+          "text": "and restored full science data by June 2024.",
+          "start": 27.96,
+          "end": 32.14,
+          "global_start": 223.841,
+          "global_end": 228.021
+        }
+      ],
+      "words": [
+        {
+          "word": "Each",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 195.881,
+          "global_end": 196.081
+        },
+        {
+          "word": "probe",
+          "start": 0.2,
+          "end": 0.46,
+          "global_start": 196.081,
+          "global_end": 196.341
+        },
+        {
+          "word": "operates",
+          "start": 0.46,
+          "end": 1.04,
+          "global_start": 196.341,
+          "global_end": 196.921
+        },
+        {
+          "word": "on",
+          "start": 1.04,
+          "end": 1.34,
+          "global_start": 196.921,
+          "global_end": 197.221
+        },
+        {
+          "word": "three",
+          "start": 1.34,
+          "end": 1.7,
+          "global_start": 197.221,
+          "global_end": 197.581
+        },
+        {
+          "word": "dual",
+          "start": 1.7,
+          "end": 2.06,
+          "global_start": 197.581,
+          "global_end": 197.941
+        },
+        {
+          "word": "-redundant",
+          "start": 2.06,
+          "end": 2.7,
+          "global_start": 197.941,
+          "global_end": 198.581
+        },
+        {
+          "word": "onboard",
+          "start": 2.7,
+          "end": 2.94,
+          "global_start": 198.581,
+          "global_end": 198.821
+        },
+        {
+          "word": "computers,",
+          "start": 2.94,
+          "end": 3.64,
+          "global_start": 198.821,
+          "global_end": 199.521
+        },
+        {
+          "word": "with",
+          "start": 4.46,
+          "end": 4.48,
+          "global_start": 200.341,
+          "global_end": 200.361
+        },
+        {
+          "word": "roughly",
+          "start": 4.48,
+          "end": 4.68,
+          "global_start": 200.361,
+          "global_end": 200.561
+        },
+        {
+          "word": "69",
+          "start": 4.68,
+          "end": 5.34,
+          "global_start": 200.561,
+          "global_end": 201.221
+        },
+        {
+          "word": "kilobytes",
+          "start": 5.34,
+          "end": 6.24,
+          "global_start": 201.221,
+          "global_end": 202.121
+        },
+        {
+          "word": "of",
+          "start": 6.24,
+          "end": 6.34,
+          "global_start": 202.121,
+          "global_end": 202.221
+        },
+        {
+          "word": "total",
+          "start": 6.34,
+          "end": 6.58,
+          "global_start": 202.221,
+          "global_end": 202.461
+        },
+        {
+          "word": "memory,",
+          "start": 6.58,
+          "end": 7.08,
+          "global_start": 202.461,
+          "global_end": 202.961
+        },
+        {
+          "word": "millions",
+          "start": 7.72,
+          "end": 8.1,
+          "global_start": 203.601,
+          "global_end": 203.981
+        },
+        {
+          "word": "of",
+          "start": 8.1,
+          "end": 8.38,
+          "global_start": 203.981,
+          "global_end": 204.261
+        },
+        {
+          "word": "times",
+          "start": 8.38,
+          "end": 8.62,
+          "global_start": 204.261,
+          "global_end": 204.501
+        },
+        {
+          "word": "smaller",
+          "start": 8.62,
+          "end": 9.14,
+          "global_start": 204.501,
+          "global_end": 205.021
+        },
+        {
+          "word": "than",
+          "start": 9.14,
+          "end": 9.54,
+          "global_start": 205.021,
+          "global_end": 205.421
+        },
+        {
+          "word": "a",
+          "start": 9.54,
+          "end": 9.62,
+          "global_start": 205.421,
+          "global_end": 205.501
+        },
+        {
+          "word": "modern",
+          "start": 9.62,
+          "end": 9.94,
+          "global_start": 205.501,
+          "global_end": 205.821
+        },
+        {
+          "word": "smartphone.",
+          "start": 9.94,
+          "end": 10.36,
+          "global_start": 205.821,
+          "global_end": 206.241
+        },
+        {
+          "word": "High",
+          "start": 11.58,
+          "end": 11.82,
+          "global_start": 207.461,
+          "global_end": 207.701
+        },
+        {
+          "word": "-speed",
+          "start": 11.82,
+          "end": 12.14,
+          "global_start": 207.701,
+          "global_end": 208.021
+        },
+        {
+          "word": "science",
+          "start": 12.14,
+          "end": 12.62,
+          "global_start": 208.021,
+          "global_end": 208.501
+        },
+        {
+          "word": "measurements",
+          "start": 12.62,
+          "end": 13.04,
+          "global_start": 208.501,
+          "global_end": 208.921
+        },
+        {
+          "word": "were",
+          "start": 13.04,
+          "end": 13.46,
+          "global_start": 208.921,
+          "global_end": 209.341
+        },
+        {
+          "word": "originally",
+          "start": 13.46,
+          "end": 14.02,
+          "global_start": 209.341,
+          "global_end": 209.901
+        },
+        {
+          "word": "stored",
+          "start": 14.02,
+          "end": 14.42,
+          "global_start": 209.901,
+          "global_end": 210.301
+        },
+        {
+          "word": "on",
+          "start": 14.42,
+          "end": 14.88,
+          "global_start": 210.301,
+          "global_end": 210.761
+        },
+        {
+          "word": "an",
+          "start": 14.88,
+          "end": 14.98,
+          "global_start": 210.761,
+          "global_end": 210.861
+        },
+        {
+          "word": "eight",
+          "start": 14.98,
+          "end": 15.28,
+          "global_start": 210.861,
+          "global_end": 211.161
+        },
+        {
+          "word": "-track",
+          "start": 15.28,
+          "end": 15.68,
+          "global_start": 211.161,
+          "global_end": 211.561
+        },
+        {
+          "word": "digital",
+          "start": 15.68,
+          "end": 16.18,
+          "global_start": 211.561,
+          "global_end": 212.061
+        },
+        {
+          "word": "magnetic",
+          "start": 16.18,
+          "end": 16.56,
+          "global_start": 212.061,
+          "global_end": 212.441
+        },
+        {
+          "word": "tape",
+          "start": 16.56,
+          "end": 17.1,
+          "global_start": 212.441,
+          "global_end": 212.981
+        },
+        {
+          "word": "recorder",
+          "start": 17.1,
+          "end": 17.58,
+          "global_start": 212.981,
+          "global_end": 213.461
+        },
+        {
+          "word": "before",
+          "start": 17.84,
+          "end": 18.24,
+          "global_start": 213.721,
+          "global_end": 214.121
+        },
+        {
+          "word": "being",
+          "start": 18.24,
+          "end": 18.56,
+          "global_start": 214.121,
+          "global_end": 214.441
+        },
+        {
+          "word": "beamed",
+          "start": 18.56,
+          "end": 19.08,
+          "global_start": 214.441,
+          "global_end": 214.961
+        },
+        {
+          "word": "home.",
+          "start": 19.08,
+          "end": 19.28,
+          "global_start": 214.961,
+          "global_end": 215.161
+        },
+        {
+          "word": "When",
+          "start": 19.84,
+          "end": 20.04,
+          "global_start": 215.721,
+          "global_end": 215.921
+        },
+        {
+          "word": "a",
+          "start": 20.04,
+          "end": 20.12,
+          "global_start": 215.921,
+          "global_end": 216.001
+        },
+        {
+          "word": "telemetry",
+          "start": 20.12,
+          "end": 20.52,
+          "global_start": 216.001,
+          "global_end": 216.401
+        },
+        {
+          "word": "chip",
+          "start": 20.52,
+          "end": 20.94,
+          "global_start": 216.401,
+          "global_end": 216.821
+        },
+        {
+          "word": "glitched",
+          "start": 20.94,
+          "end": 21.32,
+          "global_start": 216.821,
+          "global_end": 217.201
+        },
+        {
+          "word": "in",
+          "start": 21.32,
+          "end": 21.46,
+          "global_start": 217.201,
+          "global_end": 217.341
+        },
+        {
+          "word": "November",
+          "start": 21.46,
+          "end": 21.72,
+          "global_start": 217.341,
+          "global_end": 217.601
+        },
+        {
+          "word": "2023,",
+          "start": 21.72,
+          "end": 23.32,
+          "global_start": 217.601,
+          "global_end": 219.201
+        },
+        {
+          "word": "engineers",
+          "start": 23.86,
+          "end": 24.34,
+          "global_start": 219.741,
+          "global_end": 220.221
+        },
+        {
+          "word": "patched",
+          "start": 24.34,
+          "end": 24.84,
+          "global_start": 220.221,
+          "global_end": 220.721
+        },
+        {
+          "word": "47",
+          "start": 24.84,
+          "end": 25.48,
+          "global_start": 220.721,
+          "global_end": 221.361
+        },
+        {
+          "word": "-year",
+          "start": 25.48,
+          "end": 26.24,
+          "global_start": 221.361,
+          "global_end": 222.121
+        },
+        {
+          "word": "-old",
+          "start": 26.24,
+          "end": 26.54,
+          "global_start": 222.121,
+          "global_end": 222.421
+        },
+        {
+          "word": "assembly",
+          "start": 26.54,
+          "end": 26.82,
+          "global_start": 222.421,
+          "global_end": 222.701
+        },
+        {
+          "word": "code",
+          "start": 26.82,
+          "end": 27.3,
+          "global_start": 222.701,
+          "global_end": 223.181
+        },
+        {
+          "word": "from",
+          "start": 27.3,
+          "end": 27.68,
+          "global_start": 223.181,
+          "global_end": 223.561
+        },
+        {
+          "word": "Earth",
+          "start": 27.68,
+          "end": 27.96,
+          "global_start": 223.561,
+          "global_end": 223.841
+        },
+        {
+          "word": "and",
+          "start": 27.96,
+          "end": 28.7,
+          "global_start": 223.841,
+          "global_end": 224.581
+        },
+        {
+          "word": "restored",
+          "start": 28.7,
+          "end": 29.04,
+          "global_start": 224.581,
+          "global_end": 224.921
+        },
+        {
+          "word": "full",
+          "start": 29.04,
+          "end": 29.46,
+          "global_start": 224.921,
+          "global_end": 225.341
+        },
+        {
+          "word": "science",
+          "start": 29.46,
+          "end": 30.0,
+          "global_start": 225.341,
+          "global_end": 225.881
+        },
+        {
+          "word": "data",
+          "start": 30.0,
+          "end": 30.36,
+          "global_start": 225.881,
+          "global_end": 226.241
+        },
+        {
+          "word": "by",
+          "start": 30.36,
+          "end": 30.76,
+          "global_start": 226.241,
+          "global_end": 226.641
+        },
+        {
+          "word": "June",
+          "start": 30.76,
+          "end": 31.08,
+          "global_start": 226.641,
+          "global_end": 226.961
+        },
+        {
+          "word": "2024.",
+          "start": 31.08,
+          "end": 32.14,
+          "global_start": 226.961,
+          "global_end": 228.021
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_9.wav",
+      "start_sec": 228.883,
+      "end_sec": 263.101,
+      "duration_sec": 34.218,
+      "narration": "Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cover. Curated in 1977 by a committee chaired by Carl Sagan, it holds 115 encoded photographs, natural Earth sounds, greetings in 55 languages, and 90 minutes of global music. Electroplated uranium-238 on the jacket acts as a radioactive clock lasting billions of years.",
+      "segments": [
+        {
+          "text": "bolted onto each spacecraft's exterior frame,",
+          "start": 0.0,
+          "end": 2.88,
+          "global_start": 228.883,
+          "global_end": 231.763
+        },
+        {
+          "text": "sits a 12-inch gold-plated copper phonograph record,",
+          "start": 3.36,
+          "end": 7.0,
+          "global_start": 232.243,
+          "global_end": 235.883
+        },
+        {
+          "text": "sealed inside a protective aluminum cover,",
+          "start": 7.52,
+          "end": 10.04,
+          "global_start": 236.403,
+          "global_end": 238.923
+        },
+        {
+          "text": "curated in 1977 by a committee chaired by Carl Sagan.",
+          "start": 10.44,
+          "end": 14.76,
+          "global_start": 239.323,
+          "global_end": 243.643
+        },
+        {
+          "text": "It holds 115 encoded photographs, natural earth sounds,",
+          "start": 15.42,
+          "end": 20.08,
+          "global_start": 244.303,
+          "global_end": 248.963
+        },
+        {
+          "text": "greetings in 55 languages, and 90 minutes of global music.",
+          "start": 20.9,
+          "end": 25.02,
+          "global_start": 249.783,
+          "global_end": 253.903
+        },
+        {
+          "text": "Electroplated Uranium 238 on the jacket acts as a radioactive clock",
+          "start": 25.74,
+          "end": 31.62,
+          "global_start": 254.623,
+          "global_end": 260.503
+        },
+        {
+          "text": "lasting billions of years.",
+          "start": 32.22,
+          "end": 33.6,
+          "global_start": 261.103,
+          "global_end": 262.483
+        }
+      ],
+      "words": [
+        {
+          "word": "bolted",
+          "start": 0.0,
+          "end": 0.4,
+          "global_start": 228.883,
+          "global_end": 229.283
+        },
+        {
+          "word": "onto",
+          "start": 0.4,
+          "end": 0.66,
+          "global_start": 229.283,
+          "global_end": 229.543
+        },
+        {
+          "word": "each",
+          "start": 0.66,
+          "end": 1.06,
+          "global_start": 229.543,
+          "global_end": 229.943
+        },
+        {
+          "word": "spacecraft's",
+          "start": 1.06,
+          "end": 1.98,
+          "global_start": 229.943,
+          "global_end": 230.863
+        },
+        {
+          "word": "exterior",
+          "start": 1.98,
+          "end": 2.34,
+          "global_start": 230.863,
+          "global_end": 231.223
+        },
+        {
+          "word": "frame,",
+          "start": 2.34,
+          "end": 2.88,
+          "global_start": 231.223,
+          "global_end": 231.763
+        },
+        {
+          "word": "sits",
+          "start": 3.36,
+          "end": 3.66,
+          "global_start": 232.243,
+          "global_end": 232.543
+        },
+        {
+          "word": "a",
+          "start": 3.66,
+          "end": 3.88,
+          "global_start": 232.543,
+          "global_end": 232.763
+        },
+        {
+          "word": "12",
+          "start": 3.88,
+          "end": 4.12,
+          "global_start": 232.763,
+          "global_end": 233.003
+        },
+        {
+          "word": "-inch",
+          "start": 4.12,
+          "end": 4.6,
+          "global_start": 233.003,
+          "global_end": 233.483
+        },
+        {
+          "word": "gold",
+          "start": 4.6,
+          "end": 4.94,
+          "global_start": 233.483,
+          "global_end": 233.823
+        },
+        {
+          "word": "-plated",
+          "start": 4.94,
+          "end": 5.5,
+          "global_start": 233.823,
+          "global_end": 234.383
+        },
+        {
+          "word": "copper",
+          "start": 5.5,
+          "end": 5.78,
+          "global_start": 234.383,
+          "global_end": 234.663
+        },
+        {
+          "word": "phonograph",
+          "start": 5.78,
+          "end": 6.56,
+          "global_start": 234.663,
+          "global_end": 235.443
+        },
+        {
+          "word": "record,",
+          "start": 6.56,
+          "end": 7.0,
+          "global_start": 235.443,
+          "global_end": 235.883
+        },
+        {
+          "word": "sealed",
+          "start": 7.52,
+          "end": 7.78,
+          "global_start": 236.403,
+          "global_end": 236.663
+        },
+        {
+          "word": "inside",
+          "start": 7.78,
+          "end": 8.26,
+          "global_start": 236.663,
+          "global_end": 237.143
+        },
+        {
+          "word": "a",
+          "start": 8.26,
+          "end": 8.64,
+          "global_start": 237.143,
+          "global_end": 237.523
+        },
+        {
+          "word": "protective",
+          "start": 8.64,
+          "end": 8.92,
+          "global_start": 237.523,
+          "global_end": 237.803
+        },
+        {
+          "word": "aluminum",
+          "start": 8.92,
+          "end": 9.5,
+          "global_start": 237.803,
+          "global_end": 238.383
+        },
+        {
+          "word": "cover,",
+          "start": 9.5,
+          "end": 10.04,
+          "global_start": 238.383,
+          "global_end": 238.923
+        },
+        {
+          "word": "curated",
+          "start": 10.44,
+          "end": 10.88,
+          "global_start": 239.323,
+          "global_end": 239.763
+        },
+        {
+          "word": "in",
+          "start": 10.88,
+          "end": 11.18,
+          "global_start": 239.763,
+          "global_end": 240.063
+        },
+        {
+          "word": "1977",
+          "start": 11.18,
+          "end": 12.08,
+          "global_start": 240.063,
+          "global_end": 240.963
+        },
+        {
+          "word": "by",
+          "start": 12.08,
+          "end": 13.06,
+          "global_start": 240.963,
+          "global_end": 241.943
+        },
+        {
+          "word": "a",
+          "start": 13.06,
+          "end": 13.16,
+          "global_start": 241.943,
+          "global_end": 242.043
+        },
+        {
+          "word": "committee",
+          "start": 13.16,
+          "end": 13.4,
+          "global_start": 242.043,
+          "global_end": 242.283
+        },
+        {
+          "word": "chaired",
+          "start": 13.4,
+          "end": 13.84,
+          "global_start": 242.283,
+          "global_end": 242.723
+        },
+        {
+          "word": "by",
+          "start": 13.84,
+          "end": 14.12,
+          "global_start": 242.723,
+          "global_end": 243.003
+        },
+        {
+          "word": "Carl",
+          "start": 14.12,
+          "end": 14.44,
+          "global_start": 243.003,
+          "global_end": 243.323
+        },
+        {
+          "word": "Sagan.",
+          "start": 14.44,
+          "end": 14.76,
+          "global_start": 243.323,
+          "global_end": 243.643
+        },
+        {
+          "word": "It",
+          "start": 15.42,
+          "end": 15.62,
+          "global_start": 244.303,
+          "global_end": 244.503
+        },
+        {
+          "word": "holds",
+          "start": 15.62,
+          "end": 15.82,
+          "global_start": 244.503,
+          "global_end": 244.703
+        },
+        {
+          "word": "115",
+          "start": 15.82,
+          "end": 16.84,
+          "global_start": 244.703,
+          "global_end": 245.723
+        },
+        {
+          "word": "encoded",
+          "start": 16.84,
+          "end": 17.26,
+          "global_start": 245.723,
+          "global_end": 246.143
+        },
+        {
+          "word": "photographs,",
+          "start": 17.26,
+          "end": 18.18,
+          "global_start": 246.143,
+          "global_end": 247.063
+        },
+        {
+          "word": "natural",
+          "start": 18.88,
+          "end": 19.28,
+          "global_start": 247.763,
+          "global_end": 248.163
+        },
+        {
+          "word": "earth",
+          "start": 19.28,
+          "end": 19.64,
+          "global_start": 248.163,
+          "global_end": 248.523
+        },
+        {
+          "word": "sounds,",
+          "start": 19.64,
+          "end": 20.08,
+          "global_start": 248.523,
+          "global_end": 248.963
+        },
+        {
+          "word": "greetings",
+          "start": 20.9,
+          "end": 21.18,
+          "global_start": 249.783,
+          "global_end": 250.063
+        },
+        {
+          "word": "in",
+          "start": 21.18,
+          "end": 21.36,
+          "global_start": 250.063,
+          "global_end": 250.243
+        },
+        {
+          "word": "55",
+          "start": 21.36,
+          "end": 21.72,
+          "global_start": 250.243,
+          "global_end": 250.603
+        },
+        {
+          "word": "languages,",
+          "start": 21.72,
+          "end": 22.5,
+          "global_start": 250.603,
+          "global_end": 251.383
+        },
+        {
+          "word": "and",
+          "start": 23.22,
+          "end": 23.36,
+          "global_start": 252.103,
+          "global_end": 252.243
+        },
+        {
+          "word": "90",
+          "start": 23.36,
+          "end": 23.64,
+          "global_start": 252.243,
+          "global_end": 252.523
+        },
+        {
+          "word": "minutes",
+          "start": 23.64,
+          "end": 23.92,
+          "global_start": 252.523,
+          "global_end": 252.803
+        },
+        {
+          "word": "of",
+          "start": 23.92,
+          "end": 24.16,
+          "global_start": 252.803,
+          "global_end": 253.043
+        },
+        {
+          "word": "global",
+          "start": 24.16,
+          "end": 24.38,
+          "global_start": 253.043,
+          "global_end": 253.263
+        },
+        {
+          "word": "music.",
+          "start": 24.38,
+          "end": 25.02,
+          "global_start": 253.263,
+          "global_end": 253.903
+        },
+        {
+          "word": "Electroplated",
+          "start": 25.74,
+          "end": 26.62,
+          "global_start": 254.623,
+          "global_end": 255.503
+        },
+        {
+          "word": "Uranium",
+          "start": 26.62,
+          "end": 27.3,
+          "global_start": 255.503,
+          "global_end": 256.183
+        },
+        {
+          "word": "238",
+          "start": 27.3,
+          "end": 28.12,
+          "global_start": 256.183,
+          "global_end": 257.003
+        },
+        {
+          "word": "on",
+          "start": 28.12,
+          "end": 29.2,
+          "global_start": 257.003,
+          "global_end": 258.083
+        },
+        {
+          "word": "the",
+          "start": 29.2,
+          "end": 29.32,
+          "global_start": 258.083,
+          "global_end": 258.203
+        },
+        {
+          "word": "jacket",
+          "start": 29.32,
+          "end": 29.6,
+          "global_start": 258.203,
+          "global_end": 258.483
+        },
+        {
+          "word": "acts",
+          "start": 29.6,
+          "end": 30.06,
+          "global_start": 258.483,
+          "global_end": 258.943
+        },
+        {
+          "word": "as",
+          "start": 30.06,
+          "end": 30.38,
+          "global_start": 258.943,
+          "global_end": 259.263
+        },
+        {
+          "word": "a",
+          "start": 30.38,
+          "end": 30.48,
+          "global_start": 259.263,
+          "global_end": 259.363
+        },
+        {
+          "word": "radioactive",
+          "start": 30.48,
+          "end": 30.9,
+          "global_start": 259.363,
+          "global_end": 259.783
+        },
+        {
+          "word": "clock",
+          "start": 30.9,
+          "end": 31.62,
+          "global_start": 259.783,
+          "global_end": 260.503
+        },
+        {
+          "word": "lasting",
+          "start": 31.98,
+          "end": 32.44,
+          "global_start": 260.863,
+          "global_end": 261.323
+        },
+        {
+          "word": "billions",
+          "start": 32.44,
+          "end": 32.9,
+          "global_start": 261.323,
+          "global_end": 261.783
+        },
+        {
+          "word": "of",
+          "start": 32.9,
+          "end": 33.28,
+          "global_start": 261.783,
+          "global_end": 262.163
+        },
+        {
+          "word": "years.",
+          "start": 33.28,
+          "end": 33.6,
+          "global_start": 262.163,
+          "global_end": 262.483
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_10.wav",
+      "start_sec": 263.101,
+      "end_sec": 291.096,
+      "duration_sec": 27.995,
+      "narration": "Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago. Voyager 1\u2019s plasma wave antenna continues listening to faint density oscillations rippled by distant solar flares crashing against the interstellar barrier. Those measurements tell astrophysicists how stellar winds shield planetary systems from harmful cosmic radiation.",
+      "segments": [
+        {
+          "text": "Interstellar space is not empty vacuum.",
+          "start": 0.0,
+          "end": 2.16,
+          "global_start": 263.101,
+          "global_end": 265.261
+        },
+        {
+          "text": "It is filled with sparse ionized plasma",
+          "start": 3.04,
+          "end": 5.38,
+          "global_start": 266.141,
+          "global_end": 268.481
+        },
+        {
+          "text": "ejected by ancient supernova billions of years ago.",
+          "start": 5.92,
+          "end": 8.74,
+          "global_start": 269.021,
+          "global_end": 271.841
+        },
+        {
+          "text": "Voyager 1 plasma wave antenna",
+          "start": 9.48,
+          "end": 11.3,
+          "global_start": 272.581,
+          "global_end": 274.401
+        },
+        {
+          "text": "continues listening to faint density oscillations",
+          "start": 12.04,
+          "end": 14.82,
+          "global_start": 275.141,
+          "global_end": 277.921
+        },
+        {
+          "text": "rippled by distant solar flares",
+          "start": 14.82,
+          "end": 16.92,
+          "global_start": 277.921,
+          "global_end": 280.021
+        },
+        {
+          "text": "crashing against the interstellar barrier.",
+          "start": 16.92,
+          "end": 19.24,
+          "global_start": 280.021,
+          "global_end": 282.341
+        },
+        {
+          "text": "Those measurements tell astrophysicists",
+          "start": 20.18,
+          "end": 22.4,
+          "global_start": 283.281,
+          "global_end": 285.501
+        },
+        {
+          "text": "how stellar winds shield planetary systems",
+          "start": 22.4,
+          "end": 25.4,
+          "global_start": 285.501,
+          "global_end": 288.501
+        },
+        {
+          "text": "from harmful cosmic radiation.",
+          "start": 25.4,
+          "end": 27.24,
+          "global_start": 288.501,
+          "global_end": 290.341
+        }
+      ],
+      "words": [
+        {
+          "word": "Interstellar",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 263.101,
+          "global_end": 263.321
+        },
+        {
+          "word": "space",
+          "start": 0.22,
+          "end": 0.82,
+          "global_start": 263.321,
+          "global_end": 263.921
+        },
+        {
+          "word": "is",
+          "start": 0.82,
+          "end": 1.2,
+          "global_start": 263.921,
+          "global_end": 264.301
+        },
+        {
+          "word": "not",
+          "start": 1.2,
+          "end": 1.42,
+          "global_start": 264.301,
+          "global_end": 264.521
+        },
+        {
+          "word": "empty",
+          "start": 1.42,
+          "end": 1.82,
+          "global_start": 264.521,
+          "global_end": 264.921
+        },
+        {
+          "word": "vacuum.",
+          "start": 1.82,
+          "end": 2.16,
+          "global_start": 264.921,
+          "global_end": 265.261
+        },
+        {
+          "word": "It",
+          "start": 3.04,
+          "end": 3.08,
+          "global_start": 266.141,
+          "global_end": 266.181
+        },
+        {
+          "word": "is",
+          "start": 3.08,
+          "end": 3.2,
+          "global_start": 266.181,
+          "global_end": 266.301
+        },
+        {
+          "word": "filled",
+          "start": 3.2,
+          "end": 3.5,
+          "global_start": 266.301,
+          "global_end": 266.601
+        },
+        {
+          "word": "with",
+          "start": 3.5,
+          "end": 3.8,
+          "global_start": 266.601,
+          "global_end": 266.901
+        },
+        {
+          "word": "sparse",
+          "start": 3.8,
+          "end": 4.06,
+          "global_start": 266.901,
+          "global_end": 267.161
+        },
+        {
+          "word": "ionized",
+          "start": 4.06,
+          "end": 5.08,
+          "global_start": 267.161,
+          "global_end": 268.181
+        },
+        {
+          "word": "plasma",
+          "start": 5.08,
+          "end": 5.38,
+          "global_start": 268.181,
+          "global_end": 268.481
+        },
+        {
+          "word": "ejected",
+          "start": 5.71,
+          "end": 6.1,
+          "global_start": 268.811,
+          "global_end": 269.201
+        },
+        {
+          "word": "by",
+          "start": 6.1,
+          "end": 6.54,
+          "global_start": 269.201,
+          "global_end": 269.641
+        },
+        {
+          "word": "ancient",
+          "start": 6.54,
+          "end": 6.8,
+          "global_start": 269.641,
+          "global_end": 269.901
+        },
+        {
+          "word": "supernova",
+          "start": 6.8,
+          "end": 7.48,
+          "global_start": 269.901,
+          "global_end": 270.581
+        },
+        {
+          "word": "billions",
+          "start": 7.48,
+          "end": 7.82,
+          "global_start": 270.581,
+          "global_end": 270.921
+        },
+        {
+          "word": "of",
+          "start": 7.82,
+          "end": 8.18,
+          "global_start": 270.921,
+          "global_end": 271.281
+        },
+        {
+          "word": "years",
+          "start": 8.18,
+          "end": 8.36,
+          "global_start": 271.281,
+          "global_end": 271.461
+        },
+        {
+          "word": "ago.",
+          "start": 8.36,
+          "end": 8.74,
+          "global_start": 271.461,
+          "global_end": 271.841
+        },
+        {
+          "word": "Voyager",
+          "start": 9.48,
+          "end": 9.82,
+          "global_start": 272.581,
+          "global_end": 272.921
+        },
+        {
+          "word": "1",
+          "start": 9.82,
+          "end": 10.22,
+          "global_start": 272.921,
+          "global_end": 273.321
+        },
+        {
+          "word": "plasma",
+          "start": 10.22,
+          "end": 10.56,
+          "global_start": 273.321,
+          "global_end": 273.661
+        },
+        {
+          "word": "wave",
+          "start": 10.56,
+          "end": 11.08,
+          "global_start": 273.661,
+          "global_end": 274.181
+        },
+        {
+          "word": "antenna",
+          "start": 11.08,
+          "end": 11.3,
+          "global_start": 274.181,
+          "global_end": 274.401
+        },
+        {
+          "word": "continues",
+          "start": 11.73,
+          "end": 12.12,
+          "global_start": 274.831,
+          "global_end": 275.221
+        },
+        {
+          "word": "listening",
+          "start": 12.12,
+          "end": 12.94,
+          "global_start": 275.221,
+          "global_end": 276.041
+        },
+        {
+          "word": "to",
+          "start": 12.94,
+          "end": 13.18,
+          "global_start": 276.041,
+          "global_end": 276.281
+        },
+        {
+          "word": "faint",
+          "start": 13.18,
+          "end": 13.42,
+          "global_start": 276.281,
+          "global_end": 276.521
+        },
+        {
+          "word": "density",
+          "start": 13.42,
+          "end": 13.98,
+          "global_start": 276.521,
+          "global_end": 277.081
+        },
+        {
+          "word": "oscillations",
+          "start": 13.98,
+          "end": 14.82,
+          "global_start": 277.081,
+          "global_end": 277.921
+        },
+        {
+          "word": "rippled",
+          "start": 14.82,
+          "end": 15.54,
+          "global_start": 277.921,
+          "global_end": 278.641
+        },
+        {
+          "word": "by",
+          "start": 15.54,
+          "end": 15.72,
+          "global_start": 278.641,
+          "global_end": 278.821
+        },
+        {
+          "word": "distant",
+          "start": 15.72,
+          "end": 16.02,
+          "global_start": 278.821,
+          "global_end": 279.121
+        },
+        {
+          "word": "solar",
+          "start": 16.02,
+          "end": 16.42,
+          "global_start": 279.121,
+          "global_end": 279.521
+        },
+        {
+          "word": "flares",
+          "start": 16.42,
+          "end": 16.92,
+          "global_start": 279.521,
+          "global_end": 280.021
+        },
+        {
+          "word": "crashing",
+          "start": 16.92,
+          "end": 17.54,
+          "global_start": 280.021,
+          "global_end": 280.641
+        },
+        {
+          "word": "against",
+          "start": 17.54,
+          "end": 18.08,
+          "global_start": 280.641,
+          "global_end": 281.181
+        },
+        {
+          "word": "the",
+          "start": 18.08,
+          "end": 18.3,
+          "global_start": 281.181,
+          "global_end": 281.401
+        },
+        {
+          "word": "interstellar",
+          "start": 18.3,
+          "end": 18.6,
+          "global_start": 281.401,
+          "global_end": 281.701
+        },
+        {
+          "word": "barrier.",
+          "start": 18.6,
+          "end": 19.24,
+          "global_start": 281.701,
+          "global_end": 282.341
+        },
+        {
+          "word": "Those",
+          "start": 20.18,
+          "end": 20.3,
+          "global_start": 283.281,
+          "global_end": 283.401
+        },
+        {
+          "word": "measurements",
+          "start": 20.3,
+          "end": 20.64,
+          "global_start": 283.401,
+          "global_end": 283.741
+        },
+        {
+          "word": "tell",
+          "start": 20.64,
+          "end": 21.2,
+          "global_start": 283.741,
+          "global_end": 284.301
+        },
+        {
+          "word": "astrophysicists",
+          "start": 21.2,
+          "end": 22.4,
+          "global_start": 284.301,
+          "global_end": 285.501
+        },
+        {
+          "word": "how",
+          "start": 22.4,
+          "end": 22.6,
+          "global_start": 285.501,
+          "global_end": 285.701
+        },
+        {
+          "word": "stellar",
+          "start": 22.6,
+          "end": 22.96,
+          "global_start": 285.701,
+          "global_end": 286.061
+        },
+        {
+          "word": "winds",
+          "start": 22.96,
+          "end": 23.4,
+          "global_start": 286.061,
+          "global_end": 286.501
+        },
+        {
+          "word": "shield",
+          "start": 23.4,
+          "end": 24.16,
+          "global_start": 286.501,
+          "global_end": 287.261
+        },
+        {
+          "word": "planetary",
+          "start": 24.16,
+          "end": 24.64,
+          "global_start": 287.261,
+          "global_end": 287.741
+        },
+        {
+          "word": "systems",
+          "start": 24.64,
+          "end": 25.4,
+          "global_start": 287.741,
+          "global_end": 288.501
+        },
+        {
+          "word": "from",
+          "start": 25.4,
+          "end": 25.78,
+          "global_start": 288.501,
+          "global_end": 288.881
+        },
+        {
+          "word": "harmful",
+          "start": 25.78,
+          "end": 26.14,
+          "global_start": 288.881,
+          "global_end": 289.241
+        },
+        {
+          "word": "cosmic",
+          "start": 26.14,
+          "end": 26.7,
+          "global_start": 289.241,
+          "global_end": 289.801
+        },
+        {
+          "word": "radiation.",
+          "start": 26.7,
+          "end": 27.24,
+          "global_start": 289.801,
+          "global_end": 290.341
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_11.wav",
+      "start_sec": 291.096,
+      "end_sec": 317.512,
+      "duration_sec": 26.416,
+      "narration": "Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years. Crossing the entire outer Oort Cloud will take approximately 30,000 years. In about 40,000 years, Voyager 1 will drift within 1.6 light-years of star Gliese 445 in Camelopardalis.",
+      "segments": [
+        {
+          "text": "Even traveling faster than 55,000 kilometers per hour,",
+          "start": 0.0,
+          "end": 3.86,
+          "global_start": 291.096,
+          "global_end": 294.956
+        },
+        {
+          "text": "Voyager 1 will not enter the inner Uit cloud",
+          "start": 4.6,
+          "end": 6.98,
+          "global_start": 295.696,
+          "global_end": 298.076
+        },
+        {
+          "text": "of distant comets for roughly 300 years.",
+          "start": 6.98,
+          "end": 10.02,
+          "global_start": 298.076,
+          "global_end": 301.116
+        },
+        {
+          "text": "Crossing the entire outer Uit cloud",
+          "start": 10.74,
+          "end": 12.9,
+          "global_start": 301.836,
+          "global_end": 303.996
+        },
+        {
+          "text": "will take approximately 30,000 years.",
+          "start": 12.9,
+          "end": 15.66,
+          "global_start": 303.996,
+          "global_end": 306.756
+        },
+        {
+          "text": "In about 40,000 years,",
+          "start": 16.42,
+          "end": 18.18,
+          "global_start": 307.516,
+          "global_end": 309.276
+        },
+        {
+          "text": "Voyager 1 will drift within 1.6 light years",
+          "start": 18.58,
+          "end": 22.06,
+          "global_start": 309.676,
+          "global_end": 313.156
+        },
+        {
+          "text": "of star Gliese 445 in Kamala Pardali's.",
+          "start": 22.06,
+          "end": 26.06,
+          "global_start": 313.156,
+          "global_end": 317.156
+        }
+      ],
+      "words": [
+        {
+          "word": "Even",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 291.096,
+          "global_end": 291.316
+        },
+        {
+          "word": "traveling",
+          "start": 0.22,
+          "end": 0.5,
+          "global_start": 291.316,
+          "global_end": 291.596
+        },
+        {
+          "word": "faster",
+          "start": 0.5,
+          "end": 0.98,
+          "global_start": 291.596,
+          "global_end": 292.076
+        },
+        {
+          "word": "than",
+          "start": 0.98,
+          "end": 1.38,
+          "global_start": 292.076,
+          "global_end": 292.476
+        },
+        {
+          "word": "55",
+          "start": 1.38,
+          "end": 1.9,
+          "global_start": 292.476,
+          "global_end": 292.996
+        },
+        {
+          "word": ",000",
+          "start": 1.9,
+          "end": 2.58,
+          "global_start": 292.996,
+          "global_end": 293.676
+        },
+        {
+          "word": "kilometers",
+          "start": 2.58,
+          "end": 2.82,
+          "global_start": 293.676,
+          "global_end": 293.916
+        },
+        {
+          "word": "per",
+          "start": 2.82,
+          "end": 3.36,
+          "global_start": 293.916,
+          "global_end": 294.456
+        },
+        {
+          "word": "hour,",
+          "start": 3.36,
+          "end": 3.86,
+          "global_start": 294.456,
+          "global_end": 294.956
+        },
+        {
+          "word": "Voyager",
+          "start": 4.6,
+          "end": 4.66,
+          "global_start": 295.696,
+          "global_end": 295.756
+        },
+        {
+          "word": "1",
+          "start": 4.66,
+          "end": 5.12,
+          "global_start": 295.756,
+          "global_end": 296.216
+        },
+        {
+          "word": "will",
+          "start": 5.12,
+          "end": 5.52,
+          "global_start": 296.216,
+          "global_end": 296.616
+        },
+        {
+          "word": "not",
+          "start": 5.52,
+          "end": 5.7,
+          "global_start": 296.616,
+          "global_end": 296.796
+        },
+        {
+          "word": "enter",
+          "start": 5.7,
+          "end": 6.02,
+          "global_start": 296.796,
+          "global_end": 297.116
+        },
+        {
+          "word": "the",
+          "start": 6.02,
+          "end": 6.16,
+          "global_start": 297.116,
+          "global_end": 297.256
+        },
+        {
+          "word": "inner",
+          "start": 6.16,
+          "end": 6.38,
+          "global_start": 297.256,
+          "global_end": 297.476
+        },
+        {
+          "word": "Uit",
+          "start": 6.38,
+          "end": 6.72,
+          "global_start": 297.476,
+          "global_end": 297.816
+        },
+        {
+          "word": "cloud",
+          "start": 6.72,
+          "end": 6.98,
+          "global_start": 297.816,
+          "global_end": 298.076
+        },
+        {
+          "word": "of",
+          "start": 6.98,
+          "end": 7.38,
+          "global_start": 298.076,
+          "global_end": 298.476
+        },
+        {
+          "word": "distant",
+          "start": 7.38,
+          "end": 7.76,
+          "global_start": 298.476,
+          "global_end": 298.856
+        },
+        {
+          "word": "comets",
+          "start": 7.76,
+          "end": 8.26,
+          "global_start": 298.856,
+          "global_end": 299.356
+        },
+        {
+          "word": "for",
+          "start": 8.26,
+          "end": 8.48,
+          "global_start": 299.356,
+          "global_end": 299.576
+        },
+        {
+          "word": "roughly",
+          "start": 8.48,
+          "end": 8.74,
+          "global_start": 299.576,
+          "global_end": 299.836
+        },
+        {
+          "word": "300",
+          "start": 8.74,
+          "end": 9.24,
+          "global_start": 299.836,
+          "global_end": 300.336
+        },
+        {
+          "word": "years.",
+          "start": 9.24,
+          "end": 10.02,
+          "global_start": 300.336,
+          "global_end": 301.116
+        },
+        {
+          "word": "Crossing",
+          "start": 10.74,
+          "end": 11.0,
+          "global_start": 301.836,
+          "global_end": 302.096
+        },
+        {
+          "word": "the",
+          "start": 11.0,
+          "end": 11.36,
+          "global_start": 302.096,
+          "global_end": 302.456
+        },
+        {
+          "word": "entire",
+          "start": 11.36,
+          "end": 11.68,
+          "global_start": 302.456,
+          "global_end": 302.776
+        },
+        {
+          "word": "outer",
+          "start": 11.68,
+          "end": 12.12,
+          "global_start": 302.776,
+          "global_end": 303.216
+        },
+        {
+          "word": "Uit",
+          "start": 12.12,
+          "end": 12.6,
+          "global_start": 303.216,
+          "global_end": 303.696
+        },
+        {
+          "word": "cloud",
+          "start": 12.6,
+          "end": 12.9,
+          "global_start": 303.696,
+          "global_end": 303.996
+        },
+        {
+          "word": "will",
+          "start": 12.9,
+          "end": 13.38,
+          "global_start": 303.996,
+          "global_end": 304.476
+        },
+        {
+          "word": "take",
+          "start": 13.38,
+          "end": 13.58,
+          "global_start": 304.476,
+          "global_end": 304.676
+        },
+        {
+          "word": "approximately",
+          "start": 13.58,
+          "end": 14.16,
+          "global_start": 304.676,
+          "global_end": 305.256
+        },
+        {
+          "word": "30",
+          "start": 14.16,
+          "end": 14.68,
+          "global_start": 305.256,
+          "global_end": 305.776
+        },
+        {
+          "word": ",000",
+          "start": 14.68,
+          "end": 15.32,
+          "global_start": 305.776,
+          "global_end": 306.416
+        },
+        {
+          "word": "years.",
+          "start": 15.32,
+          "end": 15.66,
+          "global_start": 306.416,
+          "global_end": 306.756
+        },
+        {
+          "word": "In",
+          "start": 16.42,
+          "end": 16.58,
+          "global_start": 307.516,
+          "global_end": 307.676
+        },
+        {
+          "word": "about",
+          "start": 16.58,
+          "end": 16.74,
+          "global_start": 307.676,
+          "global_end": 307.836
+        },
+        {
+          "word": "40",
+          "start": 16.74,
+          "end": 17.18,
+          "global_start": 307.836,
+          "global_end": 308.276
+        },
+        {
+          "word": ",000",
+          "start": 17.18,
+          "end": 17.68,
+          "global_start": 308.276,
+          "global_end": 308.776
+        },
+        {
+          "word": "years,",
+          "start": 17.68,
+          "end": 18.18,
+          "global_start": 308.776,
+          "global_end": 309.276
+        },
+        {
+          "word": "Voyager",
+          "start": 18.58,
+          "end": 18.82,
+          "global_start": 309.676,
+          "global_end": 309.916
+        },
+        {
+          "word": "1",
+          "start": 18.82,
+          "end": 19.52,
+          "global_start": 309.916,
+          "global_end": 310.616
+        },
+        {
+          "word": "will",
+          "start": 19.52,
+          "end": 19.88,
+          "global_start": 310.616,
+          "global_end": 310.976
+        },
+        {
+          "word": "drift",
+          "start": 19.88,
+          "end": 20.06,
+          "global_start": 310.976,
+          "global_end": 311.156
+        },
+        {
+          "word": "within",
+          "start": 20.06,
+          "end": 20.4,
+          "global_start": 311.156,
+          "global_end": 311.496
+        },
+        {
+          "word": "1",
+          "start": 20.4,
+          "end": 20.8,
+          "global_start": 311.496,
+          "global_end": 311.896
+        },
+        {
+          "word": ".6",
+          "start": 20.8,
+          "end": 21.48,
+          "global_start": 311.896,
+          "global_end": 312.576
+        },
+        {
+          "word": "light",
+          "start": 21.48,
+          "end": 21.68,
+          "global_start": 312.576,
+          "global_end": 312.776
+        },
+        {
+          "word": "years",
+          "start": 21.68,
+          "end": 22.06,
+          "global_start": 312.776,
+          "global_end": 313.156
+        },
+        {
+          "word": "of",
+          "start": 22.06,
+          "end": 22.3,
+          "global_start": 313.156,
+          "global_end": 313.396
+        },
+        {
+          "word": "star",
+          "start": 22.3,
+          "end": 22.58,
+          "global_start": 313.396,
+          "global_end": 313.676
+        },
+        {
+          "word": "Gliese",
+          "start": 22.58,
+          "end": 23.16,
+          "global_start": 313.676,
+          "global_end": 314.256
+        },
+        {
+          "word": "445",
+          "start": 23.16,
+          "end": 23.42,
+          "global_start": 314.256,
+          "global_end": 314.516
+        },
+        {
+          "word": "in",
+          "start": 23.42,
+          "end": 24.74,
+          "global_start": 314.516,
+          "global_end": 315.836
+        },
+        {
+          "word": "Kamala",
+          "start": 24.74,
+          "end": 25.14,
+          "global_start": 315.836,
+          "global_end": 316.236
+        },
+        {
+          "word": "Pardali's.",
+          "start": 25.14,
+          "end": 26.06,
+          "global_start": 316.236,
+          "global_end": 317.156
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_12.wav",
+      "start_sec": 317.512,
+      "end_sec": 343.992,
+      "duration_sec": 26.48,
+      "narration": "Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way galaxy for billions of years. Built in the era of slide rules and magnetic tape, Voyager 1 and 2 have carried human curiosity out past the protective boundary of our Sun. Every remaining bit of data rewrites our map of the local cosmos.",
+      "segments": [
+        {
+          "text": "Long after their plutonium batteries cool into silence around the 2030,",
+          "start": 0.0,
+          "end": 4.32,
+          "global_start": 317.512,
+          "global_end": 321.832
+        },
+        {
+          "text": "both spacecraft will continue coasting quietly around the Milky Way galaxy for billions of years.",
+          "start": 5.08,
+          "end": 11.34,
+          "global_start": 322.592,
+          "global_end": 328.852
+        },
+        {
+          "text": "Built in the era of slide rules and magnetic tape,",
+          "start": 11.98,
+          "end": 15.08,
+          "global_start": 329.492,
+          "global_end": 332.592
+        },
+        {
+          "text": "Voyager 1 and 2 have carried human curiosity out past the protective boundary of our sun.",
+          "start": 15.9,
+          "end": 21.34,
+          "global_start": 333.412,
+          "global_end": 338.852
+        },
+        {
+          "text": "Every remaining bit of data rewrites our map of the local cosmos.",
+          "start": 22.08,
+          "end": 25.62,
+          "global_start": 339.592,
+          "global_end": 343.132
+        }
+      ],
+      "words": [
+        {
+          "word": "Long",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 317.512,
+          "global_end": 317.692
+        },
+        {
+          "word": "after",
+          "start": 0.18,
+          "end": 0.54,
+          "global_start": 317.692,
+          "global_end": 318.052
+        },
+        {
+          "word": "their",
+          "start": 0.54,
+          "end": 0.76,
+          "global_start": 318.052,
+          "global_end": 318.272
+        },
+        {
+          "word": "plutonium",
+          "start": 0.76,
+          "end": 1.02,
+          "global_start": 318.272,
+          "global_end": 318.532
+        },
+        {
+          "word": "batteries",
+          "start": 1.02,
+          "end": 1.82,
+          "global_start": 318.532,
+          "global_end": 319.332
+        },
+        {
+          "word": "cool",
+          "start": 1.82,
+          "end": 2.18,
+          "global_start": 319.332,
+          "global_end": 319.692
+        },
+        {
+          "word": "into",
+          "start": 2.18,
+          "end": 2.5,
+          "global_start": 319.692,
+          "global_end": 320.012
+        },
+        {
+          "word": "silence",
+          "start": 2.5,
+          "end": 2.96,
+          "global_start": 320.012,
+          "global_end": 320.472
+        },
+        {
+          "word": "around",
+          "start": 2.96,
+          "end": 3.44,
+          "global_start": 320.472,
+          "global_end": 320.952
+        },
+        {
+          "word": "the",
+          "start": 3.44,
+          "end": 3.62,
+          "global_start": 320.952,
+          "global_end": 321.132
+        },
+        {
+          "word": "2030,",
+          "start": 3.62,
+          "end": 4.32,
+          "global_start": 321.132,
+          "global_end": 321.832
+        },
+        {
+          "word": "both",
+          "start": 5.08,
+          "end": 5.58,
+          "global_start": 322.592,
+          "global_end": 323.092
+        },
+        {
+          "word": "spacecraft",
+          "start": 5.58,
+          "end": 6.04,
+          "global_start": 323.092,
+          "global_end": 323.552
+        },
+        {
+          "word": "will",
+          "start": 6.04,
+          "end": 6.6,
+          "global_start": 323.552,
+          "global_end": 324.112
+        },
+        {
+          "word": "continue",
+          "start": 6.6,
+          "end": 7.02,
+          "global_start": 324.112,
+          "global_end": 324.532
+        },
+        {
+          "word": "coasting",
+          "start": 7.02,
+          "end": 7.5,
+          "global_start": 324.532,
+          "global_end": 325.012
+        },
+        {
+          "word": "quietly",
+          "start": 7.5,
+          "end": 7.8,
+          "global_start": 325.012,
+          "global_end": 325.312
+        },
+        {
+          "word": "around",
+          "start": 7.8,
+          "end": 8.4,
+          "global_start": 325.312,
+          "global_end": 325.912
+        },
+        {
+          "word": "the",
+          "start": 8.4,
+          "end": 8.58,
+          "global_start": 325.912,
+          "global_end": 326.092
+        },
+        {
+          "word": "Milky",
+          "start": 8.58,
+          "end": 8.7,
+          "global_start": 326.092,
+          "global_end": 326.212
+        },
+        {
+          "word": "Way",
+          "start": 8.7,
+          "end": 9.12,
+          "global_start": 326.212,
+          "global_end": 326.632
+        },
+        {
+          "word": "galaxy",
+          "start": 9.12,
+          "end": 9.48,
+          "global_start": 326.632,
+          "global_end": 326.992
+        },
+        {
+          "word": "for",
+          "start": 9.48,
+          "end": 10.16,
+          "global_start": 326.992,
+          "global_end": 327.672
+        },
+        {
+          "word": "billions",
+          "start": 10.16,
+          "end": 10.44,
+          "global_start": 327.672,
+          "global_end": 327.952
+        },
+        {
+          "word": "of",
+          "start": 10.44,
+          "end": 10.78,
+          "global_start": 327.952,
+          "global_end": 328.292
+        },
+        {
+          "word": "years.",
+          "start": 10.78,
+          "end": 11.34,
+          "global_start": 328.292,
+          "global_end": 328.852
+        },
+        {
+          "word": "Built",
+          "start": 11.98,
+          "end": 12.1,
+          "global_start": 329.492,
+          "global_end": 329.612
+        },
+        {
+          "word": "in",
+          "start": 12.1,
+          "end": 12.4,
+          "global_start": 329.612,
+          "global_end": 329.912
+        },
+        {
+          "word": "the",
+          "start": 12.4,
+          "end": 12.5,
+          "global_start": 329.912,
+          "global_end": 330.012
+        },
+        {
+          "word": "era",
+          "start": 12.5,
+          "end": 12.88,
+          "global_start": 330.012,
+          "global_end": 330.392
+        },
+        {
+          "word": "of",
+          "start": 12.88,
+          "end": 13.12,
+          "global_start": 330.392,
+          "global_end": 330.632
+        },
+        {
+          "word": "slide",
+          "start": 13.12,
+          "end": 13.38,
+          "global_start": 330.632,
+          "global_end": 330.892
+        },
+        {
+          "word": "rules",
+          "start": 13.38,
+          "end": 13.88,
+          "global_start": 330.892,
+          "global_end": 331.392
+        },
+        {
+          "word": "and",
+          "start": 13.88,
+          "end": 14.28,
+          "global_start": 331.392,
+          "global_end": 331.792
+        },
+        {
+          "word": "magnetic",
+          "start": 14.28,
+          "end": 14.6,
+          "global_start": 331.792,
+          "global_end": 332.112
+        },
+        {
+          "word": "tape,",
+          "start": 14.6,
+          "end": 15.08,
+          "global_start": 332.112,
+          "global_end": 332.592
+        },
+        {
+          "word": "Voyager",
+          "start": 15.9,
+          "end": 15.92,
+          "global_start": 333.412,
+          "global_end": 333.432
+        },
+        {
+          "word": "1",
+          "start": 15.92,
+          "end": 16.4,
+          "global_start": 333.432,
+          "global_end": 333.912
+        },
+        {
+          "word": "and",
+          "start": 16.4,
+          "end": 16.52,
+          "global_start": 333.912,
+          "global_end": 334.032
+        },
+        {
+          "word": "2",
+          "start": 16.52,
+          "end": 16.8,
+          "global_start": 334.032,
+          "global_end": 334.312
+        },
+        {
+          "word": "have",
+          "start": 16.8,
+          "end": 17.08,
+          "global_start": 334.312,
+          "global_end": 334.592
+        },
+        {
+          "word": "carried",
+          "start": 17.08,
+          "end": 17.42,
+          "global_start": 334.592,
+          "global_end": 334.932
+        },
+        {
+          "word": "human",
+          "start": 17.42,
+          "end": 17.8,
+          "global_start": 334.932,
+          "global_end": 335.312
+        },
+        {
+          "word": "curiosity",
+          "start": 17.8,
+          "end": 18.32,
+          "global_start": 335.312,
+          "global_end": 335.832
+        },
+        {
+          "word": "out",
+          "start": 18.32,
+          "end": 19.08,
+          "global_start": 335.832,
+          "global_end": 336.592
+        },
+        {
+          "word": "past",
+          "start": 19.08,
+          "end": 19.4,
+          "global_start": 336.592,
+          "global_end": 336.912
+        },
+        {
+          "word": "the",
+          "start": 19.4,
+          "end": 19.7,
+          "global_start": 336.912,
+          "global_end": 337.212
+        },
+        {
+          "word": "protective",
+          "start": 19.7,
+          "end": 20.06,
+          "global_start": 337.212,
+          "global_end": 337.572
+        },
+        {
+          "word": "boundary",
+          "start": 20.06,
+          "end": 20.46,
+          "global_start": 337.572,
+          "global_end": 337.972
+        },
+        {
+          "word": "of",
+          "start": 20.46,
+          "end": 20.9,
+          "global_start": 337.972,
+          "global_end": 338.412
+        },
+        {
+          "word": "our",
+          "start": 20.9,
+          "end": 21.06,
+          "global_start": 338.412,
+          "global_end": 338.572
+        },
+        {
+          "word": "sun.",
+          "start": 21.06,
+          "end": 21.34,
+          "global_start": 338.572,
+          "global_end": 338.852
+        },
+        {
+          "word": "Every",
+          "start": 22.08,
+          "end": 22.44,
+          "global_start": 339.592,
+          "global_end": 339.952
+        },
+        {
+          "word": "remaining",
+          "start": 22.44,
+          "end": 22.9,
+          "global_start": 339.952,
+          "global_end": 340.412
+        },
+        {
+          "word": "bit",
+          "start": 22.9,
+          "end": 23.2,
+          "global_start": 340.412,
+          "global_end": 340.712
+        },
+        {
+          "word": "of",
+          "start": 23.2,
+          "end": 23.32,
+          "global_start": 340.712,
+          "global_end": 340.832
+        },
+        {
+          "word": "data",
+          "start": 23.32,
+          "end": 23.54,
+          "global_start": 340.832,
+          "global_end": 341.052
+        },
+        {
+          "word": "rewrites",
+          "start": 23.54,
+          "end": 24.28,
+          "global_start": 341.052,
+          "global_end": 341.792
+        },
+        {
+          "word": "our",
+          "start": 24.28,
+          "end": 24.34,
+          "global_start": 341.792,
+          "global_end": 341.852
+        },
+        {
+          "word": "map",
+          "start": 24.34,
+          "end": 24.56,
+          "global_start": 341.852,
+          "global_end": 342.072
+        },
+        {
+          "word": "of",
+          "start": 24.56,
+          "end": 24.84,
+          "global_start": 342.072,
+          "global_end": 342.352
+        },
+        {
+          "word": "the",
+          "start": 24.84,
+          "end": 24.96,
+          "global_start": 342.352,
+          "global_end": 342.472
+        },
+        {
+          "word": "local",
+          "start": 24.96,
+          "end": 25.2,
+          "global_start": 342.472,
+          "global_end": 342.712
+        },
+        {
+          "word": "cosmos.",
+          "start": 25.2,
+          "end": 25.62,
+          "global_start": 342.712,
+          "global_end": 343.132
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_13.wav",
+      "start_sec": 343.992,
+      "end_sec": 371.752,
+      "duration_sec": 27.76,
+      "narration": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral. Engineers seized a planetary alignment of Jupiter, Saturn, Uranus, and Neptune that occurs only once every 176 years. By slingshotting around each giant world\u2019s gravity, Voyager cut decades off the travel time to the outer solar system.",
+      "segments": [
+        {
+          "text": "In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5",
+          "start": 0.0,
+          "end": 7.7,
+          "global_start": 343.992,
+          "global_end": 351.692
+        },
+        {
+          "text": "from Cape Canaveral.",
+          "start": 7.7,
+          "end": 8.68,
+          "global_start": 351.692,
+          "global_end": 352.672
+        },
+        {
+          "text": "Engineers seized a planetary alignment of Jupiter, Saturn, Uranus and Neptune that occurs",
+          "start": 9.54,
+          "end": 16.04,
+          "global_start": 353.532,
+          "global_end": 360.032
+        },
+        {
+          "text": "only once every 176 years.",
+          "start": 16.04,
+          "end": 18.92,
+          "global_start": 360.032,
+          "global_end": 362.912
+        },
+        {
+          "text": "By slingshotting around each giant world's gravity, Voyager cut decades off the travel",
+          "start": 19.74,
+          "end": 25.4,
+          "global_start": 363.732,
+          "global_end": 369.392
+        },
+        {
+          "text": "time to the outer solar system.",
+          "start": 25.4,
+          "end": 27.26,
+          "global_start": 369.392,
+          "global_end": 371.252
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 343.992,
+          "global_end": 344.072
+        },
+        {
+          "word": "the",
+          "start": 0.08,
+          "end": 0.16,
+          "global_start": 344.072,
+          "global_end": 344.152
+        },
+        {
+          "word": "late",
+          "start": 0.16,
+          "end": 0.34,
+          "global_start": 344.152,
+          "global_end": 344.332
+        },
+        {
+          "word": "summer",
+          "start": 0.34,
+          "end": 0.62,
+          "global_start": 344.332,
+          "global_end": 344.612
+        },
+        {
+          "word": "of",
+          "start": 0.62,
+          "end": 0.84,
+          "global_start": 344.612,
+          "global_end": 344.832
+        },
+        {
+          "word": "1977,",
+          "start": 0.84,
+          "end": 1.66,
+          "global_start": 344.832,
+          "global_end": 345.652
+        },
+        {
+          "word": "NASA",
+          "start": 2.6,
+          "end": 2.8,
+          "global_start": 346.592,
+          "global_end": 346.792
+        },
+        {
+          "word": "launched",
+          "start": 2.8,
+          "end": 3.34,
+          "global_start": 346.792,
+          "global_end": 347.332
+        },
+        {
+          "word": "Voyager",
+          "start": 3.34,
+          "end": 3.48,
+          "global_start": 347.332,
+          "global_end": 347.472
+        },
+        {
+          "word": "2",
+          "start": 3.48,
+          "end": 4.08,
+          "global_start": 347.472,
+          "global_end": 348.072
+        },
+        {
+          "word": "on",
+          "start": 4.08,
+          "end": 4.38,
+          "global_start": 348.072,
+          "global_end": 348.372
+        },
+        {
+          "word": "August",
+          "start": 4.38,
+          "end": 4.7,
+          "global_start": 348.372,
+          "global_end": 348.692
+        },
+        {
+          "word": "20",
+          "start": 4.7,
+          "end": 5.06,
+          "global_start": 348.692,
+          "global_end": 349.052
+        },
+        {
+          "word": "and",
+          "start": 5.06,
+          "end": 5.72,
+          "global_start": 349.052,
+          "global_end": 349.712
+        },
+        {
+          "word": "Voyager",
+          "start": 5.72,
+          "end": 5.94,
+          "global_start": 349.712,
+          "global_end": 349.932
+        },
+        {
+          "word": "1",
+          "start": 5.94,
+          "end": 6.5,
+          "global_start": 349.932,
+          "global_end": 350.492
+        },
+        {
+          "word": "on",
+          "start": 6.5,
+          "end": 6.86,
+          "global_start": 350.492,
+          "global_end": 350.852
+        },
+        {
+          "word": "September",
+          "start": 6.86,
+          "end": 7.1,
+          "global_start": 350.852,
+          "global_end": 351.092
+        },
+        {
+          "word": "5",
+          "start": 7.1,
+          "end": 7.7,
+          "global_start": 351.092,
+          "global_end": 351.692
+        },
+        {
+          "word": "from",
+          "start": 7.7,
+          "end": 7.96,
+          "global_start": 351.692,
+          "global_end": 351.952
+        },
+        {
+          "word": "Cape",
+          "start": 7.96,
+          "end": 8.14,
+          "global_start": 351.952,
+          "global_end": 352.132
+        },
+        {
+          "word": "Canaveral.",
+          "start": 8.14,
+          "end": 8.68,
+          "global_start": 352.132,
+          "global_end": 352.672
+        },
+        {
+          "word": "Engineers",
+          "start": 9.54,
+          "end": 9.82,
+          "global_start": 353.532,
+          "global_end": 353.812
+        },
+        {
+          "word": "seized",
+          "start": 9.82,
+          "end": 10.4,
+          "global_start": 353.812,
+          "global_end": 354.392
+        },
+        {
+          "word": "a",
+          "start": 10.4,
+          "end": 10.6,
+          "global_start": 354.392,
+          "global_end": 354.592
+        },
+        {
+          "word": "planetary",
+          "start": 10.6,
+          "end": 10.88,
+          "global_start": 354.592,
+          "global_end": 354.872
+        },
+        {
+          "word": "alignment",
+          "start": 10.88,
+          "end": 11.76,
+          "global_start": 354.872,
+          "global_end": 355.752
+        },
+        {
+          "word": "of",
+          "start": 11.76,
+          "end": 11.96,
+          "global_start": 355.752,
+          "global_end": 355.952
+        },
+        {
+          "word": "Jupiter,",
+          "start": 11.96,
+          "end": 12.2,
+          "global_start": 355.952,
+          "global_end": 356.192
+        },
+        {
+          "word": "Saturn,",
+          "start": 13.08,
+          "end": 13.22,
+          "global_start": 357.072,
+          "global_end": 357.212
+        },
+        {
+          "word": "Uranus",
+          "start": 14.22,
+          "end": 14.48,
+          "global_start": 358.212,
+          "global_end": 358.472
+        },
+        {
+          "word": "and",
+          "start": 14.48,
+          "end": 15.14,
+          "global_start": 358.472,
+          "global_end": 359.132
+        },
+        {
+          "word": "Neptune",
+          "start": 15.14,
+          "end": 15.15,
+          "global_start": 359.132,
+          "global_end": 359.142
+        },
+        {
+          "word": "that",
+          "start": 15.14,
+          "end": 15.82,
+          "global_start": 359.132,
+          "global_end": 359.812
+        },
+        {
+          "word": "occurs",
+          "start": 15.82,
+          "end": 16.04,
+          "global_start": 359.812,
+          "global_end": 360.032
+        },
+        {
+          "word": "only",
+          "start": 16.04,
+          "end": 16.54,
+          "global_start": 360.032,
+          "global_end": 360.532
+        },
+        {
+          "word": "once",
+          "start": 16.54,
+          "end": 16.8,
+          "global_start": 360.532,
+          "global_end": 360.792
+        },
+        {
+          "word": "every",
+          "start": 16.8,
+          "end": 17.2,
+          "global_start": 360.792,
+          "global_end": 361.192
+        },
+        {
+          "word": "176",
+          "start": 17.2,
+          "end": 17.92,
+          "global_start": 361.192,
+          "global_end": 361.912
+        },
+        {
+          "word": "years.",
+          "start": 17.92,
+          "end": 18.92,
+          "global_start": 361.912,
+          "global_end": 362.912
+        },
+        {
+          "word": "By",
+          "start": 19.74,
+          "end": 19.92,
+          "global_start": 363.732,
+          "global_end": 363.912
+        },
+        {
+          "word": "slingshotting",
+          "start": 19.92,
+          "end": 20.64,
+          "global_start": 363.912,
+          "global_end": 364.632
+        },
+        {
+          "word": "around",
+          "start": 20.64,
+          "end": 20.88,
+          "global_start": 364.632,
+          "global_end": 364.872
+        },
+        {
+          "word": "each",
+          "start": 20.88,
+          "end": 21.24,
+          "global_start": 364.872,
+          "global_end": 365.232
+        },
+        {
+          "word": "giant",
+          "start": 21.24,
+          "end": 21.66,
+          "global_start": 365.232,
+          "global_end": 365.652
+        },
+        {
+          "word": "world's",
+          "start": 21.66,
+          "end": 22.22,
+          "global_start": 365.652,
+          "global_end": 366.212
+        },
+        {
+          "word": "gravity,",
+          "start": 22.22,
+          "end": 22.58,
+          "global_start": 366.212,
+          "global_end": 366.572
+        },
+        {
+          "word": "Voyager",
+          "start": 23.42,
+          "end": 23.54,
+          "global_start": 367.412,
+          "global_end": 367.532
+        },
+        {
+          "word": "cut",
+          "start": 23.54,
+          "end": 24.02,
+          "global_start": 367.532,
+          "global_end": 368.012
+        },
+        {
+          "word": "decades",
+          "start": 24.02,
+          "end": 24.44,
+          "global_start": 368.012,
+          "global_end": 368.432
+        },
+        {
+          "word": "off",
+          "start": 24.44,
+          "end": 24.88,
+          "global_start": 368.432,
+          "global_end": 368.872
+        },
+        {
+          "word": "the",
+          "start": 24.88,
+          "end": 25.06,
+          "global_start": 368.872,
+          "global_end": 369.052
+        },
+        {
+          "word": "travel",
+          "start": 25.06,
+          "end": 25.4,
+          "global_start": 369.052,
+          "global_end": 369.392
+        },
+        {
+          "word": "time",
+          "start": 25.4,
+          "end": 25.78,
+          "global_start": 369.392,
+          "global_end": 369.772
+        },
+        {
+          "word": "to",
+          "start": 25.78,
+          "end": 26.06,
+          "global_start": 369.772,
+          "global_end": 370.052
+        },
+        {
+          "word": "the",
+          "start": 26.06,
+          "end": 26.16,
+          "global_start": 370.052,
+          "global_end": 370.152
+        },
+        {
+          "word": "outer",
+          "start": 26.16,
+          "end": 26.38,
+          "global_start": 370.152,
+          "global_end": 370.372
+        },
+        {
+          "word": "solar",
+          "start": 26.38,
+          "end": 26.78,
+          "global_start": 370.372,
+          "global_end": 370.772
+        },
+        {
+          "word": "system.",
+          "start": 26.78,
+          "end": 27.26,
+          "global_start": 370.772,
+          "global_end": 371.252
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "wav_path": "audio/sp-voyager-golden-record-interstellar/scene_14.wav",
+      "start_sec": 371.752,
+      "end_sec": 399.982,
+      "duration_sec": 28.23,
+      "narration": "When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the moon Io. Until that moment, scientists assumed small rocky moons were geologically dead cold worlds. Tidal flexing from Jupiter\u2019s immense gravity keeps Io\u2019s interior molten, making it the most volcanically active body in the solar system.",
+      "segments": [
+        {
+          "text": "When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted",
+          "start": 0.0,
+          "end": 7.08,
+          "global_start": 371.752,
+          "global_end": 378.832
+        },
+        {
+          "text": "a glowing plume rising 300 kilometers above the moon EO.",
+          "start": 7.08,
+          "end": 11.38,
+          "global_start": 378.832,
+          "global_end": 383.132
+        },
+        {
+          "text": "Until that moment, scientists assumed small rocky moons were geologically dead cold worlds.",
+          "start": 12.08,
+          "end": 17.96,
+          "global_start": 383.832,
+          "global_end": 389.712
+        },
+        {
+          "text": "Tidal flexing from Jupiter's immense gravity keeps EO's interior molten, making it the",
+          "start": 18.8,
+          "end": 24.78,
+          "global_start": 390.552,
+          "global_end": 396.532
+        },
+        {
+          "text": "most volcanically active body in the solar system.",
+          "start": 24.78,
+          "end": 27.78,
+          "global_start": 396.532,
+          "global_end": 399.532
+        }
+      ],
+      "words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 371.752,
+          "global_end": 371.872
+        },
+        {
+          "word": "Voyager",
+          "start": 0.12,
+          "end": 0.3,
+          "global_start": 371.872,
+          "global_end": 372.052
+        },
+        {
+          "word": "1",
+          "start": 0.3,
+          "end": 0.88,
+          "global_start": 372.052,
+          "global_end": 372.632
+        },
+        {
+          "word": "swept",
+          "start": 0.88,
+          "end": 1.26,
+          "global_start": 372.632,
+          "global_end": 373.012
+        },
+        {
+          "word": "past",
+          "start": 1.26,
+          "end": 1.66,
+          "global_start": 373.012,
+          "global_end": 373.412
+        },
+        {
+          "word": "Jupiter",
+          "start": 1.66,
+          "end": 1.98,
+          "global_start": 373.412,
+          "global_end": 373.732
+        },
+        {
+          "word": "in",
+          "start": 1.98,
+          "end": 2.38,
+          "global_start": 373.732,
+          "global_end": 374.132
+        },
+        {
+          "word": "March",
+          "start": 2.38,
+          "end": 2.56,
+          "global_start": 374.132,
+          "global_end": 374.312
+        },
+        {
+          "word": "1979,",
+          "start": 2.56,
+          "end": 3.6,
+          "global_start": 374.312,
+          "global_end": 375.352
+        },
+        {
+          "word": "navigation",
+          "start": 4.4,
+          "end": 4.86,
+          "global_start": 376.152,
+          "global_end": 376.612
+        },
+        {
+          "word": "engineer",
+          "start": 4.86,
+          "end": 5.6,
+          "global_start": 376.612,
+          "global_end": 377.352
+        },
+        {
+          "word": "Linda",
+          "start": 5.6,
+          "end": 5.88,
+          "global_start": 377.352,
+          "global_end": 377.632
+        },
+        {
+          "word": "Morabito",
+          "start": 5.88,
+          "end": 6.64,
+          "global_start": 377.632,
+          "global_end": 378.392
+        },
+        {
+          "word": "spotted",
+          "start": 6.64,
+          "end": 7.08,
+          "global_start": 378.392,
+          "global_end": 378.832
+        },
+        {
+          "word": "a",
+          "start": 7.08,
+          "end": 7.26,
+          "global_start": 378.832,
+          "global_end": 379.012
+        },
+        {
+          "word": "glowing",
+          "start": 7.26,
+          "end": 7.48,
+          "global_start": 379.012,
+          "global_end": 379.232
+        },
+        {
+          "word": "plume",
+          "start": 7.48,
+          "end": 8.04,
+          "global_start": 379.232,
+          "global_end": 379.792
+        },
+        {
+          "word": "rising",
+          "start": 8.04,
+          "end": 8.8,
+          "global_start": 379.792,
+          "global_end": 380.552
+        },
+        {
+          "word": "300",
+          "start": 8.8,
+          "end": 9.52,
+          "global_start": 380.552,
+          "global_end": 381.272
+        },
+        {
+          "word": "kilometers",
+          "start": 9.52,
+          "end": 9.84,
+          "global_start": 381.272,
+          "global_end": 381.592
+        },
+        {
+          "word": "above",
+          "start": 9.84,
+          "end": 10.56,
+          "global_start": 381.592,
+          "global_end": 382.312
+        },
+        {
+          "word": "the",
+          "start": 10.56,
+          "end": 10.74,
+          "global_start": 382.312,
+          "global_end": 382.492
+        },
+        {
+          "word": "moon",
+          "start": 10.74,
+          "end": 10.92,
+          "global_start": 382.492,
+          "global_end": 382.672
+        },
+        {
+          "word": "EO.",
+          "start": 10.92,
+          "end": 11.38,
+          "global_start": 382.672,
+          "global_end": 383.132
+        },
+        {
+          "word": "Until",
+          "start": 12.08,
+          "end": 12.26,
+          "global_start": 383.832,
+          "global_end": 384.012
+        },
+        {
+          "word": "that",
+          "start": 12.26,
+          "end": 12.58,
+          "global_start": 384.012,
+          "global_end": 384.332
+        },
+        {
+          "word": "moment,",
+          "start": 12.58,
+          "end": 12.96,
+          "global_start": 384.332,
+          "global_end": 384.712
+        },
+        {
+          "word": "scientists",
+          "start": 13.38,
+          "end": 13.94,
+          "global_start": 385.132,
+          "global_end": 385.692
+        },
+        {
+          "word": "assumed",
+          "start": 13.94,
+          "end": 14.42,
+          "global_start": 385.692,
+          "global_end": 386.172
+        },
+        {
+          "word": "small",
+          "start": 14.42,
+          "end": 14.88,
+          "global_start": 386.172,
+          "global_end": 386.632
+        },
+        {
+          "word": "rocky",
+          "start": 14.88,
+          "end": 15.22,
+          "global_start": 386.632,
+          "global_end": 386.972
+        },
+        {
+          "word": "moons",
+          "start": 15.22,
+          "end": 15.64,
+          "global_start": 386.972,
+          "global_end": 387.392
+        },
+        {
+          "word": "were",
+          "start": 15.64,
+          "end": 16.06,
+          "global_start": 387.392,
+          "global_end": 387.812
+        },
+        {
+          "word": "geologically",
+          "start": 16.06,
+          "end": 16.8,
+          "global_start": 387.812,
+          "global_end": 388.552
+        },
+        {
+          "word": "dead",
+          "start": 16.8,
+          "end": 17.22,
+          "global_start": 388.552,
+          "global_end": 388.972
+        },
+        {
+          "word": "cold",
+          "start": 17.22,
+          "end": 17.52,
+          "global_start": 388.972,
+          "global_end": 389.272
+        },
+        {
+          "word": "worlds.",
+          "start": 17.52,
+          "end": 17.96,
+          "global_start": 389.272,
+          "global_end": 389.712
+        },
+        {
+          "word": "Tidal",
+          "start": 18.8,
+          "end": 19.22,
+          "global_start": 390.552,
+          "global_end": 390.972
+        },
+        {
+          "word": "flexing",
+          "start": 19.22,
+          "end": 19.78,
+          "global_start": 390.972,
+          "global_end": 391.532
+        },
+        {
+          "word": "from",
+          "start": 19.78,
+          "end": 19.94,
+          "global_start": 391.532,
+          "global_end": 391.692
+        },
+        {
+          "word": "Jupiter's",
+          "start": 19.94,
+          "end": 20.6,
+          "global_start": 391.692,
+          "global_end": 392.352
+        },
+        {
+          "word": "immense",
+          "start": 20.6,
+          "end": 20.84,
+          "global_start": 392.352,
+          "global_end": 392.592
+        },
+        {
+          "word": "gravity",
+          "start": 20.84,
+          "end": 21.34,
+          "global_start": 392.592,
+          "global_end": 393.092
+        },
+        {
+          "word": "keeps",
+          "start": 21.34,
+          "end": 22.04,
+          "global_start": 393.092,
+          "global_end": 393.792
+        },
+        {
+          "word": "EO's",
+          "start": 22.04,
+          "end": 22.7,
+          "global_start": 393.792,
+          "global_end": 394.452
+        },
+        {
+          "word": "interior",
+          "start": 22.7,
+          "end": 23.08,
+          "global_start": 394.452,
+          "global_end": 394.832
+        },
+        {
+          "word": "molten,",
+          "start": 23.08,
+          "end": 23.48,
+          "global_start": 394.832,
+          "global_end": 395.232
+        },
+        {
+          "word": "making",
+          "start": 24.18,
+          "end": 24.5,
+          "global_start": 395.932,
+          "global_end": 396.252
+        },
+        {
+          "word": "it",
+          "start": 24.5,
+          "end": 24.66,
+          "global_start": 396.252,
+          "global_end": 396.412
+        },
+        {
+          "word": "the",
+          "start": 24.66,
+          "end": 24.78,
+          "global_start": 396.412,
+          "global_end": 396.532
+        },
+        {
+          "word": "most",
+          "start": 24.78,
+          "end": 25.0,
+          "global_start": 396.532,
+          "global_end": 396.752
+        },
+        {
+          "word": "volcanically",
+          "start": 25.0,
+          "end": 25.74,
+          "global_start": 396.752,
+          "global_end": 397.492
+        },
+        {
+          "word": "active",
+          "start": 25.74,
+          "end": 26.12,
+          "global_start": 397.492,
+          "global_end": 397.872
+        },
+        {
+          "word": "body",
+          "start": 26.12,
+          "end": 26.56,
+          "global_start": 397.872,
+          "global_end": 398.312
+        },
+        {
+          "word": "in",
+          "start": 26.56,
+          "end": 26.86,
+          "global_start": 398.312,
+          "global_end": 398.612
+        },
+        {
+          "word": "the",
+          "start": 26.86,
+          "end": 26.96,
+          "global_start": 398.612,
+          "global_end": 398.712
+        },
+        {
+          "word": "solar",
+          "start": 26.96,
+          "end": 27.24,
+          "global_start": 398.712,
+          "global_end": 398.992
+        },
+        {
+          "word": "system.",
+          "start": 27.24,
+          "end": 27.78,
+          "global_start": 398.992,
+          "global_end": 399.532
+        }
+      ]
+    }
+  ]
+}

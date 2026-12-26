@@ -1,0 +1,1793 @@
+{
+  "video_id": "sp-voyager-golden-record-interstellar",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_craft_paper_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral",
+      "duration_sec": 9.253,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (establishing the full scene context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral",
+      "duration_sec": 9.253,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (medium view of the subject in context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral",
+      "duration_sec": 9.254,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (close detail insert of key visual element). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the",
+      "duration_sec": 9.41,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (establishing the full scene context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the",
+      "duration_sec": 9.41,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (medium view of the subject in context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the",
+      "duration_sec": 9.41,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (close detail insert of key visual element). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across uranus and neptune revealed for the first time \u2014 jan 1986 & aug 1989 \u2014 while voyager 1 angled northward after examining saturn\u2019s moon titan in 1980, voyager 2 continued onward to uranus in january 1986 and neptu",
+      "duration_sec": 9.666,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu | sub-shot 1 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu (establishing the full scene context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across uranus and neptune revealed for the first time \u2014 jan 1986 & aug 1989 \u2014 while voyager 1 angled northward after examining saturn\u2019s moon titan in 1980, voyager 2 continued onward to uranus in january 1986 and neptu.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across uranus and neptune revealed for the first time \u2014 jan 1986 & aug 1989 \u2014 while voyager 1 angled northward after examining saturn\u2019s moon titan in 1980, voyager 2 continued onward to uranus in january 1986 and neptu",
+      "duration_sec": 9.666,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu | sub-shot 2 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu (medium view of the subject in context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across uranus and neptune revealed for the first time \u2014 jan 1986 & aug 1989 \u2014 while voyager 1 angled northward after examining saturn\u2019s moon titan in 1980, voyager 2 continued onward to uranus in january 1986 and neptu.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across uranus and neptune revealed for the first time \u2014 jan 1986 & aug 1989 \u2014 while voyager 1 angled northward after examining saturn\u2019s moon titan in 1980, voyager 2 continued onward to uranus in january 1986 and neptu",
+      "duration_sec": 9.666,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu | sub-shot 3 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Uranus and Neptune Revealed for the First Time \u2014 Jan 1986 & Aug 1989 \u2014 While Voyager 1 angled northward after examining Saturn\u2019s moon Titan in 1980, Voyager 2 continued onward to Uranus in January 1986 and Neptu (close detail insert of key visual element). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across uranus and neptune revealed for the first time \u2014 jan 1986 & aug 1989 \u2014 while voyager 1 angled northward after examining saturn\u2019s moon titan in 1980, voyager 2 continued onward to uranus in january 1986 and neptu.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across the pale blue dot from six billion kilometers \u2014 feb 14, 1990; ~6b km \u2014 on february 14, 1990, at astronomer carl sagan\u2019s urging, voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away",
+      "duration_sec": 8.898,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away | sub-shot 1 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away (establishing the full scene context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across the pale blue dot from six billion kilometers \u2014 feb 14, 1990; ~6b km \u2014 on february 14, 1990, at astronomer carl sagan\u2019s urging, voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across the pale blue dot from six billion kilometers \u2014 feb 14, 1990; ~6b km \u2014 on february 14, 1990, at astronomer carl sagan\u2019s urging, voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away",
+      "duration_sec": 8.898,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away | sub-shot 2 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away (medium view of the subject in context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across the pale blue dot from six billion kilometers \u2014 feb 14, 1990; ~6b km \u2014 on february 14, 1990, at astronomer carl sagan\u2019s urging, voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across the pale blue dot from six billion kilometers \u2014 feb 14, 1990; ~6b km \u2014 on february 14, 1990, at astronomer carl sagan\u2019s urging, voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away",
+      "duration_sec": 8.898,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away | sub-shot 3 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of The Pale Blue Dot From Six Billion Kilometers \u2014 Feb 14, 1990; ~6B km \u2014 On February 14, 1990, at astronomer Carl Sagan\u2019s urging, Voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away (close detail insert of key visual element). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across the pale blue dot from six billion kilometers \u2014 feb 14, 1990; ~6b km \u2014 on february 14, 1990, at astronomer carl sagan\u2019s urging, voyager 1 turned its narrow-angle camera backward from 6 billion kilometers away.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across crossing the heliopause into interstellar space \u2014 aug 25, 2012 (121 au); nov 5, 2018 (119 au) \u2014 for decades, nobody knew exactly where the sun\u2019s magnetic bubble ended and the cold interstellar medium began",
+      "duration_sec": 9.929,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began (establishing the full scene context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across crossing the heliopause into interstellar space \u2014 aug 25, 2012 (121 au); nov 5, 2018 (119 au) \u2014 for decades, nobody knew exactly where the sun\u2019s magnetic bubble ended and the cold interstellar medium began.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across crossing the heliopause into interstellar space \u2014 aug 25, 2012 (121 au); nov 5, 2018 (119 au) \u2014 for decades, nobody knew exactly where the sun\u2019s magnetic bubble ended and the cold interstellar medium began",
+      "duration_sec": 9.929,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began (medium view of the subject in context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across crossing the heliopause into interstellar space \u2014 aug 25, 2012 (121 au); nov 5, 2018 (119 au) \u2014 for decades, nobody knew exactly where the sun\u2019s magnetic bubble ended and the cold interstellar medium began.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across crossing the heliopause into interstellar space \u2014 aug 25, 2012 (121 au); nov 5, 2018 (119 au) \u2014 for decades, nobody knew exactly where the sun\u2019s magnetic bubble ended and the cold interstellar medium began",
+      "duration_sec": 9.929,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Crossing the Heliopause Into Interstellar Space \u2014 Aug 25, 2012 (121 AU); Nov 5, 2018 (119 AU) \u2014 For decades, nobody knew exactly where the Sun\u2019s magnetic bubble ended and the cold interstellar medium began (close detail insert of key visual element). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across crossing the heliopause into interstellar space \u2014 aug 25, 2012 (121 au); nov 5, 2018 (119 au) \u2014 for decades, nobody knew exactly where the sun\u2019s magnetic bubble ended and the cold interstellar medium began.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across a signal traveling over twenty-two hours \u2014 >24b km; >22 hrs one-way \u2014 now more than 24 billion kilometers from earth, voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator",
+      "duration_sec": 9.346,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator (establishing the full scene context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across a signal traveling over twenty-two hours \u2014 >24b km; >22 hrs one-way \u2014 now more than 24 billion kilometers from earth, voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across a signal traveling over twenty-two hours \u2014 >24b km; >22 hrs one-way \u2014 now more than 24 billion kilometers from earth, voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator",
+      "duration_sec": 9.346,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator (medium view of the subject in context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across a signal traveling over twenty-two hours \u2014 >24b km; >22 hrs one-way \u2014 now more than 24 billion kilometers from earth, voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across a signal traveling over twenty-two hours \u2014 >24b km; >22 hrs one-way \u2014 now more than 24 billion kilometers from earth, voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator",
+      "duration_sec": 9.346,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Signal Traveling Over Twenty-Two Hours \u2014 >24B km; >22 hrs one-way \u2014 Now more than 24 billion kilometers from Earth, Voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator (close detail insert of key visual element). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across a signal traveling over twenty-two hours \u2014 >24b km; >22 hrs one-way \u2014 now more than 24 billion kilometers from earth, voyager 1 transmits telemetry using a 22-watt radio transmitter\u2014comparable to a refrigerator.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across plutonium batteries slowly cooling down \u2014 ~4 w/year decay \u2014 far beyond mars, sunlight is far too dim for solar panels to run spacecraft electronics",
+      "duration_sec": 8.791,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics | sub-shot 1 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics (establishing the full scene context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across plutonium batteries slowly cooling down \u2014 ~4 w/year decay \u2014 far beyond mars, sunlight is far too dim for solar panels to run spacecraft electronics.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across plutonium batteries slowly cooling down \u2014 ~4 w/year decay \u2014 far beyond mars, sunlight is far too dim for solar panels to run spacecraft electronics",
+      "duration_sec": 8.791,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics | sub-shot 2 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics (medium view of the subject in context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across plutonium batteries slowly cooling down \u2014 ~4 w/year decay \u2014 far beyond mars, sunlight is far too dim for solar panels to run spacecraft electronics.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across plutonium batteries slowly cooling down \u2014 ~4 w/year decay \u2014 far beyond mars, sunlight is far too dim for solar panels to run spacecraft electronics",
+      "duration_sec": 8.792,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics | sub-shot 3 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Plutonium Batteries Slowly Cooling Down \u2014 ~4 W/year decay \u2014 Far beyond Mars, sunlight is far too dim for solar panels to run spacecraft electronics (close detail insert of key visual element). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across plutonium batteries slowly cooling down \u2014 ~4 w/year decay \u2014 far beyond mars, sunlight is far too dim for solar panels to run spacecraft electronics.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across eight-track tape and 69 kilobytes of memory \u2014 ~69 kb memory; 2024 recovery \u2014 each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod",
+      "duration_sec": 11.001,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod | sub-shot 1 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod (establishing the full scene context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across eight-track tape and 69 kilobytes of memory \u2014 ~69 kb memory; 2024 recovery \u2014 each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across eight-track tape and 69 kilobytes of memory \u2014 ~69 kb memory; 2024 recovery \u2014 each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod",
+      "duration_sec": 11.001,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod | sub-shot 2 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod (medium view of the subject in context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across eight-track tape and 69 kilobytes of memory \u2014 ~69 kb memory; 2024 recovery \u2014 each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across eight-track tape and 69 kilobytes of memory \u2014 ~69 kb memory; 2024 recovery \u2014 each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod",
+      "duration_sec": 11.0,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod | sub-shot 3 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Eight-Track Tape and 69 Kilobytes of Memory \u2014 ~69 KB memory; 2024 recovery \u2014 Each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod (close detail insert of key visual element). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across eight-track tape and 69 kilobytes of memory \u2014 ~69 kb memory; 2024 recovery \u2014 each probe operates on three dual-redundant onboard computers with roughly 69 kilobytes of total memory\u2014millions of times smaller than a mod.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across the golden record time capsule \u2014 115 images; 55 languages; 90 min audio \u2014 bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov",
+      "duration_sec": 11.406,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov (establishing the full scene context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across the golden record time capsule \u2014 115 images; 55 languages; 90 min audio \u2014 bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across the golden record time capsule \u2014 115 images; 55 languages; 90 min audio \u2014 bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov",
+      "duration_sec": 11.406,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov (medium view of the subject in context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across the golden record time capsule \u2014 115 images; 55 languages; 90 min audio \u2014 bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across the golden record time capsule \u2014 115 images; 55 languages; 90 min audio \u2014 bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov",
+      "duration_sec": 11.406,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Golden Record Time Capsule \u2014 115 images; 55 languages; 90 min audio \u2014 Bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov (close detail insert of key visual element). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across the golden record time capsule \u2014 115 images; 55 languages; 90 min audio \u2014 bolted onto each spacecraft\u2019s exterior frame sits a twelve-inch gold-plated copper phonograph record sealed inside a protective aluminum cov.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across a plasma bow shock beyond the sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago",
+      "duration_sec": 9.332,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago (establishing the full scene context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across a plasma bow shock beyond the sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across a plasma bow shock beyond the sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago",
+      "duration_sec": 9.332,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago (medium view of the subject in context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across a plasma bow shock beyond the sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across a plasma bow shock beyond the sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago",
+      "duration_sec": 9.331,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of A Plasma Bow Shock Beyond the Sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 Interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago (close detail insert of key visual element). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across a plasma bow shock beyond the sun \u2014 ~0.08-0.12 cm^-3 plasma density \u2014 interstellar space is not empty vacuum; it is filled with sparse ionized plasma ejected by ancient supernovae billions of years ago.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across where both probes head over millennia \u2014 300 yrs oort; 40,000 yrs gliese 445 \u2014 even traveling faster than 55,000 kilometers per hour, voyager 1 will not enter the inner oort cloud of distant comets for roughly 300 years",
+      "duration_sec": 8.805,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years | sub-shot 1 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years (establishing the full scene context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across where both probes head over millennia \u2014 300 yrs oort; 40,000 yrs gliese 445 \u2014 even traveling faster than 55,000 kilometers per hour, voyager 1 will not enter the inner oort cloud of distant comets for roughly 300 years.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across where both probes head over millennia \u2014 300 yrs oort; 40,000 yrs gliese 445 \u2014 even traveling faster than 55,000 kilometers per hour, voyager 1 will not enter the inner oort cloud of distant comets for roughly 300 years",
+      "duration_sec": 8.805,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years | sub-shot 2 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years (medium view of the subject in context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across where both probes head over millennia \u2014 300 yrs oort; 40,000 yrs gliese 445 \u2014 even traveling faster than 55,000 kilometers per hour, voyager 1 will not enter the inner oort cloud of distant comets for roughly 300 years.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across where both probes head over millennia \u2014 300 yrs oort; 40,000 yrs gliese 445 \u2014 even traveling faster than 55,000 kilometers per hour, voyager 1 will not enter the inner oort cloud of distant comets for roughly 300 years",
+      "duration_sec": 8.806,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years | sub-shot 3 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Where Both Probes Head Over Millennia \u2014 300 yrs Oort; 40,000 yrs Gliese 445 \u2014 Even traveling faster than 55,000 kilometers per hour, Voyager 1 will not enter the inner Oort Cloud of distant comets for roughly 300 years (close detail insert of key visual element). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across where both probes head over millennia \u2014 300 yrs oort; 40,000 yrs gliese 445 \u2014 even traveling faster than 55,000 kilometers per hour, voyager 1 will not enter the inner oort cloud of distant comets for roughly 300 years.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across humanity\u2019s longest running space mission \u2014 1977-present (>49 yrs) \u2014 long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the milky way",
+      "duration_sec": 8.827,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way | sub-shot 1 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way (establishing the full scene context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across humanity\u2019s longest running space mission \u2014 1977-present (>49 yrs) \u2014 long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the milky way.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across humanity\u2019s longest running space mission \u2014 1977-present (>49 yrs) \u2014 long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the milky way",
+      "duration_sec": 8.827,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way | sub-shot 2 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way (medium view of the subject in context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across humanity\u2019s longest running space mission \u2014 1977-present (>49 yrs) \u2014 long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the milky way.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across humanity\u2019s longest running space mission \u2014 1977-present (>49 yrs) \u2014 long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the milky way",
+      "duration_sec": 8.826,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way | sub-shot 3 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Humanity\u2019s Longest Running Space Mission \u2014 1977-present (>49 yrs) \u2014 Long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the Milky Way (close detail insert of key visual element). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across humanity\u2019s longest running space mission \u2014 1977-present (>49 yrs) \u2014 long after their plutonium batteries cool into silence around the 2030s, both spacecraft will continue coasting quietly around the milky way.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral",
+      "duration_sec": 9.253,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (establishing the full scene context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral",
+      "duration_sec": 9.253,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (medium view of the subject in context). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "jpl_director",
+          "role": "Deep Space Mission Flight Director",
+          "wardrobe": "Crisp Oxford shirt, lanyard badge, glasses",
+          "appearance": "Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral",
+      "duration_sec": 9.254,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of The Rare 1977 Planetary Grand Tour \u2014 Aug 20 & Sep 5, 1977; 176-yr cycle \u2014 In the late summer of 1977, NASA launched Voyager 2 on August 20 and Voyager 1 on September 5 from Cape Canaveral (close detail insert of key visual element). Subjects: Deep Space Mission Flight Director wearing Crisp Oxford shirt, lanyard badge, glasses (Veteran NASA engineer in his fifties inside a warm mission control room, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across the rare 1977 planetary grand tour \u2014 aug 20 & sep 5, 1977; 176-yr cycle \u2014 in the late summer of 1977, nasa launched voyager 2 on august 20 and voyager 1 on september 5 from cape canaveral.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the",
+      "duration_sec": 9.41,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (establishing the full scene context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the",
+      "duration_sec": 9.41,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (medium view of the subject in context). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "plasma_scientist",
+          "role": "Interstellar Plasma Physicist",
+          "wardrobe": "Dark blazer over knit sweater",
+          "appearance": "Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the",
+      "duration_sec": 9.41,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Discovering Active Volcanoes on Io \u2014 March 1979; ~300 km plume \u2014 When Voyager 1 swept past Jupiter in March 1979, navigation engineer Linda Morabito spotted a glowing plume rising 300 kilometers above the (close detail insert of key visual element). Subjects: Interstellar Plasma Physicist wearing Dark blazer over knit sweater (Astrophysicist in her forties reviewing strip-chart telemetry plots, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across discovering active volcanoes on io \u2014 march 1979; ~300 km plume \u2014 when voyager 1 swept past jupiter in march 1979, navigation engineer linda morabito spotted a glowing plume rising 300 kilometers above the.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    }
+  ]
+}
