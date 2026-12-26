@@ -1,0 +1,533 @@
+{
+  "video_id": "gp-bretton-woods-1944-architecture",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "neutral overcast diffused daylight through tall casement windows casting soft accurate shadows",
+      "character_cast": [
+        {
+          "cast_id": "economist",
+          "role": "International Monetary Historian",
+          "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+          "appearance": "Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression",
+          "posture": "examining stamped diplomatic cables spread across a matte walnut briefing table"
+        },
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        }
+      ],
+      "environment": "wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of July 1944 in Rural New Hampshire \u2014 July 1-22, 1944; 44 nations \u2014 From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 34.368,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "JULY 1944 IN",
+        "JULY 1-22, 1944; 44 NATI"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: July 1944 in Rural New Hampshire \u2014 July 1-22, 1944; 44 nations \u2014 From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at. Setting: wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of July 1944 in Rural New Hampshire \u2014 July 1-22, 1944; 44 nations \u2014 From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at. Subjects: International Monetary Historian wearing 1940s-inspired tweed three-piece suit or modern archival blazer (Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression, examining stamped diplomatic cables spread across a matte walnut briefing table); Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders). Lighting & atmosphere: neutral overcast diffused daylight through tall casement windows casting soft accurate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps",
+      "character_cast": [
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        }
+      ],
+      "environment": "high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of Lessons From the 1930s Currency Collapse \u2014 1929-1933 contraction \u2014 After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade c",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 32.96,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "LESSONS FROM THE",
+        "1929-1933 CONTRACTION"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Lessons From the 1930s Currency Collapse \u2014 1929-1933 contraction \u2014 After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade c. Setting: high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of Lessons From the 1930s Currency Collapse \u2014 1929-1933 contraction \u2014 After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade c. Subjects: Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders). Lighting & atmosphere: cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "balanced overhead architectural skylight illuminating matte paper documents without specular glare",
+      "character_cast": [
+        {
+          "cast_id": "economist",
+          "role": "International Monetary Historian",
+          "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+          "appearance": "Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression",
+          "posture": "standing near tall window blinds surveying an overcast harbor corridor"
+        },
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "examining stamped diplomatic cables spread across a matte walnut briefing table"
+        }
+      ],
+      "environment": "industrial deep-water port terminal at dawn with steel shipping cranes, wet concrete piers, and coastal fog, grounded in visual context of Two Competing Visions: White Versus Keynes \u2014 1941-1944 negotiations \u2014 Conference debates centered around two detailed proposals drafted over 1941 through 1943: one by British economist John Maynard Keynes and a",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 26.544,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "TWO COMPETING VISIONS",
+        "1941-1944 NEGOTIATIONS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Two Competing Visions: White Versus Keynes \u2014 1941-1944 negotiations \u2014 Conference debates centered around two detailed proposals drafted over 1941 through 1943: one by British economist John Maynard Keynes and a. Setting: industrial deep-water port terminal at dawn with steel shipping cranes, wet concrete piers, and coastal fog, grounded in visual context of Two Competing Visions: White Versus Keynes \u2014 1941-1944 negotiations \u2014 Conference debates centered around two detailed proposals drafted over 1941 through 1943: one by British economist John Maynard Keynes and a. Subjects: International Monetary Historian wearing 1940s-inspired tweed three-piece suit or modern archival blazer (Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression, standing near tall window blinds surveying an overcast harbor corridor); Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, examining stamped diplomatic cables spread across a matte walnut briefing table). Lighting & atmosphere: balanced overhead architectural skylight illuminating matte paper documents without specular glare, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "neutral overcast diffused daylight through tall casement windows casting soft accurate shadows",
+      "character_cast": [
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "examining stamped diplomatic cables spread across a matte walnut briefing table"
+        }
+      ],
+      "environment": "press archive reading room with steel microfilm cabinets, brass desk lamps, and stacked declassified folders, grounded in visual context of Creating the International Monetary Fund \u2014 Dec 1945; March 1947 \u2014 Delegates established the International Monetary Fund, which formally began operations in December 1945 and opened in Washington in March 19",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 28.507,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "CREATING THE INTERNATIONAL",
+        "DEC 1945; MARCH 1947"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Creating the International Monetary Fund \u2014 Dec 1945; March 1947 \u2014 Delegates established the International Monetary Fund, which formally began operations in December 1945 and opened in Washington in March 19. Setting: press archive reading room with steel microfilm cabinets, brass desk lamps, and stacked declassified folders, grounded in visual context of Creating the International Monetary Fund \u2014 Dec 1945; March 1947 \u2014 Delegates established the International Monetary Fund, which formally began operations in December 1945 and opened in Washington in March 19. Subjects: Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, examining stamped diplomatic cables spread across a matte walnut briefing table). Lighting & atmosphere: neutral overcast diffused daylight through tall casement windows casting soft accurate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps",
+      "character_cast": [
+        {
+          "cast_id": "economist",
+          "role": "International Monetary Historian",
+          "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+          "appearance": "Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        },
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "standing near tall window blinds surveying an overcast harbor corridor"
+        }
+      ],
+      "environment": "wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of Founding the World Bank for Reconstruction \u2014 May 1947; $250M loan \u2014 Alongside the IMF, delegates created the International Bank for Reconstruction and Development\u2014the founding institution of the World Bank Gr",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 28.294,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "FOUNDING THE WORLD",
+        "MAY 1947; $250M LOAN"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Founding the World Bank for Reconstruction \u2014 May 1947; $250M loan \u2014 Alongside the IMF, delegates created the International Bank for Reconstruction and Development\u2014the founding institution of the World Bank Gr. Setting: wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of Founding the World Bank for Reconstruction \u2014 May 1947; $250M loan \u2014 Alongside the IMF, delegates created the International Bank for Reconstruction and Development\u2014the founding institution of the World Bank Gr. Subjects: International Monetary Historian wearing 1940s-inspired tweed three-piece suit or modern archival blazer (Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders); Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, standing near tall window blinds surveying an overcast harbor corridor). Lighting & atmosphere: cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "balanced overhead architectural skylight illuminating matte paper documents without specular glare",
+      "character_cast": [
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "standing near tall window blinds surveying an overcast harbor corridor"
+        }
+      ],
+      "environment": "high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of The Dollar-Gold Peg at Thirty-Five Dollars \u2014 $35/oz gold peg (1944-1971) \u2014 Under the 1944 Bretton Woods fixed-exchange system, participating currencies pegged within one percent of the U",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 32.704,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "THE DOLLAR-GOLD PEG",
+        "$35/OZ GOLD PEG (1944-19"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Dollar-Gold Peg at Thirty-Five Dollars \u2014 $35/oz gold peg (1944-1971) \u2014 Under the 1944 Bretton Woods fixed-exchange system, participating currencies pegged within one percent of the U. Setting: high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of The Dollar-Gold Peg at Thirty-Five Dollars \u2014 $35/oz gold peg (1944-1971) \u2014 Under the 1944 Bretton Woods fixed-exchange system, participating currencies pegged within one percent of the U. Subjects: Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, standing near tall window blinds surveying an overcast harbor corridor). Lighting & atmosphere: balanced overhead architectural skylight illuminating matte paper documents without specular glare, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "neutral overcast diffused daylight through tall casement windows casting soft accurate shadows",
+      "character_cast": [
+        {
+          "cast_id": "economist",
+          "role": "International Monetary Historian",
+          "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+          "appearance": "Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression",
+          "posture": "examining stamped diplomatic cables spread across a matte walnut briefing table"
+        },
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        }
+      ],
+      "environment": "industrial deep-water port terminal at dawn with steel shipping cranes, wet concrete piers, and coastal fog, grounded in visual context of The Unfinished Third Pillar and GATT \u2014 Oct 1947 GATT; Jan 1, 1995 WTO \u2014 When the 1948 Havana Charter failed ratification in the U",
+      "motion_prompt": "Slow elevated gantry drift downward with slight canted horizon tension",
+      "duration_sec": 36.245,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "THE UNFINISHED THIRD",
+        "OCT 1947 GATT; JAN 1, 19"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 24mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Unfinished Third Pillar and GATT \u2014 Oct 1947 GATT; Jan 1, 1995 WTO \u2014 When the 1948 Havana Charter failed ratification in the U. Setting: industrial deep-water port terminal at dawn with steel shipping cranes, wet concrete piers, and coastal fog, grounded in visual context of The Unfinished Third Pillar and GATT \u2014 Oct 1947 GATT; Jan 1, 1995 WTO \u2014 When the 1948 Havana Charter failed ratification in the U. Subjects: International Monetary Historian wearing 1940s-inspired tweed three-piece suit or modern archival blazer (Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression, examining stamped diplomatic cables spread across a matte walnut briefing table); Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders). Lighting & atmosphere: neutral overcast diffused daylight through tall casement windows casting soft accurate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow elevated gantry drift downward with slight canted horizon tension.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps",
+      "character_cast": [
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        }
+      ],
+      "environment": "press archive reading room with steel microfilm cabinets, brass desk lamps, and stacked declassified folders, grounded in visual context of The Triffin Dilemma Emerges in the 1960s \u2014 1960 testimony; 1968 crossover \u2014 As Western Europe and Japan rebuilt rapidly in the 1950s and 1960s, growing international trade required ever larger quantities of U",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 30.896,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "THE TRIFFIN DILEMMA",
+        "1960 TESTIMONY; 1968 CRO"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Triffin Dilemma Emerges in the 1960s \u2014 1960 testimony; 1968 crossover \u2014 As Western Europe and Japan rebuilt rapidly in the 1950s and 1960s, growing international trade required ever larger quantities of U. Setting: press archive reading room with steel microfilm cabinets, brass desk lamps, and stacked declassified folders, grounded in visual context of The Triffin Dilemma Emerges in the 1960s \u2014 1960 testimony; 1968 crossover \u2014 As Western Europe and Japan rebuilt rapidly in the 1950s and 1960s, growing international trade required ever larger quantities of U. Subjects: Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders). Lighting & atmosphere: cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "balanced overhead architectural skylight illuminating matte paper documents without specular glare",
+      "character_cast": [
+        {
+          "cast_id": "economist",
+          "role": "International Monetary Historian",
+          "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+          "appearance": "Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression",
+          "posture": "standing near tall window blinds surveying an overcast harbor corridor"
+        },
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "examining stamped diplomatic cables spread across a matte walnut briefing table"
+        }
+      ],
+      "environment": "wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of August 15, 1971 Ends Gold Convertibility \u2014 Aug 15, 1971; March 1973 \u2014 Facing accelerating gold outflows to European central banks and domestic inflation during 1971, President Richard Nixon announced a sweeping",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 37.632,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "AUGUST 15 1971",
+        "AUG 15, 1971; MARCH 1973"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: August 15, 1971 Ends Gold Convertibility \u2014 Aug 15, 1971; March 1973 \u2014 Facing accelerating gold outflows to European central banks and domestic inflation during 1971, President Richard Nixon announced a sweeping. Setting: wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of August 15, 1971 Ends Gold Convertibility \u2014 Aug 15, 1971; March 1973 \u2014 Facing accelerating gold outflows to European central banks and domestic inflation during 1971, President Richard Nixon announced a sweeping. Subjects: International Monetary Historian wearing 1940s-inspired tweed three-piece suit or modern archival blazer (Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression, standing near tall window blinds surveying an overcast harbor corridor); Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, examining stamped diplomatic cables spread across a matte walnut briefing table). Lighting & atmosphere: balanced overhead architectural skylight illuminating matte paper documents without specular glare, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "neutral overcast diffused daylight through tall casement windows casting soft accurate shadows",
+      "character_cast": [
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "examining stamped diplomatic cables spread across a matte walnut briefing table"
+        }
+      ],
+      "environment": "high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of Transition to Floating Currencies and Jamaica 1976 \u2014 Jan 1976 Jamaica Accords \u2014 Following the 1973 breakdown of fixed pegs, major industrial currencies moved to market-determined floating exchange rates",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 27.995,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "TRANSITION TO FLOATING",
+        "JAN 1976 JAMAICA ACCORDS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Transition to Floating Currencies and Jamaica 1976 \u2014 Jan 1976 Jamaica Accords \u2014 Following the 1973 breakdown of fixed pegs, major industrial currencies moved to market-determined floating exchange rates. Setting: high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of Transition to Floating Currencies and Jamaica 1976 \u2014 Jan 1976 Jamaica Accords \u2014 Following the 1973 breakdown of fixed pegs, major industrial currencies moved to market-determined floating exchange rates. Subjects: Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, examining stamped diplomatic cables spread across a matte walnut briefing table). Lighting & atmosphere: neutral overcast diffused daylight through tall casement windows casting soft accurate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps",
+      "character_cast": [
+        {
+          "cast_id": "economist",
+          "role": "International Monetary Historian",
+          "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+          "appearance": "Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        },
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "standing near tall window blinds surveying an overcast harbor corridor"
+        }
+      ],
+      "environment": "industrial deep-water port terminal at dawn with steel shipping cranes, wet concrete piers, and coastal fog, grounded in visual context of Voting Quotas and Modern Multilateral Debates \u2014 2010/2016 reform; >190 members \u2014 Because IMF and World Bank voting weights were originally tied to economic size in the 1940s, emerging economies have pressed for periodic q",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 33.045,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "VOTING QUOTAS AND",
+        "2010/2016 REFORM; >190 M"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Voting Quotas and Modern Multilateral Debates \u2014 2010/2016 reform; >190 members \u2014 Because IMF and World Bank voting weights were originally tied to economic size in the 1940s, emerging economies have pressed for periodic q. Setting: industrial deep-water port terminal at dawn with steel shipping cranes, wet concrete piers, and coastal fog, grounded in visual context of Voting Quotas and Modern Multilateral Debates \u2014 2010/2016 reform; >190 members \u2014 Because IMF and World Bank voting weights were originally tied to economic size in the 1940s, emerging economies have pressed for periodic q. Subjects: International Monetary Historian wearing 1940s-inspired tweed three-piece suit or modern archival blazer (Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders); Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, standing near tall window blinds surveying an overcast harbor corridor). Lighting & atmosphere: cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "balanced overhead architectural skylight illuminating matte paper documents without specular glare",
+      "character_cast": [
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "standing near tall window blinds surveying an overcast harbor corridor"
+        }
+      ],
+      "environment": "press archive reading room with steel microfilm cabinets, brass desk lamps, and stacked declassified folders, grounded in visual context of Why July 1944 Still Shapes Global Institutions \u2014 1944-present continuity \u2014 Although the fixed 35-dollar gold peg vanished over half a century ago, the institutional machinery created in twenty-two days in July 1944",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 29.403,
+      "rig_type": "mechanical_gears",
+      "key_labels": [
+        "WHY JULY 1944",
+        "1944-PRESENT CONTINUITY"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Why July 1944 Still Shapes Global Institutions \u2014 1944-present continuity \u2014 Although the fixed 35-dollar gold peg vanished over half a century ago, the institutional machinery created in twenty-two days in July 1944 . Setting: press archive reading room with steel microfilm cabinets, brass desk lamps, and stacked declassified folders, grounded in visual context of Why July 1944 Still Shapes Global Institutions \u2014 1944-present continuity \u2014 Although the fixed 35-dollar gold peg vanished over half a century ago, the institutional machinery created in twenty-two days in July 1944. Subjects: Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, standing near tall window blinds surveying an overcast harbor corridor). Lighting & atmosphere: balanced overhead architectural skylight illuminating matte paper documents without specular glare, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "neutral overcast diffused daylight through tall casement windows casting soft accurate shadows",
+      "character_cast": [
+        {
+          "cast_id": "economist",
+          "role": "International Monetary Historian",
+          "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+          "appearance": "Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression",
+          "posture": "examining stamped diplomatic cables spread across a matte walnut briefing table"
+        },
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        }
+      ],
+      "environment": "wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of July 1944 in Rural New Hampshire \u2014 July 1-22, 1944; 44 nations \u2014 From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 34.368,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "JULY 1944 IN",
+        "JULY 1-22, 1944; 44 NATI"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: July 1944 in Rural New Hampshire \u2014 July 1-22, 1944; 44 nations \u2014 From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at. Setting: wood-paneled diplomatic briefing chamber with polished walnut tables, paper treaty dossiers, and muted daylight, grounded in visual context of July 1944 in Rural New Hampshire \u2014 July 1-22, 1944; 44 nations \u2014 From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at. Subjects: International Monetary Historian wearing 1940s-inspired tweed three-piece suit or modern archival blazer (Historian in his fifties standing beside archived treaty ledgers, natural skin pores, candid expression, examining stamped diplomatic cables spread across a matte walnut briefing table); Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders). Lighting & atmosphere: neutral overcast diffused daylight through tall casement windows casting soft accurate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps",
+      "character_cast": [
+        {
+          "cast_id": "archivist",
+          "role": "Treasury Document Archivist",
+          "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+          "appearance": "Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression",
+          "posture": "annotating historical border coordinates beside stacked archival binders"
+        }
+      ],
+      "environment": "high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of Lessons From the 1930s Currency Collapse \u2014 1929-1933 contraction \u2014 After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade c",
+      "motion_prompt": "Slow elevated gantry drift downward with slight canted horizon tension",
+      "duration_sec": 32.96,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "LESSONS FROM THE",
+        "1929-1933 CONTRACTION"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 24mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Lessons From the 1930s Currency Collapse \u2014 1929-1933 contraction \u2014 After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade c. Setting: high-altitude mountain border pass with weathered granite boundary markers, wind-bent scrub, and low cloud cover, grounded in visual context of Lessons From the 1930s Currency Collapse \u2014 1929-1933 contraction \u2014 After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade c. Subjects: Treasury Document Archivist wearing Neutral wool cardigan, white cotton archival gloves (Archivist in her thirties examining bound conference minutes, natural skin pores, candid expression, annotating historical border coordinates beside stacked archival binders). Lighting & atmosphere: cool steel-blue dawn ambient light balanced by warm sodium dockside work lamps, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow elevated gantry drift downward with slight canted horizon tension.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "video_id": "gp-bretton-woods-1944-architecture",
+  "checked_at": "2026-12-26T15:18:17Z",
+  "aspect_ratio": "16:9",
+  "target_resolution": "1920x1080",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 34.375,
+      "expected_duration_sec": 34.368,
+      "duration_diff_sec": 0.007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 32.9583,
+      "expected_duration_sec": 32.96,
+      "duration_diff_sec": 0.0017,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 26.5417,
+      "expected_duration_sec": 26.544,
+      "duration_diff_sec": 0.0023,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_4.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 28.5,
+      "expected_duration_sec": 28.507,
+      "duration_diff_sec": 0.007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_5.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 28.2917,
+      "expected_duration_sec": 28.294,
+      "duration_diff_sec": 0.0023,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_6.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 32.7083,
+      "expected_duration_sec": 32.704,
+      "duration_diff_sec": 0.0043,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_7.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 36.25,
+      "expected_duration_sec": 36.245,
+      "duration_diff_sec": 0.005,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_8.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 30.875,
+      "expected_duration_sec": 30.896,
+      "duration_diff_sec": 0.021,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_9.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 37.6667,
+      "expected_duration_sec": 37.632,
+      "duration_diff_sec": 0.0347,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_10.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 27.9583,
+      "expected_duration_sec": 27.995,
+      "duration_diff_sec": 0.0367,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_11.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 33.0833,
+      "expected_duration_sec": 33.045,
+      "duration_diff_sec": 0.0383,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_12.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 29.375,
+      "expected_duration_sec": 29.403,
+      "duration_diff_sec": 0.028,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_13.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 34.375,
+      "expected_duration_sec": 34.368,
+      "duration_diff_sec": 0.007,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/graded/scene_14.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 32.9583,
+      "expected_duration_sec": 32.96,
+      "duration_diff_sec": 0.0017,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/final.mp4",
+    "duration_sec": 445.916,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": null,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 445.921,
+    "duration_diff_sec": 0.005,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -26.8,
+      "max_volume_db": -3.0,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 14
+  },
+  "render_backends": {
+    "scene_1": "procedural_documentary:archival_chamber",
+    "scene_2": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_3": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_4": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_5": "procedural_documentary:archival_chamber",
+    "scene_6": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_7": "procedural_documentary:archival_chamber",
+    "scene_8": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_9": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_10": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_11": "procedural_documentary:limestone_monument",
+    "scene_12": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_13": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_14": "procedural_documentary:archival_chamber"
+  },
+  "captions": {
+    "cue_count": 141,
+    "path": "/home/runner/work/videos/videos/renders/gp-bretton-woods-1944-architecture/captions.srt"
+  }
+}

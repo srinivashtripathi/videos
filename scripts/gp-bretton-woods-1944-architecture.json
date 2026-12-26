@@ -1,0 +1,268 @@
+{
+  "video_id": "gp-bretton-woods-1944-architecture",
+  "topic": "The 1944 Bretton Woods Conference: How 44 Nations Designed Post-War Global Finance",
+  "category": "geopolitical_facts",
+  "target_duration_sec": 300,
+  "created_at": "2026-12-26T14:59:50.838Z",
+  "neutrality_required": true,
+  "verification_summary": {
+    "total_scenes": 14,
+    "verified_count": 14,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "economist",
+      "role": "International Monetary Historian",
+      "wardrobe": "1940s-inspired tweed three-piece suit or modern archival blazer",
+      "appearance": "Historian in his fifties standing beside archived treaty ledgers"
+    },
+    {
+      "cast_id": "archivist",
+      "role": "Treasury Document Archivist",
+      "wardrobe": "Neutral wool cardigan, white cotton archival gloves",
+      "appearance": "Archivist in her thirties examining bound conference minutes"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "July 1944 in Rural New Hampshire",
+      "narration": "From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at the Mount Washington Hotel in Bretton Woods, New Hampshire. Their objective was to prevent the competitive currency devaluations and trade blocs that deepened the 1930s Great Depression. In twenty-two days, delegates drafted the architecture of post-war global finance.",
+      "citations": [
+        {
+          "claim": "730 delegates from 44 Allied nations met July 1-22, 1944 at Bretton Woods, New Hampshire",
+          "source": "U.S. Department of State Proceedings of the Bretton Woods Conference (1948)",
+          "date_or_metric": "July 1-22, 1944; 44 nations"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Lessons From the 1930s Currency Collapse",
+      "narration": "After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade contracted by roughly two-thirds between 1929 and 1933. Nations pursued beggar-thy-neighbor currency cuts to boost exports while blocking foreign imports. Planners in 1944 sought predictable exchange rules paired with emergency lending support.",
+      "citations": [
+        {
+          "claim": "Global trade contracted sharply between 1929 and 1933 following tariff barriers and 1931 gold exits",
+          "source": "League of Nations World Economic Survey & Federal Reserve History",
+          "date_or_metric": "1929-1933 contraction"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Two Competing Visions: White Versus Keynes",
+      "narration": "Conference debates centered around two detailed proposals drafted over 1941 through 1943: one by British economist John Maynard Keynes and another by U.S. Treasury official Harry Dexter White. Keynes proposed a neutral global clearing union issuing an international unit called the bancor that penalized both chronic trade deficits and chronic surpluses.",
+      "citations": [
+        {
+          "claim": "Bretton Woods negotiations reconciled proposals by John Maynard Keynes and Harry Dexter White (1941-1944)",
+          "source": "IMF Historical Archives & Steil (The Battle of Bretton Woods, 2013)",
+          "date_or_metric": "1941-1944 negotiations"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Creating the International Monetary Fund",
+      "narration": "Delegates established the International Monetary Fund, which formally began operations in December 1945 and opened in Washington in March 1947. Member states contributed pooled quotas in gold and domestic currency to provide short-term loans for temporary balance-of-payments shortfalls. Rather than letting currencies crash overnight, countries could stabilize exchange rates through agreed consultations.",
+      "citations": [
+        {
+          "claim": "IMF Articles of Agreement entered into force December 27, 1945; operations began March 1947",
+          "source": "International Monetary Fund Official Chronology",
+          "date_or_metric": "Dec 1945; March 1947"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "Founding the World Bank for Reconstruction",
+      "narration": "Alongside the IMF, delegates created the International Bank for Reconstruction and Development—the founding institution of the World Bank Group. Its initial 1947 loans, beginning with 250 million dollars to France in May 1947, helped rebuild damaged railways, ports, and power grids. Later decades shifted the bank’s lending toward infrastructure projects across developing nations.",
+      "citations": [
+        {
+          "claim": "IBRD issued its first reconstruction loan of $250 million to France in May 1947",
+          "source": "World Bank Group Historical Archives",
+          "date_or_metric": "May 1947; $250M loan"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "title": "The Dollar-Gold Peg at Thirty-Five Dollars",
+      "narration": "Under the 1944 Bretton Woods fixed-exchange system, participating currencies pegged within one percent of the U.S. dollar, while the United States pledged to convert foreign central bank dollars into gold at 35 dollars per troy ounce. Holding roughly two-thirds of the world’s official monetary gold reserves in 1945, Washington stood at the system’s center. Fixed rates reduced foreign exchange risk during the post-war trade expansion.",
+      "citations": [
+        {
+          "claim": "System pegged currencies to the U.S. dollar convertible at USD 35 per troy ounce of gold",
+          "source": "Federal Reserve History & IMF Articles",
+          "date_or_metric": "$35/oz gold peg (1944-1971)"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "title": "The Unfinished Third Pillar and GATT",
+      "narration": "When the 1948 Havana Charter failed ratification in the U.S. Senate in 1950, twenty-three nations relied instead on the General Agreement on Tariffs and Trade signed in October 1947. Conference negotiators had originally envisioned a dedicated International Trade Organization alongside the IMF and World Bank. GATT operated as the primary tariff-reduction forum until the World Trade Organization launched on January 1, 1995.",
+      "citations": [
+        {
+          "claim": "23 nations signed GATT in October 1947 before WTO succeeded it on January 1, 1995",
+          "source": "World Trade Organization (WTO) History",
+          "date_or_metric": "Oct 1947 GATT; Jan 1, 1995 WTO"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "title": "The Triffin Dilemma Emerges in the 1960s",
+      "narration": "As Western Europe and Japan rebuilt rapidly in the 1950s and 1960s, growing international trade required ever larger quantities of U.S. dollars held abroad as reserves. In 1960, economist Robert Triffin testified before the U.S. Congress that supplying world liquidity required persistent U.S. balance-of-payments deficits—yet deficits would inevitably erode confidence in the 35-dollar gold backing.",
+      "citations": [
+        {
+          "claim": "Robert Triffin identified in 1960 the liquidity-versus-confidence dilemma confirmed by 1968 reserve ratios",
+          "source": "Federal Reserve History & Yale Triffin Archive",
+          "date_or_metric": "1960 testimony; 1968 crossover"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "title": "August 15, 1971 Ends Gold Convertibility",
+      "narration": "Facing accelerating gold outflows to European central banks and domestic inflation during 1971, President Richard Nixon announced a sweeping economic shift on August 15, 1971. He temporarily suspended convertibility of the U.S. dollar into gold, imposed a ten percent import surcharge, and instituted domestic wage-price controls. Attempts to save fixed rates under the December 1971 Smithsonian Agreement collapsed by March 1973.",
+      "citations": [
+        {
+          "claim": "President Richard Nixon suspended dollar-gold convertibility on August 15, 1971; floating rates followed in March 1973",
+          "source": "Federal Reserve History (\"Nixon Ends Convertibility\")",
+          "date_or_metric": "Aug 15, 1971; March 1973"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "title": "Transition to Floating Currencies and Jamaica 1976",
+      "narration": "Following the 1973 breakdown of fixed pegs, major industrial currencies moved to market-determined floating exchange rates. In January 1976, IMF member governors formally amended the Articles of Agreement in Kingston, Jamaica, removing gold as the legal denominator of the monetary system. Central banks retained autonomy to float, manage, or peg their domestic currencies.",
+      "citations": [
+        {
+          "claim": "January 1976 Jamaica Accords formally amended IMF rules to authorize floating exchange rates",
+          "source": "IMF Second Amendment History (1976-1978)",
+          "date_or_metric": "Jan 1976 Jamaica Accords"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "title": "Voting Quotas and Modern Multilateral Debates",
+      "narration": "Because IMF and World Bank voting weights were originally tied to economic size in the 1940s, emerging economies have pressed for periodic quota realignments since the 2000s. In 2010, IMF governors agreed to shift more than six percent of quota shares toward fast-growing developing economies, implemented in 2016. Today over 190 member countries participate in annual quota and reserve reviews.",
+      "citations": [
+        {
+          "claim": "Over 190 IMF members operate under quota reviews including the 2010/2016 governance realignment",
+          "source": "IMF Governance & Quota Reform Fact Sheet",
+          "date_or_metric": "2010/2016 reform; >190 members"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "title": "Why July 1944 Still Shapes Global Institutions",
+      "narration": "Although the fixed 35-dollar gold peg vanished over half a century ago, the institutional machinery created in twenty-two days in July 1944 remains intact. Financial crisis lending, sovereign debt restructuring, and development finance still run primarily through Washington institutions founded during World War II. Few diplomatic conferences cast a longer institutional shadow over modern macroeconomics.",
+      "citations": [
+        {
+          "claim": "IMF and World Bank created in July 1944 remain central multilateral institutions in the 2020s",
+          "source": "IMF & World Bank Official Histories",
+          "date_or_metric": "1944-present continuity"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "title": "July 1944 in Rural New Hampshire",
+      "narration": "From July 1 to July 22, 1944, while World War II still raged across Europe and the Pacific, 730 delegates from 44 Allied nations convened at the Mount Washington Hotel in Bretton Woods, New Hampshire. Their objective was to prevent the competitive currency devaluations and trade blocs that deepened the 1930s Great Depression. In twenty-two days, delegates drafted the architecture of post-war global finance.",
+      "citations": [
+        {
+          "claim": "730 delegates from 44 Allied nations met July 1-22, 1944 at Bretton Woods, New Hampshire",
+          "source": "U.S. Department of State Proceedings of the Bretton Woods Conference (1948)",
+          "date_or_metric": "July 1-22, 1944; 44 nations"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.4
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "title": "Lessons From the 1930s Currency Collapse",
+      "narration": "After Britain abandoned the gold standard in September 1931 and countries raised steep tariffs like the 1930 Smoot-Hawley Act, world trade contracted by roughly two-thirds between 1929 and 1933. Nations pursued beggar-thy-neighbor currency cuts to boost exports while blocking foreign imports. Planners in 1944 sought predictable exchange rules paired with emergency lending support.",
+      "citations": [
+        {
+          "claim": "Global trade contracted sharply between 1929 and 1933 following tariff barriers and 1931 gold exits",
+          "source": "League of Nations World Economic Survey & Federal Reserve History",
+          "date_or_metric": "1929-1933 contraction"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 21.8
+    }
+  ]
+}
