@@ -1,0 +1,533 @@
+{
+  "video_id": "sp-titan-methane-lakes-cassini",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow",
+      "character_cast": [
+        {
+          "cast_id": "planetary_scientist",
+          "role": "Planetary Atmospheres Researcher",
+          "wardrobe": "Dark sweater under lab jacket, holding printed radar map",
+          "appearance": "Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of An Alien World Wrapped in Orange Haze \u2014 -179 C; 5,150 km diameter \u2014 Orbiting Saturn more than 1",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 26.224,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "AN ALIEN WORLD",
+        "-179 C; 5,150 KM DIAMETE"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: An Alien World Wrapped in Orange Haze \u2014 -179 C; 5,150 km diameter \u2014 Orbiting Saturn more than 1. Setting: low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of An Alien World Wrapped in Orange Haze \u2014 -179 C; 5,150 km diameter \u2014 Orbiting Saturn more than 1. Subjects: Planetary Atmospheres Researcher wearing Dark sweater under lab jacket, holding printed radar map (Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow",
+      "character_cast": [
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of The January 2005 Huygens Parachute Descent \u2014 Jan 14, 2005 landing \u2014 On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmospher",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 27.398,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "THE JANUARY 2005",
+        "JAN 14, 2005 LANDING"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: The January 2005 Huygens Parachute Descent \u2014 Jan 14, 2005 landing \u2014 On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmospher. Setting: high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of The January 2005 Huygens Parachute Descent \u2014 Jan 14, 2005 landing \u2014 On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmospher. Subjects: Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets",
+      "character_cast": [
+        {
+          "cast_id": "planetary_scientist",
+          "role": "Planetary Atmospheres Researcher",
+          "wardrobe": "Dark sweater under lab jacket, holding printed radar map",
+          "appearance": "Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Where Water Ice Acts Like Granite Bedrock \u2014 ~94 K (-179 C) bedrock ice \u2014 At minus 179 degrees Celsius, ordinary water ice freezes so hard that it behaves geologically like solid silicate rock on Earth",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 25.904,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "WHERE WATER ICE",
+        "~94 K (-179 C) BEDROCK I"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Where Water Ice Acts Like Granite Bedrock \u2014 ~94 K (-179 C) bedrock ice \u2014 At minus 179 degrees Celsius, ordinary water ice freezes so hard that it behaves geologically like solid silicate rock on Earth. Setting: aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Where Water Ice Acts Like Granite Bedrock \u2014 ~94 K (-179 C) bedrock ice \u2014 At minus 179 degrees Celsius, ordinary water ice freezes so hard that it behaves geologically like solid silicate rock on Earth. Subjects: Planetary Atmospheres Researcher wearing Dark sweater under lab jacket, holding printed radar map (Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow",
+      "character_cast": [
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "lunar-analog basalt regolith test field under stark collimated floodlights and fine suspended mineral dust, grounded in visual context of Mapping Kraken Mare by Radar \u2014 >400,000 km2; >160-300 m deep \u2014 During 127 targeted flybys between 2004 and 2017, Cassini used synthetic aperture radar to pierce Titan\u2019s hazy clouds and map polar basins",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 29.083,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "MAPPING KRAKEN MARE",
+        ">400,000 KM2; >160-300 M"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Mapping Kraken Mare by Radar \u2014 >400,000 km2; >160-300 m deep \u2014 During 127 targeted flybys between 2004 and 2017, Cassini used synthetic aperture radar to pierce Titan\u2019s hazy clouds and map polar basins. Setting: lunar-analog basalt regolith test field under stark collimated floodlights and fine suspended mineral dust, grounded in visual context of Mapping Kraken Mare by Radar \u2014 >400,000 km2; >160-300 m deep \u2014 During 127 targeted flybys between 2004 and 2017, Cassini used synthetic aperture radar to pierce Titan\u2019s hazy clouds and map polar basins. Subjects: Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow",
+      "character_cast": [
+        {
+          "cast_id": "planetary_scientist",
+          "role": "Planetary Atmospheres Researcher",
+          "wardrobe": "Dark sweater under lab jacket, holding printed radar map",
+          "appearance": "Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of A Complete Hydrocarbon Rain Cycle \u2014 1.45 bar surface pressure \u2014 Just as Earth cycles water through oceans, clouds, and rainfall, Titan drives a seasonal hydrological cycle built from hydrocarbons",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 26.267,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "COMPLETE HYDROCARBON RAIN",
+        "1.45 BAR SURFACE PRESSUR"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: A Complete Hydrocarbon Rain Cycle \u2014 1.45 bar surface pressure \u2014 Just as Earth cycles water through oceans, clouds, and rainfall, Titan drives a seasonal hydrological cycle built from hydrocarbons. Setting: low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of A Complete Hydrocarbon Rain Cycle \u2014 1.45 bar surface pressure \u2014 Just as Earth cycles water through oceans, clouds, and rainfall, Titan drives a seasonal hydrological cycle built from hydrocarbons. Subjects: Planetary Atmospheres Researcher wearing Dark sweater under lab jacket, holding printed radar map (Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets",
+      "character_cast": [
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of Tropical Sand Dunes Made of Organics \u2014 ~100 m linear dunes \u2014 Around Titan\u2019s dry equatorial belt, radar tracks reveal vast dark sand seas stretching thousands of kilometers across",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 24.646,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "TROPICAL SAND DUNES",
+        "~100 M LINEAR DUNES"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Tropical Sand Dunes Made of Organics \u2014 ~100 m linear dunes \u2014 Around Titan\u2019s dry equatorial belt, radar tracks reveal vast dark sand seas stretching thousands of kilometers across. Setting: high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of Tropical Sand Dunes Made of Organics \u2014 ~100 m linear dunes \u2014 Around Titan\u2019s dry equatorial belt, radar tracks reveal vast dark sand seas stretching thousands of kilometers across. Subjects: Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow",
+      "character_cast": [
+        {
+          "cast_id": "planetary_scientist",
+          "role": "Planetary Atmospheres Researcher",
+          "wardrobe": "Dark sweater under lab jacket, holding printed radar map",
+          "appearance": "Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Deep Inside: A Global Subsurface Water Ocean \u2014 ~10 m tide; 50-100 km crust \u2014 Gravity measurements from Cassini\u2019s close passes detected rhythmic tidal flexing as Titan orbits Saturn on an eccentric sixteen-day path",
+      "motion_prompt": "Slow elevated gantry drift downward with slight canted horizon tension",
+      "duration_sec": 25.862,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "DEEP INSIDE GLOBAL",
+        "~10 M TIDE; 50-100 KM CR"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 24mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Deep Inside: A Global Subsurface Water Ocean \u2014 ~10 m tide; 50-100 km crust \u2014 Gravity measurements from Cassini\u2019s close passes detected rhythmic tidal flexing as Titan orbits Saturn on an eccentric sixteen-day path. Setting: aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Deep Inside: A Global Subsurface Water Ocean \u2014 ~10 m tide; 50-100 km crust \u2014 Gravity measurements from Cassini\u2019s close passes detected rhythmic tidal flexing as Titan orbits Saturn on an eccentric sixteen-day path. Subjects: Planetary Atmospheres Researcher wearing Dark sweater under lab jacket, holding printed radar map (Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow elevated gantry drift downward with slight canted horizon tension.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow",
+      "character_cast": [
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "lunar-analog basalt regolith test field under stark collimated floodlights and fine suspended mineral dust, grounded in visual context of Why Titan\u2019s Atmosphere Has Not Escaped \u2014 1.45 bar N2 atmosphere \u2014 Unlike Mars, which lost most of its early atmosphere to solar wind stripping, Titan holds 1",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 25.008,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "WHY TITAN ATMOSPHERE",
+        "1.45 BAR N2 ATMOSPHERE"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Why Titan\u2019s Atmosphere Has Not Escaped \u2014 1.45 bar N2 atmosphere \u2014 Unlike Mars, which lost most of its early atmosphere to solar wind stripping, Titan holds 1. Setting: lunar-analog basalt regolith test field under stark collimated floodlights and fine suspended mineral dust, grounded in visual context of Why Titan\u2019s Atmosphere Has Not Escaped \u2014 1.45 bar N2 atmosphere \u2014 Unlike Mars, which lost most of its early atmosphere to solar wind stripping, Titan holds 1. Subjects: Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets",
+      "character_cast": [
+        {
+          "cast_id": "planetary_scientist",
+          "role": "Planetary Atmospheres Researcher",
+          "wardrobe": "Dark sweater under lab jacket, holding printed radar map",
+          "appearance": "Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of Prebiotic Organic Chemistry Without Life \u2014 N2 + CH4 photochemistry \u2014 Laboratory simulations mixing cold nitrogen and methane under ultraviolet light replicate Titan\u2019s orange haze and yield amino acid precursor",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 29.488,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "PREBIOTIC ORGANIC CHEMISTR",
+        "N2 + CH4 PHOTOCHEMISTRY"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Prebiotic Organic Chemistry Without Life \u2014 N2 + CH4 photochemistry \u2014 Laboratory simulations mixing cold nitrogen and methane under ultraviolet light replicate Titan\u2019s orange haze and yield amino acid precursor. Setting: low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of Prebiotic Organic Chemistry Without Life \u2014 N2 + CH4 photochemistry \u2014 Laboratory simulations mixing cold nitrogen and methane under ultraviolet light replicate Titan\u2019s orange haze and yield amino acid precursor. Subjects: Planetary Atmospheres Researcher wearing Dark sweater under lab jacket, holding printed radar map (Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow",
+      "character_cast": [
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of The Magic Island Radar Anomaly \u2014 2013-2014 Ligeia Mare \u2014 During flybys of Ligeia Mare in 2013 and 2014, radar frames unexpectedly revealed bright transient features rising from smooth liquid ethane",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 29.04,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "THE MAGIC ISLAND",
+        "2013-2014 LIGEIA MARE"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: The Magic Island Radar Anomaly \u2014 2013-2014 Ligeia Mare \u2014 During flybys of Ligeia Mare in 2013 and 2014, radar frames unexpectedly revealed bright transient features rising from smooth liquid ethane. Setting: high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of The Magic Island Radar Anomaly \u2014 2013-2014 Ligeia Mare \u2014 During flybys of Ligeia Mare in 2013 and 2014, radar frames unexpectedly revealed bright transient features rising from smooth liquid ethane. Subjects: Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow",
+      "character_cast": [
+        {
+          "cast_id": "planetary_scientist",
+          "role": "Planetary Atmospheres Researcher",
+          "wardrobe": "Dark sweater under lab jacket, holding printed radar map",
+          "appearance": "Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Why Flight Works Better on Titan Than Earth \u2014 ~0.14 g; ~4x air density \u2014 Combining low gravity\u2014roughly one-seventh of Earth\u2019s\u2014with an atmosphere four times denser near the ground makes aerodynamic flight remarkabl",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 22.064,
+      "rig_type": "helicopter_lift",
+      "key_labels": [
+        "WHY FLIGHT WORKS",
+        "~0.14 G; ~4X AIR DENSITY"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Why Flight Works Better on Titan Than Earth \u2014 ~0.14 g; ~4x air density \u2014 Combining low gravity\u2014roughly one-seventh of Earth\u2019s\u2014with an atmosphere four times denser near the ground makes aerodynamic flight remarkabl. Setting: aerospace cleanroom assembly bay with brushed aluminum propulsion hardware, braided telemetry cabling, and floor markings, grounded in visual context of Why Flight Works Better on Titan Than Earth \u2014 ~0.14 g; ~4x air density \u2014 Combining low gravity\u2014roughly one-seventh of Earth\u2019s\u2014with an atmosphere four times denser near the ground makes aerodynamic flight remarkabl. Subjects: Planetary Atmospheres Researcher wearing Dark sweater under lab jacket, holding printed radar map (Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets",
+      "character_cast": [
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "lunar-analog basalt regolith test field under stark collimated floodlights and fine suspended mineral dust, grounded in visual context of Dragonfly Prepares to Explore Selk Crater \u2014 2028 launch target \u2014 Scheduled to launch in 2028 and arrive in the mid-2030s, NASA\u2019s car-sized Dragonfly octocopter will hop across Titan\u2019s dunes toward Selk imp",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 27.504,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "DRAGONFLY PREPARES TO",
+        "2028 LAUNCH TARGET"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Dragonfly Prepares to Explore Selk Crater \u2014 2028 launch target \u2014 Scheduled to launch in 2028 and arrive in the mid-2030s, NASA\u2019s car-sized Dragonfly octocopter will hop across Titan\u2019s dunes toward Selk imp. Setting: lunar-analog basalt regolith test field under stark collimated floodlights and fine suspended mineral dust, grounded in visual context of Dragonfly Prepares to Explore Selk Crater \u2014 2028 launch target \u2014 Scheduled to launch in 2028 and arrive in the mid-2030s, NASA\u2019s car-sized Dragonfly octocopter will hop across Titan\u2019s dunes toward Selk imp. Subjects: Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: cool overhead bay illumination reflecting realistically off brushed aerospace aluminum and thermal blankets, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow",
+      "character_cast": [
+        {
+          "cast_id": "planetary_scientist",
+          "role": "Planetary Atmospheres Researcher",
+          "wardrobe": "Dark sweater under lab jacket, holding printed radar map",
+          "appearance": "Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of An Alien World Wrapped in Orange Haze \u2014 -179 C; 5,150 km diameter \u2014 Orbiting Saturn more than 1",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 26.224,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "AN ALIEN WORLD",
+        "-179 C; 5,150 KM DIAMETE"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: An Alien World Wrapped in Orange Haze \u2014 -179 C; 5,150 km diameter \u2014 Orbiting Saturn more than 1. Setting: low-Earth-orbit horizon frame with crinkled gold Kapton thermal foil, scarred titanium struts, and deep black starfield, grounded in visual context of An Alien World Wrapped in Orange Haze \u2014 -179 C; 5,150 km diameter \u2014 Orbiting Saturn more than 1. Subjects: Planetary Atmospheres Researcher wearing Dark sweater under lab jacket, holding printed radar map (Planetary scientist in her forties examining amber-tinted satellite imagery, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: unfiltered high-contrast solar key light grazing metallic edges against pitch-black shadow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow",
+      "character_cast": [
+        {
+          "cast_id": "radar_analyst",
+          "role": "Cassini Radar Telemetry Specialist",
+          "wardrobe": "Casual button-down shirt with rolled sleeves",
+          "appearance": "Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of The January 2005 Huygens Parachute Descent \u2014 Jan 14, 2005 landing \u2014 On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmospher",
+      "motion_prompt": "Slow elevated gantry drift downward with slight canted horizon tension",
+      "duration_sec": 27.398,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "THE JANUARY 2005",
+        "JAN 14, 2005 LANDING"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 24mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The January 2005 Huygens Parachute Descent \u2014 Jan 14, 2005 landing \u2014 On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmospher. Setting: high-altitude optical observatory dome interior at twilight with massive steel trusswork and cool night air, grounded in visual context of The January 2005 Huygens Parachute Descent \u2014 Jan 14, 2005 landing \u2014 On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmospher. Subjects: Cassini Radar Telemetry Specialist wearing Casual button-down shirt with rolled sleeves (Engineer in his thirties studying synthetic aperture radar contours, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep twilight indigo sky light entering open observatory shutters with subtle red console instrument glow, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow elevated gantry drift downward with slight canted horizon tension.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

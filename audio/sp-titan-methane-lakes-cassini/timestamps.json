@@ -1,0 +1,6059 @@
+{
+  "video_id": "sp-titan-methane-lakes-cassini",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 372.11,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 26.224,
+      "duration_sec": 26.224,
+      "narration": "Orbiting Saturn more than 1.4 billion kilometers from the Sun, Titan is larger than the planet Mercury and holds an atmosphere denser than Earth\u2019s. Beneath an opaque veil of golden nitrogen-methane smog, surface temperatures plunge to minus 179 degrees Celsius. Until 2004, no camera on Earth had ever clearly seen Titan\u2019s hidden landscapes.",
+      "segments": [
+        {
+          "text": "Orbiting Saturn more than 1.4 billion kilometers from the Sun, Titan is larger than the planet",
+          "start": 0.0,
+          "end": 6.34,
+          "global_start": 0.0,
+          "global_end": 6.34
+        },
+        {
+          "text": "Mercury and holds an atmosphere denser than Earth's.",
+          "start": 6.34,
+          "end": 9.84,
+          "global_start": 6.34,
+          "global_end": 9.84
+        },
+        {
+          "text": "Beneath an opaque veil of gold and nitrogen methane smog, surface temperatures plunged",
+          "start": 10.48,
+          "end": 16.04,
+          "global_start": 10.48,
+          "global_end": 16.04
+        },
+        {
+          "text": "to minus 179 degrees Celsius.",
+          "start": 16.04,
+          "end": 18.9,
+          "global_start": 16.04,
+          "global_end": 18.9
+        },
+        {
+          "text": "Until 2004, no camera on Earth had ever clearly seen Titan's hidden landscapes.",
+          "start": 19.88,
+          "end": 25.48,
+          "global_start": 19.88,
+          "global_end": 25.48
+        }
+      ],
+      "words": [
+        {
+          "word": "Orbiting",
+          "start": 0.0,
+          "end": 0.34,
+          "global_start": 0.0,
+          "global_end": 0.34
+        },
+        {
+          "word": "Saturn",
+          "start": 0.34,
+          "end": 0.7,
+          "global_start": 0.34,
+          "global_end": 0.7
+        },
+        {
+          "word": "more",
+          "start": 0.7,
+          "end": 1.14,
+          "global_start": 0.7,
+          "global_end": 1.14
+        },
+        {
+          "word": "than",
+          "start": 1.14,
+          "end": 1.4,
+          "global_start": 1.14,
+          "global_end": 1.4
+        },
+        {
+          "word": "1",
+          "start": 1.4,
+          "end": 1.66,
+          "global_start": 1.4,
+          "global_end": 1.66
+        },
+        {
+          "word": ".4",
+          "start": 1.66,
+          "end": 2.3,
+          "global_start": 1.66,
+          "global_end": 2.3
+        },
+        {
+          "word": "billion",
+          "start": 2.3,
+          "end": 2.7,
+          "global_start": 2.3,
+          "global_end": 2.7
+        },
+        {
+          "word": "kilometers",
+          "start": 2.7,
+          "end": 2.96,
+          "global_start": 2.7,
+          "global_end": 2.96
+        },
+        {
+          "word": "from",
+          "start": 2.96,
+          "end": 3.6,
+          "global_start": 2.96,
+          "global_end": 3.6
+        },
+        {
+          "word": "the",
+          "start": 3.6,
+          "end": 3.76,
+          "global_start": 3.6,
+          "global_end": 3.76
+        },
+        {
+          "word": "Sun,",
+          "start": 3.76,
+          "end": 4.04,
+          "global_start": 3.76,
+          "global_end": 4.04
+        },
+        {
+          "word": "Titan",
+          "start": 4.64,
+          "end": 4.9,
+          "global_start": 4.64,
+          "global_end": 4.9
+        },
+        {
+          "word": "is",
+          "start": 4.9,
+          "end": 5.26,
+          "global_start": 4.9,
+          "global_end": 5.26
+        },
+        {
+          "word": "larger",
+          "start": 5.26,
+          "end": 5.58,
+          "global_start": 5.26,
+          "global_end": 5.58
+        },
+        {
+          "word": "than",
+          "start": 5.58,
+          "end": 6.0,
+          "global_start": 5.58,
+          "global_end": 6.0
+        },
+        {
+          "word": "the",
+          "start": 6.0,
+          "end": 6.06,
+          "global_start": 6.0,
+          "global_end": 6.06
+        },
+        {
+          "word": "planet",
+          "start": 6.06,
+          "end": 6.34,
+          "global_start": 6.06,
+          "global_end": 6.34
+        },
+        {
+          "word": "Mercury",
+          "start": 6.34,
+          "end": 6.64,
+          "global_start": 6.34,
+          "global_end": 6.64
+        },
+        {
+          "word": "and",
+          "start": 6.64,
+          "end": 7.5,
+          "global_start": 6.64,
+          "global_end": 7.5
+        },
+        {
+          "word": "holds",
+          "start": 7.5,
+          "end": 7.74,
+          "global_start": 7.5,
+          "global_end": 7.74
+        },
+        {
+          "word": "an",
+          "start": 7.74,
+          "end": 7.94,
+          "global_start": 7.74,
+          "global_end": 7.94
+        },
+        {
+          "word": "atmosphere",
+          "start": 7.94,
+          "end": 8.32,
+          "global_start": 7.94,
+          "global_end": 8.32
+        },
+        {
+          "word": "denser",
+          "start": 8.32,
+          "end": 9.08,
+          "global_start": 8.32,
+          "global_end": 9.08
+        },
+        {
+          "word": "than",
+          "start": 9.08,
+          "end": 9.26,
+          "global_start": 9.08,
+          "global_end": 9.26
+        },
+        {
+          "word": "Earth's.",
+          "start": 9.26,
+          "end": 9.84,
+          "global_start": 9.26,
+          "global_end": 9.84
+        },
+        {
+          "word": "Beneath",
+          "start": 10.48,
+          "end": 10.76,
+          "global_start": 10.48,
+          "global_end": 10.76
+        },
+        {
+          "word": "an",
+          "start": 10.76,
+          "end": 10.86,
+          "global_start": 10.76,
+          "global_end": 10.86
+        },
+        {
+          "word": "opaque",
+          "start": 10.86,
+          "end": 11.0,
+          "global_start": 10.86,
+          "global_end": 11.0
+        },
+        {
+          "word": "veil",
+          "start": 11.0,
+          "end": 11.52,
+          "global_start": 11.0,
+          "global_end": 11.52
+        },
+        {
+          "word": "of",
+          "start": 11.52,
+          "end": 11.86,
+          "global_start": 11.52,
+          "global_end": 11.86
+        },
+        {
+          "word": "gold",
+          "start": 11.86,
+          "end": 12.1,
+          "global_start": 11.86,
+          "global_end": 12.1
+        },
+        {
+          "word": "and",
+          "start": 12.1,
+          "end": 12.42,
+          "global_start": 12.1,
+          "global_end": 12.42
+        },
+        {
+          "word": "nitrogen",
+          "start": 12.42,
+          "end": 12.9,
+          "global_start": 12.42,
+          "global_end": 12.9
+        },
+        {
+          "word": "methane",
+          "start": 12.9,
+          "end": 13.3,
+          "global_start": 12.9,
+          "global_end": 13.3
+        },
+        {
+          "word": "smog,",
+          "start": 13.3,
+          "end": 14.04,
+          "global_start": 13.3,
+          "global_end": 14.04
+        },
+        {
+          "word": "surface",
+          "start": 14.38,
+          "end": 14.7,
+          "global_start": 14.38,
+          "global_end": 14.7
+        },
+        {
+          "word": "temperatures",
+          "start": 14.7,
+          "end": 15.44,
+          "global_start": 14.7,
+          "global_end": 15.44
+        },
+        {
+          "word": "plunged",
+          "start": 15.44,
+          "end": 16.04,
+          "global_start": 15.44,
+          "global_end": 16.04
+        },
+        {
+          "word": "to",
+          "start": 16.04,
+          "end": 16.48,
+          "global_start": 16.04,
+          "global_end": 16.48
+        },
+        {
+          "word": "minus",
+          "start": 16.48,
+          "end": 16.76,
+          "global_start": 16.48,
+          "global_end": 16.76
+        },
+        {
+          "word": "179",
+          "start": 16.76,
+          "end": 17.82,
+          "global_start": 16.76,
+          "global_end": 17.82
+        },
+        {
+          "word": "degrees",
+          "start": 17.82,
+          "end": 18.46,
+          "global_start": 17.82,
+          "global_end": 18.46
+        },
+        {
+          "word": "Celsius.",
+          "start": 18.46,
+          "end": 18.9,
+          "global_start": 18.46,
+          "global_end": 18.9
+        },
+        {
+          "word": "Until",
+          "start": 19.88,
+          "end": 20.24,
+          "global_start": 19.88,
+          "global_end": 20.24
+        },
+        {
+          "word": "2004,",
+          "start": 20.24,
+          "end": 21.12,
+          "global_start": 20.24,
+          "global_end": 21.12
+        },
+        {
+          "word": "no",
+          "start": 21.64,
+          "end": 21.98,
+          "global_start": 21.64,
+          "global_end": 21.98
+        },
+        {
+          "word": "camera",
+          "start": 21.98,
+          "end": 22.32,
+          "global_start": 21.98,
+          "global_end": 22.32
+        },
+        {
+          "word": "on",
+          "start": 22.32,
+          "end": 22.66,
+          "global_start": 22.32,
+          "global_end": 22.66
+        },
+        {
+          "word": "Earth",
+          "start": 22.66,
+          "end": 22.9,
+          "global_start": 22.66,
+          "global_end": 22.9
+        },
+        {
+          "word": "had",
+          "start": 22.9,
+          "end": 23.12,
+          "global_start": 22.9,
+          "global_end": 23.12
+        },
+        {
+          "word": "ever",
+          "start": 23.12,
+          "end": 23.38,
+          "global_start": 23.12,
+          "global_end": 23.38
+        },
+        {
+          "word": "clearly",
+          "start": 23.38,
+          "end": 23.62,
+          "global_start": 23.38,
+          "global_end": 23.62
+        },
+        {
+          "word": "seen",
+          "start": 23.62,
+          "end": 24.12,
+          "global_start": 23.62,
+          "global_end": 24.12
+        },
+        {
+          "word": "Titan's",
+          "start": 24.12,
+          "end": 24.72,
+          "global_start": 24.12,
+          "global_end": 24.72
+        },
+        {
+          "word": "hidden",
+          "start": 24.72,
+          "end": 24.94,
+          "global_start": 24.72,
+          "global_end": 24.94
+        },
+        {
+          "word": "landscapes.",
+          "start": 24.94,
+          "end": 25.48,
+          "global_start": 24.94,
+          "global_end": 25.48
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_2.wav",
+      "start_sec": 26.224,
+      "end_sec": 53.622,
+      "duration_sec": 27.398,
+      "narration": "On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmosphere. Over a two-hour descent beneath three parachutes, cameras revealed branching drainage channels carved into bright icy highlands emptying onto a dark flat plain. Huygens touched down safely on damp hydrocarbon sand resembling wet clay.",
+      "segments": [
+        {
+          "text": "On January 14, 2005, the European Space Agency's Hygens probe detached from NASA Cassini orbiter",
+          "start": 0.0,
+          "end": 7.68,
+          "global_start": 26.224,
+          "global_end": 33.904
+        },
+        {
+          "text": "and plunged into Titan's thick atmosphere.",
+          "start": 7.68,
+          "end": 10.16,
+          "global_start": 33.904,
+          "global_end": 36.384
+        },
+        {
+          "text": "Over a two-hour descent beneath three parachutes, cameras revealed branching drainage channels",
+          "start": 10.96,
+          "end": 16.32,
+          "global_start": 37.184,
+          "global_end": 42.544
+        },
+        {
+          "text": "carved into bright icy highlands emptying onto a dark, flat plane.",
+          "start": 16.32,
+          "end": 20.92,
+          "global_start": 42.544,
+          "global_end": 47.144
+        },
+        {
+          "text": "Hygens touched down safely on damp hydrocarbon sand resembling wet clay.",
+          "start": 21.86,
+          "end": 26.78,
+          "global_start": 48.084,
+          "global_end": 53.004
+        }
+      ],
+      "words": [
+        {
+          "word": "On",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 26.224,
+          "global_end": 26.344
+        },
+        {
+          "word": "January",
+          "start": 0.12,
+          "end": 0.32,
+          "global_start": 26.344,
+          "global_end": 26.544
+        },
+        {
+          "word": "14,",
+          "start": 0.32,
+          "end": 0.92,
+          "global_start": 26.544,
+          "global_end": 27.144
+        },
+        {
+          "word": "2005,",
+          "start": 1.1,
+          "end": 2.18,
+          "global_start": 27.324,
+          "global_end": 28.404
+        },
+        {
+          "word": "the",
+          "start": 2.76,
+          "end": 2.82,
+          "global_start": 28.984,
+          "global_end": 29.044
+        },
+        {
+          "word": "European",
+          "start": 2.82,
+          "end": 3.08,
+          "global_start": 29.044,
+          "global_end": 29.304
+        },
+        {
+          "word": "Space",
+          "start": 3.08,
+          "end": 3.58,
+          "global_start": 29.304,
+          "global_end": 29.804
+        },
+        {
+          "word": "Agency's",
+          "start": 3.58,
+          "end": 4.42,
+          "global_start": 29.804,
+          "global_end": 30.644
+        },
+        {
+          "word": "Hygens",
+          "start": 4.42,
+          "end": 4.86,
+          "global_start": 30.644,
+          "global_end": 31.084
+        },
+        {
+          "word": "probe",
+          "start": 4.86,
+          "end": 5.14,
+          "global_start": 31.084,
+          "global_end": 31.364
+        },
+        {
+          "word": "detached",
+          "start": 5.14,
+          "end": 5.58,
+          "global_start": 31.364,
+          "global_end": 31.804
+        },
+        {
+          "word": "from",
+          "start": 5.58,
+          "end": 6.1,
+          "global_start": 31.804,
+          "global_end": 32.324
+        },
+        {
+          "word": "NASA",
+          "start": 6.1,
+          "end": 6.34,
+          "global_start": 32.324,
+          "global_end": 32.564
+        },
+        {
+          "word": "Cassini",
+          "start": 6.34,
+          "end": 7.04,
+          "global_start": 32.564,
+          "global_end": 33.264
+        },
+        {
+          "word": "orbiter",
+          "start": 7.04,
+          "end": 7.68,
+          "global_start": 33.264,
+          "global_end": 33.904
+        },
+        {
+          "word": "and",
+          "start": 7.68,
+          "end": 8.18,
+          "global_start": 33.904,
+          "global_end": 34.404
+        },
+        {
+          "word": "plunged",
+          "start": 8.18,
+          "end": 8.44,
+          "global_start": 34.404,
+          "global_end": 34.664
+        },
+        {
+          "word": "into",
+          "start": 8.44,
+          "end": 8.86,
+          "global_start": 34.664,
+          "global_end": 35.084
+        },
+        {
+          "word": "Titan's",
+          "start": 8.86,
+          "end": 9.42,
+          "global_start": 35.084,
+          "global_end": 35.644
+        },
+        {
+          "word": "thick",
+          "start": 9.42,
+          "end": 9.58,
+          "global_start": 35.644,
+          "global_end": 35.804
+        },
+        {
+          "word": "atmosphere.",
+          "start": 9.58,
+          "end": 10.16,
+          "global_start": 35.804,
+          "global_end": 36.384
+        },
+        {
+          "word": "Over",
+          "start": 10.96,
+          "end": 11.22,
+          "global_start": 37.184,
+          "global_end": 37.444
+        },
+        {
+          "word": "a",
+          "start": 11.22,
+          "end": 11.3,
+          "global_start": 37.444,
+          "global_end": 37.524
+        },
+        {
+          "word": "two",
+          "start": 11.3,
+          "end": 11.48,
+          "global_start": 37.524,
+          "global_end": 37.704
+        },
+        {
+          "word": "-hour",
+          "start": 11.48,
+          "end": 11.82,
+          "global_start": 37.704,
+          "global_end": 38.044
+        },
+        {
+          "word": "descent",
+          "start": 11.82,
+          "end": 12.14,
+          "global_start": 38.044,
+          "global_end": 38.364
+        },
+        {
+          "word": "beneath",
+          "start": 12.14,
+          "end": 12.38,
+          "global_start": 38.364,
+          "global_end": 38.604
+        },
+        {
+          "word": "three",
+          "start": 12.38,
+          "end": 12.8,
+          "global_start": 38.604,
+          "global_end": 39.024
+        },
+        {
+          "word": "parachutes,",
+          "start": 12.8,
+          "end": 13.5,
+          "global_start": 39.024,
+          "global_end": 39.724
+        },
+        {
+          "word": "cameras",
+          "start": 13.94,
+          "end": 14.2,
+          "global_start": 40.164,
+          "global_end": 40.424
+        },
+        {
+          "word": "revealed",
+          "start": 14.2,
+          "end": 14.76,
+          "global_start": 40.424,
+          "global_end": 40.984
+        },
+        {
+          "word": "branching",
+          "start": 14.76,
+          "end": 15.24,
+          "global_start": 40.984,
+          "global_end": 41.464
+        },
+        {
+          "word": "drainage",
+          "start": 15.24,
+          "end": 15.62,
+          "global_start": 41.464,
+          "global_end": 41.844
+        },
+        {
+          "word": "channels",
+          "start": 15.62,
+          "end": 16.32,
+          "global_start": 41.844,
+          "global_end": 42.544
+        },
+        {
+          "word": "carved",
+          "start": 16.32,
+          "end": 16.98,
+          "global_start": 42.544,
+          "global_end": 43.204
+        },
+        {
+          "word": "into",
+          "start": 16.98,
+          "end": 17.4,
+          "global_start": 43.204,
+          "global_end": 43.624
+        },
+        {
+          "word": "bright",
+          "start": 17.4,
+          "end": 17.74,
+          "global_start": 43.624,
+          "global_end": 43.964
+        },
+        {
+          "word": "icy",
+          "start": 17.74,
+          "end": 18.04,
+          "global_start": 43.964,
+          "global_end": 44.264
+        },
+        {
+          "word": "highlands",
+          "start": 18.04,
+          "end": 18.82,
+          "global_start": 44.264,
+          "global_end": 45.044
+        },
+        {
+          "word": "emptying",
+          "start": 18.82,
+          "end": 19.42,
+          "global_start": 45.044,
+          "global_end": 45.644
+        },
+        {
+          "word": "onto",
+          "start": 19.42,
+          "end": 19.76,
+          "global_start": 45.644,
+          "global_end": 45.984
+        },
+        {
+          "word": "a",
+          "start": 19.76,
+          "end": 19.9,
+          "global_start": 45.984,
+          "global_end": 46.124
+        },
+        {
+          "word": "dark,",
+          "start": 19.9,
+          "end": 20.12,
+          "global_start": 46.124,
+          "global_end": 46.344
+        },
+        {
+          "word": "flat",
+          "start": 20.12,
+          "end": 20.54,
+          "global_start": 46.344,
+          "global_end": 46.764
+        },
+        {
+          "word": "plane.",
+          "start": 20.54,
+          "end": 20.92,
+          "global_start": 46.764,
+          "global_end": 47.144
+        },
+        {
+          "word": "Hygens",
+          "start": 21.86,
+          "end": 22.3,
+          "global_start": 48.084,
+          "global_end": 48.524
+        },
+        {
+          "word": "touched",
+          "start": 22.3,
+          "end": 22.54,
+          "global_start": 48.524,
+          "global_end": 48.764
+        },
+        {
+          "word": "down",
+          "start": 22.54,
+          "end": 22.94,
+          "global_start": 48.764,
+          "global_end": 49.164
+        },
+        {
+          "word": "safely",
+          "start": 22.94,
+          "end": 23.5,
+          "global_start": 49.164,
+          "global_end": 49.724
+        },
+        {
+          "word": "on",
+          "start": 23.5,
+          "end": 23.84,
+          "global_start": 49.724,
+          "global_end": 50.064
+        },
+        {
+          "word": "damp",
+          "start": 23.84,
+          "end": 24.1,
+          "global_start": 50.064,
+          "global_end": 50.324
+        },
+        {
+          "word": "hydrocarbon",
+          "start": 24.1,
+          "end": 24.86,
+          "global_start": 50.324,
+          "global_end": 51.084
+        },
+        {
+          "word": "sand",
+          "start": 24.86,
+          "end": 25.28,
+          "global_start": 51.084,
+          "global_end": 51.504
+        },
+        {
+          "word": "resembling",
+          "start": 25.28,
+          "end": 26.06,
+          "global_start": 51.504,
+          "global_end": 52.284
+        },
+        {
+          "word": "wet",
+          "start": 26.06,
+          "end": 26.5,
+          "global_start": 52.284,
+          "global_end": 52.724
+        },
+        {
+          "word": "clay.",
+          "start": 26.5,
+          "end": 26.78,
+          "global_start": 52.724,
+          "global_end": 53.004
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_3.wav",
+      "start_sec": 53.622,
+      "end_sec": 79.526,
+      "duration_sec": 25.904,
+      "narration": "At minus 179 degrees Celsius, ordinary water ice freezes so hard that it behaves geologically like solid silicate rock on Earth. Titan\u2019s rounded pebbles photographed by Huygens are actually fist-sized blocks of water ice tumbled smooth by liquid streams. Meanwhile, liquid methane and ethane perform the exact erosive role that liquid water plays here.",
+      "segments": [
+        {
+          "text": "At minus 179 degrees Celsius, ordinary water ice freezes so hard that it behaves geologically",
+          "start": 0.0,
+          "end": 7.4,
+          "global_start": 53.622,
+          "global_end": 61.022
+        },
+        {
+          "text": "like solid silicate rock on Earth.",
+          "start": 7.4,
+          "end": 9.62,
+          "global_start": 61.022,
+          "global_end": 63.242
+        },
+        {
+          "text": "Titan's rounded pebbles photographed by hygens are actually fist-sized blocks of water ice",
+          "start": 10.44,
+          "end": 16.18,
+          "global_start": 64.062,
+          "global_end": 69.802
+        },
+        {
+          "text": "tumbled smooth by liquid streams.",
+          "start": 16.18,
+          "end": 18.1,
+          "global_start": 69.802,
+          "global_end": 71.722
+        },
+        {
+          "text": "Meanwhile, liquid methane and ethane perform the exact erosive role that liquid water plays",
+          "start": 19.82,
+          "end": 25.14,
+          "global_start": 73.442,
+          "global_end": 78.762
+        },
+        {
+          "text": "here.",
+          "start": 25.14,
+          "end": 25.56,
+          "global_start": 78.762,
+          "global_end": 79.182
+        }
+      ],
+      "words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 53.622,
+          "global_end": 53.782
+        },
+        {
+          "word": "minus",
+          "start": 0.16,
+          "end": 0.46,
+          "global_start": 53.782,
+          "global_end": 54.082
+        },
+        {
+          "word": "179",
+          "start": 0.46,
+          "end": 1.44,
+          "global_start": 54.082,
+          "global_end": 55.062
+        },
+        {
+          "word": "degrees",
+          "start": 1.44,
+          "end": 2.04,
+          "global_start": 55.062,
+          "global_end": 55.662
+        },
+        {
+          "word": "Celsius,",
+          "start": 2.04,
+          "end": 2.7,
+          "global_start": 55.662,
+          "global_end": 56.322
+        },
+        {
+          "word": "ordinary",
+          "start": 3.28,
+          "end": 3.62,
+          "global_start": 56.902,
+          "global_end": 57.242
+        },
+        {
+          "word": "water",
+          "start": 3.62,
+          "end": 4.1,
+          "global_start": 57.242,
+          "global_end": 57.722
+        },
+        {
+          "word": "ice",
+          "start": 4.1,
+          "end": 4.46,
+          "global_start": 57.722,
+          "global_end": 58.082
+        },
+        {
+          "word": "freezes",
+          "start": 4.46,
+          "end": 4.7,
+          "global_start": 58.082,
+          "global_end": 58.322
+        },
+        {
+          "word": "so",
+          "start": 4.7,
+          "end": 5.16,
+          "global_start": 58.322,
+          "global_end": 58.782
+        },
+        {
+          "word": "hard",
+          "start": 5.16,
+          "end": 5.64,
+          "global_start": 58.782,
+          "global_end": 59.262
+        },
+        {
+          "word": "that",
+          "start": 5.64,
+          "end": 6.12,
+          "global_start": 59.262,
+          "global_end": 59.742
+        },
+        {
+          "word": "it",
+          "start": 6.12,
+          "end": 6.2,
+          "global_start": 59.742,
+          "global_end": 59.822
+        },
+        {
+          "word": "behaves",
+          "start": 6.2,
+          "end": 6.5,
+          "global_start": 59.822,
+          "global_end": 60.122
+        },
+        {
+          "word": "geologically",
+          "start": 6.5,
+          "end": 7.4,
+          "global_start": 60.122,
+          "global_end": 61.022
+        },
+        {
+          "word": "like",
+          "start": 7.4,
+          "end": 7.8,
+          "global_start": 61.022,
+          "global_end": 61.422
+        },
+        {
+          "word": "solid",
+          "start": 7.8,
+          "end": 8.22,
+          "global_start": 61.422,
+          "global_end": 61.842
+        },
+        {
+          "word": "silicate",
+          "start": 8.22,
+          "end": 8.72,
+          "global_start": 61.842,
+          "global_end": 62.342
+        },
+        {
+          "word": "rock",
+          "start": 8.72,
+          "end": 9.06,
+          "global_start": 62.342,
+          "global_end": 62.682
+        },
+        {
+          "word": "on",
+          "start": 9.06,
+          "end": 9.32,
+          "global_start": 62.682,
+          "global_end": 62.942
+        },
+        {
+          "word": "Earth.",
+          "start": 9.32,
+          "end": 9.62,
+          "global_start": 62.942,
+          "global_end": 63.242
+        },
+        {
+          "word": "Titan's",
+          "start": 10.44,
+          "end": 10.88,
+          "global_start": 64.062,
+          "global_end": 64.502
+        },
+        {
+          "word": "rounded",
+          "start": 10.88,
+          "end": 11.06,
+          "global_start": 64.502,
+          "global_end": 64.682
+        },
+        {
+          "word": "pebbles",
+          "start": 11.06,
+          "end": 11.7,
+          "global_start": 64.682,
+          "global_end": 65.322
+        },
+        {
+          "word": "photographed",
+          "start": 11.7,
+          "end": 12.0,
+          "global_start": 65.322,
+          "global_end": 65.622
+        },
+        {
+          "word": "by",
+          "start": 12.0,
+          "end": 12.5,
+          "global_start": 65.622,
+          "global_end": 66.122
+        },
+        {
+          "word": "hygens",
+          "start": 12.5,
+          "end": 13.06,
+          "global_start": 66.122,
+          "global_end": 66.682
+        },
+        {
+          "word": "are",
+          "start": 13.06,
+          "end": 13.68,
+          "global_start": 66.682,
+          "global_end": 67.302
+        },
+        {
+          "word": "actually",
+          "start": 13.68,
+          "end": 14.14,
+          "global_start": 67.302,
+          "global_end": 67.762
+        },
+        {
+          "word": "fist",
+          "start": 14.14,
+          "end": 14.42,
+          "global_start": 67.762,
+          "global_end": 68.042
+        },
+        {
+          "word": "-sized",
+          "start": 14.42,
+          "end": 14.92,
+          "global_start": 68.042,
+          "global_end": 68.542
+        },
+        {
+          "word": "blocks",
+          "start": 14.92,
+          "end": 15.28,
+          "global_start": 68.542,
+          "global_end": 68.902
+        },
+        {
+          "word": "of",
+          "start": 15.28,
+          "end": 15.62,
+          "global_start": 68.902,
+          "global_end": 69.242
+        },
+        {
+          "word": "water",
+          "start": 15.62,
+          "end": 15.82,
+          "global_start": 69.242,
+          "global_end": 69.442
+        },
+        {
+          "word": "ice",
+          "start": 15.82,
+          "end": 16.18,
+          "global_start": 69.442,
+          "global_end": 69.802
+        },
+        {
+          "word": "tumbled",
+          "start": 16.18,
+          "end": 16.72,
+          "global_start": 69.802,
+          "global_end": 70.342
+        },
+        {
+          "word": "smooth",
+          "start": 16.72,
+          "end": 17.14,
+          "global_start": 70.342,
+          "global_end": 70.762
+        },
+        {
+          "word": "by",
+          "start": 17.14,
+          "end": 17.52,
+          "global_start": 70.762,
+          "global_end": 71.142
+        },
+        {
+          "word": "liquid",
+          "start": 17.52,
+          "end": 17.78,
+          "global_start": 71.142,
+          "global_end": 71.402
+        },
+        {
+          "word": "streams.",
+          "start": 17.78,
+          "end": 18.1,
+          "global_start": 71.402,
+          "global_end": 71.722
+        },
+        {
+          "word": "Meanwhile,",
+          "start": 19.82,
+          "end": 19.83,
+          "global_start": 73.442,
+          "global_end": 73.452
+        },
+        {
+          "word": "liquid",
+          "start": 20.12,
+          "end": 20.52,
+          "global_start": 73.742,
+          "global_end": 74.142
+        },
+        {
+          "word": "methane",
+          "start": 20.52,
+          "end": 20.8,
+          "global_start": 74.142,
+          "global_end": 74.422
+        },
+        {
+          "word": "and",
+          "start": 20.8,
+          "end": 21.24,
+          "global_start": 74.422,
+          "global_end": 74.862
+        },
+        {
+          "word": "ethane",
+          "start": 21.24,
+          "end": 21.72,
+          "global_start": 74.862,
+          "global_end": 75.342
+        },
+        {
+          "word": "perform",
+          "start": 21.72,
+          "end": 21.9,
+          "global_start": 75.342,
+          "global_end": 75.522
+        },
+        {
+          "word": "the",
+          "start": 21.9,
+          "end": 22.44,
+          "global_start": 75.522,
+          "global_end": 76.062
+        },
+        {
+          "word": "exact",
+          "start": 22.44,
+          "end": 22.76,
+          "global_start": 76.062,
+          "global_end": 76.382
+        },
+        {
+          "word": "erosive",
+          "start": 22.76,
+          "end": 23.54,
+          "global_start": 76.382,
+          "global_end": 77.162
+        },
+        {
+          "word": "role",
+          "start": 23.54,
+          "end": 23.82,
+          "global_start": 77.162,
+          "global_end": 77.442
+        },
+        {
+          "word": "that",
+          "start": 23.82,
+          "end": 24.1,
+          "global_start": 77.442,
+          "global_end": 77.722
+        },
+        {
+          "word": "liquid",
+          "start": 24.1,
+          "end": 24.36,
+          "global_start": 77.722,
+          "global_end": 77.982
+        },
+        {
+          "word": "water",
+          "start": 24.36,
+          "end": 24.84,
+          "global_start": 77.982,
+          "global_end": 78.462
+        },
+        {
+          "word": "plays",
+          "start": 24.84,
+          "end": 25.14,
+          "global_start": 78.462,
+          "global_end": 78.762
+        },
+        {
+          "word": "here.",
+          "start": 25.14,
+          "end": 25.56,
+          "global_start": 78.762,
+          "global_end": 79.182
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_4.wav",
+      "start_sec": 79.526,
+      "end_sec": 108.609,
+      "duration_sec": 29.083,
+      "narration": "During 127 targeted flybys between 2004 and 2017, Cassini used synthetic aperture radar to pierce Titan\u2019s hazy clouds and map polar basins. Near the north pole sits Kraken Mare, a dark sea covering more than 400,000 square kilometers\u2014larger than Earth\u2019s Caspian Sea. Sounding radar echoes returned from the seafloor confirm depths exceeding 160 to 300 meters.",
+      "segments": [
+        {
+          "text": "During 127 targeted flybys between 2004 and 2017, Cassini used synthetic aperture radar to",
+          "start": 0.0,
+          "end": 8.66,
+          "global_start": 79.526,
+          "global_end": 88.186
+        },
+        {
+          "text": "pierce Titan's hazy clouds and map polar basins.",
+          "start": 8.66,
+          "end": 11.6,
+          "global_start": 88.186,
+          "global_end": 91.126
+        },
+        {
+          "text": "Near the North Pole sits Craken mare, a dark sea covering more than 400,000 square kilometers,",
+          "start": 12.26,
+          "end": 18.04,
+          "global_start": 91.786,
+          "global_end": 97.566
+        },
+        {
+          "text": "larger than Earth's Caspian Sea.",
+          "start": 18.9,
+          "end": 20.64,
+          "global_start": 98.426,
+          "global_end": 100.166
+        },
+        {
+          "text": "Sounding radar echoes returned from the seafloor confirmed depths, exceeding 160 to 300 meters.",
+          "start": 21.76,
+          "end": 28.38,
+          "global_start": 101.286,
+          "global_end": 107.906
+        }
+      ],
+      "words": [
+        {
+          "word": "During",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 79.526,
+          "global_end": 79.726
+        },
+        {
+          "word": "127",
+          "start": 0.2,
+          "end": 0.52,
+          "global_start": 79.726,
+          "global_end": 80.046
+        },
+        {
+          "word": "targeted",
+          "start": 0.52,
+          "end": 1.92,
+          "global_start": 80.046,
+          "global_end": 81.446
+        },
+        {
+          "word": "flybys",
+          "start": 1.92,
+          "end": 2.48,
+          "global_start": 81.446,
+          "global_end": 82.006
+        },
+        {
+          "word": "between",
+          "start": 2.48,
+          "end": 2.92,
+          "global_start": 82.006,
+          "global_end": 82.446
+        },
+        {
+          "word": "2004",
+          "start": 2.92,
+          "end": 3.46,
+          "global_start": 82.446,
+          "global_end": 82.986
+        },
+        {
+          "word": "and",
+          "start": 3.46,
+          "end": 4.18,
+          "global_start": 82.986,
+          "global_end": 83.706
+        },
+        {
+          "word": "2017,",
+          "start": 4.18,
+          "end": 5.34,
+          "global_start": 83.706,
+          "global_end": 84.866
+        },
+        {
+          "word": "Cassini",
+          "start": 5.86,
+          "end": 6.36,
+          "global_start": 85.386,
+          "global_end": 85.886
+        },
+        {
+          "word": "used",
+          "start": 6.36,
+          "end": 6.68,
+          "global_start": 85.886,
+          "global_end": 86.206
+        },
+        {
+          "word": "synthetic",
+          "start": 6.68,
+          "end": 7.2,
+          "global_start": 86.206,
+          "global_end": 86.726
+        },
+        {
+          "word": "aperture",
+          "start": 7.2,
+          "end": 7.58,
+          "global_start": 86.726,
+          "global_end": 87.106
+        },
+        {
+          "word": "radar",
+          "start": 7.58,
+          "end": 8.14,
+          "global_start": 87.106,
+          "global_end": 87.666
+        },
+        {
+          "word": "to",
+          "start": 8.14,
+          "end": 8.66,
+          "global_start": 87.666,
+          "global_end": 88.186
+        },
+        {
+          "word": "pierce",
+          "start": 8.66,
+          "end": 8.92,
+          "global_start": 88.186,
+          "global_end": 88.446
+        },
+        {
+          "word": "Titan's",
+          "start": 8.92,
+          "end": 9.48,
+          "global_start": 88.446,
+          "global_end": 89.006
+        },
+        {
+          "word": "hazy",
+          "start": 9.48,
+          "end": 9.78,
+          "global_start": 89.006,
+          "global_end": 89.306
+        },
+        {
+          "word": "clouds",
+          "start": 9.78,
+          "end": 10.14,
+          "global_start": 89.306,
+          "global_end": 89.666
+        },
+        {
+          "word": "and",
+          "start": 10.14,
+          "end": 10.52,
+          "global_start": 89.666,
+          "global_end": 90.046
+        },
+        {
+          "word": "map",
+          "start": 10.52,
+          "end": 10.68,
+          "global_start": 90.046,
+          "global_end": 90.206
+        },
+        {
+          "word": "polar",
+          "start": 10.68,
+          "end": 11.04,
+          "global_start": 90.206,
+          "global_end": 90.566
+        },
+        {
+          "word": "basins.",
+          "start": 11.04,
+          "end": 11.6,
+          "global_start": 90.566,
+          "global_end": 91.126
+        },
+        {
+          "word": "Near",
+          "start": 12.26,
+          "end": 12.44,
+          "global_start": 91.786,
+          "global_end": 91.966
+        },
+        {
+          "word": "the",
+          "start": 12.44,
+          "end": 12.62,
+          "global_start": 91.966,
+          "global_end": 92.146
+        },
+        {
+          "word": "North",
+          "start": 12.62,
+          "end": 12.8,
+          "global_start": 92.146,
+          "global_end": 92.326
+        },
+        {
+          "word": "Pole",
+          "start": 12.8,
+          "end": 13.08,
+          "global_start": 92.326,
+          "global_end": 92.606
+        },
+        {
+          "word": "sits",
+          "start": 13.08,
+          "end": 13.44,
+          "global_start": 92.606,
+          "global_end": 92.966
+        },
+        {
+          "word": "Craken",
+          "start": 13.44,
+          "end": 13.86,
+          "global_start": 92.966,
+          "global_end": 93.386
+        },
+        {
+          "word": "mare,",
+          "start": 13.86,
+          "end": 14.2,
+          "global_start": 93.386,
+          "global_end": 93.726
+        },
+        {
+          "word": "a",
+          "start": 14.7,
+          "end": 14.8,
+          "global_start": 94.226,
+          "global_end": 94.326
+        },
+        {
+          "word": "dark",
+          "start": 14.8,
+          "end": 15.04,
+          "global_start": 94.326,
+          "global_end": 94.566
+        },
+        {
+          "word": "sea",
+          "start": 15.04,
+          "end": 15.32,
+          "global_start": 94.566,
+          "global_end": 94.846
+        },
+        {
+          "word": "covering",
+          "start": 15.32,
+          "end": 15.72,
+          "global_start": 94.846,
+          "global_end": 95.246
+        },
+        {
+          "word": "more",
+          "start": 15.72,
+          "end": 16.02,
+          "global_start": 95.246,
+          "global_end": 95.546
+        },
+        {
+          "word": "than",
+          "start": 16.02,
+          "end": 16.2,
+          "global_start": 95.546,
+          "global_end": 95.726
+        },
+        {
+          "word": "400",
+          "start": 16.2,
+          "end": 16.62,
+          "global_start": 95.726,
+          "global_end": 96.146
+        },
+        {
+          "word": ",000",
+          "start": 16.62,
+          "end": 17.34,
+          "global_start": 96.146,
+          "global_end": 96.866
+        },
+        {
+          "word": "square",
+          "start": 17.34,
+          "end": 17.58,
+          "global_start": 96.866,
+          "global_end": 97.106
+        },
+        {
+          "word": "kilometers,",
+          "start": 17.58,
+          "end": 18.04,
+          "global_start": 97.106,
+          "global_end": 97.566
+        },
+        {
+          "word": "larger",
+          "start": 18.9,
+          "end": 19.14,
+          "global_start": 98.426,
+          "global_end": 98.666
+        },
+        {
+          "word": "than",
+          "start": 19.14,
+          "end": 19.5,
+          "global_start": 98.666,
+          "global_end": 99.026
+        },
+        {
+          "word": "Earth's",
+          "start": 19.5,
+          "end": 19.92,
+          "global_start": 99.026,
+          "global_end": 99.446
+        },
+        {
+          "word": "Caspian",
+          "start": 19.92,
+          "end": 20.38,
+          "global_start": 99.446,
+          "global_end": 99.906
+        },
+        {
+          "word": "Sea.",
+          "start": 20.38,
+          "end": 20.64,
+          "global_start": 99.906,
+          "global_end": 100.166
+        },
+        {
+          "word": "Sounding",
+          "start": 21.76,
+          "end": 21.92,
+          "global_start": 101.286,
+          "global_end": 101.446
+        },
+        {
+          "word": "radar",
+          "start": 21.92,
+          "end": 22.18,
+          "global_start": 101.446,
+          "global_end": 101.706
+        },
+        {
+          "word": "echoes",
+          "start": 22.18,
+          "end": 22.66,
+          "global_start": 101.706,
+          "global_end": 102.186
+        },
+        {
+          "word": "returned",
+          "start": 22.66,
+          "end": 23.04,
+          "global_start": 102.186,
+          "global_end": 102.566
+        },
+        {
+          "word": "from",
+          "start": 23.04,
+          "end": 23.62,
+          "global_start": 102.566,
+          "global_end": 103.146
+        },
+        {
+          "word": "the",
+          "start": 23.62,
+          "end": 23.74,
+          "global_start": 103.146,
+          "global_end": 103.266
+        },
+        {
+          "word": "seafloor",
+          "start": 23.74,
+          "end": 24.28,
+          "global_start": 103.266,
+          "global_end": 103.806
+        },
+        {
+          "word": "confirmed",
+          "start": 24.28,
+          "end": 24.48,
+          "global_start": 103.806,
+          "global_end": 104.006
+        },
+        {
+          "word": "depths,",
+          "start": 24.48,
+          "end": 25.18,
+          "global_start": 104.006,
+          "global_end": 104.706
+        },
+        {
+          "word": "exceeding",
+          "start": 25.58,
+          "end": 25.86,
+          "global_start": 105.106,
+          "global_end": 105.386
+        },
+        {
+          "word": "160",
+          "start": 25.86,
+          "end": 26.32,
+          "global_start": 105.386,
+          "global_end": 105.846
+        },
+        {
+          "word": "to",
+          "start": 26.32,
+          "end": 27.48,
+          "global_start": 105.846,
+          "global_end": 107.006
+        },
+        {
+          "word": "300",
+          "start": 27.48,
+          "end": 27.88,
+          "global_start": 107.006,
+          "global_end": 107.406
+        },
+        {
+          "word": "meters.",
+          "start": 27.88,
+          "end": 28.38,
+          "global_start": 107.406,
+          "global_end": 107.906
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_5.wav",
+      "start_sec": 108.609,
+      "end_sec": 134.876,
+      "duration_sec": 26.267,
+      "narration": "Just as Earth cycles water through oceans, clouds, and rainfall, Titan drives a seasonal hydrological cycle built from hydrocarbons. Sunlight breaks methane apart high in the stratosphere, forming complex organic tholins that drift down like reddish soot. Periodic methane storms drop dense droplets slowly through thick nitrogen air to carve canyons hundreds of meters deep.",
+      "segments": [
+        {
+          "text": "Just as Earth cycles water through oceans, clouds and rainfall, Titan drives a seasonal",
+          "start": 0.0,
+          "end": 5.96,
+          "global_start": 108.609,
+          "global_end": 114.569
+        },
+        {
+          "text": "hydrological cycle built from hydrocarbons.",
+          "start": 5.96,
+          "end": 8.76,
+          "global_start": 114.569,
+          "global_end": 117.369
+        },
+        {
+          "text": "Sunlight breaks methane apart high in the stratosphere, forming complex organic tholins",
+          "start": 9.58,
+          "end": 15.18,
+          "global_start": 118.189,
+          "global_end": 123.789
+        },
+        {
+          "text": "that drift down like reddish soot.",
+          "start": 15.18,
+          "end": 17.08,
+          "global_start": 123.789,
+          "global_end": 125.689
+        },
+        {
+          "text": "Periodic methane storms drop dense droplets slowly through thick nitrogen air to carve",
+          "start": 17.8,
+          "end": 23.76,
+          "global_start": 126.409,
+          "global_end": 132.369
+        },
+        {
+          "text": "canyons hundreds of meters deep.",
+          "start": 23.76,
+          "end": 25.72,
+          "global_start": 132.369,
+          "global_end": 134.329
+        }
+      ],
+      "words": [
+        {
+          "word": "Just",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 108.609,
+          "global_end": 108.789
+        },
+        {
+          "word": "as",
+          "start": 0.18,
+          "end": 0.4,
+          "global_start": 108.789,
+          "global_end": 109.009
+        },
+        {
+          "word": "Earth",
+          "start": 0.4,
+          "end": 0.66,
+          "global_start": 109.009,
+          "global_end": 109.269
+        },
+        {
+          "word": "cycles",
+          "start": 0.66,
+          "end": 1.04,
+          "global_start": 109.269,
+          "global_end": 109.649
+        },
+        {
+          "word": "water",
+          "start": 1.04,
+          "end": 1.5,
+          "global_start": 109.649,
+          "global_end": 110.109
+        },
+        {
+          "word": "through",
+          "start": 1.5,
+          "end": 1.82,
+          "global_start": 110.109,
+          "global_end": 110.429
+        },
+        {
+          "word": "oceans,",
+          "start": 1.82,
+          "end": 2.2,
+          "global_start": 110.429,
+          "global_end": 110.809
+        },
+        {
+          "word": "clouds",
+          "start": 2.62,
+          "end": 2.86,
+          "global_start": 111.229,
+          "global_end": 111.469
+        },
+        {
+          "word": "and",
+          "start": 2.86,
+          "end": 3.3,
+          "global_start": 111.469,
+          "global_end": 111.909
+        },
+        {
+          "word": "rainfall,",
+          "start": 3.3,
+          "end": 3.7,
+          "global_start": 111.909,
+          "global_end": 112.309
+        },
+        {
+          "word": "Titan",
+          "start": 4.34,
+          "end": 4.76,
+          "global_start": 112.949,
+          "global_end": 113.369
+        },
+        {
+          "word": "drives",
+          "start": 4.76,
+          "end": 5.28,
+          "global_start": 113.369,
+          "global_end": 113.889
+        },
+        {
+          "word": "a",
+          "start": 5.28,
+          "end": 5.54,
+          "global_start": 113.889,
+          "global_end": 114.149
+        },
+        {
+          "word": "seasonal",
+          "start": 5.54,
+          "end": 5.96,
+          "global_start": 114.149,
+          "global_end": 114.569
+        },
+        {
+          "word": "hydrological",
+          "start": 5.96,
+          "end": 6.88,
+          "global_start": 114.569,
+          "global_end": 115.489
+        },
+        {
+          "word": "cycle",
+          "start": 6.88,
+          "end": 7.34,
+          "global_start": 115.489,
+          "global_end": 115.949
+        },
+        {
+          "word": "built",
+          "start": 7.34,
+          "end": 7.7,
+          "global_start": 115.949,
+          "global_end": 116.309
+        },
+        {
+          "word": "from",
+          "start": 7.7,
+          "end": 7.94,
+          "global_start": 116.309,
+          "global_end": 116.549
+        },
+        {
+          "word": "hydrocarbons.",
+          "start": 7.94,
+          "end": 8.76,
+          "global_start": 116.549,
+          "global_end": 117.369
+        },
+        {
+          "word": "Sunlight",
+          "start": 9.58,
+          "end": 10.0,
+          "global_start": 118.189,
+          "global_end": 118.609
+        },
+        {
+          "word": "breaks",
+          "start": 10.0,
+          "end": 10.26,
+          "global_start": 118.609,
+          "global_end": 118.869
+        },
+        {
+          "word": "methane",
+          "start": 10.26,
+          "end": 10.66,
+          "global_start": 118.869,
+          "global_end": 119.269
+        },
+        {
+          "word": "apart",
+          "start": 10.66,
+          "end": 11.22,
+          "global_start": 119.269,
+          "global_end": 119.829
+        },
+        {
+          "word": "high",
+          "start": 11.22,
+          "end": 11.62,
+          "global_start": 119.829,
+          "global_end": 120.229
+        },
+        {
+          "word": "in",
+          "start": 11.62,
+          "end": 11.88,
+          "global_start": 120.229,
+          "global_end": 120.489
+        },
+        {
+          "word": "the",
+          "start": 11.88,
+          "end": 11.96,
+          "global_start": 120.489,
+          "global_end": 120.569
+        },
+        {
+          "word": "stratosphere,",
+          "start": 11.96,
+          "end": 12.54,
+          "global_start": 120.569,
+          "global_end": 121.149
+        },
+        {
+          "word": "forming",
+          "start": 13.12,
+          "end": 13.38,
+          "global_start": 121.729,
+          "global_end": 121.989
+        },
+        {
+          "word": "complex",
+          "start": 13.38,
+          "end": 13.9,
+          "global_start": 121.989,
+          "global_end": 122.509
+        },
+        {
+          "word": "organic",
+          "start": 13.9,
+          "end": 14.44,
+          "global_start": 122.509,
+          "global_end": 123.049
+        },
+        {
+          "word": "tholins",
+          "start": 14.44,
+          "end": 15.18,
+          "global_start": 123.049,
+          "global_end": 123.789
+        },
+        {
+          "word": "that",
+          "start": 15.18,
+          "end": 15.4,
+          "global_start": 123.789,
+          "global_end": 124.009
+        },
+        {
+          "word": "drift",
+          "start": 15.4,
+          "end": 15.6,
+          "global_start": 124.009,
+          "global_end": 124.209
+        },
+        {
+          "word": "down",
+          "start": 15.6,
+          "end": 16.02,
+          "global_start": 124.209,
+          "global_end": 124.629
+        },
+        {
+          "word": "like",
+          "start": 16.02,
+          "end": 16.28,
+          "global_start": 124.629,
+          "global_end": 124.889
+        },
+        {
+          "word": "reddish",
+          "start": 16.28,
+          "end": 16.76,
+          "global_start": 124.889,
+          "global_end": 125.369
+        },
+        {
+          "word": "soot.",
+          "start": 16.76,
+          "end": 17.08,
+          "global_start": 125.369,
+          "global_end": 125.689
+        },
+        {
+          "word": "Periodic",
+          "start": 17.8,
+          "end": 18.38,
+          "global_start": 126.409,
+          "global_end": 126.989
+        },
+        {
+          "word": "methane",
+          "start": 18.38,
+          "end": 18.58,
+          "global_start": 126.989,
+          "global_end": 127.189
+        },
+        {
+          "word": "storms",
+          "start": 18.58,
+          "end": 19.1,
+          "global_start": 127.189,
+          "global_end": 127.709
+        },
+        {
+          "word": "drop",
+          "start": 19.1,
+          "end": 19.66,
+          "global_start": 127.709,
+          "global_end": 128.269
+        },
+        {
+          "word": "dense",
+          "start": 19.66,
+          "end": 20.02,
+          "global_start": 128.269,
+          "global_end": 128.629
+        },
+        {
+          "word": "droplets",
+          "start": 20.02,
+          "end": 20.78,
+          "global_start": 128.629,
+          "global_end": 129.389
+        },
+        {
+          "word": "slowly",
+          "start": 20.78,
+          "end": 21.2,
+          "global_start": 129.389,
+          "global_end": 129.809
+        },
+        {
+          "word": "through",
+          "start": 21.2,
+          "end": 21.68,
+          "global_start": 129.809,
+          "global_end": 130.289
+        },
+        {
+          "word": "thick",
+          "start": 21.68,
+          "end": 21.96,
+          "global_start": 130.289,
+          "global_end": 130.569
+        },
+        {
+          "word": "nitrogen",
+          "start": 21.96,
+          "end": 22.46,
+          "global_start": 130.569,
+          "global_end": 131.069
+        },
+        {
+          "word": "air",
+          "start": 22.46,
+          "end": 22.96,
+          "global_start": 131.069,
+          "global_end": 131.569
+        },
+        {
+          "word": "to",
+          "start": 22.96,
+          "end": 23.5,
+          "global_start": 131.569,
+          "global_end": 132.109
+        },
+        {
+          "word": "carve",
+          "start": 23.5,
+          "end": 23.76,
+          "global_start": 132.109,
+          "global_end": 132.369
+        },
+        {
+          "word": "canyons",
+          "start": 23.76,
+          "end": 24.48,
+          "global_start": 132.369,
+          "global_end": 133.089
+        },
+        {
+          "word": "hundreds",
+          "start": 24.48,
+          "end": 24.8,
+          "global_start": 133.089,
+          "global_end": 133.409
+        },
+        {
+          "word": "of",
+          "start": 24.8,
+          "end": 25.08,
+          "global_start": 133.409,
+          "global_end": 133.689
+        },
+        {
+          "word": "meters",
+          "start": 25.08,
+          "end": 25.3,
+          "global_start": 133.689,
+          "global_end": 133.909
+        },
+        {
+          "word": "deep.",
+          "start": 25.3,
+          "end": 25.72,
+          "global_start": 133.909,
+          "global_end": 134.329
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_6.wav",
+      "start_sec": 134.876,
+      "end_sec": 159.522,
+      "duration_sec": 24.646,
+      "narration": "Around Titan\u2019s dry equatorial belt, radar tracks reveal vast dark sand seas stretching thousands of kilometers across. Unlike Earth\u2019s quartz grains, these 100-meter-tall linear dunes consist of electrostatic organic carbon particles rained out of the haze. Equatorial winds align the dunes smoothly around icy mountain ridges.",
+      "segments": [
+        {
+          "text": "Around Titan's dry equatorial belt, radar tracks reveal vast dark sand seas stretching thousands of",
+          "start": 0.0,
+          "end": 7.26,
+          "global_start": 134.876,
+          "global_end": 142.136
+        },
+        {
+          "text": "kilometers across. Unlike Earth's quartz grains, these 100-meter tall linear dunes consist of",
+          "start": 7.26,
+          "end": 14.4,
+          "global_start": 142.136,
+          "global_end": 149.276
+        },
+        {
+          "text": "electrostatic organic carbon particles rained out of the haze. Equatorial winds",
+          "start": 14.4,
+          "end": 20.24,
+          "global_start": 149.276,
+          "global_end": 155.116
+        },
+        {
+          "text": "align the dunes smoothly around icy mountain ridges.",
+          "start": 20.24,
+          "end": 24.1,
+          "global_start": 155.116,
+          "global_end": 158.976
+        }
+      ],
+      "words": [
+        {
+          "word": "Around",
+          "start": 0.0,
+          "end": 0.28,
+          "global_start": 134.876,
+          "global_end": 135.156
+        },
+        {
+          "word": "Titan's",
+          "start": 0.28,
+          "end": 0.94,
+          "global_start": 135.156,
+          "global_end": 135.816
+        },
+        {
+          "word": "dry",
+          "start": 0.94,
+          "end": 1.14,
+          "global_start": 135.816,
+          "global_end": 136.016
+        },
+        {
+          "word": "equatorial",
+          "start": 1.14,
+          "end": 1.8,
+          "global_start": 136.016,
+          "global_end": 136.676
+        },
+        {
+          "word": "belt,",
+          "start": 1.8,
+          "end": 2.24,
+          "global_start": 136.676,
+          "global_end": 137.116
+        },
+        {
+          "word": "radar",
+          "start": 2.72,
+          "end": 2.96,
+          "global_start": 137.596,
+          "global_end": 137.836
+        },
+        {
+          "word": "tracks",
+          "start": 2.96,
+          "end": 3.58,
+          "global_start": 137.836,
+          "global_end": 138.456
+        },
+        {
+          "word": "reveal",
+          "start": 3.58,
+          "end": 4.06,
+          "global_start": 138.456,
+          "global_end": 138.936
+        },
+        {
+          "word": "vast",
+          "start": 4.06,
+          "end": 4.56,
+          "global_start": 138.936,
+          "global_end": 139.436
+        },
+        {
+          "word": "dark",
+          "start": 4.56,
+          "end": 4.94,
+          "global_start": 139.436,
+          "global_end": 139.816
+        },
+        {
+          "word": "sand",
+          "start": 4.94,
+          "end": 5.32,
+          "global_start": 139.816,
+          "global_end": 140.196
+        },
+        {
+          "word": "seas",
+          "start": 5.32,
+          "end": 5.68,
+          "global_start": 140.196,
+          "global_end": 140.556
+        },
+        {
+          "word": "stretching",
+          "start": 5.68,
+          "end": 6.38,
+          "global_start": 140.556,
+          "global_end": 141.256
+        },
+        {
+          "word": "thousands",
+          "start": 6.38,
+          "end": 7.02,
+          "global_start": 141.256,
+          "global_end": 141.896
+        },
+        {
+          "word": "of",
+          "start": 7.02,
+          "end": 7.26,
+          "global_start": 141.896,
+          "global_end": 142.136
+        },
+        {
+          "word": "kilometers",
+          "start": 7.26,
+          "end": 7.52,
+          "global_start": 142.136,
+          "global_end": 142.396
+        },
+        {
+          "word": "across.",
+          "start": 7.52,
+          "end": 8.22,
+          "global_start": 142.396,
+          "global_end": 143.096
+        },
+        {
+          "word": "Unlike",
+          "start": 9.3,
+          "end": 9.44,
+          "global_start": 144.176,
+          "global_end": 144.316
+        },
+        {
+          "word": "Earth's",
+          "start": 9.44,
+          "end": 10.1,
+          "global_start": 144.316,
+          "global_end": 144.976
+        },
+        {
+          "word": "quartz",
+          "start": 10.1,
+          "end": 10.32,
+          "global_start": 144.976,
+          "global_end": 145.196
+        },
+        {
+          "word": "grains,",
+          "start": 10.32,
+          "end": 10.74,
+          "global_start": 145.196,
+          "global_end": 145.616
+        },
+        {
+          "word": "these",
+          "start": 11.52,
+          "end": 11.62,
+          "global_start": 146.396,
+          "global_end": 146.496
+        },
+        {
+          "word": "100",
+          "start": 11.62,
+          "end": 11.96,
+          "global_start": 146.496,
+          "global_end": 146.836
+        },
+        {
+          "word": "-meter",
+          "start": 11.96,
+          "end": 12.68,
+          "global_start": 146.836,
+          "global_end": 147.556
+        },
+        {
+          "word": "tall",
+          "start": 12.68,
+          "end": 12.94,
+          "global_start": 147.556,
+          "global_end": 147.816
+        },
+        {
+          "word": "linear",
+          "start": 12.94,
+          "end": 13.24,
+          "global_start": 147.816,
+          "global_end": 148.116
+        },
+        {
+          "word": "dunes",
+          "start": 13.24,
+          "end": 13.72,
+          "global_start": 148.116,
+          "global_end": 148.596
+        },
+        {
+          "word": "consist",
+          "start": 13.72,
+          "end": 14.16,
+          "global_start": 148.596,
+          "global_end": 149.036
+        },
+        {
+          "word": "of",
+          "start": 14.16,
+          "end": 14.4,
+          "global_start": 149.036,
+          "global_end": 149.276
+        },
+        {
+          "word": "electrostatic",
+          "start": 14.4,
+          "end": 15.42,
+          "global_start": 149.276,
+          "global_end": 150.296
+        },
+        {
+          "word": "organic",
+          "start": 15.42,
+          "end": 15.98,
+          "global_start": 150.296,
+          "global_end": 150.856
+        },
+        {
+          "word": "carbon",
+          "start": 15.98,
+          "end": 16.5,
+          "global_start": 150.856,
+          "global_end": 151.376
+        },
+        {
+          "word": "particles",
+          "start": 16.5,
+          "end": 17.24,
+          "global_start": 151.376,
+          "global_end": 152.116
+        },
+        {
+          "word": "rained",
+          "start": 17.24,
+          "end": 17.66,
+          "global_start": 152.116,
+          "global_end": 152.536
+        },
+        {
+          "word": "out",
+          "start": 17.66,
+          "end": 17.92,
+          "global_start": 152.536,
+          "global_end": 152.796
+        },
+        {
+          "word": "of",
+          "start": 17.92,
+          "end": 18.0,
+          "global_start": 152.796,
+          "global_end": 152.876
+        },
+        {
+          "word": "the",
+          "start": 18.0,
+          "end": 18.1,
+          "global_start": 152.876,
+          "global_end": 152.976
+        },
+        {
+          "word": "haze.",
+          "start": 18.1,
+          "end": 18.36,
+          "global_start": 152.976,
+          "global_end": 153.236
+        },
+        {
+          "word": "Equatorial",
+          "start": 19.38,
+          "end": 19.8,
+          "global_start": 154.256,
+          "global_end": 154.676
+        },
+        {
+          "word": "winds",
+          "start": 19.8,
+          "end": 20.24,
+          "global_start": 154.676,
+          "global_end": 155.116
+        },
+        {
+          "word": "align",
+          "start": 20.24,
+          "end": 20.82,
+          "global_start": 155.116,
+          "global_end": 155.696
+        },
+        {
+          "word": "the",
+          "start": 20.82,
+          "end": 21.12,
+          "global_start": 155.696,
+          "global_end": 155.996
+        },
+        {
+          "word": "dunes",
+          "start": 21.12,
+          "end": 21.56,
+          "global_start": 155.996,
+          "global_end": 156.436
+        },
+        {
+          "word": "smoothly",
+          "start": 21.56,
+          "end": 21.98,
+          "global_start": 156.436,
+          "global_end": 156.856
+        },
+        {
+          "word": "around",
+          "start": 21.98,
+          "end": 22.58,
+          "global_start": 156.856,
+          "global_end": 157.456
+        },
+        {
+          "word": "icy",
+          "start": 22.58,
+          "end": 23.02,
+          "global_start": 157.456,
+          "global_end": 157.896
+        },
+        {
+          "word": "mountain",
+          "start": 23.02,
+          "end": 23.6,
+          "global_start": 157.896,
+          "global_end": 158.476
+        },
+        {
+          "word": "ridges.",
+          "start": 23.6,
+          "end": 24.1,
+          "global_start": 158.476,
+          "global_end": 158.976
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_7.wav",
+      "start_sec": 159.522,
+      "end_sec": 185.384,
+      "duration_sec": 25.862,
+      "narration": "Gravity measurements from Cassini\u2019s close passes detected rhythmic tidal flexing as Titan orbits Saturn on an eccentric sixteen-day path. The shell rises and falls by roughly ten meters each orbit\u2014far too flexible to be solid ice all the way down. Scientists infer a global liquid water ocean buried roughly 50 to 100 kilometers beneath the icy crust.",
+      "segments": [
+        {
+          "text": "Gravity measurements from Cassini's close passes",
+          "start": 0.0,
+          "end": 2.38,
+          "global_start": 159.522,
+          "global_end": 161.902
+        },
+        {
+          "text": "detected rhythmic tidal flexing,",
+          "start": 2.9,
+          "end": 4.84,
+          "global_start": 162.422,
+          "global_end": 164.362
+        },
+        {
+          "text": "as Titan orbits Saturn on an eccentric 16-day path.",
+          "start": 5.12,
+          "end": 8.84,
+          "global_start": 164.642,
+          "global_end": 168.362
+        },
+        {
+          "text": "The shell rises and falls by roughly 10 meters each orbit,",
+          "start": 9.68,
+          "end": 13.1,
+          "global_start": 169.202,
+          "global_end": 172.622
+        },
+        {
+          "text": "far too flexible to be solid ice all the way down.",
+          "start": 13.76,
+          "end": 16.94,
+          "global_start": 173.282,
+          "global_end": 176.462
+        },
+        {
+          "text": "Scientists infer a global liquid water ocean",
+          "start": 18.22,
+          "end": 20.78,
+          "global_start": 177.742,
+          "global_end": 180.302
+        },
+        {
+          "text": "buried roughly 50 to 100 kilometers beneath the icy crust.",
+          "start": 21.3,
+          "end": 25.26,
+          "global_start": 180.822,
+          "global_end": 184.782
+        }
+      ],
+      "words": [
+        {
+          "word": "Gravity",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 159.522,
+          "global_end": 159.662
+        },
+        {
+          "word": "measurements",
+          "start": 0.14,
+          "end": 0.54,
+          "global_start": 159.662,
+          "global_end": 160.062
+        },
+        {
+          "word": "from",
+          "start": 0.54,
+          "end": 1.06,
+          "global_start": 160.062,
+          "global_end": 160.582
+        },
+        {
+          "word": "Cassini's",
+          "start": 1.06,
+          "end": 1.7,
+          "global_start": 160.582,
+          "global_end": 161.222
+        },
+        {
+          "word": "close",
+          "start": 1.7,
+          "end": 1.88,
+          "global_start": 161.222,
+          "global_end": 161.402
+        },
+        {
+          "word": "passes",
+          "start": 1.88,
+          "end": 2.38,
+          "global_start": 161.402,
+          "global_end": 161.902
+        },
+        {
+          "word": "detected",
+          "start": 2.8,
+          "end": 3.18,
+          "global_start": 162.322,
+          "global_end": 162.702
+        },
+        {
+          "word": "rhythmic",
+          "start": 3.18,
+          "end": 3.8,
+          "global_start": 162.702,
+          "global_end": 163.322
+        },
+        {
+          "word": "tidal",
+          "start": 3.8,
+          "end": 4.04,
+          "global_start": 163.322,
+          "global_end": 163.562
+        },
+        {
+          "word": "flexing,",
+          "start": 4.04,
+          "end": 4.84,
+          "global_start": 163.562,
+          "global_end": 164.362
+        },
+        {
+          "word": "as",
+          "start": 5.12,
+          "end": 5.34,
+          "global_start": 164.642,
+          "global_end": 164.862
+        },
+        {
+          "word": "Titan",
+          "start": 5.34,
+          "end": 5.64,
+          "global_start": 164.862,
+          "global_end": 165.162
+        },
+        {
+          "word": "orbits",
+          "start": 5.64,
+          "end": 6.08,
+          "global_start": 165.162,
+          "global_end": 165.602
+        },
+        {
+          "word": "Saturn",
+          "start": 6.08,
+          "end": 6.54,
+          "global_start": 165.602,
+          "global_end": 166.062
+        },
+        {
+          "word": "on",
+          "start": 6.54,
+          "end": 7.04,
+          "global_start": 166.062,
+          "global_end": 166.562
+        },
+        {
+          "word": "an",
+          "start": 7.04,
+          "end": 7.16,
+          "global_start": 166.562,
+          "global_end": 166.682
+        },
+        {
+          "word": "eccentric",
+          "start": 7.16,
+          "end": 7.42,
+          "global_start": 166.682,
+          "global_end": 166.942
+        },
+        {
+          "word": "16",
+          "start": 7.42,
+          "end": 8.04,
+          "global_start": 166.942,
+          "global_end": 167.562
+        },
+        {
+          "word": "-day",
+          "start": 8.04,
+          "end": 8.46,
+          "global_start": 167.562,
+          "global_end": 167.982
+        },
+        {
+          "word": "path.",
+          "start": 8.46,
+          "end": 8.84,
+          "global_start": 167.982,
+          "global_end": 168.362
+        },
+        {
+          "word": "The",
+          "start": 9.68,
+          "end": 9.76,
+          "global_start": 169.202,
+          "global_end": 169.282
+        },
+        {
+          "word": "shell",
+          "start": 9.76,
+          "end": 9.94,
+          "global_start": 169.282,
+          "global_end": 169.462
+        },
+        {
+          "word": "rises",
+          "start": 9.94,
+          "end": 10.52,
+          "global_start": 169.462,
+          "global_end": 170.042
+        },
+        {
+          "word": "and",
+          "start": 10.52,
+          "end": 10.82,
+          "global_start": 170.042,
+          "global_end": 170.342
+        },
+        {
+          "word": "falls",
+          "start": 10.82,
+          "end": 11.06,
+          "global_start": 170.342,
+          "global_end": 170.582
+        },
+        {
+          "word": "by",
+          "start": 11.06,
+          "end": 11.46,
+          "global_start": 170.582,
+          "global_end": 170.982
+        },
+        {
+          "word": "roughly",
+          "start": 11.46,
+          "end": 11.68,
+          "global_start": 170.982,
+          "global_end": 171.202
+        },
+        {
+          "word": "10",
+          "start": 11.68,
+          "end": 12.1,
+          "global_start": 171.202,
+          "global_end": 171.622
+        },
+        {
+          "word": "meters",
+          "start": 12.1,
+          "end": 12.36,
+          "global_start": 171.622,
+          "global_end": 171.882
+        },
+        {
+          "word": "each",
+          "start": 12.36,
+          "end": 12.72,
+          "global_start": 171.882,
+          "global_end": 172.242
+        },
+        {
+          "word": "orbit,",
+          "start": 12.72,
+          "end": 13.1,
+          "global_start": 172.242,
+          "global_end": 172.622
+        },
+        {
+          "word": "far",
+          "start": 13.76,
+          "end": 13.92,
+          "global_start": 173.282,
+          "global_end": 173.442
+        },
+        {
+          "word": "too",
+          "start": 13.92,
+          "end": 14.18,
+          "global_start": 173.442,
+          "global_end": 173.702
+        },
+        {
+          "word": "flexible",
+          "start": 14.18,
+          "end": 14.5,
+          "global_start": 173.702,
+          "global_end": 174.022
+        },
+        {
+          "word": "to",
+          "start": 14.5,
+          "end": 14.94,
+          "global_start": 174.022,
+          "global_end": 174.462
+        },
+        {
+          "word": "be",
+          "start": 14.94,
+          "end": 15.04,
+          "global_start": 174.462,
+          "global_end": 174.562
+        },
+        {
+          "word": "solid",
+          "start": 15.04,
+          "end": 15.36,
+          "global_start": 174.562,
+          "global_end": 174.882
+        },
+        {
+          "word": "ice",
+          "start": 15.36,
+          "end": 15.76,
+          "global_start": 174.882,
+          "global_end": 175.282
+        },
+        {
+          "word": "all",
+          "start": 15.76,
+          "end": 16.24,
+          "global_start": 175.282,
+          "global_end": 175.762
+        },
+        {
+          "word": "the",
+          "start": 16.24,
+          "end": 16.42,
+          "global_start": 175.762,
+          "global_end": 175.942
+        },
+        {
+          "word": "way",
+          "start": 16.42,
+          "end": 16.58,
+          "global_start": 175.942,
+          "global_end": 176.102
+        },
+        {
+          "word": "down.",
+          "start": 16.58,
+          "end": 16.94,
+          "global_start": 176.102,
+          "global_end": 176.462
+        },
+        {
+          "word": "Scientists",
+          "start": 18.22,
+          "end": 18.23,
+          "global_start": 177.742,
+          "global_end": 177.752
+        },
+        {
+          "word": "infer",
+          "start": 18.22,
+          "end": 18.82,
+          "global_start": 177.742,
+          "global_end": 178.342
+        },
+        {
+          "word": "a",
+          "start": 18.82,
+          "end": 19.12,
+          "global_start": 178.342,
+          "global_end": 178.642
+        },
+        {
+          "word": "global",
+          "start": 19.12,
+          "end": 19.52,
+          "global_start": 178.642,
+          "global_end": 179.042
+        },
+        {
+          "word": "liquid",
+          "start": 19.52,
+          "end": 19.84,
+          "global_start": 179.042,
+          "global_end": 179.362
+        },
+        {
+          "word": "water",
+          "start": 19.84,
+          "end": 20.22,
+          "global_start": 179.362,
+          "global_end": 179.742
+        },
+        {
+          "word": "ocean",
+          "start": 20.22,
+          "end": 20.78,
+          "global_start": 179.742,
+          "global_end": 180.302
+        },
+        {
+          "word": "buried",
+          "start": 21.08,
+          "end": 21.46,
+          "global_start": 180.602,
+          "global_end": 180.982
+        },
+        {
+          "word": "roughly",
+          "start": 21.46,
+          "end": 21.96,
+          "global_start": 180.982,
+          "global_end": 181.482
+        },
+        {
+          "word": "50",
+          "start": 21.96,
+          "end": 22.46,
+          "global_start": 181.482,
+          "global_end": 181.982
+        },
+        {
+          "word": "to",
+          "start": 22.46,
+          "end": 22.72,
+          "global_start": 181.982,
+          "global_end": 182.242
+        },
+        {
+          "word": "100",
+          "start": 22.72,
+          "end": 23.32,
+          "global_start": 182.242,
+          "global_end": 182.842
+        },
+        {
+          "word": "kilometers",
+          "start": 23.32,
+          "end": 23.5,
+          "global_start": 182.842,
+          "global_end": 183.022
+        },
+        {
+          "word": "beneath",
+          "start": 23.5,
+          "end": 24.34,
+          "global_start": 183.022,
+          "global_end": 183.862
+        },
+        {
+          "word": "the",
+          "start": 24.34,
+          "end": 24.6,
+          "global_start": 183.862,
+          "global_end": 184.122
+        },
+        {
+          "word": "icy",
+          "start": 24.6,
+          "end": 24.78,
+          "global_start": 184.122,
+          "global_end": 184.302
+        },
+        {
+          "word": "crust.",
+          "start": 24.78,
+          "end": 25.26,
+          "global_start": 184.302,
+          "global_end": 184.782
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_8.wav",
+      "start_sec": 185.384,
+      "end_sec": 210.392,
+      "duration_sec": 25.008,
+      "narration": "Unlike Mars, which lost most of its early atmosphere to solar wind stripping, Titan holds 1.45 bars of nitrogen pressure despite weak gravity. Cold outer-solar-system temperatures keep nitrogen molecules moving far slower than Titan\u2019s escape velocity. Only light hydrogen slowly leaks off into Saturn\u2019s sprawling magnetic ring system.",
+      "segments": [
+        {
+          "text": "Unlike Mars, which lost most of its early atmosphere to solar wind stripping, Titan holds",
+          "start": 0.0,
+          "end": 5.88,
+          "global_start": 185.384,
+          "global_end": 191.264
+        },
+        {
+          "text": "1.45 bars of nitrogen pressure, despite weak gravity.",
+          "start": 5.88,
+          "end": 10.68,
+          "global_start": 191.264,
+          "global_end": 196.064
+        },
+        {
+          "text": "Cold outer-solar system temperatures keep nitrogen molecules moving far slower than Titan's",
+          "start": 11.82,
+          "end": 17.68,
+          "global_start": 197.204,
+          "global_end": 203.064
+        },
+        {
+          "text": "escape velocity.",
+          "start": 17.68,
+          "end": 18.48,
+          "global_start": 203.064,
+          "global_end": 203.864
+        },
+        {
+          "text": "Only light hydrogen slowly leaks off into Saturn's sprawling magnetic ring system.",
+          "start": 18.48,
+          "end": 24.48,
+          "global_start": 203.864,
+          "global_end": 209.864
+        }
+      ],
+      "words": [
+        {
+          "word": "Unlike",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 185.384,
+          "global_end": 185.624
+        },
+        {
+          "word": "Mars,",
+          "start": 0.24,
+          "end": 0.56,
+          "global_start": 185.624,
+          "global_end": 185.944
+        },
+        {
+          "word": "which",
+          "start": 1.22,
+          "end": 1.42,
+          "global_start": 186.604,
+          "global_end": 186.804
+        },
+        {
+          "word": "lost",
+          "start": 1.42,
+          "end": 1.62,
+          "global_start": 186.804,
+          "global_end": 187.004
+        },
+        {
+          "word": "most",
+          "start": 1.62,
+          "end": 2.0,
+          "global_start": 187.004,
+          "global_end": 187.384
+        },
+        {
+          "word": "of",
+          "start": 2.0,
+          "end": 2.22,
+          "global_start": 187.384,
+          "global_end": 187.604
+        },
+        {
+          "word": "its",
+          "start": 2.22,
+          "end": 2.34,
+          "global_start": 187.604,
+          "global_end": 187.724
+        },
+        {
+          "word": "early",
+          "start": 2.34,
+          "end": 2.58,
+          "global_start": 187.724,
+          "global_end": 187.964
+        },
+        {
+          "word": "atmosphere",
+          "start": 2.58,
+          "end": 3.16,
+          "global_start": 187.964,
+          "global_end": 188.544
+        },
+        {
+          "word": "to",
+          "start": 3.16,
+          "end": 3.56,
+          "global_start": 188.544,
+          "global_end": 188.944
+        },
+        {
+          "word": "solar",
+          "start": 3.56,
+          "end": 3.94,
+          "global_start": 188.944,
+          "global_end": 189.324
+        },
+        {
+          "word": "wind",
+          "start": 3.94,
+          "end": 4.22,
+          "global_start": 189.324,
+          "global_end": 189.604
+        },
+        {
+          "word": "stripping,",
+          "start": 4.22,
+          "end": 4.7,
+          "global_start": 189.604,
+          "global_end": 190.084
+        },
+        {
+          "word": "Titan",
+          "start": 5.3,
+          "end": 5.52,
+          "global_start": 190.684,
+          "global_end": 190.904
+        },
+        {
+          "word": "holds",
+          "start": 5.52,
+          "end": 5.88,
+          "global_start": 190.904,
+          "global_end": 191.264
+        },
+        {
+          "word": "1",
+          "start": 5.88,
+          "end": 6.38,
+          "global_start": 191.264,
+          "global_end": 191.764
+        },
+        {
+          "word": ".45",
+          "start": 6.38,
+          "end": 7.12,
+          "global_start": 191.764,
+          "global_end": 192.504
+        },
+        {
+          "word": "bars",
+          "start": 7.12,
+          "end": 7.84,
+          "global_start": 192.504,
+          "global_end": 193.224
+        },
+        {
+          "word": "of",
+          "start": 7.84,
+          "end": 8.12,
+          "global_start": 193.224,
+          "global_end": 193.504
+        },
+        {
+          "word": "nitrogen",
+          "start": 8.12,
+          "end": 8.34,
+          "global_start": 193.504,
+          "global_end": 193.724
+        },
+        {
+          "word": "pressure,",
+          "start": 8.34,
+          "end": 9.1,
+          "global_start": 193.724,
+          "global_end": 194.484
+        },
+        {
+          "word": "despite",
+          "start": 9.42,
+          "end": 9.84,
+          "global_start": 194.804,
+          "global_end": 195.224
+        },
+        {
+          "word": "weak",
+          "start": 9.84,
+          "end": 10.16,
+          "global_start": 195.224,
+          "global_end": 195.544
+        },
+        {
+          "word": "gravity.",
+          "start": 10.16,
+          "end": 10.68,
+          "global_start": 195.544,
+          "global_end": 196.064
+        },
+        {
+          "word": "Cold",
+          "start": 11.82,
+          "end": 11.83,
+          "global_start": 197.204,
+          "global_end": 197.214
+        },
+        {
+          "word": "outer",
+          "start": 11.82,
+          "end": 12.18,
+          "global_start": 197.204,
+          "global_end": 197.564
+        },
+        {
+          "word": "-solar",
+          "start": 12.18,
+          "end": 12.56,
+          "global_start": 197.564,
+          "global_end": 197.944
+        },
+        {
+          "word": "system",
+          "start": 12.56,
+          "end": 13.02,
+          "global_start": 197.944,
+          "global_end": 198.404
+        },
+        {
+          "word": "temperatures",
+          "start": 13.02,
+          "end": 13.52,
+          "global_start": 198.404,
+          "global_end": 198.904
+        },
+        {
+          "word": "keep",
+          "start": 13.52,
+          "end": 14.22,
+          "global_start": 198.904,
+          "global_end": 199.604
+        },
+        {
+          "word": "nitrogen",
+          "start": 14.22,
+          "end": 14.74,
+          "global_start": 199.604,
+          "global_end": 200.124
+        },
+        {
+          "word": "molecules",
+          "start": 14.74,
+          "end": 15.32,
+          "global_start": 200.124,
+          "global_end": 200.704
+        },
+        {
+          "word": "moving",
+          "start": 15.32,
+          "end": 15.9,
+          "global_start": 200.704,
+          "global_end": 201.284
+        },
+        {
+          "word": "far",
+          "start": 15.9,
+          "end": 16.32,
+          "global_start": 201.284,
+          "global_end": 201.704
+        },
+        {
+          "word": "slower",
+          "start": 16.32,
+          "end": 16.76,
+          "global_start": 201.704,
+          "global_end": 202.144
+        },
+        {
+          "word": "than",
+          "start": 16.76,
+          "end": 17.14,
+          "global_start": 202.144,
+          "global_end": 202.524
+        },
+        {
+          "word": "Titan's",
+          "start": 17.14,
+          "end": 17.68,
+          "global_start": 202.524,
+          "global_end": 203.064
+        },
+        {
+          "word": "escape",
+          "start": 17.68,
+          "end": 18.02,
+          "global_start": 203.064,
+          "global_end": 203.404
+        },
+        {
+          "word": "velocity.",
+          "start": 18.02,
+          "end": 18.48,
+          "global_start": 203.404,
+          "global_end": 203.864
+        },
+        {
+          "word": "Only",
+          "start": 18.48,
+          "end": 19.62,
+          "global_start": 203.864,
+          "global_end": 205.004
+        },
+        {
+          "word": "light",
+          "start": 19.62,
+          "end": 20.02,
+          "global_start": 205.004,
+          "global_end": 205.404
+        },
+        {
+          "word": "hydrogen",
+          "start": 20.02,
+          "end": 20.54,
+          "global_start": 205.404,
+          "global_end": 205.924
+        },
+        {
+          "word": "slowly",
+          "start": 20.54,
+          "end": 21.06,
+          "global_start": 205.924,
+          "global_end": 206.444
+        },
+        {
+          "word": "leaks",
+          "start": 21.06,
+          "end": 21.46,
+          "global_start": 206.444,
+          "global_end": 206.844
+        },
+        {
+          "word": "off",
+          "start": 21.46,
+          "end": 21.76,
+          "global_start": 206.844,
+          "global_end": 207.144
+        },
+        {
+          "word": "into",
+          "start": 21.76,
+          "end": 22.04,
+          "global_start": 207.144,
+          "global_end": 207.424
+        },
+        {
+          "word": "Saturn's",
+          "start": 22.04,
+          "end": 22.74,
+          "global_start": 207.424,
+          "global_end": 208.124
+        },
+        {
+          "word": "sprawling",
+          "start": 22.74,
+          "end": 23.0,
+          "global_start": 208.124,
+          "global_end": 208.384
+        },
+        {
+          "word": "magnetic",
+          "start": 23.0,
+          "end": 23.66,
+          "global_start": 208.384,
+          "global_end": 209.044
+        },
+        {
+          "word": "ring",
+          "start": 23.66,
+          "end": 24.02,
+          "global_start": 209.044,
+          "global_end": 209.404
+        },
+        {
+          "word": "system.",
+          "start": 24.02,
+          "end": 24.48,
+          "global_start": 209.404,
+          "global_end": 209.864
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_9.wav",
+      "start_sec": 210.392,
+      "end_sec": 239.88,
+      "duration_sec": 29.488,
+      "narration": "Laboratory simulations mixing cold nitrogen and methane under ultraviolet light replicate Titan\u2019s orange haze and yield amino acid precursors and nucleobases. Titan offers a natural planetary-scale laboratory mimicking chemical pathways that may have preceded life on early Earth. Yet freezing surface temperatures prevent liquid water reactions at the surface unless meteor impacts melt transient craters.",
+      "segments": [
+        {
+          "text": "Laboratory simulations mixing cold nitrogen and methane under ultraviolet light replicate",
+          "start": 0.0,
+          "end": 5.86,
+          "global_start": 210.392,
+          "global_end": 216.252
+        },
+        {
+          "text": "titans orange haze and yield amino acid precursors and nucleobases.",
+          "start": 5.86,
+          "end": 11.34,
+          "global_start": 216.252,
+          "global_end": 221.732
+        },
+        {
+          "text": "Titan offers a natural planetary scale laboratory mimicking chemical pathways that may have",
+          "start": 12.08,
+          "end": 18.32,
+          "global_start": 222.472,
+          "global_end": 228.712
+        },
+        {
+          "text": "preceded life on early Earth.",
+          "start": 18.32,
+          "end": 20.2,
+          "global_start": 228.712,
+          "global_end": 230.592
+        },
+        {
+          "text": "Yet freezing surface temperatures prevent liquid water reactions at the surface unless",
+          "start": 20.96,
+          "end": 26.4,
+          "global_start": 231.352,
+          "global_end": 236.792
+        },
+        {
+          "text": "meteor impacts melt transient craters.",
+          "start": 26.4,
+          "end": 28.98,
+          "global_start": 236.792,
+          "global_end": 239.372
+        }
+      ],
+      "words": [
+        {
+          "word": "Laboratory",
+          "start": 0.0,
+          "end": 0.3,
+          "global_start": 210.392,
+          "global_end": 210.692
+        },
+        {
+          "word": "simulations",
+          "start": 0.3,
+          "end": 1.34,
+          "global_start": 210.692,
+          "global_end": 211.732
+        },
+        {
+          "word": "mixing",
+          "start": 1.34,
+          "end": 1.54,
+          "global_start": 211.732,
+          "global_end": 211.932
+        },
+        {
+          "word": "cold",
+          "start": 1.54,
+          "end": 2.06,
+          "global_start": 211.932,
+          "global_end": 212.452
+        },
+        {
+          "word": "nitrogen",
+          "start": 2.06,
+          "end": 2.4,
+          "global_start": 212.452,
+          "global_end": 212.792
+        },
+        {
+          "word": "and",
+          "start": 2.4,
+          "end": 2.98,
+          "global_start": 212.792,
+          "global_end": 213.372
+        },
+        {
+          "word": "methane",
+          "start": 2.98,
+          "end": 3.24,
+          "global_start": 213.372,
+          "global_end": 213.632
+        },
+        {
+          "word": "under",
+          "start": 3.24,
+          "end": 3.8,
+          "global_start": 213.632,
+          "global_end": 214.192
+        },
+        {
+          "word": "ultraviolet",
+          "start": 3.8,
+          "end": 4.38,
+          "global_start": 214.192,
+          "global_end": 214.772
+        },
+        {
+          "word": "light",
+          "start": 4.38,
+          "end": 5.0,
+          "global_start": 214.772,
+          "global_end": 215.392
+        },
+        {
+          "word": "replicate",
+          "start": 5.0,
+          "end": 5.86,
+          "global_start": 215.392,
+          "global_end": 216.252
+        },
+        {
+          "word": "titans",
+          "start": 5.86,
+          "end": 6.54,
+          "global_start": 216.252,
+          "global_end": 216.932
+        },
+        {
+          "word": "orange",
+          "start": 6.54,
+          "end": 6.92,
+          "global_start": 216.932,
+          "global_end": 217.312
+        },
+        {
+          "word": "haze",
+          "start": 6.92,
+          "end": 7.38,
+          "global_start": 217.312,
+          "global_end": 217.772
+        },
+        {
+          "word": "and",
+          "start": 7.38,
+          "end": 8.02,
+          "global_start": 217.772,
+          "global_end": 218.412
+        },
+        {
+          "word": "yield",
+          "start": 8.02,
+          "end": 8.34,
+          "global_start": 218.412,
+          "global_end": 218.732
+        },
+        {
+          "word": "amino",
+          "start": 8.34,
+          "end": 8.74,
+          "global_start": 218.732,
+          "global_end": 219.132
+        },
+        {
+          "word": "acid",
+          "start": 8.74,
+          "end": 9.42,
+          "global_start": 219.132,
+          "global_end": 219.812
+        },
+        {
+          "word": "precursors",
+          "start": 9.42,
+          "end": 10.14,
+          "global_start": 219.812,
+          "global_end": 220.532
+        },
+        {
+          "word": "and",
+          "start": 10.14,
+          "end": 10.38,
+          "global_start": 220.532,
+          "global_end": 220.772
+        },
+        {
+          "word": "nucleobases.",
+          "start": 10.38,
+          "end": 11.34,
+          "global_start": 220.772,
+          "global_end": 221.732
+        },
+        {
+          "word": "Titan",
+          "start": 12.08,
+          "end": 12.38,
+          "global_start": 222.472,
+          "global_end": 222.772
+        },
+        {
+          "word": "offers",
+          "start": 12.38,
+          "end": 13.2,
+          "global_start": 222.772,
+          "global_end": 223.592
+        },
+        {
+          "word": "a",
+          "start": 13.2,
+          "end": 13.42,
+          "global_start": 223.592,
+          "global_end": 223.812
+        },
+        {
+          "word": "natural",
+          "start": 13.42,
+          "end": 13.78,
+          "global_start": 223.812,
+          "global_end": 224.172
+        },
+        {
+          "word": "planetary",
+          "start": 13.78,
+          "end": 14.22,
+          "global_start": 224.172,
+          "global_end": 224.612
+        },
+        {
+          "word": "scale",
+          "start": 14.22,
+          "end": 14.76,
+          "global_start": 224.612,
+          "global_end": 225.152
+        },
+        {
+          "word": "laboratory",
+          "start": 14.76,
+          "end": 15.32,
+          "global_start": 225.152,
+          "global_end": 225.712
+        },
+        {
+          "word": "mimicking",
+          "start": 15.32,
+          "end": 16.42,
+          "global_start": 225.712,
+          "global_end": 226.812
+        },
+        {
+          "word": "chemical",
+          "start": 16.42,
+          "end": 16.8,
+          "global_start": 226.812,
+          "global_end": 227.192
+        },
+        {
+          "word": "pathways",
+          "start": 16.8,
+          "end": 17.4,
+          "global_start": 227.192,
+          "global_end": 227.792
+        },
+        {
+          "word": "that",
+          "start": 17.4,
+          "end": 17.88,
+          "global_start": 227.792,
+          "global_end": 228.272
+        },
+        {
+          "word": "may",
+          "start": 17.88,
+          "end": 18.12,
+          "global_start": 228.272,
+          "global_end": 228.512
+        },
+        {
+          "word": "have",
+          "start": 18.12,
+          "end": 18.32,
+          "global_start": 228.512,
+          "global_end": 228.712
+        },
+        {
+          "word": "preceded",
+          "start": 18.32,
+          "end": 18.66,
+          "global_start": 228.712,
+          "global_end": 229.052
+        },
+        {
+          "word": "life",
+          "start": 18.66,
+          "end": 19.04,
+          "global_start": 229.052,
+          "global_end": 229.432
+        },
+        {
+          "word": "on",
+          "start": 19.04,
+          "end": 19.4,
+          "global_start": 229.432,
+          "global_end": 229.792
+        },
+        {
+          "word": "early",
+          "start": 19.4,
+          "end": 19.74,
+          "global_start": 229.792,
+          "global_end": 230.132
+        },
+        {
+          "word": "Earth.",
+          "start": 19.74,
+          "end": 20.2,
+          "global_start": 230.132,
+          "global_end": 230.592
+        },
+        {
+          "word": "Yet",
+          "start": 20.96,
+          "end": 21.12,
+          "global_start": 231.352,
+          "global_end": 231.512
+        },
+        {
+          "word": "freezing",
+          "start": 21.12,
+          "end": 21.38,
+          "global_start": 231.512,
+          "global_end": 231.772
+        },
+        {
+          "word": "surface",
+          "start": 21.38,
+          "end": 21.92,
+          "global_start": 231.772,
+          "global_end": 232.312
+        },
+        {
+          "word": "temperatures",
+          "start": 21.92,
+          "end": 22.68,
+          "global_start": 232.312,
+          "global_end": 233.072
+        },
+        {
+          "word": "prevent",
+          "start": 22.68,
+          "end": 23.38,
+          "global_start": 233.072,
+          "global_end": 233.772
+        },
+        {
+          "word": "liquid",
+          "start": 23.38,
+          "end": 23.82,
+          "global_start": 233.772,
+          "global_end": 234.212
+        },
+        {
+          "word": "water",
+          "start": 23.82,
+          "end": 24.24,
+          "global_start": 234.212,
+          "global_end": 234.632
+        },
+        {
+          "word": "reactions",
+          "start": 24.24,
+          "end": 24.62,
+          "global_start": 234.632,
+          "global_end": 235.012
+        },
+        {
+          "word": "at",
+          "start": 24.62,
+          "end": 25.08,
+          "global_start": 235.012,
+          "global_end": 235.472
+        },
+        {
+          "word": "the",
+          "start": 25.08,
+          "end": 25.18,
+          "global_start": 235.472,
+          "global_end": 235.572
+        },
+        {
+          "word": "surface",
+          "start": 25.18,
+          "end": 25.58,
+          "global_start": 235.572,
+          "global_end": 235.972
+        },
+        {
+          "word": "unless",
+          "start": 25.58,
+          "end": 26.4,
+          "global_start": 235.972,
+          "global_end": 236.792
+        },
+        {
+          "word": "meteor",
+          "start": 26.4,
+          "end": 26.9,
+          "global_start": 236.792,
+          "global_end": 237.292
+        },
+        {
+          "word": "impacts",
+          "start": 26.9,
+          "end": 27.44,
+          "global_start": 237.292,
+          "global_end": 237.832
+        },
+        {
+          "word": "melt",
+          "start": 27.44,
+          "end": 27.86,
+          "global_start": 237.832,
+          "global_end": 238.252
+        },
+        {
+          "word": "transient",
+          "start": 27.86,
+          "end": 28.32,
+          "global_start": 238.252,
+          "global_end": 238.712
+        },
+        {
+          "word": "craters.",
+          "start": 28.32,
+          "end": 28.98,
+          "global_start": 238.712,
+          "global_end": 239.372
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_10.wav",
+      "start_sec": 239.88,
+      "end_sec": 268.92,
+      "duration_sec": 29.04,
+      "narration": "During flybys of Ligeia Mare in 2013 and 2014, radar frames unexpectedly revealed bright transient features rising from smooth liquid ethane-methane surfaces. Scientists investigated waves, bubbles, and floating solids as candidate explanations. Recent models suggest porous organic snow solids drifting slowly on nitrogen-saturated sea layers could briefly float before sinking.",
+      "segments": [
+        {
+          "text": "During flybys of Laijia mare in 2013 and 2014, radar frames unexpectedly revealed bright",
+          "start": 0.0,
+          "end": 7.54,
+          "global_start": 239.88,
+          "global_end": 247.42
+        },
+        {
+          "text": "transient features rising from smooth liquid ethane methane surfaces.",
+          "start": 7.54,
+          "end": 12.04,
+          "global_start": 247.42,
+          "global_end": 251.92
+        },
+        {
+          "text": "Scientists investigated waves, bubbles, and floating solids as candidate explanations.",
+          "start": 12.88,
+          "end": 18.1,
+          "global_start": 252.76,
+          "global_end": 257.98
+        },
+        {
+          "text": "Recent models suggest porous organic snow solids drifting slowly on nitrogen-saturated",
+          "start": 19.38,
+          "end": 25.34,
+          "global_start": 259.26,
+          "global_end": 265.22
+        },
+        {
+          "text": "sea layers could briefly float before sinking.",
+          "start": 25.34,
+          "end": 28.44,
+          "global_start": 265.22,
+          "global_end": 268.32
+        }
+      ],
+      "words": [
+        {
+          "word": "During",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 239.88,
+          "global_end": 240.06
+        },
+        {
+          "word": "flybys",
+          "start": 0.18,
+          "end": 0.7,
+          "global_start": 240.06,
+          "global_end": 240.58
+        },
+        {
+          "word": "of",
+          "start": 0.7,
+          "end": 1.0,
+          "global_start": 240.58,
+          "global_end": 240.88
+        },
+        {
+          "word": "Laijia",
+          "start": 1.0,
+          "end": 1.52,
+          "global_start": 240.88,
+          "global_end": 241.4
+        },
+        {
+          "word": "mare",
+          "start": 1.52,
+          "end": 1.74,
+          "global_start": 241.4,
+          "global_end": 241.62
+        },
+        {
+          "word": "in",
+          "start": 1.74,
+          "end": 1.94,
+          "global_start": 241.62,
+          "global_end": 241.82
+        },
+        {
+          "word": "2013",
+          "start": 1.94,
+          "end": 2.8,
+          "global_start": 241.82,
+          "global_end": 242.68
+        },
+        {
+          "word": "and",
+          "start": 2.8,
+          "end": 3.3,
+          "global_start": 242.68,
+          "global_end": 243.18
+        },
+        {
+          "word": "2014,",
+          "start": 3.3,
+          "end": 4.36,
+          "global_start": 243.18,
+          "global_end": 244.24
+        },
+        {
+          "word": "radar",
+          "start": 4.72,
+          "end": 5.2,
+          "global_start": 244.6,
+          "global_end": 245.08
+        },
+        {
+          "word": "frames",
+          "start": 5.2,
+          "end": 5.72,
+          "global_start": 245.08,
+          "global_end": 245.6
+        },
+        {
+          "word": "unexpectedly",
+          "start": 5.72,
+          "end": 6.22,
+          "global_start": 245.6,
+          "global_end": 246.1
+        },
+        {
+          "word": "revealed",
+          "start": 6.22,
+          "end": 7.1,
+          "global_start": 246.1,
+          "global_end": 246.98
+        },
+        {
+          "word": "bright",
+          "start": 7.1,
+          "end": 7.54,
+          "global_start": 246.98,
+          "global_end": 247.42
+        },
+        {
+          "word": "transient",
+          "start": 7.54,
+          "end": 7.92,
+          "global_start": 247.42,
+          "global_end": 247.8
+        },
+        {
+          "word": "features",
+          "start": 7.92,
+          "end": 8.54,
+          "global_start": 247.8,
+          "global_end": 248.42
+        },
+        {
+          "word": "rising",
+          "start": 8.54,
+          "end": 9.3,
+          "global_start": 248.42,
+          "global_end": 249.18
+        },
+        {
+          "word": "from",
+          "start": 9.3,
+          "end": 9.68,
+          "global_start": 249.18,
+          "global_end": 249.56
+        },
+        {
+          "word": "smooth",
+          "start": 9.68,
+          "end": 10.08,
+          "global_start": 249.56,
+          "global_end": 249.96
+        },
+        {
+          "word": "liquid",
+          "start": 10.08,
+          "end": 10.52,
+          "global_start": 249.96,
+          "global_end": 250.4
+        },
+        {
+          "word": "ethane",
+          "start": 10.52,
+          "end": 11.02,
+          "global_start": 250.4,
+          "global_end": 250.9
+        },
+        {
+          "word": "methane",
+          "start": 11.02,
+          "end": 11.2,
+          "global_start": 250.9,
+          "global_end": 251.08
+        },
+        {
+          "word": "surfaces.",
+          "start": 11.2,
+          "end": 12.04,
+          "global_start": 251.08,
+          "global_end": 251.92
+        },
+        {
+          "word": "Scientists",
+          "start": 12.88,
+          "end": 13.3,
+          "global_start": 252.76,
+          "global_end": 253.18
+        },
+        {
+          "word": "investigated",
+          "start": 13.3,
+          "end": 14.08,
+          "global_start": 253.18,
+          "global_end": 253.96
+        },
+        {
+          "word": "waves,",
+          "start": 14.08,
+          "end": 14.58,
+          "global_start": 253.96,
+          "global_end": 254.46
+        },
+        {
+          "word": "bubbles,",
+          "start": 15.26,
+          "end": 15.48,
+          "global_start": 255.14,
+          "global_end": 255.36
+        },
+        {
+          "word": "and",
+          "start": 16.0,
+          "end": 16.02,
+          "global_start": 255.88,
+          "global_end": 255.9
+        },
+        {
+          "word": "floating",
+          "start": 16.02,
+          "end": 16.24,
+          "global_start": 255.9,
+          "global_end": 256.12
+        },
+        {
+          "word": "solids",
+          "start": 16.24,
+          "end": 16.92,
+          "global_start": 256.12,
+          "global_end": 256.8
+        },
+        {
+          "word": "as",
+          "start": 16.92,
+          "end": 17.18,
+          "global_start": 256.8,
+          "global_end": 257.06
+        },
+        {
+          "word": "candidate",
+          "start": 17.18,
+          "end": 17.62,
+          "global_start": 257.06,
+          "global_end": 257.5
+        },
+        {
+          "word": "explanations.",
+          "start": 17.62,
+          "end": 18.1,
+          "global_start": 257.5,
+          "global_end": 257.98
+        },
+        {
+          "word": "Recent",
+          "start": 19.38,
+          "end": 19.52,
+          "global_start": 259.26,
+          "global_end": 259.4
+        },
+        {
+          "word": "models",
+          "start": 19.52,
+          "end": 19.92,
+          "global_start": 259.4,
+          "global_end": 259.8
+        },
+        {
+          "word": "suggest",
+          "start": 19.92,
+          "end": 20.6,
+          "global_start": 259.8,
+          "global_end": 260.48
+        },
+        {
+          "word": "porous",
+          "start": 20.6,
+          "end": 21.1,
+          "global_start": 260.48,
+          "global_end": 260.98
+        },
+        {
+          "word": "organic",
+          "start": 21.1,
+          "end": 21.76,
+          "global_start": 260.98,
+          "global_end": 261.64
+        },
+        {
+          "word": "snow",
+          "start": 21.76,
+          "end": 22.18,
+          "global_start": 261.64,
+          "global_end": 262.06
+        },
+        {
+          "word": "solids",
+          "start": 22.18,
+          "end": 22.86,
+          "global_start": 262.06,
+          "global_end": 262.74
+        },
+        {
+          "word": "drifting",
+          "start": 22.86,
+          "end": 23.24,
+          "global_start": 262.74,
+          "global_end": 263.12
+        },
+        {
+          "word": "slowly",
+          "start": 23.24,
+          "end": 23.84,
+          "global_start": 263.12,
+          "global_end": 263.72
+        },
+        {
+          "word": "on",
+          "start": 23.84,
+          "end": 24.26,
+          "global_start": 263.72,
+          "global_end": 264.14
+        },
+        {
+          "word": "nitrogen",
+          "start": 24.26,
+          "end": 24.58,
+          "global_start": 264.14,
+          "global_end": 264.46
+        },
+        {
+          "word": "-saturated",
+          "start": 24.58,
+          "end": 25.34,
+          "global_start": 264.46,
+          "global_end": 265.22
+        },
+        {
+          "word": "sea",
+          "start": 25.34,
+          "end": 25.82,
+          "global_start": 265.22,
+          "global_end": 265.7
+        },
+        {
+          "word": "layers",
+          "start": 25.82,
+          "end": 26.3,
+          "global_start": 265.7,
+          "global_end": 266.18
+        },
+        {
+          "word": "could",
+          "start": 26.3,
+          "end": 26.88,
+          "global_start": 266.18,
+          "global_end": 266.76
+        },
+        {
+          "word": "briefly",
+          "start": 26.88,
+          "end": 27.18,
+          "global_start": 266.76,
+          "global_end": 267.06
+        },
+        {
+          "word": "float",
+          "start": 27.18,
+          "end": 27.66,
+          "global_start": 267.06,
+          "global_end": 267.54
+        },
+        {
+          "word": "before",
+          "start": 27.66,
+          "end": 28.08,
+          "global_start": 267.54,
+          "global_end": 267.96
+        },
+        {
+          "word": "sinking.",
+          "start": 28.08,
+          "end": 28.44,
+          "global_start": 267.96,
+          "global_end": 268.32
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_11.wav",
+      "start_sec": 268.92,
+      "end_sec": 290.984,
+      "duration_sec": 22.064,
+      "narration": "Combining low gravity\u2014roughly one-seventh of Earth\u2019s\u2014with an atmosphere four times denser near the ground makes aerodynamic flight remarkably efficient on Titan. A human wearing simple wings could flap into the air, and nuclear-powered rotorcraft fly with ease. That physics directly enabled NASA\u2019s Dragonfly mission.",
+      "segments": [
+        {
+          "text": "Combining low gravity, roughly one-seventh of Earth's, with an atmosphere four times denser",
+          "start": 0.0,
+          "end": 6.02,
+          "global_start": 268.92,
+          "global_end": 274.94
+        },
+        {
+          "text": "near the ground makes aerodynamic flight remarkably efficient on Titan.",
+          "start": 6.02,
+          "end": 10.36,
+          "global_start": 274.94,
+          "global_end": 279.28
+        },
+        {
+          "text": "A human wearing simple wings could flap into the air, and nuclear-powered rotorcraft fly",
+          "start": 11.36,
+          "end": 16.86,
+          "global_start": 280.28,
+          "global_end": 285.78
+        },
+        {
+          "text": "with ease.",
+          "start": 16.86,
+          "end": 17.44,
+          "global_start": 285.78,
+          "global_end": 286.36
+        },
+        {
+          "text": "That physics directly enabled NASA Dragonfly mission.",
+          "start": 17.44,
+          "end": 21.48,
+          "global_start": 286.36,
+          "global_end": 290.4
+        }
+      ],
+      "words": [
+        {
+          "word": "Combining",
+          "start": 0.0,
+          "end": 0.42,
+          "global_start": 268.92,
+          "global_end": 269.34
+        },
+        {
+          "word": "low",
+          "start": 0.42,
+          "end": 0.7,
+          "global_start": 269.34,
+          "global_end": 269.62
+        },
+        {
+          "word": "gravity,",
+          "start": 0.7,
+          "end": 1.16,
+          "global_start": 269.62,
+          "global_end": 270.08
+        },
+        {
+          "word": "roughly",
+          "start": 1.82,
+          "end": 2.12,
+          "global_start": 270.74,
+          "global_end": 271.04
+        },
+        {
+          "word": "one",
+          "start": 2.12,
+          "end": 2.36,
+          "global_start": 271.04,
+          "global_end": 271.28
+        },
+        {
+          "word": "-seventh",
+          "start": 2.36,
+          "end": 2.74,
+          "global_start": 271.28,
+          "global_end": 271.66
+        },
+        {
+          "word": "of",
+          "start": 2.74,
+          "end": 2.88,
+          "global_start": 271.66,
+          "global_end": 271.8
+        },
+        {
+          "word": "Earth's,",
+          "start": 2.88,
+          "end": 3.46,
+          "global_start": 271.8,
+          "global_end": 272.38
+        },
+        {
+          "word": "with",
+          "start": 3.72,
+          "end": 4.02,
+          "global_start": 272.64,
+          "global_end": 272.94
+        },
+        {
+          "word": "an",
+          "start": 4.02,
+          "end": 4.12,
+          "global_start": 272.94,
+          "global_end": 273.04
+        },
+        {
+          "word": "atmosphere",
+          "start": 4.12,
+          "end": 4.54,
+          "global_start": 273.04,
+          "global_end": 273.46
+        },
+        {
+          "word": "four",
+          "start": 4.54,
+          "end": 5.02,
+          "global_start": 273.46,
+          "global_end": 273.94
+        },
+        {
+          "word": "times",
+          "start": 5.02,
+          "end": 5.46,
+          "global_start": 273.94,
+          "global_end": 274.38
+        },
+        {
+          "word": "denser",
+          "start": 5.46,
+          "end": 6.02,
+          "global_start": 274.38,
+          "global_end": 274.94
+        },
+        {
+          "word": "near",
+          "start": 6.02,
+          "end": 6.18,
+          "global_start": 274.94,
+          "global_end": 275.1
+        },
+        {
+          "word": "the",
+          "start": 6.18,
+          "end": 6.38,
+          "global_start": 275.1,
+          "global_end": 275.3
+        },
+        {
+          "word": "ground",
+          "start": 6.38,
+          "end": 6.68,
+          "global_start": 275.3,
+          "global_end": 275.6
+        },
+        {
+          "word": "makes",
+          "start": 6.68,
+          "end": 7.04,
+          "global_start": 275.6,
+          "global_end": 275.96
+        },
+        {
+          "word": "aerodynamic",
+          "start": 7.04,
+          "end": 7.74,
+          "global_start": 275.96,
+          "global_end": 276.66
+        },
+        {
+          "word": "flight",
+          "start": 7.74,
+          "end": 8.26,
+          "global_start": 276.66,
+          "global_end": 277.18
+        },
+        {
+          "word": "remarkably",
+          "start": 8.26,
+          "end": 8.96,
+          "global_start": 277.18,
+          "global_end": 277.88
+        },
+        {
+          "word": "efficient",
+          "start": 8.96,
+          "end": 9.8,
+          "global_start": 277.88,
+          "global_end": 278.72
+        },
+        {
+          "word": "on",
+          "start": 9.8,
+          "end": 10.04,
+          "global_start": 278.72,
+          "global_end": 278.96
+        },
+        {
+          "word": "Titan.",
+          "start": 10.04,
+          "end": 10.36,
+          "global_start": 278.96,
+          "global_end": 279.28
+        },
+        {
+          "word": "A",
+          "start": 11.36,
+          "end": 11.42,
+          "global_start": 280.28,
+          "global_end": 280.34
+        },
+        {
+          "word": "human",
+          "start": 11.42,
+          "end": 11.72,
+          "global_start": 280.34,
+          "global_end": 280.64
+        },
+        {
+          "word": "wearing",
+          "start": 11.72,
+          "end": 12.08,
+          "global_start": 280.64,
+          "global_end": 281.0
+        },
+        {
+          "word": "simple",
+          "start": 12.08,
+          "end": 12.52,
+          "global_start": 281.0,
+          "global_end": 281.44
+        },
+        {
+          "word": "wings",
+          "start": 12.52,
+          "end": 12.88,
+          "global_start": 281.44,
+          "global_end": 281.8
+        },
+        {
+          "word": "could",
+          "start": 12.88,
+          "end": 13.28,
+          "global_start": 281.8,
+          "global_end": 282.2
+        },
+        {
+          "word": "flap",
+          "start": 13.28,
+          "end": 13.5,
+          "global_start": 282.2,
+          "global_end": 282.42
+        },
+        {
+          "word": "into",
+          "start": 13.5,
+          "end": 13.76,
+          "global_start": 282.42,
+          "global_end": 282.68
+        },
+        {
+          "word": "the",
+          "start": 13.76,
+          "end": 13.96,
+          "global_start": 282.68,
+          "global_end": 282.88
+        },
+        {
+          "word": "air,",
+          "start": 13.96,
+          "end": 14.3,
+          "global_start": 282.88,
+          "global_end": 283.22
+        },
+        {
+          "word": "and",
+          "start": 14.86,
+          "end": 14.88,
+          "global_start": 283.78,
+          "global_end": 283.8
+        },
+        {
+          "word": "nuclear",
+          "start": 14.88,
+          "end": 15.1,
+          "global_start": 283.8,
+          "global_end": 284.02
+        },
+        {
+          "word": "-powered",
+          "start": 15.1,
+          "end": 15.74,
+          "global_start": 284.02,
+          "global_end": 284.66
+        },
+        {
+          "word": "rotorcraft",
+          "start": 15.74,
+          "end": 16.5,
+          "global_start": 284.66,
+          "global_end": 285.42
+        },
+        {
+          "word": "fly",
+          "start": 16.5,
+          "end": 16.86,
+          "global_start": 285.42,
+          "global_end": 285.78
+        },
+        {
+          "word": "with",
+          "start": 16.86,
+          "end": 17.16,
+          "global_start": 285.78,
+          "global_end": 286.08
+        },
+        {
+          "word": "ease.",
+          "start": 17.16,
+          "end": 17.44,
+          "global_start": 286.08,
+          "global_end": 286.36
+        },
+        {
+          "word": "That",
+          "start": 17.44,
+          "end": 18.42,
+          "global_start": 286.36,
+          "global_end": 287.34
+        },
+        {
+          "word": "physics",
+          "start": 18.42,
+          "end": 18.7,
+          "global_start": 287.34,
+          "global_end": 287.62
+        },
+        {
+          "word": "directly",
+          "start": 18.7,
+          "end": 19.28,
+          "global_start": 287.62,
+          "global_end": 288.2
+        },
+        {
+          "word": "enabled",
+          "start": 19.28,
+          "end": 19.9,
+          "global_start": 288.2,
+          "global_end": 288.82
+        },
+        {
+          "word": "NASA",
+          "start": 19.9,
+          "end": 20.24,
+          "global_start": 288.82,
+          "global_end": 289.16
+        },
+        {
+          "word": "Dragonfly",
+          "start": 20.24,
+          "end": 21.12,
+          "global_start": 289.16,
+          "global_end": 290.04
+        },
+        {
+          "word": "mission.",
+          "start": 21.12,
+          "end": 21.48,
+          "global_start": 290.04,
+          "global_end": 290.4
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_12.wav",
+      "start_sec": 290.984,
+      "end_sec": 318.488,
+      "duration_sec": 27.504,
+      "narration": "Scheduled to launch in 2028 and arrive in the mid-2030s, NASA\u2019s car-sized Dragonfly octocopter will hop across Titan\u2019s dunes toward Selk impact crater. Equipped with mass spectrometers and drills, it will sample places where liquid water and organic sediments once mixed after an ancient impact. Titan stands ready to answer whether prebiotic chemistry took steps toward biology.",
+      "segments": [
+        {
+          "text": "Scheduled to launch in 2028 and arrive in the mid-2030, NASA car-sized Dragonfly Octocopter",
+          "start": 0.0,
+          "end": 8.08,
+          "global_start": 290.984,
+          "global_end": 299.064
+        },
+        {
+          "text": "will hop across Titan's dunes towards Selk Impact Crater. Equipped with mass spectrometers and drills,",
+          "start": 8.08,
+          "end": 14.7,
+          "global_start": 299.064,
+          "global_end": 305.684
+        },
+        {
+          "text": "it will sample places where liquid water and organic sediments once mixed after an ancient impact.",
+          "start": 15.44,
+          "end": 21.0,
+          "global_start": 306.424,
+          "global_end": 311.984
+        },
+        {
+          "text": "Titan stands ready to answer whether probiotic chemistry took steps toward biology.",
+          "start": 21.92,
+          "end": 26.62,
+          "global_start": 312.904,
+          "global_end": 317.604
+        }
+      ],
+      "words": [
+        {
+          "word": "Scheduled",
+          "start": 0.0,
+          "end": 0.44,
+          "global_start": 290.984,
+          "global_end": 291.424
+        },
+        {
+          "word": "to",
+          "start": 0.44,
+          "end": 0.6,
+          "global_start": 291.424,
+          "global_end": 291.584
+        },
+        {
+          "word": "launch",
+          "start": 0.6,
+          "end": 0.82,
+          "global_start": 291.584,
+          "global_end": 291.804
+        },
+        {
+          "word": "in",
+          "start": 0.82,
+          "end": 1.1,
+          "global_start": 291.804,
+          "global_end": 292.084
+        },
+        {
+          "word": "2028",
+          "start": 1.1,
+          "end": 2.32,
+          "global_start": 292.084,
+          "global_end": 293.304
+        },
+        {
+          "word": "and",
+          "start": 2.32,
+          "end": 2.88,
+          "global_start": 293.304,
+          "global_end": 293.864
+        },
+        {
+          "word": "arrive",
+          "start": 2.88,
+          "end": 3.14,
+          "global_start": 293.864,
+          "global_end": 294.124
+        },
+        {
+          "word": "in",
+          "start": 3.14,
+          "end": 3.46,
+          "global_start": 294.124,
+          "global_end": 294.444
+        },
+        {
+          "word": "the",
+          "start": 3.46,
+          "end": 3.52,
+          "global_start": 294.444,
+          "global_end": 294.504
+        },
+        {
+          "word": "mid",
+          "start": 3.52,
+          "end": 3.7,
+          "global_start": 294.504,
+          "global_end": 294.684
+        },
+        {
+          "word": "-2030,",
+          "start": 3.7,
+          "end": 4.74,
+          "global_start": 294.684,
+          "global_end": 295.724
+        },
+        {
+          "word": "NASA",
+          "start": 5.42,
+          "end": 5.72,
+          "global_start": 296.404,
+          "global_end": 296.704
+        },
+        {
+          "word": "car",
+          "start": 5.72,
+          "end": 6.12,
+          "global_start": 296.704,
+          "global_end": 297.104
+        },
+        {
+          "word": "-sized",
+          "start": 6.12,
+          "end": 6.6,
+          "global_start": 297.104,
+          "global_end": 297.584
+        },
+        {
+          "word": "Dragonfly",
+          "start": 6.6,
+          "end": 7.26,
+          "global_start": 297.584,
+          "global_end": 298.244
+        },
+        {
+          "word": "Octocopter",
+          "start": 7.26,
+          "end": 8.08,
+          "global_start": 298.244,
+          "global_end": 299.064
+        },
+        {
+          "word": "will",
+          "start": 8.08,
+          "end": 8.6,
+          "global_start": 299.064,
+          "global_end": 299.584
+        },
+        {
+          "word": "hop",
+          "start": 8.6,
+          "end": 8.8,
+          "global_start": 299.584,
+          "global_end": 299.784
+        },
+        {
+          "word": "across",
+          "start": 8.8,
+          "end": 9.1,
+          "global_start": 299.784,
+          "global_end": 300.084
+        },
+        {
+          "word": "Titan's",
+          "start": 9.1,
+          "end": 9.7,
+          "global_start": 300.084,
+          "global_end": 300.684
+        },
+        {
+          "word": "dunes",
+          "start": 9.7,
+          "end": 10.16,
+          "global_start": 300.684,
+          "global_end": 301.144
+        },
+        {
+          "word": "towards",
+          "start": 10.16,
+          "end": 10.66,
+          "global_start": 301.144,
+          "global_end": 301.644
+        },
+        {
+          "word": "Selk",
+          "start": 10.66,
+          "end": 11.1,
+          "global_start": 301.644,
+          "global_end": 302.084
+        },
+        {
+          "word": "Impact",
+          "start": 11.1,
+          "end": 11.4,
+          "global_start": 302.084,
+          "global_end": 302.384
+        },
+        {
+          "word": "Crater.",
+          "start": 11.4,
+          "end": 11.92,
+          "global_start": 302.384,
+          "global_end": 302.904
+        },
+        {
+          "word": "Equipped",
+          "start": 12.68,
+          "end": 13.06,
+          "global_start": 303.664,
+          "global_end": 304.044
+        },
+        {
+          "word": "with",
+          "start": 13.06,
+          "end": 13.2,
+          "global_start": 304.044,
+          "global_end": 304.184
+        },
+        {
+          "word": "mass",
+          "start": 13.2,
+          "end": 13.42,
+          "global_start": 304.184,
+          "global_end": 304.404
+        },
+        {
+          "word": "spectrometers",
+          "start": 13.42,
+          "end": 14.22,
+          "global_start": 304.404,
+          "global_end": 305.204
+        },
+        {
+          "word": "and",
+          "start": 14.22,
+          "end": 14.44,
+          "global_start": 305.204,
+          "global_end": 305.424
+        },
+        {
+          "word": "drills,",
+          "start": 14.44,
+          "end": 14.7,
+          "global_start": 305.424,
+          "global_end": 305.684
+        },
+        {
+          "word": "it",
+          "start": 15.44,
+          "end": 15.52,
+          "global_start": 306.424,
+          "global_end": 306.504
+        },
+        {
+          "word": "will",
+          "start": 15.52,
+          "end": 15.62,
+          "global_start": 306.504,
+          "global_end": 306.604
+        },
+        {
+          "word": "sample",
+          "start": 15.62,
+          "end": 15.86,
+          "global_start": 306.604,
+          "global_end": 306.844
+        },
+        {
+          "word": "places",
+          "start": 15.86,
+          "end": 16.48,
+          "global_start": 306.844,
+          "global_end": 307.464
+        },
+        {
+          "word": "where",
+          "start": 16.48,
+          "end": 16.82,
+          "global_start": 307.464,
+          "global_end": 307.804
+        },
+        {
+          "word": "liquid",
+          "start": 16.82,
+          "end": 17.06,
+          "global_start": 307.804,
+          "global_end": 308.044
+        },
+        {
+          "word": "water",
+          "start": 17.06,
+          "end": 17.54,
+          "global_start": 308.044,
+          "global_end": 308.524
+        },
+        {
+          "word": "and",
+          "start": 17.54,
+          "end": 17.92,
+          "global_start": 308.524,
+          "global_end": 308.904
+        },
+        {
+          "word": "organic",
+          "start": 17.92,
+          "end": 18.34,
+          "global_start": 308.904,
+          "global_end": 309.324
+        },
+        {
+          "word": "sediments",
+          "start": 18.34,
+          "end": 18.94,
+          "global_start": 309.324,
+          "global_end": 309.924
+        },
+        {
+          "word": "once",
+          "start": 18.94,
+          "end": 19.24,
+          "global_start": 309.924,
+          "global_end": 310.224
+        },
+        {
+          "word": "mixed",
+          "start": 19.24,
+          "end": 19.58,
+          "global_start": 310.224,
+          "global_end": 310.564
+        },
+        {
+          "word": "after",
+          "start": 19.58,
+          "end": 20.1,
+          "global_start": 310.564,
+          "global_end": 311.084
+        },
+        {
+          "word": "an",
+          "start": 20.1,
+          "end": 20.24,
+          "global_start": 311.084,
+          "global_end": 311.224
+        },
+        {
+          "word": "ancient",
+          "start": 20.24,
+          "end": 20.5,
+          "global_start": 311.224,
+          "global_end": 311.484
+        },
+        {
+          "word": "impact.",
+          "start": 20.5,
+          "end": 21.0,
+          "global_start": 311.484,
+          "global_end": 311.984
+        },
+        {
+          "word": "Titan",
+          "start": 21.92,
+          "end": 22.12,
+          "global_start": 312.904,
+          "global_end": 313.104
+        },
+        {
+          "word": "stands",
+          "start": 22.12,
+          "end": 22.5,
+          "global_start": 313.104,
+          "global_end": 313.484
+        },
+        {
+          "word": "ready",
+          "start": 22.5,
+          "end": 22.94,
+          "global_start": 313.484,
+          "global_end": 313.924
+        },
+        {
+          "word": "to",
+          "start": 22.94,
+          "end": 23.18,
+          "global_start": 313.924,
+          "global_end": 314.164
+        },
+        {
+          "word": "answer",
+          "start": 23.18,
+          "end": 23.54,
+          "global_start": 314.164,
+          "global_end": 314.524
+        },
+        {
+          "word": "whether",
+          "start": 23.54,
+          "end": 23.96,
+          "global_start": 314.524,
+          "global_end": 314.944
+        },
+        {
+          "word": "probiotic",
+          "start": 23.96,
+          "end": 24.46,
+          "global_start": 314.944,
+          "global_end": 315.444
+        },
+        {
+          "word": "chemistry",
+          "start": 24.46,
+          "end": 24.96,
+          "global_start": 315.444,
+          "global_end": 315.944
+        },
+        {
+          "word": "took",
+          "start": 24.96,
+          "end": 25.52,
+          "global_start": 315.944,
+          "global_end": 316.504
+        },
+        {
+          "word": "steps",
+          "start": 25.52,
+          "end": 25.84,
+          "global_start": 316.504,
+          "global_end": 316.824
+        },
+        {
+          "word": "toward",
+          "start": 25.84,
+          "end": 26.24,
+          "global_start": 316.824,
+          "global_end": 317.224
+        },
+        {
+          "word": "biology.",
+          "start": 26.24,
+          "end": 26.62,
+          "global_start": 317.224,
+          "global_end": 317.604
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_13.wav",
+      "start_sec": 318.488,
+      "end_sec": 344.712,
+      "duration_sec": 26.224,
+      "narration": "Orbiting Saturn more than 1.4 billion kilometers from the Sun, Titan is larger than the planet Mercury and holds an atmosphere denser than Earth\u2019s. Beneath an opaque veil of golden nitrogen-methane smog, surface temperatures plunge to minus 179 degrees Celsius. Until 2004, no camera on Earth had ever clearly seen Titan\u2019s hidden landscapes.",
+      "segments": [
+        {
+          "text": "Orbiting Saturn more than 1.4 billion kilometers from the Sun, Titan is larger than the planet",
+          "start": 0.0,
+          "end": 6.34,
+          "global_start": 318.488,
+          "global_end": 324.828
+        },
+        {
+          "text": "Mercury and holds an atmosphere denser than Earth's.",
+          "start": 6.34,
+          "end": 9.84,
+          "global_start": 324.828,
+          "global_end": 328.328
+        },
+        {
+          "text": "Beneath an opaque veil of gold and nitrogen methane smog, surface temperatures plunged",
+          "start": 10.48,
+          "end": 16.04,
+          "global_start": 328.968,
+          "global_end": 334.528
+        },
+        {
+          "text": "to minus 179 degrees Celsius.",
+          "start": 16.04,
+          "end": 18.9,
+          "global_start": 334.528,
+          "global_end": 337.388
+        },
+        {
+          "text": "Until 2004, no camera on Earth had ever clearly seen Titan's hidden landscapes.",
+          "start": 19.88,
+          "end": 25.48,
+          "global_start": 338.368,
+          "global_end": 343.968
+        }
+      ],
+      "words": [
+        {
+          "word": "Orbiting",
+          "start": 0.0,
+          "end": 0.34,
+          "global_start": 318.488,
+          "global_end": 318.828
+        },
+        {
+          "word": "Saturn",
+          "start": 0.34,
+          "end": 0.7,
+          "global_start": 318.828,
+          "global_end": 319.188
+        },
+        {
+          "word": "more",
+          "start": 0.7,
+          "end": 1.14,
+          "global_start": 319.188,
+          "global_end": 319.628
+        },
+        {
+          "word": "than",
+          "start": 1.14,
+          "end": 1.4,
+          "global_start": 319.628,
+          "global_end": 319.888
+        },
+        {
+          "word": "1",
+          "start": 1.4,
+          "end": 1.66,
+          "global_start": 319.888,
+          "global_end": 320.148
+        },
+        {
+          "word": ".4",
+          "start": 1.66,
+          "end": 2.3,
+          "global_start": 320.148,
+          "global_end": 320.788
+        },
+        {
+          "word": "billion",
+          "start": 2.3,
+          "end": 2.7,
+          "global_start": 320.788,
+          "global_end": 321.188
+        },
+        {
+          "word": "kilometers",
+          "start": 2.7,
+          "end": 2.96,
+          "global_start": 321.188,
+          "global_end": 321.448
+        },
+        {
+          "word": "from",
+          "start": 2.96,
+          "end": 3.6,
+          "global_start": 321.448,
+          "global_end": 322.088
+        },
+        {
+          "word": "the",
+          "start": 3.6,
+          "end": 3.76,
+          "global_start": 322.088,
+          "global_end": 322.248
+        },
+        {
+          "word": "Sun,",
+          "start": 3.76,
+          "end": 4.04,
+          "global_start": 322.248,
+          "global_end": 322.528
+        },
+        {
+          "word": "Titan",
+          "start": 4.64,
+          "end": 4.9,
+          "global_start": 323.128,
+          "global_end": 323.388
+        },
+        {
+          "word": "is",
+          "start": 4.9,
+          "end": 5.26,
+          "global_start": 323.388,
+          "global_end": 323.748
+        },
+        {
+          "word": "larger",
+          "start": 5.26,
+          "end": 5.58,
+          "global_start": 323.748,
+          "global_end": 324.068
+        },
+        {
+          "word": "than",
+          "start": 5.58,
+          "end": 6.0,
+          "global_start": 324.068,
+          "global_end": 324.488
+        },
+        {
+          "word": "the",
+          "start": 6.0,
+          "end": 6.06,
+          "global_start": 324.488,
+          "global_end": 324.548
+        },
+        {
+          "word": "planet",
+          "start": 6.06,
+          "end": 6.34,
+          "global_start": 324.548,
+          "global_end": 324.828
+        },
+        {
+          "word": "Mercury",
+          "start": 6.34,
+          "end": 6.64,
+          "global_start": 324.828,
+          "global_end": 325.128
+        },
+        {
+          "word": "and",
+          "start": 6.64,
+          "end": 7.5,
+          "global_start": 325.128,
+          "global_end": 325.988
+        },
+        {
+          "word": "holds",
+          "start": 7.5,
+          "end": 7.74,
+          "global_start": 325.988,
+          "global_end": 326.228
+        },
+        {
+          "word": "an",
+          "start": 7.74,
+          "end": 7.94,
+          "global_start": 326.228,
+          "global_end": 326.428
+        },
+        {
+          "word": "atmosphere",
+          "start": 7.94,
+          "end": 8.32,
+          "global_start": 326.428,
+          "global_end": 326.808
+        },
+        {
+          "word": "denser",
+          "start": 8.32,
+          "end": 9.08,
+          "global_start": 326.808,
+          "global_end": 327.568
+        },
+        {
+          "word": "than",
+          "start": 9.08,
+          "end": 9.26,
+          "global_start": 327.568,
+          "global_end": 327.748
+        },
+        {
+          "word": "Earth's.",
+          "start": 9.26,
+          "end": 9.84,
+          "global_start": 327.748,
+          "global_end": 328.328
+        },
+        {
+          "word": "Beneath",
+          "start": 10.48,
+          "end": 10.76,
+          "global_start": 328.968,
+          "global_end": 329.248
+        },
+        {
+          "word": "an",
+          "start": 10.76,
+          "end": 10.86,
+          "global_start": 329.248,
+          "global_end": 329.348
+        },
+        {
+          "word": "opaque",
+          "start": 10.86,
+          "end": 11.0,
+          "global_start": 329.348,
+          "global_end": 329.488
+        },
+        {
+          "word": "veil",
+          "start": 11.0,
+          "end": 11.52,
+          "global_start": 329.488,
+          "global_end": 330.008
+        },
+        {
+          "word": "of",
+          "start": 11.52,
+          "end": 11.86,
+          "global_start": 330.008,
+          "global_end": 330.348
+        },
+        {
+          "word": "gold",
+          "start": 11.86,
+          "end": 12.1,
+          "global_start": 330.348,
+          "global_end": 330.588
+        },
+        {
+          "word": "and",
+          "start": 12.1,
+          "end": 12.42,
+          "global_start": 330.588,
+          "global_end": 330.908
+        },
+        {
+          "word": "nitrogen",
+          "start": 12.42,
+          "end": 12.9,
+          "global_start": 330.908,
+          "global_end": 331.388
+        },
+        {
+          "word": "methane",
+          "start": 12.9,
+          "end": 13.3,
+          "global_start": 331.388,
+          "global_end": 331.788
+        },
+        {
+          "word": "smog,",
+          "start": 13.3,
+          "end": 14.04,
+          "global_start": 331.788,
+          "global_end": 332.528
+        },
+        {
+          "word": "surface",
+          "start": 14.38,
+          "end": 14.7,
+          "global_start": 332.868,
+          "global_end": 333.188
+        },
+        {
+          "word": "temperatures",
+          "start": 14.7,
+          "end": 15.44,
+          "global_start": 333.188,
+          "global_end": 333.928
+        },
+        {
+          "word": "plunged",
+          "start": 15.44,
+          "end": 16.04,
+          "global_start": 333.928,
+          "global_end": 334.528
+        },
+        {
+          "word": "to",
+          "start": 16.04,
+          "end": 16.48,
+          "global_start": 334.528,
+          "global_end": 334.968
+        },
+        {
+          "word": "minus",
+          "start": 16.48,
+          "end": 16.76,
+          "global_start": 334.968,
+          "global_end": 335.248
+        },
+        {
+          "word": "179",
+          "start": 16.76,
+          "end": 17.82,
+          "global_start": 335.248,
+          "global_end": 336.308
+        },
+        {
+          "word": "degrees",
+          "start": 17.82,
+          "end": 18.46,
+          "global_start": 336.308,
+          "global_end": 336.948
+        },
+        {
+          "word": "Celsius.",
+          "start": 18.46,
+          "end": 18.9,
+          "global_start": 336.948,
+          "global_end": 337.388
+        },
+        {
+          "word": "Until",
+          "start": 19.88,
+          "end": 20.24,
+          "global_start": 338.368,
+          "global_end": 338.728
+        },
+        {
+          "word": "2004,",
+          "start": 20.24,
+          "end": 21.12,
+          "global_start": 338.728,
+          "global_end": 339.608
+        },
+        {
+          "word": "no",
+          "start": 21.64,
+          "end": 21.98,
+          "global_start": 340.128,
+          "global_end": 340.468
+        },
+        {
+          "word": "camera",
+          "start": 21.98,
+          "end": 22.32,
+          "global_start": 340.468,
+          "global_end": 340.808
+        },
+        {
+          "word": "on",
+          "start": 22.32,
+          "end": 22.66,
+          "global_start": 340.808,
+          "global_end": 341.148
+        },
+        {
+          "word": "Earth",
+          "start": 22.66,
+          "end": 22.9,
+          "global_start": 341.148,
+          "global_end": 341.388
+        },
+        {
+          "word": "had",
+          "start": 22.9,
+          "end": 23.12,
+          "global_start": 341.388,
+          "global_end": 341.608
+        },
+        {
+          "word": "ever",
+          "start": 23.12,
+          "end": 23.38,
+          "global_start": 341.608,
+          "global_end": 341.868
+        },
+        {
+          "word": "clearly",
+          "start": 23.38,
+          "end": 23.62,
+          "global_start": 341.868,
+          "global_end": 342.108
+        },
+        {
+          "word": "seen",
+          "start": 23.62,
+          "end": 24.12,
+          "global_start": 342.108,
+          "global_end": 342.608
+        },
+        {
+          "word": "Titan's",
+          "start": 24.12,
+          "end": 24.72,
+          "global_start": 342.608,
+          "global_end": 343.208
+        },
+        {
+          "word": "hidden",
+          "start": 24.72,
+          "end": 24.94,
+          "global_start": 343.208,
+          "global_end": 343.428
+        },
+        {
+          "word": "landscapes.",
+          "start": 24.94,
+          "end": 25.48,
+          "global_start": 343.428,
+          "global_end": 343.968
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "wav_path": "audio/sp-titan-methane-lakes-cassini/scene_14.wav",
+      "start_sec": 344.712,
+      "end_sec": 372.11,
+      "duration_sec": 27.398,
+      "narration": "On January 14, 2005, the European Space Agency\u2019s Huygens probe detached from NASA\u2019s Cassini orbiter and plunged into Titan\u2019s thick atmosphere. Over a two-hour descent beneath three parachutes, cameras revealed branching drainage channels carved into bright icy highlands emptying onto a dark flat plain. Huygens touched down safely on damp hydrocarbon sand resembling wet clay.",
+      "segments": [
+        {
+          "text": "On January 14, 2005, the European Space Agency's Hygens probe detached from NASA Cassini orbiter",
+          "start": 0.0,
+          "end": 7.68,
+          "global_start": 344.712,
+          "global_end": 352.392
+        },
+        {
+          "text": "and plunged into Titan's thick atmosphere.",
+          "start": 7.68,
+          "end": 10.16,
+          "global_start": 352.392,
+          "global_end": 354.872
+        },
+        {
+          "text": "Over a two-hour descent beneath three parachutes, cameras revealed branching drainage channels",
+          "start": 10.96,
+          "end": 16.32,
+          "global_start": 355.672,
+          "global_end": 361.032
+        },
+        {
+          "text": "carved into bright icy highlands emptying onto a dark, flat plane.",
+          "start": 16.32,
+          "end": 20.92,
+          "global_start": 361.032,
+          "global_end": 365.632
+        },
+        {
+          "text": "Hygens touched down safely on damp hydrocarbon sand resembling wet clay.",
+          "start": 21.86,
+          "end": 26.78,
+          "global_start": 366.572,
+          "global_end": 371.492
+        }
+      ],
+      "words": [
+        {
+          "word": "On",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 344.712,
+          "global_end": 344.832
+        },
+        {
+          "word": "January",
+          "start": 0.12,
+          "end": 0.32,
+          "global_start": 344.832,
+          "global_end": 345.032
+        },
+        {
+          "word": "14,",
+          "start": 0.32,
+          "end": 0.92,
+          "global_start": 345.032,
+          "global_end": 345.632
+        },
+        {
+          "word": "2005,",
+          "start": 1.1,
+          "end": 2.18,
+          "global_start": 345.812,
+          "global_end": 346.892
+        },
+        {
+          "word": "the",
+          "start": 2.76,
+          "end": 2.82,
+          "global_start": 347.472,
+          "global_end": 347.532
+        },
+        {
+          "word": "European",
+          "start": 2.82,
+          "end": 3.08,
+          "global_start": 347.532,
+          "global_end": 347.792
+        },
+        {
+          "word": "Space",
+          "start": 3.08,
+          "end": 3.58,
+          "global_start": 347.792,
+          "global_end": 348.292
+        },
+        {
+          "word": "Agency's",
+          "start": 3.58,
+          "end": 4.42,
+          "global_start": 348.292,
+          "global_end": 349.132
+        },
+        {
+          "word": "Hygens",
+          "start": 4.42,
+          "end": 4.86,
+          "global_start": 349.132,
+          "global_end": 349.572
+        },
+        {
+          "word": "probe",
+          "start": 4.86,
+          "end": 5.14,
+          "global_start": 349.572,
+          "global_end": 349.852
+        },
+        {
+          "word": "detached",
+          "start": 5.14,
+          "end": 5.58,
+          "global_start": 349.852,
+          "global_end": 350.292
+        },
+        {
+          "word": "from",
+          "start": 5.58,
+          "end": 6.1,
+          "global_start": 350.292,
+          "global_end": 350.812
+        },
+        {
+          "word": "NASA",
+          "start": 6.1,
+          "end": 6.34,
+          "global_start": 350.812,
+          "global_end": 351.052
+        },
+        {
+          "word": "Cassini",
+          "start": 6.34,
+          "end": 7.04,
+          "global_start": 351.052,
+          "global_end": 351.752
+        },
+        {
+          "word": "orbiter",
+          "start": 7.04,
+          "end": 7.68,
+          "global_start": 351.752,
+          "global_end": 352.392
+        },
+        {
+          "word": "and",
+          "start": 7.68,
+          "end": 8.18,
+          "global_start": 352.392,
+          "global_end": 352.892
+        },
+        {
+          "word": "plunged",
+          "start": 8.18,
+          "end": 8.44,
+          "global_start": 352.892,
+          "global_end": 353.152
+        },
+        {
+          "word": "into",
+          "start": 8.44,
+          "end": 8.86,
+          "global_start": 353.152,
+          "global_end": 353.572
+        },
+        {
+          "word": "Titan's",
+          "start": 8.86,
+          "end": 9.42,
+          "global_start": 353.572,
+          "global_end": 354.132
+        },
+        {
+          "word": "thick",
+          "start": 9.42,
+          "end": 9.58,
+          "global_start": 354.132,
+          "global_end": 354.292
+        },
+        {
+          "word": "atmosphere.",
+          "start": 9.58,
+          "end": 10.16,
+          "global_start": 354.292,
+          "global_end": 354.872
+        },
+        {
+          "word": "Over",
+          "start": 10.96,
+          "end": 11.22,
+          "global_start": 355.672,
+          "global_end": 355.932
+        },
+        {
+          "word": "a",
+          "start": 11.22,
+          "end": 11.3,
+          "global_start": 355.932,
+          "global_end": 356.012
+        },
+        {
+          "word": "two",
+          "start": 11.3,
+          "end": 11.48,
+          "global_start": 356.012,
+          "global_end": 356.192
+        },
+        {
+          "word": "-hour",
+          "start": 11.48,
+          "end": 11.82,
+          "global_start": 356.192,
+          "global_end": 356.532
+        },
+        {
+          "word": "descent",
+          "start": 11.82,
+          "end": 12.14,
+          "global_start": 356.532,
+          "global_end": 356.852
+        },
+        {
+          "word": "beneath",
+          "start": 12.14,
+          "end": 12.38,
+          "global_start": 356.852,
+          "global_end": 357.092
+        },
+        {
+          "word": "three",
+          "start": 12.38,
+          "end": 12.8,
+          "global_start": 357.092,
+          "global_end": 357.512
+        },
+        {
+          "word": "parachutes,",
+          "start": 12.8,
+          "end": 13.5,
+          "global_start": 357.512,
+          "global_end": 358.212
+        },
+        {
+          "word": "cameras",
+          "start": 13.94,
+          "end": 14.2,
+          "global_start": 358.652,
+          "global_end": 358.912
+        },
+        {
+          "word": "revealed",
+          "start": 14.2,
+          "end": 14.76,
+          "global_start": 358.912,
+          "global_end": 359.472
+        },
+        {
+          "word": "branching",
+          "start": 14.76,
+          "end": 15.24,
+          "global_start": 359.472,
+          "global_end": 359.952
+        },
+        {
+          "word": "drainage",
+          "start": 15.24,
+          "end": 15.62,
+          "global_start": 359.952,
+          "global_end": 360.332
+        },
+        {
+          "word": "channels",
+          "start": 15.62,
+          "end": 16.32,
+          "global_start": 360.332,
+          "global_end": 361.032
+        },
+        {
+          "word": "carved",
+          "start": 16.32,
+          "end": 16.98,
+          "global_start": 361.032,
+          "global_end": 361.692
+        },
+        {
+          "word": "into",
+          "start": 16.98,
+          "end": 17.4,
+          "global_start": 361.692,
+          "global_end": 362.112
+        },
+        {
+          "word": "bright",
+          "start": 17.4,
+          "end": 17.74,
+          "global_start": 362.112,
+          "global_end": 362.452
+        },
+        {
+          "word": "icy",
+          "start": 17.74,
+          "end": 18.04,
+          "global_start": 362.452,
+          "global_end": 362.752
+        },
+        {
+          "word": "highlands",
+          "start": 18.04,
+          "end": 18.82,
+          "global_start": 362.752,
+          "global_end": 363.532
+        },
+        {
+          "word": "emptying",
+          "start": 18.82,
+          "end": 19.42,
+          "global_start": 363.532,
+          "global_end": 364.132
+        },
+        {
+          "word": "onto",
+          "start": 19.42,
+          "end": 19.76,
+          "global_start": 364.132,
+          "global_end": 364.472
+        },
+        {
+          "word": "a",
+          "start": 19.76,
+          "end": 19.9,
+          "global_start": 364.472,
+          "global_end": 364.612
+        },
+        {
+          "word": "dark,",
+          "start": 19.9,
+          "end": 20.12,
+          "global_start": 364.612,
+          "global_end": 364.832
+        },
+        {
+          "word": "flat",
+          "start": 20.12,
+          "end": 20.54,
+          "global_start": 364.832,
+          "global_end": 365.252
+        },
+        {
+          "word": "plane.",
+          "start": 20.54,
+          "end": 20.92,
+          "global_start": 365.252,
+          "global_end": 365.632
+        },
+        {
+          "word": "Hygens",
+          "start": 21.86,
+          "end": 22.3,
+          "global_start": 366.572,
+          "global_end": 367.012
+        },
+        {
+          "word": "touched",
+          "start": 22.3,
+          "end": 22.54,
+          "global_start": 367.012,
+          "global_end": 367.252
+        },
+        {
+          "word": "down",
+          "start": 22.54,
+          "end": 22.94,
+          "global_start": 367.252,
+          "global_end": 367.652
+        },
+        {
+          "word": "safely",
+          "start": 22.94,
+          "end": 23.5,
+          "global_start": 367.652,
+          "global_end": 368.212
+        },
+        {
+          "word": "on",
+          "start": 23.5,
+          "end": 23.84,
+          "global_start": 368.212,
+          "global_end": 368.552
+        },
+        {
+          "word": "damp",
+          "start": 23.84,
+          "end": 24.1,
+          "global_start": 368.552,
+          "global_end": 368.812
+        },
+        {
+          "word": "hydrocarbon",
+          "start": 24.1,
+          "end": 24.86,
+          "global_start": 368.812,
+          "global_end": 369.572
+        },
+        {
+          "word": "sand",
+          "start": 24.86,
+          "end": 25.28,
+          "global_start": 369.572,
+          "global_end": 369.992
+        },
+        {
+          "word": "resembling",
+          "start": 25.28,
+          "end": 26.06,
+          "global_start": 369.992,
+          "global_end": 370.772
+        },
+        {
+          "word": "wet",
+          "start": 26.06,
+          "end": 26.5,
+          "global_start": 370.772,
+          "global_end": 371.212
+        },
+        {
+          "word": "clay.",
+          "start": 26.5,
+          "end": 26.78,
+          "global_start": 371.212,
+          "global_end": 371.492
+        }
+      ]
+    }
+  ]
+}

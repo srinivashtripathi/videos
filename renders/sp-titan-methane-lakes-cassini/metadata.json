@@ -1,0 +1,188 @@
+{
+  "video_id": "sp-titan-methane-lakes-cassini",
+  "topic": "Saturn's Moon Titan: Liquid Methane Rivers Under a Thick Orange Haze",
+  "category": "space_facts",
+  "category_label": "Space Facts",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 300,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-26T11:54:42.102Z",
+  "updated_at": "2026-12-26T12:12:45Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": false,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 14,
+    "verified_count": 14,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "Saturn's Moon Titan: Liquid Methane Rivers Under a Thick Orange Haze",
+    "description": "Orbiting Saturn more than 1.4 billion kilometers from the Sun, Titan is larger than the planet Mercury and holds an atmosphere denser than Earth\u2019s. Beneath an opaque veil of golden nitrogen-methane smog, surface temperatures plunge to minus 179 degrees Celsius. Until 2004, no camera on Earth had ever clearly seen Titan\u2019s hidden landscapes.\n\nCategory: Space Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#SpaceFacts #Astronomy #Cosmos #NASA",
+    "tags": [
+      "space facts",
+      "astronomy documentary",
+      "nasa",
+      "astrophysics",
+      "cosmos",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#SpaceFacts",
+      "#Astronomy",
+      "#Cosmos",
+      "#NASA"
+    ],
+    "categoryId": "28"
+  },
+  "title": "Saturn's Moon Titan: Liquid Methane Rivers Under a Thick Orange Haze",
+  "description": "Orbiting Saturn more than 1.4 billion kilometers from the Sun, Titan is larger than the planet Mercury and holds an atmosphere denser than Earth\u2019s. Beneath an opaque veil of golden nitrogen-methane smog, surface temperatures plunge to minus 179 degrees Celsius. Until 2004, no camera on Earth had ever clearly seen Titan\u2019s hidden landscapes.\n\nCategory: Space Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#SpaceFacts #Astronomy #Cosmos #NASA",
+  "tags": [
+    "space facts",
+    "astronomy documentary",
+    "nasa",
+    "astrophysics",
+    "cosmos",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#SpaceFacts",
+    "#Astronomy",
+    "#Cosmos",
+    "#NASA"
+  ],
+  "categoryId": "28",
+  "citations_summary": {
+    "total_citations": 14,
+    "verified_scenes": 14,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "NASA JPL Cassini-Huygens Fact Sheet",
+      "ESA / Nature (Tomasko et al., 2005)",
+      "NASA JPL / ESA Huygens Surface Science Package",
+      "Journal of Geophysical Research / Cornell University (2021)",
+      "Annual Review of Earth and Planetary Sciences (Hayes, 2016)",
+      "Science (Lorenz et al., 2006)",
+      "Science (Iess et al., 2012)",
+      "NASA JPL Cassini INMS Data",
+      "Astrobiology / Icarus (Horst et al., 2012)",
+      "Nature Geoscience (Hofgartner et al., 2014) / Geophysical Research Letters (2024)",
+      "NASA Johns Hopkins APL Dragonfly Overview",
+      "NASA / Johns Hopkins APL Dragonfly Mission Page"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Titan orbits ~1.4 billion km from the Sun with a surface temperature around -179 C and diameter larger than Mercury",
+        "source": "NASA JPL Cassini-Huygens Fact Sheet",
+        "date_or_metric": "-179 C; 5,150 km diameter"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "ESA Huygens probe landed on Titan on January 14, 2005 revealing dendritic river networks",
+        "source": "ESA / Nature (Tomasko et al., 2005)",
+        "date_or_metric": "Jan 14, 2005 landing"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Water ice forms Titan\u2019s rigid bedrock while liquid methane/ethane act as erosive fluids at ~94 K",
+        "source": "NASA JPL / ESA Huygens Surface Science Package",
+        "date_or_metric": "~94 K (-179 C) bedrock ice"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "Cassini mapped Kraken Mare spanning >400,000 sq km with radar-measured depths exceeding 160-300 m",
+        "source": "Journal of Geophysical Research / Cornell University (2021)",
+        "date_or_metric": ">400,000 km2; >160-300 m deep"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "Titan sustains an active methane evaporation, cloud formation, and fluvial erosion cycle",
+        "source": "Annual Review of Earth and Planetary Sciences (Hayes, 2016)",
+        "date_or_metric": "1.45 bar surface pressure"
+      },
+      {
+        "scene_id": "scene_6",
+        "claim": "Equatorial dunes up to ~100 m high consist of organic carbon-nitrogen tholin grains",
+        "source": "Science (Lorenz et al., 2006)",
+        "date_or_metric": "~100 m linear dunes"
+      },
+      {
+        "scene_id": "scene_7",
+        "claim": "Cassini gravity measurements show ~10 m tidal flexing indicating a global subsurface water ocean",
+        "source": "Science (Iess et al., 2012)",
+        "date_or_metric": "~10 m tide; 50-100 km crust"
+      },
+      {
+        "scene_id": "scene_8",
+        "claim": "Titan retains ~1.45 bar surface pressure due to cold upper-atmospheric thermal stability",
+        "source": "NASA JPL Cassini INMS Data",
+        "date_or_metric": "1.45 bar N2 atmosphere"
+      },
+      {
+        "scene_id": "scene_9",
+        "claim": "Laboratory tholin experiments produce complex organic nitriles and prebiotic precursors",
+        "source": "Astrobiology / Icarus (Horst et al., 2012)",
+        "date_or_metric": "N2 + CH4 photochemistry"
+      },
+      {
+        "scene_id": "scene_10",
+        "claim": "Transient bright radar features (\"Magic Islands\") observed in Ligeia Mare in 2013-2014",
+        "source": "Nature Geoscience (Hofgartner et al., 2014) / Geophysical Research Letters (2024)",
+        "date_or_metric": "2013-2014 Ligeia Mare"
+      },
+      {
+        "scene_id": "scene_11",
+        "claim": "Titan\u2019s ~0.14 g gravity and ~4x denser surface air enable high-efficiency rotorcraft flight",
+        "source": "NASA Johns Hopkins APL Dragonfly Overview",
+        "date_or_metric": "~0.14 g; ~4x air density"
+      },
+      {
+        "scene_id": "scene_12",
+        "claim": "NASA Dragonfly rotorcraft targets 2028 launch to sample Selk Crater organics in the mid-2030s",
+        "source": "NASA / Johns Hopkins APL Dragonfly Mission Page",
+        "date_or_metric": "2028 launch target"
+      },
+      {
+        "scene_id": "scene_13",
+        "claim": "Titan orbits ~1.4 billion km from the Sun with a surface temperature around -179 C and diameter larger than Mercury",
+        "source": "NASA JPL Cassini-Huygens Fact Sheet",
+        "date_or_metric": "-179 C; 5,150 km diameter"
+      },
+      {
+        "scene_id": "scene_14",
+        "claim": "ESA Huygens probe landed on Titan on January 14, 2005 revealing dendritic river networks",
+        "source": "ESA / Nature (Tomasko et al., 2005)",
+        "date_or_metric": "Jan 14, 2005 landing"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/sp-titan-methane-lakes-cassini.json",
+    "script_json": "scripts/sp-titan-methane-lakes-cassini.json",
+    "metadata_json": "renders/sp-titan-methane-lakes-cassini/metadata.json",
+    "timestamps": "audio/sp-titan-methane-lakes-cassini/timestamps.json",
+    "shots": "shots/sp-titan-methane-lakes-cassini/shots.json",
+    "raw_dir": "renders/sp-titan-methane-lakes-cassini/raw",
+    "graded_dir": "renders/sp-titan-methane-lakes-cassini/graded",
+    "final_mp4": "renders/sp-titan-methane-lakes-cassini/final.mp4",
+    "captions_srt": "renders/sp-titan-methane-lakes-cassini/captions.srt",
+    "thumbnail_png": "renders/sp-titan-methane-lakes-cassini/thumbnail.png",
+    "qc_report": "renders/sp-titan-methane-lakes-cassini/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/sp-titan-methane-lakes-cassini/qc_report.json",
+    "checked_at": "2026-12-26T12:12:45Z",
+    "duration_sec": 372.125,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  },
+  "approved_by": "auto_qc_gate"
+}
