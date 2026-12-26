@@ -883,12 +883,12 @@ def _build_craft_paper_plates(
 
     # Background layer: torn-edge cardstock sheet
     bd = ImageDraw.Draw(bg, "RGBA")
-    # Soft vignette under the paper sheet for depth
+    # Soft vignette under the paper sheet for depth (single-channel mask)
     vignette = np.clip(1.0 - 0.18 * ((xn - 0.5) ** 2 + (yn - 0.5) ** 2) * 2.0, 0.86, 1.0)[:, :, None]
     arr = np.asarray(bg, dtype=np.float32)
     arr[:, :, 0] = np.clip(arr[:, :, 0] * vignette[:, :, 0], 0, 255)
-    arr[:, :, 1] = np.clip(arr[:, :, 1] * vignette[:, :, 1], 0, 255)
-    arr[:, :, 2] = np.clip(arr[:, :, 2] * vignette[:, :, 2], 0, 255)
+    arr[:, :, 1] = np.clip(arr[:, :, 1] * vignette[:, :, 0], 0, 255)
+    arr[:, :, 2] = np.clip(arr[:, :, 2] * vignette[:, :, 0], 0, 255)
     bg = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), mode="RGBA")
 
     # Midground: torn paper strip with environment hint color
