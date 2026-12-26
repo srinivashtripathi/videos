@@ -1,0 +1,360 @@
+{
+  "video_id": "gp-antarctic-treaty-1959-governance",
+  "checked_at": "2026-12-26T21:02:45Z",
+  "aspect_ratio": "16:9",
+  "target_resolution": "1920x1080",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 36.083,
+      "expected_duration_sec": 36.074,
+      "duration_diff_sec": 0.009,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 34.0417,
+      "expected_duration_sec": 34.069,
+      "duration_diff_sec": 0.0273,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 28.125,
+      "expected_duration_sec": 28.123,
+      "duration_diff_sec": 0.002,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_4.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 27.875,
+      "expected_duration_sec": 27.867,
+      "duration_diff_sec": 0.008,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_5.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 27.7917,
+      "expected_duration_sec": 27.803,
+      "duration_diff_sec": 0.0113,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_6.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 27.875,
+      "expected_duration_sec": 27.867,
+      "duration_diff_sec": 0.008,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_7.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 35.5,
+      "expected_duration_sec": 35.477,
+      "duration_diff_sec": 0.023,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_8.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 33.583,
+      "expected_duration_sec": 33.6,
+      "duration_diff_sec": 0.017,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_9.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 35.125,
+      "expected_duration_sec": 35.136,
+      "duration_diff_sec": 0.011,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_10.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 28.208,
+      "expected_duration_sec": 28.187,
+      "duration_diff_sec": 0.021,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_11.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 29.583,
+      "expected_duration_sec": 29.595,
+      "duration_diff_sec": 0.012,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_12.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 27.2917,
+      "expected_duration_sec": 27.27,
+      "duration_diff_sec": 0.0217,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_13.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 36.0417,
+      "expected_duration_sec": 36.074,
+      "duration_diff_sec": 0.0323,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/graded/scene_14.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 34.083,
+      "expected_duration_sec": 34.069,
+      "duration_diff_sec": 0.014,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/final.mp4",
+    "duration_sec": 441.207,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": "16:9",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 441.211,
+    "duration_diff_sec": 0.004,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -26.8,
+      "max_volume_db": -3.0,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 14
+  },
+  "render_backends": {
+    "scene_1": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_2": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_3": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_4": "remotion_threejs_webgl:helicopter_lift",
+    "scene_5": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_6": "remotion_threejs_webgl:helicopter_lift",
+    "scene_7": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_8": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_9": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_10": "remotion_threejs_webgl:ancient_monument",
+    "scene_11": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_12": "remotion_threejs_webgl:planetary_orbit",
+    "scene_13": "remotion_threejs_webgl:geopolitical_globe",
+    "scene_14": "remotion_threejs_webgl:geopolitical_globe"
+  },
+  "captions": {
+    "cue_count": 137,
+    "path": "/home/runner/work/videos/videos/renders/gp-antarctic-treaty-1959-governance/captions.srt"
+  }
+}
