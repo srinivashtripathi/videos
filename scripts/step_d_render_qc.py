@@ -961,16 +961,19 @@ def render_craft_paper_clip(
     fps: int = 24,
 ) -> str:
     """
-    Common Craft style renderer: bright white background with simple moving paper cutouts.
+    Common Craft style renderer — faithful to commoncraft.com video style.
 
-    Visual style (Common Craft):
-    - Bright white / off-white background (#FAFAF4)
-    - Flat paper cutout characters & objects in saturated colors
-    - Characters enter from left, move across, exit right (stop-motion)
-    - Drop shadow under cutouts for paper-lift effect
-    - Colored paper title strip + simple labels
-    - A hand (pink oval) enters to move pieces
-    - Minimal detail, high contrast, readable silhouettes
+    Visual style:
+    - Pure white background (#FFFFFF)
+    - Flat paper cutout characters & objects in bright saturated colors
+    - Thick black outline on every cutout
+    - Gray drop shadow under every cutout (paper-lift effect)
+    - Characters: circle head + rounded rect body + stick arms/legs
+    - Stop-motion animation: objects snap/jump between positions
+    - A hand (skin-tone oval) enters to grab and move paper pieces
+    - Text labels appear as colored paper strips with black text
+    - Simple 2D icons: arrows, circles, rectangles, speech bubbles
+    - Everything stays flat 2D — no perspective, no 3D, no gradients
     """
     scene_id = str(shot.get("scene_id", "scene_1"))
     seed = int.from_bytes(hashlib.sha256(f"{out_mp4.stem}:{scene_id}:craft".encode()).digest()[:4], "big")
@@ -980,47 +983,44 @@ def render_craft_paper_clip(
     lighting = str(shot.get("lighting", ""))
     scene_cue = str(shot.get("visual_prompt", scene_id))
 
-    # Common Craft palette - bright saturated paper colors
+    # Common Craft palette — bright flat saturated colors
     craft_colors = [
-        (70, 130, 180),    # steel blue
+        (30, 144, 255),    # dodger blue
         (255, 140, 0),     # dark orange
-        (60, 179, 113),    # medium sea green
+        (50, 205, 50),     # lime green
         (220, 20, 60),     # crimson
         (138, 43, 226),    # blue violet
         (255, 215, 0),     # gold
         (0, 191, 255),     # deep sky blue
         (255, 105, 180),   # hot pink
-        (50, 205, 50),     # lime green
+        (255, 165, 0),     # orange
+        (46, 139, 87),     # sea green
     ]
-    bg_color = (250, 250, 244)   # off-white paper
-    shadow_color = (200, 200, 190, 90)
-    hand_color = (255, 200, 170)
+    bg_color = (255, 255, 255)    # pure white
+    outline_color = (20, 20, 20, 255)   # near-black outline
+    shadow_color = (160, 160, 160, 110) # gray paper-lift shadow
+    hand_color = (255, 213, 170)        # skin tone
 
     primary = craft_colors[int(rng.integers(0, len(craft_colors)))]
     secondary = craft_colors[int(rng.integers(0, len(craft_colors)))]
     while secondary == primary:
         secondary = craft_colors[int(rng.integers(0, len(craft_colors)))]
 
-    # Cast figures from shot data
+    # Build cast figures from shot data
     cast = shot.get("character_cast") or []
     cast_infos: list[dict[str, Any]] = []
-    for cast_idx, cast_member in enumerate(cast[:3]):
+    for cast_idx, cast_member in enumerate(cast[:4]):
         color = craft_colors[(cast_idx + 2) % len(craft_colors)]
         cast_infos.append({
             "role": str(cast_member.get("role", "Subject")),
             "color": color,
-            "start_x": float(-rw * 0.25),          # off-screen left
-            "end_x": float(rw * 0.75),             # move to right side
-            "y": float(rh * 0.55),
-            "size": float(rng.uniform(0.05, 0.09) * min(rw, rh)),
-            "enter_frame": int(n_frames * 0.10 * (cast_idx + 1)),  # staggered entry
-            "exit_frame": int(n_frames * 0.85 + cast_idx * 5),
+            "start_x": float(-rw * 0.30),   # off-screen left
+            "end_x": float(rw * 1.30),      # exit off-screen right
+            "y": float(rh * 0.60),
+            "size": float(rng.uniform(0.055, 0.10) * min(rw, rh)),
+            "enter_frame": int(n_frames * 0.12 * (cast_idx + 1)),   # staggered entry
+            "hold_frames": int(n_frames * 0.30),                    # hold at center
         })
-
-    # Motion phase from prompt
-    scroll_x = "right" in motion or "left" in motion
-    scroll_y = "down" in motion or "up" in motion
-    scroll_zoom = "zoom" in motion
 
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     cmd = [
@@ -1034,118 +1034,192 @@ def render_craft_paper_clip(
         "-an",
         "-c:v", "libx264",
         "-pix_fmt", "yuv420p",
-        "-crf", "18",
+        "-crf", "17",
         "-preset", "ultrafast",
         str(out_mp4),
     ]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
     assert proc.stdin is not None
 
-    # Title strip position (top)
-    title_h = int(rh * 0.09)
-    title_w = int(rw * 0.85)
+    # Title strip — colored paper banner at top
+    title_h = int(rh * 0.10)
+    title_w = int(rw * 0.80)
     title_x = int((rw - title_w) / 2)
-    title_y = int(rh * 0.05)
+    title_y = int(rh * 0.04)
+
+    # Simple font loading with fallback
+    def load_font(size: int):
+        for p in FONT_BOLD_CANDIDATES:
+            try:
+                return ImageFont.truetype(p, size=size)
+            except OSError:
+                continue
+        return ImageFont.load_default()
+
+    title_font = load_font(max(20, int(rh * 0.05)))
+    label_font = load_font(max(14, int(rh * 0.035)))
 
     for i in range(n_frames):
-        u = i / max(1, n_frames - 1)
         t = i / float(fps)
-        ease = 0.5 - 0.5 * math.cos(math.pi * u)
-
-        # Start with bright white background
         frame = Image.new("RGB", (rw, rh), bg_color)
         d = ImageDraw.Draw(frame, "RGBA")
 
-        # --- Top colored paper strip (title area) ---
+        # --- Top title strip (colored paper banner) ---
         d.rectangle([title_x, title_y, title_x + title_w, title_y + title_h],
                     fill=secondary + (255,))
-        # Torn bottom edge of title strip
-        for tx in range(title_x, title_x + title_w, 3):
-            tear = int(math.sin(tx * 0.05 + t * 2) * 3)
-            d.line([(tx, title_y + title_h + tear), (tx + 2, title_y + title_h + tear)],
-                   fill=bg_color, width=2)
+        d.rectangle([title_x, title_y, title_x + title_w, title_y + title_h],
+                    outline=outline_color, width=3)
+        # Torn bottom edge
+        for tx in range(title_x, title_x + title_w, 4):
+            tear = int(math.sin(tx * 0.04 + i * 0.3) * 4)
+            d.line([(tx, title_y + title_h + tear), (tx + 3, title_y + title_h + tear)],
+                   fill=bg_color, width=3)
 
-        # --- Category label (small paper tag top-left) ---
-        tag_w = int(rw * 0.22)
-        tag_h = int(rh * 0.06)
+        # Category label (small tag top-left)
+        tag_w = int(rw * 0.24)
+        tag_h = int(rh * 0.07)
         tag_x = int(rw * 0.03)
         tag_y = int(rh * 0.03)
         d.rectangle([tag_x, tag_y, tag_x + tag_w, tag_y + tag_h],
-                    fill=primary + (255,))
-        cat_font = find_font(FONT_BOLD_CANDIDATES, max(14, int(rh * 0.035)))
-        cat_label = re.sub(r"_+", " ", category or "DOCUMENTARY").upper()[:20]
-        d.text((tag_x + 10, tag_y + 3), cat_label, font=cat_font, fill=(255, 255, 255, 255))
+                    fill=primary + (255,), outline=outline_color, width=3)
+        cat_label = re.sub(r"_+", " ", category or "DOCUMENTARY").upper()[:18]
+        d.text((tag_x + 12, tag_y + 4), cat_label, font=label_font, fill=(255, 255, 255, 255))
 
-        # --- Draw moving paper cutout characters ---
-        for cast_idx, ci in enumerate(cast_infos):
-            if i < ci["enter_frame"] or i > ci["exit_frame"]:
+        # --- Draw moving paper cutout characters (stop-motion) ---
+        for ci in cast_infos:
+            if i < ci["enter_frame"]:
                 continue
-            # Progress through the clip: enter -> move across -> exit
-            phase = (i - ci["enter_frame"]) / max(1, (ci["exit_frame"] - ci["enter_frame"]))
-            phase = max(0.0, min(1.0, phase))
+            # Position: snap between start, center, end with holds
+            if i < ci["enter_frame"] + ci["hold_frames"]:
+                # Phase 1: enter from left to center
+                phase = (i - ci["enter_frame"]) / max(1, ci["hold_frames"])
+                phase = max(0.0, min(1.0, phase))
+                cx = ci["start_x"] + (rw * 0.40 - ci["start_x"]) * phase
+                cy = ci["y"]
+            elif i < ci["enter_frame"] + ci["hold_frames"] * 2:
+                # Phase 2: hold at center
+                cx = rw * 0.40
+                cy = ci["y"]
+            elif i < ci["enter_frame"] + ci["hold_frames"] * 3:
+                # Phase 3: center to exit right
+                phase = (i - (ci["enter_frame"] + ci["hold_frames"] * 2)) / max(1, ci["hold_frames"])
+                phase = max(0.0, min(1.0, phase))
+                cx = rw * 0.40 + (ci["end_x"] - rw * 0.40) * phase
+                cy = ci["y"]
+            else:
+                continue  # character has exited
 
-            # X moves from start to end with ease
-            cx = ci["start_x"] + (ci["end_x"] - ci["start_x"]) * ease
-            # Slight vertical bob (stop-motion feel)
-            bob = math.sin(t * 6 + cast_idx) * 4
-            cy = ci["y"] + bob
             size = ci["size"]
-            shadow_offset = 6
+            shadow_offset = int(size * 0.08)
 
-            # Drop shadow (paper-lift)
-            d.ellipse([cx - size / 2 + shadow_offset, cy - size / 4 + shadow_offset,
-                       cx + size / 2 + shadow_offset, cy + size / 4 + shadow_offset],
+            # Drop shadow (paper-lift) — drawn first so it's underneath
+            d.ellipse([cx - size / 2 + shadow_offset, cy + shadow_offset * 0.4,
+                       cx + size / 2 + shadow_offset, cy + size * 0.45 + shadow_offset],
                       fill=shadow_color)
 
-            # Body (rounded rect)
+            # Body — rounded rectangle with black outline
             body_h = size * 0.55
-            body_w = size * 0.45
+            body_w = size * 0.42
             d.rectangle([cx - body_w / 2, cy - body_h / 2,
                          cx + body_w / 2, cy + body_h / 2],
-                        fill=ci["color"] + (255,), outline=(60, 60, 60, 255), width=2)
-            # Head
-            head_r = size * 0.22
+                        fill=ci["color"] + (255,), outline=outline_color, width=4)
+            # Head — circle with black outline
+            head_r = size * 0.24
             d.ellipse([cx - head_r, cy - body_h / 2 - head_r,
                        cx + head_r, cy - body_h / 2 + head_r],
-                      fill=ci["color"] + (255,), outline=(60, 60, 60, 255), width=2)
+                      fill=ci["color"] + (255,), outline=outline_color, width=4)
+            # Stick arms
+            arm_len = size * 0.35
+            d.line([(cx - body_w / 2 - 2, cy), (cx - body_w / 2 - arm_len, cy - size * 0.08)],
+                   fill=outline_color, width=max(2, int(size * 0.05)))
+            d.line([(cx + body_w / 2 + 2, cy), (cx + body_w / 2 + arm_len, cy - size * 0.08)],
+                   fill=outline_color, width=max(2, int(size * 0.05)))
+            # Stick legs
+            leg_len = size * 0.30
+            d.line([(cx - body_w / 4, cy + body_h / 2), (cx - body_w / 4 - leg_len * 0.5, cy + body_h / 2 + leg_len)],
+                   fill=outline_color, width=max(2, int(size * 0.05)))
+            d.line([(cx + body_w / 4, cy + body_h / 2), (cx + body_w / 4 + leg_len * 0.5, cy + body_h / 2 + leg_len)],
+                   fill=outline_color, width=max(2, int(size * 0.05)))
 
-        # --- Hand entering to move pieces (Common Craft hallmark) ---
-        hand_progress = math.sin(t * 3) * 0.5 + 0.5
-        if hand_progress > 0.3 and n_frames > 30:
-            hand_phase = (i % 48) / 48.0  # hand waves in/out every ~2 seconds
-            if hand_phase > 0.2 and hand_phase < 0.8:
-                hx = int(rw * (0.15 + 0.5 * hand_phase))
-                hy = int(rh * (0.5 + 0.05 * math.sin(t * 8)))
-                hw = int(rw * 0.07)
-                hh = int(rh * 0.05)
-                # Hand shadow
-                d.ellipse([hx - 3, hy - 2, hx + hw + 3, hy + hh + 2], fill=shadow_color)
-                # Hand (pink oval)
-                d.ellipse([hx, hy, hx + hw, hy + hh], fill=hand_color + (255,))
-                # Small paper piece being moved
-                piece_r = int(hw * 0.4)
-                d.ellipse([hx + hw // 2 - piece_r, hy - piece_r,
-                           hx + hw // 2 + piece_r, hy + piece_r],
-                          fill=primary + (255,))
+        # --- Hand entering to grab and move paper (Common Craft hallmark) ---
+        # Hand cycles: enters from left, grabs object, moves, exits
+        hand_cycle = n_frames // 3
+        hand_phase = (i % hand_cycle) / max(1, hand_cycle)
+        if hand_phase < 0.85:  # hand present for most of the cycle
+            # Hand moves in an arc: enter, grab, place, exit
+            if hand_phase < 0.30:
+                # Enter from left
+                hx = -rw * 0.15 + (rw * 0.35 - (-rw * 0.15)) * (hand_phase / 0.30)
+                hy = rh * 0.50
+            elif hand_phase < 0.60:
+                # Grab and lift object
+                hx = rw * 0.35 + math.sin((hand_phase - 0.30) / 0.30 * math.pi) * rw * 0.05
+                hy = rh * 0.50 - math.sin((hand_phase - 0.30) / 0.30 * math.pi) * rh * 0.08
+            else:
+                # Place and exit right
+                hx = rw * 0.35 + (rw * 0.55 - rw * 0.35) * ((hand_phase - 0.60) / 0.25)
+                hy = rh * 0.50 + math.sin((hand_phase - 0.60) / 0.25 * math.pi) * rh * 0.04
 
-        # --- Floating confetti (bright, subtle) ---
-        for p_idx in range(12):
-            px = ((p_idx * 137 + t * 40) % rw)
-            py = ((p_idx * 73 - t * 30) % rh)
-            pr = int(rng.uniform(2, 5))
-            pcol = craft_colors[(p_idx + 3) % len(craft_colors)]
-            alpha = int(40 + 30 * math.sin(t * 2 + p_idx))
-            d.ellipse([px - pr, py - pr, px + pr, py + pr],
-                      fill=(*pcol, alpha))
+            hw = int(rw * 0.085)
+            hh = int(rh * 0.055)
+            # Hand shadow
+            d.ellipse([hx + 4, hy + 3, hx + hw + 4, hy + hh + 3], fill=shadow_color)
+            # Hand oval
+            d.ellipse([hx, hy, hx + hw, hy + hh], fill=hand_color + (255,),
+                      outline=outline_color, width=3)
+            # Small paper piece being moved
+            piece_r = int(hw * 0.5)
+            piece_color = primary if i % 2 == 0 else secondary
+            d.ellipse([hx + hw // 2 - piece_r, hy - piece_r,
+                       hx + hw // 2 + piece_r, hy + piece_r],
+                      fill=piece_color + (255,), outline=outline_color, width=3)
 
-        # --- Simple camera drift (subtle pan) ---
-        # We keep the camera mostly static with slight drift for readability
-        drift_x = int(math.sin(t * 0.5) * 8)
-        drift_y = int(math.cos(t * 0.3) * 4)
+        # --- Simple paper icons based on scene cue ---
+        cue_lower = scene_cue.lower()
+        icon_r = int(min(rw, rh) * 0.035)
+        icon_x = int(rw * 0.82)
+        icon_y = int(rh * 0.75)
+        if "data" in cue_lower or "chart" in cue_lower or "graph" in cue_lower:
+            # Bar chart icon
+            for bx in range(3):
+                bar_h = int(rng.uniform(0.04, 0.12) * rh)
+                d.rectangle([icon_x + bx * 14, icon_y - bar_h,
+                             icon_x + bx * 14 + 10, icon_y],
+                            fill=secondary + (255,), outline=outline_color, width=3)
+        elif "connect" in cue_lower or "network" in cue_lower or "link" in cue_lower:
+            # Network nodes
+            d.ellipse([icon_x - icon_r, icon_y - icon_r, icon_x + icon_r, icon_y + icon_r],
+                      fill=primary + (255,), outline=outline_color, width=3)
+            d.line([(icon_x, icon_y), (icon_x + icon_r * 1.5, icon_y - icon_r * 0.7)],
+                   fill=outline_color, width=4)
+            d.ellipse([icon_x + icon_r * 1.3, icon_y - icon_r * 0.9,
+                       icon_x + icon_r * 1.7, icon_y - icon_r * 0.5],
+                      fill=secondary + (255,), outline=outline_color, width=3)
+        elif "time" in cue_lower or "clock" in cue_lower or "date" in cue_lower:
+            # Clock icon
+            d.ellipse([icon_x - icon_r, icon_y - icon_r, icon_x + icon_r, icon_y + icon_r],
+                      fill=(255, 255, 255, 255), outline=outline_color, width=4)
+            d.line([(icon_x, icon_y), (icon_x, icon_y - icon_r * 0.7)],
+                   fill=outline_color, width=4)
+            d.line([(icon_x, icon_y), (icon_x + icon_r * 0.6, icon_y - icon_r * 0.3)],
+                   fill=outline_color, width=4)
+        elif "money" in cue_lower or "cost" in cue_lower or "price" in cue_lower:
+            # Dollar bill icon
+            d.rectangle([icon_x - icon_r, icon_y - icon_r * 0.7,
+                         icon_x + icon_r, icon_y + icon_r * 0.7],
+                        fill=(255, 255, 0, 255), outline=outline_color, width=3)
+            d.text((icon_x - 6, icon_y - 4), "$", font=label_font, fill=(0, 0, 0, 255))
+        else:
+            # Generic paper circle icon
+            d.ellipse([icon_x - icon_r, icon_y - icon_r, icon_x + icon_r, icon_y + icon_r],
+                      fill=primary + (255,), outline=outline_color, width=3)
 
-        if drift_x != 0 or drift_y != 0:
+        # --- Subtle camera drift (stop-motion camera jitter) ---
+        jitter_x = int(math.sin(i * 0.7) * 3)
+        jitter_y = int(math.cos(i * 0.5) * 2)
+        if jitter_x != 0 or jitter_y != 0:
             frame = frame.transform((rw, rh), Image.AFFINE,
-                                    (1, 0, -drift_x, 0, 1, -drift_y),
+                                    (1, 0, -jitter_x, 0, 1, -jitter_y),
                                     Image.Resampling.BILINEAR)
 
         # Convert and write
@@ -1157,7 +1231,6 @@ def render_craft_paper_clip(
     if proc.returncode != 0:
         raise RuntimeError(f"FFmpeg craft paper clip encoding failed for {scene_id}: {err.decode('utf-8', 'replace')}")
     return f"craft_paper_scroll:{scene_id}"
-
 
 def render_procedural_documentary_clip(
     shot: dict[str, Any],
