@@ -10,7 +10,7 @@
   "updated_at": "2026-12-26T12:12:45Z",
   "approval_status": "approved",
   "ready_for_upload": true,
-  "published": false,
+  "published": true,
   "neutrality_required": false,
   "verification_summary": {
     "total_scenes": 14,
@@ -184,5 +184,9 @@
     "black_frames_detected": 0,
     "burn_captions": false
   },
-  "approved_by": "auto_qc_gate"
+  "approved_by": "srinivashtripathi",
+  "youtube_video_id": "Nsvf5zk62oU",
+  "youtube_url": "https://www.youtube.com/watch?v=Nsvf5zk62oU",
+  "published_at": "2026-12-26T12:18:34Z",
+  "auto_approved_by_qc": true
 }
