@@ -15,12 +15,12 @@ const HISTORY_PATH = path.join(EPISODES_DIR, 'history.json');
 const NICHES_PATH = path.join(ROOT, 'niches', 'top-niches.json');
 
 const SEARCH_QUERIES = [
-  'psychology facts mind blowing',
-  'how it works explained',
-  'insane survival story',
-  'weird history untold story',
-  'brain science habit',
-  'deep sea mystery facts',
+  'marvel anime fight animation',
+  'cartoon character anime battle',
+  'spider man vs venom anime fight',
+  'ben 10 anime battle',
+  'marvel vs dc anime fight',
+  'samurai jack anime fight',
 ];
 
 function loadJson(p, fallback = null) {
@@ -51,7 +51,7 @@ function scoreVideo(v) {
   const engagementRate = views > 0 ? (likes + comments * 3) / views : 0;
 
   const title = (v.title || '').toLowerCase();
-  const storyKeywords = ['why', 'how', 'secret', 'truth', 'brain', 'survival', 'history', 'never', 'what happens', 'explained', 'mystery', 'rule'];
+  const storyKeywords = ['vs', 'fight', 'battle', 'anime', 'marvel', 'spider', 'iron man', 'thor', 'hulk', 'ben 10', 'cartoon', 'power', 'who wins'];
   const adaptabilityBonus = storyKeywords.reduce((acc, kw) => acc + (title.includes(kw) ? 4 : 0), 0);
 
   // Normalized 0..100 composite viral score
