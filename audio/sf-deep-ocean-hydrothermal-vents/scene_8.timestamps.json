@@ -6,303 +6,148 @@
   "speed": 1.0,
   "sample_rate": 24000,
   "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_8.wav",
-  "start_sec": 176.446,
-  "end_sec": 203.438,
-  "duration_sec": 26.992,
-  "narration": "Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes\u2014remarkably similar to how all living cells generate ATP energy. Many origin-of-life biochemists propose that early prebiotic chemistry began inside warm mineral pores protected from harsh ultraviolet radiation. Deep-sea vents offer a living window into early Earth chemistry.",
+  "start_sec": 62.801,
+  "end_sec": 76.951,
+  "duration_sec": 14.15,
+  "narration": "Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields face strict environmental scrutiny.",
   "alignment_skipped": false,
   "segments": [
     {
-      "text": "Alkaline hydrothermal vents create natural proton gradients across thin porous mineral",
+      "text": "Under the 1994 United Nations Law of the Sea Framework, commercial deep sea mining surveys",
       "start": 0.0,
-      "end": 5.42
+      "end": 7.04
     },
     {
-      "text": "membranes, remarkably similar to how all living cells generate ATP energy.",
-      "start": 5.42,
-      "end": 10.8
-    },
-    {
-      "text": "Many origin-of-life biochemists propose that early probiotic chemistry began inside",
-      "start": 11.9,
-      "end": 17.42
-    },
-    {
-      "text": "warm mineral pores protected from harsh ultraviolet radiation.",
-      "start": 17.42,
-      "end": 21.86
-    },
-    {
-      "text": "Deep Sea vents offer a living window into early Earth chemistry.",
-      "start": 22.86,
-      "end": 26.24
+      "text": "around inactive polemetal sulfide vent fields face strict environmental scrutiny.",
+      "start": 7.04,
+      "end": 13.52
     }
   ],
   "words": [
     {
-      "word": "Alkaline",
+      "word": "Under",
       "start": 0.0,
-      "end": 0.46
+      "end": 0.28
     },
     {
-      "word": "hydrothermal",
-      "start": 0.46,
-      "end": 1.3
+      "word": "the",
+      "start": 0.28,
+      "end": 0.42
     },
     {
-      "word": "vents",
-      "start": 1.3,
-      "end": 1.62
+      "word": "1994",
+      "start": 0.42,
+      "end": 1.76
     },
     {
-      "word": "create",
-      "start": 1.62,
-      "end": 1.92
+      "word": "United",
+      "start": 1.76,
+      "end": 2.3
     },
     {
-      "word": "natural",
-      "start": 1.92,
-      "end": 2.52
+      "word": "Nations",
+      "start": 2.3,
+      "end": 2.94
     },
     {
-      "word": "proton",
-      "start": 2.52,
-      "end": 3.08
+      "word": "Law",
+      "start": 2.94,
+      "end": 3.3
     },
     {
-      "word": "gradients",
-      "start": 3.08,
+      "word": "of",
+      "start": 3.3,
+      "end": 3.58
+    },
+    {
+      "word": "the",
+      "start": 3.58,
       "end": 3.68
     },
     {
-      "word": "across",
+      "word": "Sea",
       "start": 3.68,
-      "end": 4.26
+      "end": 3.88
     },
     {
-      "word": "thin",
-      "start": 4.26,
-      "end": 4.72
+      "word": "Framework,",
+      "start": 3.88,
+      "end": 4.32
     },
     {
-      "word": "porous",
-      "start": 4.72,
-      "end": 5.16
+      "word": "commercial",
+      "start": 4.92,
+      "end": 5.58
     },
     {
-      "word": "mineral",
-      "start": 5.16,
-      "end": 5.42
+      "word": "deep",
+      "start": 5.58,
+      "end": 5.86
     },
     {
-      "word": "membranes,",
-      "start": 5.42,
-      "end": 5.96
+      "word": "sea",
+      "start": 5.86,
+      "end": 6.16
     },
     {
-      "word": "remarkably",
-      "start": 6.44,
-      "end": 7.08
+      "word": "mining",
+      "start": 6.16,
+      "end": 6.56
     },
     {
-      "word": "similar",
-      "start": 7.08,
-      "end": 7.6
+      "word": "surveys",
+      "start": 6.56,
+      "end": 7.04
     },
     {
-      "word": "to",
-      "start": 7.6,
-      "end": 7.9
+      "word": "around",
+      "start": 7.04,
+      "end": 7.58
     },
     {
-      "word": "how",
-      "start": 7.9,
-      "end": 8.1
-    },
-    {
-      "word": "all",
-      "start": 8.1,
+      "word": "inactive",
+      "start": 7.58,
       "end": 8.38
     },
     {
-      "word": "living",
+      "word": "polemetal",
       "start": 8.38,
-      "end": 8.7
+      "end": 9.4
     },
     {
-      "word": "cells",
-      "start": 8.7,
-      "end": 9.04
+      "word": "sulfide",
+      "start": 9.4,
+      "end": 10.06
     },
     {
-      "word": "generate",
-      "start": 9.04,
-      "end": 9.62
+      "word": "vent",
+      "start": 10.06,
+      "end": 10.24
     },
     {
-      "word": "ATP",
-      "start": 9.62,
-      "end": 10.02
+      "word": "fields",
+      "start": 10.24,
+      "end": 10.78
     },
     {
-      "word": "energy.",
-      "start": 10.02,
-      "end": 10.8
+      "word": "face",
+      "start": 10.78,
+      "end": 11.52
     },
     {
-      "word": "Many",
+      "word": "strict",
+      "start": 11.52,
+      "end": 11.9
+    },
+    {
+      "word": "environmental",
       "start": 11.9,
-      "end": 11.91
+      "end": 12.84
     },
     {
-      "word": "origin",
-      "start": 11.9,
-      "end": 12.3
-    },
-    {
-      "word": "-of",
-      "start": 12.3,
-      "end": 12.68
-    },
-    {
-      "word": "-life",
-      "start": 12.68,
-      "end": 12.88
-    },
-    {
-      "word": "biochemists",
-      "start": 12.88,
-      "end": 13.82
-    },
-    {
-      "word": "propose",
-      "start": 13.82,
-      "end": 14.16
-    },
-    {
-      "word": "that",
-      "start": 14.16,
-      "end": 14.56
-    },
-    {
-      "word": "early",
-      "start": 14.56,
-      "end": 14.98
-    },
-    {
-      "word": "probiotic",
-      "start": 14.98,
-      "end": 15.62
-    },
-    {
-      "word": "chemistry",
-      "start": 15.62,
-      "end": 16.12
-    },
-    {
-      "word": "began",
-      "start": 16.12,
-      "end": 16.98
-    },
-    {
-      "word": "inside",
-      "start": 16.98,
-      "end": 17.42
-    },
-    {
-      "word": "warm",
-      "start": 17.42,
-      "end": 18.0
-    },
-    {
-      "word": "mineral",
-      "start": 18.0,
-      "end": 18.42
-    },
-    {
-      "word": "pores",
-      "start": 18.42,
-      "end": 18.82
-    },
-    {
-      "word": "protected",
-      "start": 18.82,
-      "end": 19.38
-    },
-    {
-      "word": "from",
-      "start": 19.38,
-      "end": 19.78
-    },
-    {
-      "word": "harsh",
-      "start": 19.78,
-      "end": 20.1
-    },
-    {
-      "word": "ultraviolet",
-      "start": 20.1,
-      "end": 20.82
-    },
-    {
-      "word": "radiation.",
-      "start": 20.82,
-      "end": 21.86
-    },
-    {
-      "word": "Deep",
-      "start": 22.86,
-      "end": 22.87
-    },
-    {
-      "word": "Sea",
-      "start": 22.86,
-      "end": 23.12
-    },
-    {
-      "word": "vents",
-      "start": 23.12,
-      "end": 23.4
-    },
-    {
-      "word": "offer",
-      "start": 23.4,
-      "end": 23.86
-    },
-    {
-      "word": "a",
-      "start": 23.86,
-      "end": 24.06
-    },
-    {
-      "word": "living",
-      "start": 24.06,
-      "end": 24.34
-    },
-    {
-      "word": "window",
-      "start": 24.34,
-      "end": 24.8
-    },
-    {
-      "word": "into",
-      "start": 24.8,
-      "end": 25.1
-    },
-    {
-      "word": "early",
-      "start": 25.1,
-      "end": 25.54
-    },
-    {
-      "word": "Earth",
-      "start": 25.54,
-      "end": 25.9
-    },
-    {
-      "word": "chemistry.",
-      "start": 25.9,
-      "end": 26.24
+      "word": "scrutiny.",
+      "start": 12.84,
+      "end": 13.52
     }
   ]
 }

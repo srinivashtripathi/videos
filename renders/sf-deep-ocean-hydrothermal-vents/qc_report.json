@@ -1,6 +1,6 @@
 {
   "video_id": "sf-deep-ocean-hydrothermal-vents",
-  "checked_at": "2026-12-26T08:36:03Z",
+  "checked_at": "2026-12-26T15:45:57Z",
   "aspect_ratio": "16:9",
   "target_resolution": "1920x1080",
   "passed": true,
@@ -26,9 +26,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 28.4167,
-      "expected_duration_sec": 28.4,
-      "duration_diff_sec": 0.0167,
+      "actual_duration_sec": 14.3333,
+      "expected_duration_sec": 14.32,
+      "duration_diff_sec": 0.0133,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -46,9 +46,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 26.0833,
-      "expected_duration_sec": 26.118,
-      "duration_diff_sec": 0.0347,
+      "actual_duration_sec": 6.0417,
+      "expected_duration_sec": 6.043,
+      "duration_diff_sec": 0.0013,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -66,9 +66,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 23.7083,
-      "expected_duration_sec": 23.686,
-      "duration_diff_sec": 0.0223,
+      "actual_duration_sec": 7.3333,
+      "expected_duration_sec": 7.344,
+      "duration_diff_sec": 0.0107,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -86,9 +86,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 26.4167,
-      "expected_duration_sec": 26.438,
-      "duration_diff_sec": 0.0213,
+      "actual_duration_sec": 10.2083,
+      "expected_duration_sec": 10.224,
+      "duration_diff_sec": 0.0157,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -106,8 +106,8 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 23.875,
-      "expected_duration_sec": 23.856,
+      "actual_duration_sec": 8.75,
+      "expected_duration_sec": 8.731,
       "duration_diff_sec": 0.019,
       "black_segments": [],
       "checks": {
@@ -126,9 +126,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 24.0,
-      "expected_duration_sec": 24.006,
-      "duration_diff_sec": 0.006,
+      "actual_duration_sec": 7.3333,
+      "expected_duration_sec": 7.323,
+      "duration_diff_sec": 0.0103,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -146,9 +146,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 23.9583,
-      "expected_duration_sec": 23.942,
-      "duration_diff_sec": 0.0163,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.816,
+      "duration_diff_sec": 0.0243,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -166,89 +166,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 27.0,
-      "expected_duration_sec": 26.992,
-      "duration_diff_sec": 0.008,
-      "black_segments": [],
-      "checks": {
-        "resolution_and_aspect": true,
-        "pix_fmt_yuv420p": true,
-        "fps_24": true,
-        "no_black_frames": true,
-        "duration_aligned": true
-      }
-    },
-    {
-      "scene_id": "scene_9",
-      "path": "/home/runner/work/videos/videos/renders/sf-deep-ocean-hydrothermal-vents/graded/scene_9.mp4",
-      "passed": true,
-      "width": 1920,
-      "height": 1080,
-      "pix_fmt": "yuv420p",
-      "fps": 24.0,
-      "actual_duration_sec": 24.875,
-      "expected_duration_sec": 24.88,
-      "duration_diff_sec": 0.005,
-      "black_segments": [],
-      "checks": {
-        "resolution_and_aspect": true,
-        "pix_fmt_yuv420p": true,
-        "fps_24": true,
-        "no_black_frames": true,
-        "duration_aligned": true
-      }
-    },
-    {
-      "scene_id": "scene_10",
-      "path": "/home/runner/work/videos/videos/renders/sf-deep-ocean-hydrothermal-vents/graded/scene_10.mp4",
-      "passed": true,
-      "width": 1920,
-      "height": 1080,
-      "pix_fmt": "yuv420p",
-      "fps": 24.0,
-      "actual_duration_sec": 28.0417,
-      "expected_duration_sec": 28.059,
-      "duration_diff_sec": 0.0173,
-      "black_segments": [],
-      "checks": {
-        "resolution_and_aspect": true,
-        "pix_fmt_yuv420p": true,
-        "fps_24": true,
-        "no_black_frames": true,
-        "duration_aligned": true
-      }
-    },
-    {
-      "scene_id": "scene_11",
-      "path": "/home/runner/work/videos/videos/renders/sf-deep-ocean-hydrothermal-vents/graded/scene_11.mp4",
-      "passed": true,
-      "width": 1920,
-      "height": 1080,
-      "pix_fmt": "yuv420p",
-      "fps": 24.0,
-      "actual_duration_sec": 28.625,
-      "expected_duration_sec": 28.635,
-      "duration_diff_sec": 0.01,
-      "black_segments": [],
-      "checks": {
-        "resolution_and_aspect": true,
-        "pix_fmt_yuv420p": true,
-        "fps_24": true,
-        "no_black_frames": true,
-        "duration_aligned": true
-      }
-    },
-    {
-      "scene_id": "scene_12",
-      "path": "/home/runner/work/videos/videos/renders/sf-deep-ocean-hydrothermal-vents/graded/scene_12.mp4",
-      "passed": true,
-      "width": 1920,
-      "height": 1080,
-      "pix_fmt": "yuv420p",
-      "fps": 24.0,
-      "actual_duration_sec": 28.2083,
-      "expected_duration_sec": 28.187,
-      "duration_diff_sec": 0.0213,
+      "actual_duration_sec": 14.1667,
+      "expected_duration_sec": 14.15,
+      "duration_diff_sec": 0.0167,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -261,7 +181,7 @@
   ],
   "final": {
     "path": "/home/runner/work/videos/videos/renders/sf-deep-ocean-hydrothermal-vents/final.mp4",
-    "duration_sec": 313.208,
+    "duration_sec": 76.958,
     "has_video": true,
     "has_audio": true,
     "width": 1920,
@@ -273,12 +193,12 @@
     "audio_codec": "aac",
     "audio_sample_rate": 48000,
     "audio_channels": 2,
-    "expected_duration_sec": 313.199,
-    "duration_diff_sec": 0.009,
+    "expected_duration_sec": 76.951,
+    "duration_diff_sec": 0.007,
     "black_segments": [],
     "audio_levels": {
-      "mean_volume_db": -27.0,
-      "max_volume_db": -3.0,
+      "mean_volume_db": -26.7,
+      "max_volume_db": -4.1,
       "audible": true
     }
   },
@@ -295,24 +215,20 @@
     "violation_count": 0,
     "violations": [],
     "consecutive_camera_angle_repeats": [],
-    "shots_audited": 12
+    "shots_audited": 8
   },
   "render_backends": {
-    "scene_1": "procedural_documentary:archival_chamber",
-    "scene_2": "procedural_documentary:archival_chamber",
-    "scene_3": "procedural_documentary:orbital_telemetry",
-    "scene_4": "procedural_documentary:archival_chamber",
-    "scene_5": "procedural_documentary:archival_chamber",
-    "scene_6": "procedural_documentary:archival_chamber",
-    "scene_7": "procedural_documentary:archival_chamber",
-    "scene_8": "procedural_documentary:archival_chamber",
-    "scene_9": "procedural_documentary:archival_chamber",
-    "scene_10": "procedural_documentary:orbital_telemetry",
-    "scene_11": "procedural_documentary:archival_chamber",
-    "scene_12": "procedural_documentary:archival_chamber"
+    "scene_1": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_2": "procedural_documentary:orbital_telemetry",
+    "scene_3": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_4": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_5": "procedural_documentary:rain_street_observatory",
+    "scene_6": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_7": "procedural_documentary:orbital_telemetry",
+    "scene_8": "procedural_documentary:oxidized_bronze_artifact"
   },
   "captions": {
-    "cue_count": 103,
+    "cue_count": 26,
     "path": "/home/runner/work/videos/videos/renders/sf-deep-ocean-hydrothermal-vents/captions.srt"
   }
 }
