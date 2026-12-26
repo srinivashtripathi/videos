@@ -673,16 +673,24 @@ def audit_video_artifacts(
         shot_errors.append(f"shots video_id={shots_data.get('video_id')} != {video_id}")
     if shots_data.get("aspect_ratio") != expected_aspect:
         shot_errors.append(f"aspect_ratio={shots_data.get('aspect_ratio')} != {expected_aspect}")
-    if len(shots) != len(scenes):
-        shot_errors.append(f"shots count {len(shots)} != scenes count {len(scenes)}")
+    if len(shots) < len(scenes):
+        shot_errors.append(f"shots count {len(shots)} < scenes count {len(scenes)} (need >= 1 shot per scene)")
+
+    # Verify every scene has at least one shot
+    scene_ids_in_shots = {str(s.get("scene_id")) for s in shots}
+    expected_scene_ids = {f"scene_{i}" for i in range(1, len(scenes) + 1)}
+    missing_scenes = expected_scene_ids - scene_ids_in_shots
+    if missing_scenes:
+        shot_errors.append(f"scenes missing shots: {sorted(missing_scenes)}")
 
     prev_angle: str | None = None
     cast_ids_in_script = {str(c.get("cast_id")) for c in cast if isinstance(c, dict) and c.get("cast_id")}
 
     for idx, shot in enumerate(shots, start=1):
         sid = shot.get("scene_id")
-        if sid != f"scene_{idx}":
-            shot_errors.append(f"idx {idx}: scene_id={sid}")
+        # scene_id must reference a valid scene (multiple shots may share one scene_id)
+        if sid not in expected_scene_ids:
+            shot_errors.append(f"idx {idx}: scene_id={sid} not in expected scenes")
 
         req_shot_fields = {
             "scene_id",
@@ -769,11 +777,16 @@ def audit_video_artifacts(
     clip_metrics: dict[str, Any] = {"raw": {}, "graded": {}, "final": {}}
     render_errors: list[str] = []
 
-    for idx in range(1, len(scenes) + 1):
-        sid = f"scene_{idx}"
-        raw_clip = renders_dir / "raw" / f"{sid}.mp4"
-        graded_clip = renders_dir / "graded" / f"{sid}.mp4"
+    # Iterate over shots (multiple per scene possible) instead of scenes
+    for shot_idx, shot in enumerate(shots, start=1):
+        sid = str(shot.get("scene_id", f"scene_{shot_idx}"))
+        shot_num = int(shot.get("shot_number") or 1)
+        total_shots = int(shot.get("total_shots_in_scene") or 1)
+        shot_suffix = f"{sid}_shot{shot_num}" if total_shots > 1 else sid
+        raw_clip = renders_dir / "raw" / f"{shot_suffix}.mp4"
+        graded_clip = renders_dir / "graded" / f"{shot_suffix}.mp4"
         ts_dur = float(ts_by_scene.get(sid, {}).get("duration_sec", 0.0))
+        shot_dur = float(shot.get("duration_sec") or round(ts_dur / max(1, total_shots), 3))
 
         if not raw_clip.exists():
             render_errors.append(f"Missing raw clip {raw_clip}")
@@ -782,17 +795,17 @@ def audit_video_artifacts(
             vstreams = [s for s in info.get("streams", []) if s.get("codec_type") == "video"]
             dur = float(info.get("format", {}).get("duration", 0.0))
             if not vstreams or dur <= 0.1:
-                render_errors.append(f"Raw clip {sid} missing video stream or invalid duration {dur}")
+                render_errors.append(f"Raw clip {shot_suffix} missing video stream or invalid duration {dur}")
             else:
                 vs0 = vstreams[0]
-                clip_metrics["raw"][sid] = {
+                clip_metrics["raw"][shot_suffix] = {
                     "width": vs0.get("width"),
                     "height": vs0.get("height"),
                     "fps": round(parse_fps(vs0.get("r_frame_rate")), 2),
                     "duration_sec": round(dur, 3),
                 }
-                if ts_dur and abs(dur - ts_dur) > 0.35:
-                    render_errors.append(f"Raw {sid} duration {dur:.2f}s vs timestamps {ts_dur:.2f}s")
+                if shot_dur and abs(dur - shot_dur) > 0.35:
+                    render_errors.append(f"Raw {shot_suffix} duration {dur:.2f}s vs shot duration {shot_dur:.2f}s")
 
         if not graded_clip.exists():
             render_errors.append(f"Missing graded clip {graded_clip}")
@@ -801,7 +814,7 @@ def audit_video_artifacts(
             vstreams = [s for s in info.get("streams", []) if s.get("codec_type") == "video"]
             dur = float(info.get("format", {}).get("duration", 0.0))
             if not vstreams:
-                render_errors.append(f"Graded clip {sid} has no video stream")
+                render_errors.append(f"Graded clip {shot_suffix} has no video stream")
             else:
                 vs0 = vstreams[0]
                 w, h = vs0.get("width"), vs0.get("height")
@@ -809,7 +822,7 @@ def audit_video_artifacts(
                 fps = parse_fps(vs0.get("r_frame_rate"))
                 blacks = detect_black_frames(graded_clip)
                 black_total = sum(b["duration"] for b in blacks)
-                clip_metrics["graded"][sid] = {
+                clip_metrics["graded"][shot_suffix] = {
                     "width": w,
                     "height": h,
                     "pix_fmt": pix,
@@ -818,15 +831,15 @@ def audit_video_artifacts(
                     "black_frames_total_sec": round(black_total, 3),
                 }
                 if (w, h) != (expected_w, expected_h):
-                    render_errors.append(f"Graded {sid} size {w}x{h} != {expected_w}x{expected_h}")
+                    render_errors.append(f"Graded {shot_suffix} size {w}x{h} != {expected_w}x{expected_h}")
                 if pix != "yuv420p":
-                    render_errors.append(f"Graded {sid} pix_fmt={pix} != yuv420p")
+                    render_errors.append(f"Graded {shot_suffix} pix_fmt={pix} != yuv420p")
                 if abs(fps - 24.0) > 0.5:
-                    render_errors.append(f"Graded {sid} fps={fps} != 24")
-                if ts_dur and abs(dur - ts_dur) > 0.35:
-                    render_errors.append(f"Graded {sid} duration {dur:.2f}s vs timestamps {ts_dur:.2f}s")
+                    render_errors.append(f"Graded {shot_suffix} fps={fps} != 24")
+                if shot_dur and abs(dur - shot_dur) > 0.35:
+                    render_errors.append(f"Graded {shot_suffix} duration {dur:.2f}s vs shot duration {shot_dur:.2f}s")
                 if dur > 0 and black_total > 0.5:
-                    render_errors.append(f"Graded {sid} black frames detected: {black_total:.2f}s")
+                    render_errors.append(f"Graded {shot_suffix} black frames detected: {black_total:.2f}s")
 
     # final.mp4
     if not final_path.exists():

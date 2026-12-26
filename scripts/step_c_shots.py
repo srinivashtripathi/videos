@@ -718,6 +718,7 @@ def generate_deterministic_shots(
         env = f"{envs[idx % len(envs)]}, grounded in visual context of {cue}"
         lighting = lights[idx % len(lights)]
         motion = profile["motion"]
+        vd = sc.get("visual_direction") or {}
         shots.append({
             "scene_id": scene_id,
             "camera_angle": angle,
@@ -725,6 +726,11 @@ def generate_deterministic_shots(
             "lighting": lighting,
             "environment": env,
             "motion_prompt": motion,
+            "visual_direction": {
+                "shot_type": vd.get("shot_type") or angle,
+                "camera_movement": vd.get("camera_movement") or "slow_push_in",
+                "visual_focus": vd.get("visual_focus") or cue,
+            },
         })
     return "deterministic_photographic_director", shots
 
@@ -831,6 +837,35 @@ def finalize_shots(
     bank = CATEGORY_VISUAL_BANKS.get(category, CATEGORY_VISUAL_BANKS["world_facts"])
     final_shots: list[dict[str, Any]] = []
     prev_angle: str | None = None
+    shot_counter = 0
+
+    # Shot-style templates used to expand each scene into multiple animated shots.
+    SHOT_EXPANSION = [
+        {
+            "shot_offset": 0,
+            "angle_shift": 0,
+            "lens_shift": 0,
+            "movement": "slow_push_in",
+            "focus_suffix": "— establishing the full scene context",
+        },
+        {
+            "shot_offset": 1,
+            "angle_shift": 2,
+            "lens_shift": 1,
+            "movement": "slow_pull_out",
+            "focus_suffix": "— medium view of the subject in context",
+        },
+        {
+            "shot_offset": 2,
+            "angle_shift": 4,
+            "lens_shift": 2,
+            "movement": "pan_right",
+            "focus_suffix": "— close detail insert of key visual element",
+        },
+    ]
+
+    ANGLE_LIST = list(CAMERA_ANGLES)
+    LENS_LIST = [24, 35, 50, 85]
 
     for idx, sc in enumerate(scenes):
         scene_id = str(sc.get("scene_id") or f"scene_{idx + 1}")
@@ -839,27 +874,43 @@ def finalize_shots(
         if ts_entry is None:
             raise KeyError(f"Missing scene_id '{scene_id}' in audio timestamps.json")
 
-        duration_sec = round(float(ts_entry["duration_sec"]), 3)
+        scene_dur = round(float(ts_entry["duration_sec"]), 3)
+        num_subshots = min(3, max(2, round(scene_dur / 8.0)))  # 2-3 shots per scene
+        per_shot_dur = round(scene_dur / num_subshots, 3)
+
         raw = raw_shots[idx] if idx < len(raw_shots) and isinstance(raw_shots[idx], dict) else {}
+        vd = raw.get("visual_direction") or sc.get("visual_direction") or {}
+        base_angle = str(vd.get("shot_type") or raw.get("camera_angle") or "wide_establishing")
+        base_movement = str(vd.get("camera_movement") or "slow_push_in")
+        base_focus = str(vd.get("visual_focus") or extract_scene_cue(sc))
+        base_lighting = str(sc.get("lighting_mood") or raw.get("lighting") or bank["lightings"][idx % len(bank["lightings"])])
+        base_env = str(raw.get("environment") or bank["environments"][idx % len(bank["environments"])])
 
-        camera_angle = normalize_camera_angle(raw.get("camera_angle"), prev_angle, idx)
-        prev_angle = camera_angle
-        lens_mm = normalize_lens_mm(raw.get("lens_mm"), camera_angle)
-
-        lighting = sanitize_text(
-            str(raw.get("lighting") or bank["lightings"][idx % len(bank["lightings"])])
-        )
-        environment = sanitize_text(
-            str(raw.get("environment") or bank["environments"][idx % len(bank["environments"])])
-        )
-        motion_prompt = sanitize_text(
-            str(raw.get("motion_prompt") or ANGLE_PROFILES[camera_angle]["motion"])
-        )
         shot_cast = build_shot_cast(script_cast, raw.get("character_cast"), idx, category)
 
-        cue = extract_scene_cue(sc)
-        raw_vp = sanitize_text(str(raw.get("visual_prompt") or "")).strip()
-        if len(raw_vp) < 40:
+        for s_idx in range(num_subshots):
+            shot_counter += 1
+            tmpl = SHOT_EXPANSION[s_idx % len(SHOT_EXPANSION)]
+
+            # Rotate camera angle so consecutive shots never repeat
+            angle_idx = (ANGLE_LIST.index(base_angle) if base_angle in ANGLE_LIST else 0) + tmpl["angle_shift"] + s_idx
+            camera_angle = ANGLE_LIST[angle_idx % len(ANGLE_LIST)]
+            if prev_angle is not None and camera_angle.lower() == prev_angle.lower():
+                camera_angle = ANGLE_LIST[(angle_idx + 1) % len(ANGLE_LIST)]
+            prev_angle = camera_angle
+
+            profile = ANGLE_PROFILES[camera_angle]
+            lens_mm = LENS_LIST[(profile["lens_mm"] // 25 + tmpl["lens_shift"] + s_idx) % len(LENS_LIST)]
+            lighting = sanitize_text(f"{base_lighting}, {tmpl['focus_suffix']}")
+            environment = sanitize_text(f"{base_env} ({tmpl['focus_suffix'].strip('— ').strip()})")
+            movement = f"{tmpl['movement']} across {base_focus.lower()}"
+            motion_prompt = sanitize_text(movement)
+
+            shot_dur = round(per_shot_dur, 3)
+            if s_idx == num_subshots - 1:
+                shot_dur = round(scene_dur - (per_shot_dur * (num_subshots - 1)), 3)
+
+            cue = f"{extract_scene_cue(sc)} | sub-shot {s_idx + 1} of {num_subshots}"
             visual_prompt = build_visual_prompt(
                 aspect_ratio=aspect_ratio,
                 camera_angle=camera_angle,
@@ -870,46 +921,35 @@ def finalize_shots(
                 motion_prompt=motion_prompt,
                 scene_cue=cue,
             )
-        else:
-            # Ensure core photorealism cues are always present even in LLM-authored prompts
-            anchors = []
-            low_vp = raw_vp.lower()
-            if "pore" not in low_vp:
-                anchors.append("natural skin pores")
-            if "fabric" not in low_vp and "weave" not in low_vp:
-                anchors.append("authentic fabric weave")
-            if "shadow" not in low_vp:
-                anchors.append("physically accurate shadows")
-            if "dust" not in low_vp and "atmosphere" not in low_vp:
-                anchors.append("subtle atmospheric dust motes")
-            suffix = f", {', '.join(anchors)}" if anchors else ""
-            visual_prompt = sanitize_text(f"{raw_vp}{suffix}")
 
-        raw_neg = raw.get("negative_constraints")
-        if isinstance(raw_neg, list) and raw_neg:
-            cleaned_neg = []
-            for item in raw_neg:
-                s_item = sanitize_text(str(item)).strip()
-                if s_item and not find_forbidden_buzzwords(s_item):
-                    cleaned_neg.append(s_item)
-            negative_constraints = cleaned_neg or list(DEFAULT_NEGATIVE_CONSTRAINTS)
-        else:
-            negative_constraints = list(DEFAULT_NEGATIVE_CONSTRAINTS)
+            raw_neg = raw.get("negative_constraints")
+            if isinstance(raw_neg, list) and raw_neg:
+                cleaned_neg = []
+                for item in raw_neg:
+                    s_item = sanitize_text(str(item)).strip()
+                    if s_item and not find_forbidden_buzzwords(s_item):
+                        cleaned_neg.append(s_item)
+                negative_constraints = cleaned_neg or list(DEFAULT_NEGATIVE_CONSTRAINTS)
+            else:
+                negative_constraints = list(DEFAULT_NEGATIVE_CONSTRAINTS)
 
-        shot_obj = sanitize_obj({
-            "scene_id": scene_id,
-            "scene_number": scene_number,
-            "camera_angle": camera_angle,
-            "lens_mm": lens_mm,
-            "lighting": lighting,
-            "character_cast": shot_cast,
-            "environment": environment,
-            "motion_prompt": motion_prompt,
-            "duration_sec": duration_sec,
-            "visual_prompt": visual_prompt,
-            "negative_constraints": negative_constraints,
-        })
-        final_shots.append(shot_obj)
+            shot_obj = sanitize_obj({
+                "scene_id": scene_id,
+                "scene_number": scene_number,
+                "shot_number": s_idx + 1,
+                "total_shots_in_scene": num_subshots,
+                "camera_angle": camera_angle,
+                "lens_mm": lens_mm,
+                "lighting": lighting,
+                "character_cast": shot_cast,
+                "environment": environment,
+                "motion_prompt": motion_prompt,
+                "duration_sec": shot_dur,
+                "visual_prompt": visual_prompt,
+                "negative_constraints": negative_constraints,
+                "style": raw.get("style") or ("craft_paper" if sc.get("style") == "craft_paper" else None),
+            })
+            final_shots.append(shot_obj)
 
     return final_shots
 

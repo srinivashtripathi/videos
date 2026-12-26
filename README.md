@@ -94,9 +94,13 @@ python3 scripts/run_pipeline.py \
 Before production, the swarm scans YouTube Data API v3 for trending documentary videos across the six channel categories, scores them by velocity, engagement, and dynamic style cues (camera motion, particles, atmosphere, pacing), and writes [`scripts/trend_insights.json`](scripts/trend_insights.json). The recommended topic/category flows into Step A. Falls back to `topics/queue.json` when no API key is configured.
 
 ### Step C — Multi-Angle Shot Planning ([`scripts/step_c_shots.py`](scripts/step_c_shots.py))
+Step A now generates richer scenes (minimum 8, up to 14+ for long-form) each with a `visual_direction` (shot_type, camera_movement, visual_focus, lighting_mood). Step C expands **every scene into 2-3 animated shots** with different camera angles, lens focal lengths (24/35/50/85mm), and camera movements — so a 12-scene documentary produces 24-36 distinct shots/images instead of just 12.
+
 Supports two visual styles:
 - **`craft_paper`** (default): Layered cut-paper craft aesthetic with flat cardstock colors, torn paper edges, visible paper grain, handcrafted papercraft / stop-motion look, and a **scrolling camera** mode (left/right/up/down/zoom) with parallax between background / midground / foreground paper strata. Floating paper-dust particles drift between layers.
 - **`photorealistic`**: Real-world photographic textures (limestone, oxidized bronze, orbital debris, parchment, rain-slicked streets) with natural skin pores, fabric weave, dust/atmosphere, and physically accurate shadows.
+
+Each shot gets its own `visual_prompt` describing the exact frame, camera movement, lighting, and subject — suitable for image-to-video or procedural rendering.
 
 Trend swarm insights (recommended camera techniques, atmosphere, pacing) are applied to shot motion and lighting.
 

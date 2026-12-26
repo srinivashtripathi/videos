@@ -2072,15 +2072,22 @@ def main() -> int:
 
     for idx, shot in enumerate(shots):
         scene_id = str(shot.get("scene_id") or f"scene_{idx + 1}")
+        shot_num = int(shot.get("shot_number") or 1)
         sc_ts = ts_by_scene.get(scene_id) or {}
-        dur = float(sc_ts.get("duration_sec") or shot.get("duration_sec") or 10.0)
+        # Prefer per-shot duration; fall back to scene total / num shots in scene
+        total_shots_in_scene = int(shot.get("total_shots_in_scene") or 1)
+        scene_total_dur = float(sc_ts.get("duration_sec") or 10.0)
+        shot_dur = float(shot.get("duration_sec") or round(scene_total_dur / max(1, total_shots_in_scene), 3))
+        dur = shot_dur
         cum_target += dur
         cum_frames_next = max(cum_frames + 1, int(round(cum_target * 24.0)))
         n_frames = cum_frames_next - cum_frames
         cum_frames = cum_frames_next
 
-        raw_mp4 = raw_dir / f"{scene_id}.mp4"
-        graded_mp4 = graded_dir / f"{scene_id}.mp4"
+        # Unique output path per shot within a scene
+        shot_suffix = f"{scene_id}_shot{shot_num}" if total_shots_in_scene > 1 else scene_id
+        raw_mp4 = raw_dir / f"{shot_suffix}.mp4"
+        graded_mp4 = graded_dir / f"{shot_suffix}.mp4"
 
         backend: str | None = None
         if shot.get("style") == "craft_paper":
@@ -2103,7 +2110,7 @@ def main() -> int:
         scene_wavs.append(wav_path)
         expected_scene_durs.append(dur)
         actual_clip_durs.append(graded_probe["duration_sec"])
-        render_backends[scene_id] = backend
+        render_backends[shot_suffix] = backend
 
     captions_srt = renders_dir / "captions.srt"
     srt_info = build_captions_srt(timestamps_data, script_data, captions_srt)

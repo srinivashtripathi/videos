@@ -681,6 +681,10 @@ function buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, n
       }];
     }
 
+    const shotTypes = ['wide_establishing', 'medium', 'close_up', 'macro', 'tracking', 'low_angle', 'over_shoulder'];
+    const camMoves = ['slow_push_in', 'slow_pull_out', 'pan_left', 'pan_right', 'tilt_up', 'static', 'dolly_forward'];
+    const lightingMoods = ['natural documentary daylight', 'soft overcast daylight', 'golden hour sunlight', 'chiaroscuro dramatic lighting', 'cool blue hour', 'warm tungsten interior'];
+
     scenes.push({
       scene_id: `scene_${n}`,
       scene_number: n,
@@ -688,6 +692,12 @@ function buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, n
       narration,
       citations,
       estimated_duration_sec: perSceneSec,
+      visual_direction: {
+        shot_type: shotTypes[i % shotTypes.length],
+        camera_movement: camMoves[i % camMoves.length],
+        visual_focus: `subject of scene ${n} - ${title}`,
+      },
+      lighting_mood: lightingMoods[i % lightingMoods.length],
       _isUnverifiedCustomTemplate: !(sourceNotes && explicitDate && !neutralityReq) && !sourceNotes,
     });
   }
@@ -732,6 +742,10 @@ function buildCuratedScenes(curatedData, topic, category, numScenes, durationSec
   const totalRemainder = Math.round((durationSec - baseSec * numScenes) * 10) / 10;
   const targetWords = Math.max(18, Math.round((durationSec / numScenes) * 2.4));
 
+  const shotTypes = ['wide_establishing', 'medium', 'close_up', 'macro', 'tracking', 'low_angle', 'over_shoulder'];
+  const camMoves = ['slow_push_in', 'slow_pull_out', 'pan_left', 'pan_right', 'tilt_up', 'static', 'dolly_forward'];
+  const lightingMoods = ['natural documentary daylight', 'soft overcast daylight', 'golden hour sunlight', 'chiaroscuro dramatic lighting', 'cool blue hour', 'warm tungsten interior'];
+
   const scenes = selected.map((sc, idx) => {
     const dur = idx === numScenes - 1
       ? Math.round((baseSec + totalRemainder) * 10) / 10
@@ -743,6 +757,12 @@ function buildCuratedScenes(curatedData, topic, category, numScenes, durationSec
       narration: trimNarrationToWordBudget(sc.narration, targetWords),
       citations: sc.citations.map((c) => ({ ...c })),
       estimated_duration_sec: dur,
+      visual_direction: {
+        shot_type: shotTypes[idx % shotTypes.length],
+        camera_movement: camMoves[idx % camMoves.length],
+        visual_focus: `subject of scene ${idx + 1} - ${sc.title}`,
+      },
+      lighting_mood: lightingMoods[idx % lightingMoods.length],
     };
   });
 
@@ -837,7 +857,7 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
       : 'STRICT FACTUALITY: Cite real institutional sources and concrete verifiable numbers, metrics, or dates in every scene. ') +
     'JSON keys required: ' +
     `character_cast (array of 2-3 objects: {cast_id, role, wardrobe, appearance} with realistic human wardrobe and authentic textures), ` +
-    `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title, narration (~${wordsPerScene} spoken words), citations: [{claim, source, date_or_metric}], estimated_duration_sec: ${perSceneSec}}), ` +
+    `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title, narration (~${wordsPerScene} spoken words), citations: [{claim, source, date_or_metric}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|static|dolly_forward|dolly_backward", visual_focus: "brief description of what fills the frame"}, lighting_mood: "brief lighting description"}}), ` +
     `seo ({title (<=95 chars), description, tags (array), hashtags (array), categoryId: "${meta.youtubeCategoryId}"}).`;
 
   const userPrompt =
@@ -846,6 +866,7 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
     `Target Duration: ${durationSec} seconds across ${numScenes} scenes (~${perSceneSec}s per scene, ~${wordsPerScene} words per scene)\n` +
     (hook ? `Hook context: ${hook}\n` : '') +
     (sourceNotes ? `Reference notes: ${sourceNotes}\n` : '') +
+    'EACH scene needs a rich visual_direction (shot_type, camera_movement, visual_focus) and lighting_mood so a cinematographer can storyboard it. ' +
     'Return valid JSON matching the exact schema.';
 
   const res = await fetch(`${NVIDIA_BASE}/chat/completions`, {
@@ -890,6 +911,8 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
       date_or_metric: String(c?.date_or_metric || ''),
     })) : [],
     estimated_duration_sec: Number(sc.estimated_duration_sec || perSceneSec),
+    visual_direction: sc.visual_direction || { shot_type: 'wide_establishing', camera_movement: 'slow_push_in', visual_focus: `subject of scene ${idx + 1}` },
+    lighting_mood: sc.lighting_mood || 'natural documentary daylight',
   }));
 
   if (normalizedScenes.length !== numScenes) {
@@ -1104,7 +1127,7 @@ async function main() {
   }
 
   const durationSec = Number(args.duration) || Number(selectedQueueEntry?.target_duration_sec) || Number(config?.formats?.longForm?.targetDurationSec) || 300;
-  const numScenes = Math.max(1, Number(args.scenes) || (durationSec >= 180 ? 12 : Math.max(3, Math.round(durationSec / 12))));
+  const numScenes = Math.max(8, Number(args.scenes) || (durationSec >= 180 ? 14 : Math.max(8, Math.round(durationSec / 22))));
   const hook = selectedQueueEntry?.hook || '';
   const sourceNotes = selectedQueueEntry?.source_notes || '';
 
