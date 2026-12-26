@@ -38,6 +38,14 @@ on:
         description: "Kokoro TTS voice ID"
         required: false
         default: "am_michael"
+      style:
+        description: "Visual style: craft_paper (scrolling cut-paper) or photorealistic"
+        required: false
+        default: "craft_paper"
+        type: choice
+        options:
+          - "craft_paper"
+          - "photorealistic"
       burn_captions:
         description: "Burn captions.srt directly into final.mp4"
         required: false
@@ -118,6 +126,22 @@ jobs:
           REPORT=$(echo "$SCAN_OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.reportPath || '')")
           echo "report_path=$REPORT" >> "$GITHUB_OUTPUT"
 
+      - name: "Step 0: YouTube trend scanning swarm — learn dynamic styles from viral docs"
+        id: trend_swarm
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          ARGS=()
+          if [ -n "${{ github.event.inputs.category }}" ]; then
+            ARGS+=(--category "${{ github.event.inputs.category }}")
+          fi
+          OUT=$(python3 scripts/youtube_trend_swarm.py "${ARGS[@]}")
+          echo "$OUT"
+          TOPIC=$(echo "$OUT" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('recommendedTopic',''))")
+          CATEGORY=$(echo "$OUT" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('recommendedCategory','world_facts'))")
+          echo "selected_topic=$TOPIC" >> "$GITHUB_OUTPUT"
+          echo "selected_category=$CATEGORY" >> "$GITHUB_OUTPUT"
+
       - name: "Step A: Draft & verify documentary script (scripts/step_a_draft_verify.mjs)"
         id: step_a
         env:
@@ -126,6 +150,12 @@ jobs:
           ARGS=()
           if [ -n "${{ github.event.inputs.video_id }}" ]; then
             ARGS+=(--video-id "${{ github.event.inputs.video_id }}")
+          fi
+          if [ -z "${{ github.event.inputs.video_id }}" ] && [ -n "${{ steps.trend_swarm.outputs.selected_topic }}" ]; then
+            ARGS+=(--topic "${{ steps.trend_swarm.outputs.selected_topic }}")
+          fi
+          if [ -z "${{ github.event.inputs.category }}" ] && [ -n "${{ steps.trend_swarm.outputs.selected_category }}" ]; then
+            ARGS+=(--category "${{ steps.trend_swarm.outputs.selected_category }}")
           fi
           if [ -n "${{ github.event.inputs.category }}" ]; then
             ARGS+=(--category "${{ github.event.inputs.category }}")
@@ -159,16 +189,17 @@ jobs:
           fi
           python3 scripts/step_b_voiceover.py "${ARGS[@]}"
 
-      - name: "Step C: Multi-angle photorealistic shot plan (scripts/step_c_shots.py)"
+      - name: "Step C: Multi-angle shot plan — craft paper scrolling camera (scripts/step_c_shots.py)"
         id: step_c
         env:
           QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
-          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT"
+          STYLE="${{ github.event.inputs.style || 'craft_paper' }}"
+          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT" --style "$STYLE"
 
-      - name: "Step D: Photorealistic render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
+      - name: "Step D: Craft paper render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
         id: step_d
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}

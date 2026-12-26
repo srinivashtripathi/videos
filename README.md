@@ -29,13 +29,15 @@ Configured in [`channel-config.json`](channel-config.json) and [`niches/top-nich
 ├── topics/
 │   └── queue.json                      # Curated & queued documentary topics keyed by video_id
 ├── scripts/
-│   ├── run_pipeline.py                 # Strict orchestrator: Step A -> Step B -> Step C -> Step D
+│   ├── run_pipeline.py                 # Strict orchestrator: Step 0 -> Step A -> Step B -> Step C -> Step D
+│   ├── youtube_trend_swarm.py          # Step 0: YouTube trend scanning swarm — learns dynamic styles from viral docs
+│   ├── trend_insights.json             # Learned engagement patterns + visual style cues (written by swarm)
 │   ├── step_a_draft_verify.mjs         # Step A: Draft, cite & verify script + initial metadata
 │   ├── step_b_voiceover.py             # Step B: Kokoro ONNX voiceover + faster-whisper alignment
-│   ├── step_c_shots.py                 # Step C: Multi-angle photorealistic shot planner
+│   ├── step_c_shots.py                 # Step C: Multi-angle shot planner (craft_paper scrolling / photorealistic)
 │   ├── step_d_render_qc.py             # Step D: Render, grade, captions, thumbnail, QC
 │   ├── scan-youtube-viral.mjs          # YouTube viral documentary radar (falls back to queue.json)
-│   ├── upload-youtube.py               # Approval-gated YouTube Data API v3 uploader
+│   ├── upload-youtube.py               # QC-gated YouTube Data API v3 uploader (auto-approves on QC pass)
 │   ├── verify_pipeline.py              # End-to-end verification & guardrail audit suite
 │   └── {video_id}.json                 # Generated verified script + citations + character_cast
 ├── audio/
@@ -62,7 +64,7 @@ Configured in [`channel-config.json`](channel-config.json) and [`niches/top-nich
 
 ---
 
-## 3. Strict Pipeline Execution Order (Step A → B → C → D)
+## 3. Strict Pipeline Execution Order (Step 0 → A → B → C → D)
 
 Run the full pipeline using [`scripts/run_pipeline.py`](scripts/run_pipeline.py):
 
@@ -70,10 +72,11 @@ Run the full pipeline using [`scripts/run_pipeline.py`](scripts/run_pipeline.py)
 python3 scripts/run_pipeline.py \
   --category ancient_civilizations \
   --aspect 16:9 \
-  --duration 300
+  --duration 300 \
+  --style craft_paper
 ```
 
-Fast test run (3 scenes, 30 seconds):
+Fast test run (3 scenes, 30 seconds, craft paper scrolling style):
 
 ```bash
 python3 scripts/run_pipeline.py \
@@ -83,27 +86,24 @@ python3 scripts/run_pipeline.py \
   --scenes 3 \
   --duration 30 \
   --aspect 16:9 \
-  --skip-media-api
+  --skip-media-api \
+  --style craft_paper
 ```
 
-### Step-by-Step Breakdown
+### Step 0 — YouTube Trend Scanning Swarm ([`scripts/youtube_trend_swarm.py`](scripts/youtube_trend_swarm.py))
+Before production, the swarm scans YouTube Data API v3 for trending documentary videos across the six channel categories, scores them by velocity, engagement, and dynamic style cues (camera motion, particles, atmosphere, pacing), and writes [`scripts/trend_insights.json`](scripts/trend_insights.json). The recommended topic/category flows into Step A. Falls back to `topics/queue.json` when no API key is configured.
 
-1. **Step A — Draft & Fact Verification** ([`scripts/step_a_draft_verify.mjs`](scripts/step_a_draft_verify.mjs))
-   - Pulls from `topics/queue.json` (or `--topic` / `--category`), generates multi-scene documentary narration (`scene_1` .. `scene_N`), character cast, and citations using `QWEN35B_API_KEY` (NVIDIA NIM) with deterministic factual fallback when offline.
-   - Writes `scripts/{video_id}.json` and initial `renders/{video_id}/metadata.json` (`approval_status: "pending_human_approval"`, `ready_for_upload: false`).
-2. **Step B — Voiceover & Word Alignment** ([`scripts/step_b_voiceover.py`](scripts/step_b_voiceover.py))
-   - Checks `verification_summary.requires_human_review`. **Halts cleanly (exit code 2)** if any scene is flagged unless `--allow-flagged` is explicitly provided.
-   - Synthesizes `audio/{video_id}/{scene_id}.wav` via `kokoro-onnx`, measures exact durations via `soundfile` + `ffprobe`, and aligns word timestamps via `faster-whisper` into `audio/{video_id}/timestamps.json`.
-3. **Step C — Multi-Angle Photorealistic Shot Planner** ([`scripts/step_c_shots.py`](scripts/step_c_shots.py))
-   - Produces `shots/{video_id}/shots.json` matched to exact `duration_sec` from `timestamps.json` via `QWEN35B_API_KEY` or deterministic director fallback.
-4. **Step D — Render, Grade, Captions, Thumbnail & QC** ([`scripts/step_d_render_qc.py`](scripts/step_d_render_qc.py))
-   - Renders `renders/{video_id}/raw/{scene_id}.mp4` via:
-     1. `MEDIA_TOOL_CMD` (if configured in env, receiving shot JSON), else
-     2. `HF_TOKEN` (`huggingface_hub.InferenceClient` with strict photorealistic prompt & negative exclusions), else
-     3. Offline high-detail procedural cinema documentary renderer (real-world textures: limestone ashlar masonry, oxidized bronze patina, orbital debris & starfields, archival parchment chambers, rain-slicked street reflections, optical lab instrumentation).
-   - Upscales & grades every clip into `renders/{video_id}/graded/{scene_id}.mp4` (`1920x1080` for `16:9` or `1080x1920` for `9:16`, `fps=24`, `yuv420p`, subtle film grain, documentary grade).
-   - Builds `renders/{video_id}/captions.srt`, mixes narration with subtle D-Dorian documentary underscore into `renders/{video_id}/final.mp4` (with optional `--burn-captions`), and generates `renders/{video_id}/thumbnail.png` (`1280x720`).
-   - Runs automated QC into `renders/{video_id}/qc_report.json` and updates `renders/{video_id}/metadata.json` while strictly enforcing `approval_status: "pending_human_approval"` and `published: false`.
+### Step C — Multi-Angle Shot Planning ([`scripts/step_c_shots.py`](scripts/step_c_shots.py))
+Supports two visual styles:
+- **`craft_paper`** (default): Layered cut-paper craft aesthetic with flat cardstock colors, torn paper edges, visible paper grain, handcrafted papercraft / stop-motion look, and a **scrolling camera** mode (left/right/up/down/zoom) with parallax between background / midground / foreground paper strata. Floating paper-dust particles drift between layers.
+- **`photorealistic`**: Real-world photographic textures (limestone, oxidized bronze, orbital debris, parchment, rain-slicked streets) with natural skin pores, fabric weave, dust/atmosphere, and physically accurate shadows.
+
+Trend swarm insights (recommended camera techniques, atmosphere, pacing) are applied to shot motion and lighting.
+
+### Step D — Render, Grade, Captions, Thumbnail & QC ([`scripts/step_d_render_qc.py`](scripts/step_d_render_qc.py))
+- **`craft_paper`** renderer: layered cut-paper plates with scrolling camera parallax, paper-grain texture, floating dust particles, and per-layer motion.
+- **`photorealistic`** renderer: multi-layer procedural plates with lens depth-of-field, lighting tints, optical vignette, and camera moves matched to lens focal length (24/35/50/85mm).
+- Both output `1920x1080` (16:9) or `1080x1920` (9:16), `fps=24`, `yuv420p`, with automated QC (ffprobe, blackdetect, volumedetect, SRT validity, thumbnail validity, photorealism audit).
 
 ---
 
@@ -112,7 +112,7 @@ python3 scripts/run_pipeline.py \
 ### Fact & Neutrality Guardrails
 - Scientific measurements, astronomical figures, and archaeological claims require explicit source citations (`claim`, `source`, `date_or_metric`). Uncertain numbers are flagged `verification_flag: "needs_human_review"`.
 - `geopolitical_facts` and `world_history` enforce `neutrality_required: true`, require explicit dates/centuries (`neutrality_status: "neutral_dated"`), and flag loaded or partisan terminology unless neutrally attributed.
-- Step B refuses to synthesize flagged scripts unless `--allow-flagged` is passed; `upload-youtube.py` refuses to publish flagged scripts unless `--human-approved-flagged` is explicitly passed.
+- Step B refuses to synthesize flagged scripts unless `--allow-flagged` is passed; uploads require QC pass (no human approval gate).
 
 ### Photorealism & Multi-Angle Rules
 - **Zero Forbidden Buzzwords:** Prompts and metadata are audited against `3D render`, `Unreal`, `cartoon`, `CGI`, `CGI gloss`, `plastic skin`, `anime`, `stickman`, `Ghibli`, `cel-shaded` (and stylized animation equivalents).

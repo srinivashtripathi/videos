@@ -823,6 +823,311 @@ def _apply_lens_dof(
     return bg_out, mg, fg_out, vignette_strength
 
 
+def _apply_craft_paper_texture(arr: np.ndarray, rng: np.random.Generator, strength: float = 0.06) -> np.ndarray:
+    """Add cardstock paper grain & subtle torn-edge texture to a flat RGB frame."""
+    h, w = arr.shape[:2]
+    # Multi-octave paper grain noise
+    grain = np.zeros((h, w), dtype=np.float32)
+    for scale in (8, 24, 64):
+        gh, gw = max(2, h // scale), max(2, w // scale)
+        grid = rng.uniform(0, 255, size=(gh, gw)).astype(np.uint8)
+        up = np.asarray(Image.fromarray(grid, mode="L").resize((w, h), Image.Resampling.BICUBIC), dtype=np.float32) / 255.0
+        grain += (up - 0.5) * (0.5 ** int(math.log2(scale / 8)))
+    grain = grain / max(1e-6, np.abs(grain).max())
+    arr = arr + grain[:, :, None] * (255.0 * strength)
+    return np.clip(arr, 0, 255).astype(np.uint8)
+
+
+def _build_craft_paper_plates(
+    cw: int,
+    ch: int,
+    shot: dict[str, Any],
+    seed: int,
+) -> tuple[Image.Image, Image.Image, Image.Image, list[tuple[float, float, float, tuple[int, int, int]]]]:
+    """
+    Build layered cut-paper craft plates: background, midground, foreground + dust particles.
+    Flat cardstock colors with torn edges, layered strata, subtle parallax depth.
+    """
+    rng = np.random.default_rng(seed)
+    yy, xx = np.mgrid[0:ch, 0:cw].astype(np.float32)
+    xn = xx / max(1.0, float(cw))
+    yn = yy / max(1.0, float(ch))
+
+    # Soft ambient paper base (off-white cardstock)
+    base_r = 238 + 12 * rng.standard_normal((ch, cw)).astype(np.float32)
+    base_g = 232 + 12 * rng.standard_normal((ch, cw)).astype(np.float32)
+    base_b = 224 + 12 * rng.standard_normal((ch, cw)).astype(np.float32)
+
+    bg = Image.fromarray(np.clip(np.stack([base_r, base_g, base_b], axis=2), 220, 248).astype(np.uint8), mode="RGB").convert("RGBA")
+    mg = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+    fg = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+
+    particles: list[tuple[float, float, float, tuple[int, int, int]]] = []
+
+    env = str(shot.get("environment", "")).lower()
+    lighting = str(shot.get("lighting", "")).lower()
+
+    # Pick a paper palette from lighting cues
+    if any(k in lighting for k in ("warm", "golden", "candle", "sunset", "amber")):
+        paper_tints = [(240, 210, 170), (228, 196, 150), (216, 184, 132), (200, 168, 116)]
+    elif any(k in lighting for k in ("cool", "blue", "indigo", "moon", "night", "twilight")):
+        paper_tints = [(200, 212, 232), (186, 198, 220), (172, 184, 208), (160, 172, 196)]
+    elif any(k in lighting for k in ("overcast", "mist", "diffuse", "fog")):
+        paper_tints = [(214, 218, 222), (202, 206, 210), (190, 194, 198), (178, 182, 186)]
+    else:
+        paper_tints = [(230, 232, 226), (216, 218, 212), (202, 204, 198), (190, 192, 186)]
+
+    bg_tint = paper_tints[int(rng.integers(0, len(paper_tints)))]
+    mg_tint = paper_tints[int(rng.integers(0, len(paper_tints)))]
+    fg_tint = paper_tints[int(rng.integers(0, len(paper_tints)))]
+
+    # Background layer: torn-edge cardstock sheet
+    bd = ImageDraw.Draw(bg, "RGBA")
+    # Soft vignette under the paper sheet for depth
+    vignette = np.clip(1.0 - 0.18 * ((xn - 0.5) ** 2 + (yn - 0.5) ** 2) * 2.0, 0.86, 1.0)[:, :, None]
+    arr = np.asarray(bg, dtype=np.float32)
+    arr[:, :, 0] = np.clip(arr[:, :, 0] * vignette[:, :, 0], 0, 255)
+    arr[:, :, 1] = np.clip(arr[:, :, 1] * vignette[:, :, 1], 0, 255)
+    arr[:, :, 2] = np.clip(arr[:, :, 2] * vignette[:, :, 2], 0, 255)
+    bg = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), mode="RGBA")
+
+    # Midground: torn paper strip with environment hint color
+    mg_arr = np.zeros((ch, cw, 4), dtype=np.float32)
+    strip_h = int(ch * 0.62)
+    strip_y = int(ch * 0.19)
+    # Jagged torn top edge
+    tear_noise = _fbm_noise(ch, cw, rng, scales=(16, 48)) * 0.06
+    tear_line = strip_y + tear_noise * ch
+    tear_mask = (yn >= tear_line / ch).astype(np.float32)
+    mg_arr[:, :, 0] = mg_tint[0]
+    mg_arr[:, :, 1] = mg_tint[1]
+    mg_arr[:, :, 2] = mg_tint[2]
+    mg_arr[:, :, 3] = 245.0 * tear_mask
+    mg = Image.fromarray(np.clip(mg_arr, 0, 255).astype(np.uint8), mode="RGBA")
+
+    # Foreground: torn paper cutout frame + cast silhouette hint
+    fg_arr = np.zeros((ch, cw, 4), dtype=np.float32)
+    # Left/right paper side flaps (torn edges)
+    flap_w = int(cw * 0.09)
+    fg_arr[:, :flap_w, 0] = fg_tint[0]
+    fg_arr[:, :flap_w, 1] = fg_tint[1]
+    fg_arr[:, :flap_w, 2] = fg_tint[2]
+    fg_arr[:, :flap_w, 3] = 235.0
+    fg_arr[:, cw - flap_w:, 0] = fg_tint[0]
+    fg_arr[:, cw - flap_w:, 1] = fg_tint[1]
+    fg_arr[:, cw - flap_w:, 2] = fg_tint[2]
+    fg_arr[:, cw - flap_w:, 3] = 235.0
+    # Bottom paper flap
+    bot_h = int(ch * 0.12)
+    fg_arr[ch - bot_h:, :, 0] = fg_tint[0]
+    fg_arr[ch - bot_h:, :, 1] = fg_tint[1]
+    fg_arr[ch - bot_h:, :, 2] = fg_tint[2]
+    fg_arr[ch - bot_h:, :, 3] = 235.0
+
+    # Add cast figure as a flat paper-cut silhouette in lower center
+    if shot.get("character_cast"):
+        fd = ImageDraw.Draw(fg, "RGBA")
+        cx, foot_y = cw * 0.5, ch * 0.86
+        height = ch * 0.34
+        color = (96, 104, 116, 230)
+        head_r = height * 0.068
+        head_y = foot_y - height + head_r
+        shoulder_y = head_y + head_r * 1.45
+        waist_y = foot_y - height * 0.44
+        hem_y = foot_y - height * 0.18
+        sw = height * 0.145
+        hw = height * 0.165
+        # Head
+        fd.ellipse([cx - head_r * 0.9, head_y - head_r, cx + head_r * 0.9, head_y + head_r], fill=color)
+        # Coat / torso silhouette
+        fd.polygon([
+            (cx - sw * 0.45, shoulder_y - head_r * 0.3),
+            (cx + sw * 0.45, shoulder_y - head_r * 0.3),
+            (cx + sw, shoulder_y + height * 0.04),
+            (cx + hw, hem_y),
+            (cx - hw, hem_y),
+            (cx - sw, shoulder_y + height * 0.04),
+        ], fill=color)
+        # Trousers / boots
+        leg_w = height * 0.048
+        fd.polygon([
+            (cx - hw * 0.65, hem_y),
+            (cx - leg_w * 0.3, hem_y),
+            (cx - leg_w * 0.5, foot_y),
+            (cx - hw * 0.52, foot_y),
+        ], fill=color)
+        fd.polygon([
+            (cx + leg_w * 0.3, hem_y),
+            (cx + hw * 0.65, hem_y),
+            (cx + hw * 0.52, foot_y),
+            (cx + leg_w * 0.5, foot_y),
+        ], fill=color)
+
+    # Paper dust particles floating between layers
+    for _ in range(26):
+        particles.append((
+            float(rng.uniform(0, cw)),
+            float(rng.uniform(0, ch)),
+            float(rng.uniform(1.0, 3.0)),
+            (218, 208, 190),
+        ))
+
+    return bg, mg, fg, particles
+
+
+def render_craft_paper_clip(
+    shot: dict[str, Any],
+    category: str,
+    out_mp4: Path,
+    rw: int,
+    rh: int,
+    n_frames: int,
+    fps: int = 24,
+) -> str:
+    """
+    Layered cut-paper craft paper renderer with scrolling camera mode.
+
+    Visual style: flat cardstock layers, torn edges, visible paper grain,
+    handcrafted papercraft / stop-motion aesthetic.
+    Camera: smooth scrolling (left/right/up/down/zoom) across layered paper
+    strata with parallax between background / midground / foreground.
+    """
+    scene_id = str(shot.get("scene_id", "scene_1"))
+    seed = int.from_bytes(hashlib.sha256(f"{out_mp4.stem}:{scene_id}:craft".encode()).digest()[:4], "big")
+    rng = np.random.default_rng(seed)
+
+    motion = str(shot.get("motion_prompt", "")).lower()
+    lighting = str(shot.get("lighting", ""))
+
+    # Oversample canvas for smooth sub-pixel scrolling
+    cw, ch = int(round(rw * 1.35)), int(round(rh * 1.35))
+    bg_raw, mg_raw, fg_raw, particles = _build_craft_paper_plates(cw, ch, shot, seed)
+
+    bg_np = np.asarray(bg_raw.convert("RGB"), dtype=np.float32)
+    mg_np = np.asarray(mg_raw.convert("RGB"), dtype=np.float32)
+    mg_alpha = (np.asarray(mg_raw)[:, :, 3:4] * (1.0 / 255.0)).astype(np.float32)
+    fg_np = np.asarray(fg_raw.convert("RGB"), dtype=np.float32)
+    fg_alpha = (np.asarray(fg_raw)[:, :, 3:4] * (1.0 / 255.0)).astype(np.float32)
+
+    # Lighting tint
+    r_mult, g_mult, b_mult, _ = _lighting_tint(lighting)
+    color_gain = np.array([r_mult, g_mult, b_mult], dtype=np.float32)[None, None, :]
+
+    out_mp4.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        "ffmpeg", "-y",
+        "-f", "rawvideo",
+        "-vcodec", "rawvideo",
+        "-pix_fmt", "rgb24",
+        "-s", f"{rw}x{rh}",
+        "-r", str(fps),
+        "-i", "-",
+        "-an",
+        "-c:v", "libx264",
+        "-pix_fmt", "yuv420p",
+        "-crf", "18",
+        "-preset", "ultrafast",
+        str(out_mp4),
+    ]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    assert proc.stdin is not None
+
+    dx_max = cw - rw
+    dy_max = ch - rh
+
+    # Determine scroll axis & direction from motion prompt
+    scroll_x = "right" in motion or "left" in motion
+    scroll_y = "down" in motion or "up" in motion
+    scroll_zoom = "zoom" in motion
+
+    for i in range(n_frames):
+        u = i / max(1, n_frames - 1)
+        t = i / float(fps)
+        ease = 0.5 - 0.5 * math.cos(math.pi * u)
+
+        # Scroll offsets with parallax: bg moves least, fg moves most
+        if scroll_x:
+            if "right" in motion:
+                bg_x = int(dx_max * (0.10 + 0.30 * ease))
+                mg_x = int(dx_max * (0.20 + 0.55 * ease))
+                fg_x = int(dx_max * (0.30 + 0.80 * ease))
+            else:
+                bg_x = int(dx_max * (0.70 - 0.30 * ease))
+                mg_x = int(dx_max * (0.55 - 0.20 * ease))
+                fg_x = int(dx_max * (0.40 - 0.15 * ease))
+            bg_y = mg_y = fg_y = dy_max // 2
+        elif scroll_y:
+            if "down" in motion:
+                bg_y = int(dy_max * (0.12 + 0.28 * ease))
+                mg_y = int(dy_max * (0.22 + 0.52 * ease))
+                fg_y = int(dy_max * (0.32 + 0.72 * ease))
+            else:
+                bg_y = int(dy_max * (0.68 - 0.28 * ease))
+                mg_y = int(dy_max * (0.52 - 0.18 * ease))
+                fg_y = int(dy_max * (0.38 - 0.10 * ease))
+            bg_x = mg_x = fg_x = dx_max // 2
+        else:
+            # Gentle drift + slow zoom
+            bg_x = int(dx_max * (0.25 + 0.15 * ease))
+            mg_x = int(dx_max * (0.30 + 0.25 * ease))
+            fg_x = int(dx_max * (0.35 + 0.35 * ease))
+            bg_y = mg_y = fg_y = dy_max // 2
+
+        zoom = 1.0 + (0.06 * ease if scroll_zoom else 0.02 * ease)
+
+        bx0 = max(0, min(dx_max, bg_x))
+        by0 = max(0, min(dy_max, bg_y))
+        mx0 = max(0, min(dx_max, mg_x))
+        my0 = max(0, min(dy_max, mg_y))
+        fx0 = max(0, min(dx_max, fg_x))
+        fy0 = max(0, min(dy_max, fg_y))
+
+        b_slice = bg_np[by0:by0 + rh, bx0:bx0 + rw]
+        m_slice = mg_np[my0:my0 + rh, mx0:mx0 + rw]
+        ma_slice = mg_alpha[my0:my0 + rh, mx0:mx0 + rw]
+        f_slice = fg_np[fy0:fy0 + rh, fx0:fx0 + rw]
+        fa_slice = fg_alpha[fy0:fy0 + rh, fx0:fx0 + rw]
+
+        # Alpha-composite paper layers
+        comp = b_slice * (1.0 - ma_slice) + m_slice * ma_slice
+        comp = comp * (1.0 - fa_slice) + f_slice * fa_slice
+
+        # Lighting tint + paper grain
+        comp = (comp * color_gain)
+        comp = _apply_craft_paper_texture(comp, rng, strength=0.04)
+
+        comp_u8 = np.clip(comp, 14.0, 248.0).astype(np.uint8)
+
+        # Zoom pass
+        if zoom > 1.005:
+            vw = max(2, int(round(rw / zoom)))
+            vh = max(2, int(round(rh / zoom)))
+            zx0 = (rw - vw) // 2
+            zy0 = (rh - vh) // 2
+            frame_img = Image.fromarray(comp_u8[zy0:zy0 + vh, zx0:zx0 + vw], mode="RGB").resize(
+                (rw, rh), Image.Resampling.BILINEAR
+            )
+        else:
+            frame_img = Image.fromarray(comp_u8, mode="RGB")
+
+        # Floating paper dust between layers
+        pd = ImageDraw.Draw(frame_img, "RGBA")
+        for idx_p, (px0, py0, pr, pcol) in enumerate(particles):
+            px = ((px0 + t * (8.0 + (idx_p % 4) * 3.0)) % rw)
+            py = ((py0 - t * (4.0 + (idx_p % 3) * 2.0)) % rh)
+            alpha = int(30 + 26 * (0.5 + 0.5 * math.sin(t * 1.5 + idx_p)))
+            pd.ellipse([px - pr, py - pr, px + pr, py + pr], fill=(*pcol, alpha))
+
+        proc.stdin.write(frame_img.tobytes())
+
+    proc.stdin.close()
+    err = proc.stderr.read() if proc.stderr else b""
+    proc.wait()
+    if proc.returncode != 0:
+        raise RuntimeError(f"FFmpeg craft paper clip encoding failed for {scene_id}: {err.decode('utf-8', 'replace')}")
+    return f"craft_paper_scroll:{scene_id}"
+
+
 def render_procedural_documentary_clip(
     shot: dict[str, Any],
     category: str,
@@ -1778,7 +2083,9 @@ def main() -> int:
         graded_mp4 = graded_dir / f"{scene_id}.mp4"
 
         backend: str | None = None
-        if not args.skip_media_api:
+        if shot.get("style") == "craft_paper":
+            backend = render_craft_paper_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
+        elif not args.skip_media_api:
             backend = try_media_tool_hook(shot, video_id, aspect, raw_w, raw_h, n_frames / 24.0, raw_mp4, n_frames)
             if backend is None:
                 backend = try_huggingface_media(shot, aspect, raw_w, raw_h, raw_mp4, n_frames)

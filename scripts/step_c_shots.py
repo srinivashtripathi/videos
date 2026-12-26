@@ -98,6 +98,142 @@ DEFAULT_NEGATIVE_CONSTRAINTS = [
     "modern anachronistic props in historical scenes",
 ]
 
+CRAFT_PAPER_NEGATIVE_CONSTRAINTS = [
+    "photorealistic",
+    "3d render",
+    "cgi",
+    "unreal engine",
+    "plastic skin",
+    "smooth photorealistic skin",
+    "realistic human",
+    "live action",
+    "cinema camera",
+    "depth of field blur",
+    "bokeh",
+    "film grain",
+    "photograph",
+    "photography",
+]
+
+CRAFT_PAPER_ENVIRONMENTS: dict[str, list[str]] = {
+    "world_facts": [
+        "layered cut-paper ocean trench with deep blue abyss paper layers and white foam wave crests",
+        "stacked paper continents on a textured craft-paper world map with torn-edge coastlines",
+        "paper-craft arctic landscape with white crepe-paper snow and layered iceberg strata",
+        "multi-layer paper canyon with ochre and sienna cardstock ridges and crepe-paper desert scrub",
+    ],
+    "scientific_facts": [
+        "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls",
+        "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench",
+        "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata",
+        "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks",
+    ],
+    "space_facts": [
+        "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets",
+        "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky",
+        "stacked paper moon phases with crater textures cut from grey cardstock and silver paper",
+        "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars",
+    ],
+    "geopolitical_facts": [
+        "cut-paper world map with layered cardstock country borders and torn-edge paper coastlines",
+        "paper-craft port with folded paper shipping containers and blue crepe-paper water layers",
+        "multi-layer paper border fence with barbed-wire paper strips and cardstock watchtowers",
+        "layered paper treaty table with folded paper documents and wax-seal paper circles",
+    ],
+    "world_history": [
+        "cut-paper medieval castle with layered cardstock towers and crepe-paper flags on cardstock hills",
+        "paper-craft printing press with folded paper gears and layered paper bookshelves",
+        "multi-layer paper ancient city with ochre cardstock buildings and paper-tile rooftops",
+        "layered paper battlefield with folded paper soldiers and crepe-paper smoke plumes",
+    ],
+    "ancient_civilizations": [
+        "cut-paper pyramid with layered cardstock stone blocks and crepe-paper desert dunes",
+        "paper-craft ancient temple with folded paper columns and textured craft-paper ruins",
+        "multi-layer paper artifact with cut-paper bronze gears and layered cardstock inscriptions",
+        "layered paper excavation site with cardstock trench grids and paper-sift soil layers",
+    ],
+}
+
+CRAFT_PAPER_LIGHTINGS: dict[str, list[str]] = {
+    "world_facts": [
+        "soft diffused craft-paper studio lighting with gentle shadow under each paper layer",
+        "warm paper-lamp glow from behind layered cut-paper elements",
+        "even flat craft-paper illumination showing cardstock texture and torn edges",
+    ],
+    "scientific_facts": [
+        "bright craft-paper lab lighting with subtle shadows between paper layers",
+        "cool white paper-studio light highlighting cut-paper experiment layers",
+        "flat craft-paper illumination with gentle depth shadows between paper strata",
+    ],
+    "space_facts": [
+        "deep black craft-paper space with backlit paper planet layers and foil star glint",
+        "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow",
+        "flat craft-paper cosmic lighting on layered paper starfield and planet strata",
+    ],
+    "geopolitical_facts": [
+        "neutral craft-paper office lighting with soft shadows under paper map layers",
+        "warm paper-desk lamp glow on layered cut-paper documents and cardstock borders",
+        "flat craft-paper illumination showing torn paper edge textures and layer depth",
+    ],
+    "world_history": [
+        "warm craft-paper candlelight glow on layered paper castle and scroll elements",
+        "soft paper-studio daylight on cut-paper historical scene with gentle layer shadows",
+        "flat craft-paper illumination highlighting cardstock texture and torn paper edges",
+    ],
+    "ancient_civilizations": [
+        "warm craft-paper sunlight on layered paper pyramid and desert dune strata",
+        "soft paper-lamp glow behind cut-paper temple columns and artifact layers",
+        "flat craft-paper illumination showing cardstock block texture and torn paper edges",
+    ],
+}
+
+CRAFT_PAPER_MOTION = {
+    "scroll_left": "Camera scrolls smoothly left-to-right across layered paper craft scene, revealing sequential cut-paper elements with parallax between cardstock strata",
+    "scroll_right": "Camera scrolls smoothly right-to-left across layered paper craft scene, revealing sequential cut-paper elements with parallax between cardstock strata",
+    "scroll_down": "Camera tilts downward scrolling across layered paper craft from top paper layer to bottom cardstock base",
+    "scroll_up": "Camera tilts upward scrolling across layered paper craft from base cardstock to top paper elements",
+    "scroll_zoom": "Camera slowly scrolls and zooms across layered paper craft, pushing in on folded paper details with parallax depth",
+}
+
+CRAFT_PAPER_CAST: dict[str, dict[str, str]] = {
+    "world_facts": {
+        "cast_id": "paper_explorer",
+        "role": "Paper Craft Explorer",
+        "wardrobe": "folded paper jacket and cardstock trousers with crepe-paper texture",
+        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
+    },
+    "scientific_facts": {
+        "cast_id": "paper_scientist",
+        "role": "Paper Craft Scientist",
+        "wardrobe": "folded paper lab coat and cardstock safety glasses with crepe-paper collar",
+        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
+    },
+    "space_facts": {
+        "cast_id": "paper_astronaut",
+        "role": "Paper Craft Astronaut",
+        "wardrobe": "folded paper spacesuit with cardstock helmet and foil visor details",
+        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
+    },
+    "geopolitical_facts": {
+        "cast_id": "paper_diplomat",
+        "role": "Paper Craft Diplomat",
+        "wardrobe": "folded paper suit and cardstock tie with crepe-paper lapels",
+        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
+    },
+    "world_history": {
+        "cast_id": "paper_historian",
+        "role": "Paper Craft Historian",
+        "wardrobe": "folded paper coat and cardstock hat with crepe-paper texture",
+        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
+    },
+    "ancient_civilizations": {
+        "cast_id": "paper_archaeologist",
+        "role": "Paper Craft Archaeologist",
+        "wardrobe": "folded paper field jacket and cardstock boots with crepe-paper texture",
+        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
+    },
+}
+
 FORBIDDEN_BUZZWORD_PATTERNS: list[tuple[str, re.Pattern[str], str]] = [
     ("3D render", re.compile(r"\b3d[-\s]*render(?:ing|ed|s)?\b", re.IGNORECASE), "photographic capture"),
     ("Unreal", re.compile(r"\bunreal(?:\s+engine)?\b", re.IGNORECASE), "real-world optical"),
@@ -559,12 +695,17 @@ def generate_shots_with_qwen(
 def generate_deterministic_shots(
     script_data: dict[str, Any],
     aspect_ratio: str,
+    style: str = "photorealistic",
 ) -> tuple[str, list[dict[str, Any]]]:
     category = str(script_data.get("category") or "world_facts")
+    scenes = script_data.get("scenes") or []
+
+    if style == "craft_paper":
+        return generate_craft_paper_shots(script_data, aspect_ratio)
+
     bank = CATEGORY_VISUAL_BANKS.get(category, CATEGORY_VISUAL_BANKS["world_facts"])
     envs = bank["environments"]
     lights = bank["lightings"]
-    scenes = script_data.get("scenes") or []
 
     shots: list[dict[str, Any]] = []
     prev_angle: str | None = None
@@ -586,6 +727,55 @@ def generate_deterministic_shots(
             "motion_prompt": motion,
         })
     return "deterministic_photographic_director", shots
+
+
+def generate_craft_paper_shots(
+    script_data: dict[str, Any],
+    aspect_ratio: str,
+) -> tuple[str, list[dict[str, Any]]]:
+    """Generate layered cut-paper craft style shots with scrolling camera motion."""
+    category = str(script_data.get("category") or "world_facts")
+    envs = CRAFT_PAPER_ENVIRONMENTS.get(category, CRAFT_PAPER_ENVIRONMENTS["world_facts"])
+    lights = CRAFT_PAPER_LIGHTINGS.get(category, CRAFT_PAPER_LIGHTINGS["world_facts"])
+    cast = CRAFT_PAPER_CAST.get(category, CRAFT_PAPER_CAST["world_facts"])
+    scenes = script_data.get("scenes") or []
+
+    scroll_modes = list(CRAFT_PAPER_MOTION.values())
+    shots: list[dict[str, Any]] = []
+    prev_scroll: str | None = None
+    for idx, sc in enumerate(scenes):
+        scene_id = str(sc.get("scene_id") or f"scene_{idx + 1}")
+        cue = extract_scene_cue(sc)
+
+        # Rotate scroll direction so consecutive shots don't repeat the same motion
+        scroll = scroll_modes[idx % len(scroll_modes)]
+        while prev_scroll is not None and scroll == prev_scroll:
+            scroll = scroll_modes[(idx + 1) % len(scroll_modes)]
+        prev_scroll = scroll
+
+        env = f"{envs[idx % len(envs)]}, grounded in visual context of {cue}"
+        lighting = lights[idx % len(lights)]
+
+        shots.append({
+            "scene_id": scene_id,
+            "camera_angle": "wide establishing",
+            "lens_mm": 35,
+            "lighting": lighting,
+            "environment": env,
+            "motion_prompt": scroll,
+            "style": "craft_paper",
+            "character_cast": [cast],
+            "negative_constraints": list(CRAFT_PAPER_NEGATIVE_CONSTRAINTS),
+            "visual_prompt": (
+                f"Layered cut-paper craft paper scene, {aspect_ratio} documentary frame, "
+                f"{env}. Subjects: {cast['role']} wearing {cast['wardrobe']} "
+                f"({cast['appearance']}). {lighting}. {scroll}. "
+                "Flat paper-cut figures with folded-paper limbs, visible cardstock grain, "
+                "torn paper edges, layered paper strata with gentle parallax depth, "
+                "handcrafted papercraft aesthetic, stop-motion paper animation style."
+            ),
+        })
+    return "deterministic_craft_paper_director", shots
 
 
 def validate_shots_payload(payload: dict[str, Any]) -> None:
@@ -614,10 +804,19 @@ def validate_shots_payload(payload: dict[str, Any]) -> None:
         if not isinstance(shot.get("negative_constraints"), list) or not shot["negative_constraints"]:
             raise ValueError(f"{sid}: empty negative_constraints")
 
-        serialized = json.dumps(shot)
-        hits = find_forbidden_buzzwords(serialized)
+        # Scan text fields for forbidden buzzwords, but exclude negative_constraints
+        # (they intentionally list terms to AVOID, especially for craft_paper style).
+        text_fields = (
+            str(shot.get("camera_angle", "")) + " "
+            + str(shot.get("lighting", "")) + " "
+            + str(shot.get("environment", "")) + " "
+            + str(shot.get("motion_prompt", "")) + " "
+            + str(shot.get("visual_prompt", "")) + " "
+            + json.dumps(shot.get("character_cast", []))
+        )
+        hits = find_forbidden_buzzwords(text_fields)
         if hits:
-            raise ValueError(f"{sid}: forbidden buzzwords found in shot JSON: {hits}")
+            raise ValueError(f"{sid}: forbidden buzzwords found in shot fields: {hits}")
 
 
 def finalize_shots(
@@ -722,6 +921,7 @@ def main() -> int:
     parser.add_argument("--video-id", required=True, help="Video ID matching scripts/{video_id}.json and audio/{video_id}/timestamps.json")
     parser.add_argument("--aspect", default="16:9", choices=["16:9", "9:16"], help="Target aspect ratio (default: 16:9)")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline director without NVIDIA NIM call")
+    parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
     parser.add_argument("--root", default=str(REPO_ROOT), help="Workspace root directory (default: repository root)")
     args = parser.parse_args()
 
@@ -771,9 +971,9 @@ def main() -> int:
                 f"[WARNING] NVIDIA Qwen shot planning failed ({exc}); using deterministic photorealistic director fallback.",
                 file=sys.stderr,
             )
-            generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect)
+            generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect, style=args.style)
     else:
-        generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect)
+        generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect, style=args.style)
 
     final_shots = finalize_shots(
         raw_shots=raw_shots,

@@ -163,7 +163,24 @@ def main() -> int:
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD / HF_TOKEN APIs in Step D")
     parser.add_argument("--skip-align", action="store_true", help="Skip faster-whisper alignment in Step B")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline mode in Step C")
+    parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
+    parser.add_argument("--skip-trend-swarm", action="store_true", help="Skip YouTube trend swarm scan and use queue topic directly")
     args = parser.parse_args()
+
+    # Step 0: YouTube Trend Scanning Swarm — learn dynamic styles from viral docs
+    if not args.skip_trend_swarm:
+        swarm_cmd = [
+            sys.executable,
+            str(REPO_ROOT / "scripts" / "youtube_trend_swarm.py"),
+        ]
+        if args.category:
+            swarm_cmd.extend(["--category", args.category])
+        try:
+            swarm_out = run_step("Step 0 (scripts/youtube_trend_swarm.py)", swarm_cmd)
+        except subprocess.CalledProcessError as exc:
+            print(f"Trend swarm scan failed (exit {exc.returncode}); continuing with queue topic.", file=sys.stderr)
+    else:
+        swarm_out = ""
 
     # Step A: Draft & Verify
     t0 = time.time()
@@ -217,12 +234,13 @@ def main() -> int:
         print(f"Step B exited with code {exc.returncode}", file=sys.stderr)
         return exc.returncode
 
-    # Step C: Multi-Angle Photorealistic Shot Planning
+    # Step C: Multi-Angle Shot Planning (craft_paper or photorealistic)
     step_c_cmd = [
         sys.executable,
         str(REPO_ROOT / "scripts" / "step_c_shots.py"),
         "--video-id", video_id,
         "--aspect", args.aspect,
+        "--style", args.style,
     ]
     if args.offline:
         step_c_cmd.append("--offline")
