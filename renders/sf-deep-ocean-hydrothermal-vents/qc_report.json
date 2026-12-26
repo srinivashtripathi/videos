@@ -1,6 +1,6 @@
 {
   "video_id": "sf-deep-ocean-hydrothermal-vents",
-  "checked_at": "2026-12-26T15:55:34Z",
+  "checked_at": "2026-12-26T16:04:24Z",
   "aspect_ratio": "16:9",
   "target_resolution": "1920x1080",
   "passed": true,
@@ -26,9 +26,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 14.3333,
+      "actual_duration_sec": 14.333,
       "expected_duration_sec": 14.32,
-      "duration_diff_sec": 0.0133,
+      "duration_diff_sec": 0.013,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -66,9 +66,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 7.3333,
+      "actual_duration_sec": 7.333,
       "expected_duration_sec": 7.344,
-      "duration_diff_sec": 0.0107,
+      "duration_diff_sec": 0.011,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -86,9 +86,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 10.2083,
+      "actual_duration_sec": 10.208,
       "expected_duration_sec": 10.224,
-      "duration_diff_sec": 0.0157,
+      "duration_diff_sec": 0.016,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -126,9 +126,9 @@
       "height": 1080,
       "pix_fmt": "yuv420p",
       "fps": 24.0,
-      "actual_duration_sec": 7.3333,
+      "actual_duration_sec": 7.333,
       "expected_duration_sec": 7.323,
-      "duration_diff_sec": 0.0103,
+      "duration_diff_sec": 0.01,
       "black_segments": [],
       "checks": {
         "resolution_and_aspect": true,
@@ -181,7 +181,7 @@
   ],
   "final": {
     "path": "/home/runner/work/videos/videos/renders/sf-deep-ocean-hydrothermal-vents/final.mp4",
-    "duration_sec": 76.958,
+    "duration_sec": 76.957,
     "has_video": true,
     "has_audio": true,
     "width": 1920,
@@ -189,16 +189,16 @@
     "pix_fmt": "yuv420p",
     "video_codec": "h264",
     "fps": 24.0,
-    "display_aspect_ratio": null,
+    "display_aspect_ratio": "16:9",
     "audio_codec": "aac",
     "audio_sample_rate": 48000,
     "audio_channels": 2,
     "expected_duration_sec": 76.951,
-    "duration_diff_sec": 0.007,
+    "duration_diff_sec": 0.006,
     "black_segments": [],
     "audio_levels": {
       "mean_volume_db": -26.7,
-      "max_volume_db": -4.1,
+      "max_volume_db": -4.3,
       "audible": true
     }
   },
@@ -218,14 +218,14 @@
     "shots_audited": 8
   },
   "render_backends": {
-    "scene_1": "procedural_documentary:oxidized_bronze_artifact",
-    "scene_2": "procedural_documentary:orbital_telemetry",
-    "scene_3": "procedural_documentary:oxidized_bronze_artifact",
-    "scene_4": "procedural_documentary:oxidized_bronze_artifact",
-    "scene_5": "procedural_documentary:rain_street_observatory",
-    "scene_6": "procedural_documentary:oxidized_bronze_artifact",
-    "scene_7": "procedural_documentary:orbital_telemetry",
-    "scene_8": "procedural_documentary:oxidized_bronze_artifact"
+    "scene_1": "remotion_threejs_webgl:science_atom_wave",
+    "scene_2": "remotion_threejs_webgl:planetary_orbit",
+    "scene_3": "remotion_threejs_webgl:science_atom_wave",
+    "scene_4": "remotion_threejs_webgl:science_atom_wave",
+    "scene_5": "remotion_threejs_webgl:science_atom_wave",
+    "scene_6": "remotion_threejs_webgl:science_atom_wave",
+    "scene_7": "remotion_threejs_webgl:planetary_orbit",
+    "scene_8": "remotion_threejs_webgl:geopolitical_globe"
   },
   "captions": {
     "cue_count": 26,
