@@ -96,9 +96,6 @@ jobs:
             --ratio "$RATIO"
 
       - name: Generate Kokoro voiceover & word-aligned subtitles
-        env:
-          KOKORO_MODEL_PATH: ${{ env.HOME }}/.cache/kokoro-onnx/kokoro-v1.0.onnx
-          KOKORO_VOICES_PATH: ${{ env.HOME }}/.cache/kokoro-onnx/voices-v1.0.bin
         run: |
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
           python3 scripts/tts-voiceover.py \

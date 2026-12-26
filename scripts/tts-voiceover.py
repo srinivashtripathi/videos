@@ -15,7 +15,7 @@ from pathlib import Path
 import soundfile as sf
 from kokoro_onnx import Kokoro
 
-DEFAULT_MODEL_DIR = Path("/home/antigravity/.cache/kokoro-onnx")
+DEFAULT_MODEL_DIR = Path.home() / ".cache" / "kokoro-onnx"
 MODEL_PATH = Path(os.environ.get("KOKORO_MODEL_PATH", DEFAULT_MODEL_DIR / "kokoro-v1.0.onnx"))
 VOICES_PATH = Path(os.environ.get("KOKORO_VOICES_PATH", DEFAULT_MODEL_DIR / "voices-v1.0.bin"))
 
