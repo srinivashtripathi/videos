@@ -74,7 +74,7 @@ python3 scripts/run_pipeline.py \
   --aspect 16:9 \
   --duration 300 \
   --style craft_paper \
-  --provider wan2_2
+  --model blender
 ```
 
 Fast test run (3 scenes, 30 seconds, craft paper scrolling style):
@@ -89,7 +89,7 @@ python3 scripts/run_pipeline.py \
   --aspect 16:9 \
   --skip-media-api \
   --style craft_paper \
-  --provider procedural
+  --model blender
 ```
 
 ### Step 0 — YouTube Trend Scanning Swarm ([`scripts/youtube_trend_swarm.py`](scripts/youtube_trend_swarm.py))
@@ -107,9 +107,13 @@ Each shot gets its own `visual_prompt` describing the exact frame, camera moveme
 Trend swarm insights (recommended camera techniques, atmosphere, pacing) are applied to shot motion and lighting.
 
 ### Step D — Render, Grade, Captions, Thumbnail & QC ([`scripts/step_d_render_qc.py`](scripts/step_d_render_qc.py))
-- **`craft_paper`** renderer: layered cut-paper plates with scrolling camera parallax, paper-grain texture, floating dust particles, and per-layer motion.
-- **`photorealistic`** renderer: multi-layer procedural plates with lens depth-of-field, lighting tints, optical vignette, and camera moves matched to lens focal length (24/35/50/85mm).
-- Both output `1920x1080` (16:9) or `1080x1920` (9:16), `fps=24`, `yuv420p`, with automated QC (ffprobe, blackdetect, volumedetect, SRT validity, thumbnail validity, photorealism audit).
+Select a 2D animation backend with `--model`:
+
+- **`blender`** (default): Blender Grease Pencil 2D animation — bright white background, flat paper cutout characters with thick black outlines, drop shadows, hand that moves pieces, floating confetti, stop-motion camera jitter. Common Craft style.
+- **`unreal`**: Unreal Engine Paper2D — sprite-based flipbook animation, skeletal animation, Sequencer cinematic camera, UMG paper title strips.
+- **`anima`**: RunningHub AI rh-anima-aestheticv1.0-unet text-to-video model — anime/illustration style 2B parameter UNET model for stylized animated clips (requires `RUNNINGHUB_API_KEY`).
+
+All backends output `1920x1080` (16:9) or `1080x1920` (9:16), `fps=24`, `yuv420p`, with automated QC (ffprobe, blackdetect, volumedetect, SRT validity, thumbnail validity, photorealism audit).
 
 ### Step E — Assemble with Transitions & Beat Sync ([`scripts/step_e_assemble.py`](scripts/step_e_assemble.py))
 - VideoEditor assembles all rendered clips with transitions: crossfade, wipe_left, wipe_right, slide_left, slide_right, fade, zoom.

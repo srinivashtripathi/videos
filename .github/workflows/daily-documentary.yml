@@ -46,18 +46,15 @@ on:
         options:
           - "craft_paper"
           - "photorealistic"
-      provider:
-        description: "Video generation backend: procedural, wan2_2, cogvideox, hunyuanvideo, svd, huggingface"
+      model:
+        description: "2D animation backend: blender (Grease Pencil), unreal (Paper2D), anima (RunningHub text-to-video)"
         required: false
-        default: "procedural"
+        default: "blender"
         type: choice
         options:
-          - "procedural"
-          - "wan2_2"
-          - "cogvideox"
-          - "hunyuanvideo"
-          - "svd"
-          - "huggingface"
+          - "blender"
+          - "unreal"
+          - "anima"
       burn_captions:
         description: "Burn captions.srt directly into final.mp4"
         required: false
@@ -209,22 +206,22 @@ jobs:
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
           STYLE="${{ github.event.inputs.style || 'craft_paper' }}"
-          PROVIDER="${{ github.event.inputs.provider || 'procedural' }}"
-          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT" --style "$STYLE" --provider "$PROVIDER"
+          MODEL="${{ github.event.inputs.model || 'blender' }}"
+          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT" --style "$STYLE" --model "$MODEL"
 
       - name: "Step D: Craft paper render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
         id: step_d
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          VIDEO_API_KEY: ${{ secrets.VIDEO_API_KEY }}
-          VIDEO_MODEL: ${{ secrets.VIDEO_MODEL || '' }}
-          VIDEO_BASE_URL: ${{ secrets.VIDEO_BASE_URL || '' }}
+          BLENDER_EXECUTABLE: ${{ secrets.BLENDER_EXECUTABLE || '' }}
+          UNREAL_ENGINE_PATH: ${{ secrets.UNREAL_ENGINE_PATH || '' }}
+          RUNNINGHUB_API_KEY: ${{ secrets.RUNNINGHUB_API_KEY || '' }}
+          RUNNINGHUB_BASE_URL: ${{ secrets.RUNNINGHUB_BASE_URL || 'https://www.runninghub.ai' }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
-          PROVIDER="${{ github.event.inputs.provider || 'procedural' }}"
-          ARGS=(--video-id "$VID" --aspect "$ASPECT" --provider "$PROVIDER")
+          MODEL="${{ github.event.inputs.model || 'blender' }}"
+          ARGS=(--video-id "$VID" --aspect "$ASPECT" --model "$MODEL")
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
             ARGS+=(--burn-captions)
           fi

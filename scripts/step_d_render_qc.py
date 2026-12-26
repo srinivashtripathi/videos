@@ -41,8 +41,10 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-# Video generation backend — supports Wan2.2, CogVideoX, HunyuanVideo, SVD, HF
-from video_backend import VideoBackend
+# 2D Animation backends: Blender Grease Pencil and Unreal Engine Paper2D
+from blender_2d_animation import Blender2DAnimator
+from unreal_2d_animation import Unreal2DAnimator
+from anima_model_backend import AnimaModelBackend
 
 FORBIDDEN_BUZZWORDS = [
     "3d render",
@@ -75,11 +77,6 @@ FORBIDDEN_BUZZWORDS = [
 FORBIDDEN_PATTERNS = [
     (term, re.compile(r"\b" + re.escape(term) + r"\b", re.IGNORECASE))
     for term in FORBIDDEN_BUZZWORDS
-]
-
-HF_IMAGE_MODELS = [
-    "black-forest-labs/FLUX.1-schnell",
-    "stabilityai/stable-diffusion-xl-base-1.0",
 ]
 
 FONT_BOLD_CANDIDATES = [
@@ -2122,7 +2119,7 @@ def main() -> int:
     parser.add_argument("--aspect", choices=["16:9", "9:16"], default=None, help="Target aspect ratio (default: from shots.json or 16:9)")
     parser.add_argument("--burn-captions", action="store_true", help="Burn captions.srt directly into final.mp4 video frames")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
-    parser.add_argument("--provider", default="procedural", choices=["procedural", "wan2_2", "cogvideox", "hunyuanvideo", "svd", "huggingface"], help="Video generation backend (default: procedural)")
+    parser.add_argument("--model", default="blender", choices=["blender", "unreal", "anima"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D), anima (RunningHub text-to-video) (default: blender)")
     args = parser.parse_args()
 
     video_id = args.video_id.strip()
@@ -2150,6 +2147,9 @@ def main() -> int:
         "ready_for_upload": False,
         "published": False,
     }
+
+    # Use model from CLI flag, or fall back to shots.json metadata
+    args.model = args.model or shots_data.get("model", "blender")
 
     aspect = args.aspect or str(shots_data.get("aspect_ratio") or "16:9")
     if aspect not in ("16:9", "9:16"):
@@ -2198,45 +2198,65 @@ def main() -> int:
         raw_mp4 = raw_dir / f"{shot_suffix}.mp4"
         graded_mp4 = graded_dir / f"{shot_suffix}.mp4"
 
-        # Initialize video backend for model-based generation
-        video_backend = VideoBackend(
-            provider=args.provider,
-            model=os.environ.get("VIDEO_MODEL", ""),
-            base_url=os.environ.get("VIDEO_BASE_URL", ""),
-        )
+        # Initialize 2D animation backends: Blender Grease Pencil, Unreal Engine Paper2D, and Anima model
+        blender_animator = Blender2DAnimator(REPO_ROOT)
+        unreal_animator = Unreal2DAnimator(REPO_ROOT)
+        anima_backend = AnimaModelBackend()
+
+        # Order backends based on user preference
+        selected_model = args.model
+        backend_order = ["blender", "unreal", "anima"]
+        if selected_model in backend_order:
+            backend_order.remove(selected_model)
+            backend_order.insert(0, selected_model)
 
         backend: str | None = None
-        if args.provider != "procedural" and video_backend.supports_image_to_video():
-            # Use real generative video model (image-to-video from shot visual prompt)
-            # First generate a still image from the prompt, then animate to video
-            still_path = raw_mp4.with_suffix(".still.png")
-            # Use the visual_prompt as the image generation prompt
-            visual_prompt = str(shot.get("visual_prompt", ""))
+
+        for model_name in backend_order:
             try:
-                from huggingface_hub import InferenceClient
-                hf_client = InferenceClient(api_key=os.environ.get("HF_TOKEN", ""))
-                img = hf_client.text_to_image(
-                    visual_prompt,
-                    model="black-forest-labs/FLUX.1-schnell",
-                    width=raw_w,
-                    height=raw_h,
-                )
-                img.save(still_path)
-                backend = video_backend.generate(
-                    prompt=visual_prompt,
-                    negative_prompt=str(shot.get("negative_constraints", [""])[0] if shot.get("negative_constraints") else ""),
-                    duration_sec=n_frames / 24.0,
-                    width=raw_w,
-                    height=raw_h,
-                    fps=24,
-                    image_path=str(still_path),
-                    output_path=str(raw_mp4),
-                )
-                still_path.unlink(missing_ok=True)
+                if model_name == "blender":
+                    backend = blender_animator.animate_shot(
+                        shot=shot,
+                        category=category,
+                        out_mp4=raw_mp4,
+                        rw=raw_w,
+                        rh=raw_h,
+                        n_frames=n_frames,
+                        fps=24,
+                    )
+                elif model_name == "unreal":
+                    backend = unreal_animator.animate_shot(
+                        shot=shot,
+                        category=category,
+                        out_mp4=raw_mp4,
+                        rw=raw_w,
+                        rh=raw_h,
+                        n_frames=n_frames,
+                        fps=24,
+                    )
+                elif model_name == "anima":
+                    if anima_backend.is_available():
+                        backend = anima_backend.generate(
+                            prompt=str(shot.get("visual_prompt", "")),
+                            negative_prompt=str(shot.get("negative_constraints", [""])[0] if shot.get("negative_constraints") else ""),
+                            duration_sec=n_frames / 24.0,
+                            width=raw_w,
+                            height=raw_h,
+                            fps=24,
+                            output_path=str(raw_mp4),
+                        )
+                    else:
+                        print(f"[Step D] Anima model not available (no RUNNINGHUB_API_KEY), skipping.")
+                        backend = None
+                
+                if backend:
+                    print(f"[Step D] Rendered with backend: {model_name}")
+                    break
             except Exception as exc:  # noqa: BLE001
-                print(f"[Step D] Image generation failed ({exc}); falling back to procedural.")
+                print(f"[Step D] {model_name} failed ({exc}); trying next backend.")
                 backend = None
 
+        # Fallback to procedural craft paper renderer
         if backend is None:
             if shot.get("style") == "craft_paper":
                 backend = render_craft_paper_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
