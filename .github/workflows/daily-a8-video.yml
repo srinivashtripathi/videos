@@ -83,18 +83,24 @@ jobs:
           echo "ep_id=$EP_ID" >> "$GITHUB_OUTPUT"
           echo "topic=$TOPIC_STR" >> "$GITHUB_OUTPUT"
 
+      - name: Generate A8 script, scene prompts & YouTube SEO via Qwen (NVIDIA NIM)
+        env:
+          QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
+        run: |
+          EP_DIR="${{ steps.topic.outputs.ep_dir }}"
+          TOPIC="${{ steps.topic.outputs.topic }}"
+          RATIO="${{ github.event.inputs.ratio || '16:9' }}"
+          node scripts/generate-qwen-plan.mjs \
+            --episode-dir "$EP_DIR" \
+            --topic "$TOPIC" \
+            --ratio "$RATIO"
+
       - name: Generate Kokoro voiceover & word-aligned subtitles
         env:
           KOKORO_MODEL_PATH: ${{ env.HOME }}/.cache/kokoro-onnx/kokoro-v1.0.onnx
           KOKORO_VOICES_PATH: ${{ env.HOME }}/.cache/kokoro-onnx/voices-v1.0.bin
         run: |
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
-          TOPIC="${{ steps.topic.outputs.topic }}"
-          cat > "$EP_DIR/script.txt" <<EOF
-          Most people scroll right past this: $TOPIC.
-          Here is the hidden mechanism that actually drives it.
-          Once you see how it works, you will never look at it the same way again.
-          EOF
           python3 scripts/tts-voiceover.py \
             --text-file "$EP_DIR/script.txt" \
             --out "$EP_DIR/renders/voiceover.wav" \
@@ -106,25 +112,25 @@ jobs:
           API_MART_KEY: ${{ secrets.API_MART_KEY }}
         run: |
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
-          TOPIC="${{ steps.topic.outputs.topic }}"
           RATIO="${{ github.event.inputs.ratio || '16:9' }}"
-          CHAR="One original hand-inked stick figure animated within a painted 2D Studio Ghibli gouache scene. Simple pale ivory circle head, two tiny solid black dot eyes, one short black mouth stroke, plain ivory cheeks, thin-line connected torso and Y-shaped hip, sky-blue work vest and navy scarf."
-          ART="Full-bleed hand-inked 2D cel animation, warm sunlit gouache scenery with delicate dry-brush grain, hard-edged cel shadows, edge-to-edge picture, no borders or text."
-
-          node scripts/generate-a8-apimart.mjs \
-            --prompt "$CHAR $ART SCENE: Opening visual hook for $TOPIC. The stick figure notices a striking clue in a sunlit room, pauses, and leans in." \
-            --aspect "$RATIO" --resolution 720p --duration 6 \
-            --output "$EP_DIR/renders/a8_clips/clip1.mp4"
-
-          node scripts/generate-a8-apimart.mjs \
-            --prompt "$CHAR $ART SCENE: Action beat explaining $TOPIC. The stick figure walks around a wooden desk and interacts with a clear visual prop showing cause and effect." \
-            --aspect "$RATIO" --resolution 720p --duration 6 \
-            --output "$EP_DIR/renders/a8_clips/clip2.mp4"
-
-          node scripts/generate-a8-apimart.mjs \
-            --prompt "$CHAR $ART SCENE: Resolution for $TOPIC. The stick figure steps back calmly, sets things in order, and turns toward camera with a tiny satisfied smile." \
-            --aspect "$RATIO" --resolution 720p --duration 6 \
-            --output "$EP_DIR/renders/a8_clips/clip3.mp4"
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const { execFileSync } = require('child_process');
+            const plan = JSON.parse(fs.readFileSync(path.join('$EP_DIR', 'episode_plan.json'), 'utf8'));
+            plan.clips.forEach((prompt, idx) => {
+              const out = path.join('$EP_DIR', 'renders', 'a8_clips', 'clip' + (idx + 1) + '.mp4');
+              execFileSync('node', [
+                'scripts/generate-a8-apimart.mjs',
+                '--prompt', prompt,
+                '--reference', 'assets/a8/coastal-courier-style.jpg',
+                '--aspect', '$RATIO',
+                '--resolution', '720p',
+                '--duration', '6',
+                '--output', out
+              ], { stdio: 'inherit' });
+            });
+          "
 
       - name: Assemble final A8 MP4 with voiceover and captions
         run: |
@@ -139,7 +145,7 @@ jobs:
             --out "$EP_DIR/renders/final-a8.mp4"
           node scripts/daily-pipeline.mjs mark --episode "${{ steps.topic.outputs.ep_id }}" --status rendered
 
-      - name: Post video to YouTube (when OAuth secrets are configured)
+      - name: Post SEO-optimized video to YouTube
         if: ${{ secrets.YOUTUBE_CLIENT_ID != '' && secrets.YOUTUBE_CLIENT_SECRET != '' && secrets.YOUTUBE_REFRESH_TOKEN != '' }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -147,15 +153,9 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
-          TOPIC="${{ steps.topic.outputs.topic }}"
-          RATIO="${{ github.event.inputs.ratio || '16:9' }}"
-          TAG_EXTRA=""
-          if [ "$RATIO" = "9:16" ]; then TAG_EXTRA=",Shorts"; fi
           python3 scripts/upload-youtube.py \
             --video "$EP_DIR/renders/final-a8.mp4" \
-            --title "$TOPIC" \
-            --description "Animated in Studio Ghibli stickman style. #animation #stickman #explainer" \
-            --tags "stickman,animation,studio ghibli,viral,explainer$TAG_EXTRA" \
+            --seo-json "$EP_DIR/seo.json" \
             --privacy "${{ github.event.inputs.privacy || 'public' }}"
           node scripts/daily-pipeline.mjs mark --episode "${{ steps.topic.outputs.ep_id }}" --status published
 
@@ -166,6 +166,7 @@ jobs:
           path: |
             ${{ steps.topic.outputs.ep_dir }}/renders/final-a8.mp4
             ${{ steps.topic.outputs.ep_dir }}/renders/voiceover.srt
+            ${{ steps.topic.outputs.ep_dir }}/seo.json
             ${{ steps.topic.outputs.ep_dir }}/brief.json
             ${{ steps.viral.outputs.report_path }}
 
@@ -173,6 +174,6 @@ jobs:
         run: |
           git config user.name "Daily Stickman Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add episodes/history.json episodes/viral-radar-*.json episodes/*/brief.json episodes/*/production-prompt.md
+          git add episodes/history.json episodes/viral-radar-*.json episodes/*/brief.json episodes/*/production-prompt.md episodes/*/seo.json episodes/*/episode_plan.json
           git diff --cached --quiet || git commit -m "chore: twice-daily A8 episode ${{ steps.topic.outputs.ep_id }}"
           git push
