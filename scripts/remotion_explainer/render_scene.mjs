@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { bundle } from '@remotion/bundler';
-import { renderMedia, selectComposition } from '@remotion/renderer';
+import { ensureBrowser, renderMedia, selectComposition } from '@remotion/renderer';
 
 function parseArgs(argv) {
   const args = {};
@@ -45,7 +45,10 @@ async function main() {
     height,
   };
 
-  const browserExecutable = process.env.REMOTION_CHROME_PATH || (fs.existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined);
+  const browserExecutable = process.env.REMOTION_CHROME_PATH || undefined;
+  if (!browserExecutable) {
+    await ensureBrowser();
+  }
 
   const composition = await selectComposition({
     serveUrl: bundleDir,
