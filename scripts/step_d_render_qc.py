@@ -1783,6 +1783,41 @@ def main() -> int:
             if backend is None:
                 backend = try_huggingface_media(shot, aspect, raw_w, raw_h, raw_mp4, n_frames)
         if backend is None:
+            remotion_script = REPO_ROOT / "scripts" / "remotion_explainer" / "render_scene.mjs"
+            remotion_modules = REPO_ROOT / "scripts" / "remotion_explainer" / "node_modules"
+            node_bin = subprocess.run(["which", "node"], capture_output=True, text=True).stdout.strip()
+            if node_bin and remotion_script.exists() and remotion_modules.exists():
+                sc_meta = next((s for s in (script_data.get("scenes") or []) if str(s.get("scene_id")) == scene_id), {})
+                remotion_spec_path = raw_dir / f"{scene_id}.remotion.json"
+                arch_map = {
+                    "orbital_telemetry": "planetary_orbit",
+                    "bronze_mechanism": "mechanical_gears",
+                    "limestone_monument": "ancient_monument",
+                    "archival_chamber": "geopolitical_globe",
+                    "rain_street": "geopolitical_globe",
+                    "optical_lab": "science_atom_wave",
+                }
+                rig_type = str(shot.get("rig_type") or _classify_archetype(shot, category))
+                rig_type = arch_map.get(rig_type, rig_type)
+                remotion_spec = {
+                    "scene_id": scene_id,
+                    "title": str(sc_meta.get("title") or metadata.get("title") or scene_id),
+                    "category_label": category.replace("_", " ").upper(),
+                    "rig_type": rig_type,
+                    "key_labels": shot.get("key_labels") or [scene_id.upper()],
+                    "camera_angle": shot.get("camera_angle", "wide establishing"),
+                    "lens_mm": shot.get("lens_mm", 35),
+                    "duration_sec": n_frames / 24.0,
+                    "aspect_ratio": aspect,
+                }
+                remotion_spec_path.write_text(json.dumps(remotion_spec, indent=2), encoding="utf-8")
+                proc = subprocess.run(
+                    [node_bin, str(remotion_script), "--shot-json", str(remotion_spec_path), "--out-mp4", str(raw_mp4)],
+                    capture_output=True, text=True, timeout=300,
+                )
+                if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
+                    backend = f"remotion_threejs_webgl:{rig_type}"
+        if backend is None:
             blender_bin = subprocess.run(["which", "blender"], capture_output=True, text=True).stdout.strip()
             blender_script = REPO_ROOT / "scripts" / "blender_explainer.py"
             if blender_bin and blender_script.exists():
