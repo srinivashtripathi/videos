@@ -1,0 +1,318 @@
+{
+  "video_id": "wf-svalbard-global-seed-vault",
+  "checked_at": "2026-12-26T06:39:30Z",
+  "aspect_ratio": "16:9",
+  "target_resolution": "1920x1080",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 28.75,
+      "expected_duration_sec": 28.742,
+      "duration_diff_sec": 0.008,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 26.0,
+      "expected_duration_sec": 25.99,
+      "duration_diff_sec": 0.01,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 25.2083,
+      "expected_duration_sec": 25.243,
+      "duration_diff_sec": 0.0347,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_4.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 24.3333,
+      "expected_duration_sec": 24.326,
+      "duration_diff_sec": 0.0073,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_5.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 27.0833,
+      "expected_duration_sec": 27.078,
+      "duration_diff_sec": 0.0053,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_6.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 24.6667,
+      "expected_duration_sec": 24.667,
+      "duration_diff_sec": 0.0003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_7.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 25.5,
+      "expected_duration_sec": 25.499,
+      "duration_diff_sec": 0.001,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_8.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 21.7917,
+      "expected_duration_sec": 21.787,
+      "duration_diff_sec": 0.0047,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_9.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 26.8333,
+      "expected_duration_sec": 26.843,
+      "duration_diff_sec": 0.0097,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_10.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 24.5417,
+      "expected_duration_sec": 24.539,
+      "duration_diff_sec": 0.0027,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_11.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 21.0,
+      "expected_duration_sec": 20.976,
+      "duration_diff_sec": 0.024,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/graded/scene_12.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 23.3333,
+      "expected_duration_sec": 23.344,
+      "duration_diff_sec": 0.0107,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/final.mp4",
+    "duration_sec": 299.041,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": null,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 299.034,
+    "duration_diff_sec": 0.007,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -26.8,
+      "max_volume_db": -3.0,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 12
+  },
+  "render_backends": {
+    "scene_1": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_2": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_3": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_4": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_5": "procedural_documentary:rain_street_observatory",
+    "scene_6": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_7": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_8": "procedural_documentary:limestone_monument",
+    "scene_9": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_10": "procedural_documentary:oxidized_bronze_artifact",
+    "scene_11": "procedural_documentary:orbital_telemetry",
+    "scene_12": "procedural_documentary:limestone_monument"
+  },
+  "captions": {
+    "cue_count": 101,
+    "path": "/home/runner/work/videos/videos/renders/wf-svalbard-global-seed-vault/captions.srt"
+  }
+}

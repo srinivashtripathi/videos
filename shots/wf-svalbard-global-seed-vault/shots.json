@@ -1,0 +1,398 @@
+{
+  "video_id": "wf-svalbard-global-seed-vault",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "archivist_lead",
+          "role": "Nordic Seed Vault Archivist",
+          "wardrobe": "Insulated navy arctic parka over grey wool sweater, gloved hands",
+          "appearance": "Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of An Arctic Mountain Vault at 78 Degrees North \u2014 Feb 26, 2008; >1.3M samples \u2014 On the Norwegian island of Spitsbergen at 78 degrees north latitude, a concrete portal cuts straight into Plataberget mountain",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 28.742,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: An Arctic Mountain Vault at 78 Degrees North \u2014 Feb 26, 2008; >1.3M samples \u2014 On the Norwegian island of Spitsbergen at 78 degrees north latitude, a concrete portal cuts straight into Plataberget mountain. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of An Arctic Mountain Vault at 78 Degrees North \u2014 Feb 26, 2008; >1.3M samples \u2014 On the Norwegian island of Spitsbergen at 78 degrees north latitude, a concrete portal cuts straight into Plataberget mountain. Subjects: Nordic Seed Vault Archivist wearing Insulated navy arctic parka over grey wool sweater, gloved hands (Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Why the Permafrost Location Was Chosen \u2014 130 m depth; 78 deg N \u2014 Engineers selected Svalbard after evaluating seismic stability, aviation access, and natural subzero geology across Europe",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 25.99,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Why the Permafrost Location Was Chosen \u2014 130 m depth; 78 deg N \u2014 Engineers selected Svalbard after evaluating seismic stability, aviation access, and natural subzero geology across Europe. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Why the Permafrost Location Was Chosen \u2014 130 m depth; 78 deg N \u2014 Engineers selected Svalbard after evaluating seismic stability, aviation access, and natural subzero geology across Europe. Subjects: Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "archivist_lead",
+          "role": "Nordic Seed Vault Archivist",
+          "wardrobe": "Insulated navy arctic parka over grey wool sweater, gloved hands",
+          "appearance": "Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Inside the Minus 18 Degree Storage Chambers \u2014 -18 C storage temperature \u2014 Mechanical cooling units drop the interior air temperature to minus 18 degrees Celsius to slow cellular metabolism inside dormant seeds",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 25.243,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Inside the Minus 18 Degree Storage Chambers \u2014 -18 C storage temperature \u2014 Mechanical cooling units drop the interior air temperature to minus 18 degrees Celsius to slow cellular metabolism inside dormant seeds. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Inside the Minus 18 Degree Storage Chambers \u2014 -18 C storage temperature \u2014 Mechanical cooling units drop the interior air temperature to minus 18 degrees Celsius to slow cellular metabolism inside dormant seeds. Subjects: Nordic Seed Vault Archivist wearing Insulated navy arctic parka over grey wool sweater, gloved hands (Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of How the Black-Box Ownership System Works \u2014 >100 depositing nations \u2014 The vault operates strictly under a black-box deposit agreement modeled on bank safe-deposit boxes",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 24.326,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: How the Black-Box Ownership System Works \u2014 >100 depositing nations \u2014 The vault operates strictly under a black-box deposit agreement modeled on bank safe-deposit boxes. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of How the Black-Box Ownership System Works \u2014 >100 depositing nations \u2014 The vault operates strictly under a black-box deposit agreement modeled on bank safe-deposit boxes. Subjects: Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "archivist_lead",
+          "role": "Nordic Seed Vault Archivist",
+          "wardrobe": "Insulated navy arctic parka over grey wool sweater, gloved hands",
+          "appearance": "Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The 2015 Aleppo Genebank Withdrawal \u2014 September 2015; ~116,000 samples \u2014 In September 2015, the vault fulfilled its first operational withdrawal after civil conflict disrupted the ICARDA genebank in Aleppo, Syria",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 27.078,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: The 2015 Aleppo Genebank Withdrawal \u2014 September 2015; ~116,000 samples \u2014 In September 2015, the vault fulfilled its first operational withdrawal after civil conflict disrupted the ICARDA genebank in Aleppo, Syria. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The 2015 Aleppo Genebank Withdrawal \u2014 September 2015; ~116,000 samples \u2014 In September 2015, the vault fulfilled its first operational withdrawal after civil conflict disrupted the ICARDA genebank in Aleppo, Syria. Subjects: Nordic Seed Vault Archivist wearing Insulated navy arctic parka over grey wool sweater, gloved hands (Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of From Wild Einkorn to Modern Staple Crops \u2014 >6,000 species \u2014 Inside Vault Hall Two, rows of blue and grey crates preserve over 6,000 distinct plant species",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 24.667,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: From Wild Einkorn to Modern Staple Crops \u2014 >6,000 species \u2014 Inside Vault Hall Two, rows of blue and grey crates preserve over 6,000 distinct plant species. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of From Wild Einkorn to Modern Staple Crops \u2014 >6,000 species \u2014 Inside Vault Hall Two, rows of blue and grey crates preserve over 6,000 distinct plant species. Subjects: Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "archivist_lead",
+          "role": "Nordic Seed Vault Archivist",
+          "wardrobe": "Insulated navy arctic parka over grey wool sweater, gloved hands",
+          "appearance": "Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Upgrading the Tunnel Against Permafrost Thaw \u2014 Oct 2016 event; 2019 upgrade \u2014 In October 2016, unusually warm rain infiltrated the outer entrance tunnel when thawing surface soil met melted snow",
+      "motion_prompt": "Slow elevated gantry drift downward with slight canted horizon tension",
+      "duration_sec": 25.499,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 24mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Upgrading the Tunnel Against Permafrost Thaw \u2014 Oct 2016 event; 2019 upgrade \u2014 In October 2016, unusually warm rain infiltrated the outer entrance tunnel when thawing surface soil met melted snow. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Upgrading the Tunnel Against Permafrost Thaw \u2014 Oct 2016 event; 2019 upgrade \u2014 In October 2016, unusually warm rain infiltrated the outer entrance tunnel when thawing surface soil met melted snow. Subjects: Nordic Seed Vault Archivist wearing Insulated navy arctic parka over grey wool sweater, gloved hands (Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow elevated gantry drift downward with slight canted horizon tension.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of How Seeds Arrive Across Arctic Logistics \u2014 3 deposit windows per year \u2014 Three times each year during scheduled opening windows, cargo planes land at Longyearbyen carrying sealed diplomatic crates",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 21.787,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: How Seeds Arrive Across Arctic Logistics \u2014 3 deposit windows per year \u2014 Three times each year during scheduled opening windows, cargo planes land at Longyearbyen carrying sealed diplomatic crates. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of How Seeds Arrive Across Arctic Logistics \u2014 3 deposit windows per year \u2014 Three times each year during scheduled opening windows, cargo planes land at Longyearbyen carrying sealed diplomatic crates. Subjects: Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "archivist_lead",
+          "role": "Nordic Seed Vault Archivist",
+          "wardrobe": "Insulated navy arctic parka over grey wool sweater, gloved hands",
+          "appearance": "Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why Some Crops Cannot Be Frozen Here \u2014 -196 C liquid nitrogen \u2014 Not every food crop survives minus 18 degrees Celsius drying without ice crystal damage",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 26.843,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Why Some Crops Cannot Be Frozen Here \u2014 -196 C liquid nitrogen \u2014 Not every food crop survives minus 18 degrees Celsius drying without ice crystal damage. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why Some Crops Cannot Be Frozen Here \u2014 -196 C liquid nitrogen \u2014 Not every food crop survives minus 18 degrees Celsius drying without ice crystal damage. Subjects: Nordic Seed Vault Archivist wearing Insulated navy arctic parka over grey wool sweater, gloved hands (Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of The Power of Redundancy Across 1,700 Genebanks \u2014 ~1,750 global genebanks \u2014 Worldwide, approximately 1,750 national and regional genebanks safeguard working collections for daily breeding research",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 24.539,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: The Power of Redundancy Across 1,700 Genebanks \u2014 ~1,750 global genebanks \u2014 Worldwide, approximately 1,750 national and regional genebanks safeguard working collections for daily breeding research. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of The Power of Redundancy Across 1,700 Genebanks \u2014 ~1,750 global genebanks \u2014 Worldwide, approximately 1,750 national and regional genebanks safeguard working collections for daily breeding research. Subjects: Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "archivist_lead",
+          "role": "Nordic Seed Vault Archivist",
+          "wardrobe": "Insulated navy arctic parka over grey wool sweater, gloved hands",
+          "appearance": "Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Silent Steel Corridors Under Polar Night \u2014 4-month polar night (Nov-Feb) \u2014 During the four months of polar night from November through February, Svalbard sits under starlight and subzero winds",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 20.976,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Silent Steel Corridors Under Polar Night \u2014 4-month polar night (Nov-Feb) \u2014 During the four months of polar night from November through February, Svalbard sits under starlight and subzero winds. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Silent Steel Corridors Under Polar Night \u2014 4-month polar night (Nov-Feb) \u2014 During the four months of polar night from November through February, Svalbard sits under starlight and subzero winds. Subjects: Nordic Seed Vault Archivist wearing Insulated navy arctic parka over grey wool sweater, gloved hands (Scandinavian woman in her forties with frost-pink cheeks and tied-back blonde hair, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "cryo_technician",
+          "role": "Vault Refrigeration Engineer",
+          "wardrobe": "High-visibility yellow cold-weather coveralls and thermal knit cap",
+          "appearance": "Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Long-Term Insurance for Global Food Security \u2014 4.5M sample capacity \u2014 Every seed packet inside the mountain represents millennia of selection by farmers from the Fertile Crescent to the Andes",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 23.344,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Long-Term Insurance for Global Food Security \u2014 4.5M sample capacity \u2014 Every seed packet inside the mountain represents millennia of selection by farmers from the Fertile Crescent to the Andes. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Long-Term Insurance for Global Food Security \u2014 4.5M sample capacity \u2014 Every seed packet inside the mountain represents millennia of selection by farmers from the Fertile Crescent to the Andes. Subjects: Vault Refrigeration Engineer wearing High-visibility yellow cold-weather coveralls and thermal knit cap (Weathered Norwegian technician in his fifties with salt-and-pepper beard, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
