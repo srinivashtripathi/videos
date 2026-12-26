@@ -1013,7 +1013,7 @@ def main() -> int:
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline director without NVIDIA NIM call")
     parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
     parser.add_argument("--root", default=str(REPO_ROOT), help="Workspace root directory (default: repository root)")
-    parser.add_argument("--model", default="blender", choices=["blender", "unreal", "anima"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D), anima (RunningHub text-to-video) (default: blender)")
+    parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D) (default: blender)")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()

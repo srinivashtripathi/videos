@@ -44,7 +44,6 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 # 2D Animation backends: Blender Grease Pencil and Unreal Engine Paper2D
 from blender_2d_animation import Blender2DAnimator
 from unreal_2d_animation import Unreal2DAnimator
-from anima_model_backend import AnimaModelBackend
 
 FORBIDDEN_BUZZWORDS = [
     "3d render",
@@ -2119,7 +2118,7 @@ def main() -> int:
     parser.add_argument("--aspect", choices=["16:9", "9:16"], default=None, help="Target aspect ratio (default: from shots.json or 16:9)")
     parser.add_argument("--burn-captions", action="store_true", help="Burn captions.srt directly into final.mp4 video frames")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
-    parser.add_argument("--model", default="blender", choices=["blender", "unreal", "anima"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D), anima (RunningHub text-to-video) (default: blender)")
+    parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D) (default: blender)")
     args = parser.parse_args()
 
     video_id = args.video_id.strip()
@@ -2198,14 +2197,13 @@ def main() -> int:
         raw_mp4 = raw_dir / f"{shot_suffix}.mp4"
         graded_mp4 = graded_dir / f"{shot_suffix}.mp4"
 
-        # Initialize 2D animation backends: Blender Grease Pencil, Unreal Engine Paper2D, and Anima model
+        # Initialize 2D animation backends: Blender Grease Pencil and Unreal Engine Paper2D
         blender_animator = Blender2DAnimator(REPO_ROOT)
         unreal_animator = Unreal2DAnimator(REPO_ROOT)
-        anima_backend = AnimaModelBackend()
 
         # Order backends based on user preference
         selected_model = args.model
-        backend_order = ["blender", "unreal", "anima"]
+        backend_order = ["blender", "unreal"]
         if selected_model in backend_order:
             backend_order.remove(selected_model)
             backend_order.insert(0, selected_model)
@@ -2234,21 +2232,7 @@ def main() -> int:
                         n_frames=n_frames,
                         fps=24,
                     )
-                elif model_name == "anima":
-                    if anima_backend.is_available():
-                        backend = anima_backend.generate(
-                            prompt=str(shot.get("visual_prompt", "")),
-                            negative_prompt=str(shot.get("negative_constraints", [""])[0] if shot.get("negative_constraints") else ""),
-                            duration_sec=n_frames / 24.0,
-                            width=raw_w,
-                            height=raw_h,
-                            fps=24,
-                            output_path=str(raw_mp4),
-                        )
-                    else:
-                        print(f"[Step D] Anima model not available (no RUNNINGHUB_API_KEY), skipping.")
-                        backend = None
-                
+
                 if backend:
                     print(f"[Step D] Rendered with backend: {model_name}")
                     break

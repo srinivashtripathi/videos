@@ -111,7 +111,6 @@ Select a 2D animation backend with `--model`:
 
 - **`blender`** (default): Blender Grease Pencil 2D animation — bright white background, flat paper cutout characters with thick black outlines, drop shadows, hand that moves pieces, floating confetti, stop-motion camera jitter. Common Craft style.
 - **`unreal`**: Unreal Engine Paper2D — sprite-based flipbook animation, skeletal animation, Sequencer cinematic camera, UMG paper title strips.
-- **`anima`**: RunningHub AI rh-anima-aestheticv1.0-unet text-to-video model — anime/illustration style 2B parameter UNET model for stylized animated clips (requires `RUNNINGHUB_API_KEY`).
 
 All backends output `1920x1080` (16:9) or `1080x1920` (9:16), `fps=24`, `yuv420p`, with automated QC (ffprobe, blackdetect, volumedetect, SRT validity, thumbnail validity, photorealism audit).
 

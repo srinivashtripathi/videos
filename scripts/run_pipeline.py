@@ -164,7 +164,7 @@ def main() -> int:
     parser.add_argument("--skip-align", action="store_true", help="Skip faster-whisper alignment in Step B")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline mode in Step C")
     parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
-    parser.add_argument("--model", default="blender", choices=["blender", "unreal", "anima"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D), anima (RunningHub text-to-video) (default: blender)")
+    parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D) (default: blender)")
     parser.add_argument("--skip-trend-swarm", action="store_true", help="Skip YouTube trend swarm scan and use queue topic directly")
     args = parser.parse_args()
 
