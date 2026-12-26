@@ -38,15 +38,6 @@ on:
         description: "Kokoro TTS voice ID"
         required: false
         default: "am_michael"
-      style:
-        description: "Visual style: craft_paper (scrolling cut-paper) or photorealistic"
-        required: false
-        default: "craft_paper"
-        type: choice
-        options:
-          - "craft_paper"
-          - "photorealistic"
-
       burn_captions:
         description: "Burn captions.srt directly into final.mp4"
         required: false
@@ -104,8 +95,8 @@ jobs:
 
       - name: Install FFmpeg and documentary pipeline dependencies
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg
-          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub pyyaml google-api-python-client google-auth
+          sudo apt-get update && sudo apt-get install -y ffmpeg blender
+          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub pyyaml
 
       - name: Download Kokoro v1.0 TTS models
         run: |
@@ -127,22 +118,6 @@ jobs:
           REPORT=$(echo "$SCAN_OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.reportPath || '')")
           echo "report_path=$REPORT" >> "$GITHUB_OUTPUT"
 
-      - name: "Step 0: YouTube trend scanning swarm — learn dynamic styles from viral docs"
-        id: trend_swarm
-        env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: |
-          ARGS=()
-          if [ -n "${{ github.event.inputs.category }}" ]; then
-            ARGS+=(--category "${{ github.event.inputs.category }}")
-          fi
-          OUT=$(python3 scripts/youtube_trend_swarm.py "${ARGS[@]}")
-          echo "$OUT"
-          TOPIC=$(echo "$OUT" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('recommendedTopic',''))")
-          CATEGORY=$(echo "$OUT" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('recommendedCategory','world_facts'))")
-          echo "selected_topic=$TOPIC" >> "$GITHUB_OUTPUT"
-          echo "selected_category=$CATEGORY" >> "$GITHUB_OUTPUT"
-
       - name: "Step A: Draft & verify documentary script (scripts/step_a_draft_verify.mjs)"
         id: step_a
         env:
@@ -151,12 +126,6 @@ jobs:
           ARGS=()
           if [ -n "${{ github.event.inputs.video_id }}" ]; then
             ARGS+=(--video-id "${{ github.event.inputs.video_id }}")
-          fi
-          if [ -z "${{ github.event.inputs.video_id }}" ] && [ -n "${{ steps.trend_swarm.outputs.selected_topic }}" ]; then
-            ARGS+=(--topic "${{ steps.trend_swarm.outputs.selected_topic }}")
-          fi
-          if [ -z "${{ github.event.inputs.category }}" ] && [ -n "${{ steps.trend_swarm.outputs.selected_category }}" ]; then
-            ARGS+=(--category "${{ steps.trend_swarm.outputs.selected_category }}")
           fi
           if [ -n "${{ github.event.inputs.category }}" ]; then
             ARGS+=(--category "${{ github.event.inputs.category }}")
@@ -190,41 +159,27 @@ jobs:
           fi
           python3 scripts/step_b_voiceover.py "${ARGS[@]}"
 
-      - name: "Step C: Multi-angle shot plan — craft paper scrolling camera (scripts/step_c_shots.py)"
+      - name: "Step C: Multi-angle photorealistic shot plan (scripts/step_c_shots.py)"
         id: step_c
         env:
           QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
-          STYLE="${{ github.event.inputs.style || 'craft_paper' }}"
-          MODEL="${{ github.event.inputs.model || 'blender' }}"
-          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT" --style "$STYLE" --model "$MODEL"
+          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT"
 
-      - name: "Step D: Craft paper render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
+      - name: "Step D: Photorealistic render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
         id: step_d
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          BLENDER_EXECUTABLE: ${{ secrets.BLENDER_EXECUTABLE || '' }}
-          UNREAL_ENGINE_PATH: ${{ secrets.UNREAL_ENGINE_PATH || '' }}
-          RUNNINGHUB_API_KEY: ${{ secrets.RUNNINGHUB_API_KEY || '' }}
-          RUNNINGHUB_BASE_URL: ${{ secrets.RUNNINGHUB_BASE_URL || 'https://www.runninghub.ai' }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
-          MODEL="${{ github.event.inputs.model || 'blender' }}"
-          ARGS=(--video-id "$VID" --aspect "$ASPECT" --model "$MODEL")
+          ARGS=(--video-id "$VID" --aspect "$ASPECT")
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
             ARGS+=(--burn-captions)
           fi
           python3 scripts/step_d_render_qc.py "${ARGS[@]}"
-
-      - name: "Step E: Assemble with transitions & beat sync (scripts/step_e_assemble.py)"
-        id: step_e
-        run: |
-          VID="${{ steps.step_a.outputs.video_id }}"
-          ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
-          python3 scripts/step_e_assemble.py --video-id "$VID" --aspect "$ASPECT"
 
       - name: Auto-publish verified & QC-passed video to YouTube
         env:
@@ -245,13 +200,12 @@ jobs:
           meta_path = pathlib.Path(f"renders/{vid}/metadata.json")
           meta = json.loads(meta_path.read_text(encoding="utf-8"))
           qc_ok = bool(meta.get("qc_passed") is True)
-          if qc_ok:
-              # Swarm auto-approval: QC pass is sufficient — upload directly.
+          vs = meta.get("verification_summary") or {}
+          flagged = bool(vs.get("requires_human_review")) or int(vs.get("flagged_count") or 0) > 0
+          if qc_ok and not flagged:
               meta["approval_status"] = "approved"
               meta["ready_for_upload"] = True
-              meta["published"] = False
               meta["approved_by"] = "auto_qc_gate"
-              meta["auto_approved_by_qc"] = True
               meta_path.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
               print("true")
           else:
@@ -263,7 +217,7 @@ jobs:
               --metadata-json "renders/${VID}/metadata.json" \
               --privacy "$PRIVACY"
           else
-            echo "Skipped auto-upload for ${VID}: QC failed."
+            echo "Skipped auto-upload for ${VID}: QC failed or claims flagged for human review."
           fi
 
       - name: Upload documentary renders & pipeline metadata artifacts

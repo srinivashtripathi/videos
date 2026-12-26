@@ -41,10 +41,6 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-# 2D Animation backends: Blender Grease Pencil and Unreal Engine Paper2D
-from blender_2d_animation import Blender2DAnimator
-from unreal_2d_animation import Unreal2DAnimator
-
 FORBIDDEN_BUZZWORDS = [
     "3d render",
     "3d-render",
@@ -76,6 +72,11 @@ FORBIDDEN_BUZZWORDS = [
 FORBIDDEN_PATTERNS = [
     (term, re.compile(r"\b" + re.escape(term) + r"\b", re.IGNORECASE))
     for term in FORBIDDEN_BUZZWORDS
+]
+
+HF_IMAGE_MODELS = [
+    "black-forest-labs/FLUX.1-schnell",
+    "stabilityai/stable-diffusion-xl-base-1.0",
 ]
 
 FONT_BOLD_CANDIDATES = [
@@ -821,415 +822,6 @@ def _apply_lens_dof(
     fg_out = fg.filter(ImageFilter.GaussianBlur(radius=fg_blur)) if fg_blur > 0.5 else fg
     return bg_out, mg, fg_out, vignette_strength
 
-
-def _apply_craft_paper_texture(arr: np.ndarray, rng: np.random.Generator, strength: float = 0.06) -> np.ndarray:
-    """Add cardstock paper grain & subtle torn-edge texture to a flat RGB frame."""
-    h, w = arr.shape[:2]
-    # Multi-octave paper grain noise
-    grain = np.zeros((h, w), dtype=np.float32)
-    for scale in (8, 24, 64):
-        gh, gw = max(2, h // scale), max(2, w // scale)
-        grid = rng.uniform(0, 255, size=(gh, gw)).astype(np.uint8)
-        up = np.asarray(Image.fromarray(grid, mode="L").resize((w, h), Image.Resampling.BICUBIC), dtype=np.float32) / 255.0
-        grain += (up - 0.5) * (0.5 ** int(math.log2(scale / 8)))
-    grain = grain / max(1e-6, np.abs(grain).max())
-    arr = arr + grain[:, :, None] * (255.0 * strength)
-    return np.clip(arr, 0, 255).astype(np.uint8)
-
-
-def _build_craft_paper_plates(
-    cw: int,
-    ch: int,
-    shot: dict[str, Any],
-    seed: int,
-) -> tuple[Image.Image, Image.Image, Image.Image, list[tuple[float, float, float, tuple[int, int, int]]]]:
-    """
-    Build Common Craft style plates: bright white background with simple moving paper cutouts.
-
-    Visual style (Common Craft):
-    - Bright white / off-white background
-    - Simple flat paper cutout shapes (circles, rectangles, simple silhouettes)
-    - Characters and objects that enter/move/exit the frame
-    - Minimal detail, high contrast, readable silhouettes
-    - Subtle drop shadow under cutouts for paper-lift effect
-    """
-    rng = np.random.default_rng(seed)
-
-    # Bright white Common Craft background
-    bg = Image.new("RGBA", (cw, ch), (250, 250, 245, 255))
-    bd = ImageDraw.Draw(bg, "RGBA")
-    # Very subtle paper texture (keeps it bright)
-    for _ in range(60):
-        px = int(rng.uniform(0, cw))
-        py = int(rng.uniform(0, ch))
-        pr = int(rng.uniform(2, 6))
-        bd.ellipse([px - pr, py - pr, px + pr, py + pr], fill=(240, 240, 235, 12))
-
-    mg = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-    fg = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-
-    particles: list[tuple[float, float, float, tuple[int, int, int]]] = []
-
-    env = str(shot.get("environment", "")).lower()
-    lighting = str(shot.get("lighting", "")).lower()
-
-    # Common Craft paper palette - bright saturated colors
-    craft_colors = [
-        (70, 130, 180),    # steel blue
-        (255, 140, 0),     # dark orange
-        (60, 179, 113),    # medium sea green
-        (220, 20, 60),     # crimson
-        (138, 43, 226),    # blue violet
-        (255, 215, 0),     # gold
-        (0, 191, 255),     # deep sky blue
-        (255, 105, 180),   # hot pink
-        (50, 205, 50),     # lime green
-        (218, 165, 32),    # golden rod
-    ]
-
-    # Pick primary colors for this shot
-    primary = craft_colors[int(rng.integers(0, len(craft_colors)))]
-    secondary = craft_colors[int(rng.integers(0, len(craft_colors)))]
-    while secondary == primary:
-        secondary = craft_colors[int(rng.integers(0, len(craft_colors)))]
-
-    # Simple environment hint as colored paper strip at top
-    md = ImageDraw.Draw(mg, "RGBA")
-    strip_h = int(ch * 0.07)
-    md.rectangle([0, 0, cw, strip_h], fill=(secondary[0], secondary[1], secondary[2], 255))
-    # Torn bottom edge of strip
-    tear_noise = _fbm_noise(ch, cw, rng, scales=(12, 36)) * 0.04
-    tear_line = strip_y = int(strip_h * 0.6)
-    for x in range(0, cw, 2):
-        tear_offset = int(tear_noise[0, x] * 4)
-        md.line([(x, strip_h + tear_offset), (x + 1, strip_h + tear_offset)], fill=(250, 250, 245, 255), width=1)
-
-    # Foreground: simple ground plane at bottom
-    fd = ImageDraw.Draw(fg, "RGBA")
-    ground_h = int(ch * 0.14)
-    fd.rectangle([0, ch - ground_h, cw, ch], fill=(primary[0], primary[1], primary[2], 255))
-    # Torn top edge of ground
-    for x in range(0, cw, 2):
-        tear_offset = int(tear_noise[ch - 1, x] * 4)
-        fd.line([(x, ch - ground_h + tear_offset), (x + 1, ch - ground_h + tear_offset)], fill=(250, 250, 245, 255), width=1)
-
-    # Paper cutout cast figures (simple silhouettes) - stored as drawing instructions
-    # We'll draw them per-frame in render_craft_paper_clip with motion
-    cast_info: list[dict[str, Any]] = []
-    if shot.get("character_cast"):
-        for cast_idx, cast_member in enumerate(shot["character_cast"]):
-            cast_info.append({
-                "cast_idx": cast_idx,
-                "role": str(cast_member.get("role", "Subject")),
-                "color": craft_colors[(cast_idx + 2) % len(craft_colors)],
-                "start_x": float(rng.uniform(-cw * 0.3, cw * 0.1)),   # start off-screen left
-                "target_x": float(rng.uniform(cw * 0.3, cw * 0.7)),   # move to center-right
-                "y": float(ch * 0.55),
-                "size": float(rng.uniform(0.06, 0.10) * ch),
-            })
-
-    # Store cast info and colors on the returned objects via metadata won't work with PIL,
-    # so we return them attached as attributes is not possible. Instead we return particles
-    # and the caller re-derives. For simplicity, return empty cast_info via a module-level
-    # stash is not thread-safe. We'll embed cast positions into particle list marker.
-    # Instead, return cast_info by attaching to first particle as JSON is hacky.
-    # Better: return cast_info as a 5th element is not possible due to type signature.
-    # We'll store cast drawing data in a closure attribute on the function.
-    _build_craft_paper_plates.last_cast = cast_info
-    _build_craft_paper_plates.last_colors = (primary, secondary)
-
-    # Floating paper confetti (subtle, bright)
-    for _ in range(15):
-        particles.append((
-            float(rng.uniform(0, cw)),
-            float(rng.uniform(0, ch)),
-            float(rng.uniform(1.0, 2.5)),
-            primary,
-        ))
-
-    return bg, mg, fg, particles
-
-
-def render_craft_paper_clip(
-    shot: dict[str, Any],
-    category: str,
-    out_mp4: Path,
-    rw: int,
-    rh: int,
-    n_frames: int,
-    fps: int = 24,
-) -> str:
-    """
-    Common Craft style renderer — faithful to commoncraft.com video style.
-
-    Visual style:
-    - Pure white background (#FFFFFF)
-    - Flat paper cutout characters & objects in bright saturated colors
-    - Thick black outline on every cutout
-    - Gray drop shadow under every cutout (paper-lift effect)
-    - Characters: circle head + rounded rect body + stick arms/legs
-    - Stop-motion animation: objects snap/jump between positions
-    - A hand (skin-tone oval) enters to grab and move paper pieces
-    - Text labels appear as colored paper strips with black text
-    - Simple 2D icons: arrows, circles, rectangles, speech bubbles
-    - Everything stays flat 2D — no perspective, no 3D, no gradients
-    """
-    scene_id = str(shot.get("scene_id", "scene_1"))
-    seed = int.from_bytes(hashlib.sha256(f"{out_mp4.stem}:{scene_id}:craft".encode()).digest()[:4], "big")
-    rng = np.random.default_rng(seed)
-
-    motion = str(shot.get("motion_prompt", "")).lower()
-    lighting = str(shot.get("lighting", ""))
-    scene_cue = str(shot.get("visual_prompt", scene_id))
-
-    # Common Craft palette — bright flat saturated colors
-    craft_colors = [
-        (30, 144, 255),    # dodger blue
-        (255, 140, 0),     # dark orange
-        (50, 205, 50),     # lime green
-        (220, 20, 60),     # crimson
-        (138, 43, 226),    # blue violet
-        (255, 215, 0),     # gold
-        (0, 191, 255),     # deep sky blue
-        (255, 105, 180),   # hot pink
-        (255, 165, 0),     # orange
-        (46, 139, 87),     # sea green
-    ]
-    bg_color = (255, 255, 255)    # pure white
-    outline_color = (20, 20, 20, 255)   # near-black outline
-    shadow_color = (160, 160, 160, 110) # gray paper-lift shadow
-    hand_color = (255, 213, 170)        # skin tone
-
-    primary = craft_colors[int(rng.integers(0, len(craft_colors)))]
-    secondary = craft_colors[int(rng.integers(0, len(craft_colors)))]
-    while secondary == primary:
-        secondary = craft_colors[int(rng.integers(0, len(craft_colors)))]
-
-    # Build cast figures from shot data
-    cast = shot.get("character_cast") or []
-    cast_infos: list[dict[str, Any]] = []
-    for cast_idx, cast_member in enumerate(cast[:4]):
-        color = craft_colors[(cast_idx + 2) % len(craft_colors)]
-        cast_infos.append({
-            "role": str(cast_member.get("role", "Subject")),
-            "color": color,
-            "start_x": float(-rw * 0.30),   # off-screen left
-            "end_x": float(rw * 1.30),      # exit off-screen right
-            "y": float(rh * 0.60),
-            "size": float(rng.uniform(0.055, 0.10) * min(rw, rh)),
-            "enter_frame": int(n_frames * 0.12 * (cast_idx + 1)),   # staggered entry
-            "hold_frames": int(n_frames * 0.30),                    # hold at center
-        })
-
-    out_mp4.parent.mkdir(parents=True, exist_ok=True)
-    cmd = [
-        "ffmpeg", "-y",
-        "-f", "rawvideo",
-        "-vcodec", "rawvideo",
-        "-pix_fmt", "rgb24",
-        "-s", f"{rw}x{rh}",
-        "-r", str(fps),
-        "-i", "-",
-        "-an",
-        "-c:v", "libx264",
-        "-pix_fmt", "yuv420p",
-        "-crf", "17",
-        "-preset", "ultrafast",
-        str(out_mp4),
-    ]
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-    assert proc.stdin is not None
-
-    # Title strip — colored paper banner at top
-    title_h = int(rh * 0.10)
-    title_w = int(rw * 0.80)
-    title_x = int((rw - title_w) / 2)
-    title_y = int(rh * 0.04)
-
-    # Simple font loading with fallback
-    def load_font(size: int):
-        for p in FONT_BOLD_CANDIDATES:
-            try:
-                return ImageFont.truetype(p, size=size)
-            except OSError:
-                continue
-        return ImageFont.load_default()
-
-    title_font = load_font(max(20, int(rh * 0.05)))
-    label_font = load_font(max(14, int(rh * 0.035)))
-
-    for i in range(n_frames):
-        t = i / float(fps)
-        frame = Image.new("RGB", (rw, rh), bg_color)
-        d = ImageDraw.Draw(frame, "RGBA")
-
-        # --- Top title strip (colored paper banner) ---
-        d.rectangle([title_x, title_y, title_x + title_w, title_y + title_h],
-                    fill=secondary + (255,))
-        d.rectangle([title_x, title_y, title_x + title_w, title_y + title_h],
-                    outline=outline_color, width=3)
-        # Torn bottom edge
-        for tx in range(title_x, title_x + title_w, 4):
-            tear = int(math.sin(tx * 0.04 + i * 0.3) * 4)
-            d.line([(tx, title_y + title_h + tear), (tx + 3, title_y + title_h + tear)],
-                   fill=bg_color, width=3)
-
-        # Category label (small tag top-left)
-        tag_w = int(rw * 0.24)
-        tag_h = int(rh * 0.07)
-        tag_x = int(rw * 0.03)
-        tag_y = int(rh * 0.03)
-        d.rectangle([tag_x, tag_y, tag_x + tag_w, tag_y + tag_h],
-                    fill=primary + (255,), outline=outline_color, width=3)
-        cat_label = re.sub(r"_+", " ", category or "DOCUMENTARY").upper()[:18]
-        d.text((tag_x + 12, tag_y + 4), cat_label, font=label_font, fill=(255, 255, 255, 255))
-
-        # --- Draw moving paper cutout characters (stop-motion) ---
-        for ci in cast_infos:
-            if i < ci["enter_frame"]:
-                continue
-            # Position: snap between start, center, end with holds
-            if i < ci["enter_frame"] + ci["hold_frames"]:
-                # Phase 1: enter from left to center
-                phase = (i - ci["enter_frame"]) / max(1, ci["hold_frames"])
-                phase = max(0.0, min(1.0, phase))
-                cx = ci["start_x"] + (rw * 0.40 - ci["start_x"]) * phase
-                cy = ci["y"]
-            elif i < ci["enter_frame"] + ci["hold_frames"] * 2:
-                # Phase 2: hold at center
-                cx = rw * 0.40
-                cy = ci["y"]
-            elif i < ci["enter_frame"] + ci["hold_frames"] * 3:
-                # Phase 3: center to exit right
-                phase = (i - (ci["enter_frame"] + ci["hold_frames"] * 2)) / max(1, ci["hold_frames"])
-                phase = max(0.0, min(1.0, phase))
-                cx = rw * 0.40 + (ci["end_x"] - rw * 0.40) * phase
-                cy = ci["y"]
-            else:
-                continue  # character has exited
-
-            size = ci["size"]
-            shadow_offset = int(size * 0.08)
-
-            # Drop shadow (paper-lift) — drawn first so it's underneath
-            d.ellipse([cx - size / 2 + shadow_offset, cy + shadow_offset * 0.4,
-                       cx + size / 2 + shadow_offset, cy + size * 0.45 + shadow_offset],
-                      fill=shadow_color)
-
-            # Body — rounded rectangle with black outline
-            body_h = size * 0.55
-            body_w = size * 0.42
-            d.rectangle([cx - body_w / 2, cy - body_h / 2,
-                         cx + body_w / 2, cy + body_h / 2],
-                        fill=ci["color"] + (255,), outline=outline_color, width=4)
-            # Head — circle with black outline
-            head_r = size * 0.24
-            d.ellipse([cx - head_r, cy - body_h / 2 - head_r,
-                       cx + head_r, cy - body_h / 2 + head_r],
-                      fill=ci["color"] + (255,), outline=outline_color, width=4)
-            # Stick arms
-            arm_len = size * 0.35
-            d.line([(cx - body_w / 2 - 2, cy), (cx - body_w / 2 - arm_len, cy - size * 0.08)],
-                   fill=outline_color, width=max(2, int(size * 0.05)))
-            d.line([(cx + body_w / 2 + 2, cy), (cx + body_w / 2 + arm_len, cy - size * 0.08)],
-                   fill=outline_color, width=max(2, int(size * 0.05)))
-            # Stick legs
-            leg_len = size * 0.30
-            d.line([(cx - body_w / 4, cy + body_h / 2), (cx - body_w / 4 - leg_len * 0.5, cy + body_h / 2 + leg_len)],
-                   fill=outline_color, width=max(2, int(size * 0.05)))
-            d.line([(cx + body_w / 4, cy + body_h / 2), (cx + body_w / 4 + leg_len * 0.5, cy + body_h / 2 + leg_len)],
-                   fill=outline_color, width=max(2, int(size * 0.05)))
-
-        # --- Hand entering to grab and move paper (Common Craft hallmark) ---
-        # Hand cycles: enters from left, grabs object, moves, exits
-        hand_cycle = n_frames // 3
-        hand_phase = (i % hand_cycle) / max(1, hand_cycle)
-        if hand_phase < 0.85:  # hand present for most of the cycle
-            # Hand moves in an arc: enter, grab, place, exit
-            if hand_phase < 0.30:
-                # Enter from left
-                hx = -rw * 0.15 + (rw * 0.35 - (-rw * 0.15)) * (hand_phase / 0.30)
-                hy = rh * 0.50
-            elif hand_phase < 0.60:
-                # Grab and lift object
-                hx = rw * 0.35 + math.sin((hand_phase - 0.30) / 0.30 * math.pi) * rw * 0.05
-                hy = rh * 0.50 - math.sin((hand_phase - 0.30) / 0.30 * math.pi) * rh * 0.08
-            else:
-                # Place and exit right
-                hx = rw * 0.35 + (rw * 0.55 - rw * 0.35) * ((hand_phase - 0.60) / 0.25)
-                hy = rh * 0.50 + math.sin((hand_phase - 0.60) / 0.25 * math.pi) * rh * 0.04
-
-            hw = int(rw * 0.085)
-            hh = int(rh * 0.055)
-            # Hand shadow
-            d.ellipse([hx + 4, hy + 3, hx + hw + 4, hy + hh + 3], fill=shadow_color)
-            # Hand oval
-            d.ellipse([hx, hy, hx + hw, hy + hh], fill=hand_color + (255,),
-                      outline=outline_color, width=3)
-            # Small paper piece being moved
-            piece_r = int(hw * 0.5)
-            piece_color = primary if i % 2 == 0 else secondary
-            d.ellipse([hx + hw // 2 - piece_r, hy - piece_r,
-                       hx + hw // 2 + piece_r, hy + piece_r],
-                      fill=piece_color + (255,), outline=outline_color, width=3)
-
-        # --- Simple paper icons based on scene cue ---
-        cue_lower = scene_cue.lower()
-        icon_r = int(min(rw, rh) * 0.035)
-        icon_x = int(rw * 0.82)
-        icon_y = int(rh * 0.75)
-        if "data" in cue_lower or "chart" in cue_lower or "graph" in cue_lower:
-            # Bar chart icon
-            for bx in range(3):
-                bar_h = int(rng.uniform(0.04, 0.12) * rh)
-                d.rectangle([icon_x + bx * 14, icon_y - bar_h,
-                             icon_x + bx * 14 + 10, icon_y],
-                            fill=secondary + (255,), outline=outline_color, width=3)
-        elif "connect" in cue_lower or "network" in cue_lower or "link" in cue_lower:
-            # Network nodes
-            d.ellipse([icon_x - icon_r, icon_y - icon_r, icon_x + icon_r, icon_y + icon_r],
-                      fill=primary + (255,), outline=outline_color, width=3)
-            d.line([(icon_x, icon_y), (icon_x + icon_r * 1.5, icon_y - icon_r * 0.7)],
-                   fill=outline_color, width=4)
-            d.ellipse([icon_x + icon_r * 1.3, icon_y - icon_r * 0.9,
-                       icon_x + icon_r * 1.7, icon_y - icon_r * 0.5],
-                      fill=secondary + (255,), outline=outline_color, width=3)
-        elif "time" in cue_lower or "clock" in cue_lower or "date" in cue_lower:
-            # Clock icon
-            d.ellipse([icon_x - icon_r, icon_y - icon_r, icon_x + icon_r, icon_y + icon_r],
-                      fill=(255, 255, 255, 255), outline=outline_color, width=4)
-            d.line([(icon_x, icon_y), (icon_x, icon_y - icon_r * 0.7)],
-                   fill=outline_color, width=4)
-            d.line([(icon_x, icon_y), (icon_x + icon_r * 0.6, icon_y - icon_r * 0.3)],
-                   fill=outline_color, width=4)
-        elif "money" in cue_lower or "cost" in cue_lower or "price" in cue_lower:
-            # Dollar bill icon
-            d.rectangle([icon_x - icon_r, icon_y - icon_r * 0.7,
-                         icon_x + icon_r, icon_y + icon_r * 0.7],
-                        fill=(255, 255, 0, 255), outline=outline_color, width=3)
-            d.text((icon_x - 6, icon_y - 4), "$", font=label_font, fill=(0, 0, 0, 255))
-        else:
-            # Generic paper circle icon
-            d.ellipse([icon_x - icon_r, icon_y - icon_r, icon_x + icon_r, icon_y + icon_r],
-                      fill=primary + (255,), outline=outline_color, width=3)
-
-        # --- Subtle camera drift (stop-motion camera jitter) ---
-        jitter_x = int(math.sin(i * 0.7) * 3)
-        jitter_y = int(math.cos(i * 0.5) * 2)
-        if jitter_x != 0 or jitter_y != 0:
-            frame = frame.transform((rw, rh), Image.AFFINE,
-                                    (1, 0, -jitter_x, 0, 1, -jitter_y),
-                                    Image.Resampling.BILINEAR)
-
-        # Convert and write
-        proc.stdin.write(frame.convert("RGB").tobytes())
-
-    proc.stdin.close()
-    err = proc.stderr.read() if proc.stderr else b""
-    proc.wait()
-    if proc.returncode != 0:
-        raise RuntimeError(f"FFmpeg craft paper clip encoding failed for {scene_id}: {err.decode('utf-8', 'replace')}")
-    return f"craft_paper_scroll:{scene_id}"
 
 def render_procedural_documentary_clip(
     shot: dict[str, Any],
@@ -2118,7 +1710,6 @@ def main() -> int:
     parser.add_argument("--aspect", choices=["16:9", "9:16"], default=None, help="Target aspect ratio (default: from shots.json or 16:9)")
     parser.add_argument("--burn-captions", action="store_true", help="Burn captions.srt directly into final.mp4 video frames")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
-    parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D) (default: blender)")
     args = parser.parse_args()
 
     video_id = args.video_id.strip()
@@ -2147,15 +1738,11 @@ def main() -> int:
         "published": False,
     }
 
-    # Use model from CLI flag, or fall back to shots.json metadata
-    args.model = args.model or shots_data.get("model", "blender")
-
     aspect = args.aspect or str(shots_data.get("aspect_ratio") or "16:9")
     if aspect not in ("16:9", "9:16"):
         aspect = "16:9"
     target_w, target_h = (1080, 1920) if aspect == "9:16" else (1920, 1080)
-    # Render raw at full target resolution (not half-res) for sharp, high-detail output
-    raw_w, raw_h = target_w, target_h
+    raw_w, raw_h = (540, 960) if aspect == "9:16" else (960, 540)
 
     ts_by_scene = {str(sc.get("scene_id")): sc for sc in timestamps_data.get("scenes", [])}
     shots = shots_data.get("shots", [])
@@ -2180,76 +1767,59 @@ def main() -> int:
 
     for idx, shot in enumerate(shots):
         scene_id = str(shot.get("scene_id") or f"scene_{idx + 1}")
-        shot_num = int(shot.get("shot_number") or 1)
         sc_ts = ts_by_scene.get(scene_id) or {}
-        # Prefer per-shot duration; fall back to scene total / num shots in scene
-        total_shots_in_scene = int(shot.get("total_shots_in_scene") or 1)
-        scene_total_dur = float(sc_ts.get("duration_sec") or 10.0)
-        shot_dur = float(shot.get("duration_sec") or round(scene_total_dur / max(1, total_shots_in_scene), 3))
-        dur = shot_dur
+        dur = float(sc_ts.get("duration_sec") or shot.get("duration_sec") or 10.0)
         cum_target += dur
         cum_frames_next = max(cum_frames + 1, int(round(cum_target * 24.0)))
         n_frames = cum_frames_next - cum_frames
         cum_frames = cum_frames_next
 
-        # Unique output path per shot within a scene
-        shot_suffix = f"{scene_id}_shot{shot_num}" if total_shots_in_scene > 1 else scene_id
-        raw_mp4 = raw_dir / f"{shot_suffix}.mp4"
-        graded_mp4 = graded_dir / f"{shot_suffix}.mp4"
-
-        # Initialize 2D animation backends: Blender Grease Pencil and Unreal Engine Paper2D
-        blender_animator = Blender2DAnimator(REPO_ROOT)
-        unreal_animator = Unreal2DAnimator(REPO_ROOT)
-
-        # Order backends based on user preference
-        selected_model = args.model
-        backend_order = ["blender", "unreal"]
-        if selected_model in backend_order:
-            backend_order.remove(selected_model)
-            backend_order.insert(0, selected_model)
+        raw_mp4 = raw_dir / f"{scene_id}.mp4"
+        graded_mp4 = graded_dir / f"{scene_id}.mp4"
 
         backend: str | None = None
-
-        for model_name in backend_order:
-            try:
-                if model_name == "blender":
-                    backend = blender_animator.animate_shot(
-                        shot=shot,
-                        category=category,
-                        out_mp4=raw_mp4,
-                        rw=raw_w,
-                        rh=raw_h,
-                        n_frames=n_frames,
-                        fps=24,
-                    )
-                elif model_name == "unreal":
-                    backend = unreal_animator.animate_shot(
-                        shot=shot,
-                        category=category,
-                        out_mp4=raw_mp4,
-                        rw=raw_w,
-                        rh=raw_h,
-                        n_frames=n_frames,
-                        fps=24,
-                    )
-
-                if backend:
-                    print(f"[Step D] Rendered with backend: {model_name}")
-                    break
-            except Exception as exc:  # noqa: BLE001
-                print(f"[Step D] {model_name} failed ({exc}); trying next backend.")
-                backend = None
-
-        # Fallback to procedural craft paper renderer
-        if backend is None:
-            if shot.get("style") == "craft_paper":
-                backend = render_craft_paper_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
-            elif not args.skip_media_api:
-                backend = try_media_tool_hook(shot, video_id, aspect, raw_w, raw_h, n_frames / 24.0, raw_mp4, n_frames)
-                if backend is None:
-                    backend = try_huggingface_media(shot, aspect, raw_w, raw_h, raw_mp4, n_frames)
+        if not args.skip_media_api:
+            backend = try_media_tool_hook(shot, video_id, aspect, raw_w, raw_h, n_frames / 24.0, raw_mp4, n_frames)
             if backend is None:
-                backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
+                backend = try_huggingface_media(shot, aspect, raw_w, raw_h, raw_mp4, n_frames)
+        if backend is None:
+            blender_bin = subprocess.run(["which", "blender"], capture_output=True, text=True).stdout.strip()
+            blender_script = REPO_ROOT / "scripts" / "blender_explainer.py"
+            if blender_bin and blender_script.exists():
+                shot_spec_path = raw_dir / f"{scene_id}.blender.json"
+                shot_spec = {
+                    "rig_type": shot.get("rig_type") or _classify_archetype(shot, category),
+                    "key_labels": shot.get("key_labels") or [scene_id.upper()],
+                    "camera_angle": shot.get("camera_angle", "wide establishing"),
+                    "lens_mm": shot.get("lens_mm", 35),
+                    "duration_sec": n_frames / 24.0,
+                    "aspect_ratio": aspect,
+                }
+                # Map step_d archetype names to blender_explainer rigs if needed
+                arch_map = {
+                    "orbital_telemetry": "planetary_orbit",
+                    "bronze_mechanism": "mechanical_gears",
+                    "limestone_monument": "ancient_monument",
+                    "archival_chamber": "geopolitical_globe",
+                    "rain_street": "geopolitical_globe",
+                    "optical_lab": "science_atom_wave",
+                }
+                shot_spec["rig_type"] = arch_map.get(shot_spec["rig_type"], shot_spec["rig_type"])
+                shot_spec_path.write_text(json.dumps(shot_spec, indent=2), encoding="utf-8")
+                fbx_path = raw_dir / f"{scene_id}.fbx"
+                proc = subprocess.run(
+                    [
+                        blender_bin, "--background", "--python", str(blender_script), "--",
+                        "--shot-json", str(shot_spec_path),
+                        "--out-mp4", str(raw_mp4),
+                        "--export-fbx", str(fbx_path),
+                    ],
+                    capture_output=True, text=True, timeout=600,
+                )
+                if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
+                    backend = f"blender_3d_workbench:{shot_spec['rig_type']}"
+        if backend is None:
+            backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
 
         grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h)
         graded_probe = ffprobe_inspect(graded_mp4)
@@ -2262,7 +1832,7 @@ def main() -> int:
         scene_wavs.append(wav_path)
         expected_scene_durs.append(dur)
         actual_clip_durs.append(graded_probe["duration_sec"])
-        render_backends[shot_suffix] = backend
+        render_backends[scene_id] = backend
 
     captions_srt = renders_dir / "captions.srt"
     srt_info = build_captions_srt(timestamps_data, script_data, captions_srt)
@@ -2338,10 +1908,9 @@ def main() -> int:
         "thumbnail_png": f"renders/{video_id}/thumbnail.png",
         "qc_report": f"renders/{video_id}/qc_report.json",
     }
-    # Swarm auto-approval: QualityReviewer approves directly on QC pass and
-    # hands off to the Publisher. No human approval required.
-    metadata["approval_status"] = "approved" if qc_report["passed"] else "pending_human_approval"
-    metadata["ready_for_upload"] = bool(qc_report["passed"])
+    # Mandatory human approval gate — Step D NEVER publishes or auto-approves
+    metadata["approval_status"] = "pending_human_approval"
+    metadata["ready_for_upload"] = False
     metadata["published"] = False
     save_json(metadata_path, metadata)
 

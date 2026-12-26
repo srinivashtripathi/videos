@@ -33,9 +33,6 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parent.parent
 NVIDIA_BASE = "https://integrate.api.nvidia.com/v1"
 
-# Shot recipe system — 124+ cinematic shot recipes for dynamic video generation
-from shot_recipes import SHOT_RECIPES, get_recipe, list_recipes_by_category, build_shot_prompt, build_negative_prompt
-
 CAMERA_ANGLES = [
     "wide establishing",
     "over-the-shoulder",
@@ -100,142 +97,6 @@ DEFAULT_NEGATIVE_CONSTRAINTS = [
     "oversharpened digital artifacts or temporal smearing",
     "modern anachronistic props in historical scenes",
 ]
-
-CRAFT_PAPER_NEGATIVE_CONSTRAINTS = [
-    "photorealistic",
-    "3d render",
-    "cgi",
-    "unreal engine",
-    "plastic skin",
-    "smooth photorealistic skin",
-    "realistic human",
-    "live action",
-    "cinema camera",
-    "depth of field blur",
-    "bokeh",
-    "film grain",
-    "photograph",
-    "photography",
-]
-
-CRAFT_PAPER_ENVIRONMENTS: dict[str, list[str]] = {
-    "world_facts": [
-        "layered cut-paper ocean trench with deep blue abyss paper layers and white foam wave crests",
-        "stacked paper continents on a textured craft-paper world map with torn-edge coastlines",
-        "paper-craft arctic landscape with white crepe-paper snow and layered iceberg strata",
-        "multi-layer paper canyon with ochre and sienna cardstock ridges and crepe-paper desert scrub",
-    ],
-    "scientific_facts": [
-        "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls",
-        "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench",
-        "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata",
-        "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks",
-    ],
-    "space_facts": [
-        "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets",
-        "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky",
-        "stacked paper moon phases with crater textures cut from grey cardstock and silver paper",
-        "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars",
-    ],
-    "geopolitical_facts": [
-        "cut-paper world map with layered cardstock country borders and torn-edge paper coastlines",
-        "paper-craft port with folded paper shipping containers and blue crepe-paper water layers",
-        "multi-layer paper border fence with barbed-wire paper strips and cardstock watchtowers",
-        "layered paper treaty table with folded paper documents and wax-seal paper circles",
-    ],
-    "world_history": [
-        "cut-paper medieval castle with layered cardstock towers and crepe-paper flags on cardstock hills",
-        "paper-craft printing press with folded paper gears and layered paper bookshelves",
-        "multi-layer paper ancient city with ochre cardstock buildings and paper-tile rooftops",
-        "layered paper battlefield with folded paper soldiers and crepe-paper smoke plumes",
-    ],
-    "ancient_civilizations": [
-        "cut-paper pyramid with layered cardstock stone blocks and crepe-paper desert dunes",
-        "paper-craft ancient temple with folded paper columns and textured craft-paper ruins",
-        "multi-layer paper artifact with cut-paper bronze gears and layered cardstock inscriptions",
-        "layered paper excavation site with cardstock trench grids and paper-sift soil layers",
-    ],
-}
-
-CRAFT_PAPER_LIGHTINGS: dict[str, list[str]] = {
-    "world_facts": [
-        "soft diffused craft-paper studio lighting with gentle shadow under each paper layer",
-        "warm paper-lamp glow from behind layered cut-paper elements",
-        "even flat craft-paper illumination showing cardstock texture and torn edges",
-    ],
-    "scientific_facts": [
-        "bright craft-paper lab lighting with subtle shadows between paper layers",
-        "cool white paper-studio light highlighting cut-paper experiment layers",
-        "flat craft-paper illumination with gentle depth shadows between paper strata",
-    ],
-    "space_facts": [
-        "deep black craft-paper space with backlit paper planet layers and foil star glint",
-        "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow",
-        "flat craft-paper cosmic lighting on layered paper starfield and planet strata",
-    ],
-    "geopolitical_facts": [
-        "neutral craft-paper office lighting with soft shadows under paper map layers",
-        "warm paper-desk lamp glow on layered cut-paper documents and cardstock borders",
-        "flat craft-paper illumination showing torn paper edge textures and layer depth",
-    ],
-    "world_history": [
-        "warm craft-paper candlelight glow on layered paper castle and scroll elements",
-        "soft paper-studio daylight on cut-paper historical scene with gentle layer shadows",
-        "flat craft-paper illumination highlighting cardstock texture and torn paper edges",
-    ],
-    "ancient_civilizations": [
-        "warm craft-paper sunlight on layered paper pyramid and desert dune strata",
-        "soft paper-lamp glow behind cut-paper temple columns and artifact layers",
-        "flat craft-paper illumination showing cardstock block texture and torn paper edges",
-    ],
-}
-
-CRAFT_PAPER_MOTION = {
-    "scroll_left": "Camera scrolls smoothly left-to-right across layered paper craft scene, revealing sequential cut-paper elements with parallax between cardstock strata",
-    "scroll_right": "Camera scrolls smoothly right-to-left across layered paper craft scene, revealing sequential cut-paper elements with parallax between cardstock strata",
-    "scroll_down": "Camera tilts downward scrolling across layered paper craft from top paper layer to bottom cardstock base",
-    "scroll_up": "Camera tilts upward scrolling across layered paper craft from base cardstock to top paper elements",
-    "scroll_zoom": "Camera slowly scrolls and zooms across layered paper craft, pushing in on folded paper details with parallax depth",
-}
-
-CRAFT_PAPER_CAST: dict[str, dict[str, str]] = {
-    "world_facts": {
-        "cast_id": "paper_explorer",
-        "role": "Paper Craft Explorer",
-        "wardrobe": "folded paper jacket and cardstock trousers with crepe-paper texture",
-        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
-    },
-    "scientific_facts": {
-        "cast_id": "paper_scientist",
-        "role": "Paper Craft Scientist",
-        "wardrobe": "folded paper lab coat and cardstock safety glasses with crepe-paper collar",
-        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
-    },
-    "space_facts": {
-        "cast_id": "paper_astronaut",
-        "role": "Paper Craft Astronaut",
-        "wardrobe": "folded paper spacesuit with cardstock helmet and foil visor details",
-        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
-    },
-    "geopolitical_facts": {
-        "cast_id": "paper_diplomat",
-        "role": "Paper Craft Diplomat",
-        "wardrobe": "folded paper suit and cardstock tie with crepe-paper lapels",
-        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
-    },
-    "world_history": {
-        "cast_id": "paper_historian",
-        "role": "Paper Craft Historian",
-        "wardrobe": "folded paper coat and cardstock hat with crepe-paper texture",
-        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
-    },
-    "ancient_civilizations": {
-        "cast_id": "paper_archaeologist",
-        "role": "Paper Craft Archaeologist",
-        "wardrobe": "folded paper field jacket and cardstock boots with crepe-paper texture",
-        "appearance": "flat paper-cut figure with folded-paper limbs and natural cardstock grain",
-    },
-}
 
 FORBIDDEN_BUZZWORD_PATTERNS: list[tuple[str, re.Pattern[str], str]] = [
     ("3D render", re.compile(r"\b3d[-\s]*render(?:ing|ed|s)?\b", re.IGNORECASE), "photographic capture"),
@@ -698,140 +559,33 @@ def generate_shots_with_qwen(
 def generate_deterministic_shots(
     script_data: dict[str, Any],
     aspect_ratio: str,
-    ts_by_scene: dict[str, dict[str, Any]] | None = None,
-    style: str = "photorealistic",
 ) -> tuple[str, list[dict[str, Any]]]:
     category = str(script_data.get("category") or "world_facts")
-    scenes = script_data.get("scenes") or []
-
-    if style == "craft_paper":
-        return generate_craft_paper_shots(script_data, aspect_ratio)
-
     bank = CATEGORY_VISUAL_BANKS.get(category, CATEGORY_VISUAL_BANKS["world_facts"])
     envs = bank["environments"]
     lights = bank["lightings"]
+    scenes = script_data.get("scenes") or []
 
     shots: list[dict[str, Any]] = []
     prev_angle: str | None = None
     for idx, sc in enumerate(scenes):
         scene_id = str(sc.get("scene_id") or f"scene_{idx + 1}")
-        scene_number = int(sc.get("scene_number") or (idx + 1))
-        ts_entry = ts_by_scene.get(scene_id) if ts_by_scene else None
-        scene_dur = round(float(ts_entry["duration_sec"]), 3) if ts_entry else 10.0
+        angle = normalize_camera_angle(None, prev_angle, idx)
+        prev_angle = angle
+        profile = ANGLE_PROFILES[angle]
         cue = extract_scene_cue(sc)
-
-        # Use visual_direction from script, or fall back to recipe selection
-        vd = sc.get("visual_direction") or {}
-        shot_type = str(vd.get("shot_type") or "wide_establishing")
-        camera_movement = str(vd.get("camera_movement") or "slow_push_in")
-        visual_focus = str(vd.get("visual_focus") or cue)
-        lighting_mood = str(sc.get("lighting_mood") or lights[idx % len(lights)])
-
-        # Select 2-3 shot recipes per scene based on duration
-        num_subshots = min(3, max(2, round(scene_dur / 8.0)))
-        per_shot_dur = round(scene_dur / num_subshots, 3)
-
-        # Pick diverse recipes for this scene
-        recipe_categories = ["establishing", "character", "action", "detail", "mood"]
-        cat_idx = idx % len(recipe_categories)
-        available_recipes = list_recipes_by_category(recipe_categories[cat_idx])
-        if not available_recipes:
-            available_recipes = list(SHOT_RECIPES.values())
-
-        for s_idx in range(num_subshots):
-            recipe = available_recipes[s_idx % len(available_recipes)]
-
-            # Rotate camera angle so consecutive shots never repeat
-            if prev_angle is not None and recipe.camera_angle.lower() == prev_angle.lower():
-                # Find a different angle
-                other_recipes = [r for r in SHOT_RECIPES.values() if r.camera_angle.lower() != prev_angle.lower()]
-                if other_recipes:
-                    recipe = other_recipes[s_idx % len(other_recipes)]
-            prev_angle = recipe.camera_angle
-
-            env = f"{envs[idx % len(envs)]}, grounded in visual context of {cue}"
-            shot_dur = round(per_shot_dur, 3)
-            if s_idx == num_subshots - 1:
-                shot_dur = round(scene_dur - (per_shot_dur * (num_subshots - 1)), 3)
-
-            # Build detailed visual prompt from recipe
-            shot_cast = build_shot_cast(script_cast, None, idx, category)
-            visual_prompt = build_shot_prompt(
-                recipe=recipe,
-                subject=visual_focus or cue,
-                environment=env,
-                aspect_ratio=args.aspect if 'args' in locals() else "16:9",
-            )
-
-            shots.append({
-                "scene_id": scene_id,
-                "scene_number": scene_number,
-                "shot_number": s_idx + 1,
-                "total_shots_in_scene": num_subshots,
-                "camera_angle": recipe.camera_angle,
-                "lens_mm": recipe.lens_mm,
-                "lighting": f"{recipe.lighting}, {lighting_mood}",
-                "character_cast": shot_cast,
-                "environment": env,
-                "motion_prompt": f"{recipe.camera_movement} - {visual_focus}",
-                "duration_sec": shot_dur,
-                "visual_prompt": visual_prompt,
-                "negative_constraints": list(build_negative_prompt(recipe).split(", "))[:8],
-                "recipe_id": recipe.id,
-                "recipe_name": recipe.name,
-                "style": "photorealistic",
-            })
-
-    return "shot_recipe_director", shots
-
-
-def generate_craft_paper_shots(
-    script_data: dict[str, Any],
-    aspect_ratio: str,
-) -> tuple[str, list[dict[str, Any]]]:
-    """Generate layered cut-paper craft style shots with scrolling camera motion."""
-    category = str(script_data.get("category") or "world_facts")
-    envs = CRAFT_PAPER_ENVIRONMENTS.get(category, CRAFT_PAPER_ENVIRONMENTS["world_facts"])
-    lights = CRAFT_PAPER_LIGHTINGS.get(category, CRAFT_PAPER_LIGHTINGS["world_facts"])
-    cast = CRAFT_PAPER_CAST.get(category, CRAFT_PAPER_CAST["world_facts"])
-    scenes = script_data.get("scenes") or []
-
-    scroll_modes = list(CRAFT_PAPER_MOTION.values())
-    shots: list[dict[str, Any]] = []
-    prev_scroll: str | None = None
-    for idx, sc in enumerate(scenes):
-        scene_id = str(sc.get("scene_id") or f"scene_{idx + 1}")
-        cue = extract_scene_cue(sc)
-
-        # Rotate scroll direction so consecutive shots don't repeat the same motion
-        scroll = scroll_modes[idx % len(scroll_modes)]
-        while prev_scroll is not None and scroll == prev_scroll:
-            scroll = scroll_modes[(idx + 1) % len(scroll_modes)]
-        prev_scroll = scroll
-
         env = f"{envs[idx % len(envs)]}, grounded in visual context of {cue}"
         lighting = lights[idx % len(lights)]
-
+        motion = profile["motion"]
         shots.append({
             "scene_id": scene_id,
-            "camera_angle": "wide establishing",
-            "lens_mm": 35,
+            "camera_angle": angle,
+            "lens_mm": profile["lens_mm"],
             "lighting": lighting,
             "environment": env,
-            "motion_prompt": scroll,
-            "style": "craft_paper",
-            "character_cast": [cast],
-            "negative_constraints": list(CRAFT_PAPER_NEGATIVE_CONSTRAINTS),
-            "visual_prompt": (
-                f"Layered cut-paper craft paper scene, {aspect_ratio} documentary frame, "
-                f"{env}. Subjects: {cast['role']} wearing {cast['wardrobe']} "
-                f"({cast['appearance']}). {lighting}. {scroll}. "
-                "Flat paper-cut figures with folded-paper limbs, visible cardstock grain, "
-                "torn paper edges, layered paper strata with gentle parallax depth, "
-                "handcrafted papercraft aesthetic, stop-motion paper animation style."
-            ),
+            "motion_prompt": motion,
         })
-    return "deterministic_craft_paper_director", shots
+    return "deterministic_photographic_director", shots
 
 
 def validate_shots_payload(payload: dict[str, Any]) -> None:
@@ -860,19 +614,50 @@ def validate_shots_payload(payload: dict[str, Any]) -> None:
         if not isinstance(shot.get("negative_constraints"), list) or not shot["negative_constraints"]:
             raise ValueError(f"{sid}: empty negative_constraints")
 
-        # Scan text fields for forbidden buzzwords, but exclude negative_constraints
-        # (they intentionally list terms to AVOID, especially for craft_paper style).
-        text_fields = (
-            str(shot.get("camera_angle", "")) + " "
-            + str(shot.get("lighting", "")) + " "
-            + str(shot.get("environment", "")) + " "
-            + str(shot.get("motion_prompt", "")) + " "
-            + str(shot.get("visual_prompt", "")) + " "
-            + json.dumps(shot.get("character_cast", []))
-        )
-        hits = find_forbidden_buzzwords(text_fields)
+        serialized = json.dumps(shot)
+        hits = find_forbidden_buzzwords(serialized)
         if hits:
-            raise ValueError(f"{sid}: forbidden buzzwords found in shot fields: {hits}")
+            raise ValueError(f"{sid}: forbidden buzzwords found in shot JSON: {hits}")
+
+
+def infer_3d_rig_and_labels(scene: dict[str, Any], category: str) -> tuple[str, list[str]]:
+    title = str(scene.get("title") or "")
+    narration = str(scene.get("narration") or "")
+    blob = f"{title} {narration}".lower()
+
+    if any(k in blob for k in ("helicopter", "rotor", "aerodynamic", "lift force", "propeller", "torque", "aircraft")):
+        rig_type = "helicopter_lift"
+    elif any(k in blob for k in ("voyager", "orbit", "planet", "spacecraft", "satellite", "solar", "galaxy", "mars", "jupiter", "saturn", "telescope", "cosmic", "space")):
+        rig_type = "planetary_orbit"
+    elif any(k in blob for k in ("gear", "mechanism", "antikythera", "clockwork", "bronze", "engine", "piston", "turbine", "machine", "calculator")):
+        rig_type = "mechanical_gears"
+    elif any(k in blob for k in ("pyramid", "temple", "ancient", "civilization", "excavat", "monument", "pharaoh", "roman", "greek", "babylon", "stone", "ruins")):
+        rig_type = "ancient_monument"
+    elif any(k in blob for k in ("treaty", "border", "geopolit", "diplomacy", "nation", "trade", "maritime", "strait", "arctic", "global", "empire", "war")):
+        rig_type = "geopolitical_globe"
+    else:
+        cat_map = {
+            "space_facts": "planetary_orbit",
+            "ancient_civilizations": "ancient_monument",
+            "geopolitical_facts": "geopolitical_globe",
+            "world_history": "ancient_monument",
+            "world_facts": "geopolitical_globe",
+        }
+        rig_type = cat_map.get(category, "science_atom_wave")
+
+    labels: list[str] = []
+    if title:
+        words = [w for w in re.split(r"[^A-Za-z0-9\-]+", title) if len(w) >= 2]
+        if words:
+            labels.append(" ".join(words[:3]).upper()[:26])
+    cites = scene.get("citations") or []
+    if cites and isinstance(cites[0], dict):
+        metric = str(cites[0].get("date_or_metric") or "").strip()
+        if metric:
+            labels.append(metric.upper()[:24])
+    if len(labels) < 2:
+        labels.append(category.replace("_", " ").upper()[:24])
+    return rig_type, labels[:2]
 
 
 def finalize_shots(
@@ -887,35 +672,6 @@ def finalize_shots(
     bank = CATEGORY_VISUAL_BANKS.get(category, CATEGORY_VISUAL_BANKS["world_facts"])
     final_shots: list[dict[str, Any]] = []
     prev_angle: str | None = None
-    shot_counter = 0
-
-    # Shot-style templates used to expand each scene into multiple animated shots.
-    SHOT_EXPANSION = [
-        {
-            "shot_offset": 0,
-            "angle_shift": 0,
-            "lens_shift": 0,
-            "movement": "slow_push_in",
-            "focus_suffix": "— establishing the full scene context",
-        },
-        {
-            "shot_offset": 1,
-            "angle_shift": 2,
-            "lens_shift": 1,
-            "movement": "slow_pull_out",
-            "focus_suffix": "— medium view of the subject in context",
-        },
-        {
-            "shot_offset": 2,
-            "angle_shift": 4,
-            "lens_shift": 2,
-            "movement": "pan_right",
-            "focus_suffix": "— close detail insert of key visual element",
-        },
-    ]
-
-    ANGLE_LIST = list(CAMERA_ANGLES)
-    LENS_LIST = [24, 35, 50, 85]
 
     for idx, sc in enumerate(scenes):
         scene_id = str(sc.get("scene_id") or f"scene_{idx + 1}")
@@ -924,43 +680,27 @@ def finalize_shots(
         if ts_entry is None:
             raise KeyError(f"Missing scene_id '{scene_id}' in audio timestamps.json")
 
-        scene_dur = round(float(ts_entry["duration_sec"]), 3)
-        num_subshots = min(3, max(2, round(scene_dur / 8.0)))  # 2-3 shots per scene
-        per_shot_dur = round(scene_dur / num_subshots, 3)
-
+        duration_sec = round(float(ts_entry["duration_sec"]), 3)
         raw = raw_shots[idx] if idx < len(raw_shots) and isinstance(raw_shots[idx], dict) else {}
-        vd = raw.get("visual_direction") or sc.get("visual_direction") or {}
-        base_angle = str(vd.get("shot_type") or raw.get("camera_angle") or "wide_establishing")
-        base_movement = str(vd.get("camera_movement") or "slow_push_in")
-        base_focus = str(vd.get("visual_focus") or extract_scene_cue(sc))
-        base_lighting = str(sc.get("lighting_mood") or raw.get("lighting") or bank["lightings"][idx % len(bank["lightings"])])
-        base_env = str(raw.get("environment") or bank["environments"][idx % len(bank["environments"])])
 
+        camera_angle = normalize_camera_angle(raw.get("camera_angle"), prev_angle, idx)
+        prev_angle = camera_angle
+        lens_mm = normalize_lens_mm(raw.get("lens_mm"), camera_angle)
+
+        lighting = sanitize_text(
+            str(raw.get("lighting") or bank["lightings"][idx % len(bank["lightings"])])
+        )
+        environment = sanitize_text(
+            str(raw.get("environment") or bank["environments"][idx % len(bank["environments"])])
+        )
+        motion_prompt = sanitize_text(
+            str(raw.get("motion_prompt") or ANGLE_PROFILES[camera_angle]["motion"])
+        )
         shot_cast = build_shot_cast(script_cast, raw.get("character_cast"), idx, category)
 
-        for s_idx in range(num_subshots):
-            shot_counter += 1
-            tmpl = SHOT_EXPANSION[s_idx % len(SHOT_EXPANSION)]
-
-            # Rotate camera angle so consecutive shots never repeat
-            angle_idx = (ANGLE_LIST.index(base_angle) if base_angle in ANGLE_LIST else 0) + tmpl["angle_shift"] + s_idx
-            camera_angle = ANGLE_LIST[angle_idx % len(ANGLE_LIST)]
-            if prev_angle is not None and camera_angle.lower() == prev_angle.lower():
-                camera_angle = ANGLE_LIST[(angle_idx + 1) % len(ANGLE_LIST)]
-            prev_angle = camera_angle
-
-            profile = ANGLE_PROFILES[camera_angle]
-            lens_mm = LENS_LIST[(profile["lens_mm"] // 25 + tmpl["lens_shift"] + s_idx) % len(LENS_LIST)]
-            lighting = sanitize_text(f"{base_lighting}, {tmpl['focus_suffix']}")
-            environment = sanitize_text(f"{base_env} ({tmpl['focus_suffix'].strip('— ').strip()})")
-            movement = f"{tmpl['movement']} across {base_focus.lower()}"
-            motion_prompt = sanitize_text(movement)
-
-            shot_dur = round(per_shot_dur, 3)
-            if s_idx == num_subshots - 1:
-                shot_dur = round(scene_dur - (per_shot_dur * (num_subshots - 1)), 3)
-
-            cue = f"{extract_scene_cue(sc)} | sub-shot {s_idx + 1} of {num_subshots}"
+        cue = extract_scene_cue(sc)
+        raw_vp = sanitize_text(str(raw.get("visual_prompt") or "")).strip()
+        if len(raw_vp) < 40:
             visual_prompt = build_visual_prompt(
                 aspect_ratio=aspect_ratio,
                 camera_angle=camera_angle,
@@ -971,35 +711,50 @@ def finalize_shots(
                 motion_prompt=motion_prompt,
                 scene_cue=cue,
             )
+        else:
+            # Ensure core photorealism cues are always present even in LLM-authored prompts
+            anchors = []
+            low_vp = raw_vp.lower()
+            if "pore" not in low_vp:
+                anchors.append("natural skin pores")
+            if "fabric" not in low_vp and "weave" not in low_vp:
+                anchors.append("authentic fabric weave")
+            if "shadow" not in low_vp:
+                anchors.append("physically accurate shadows")
+            if "dust" not in low_vp and "atmosphere" not in low_vp:
+                anchors.append("subtle atmospheric dust motes")
+            suffix = f", {', '.join(anchors)}" if anchors else ""
+            visual_prompt = sanitize_text(f"{raw_vp}{suffix}")
 
-            raw_neg = raw.get("negative_constraints")
-            if isinstance(raw_neg, list) and raw_neg:
-                cleaned_neg = []
-                for item in raw_neg:
-                    s_item = sanitize_text(str(item)).strip()
-                    if s_item and not find_forbidden_buzzwords(s_item):
-                        cleaned_neg.append(s_item)
-                negative_constraints = cleaned_neg or list(DEFAULT_NEGATIVE_CONSTRAINTS)
-            else:
-                negative_constraints = list(DEFAULT_NEGATIVE_CONSTRAINTS)
+        raw_neg = raw.get("negative_constraints")
+        if isinstance(raw_neg, list) and raw_neg:
+            cleaned_neg = []
+            for item in raw_neg:
+                s_item = sanitize_text(str(item)).strip()
+                if s_item and not find_forbidden_buzzwords(s_item):
+                    cleaned_neg.append(s_item)
+            negative_constraints = cleaned_neg or list(DEFAULT_NEGATIVE_CONSTRAINTS)
+        else:
+            negative_constraints = list(DEFAULT_NEGATIVE_CONSTRAINTS)
 
-            shot_obj = sanitize_obj({
-                "scene_id": scene_id,
-                "scene_number": scene_number,
-                "shot_number": s_idx + 1,
-                "total_shots_in_scene": num_subshots,
-                "camera_angle": camera_angle,
-                "lens_mm": lens_mm,
-                "lighting": lighting,
-                "character_cast": shot_cast,
-                "environment": environment,
-                "motion_prompt": motion_prompt,
-                "duration_sec": shot_dur,
-                "visual_prompt": visual_prompt,
-                "negative_constraints": negative_constraints,
-                "style": raw.get("style") or ("craft_paper" if sc.get("style") == "craft_paper" else None),
-            })
-            final_shots.append(shot_obj)
+        rig_type, key_labels = infer_3d_rig_and_labels(sc, category)
+
+        shot_obj = sanitize_obj({
+            "scene_id": scene_id,
+            "scene_number": scene_number,
+            "camera_angle": camera_angle,
+            "lens_mm": lens_mm,
+            "lighting": lighting,
+            "character_cast": shot_cast,
+            "environment": environment,
+            "motion_prompt": motion_prompt,
+            "duration_sec": duration_sec,
+            "rig_type": rig_type,
+            "key_labels": key_labels,
+            "visual_prompt": visual_prompt,
+            "negative_constraints": negative_constraints,
+        })
+        final_shots.append(shot_obj)
 
     return final_shots
 
@@ -1011,9 +766,7 @@ def main() -> int:
     parser.add_argument("--video-id", required=True, help="Video ID matching scripts/{video_id}.json and audio/{video_id}/timestamps.json")
     parser.add_argument("--aspect", default="16:9", choices=["16:9", "9:16"], help="Target aspect ratio (default: 16:9)")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline director without NVIDIA NIM call")
-    parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
     parser.add_argument("--root", default=str(REPO_ROOT), help="Workspace root directory (default: repository root)")
-    parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D) (default: blender)")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
@@ -1062,9 +815,9 @@ def main() -> int:
                 f"[WARNING] NVIDIA Qwen shot planning failed ({exc}); using deterministic photorealistic director fallback.",
                 file=sys.stderr,
             )
-            generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect, style=args.style)
+            generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect)
     else:
-        generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect, style=args.style)
+        generator_source, raw_shots = generate_deterministic_shots(script_data, args.aspect)
 
     final_shots = finalize_shots(
         raw_shots=raw_shots,
@@ -1078,7 +831,6 @@ def main() -> int:
         "video_id": args.video_id,
         "aspect_ratio": args.aspect,
         "generator": generator_source,
-        "model": args.model,
         "photorealism_validated": True,
         "shots": final_shots,
     }
