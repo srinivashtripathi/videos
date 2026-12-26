@@ -1,0 +1,1794 @@
+{
+  "video_id": "sp-jwst-early-galaxies-infrared",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_craft_paper_director",
+  "model": "blender",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi",
+      "duration_sec": 9.353,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (establishing the full scene context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi",
+      "duration_sec": 9.353,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (medium view of the subject in context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi",
+      "duration_sec": 9.353,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (close detail insert of key visual element). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6",
+      "duration_sec": 9.559,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (establishing the full scene context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6",
+      "duration_sec": 9.559,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (medium view of the subject in context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6",
+      "duration_sec": 9.56,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (close detail insert of key visual element). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across a five-layer sunshield at lagrange point two \u2014 1.5m km l2; +110 c to -233 c \u2014 any warm telescope glows brightly in infrared light and blinds its own sensors",
+      "duration_sec": 9.979,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors | sub-shot 1 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors (establishing the full scene context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across a five-layer sunshield at lagrange point two \u2014 1.5m km l2; +110 c to -233 c \u2014 any warm telescope glows brightly in infrared light and blinds its own sensors.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across a five-layer sunshield at lagrange point two \u2014 1.5m km l2; +110 c to -233 c \u2014 any warm telescope glows brightly in infrared light and blinds its own sensors",
+      "duration_sec": 9.979,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors | sub-shot 2 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors (medium view of the subject in context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across a five-layer sunshield at lagrange point two \u2014 1.5m km l2; +110 c to -233 c \u2014 any warm telescope glows brightly in infrared light and blinds its own sensors.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across a five-layer sunshield at lagrange point two \u2014 1.5m km l2; +110 c to -233 c \u2014 any warm telescope glows brightly in infrared light and blinds its own sensors",
+      "duration_sec": 9.978,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors | sub-shot 3 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of A Five-Layer Sunshield at Lagrange Point Two \u2014 1.5M km L2; +110 C to -233 C \u2014 Any warm telescope glows brightly in infrared light and blinds its own sensors (close detail insert of key visual element). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across a five-layer sunshield at lagrange point two \u2014 1.5m km l2; +110 c to -233 c \u2014 any warm telescope glows brightly in infrared light and blinds its own sensors.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across chilling miri down to seven kelvin \u2014 ~6.7 k detector temp \u2014 webb\u2019s mid-infrared instrument requires an even colder environment than passive sunshield cooling can provide",
+      "duration_sec": 8.485,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide | sub-shot 1 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide (establishing the full scene context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across chilling miri down to seven kelvin \u2014 ~6.7 k detector temp \u2014 webb\u2019s mid-infrared instrument requires an even colder environment than passive sunshield cooling can provide.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across chilling miri down to seven kelvin \u2014 ~6.7 k detector temp \u2014 webb\u2019s mid-infrared instrument requires an even colder environment than passive sunshield cooling can provide",
+      "duration_sec": 8.485,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide | sub-shot 2 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide (medium view of the subject in context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across chilling miri down to seven kelvin \u2014 ~6.7 k detector temp \u2014 webb\u2019s mid-infrared instrument requires an even colder environment than passive sunshield cooling can provide.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across chilling miri down to seven kelvin \u2014 ~6.7 k detector temp \u2014 webb\u2019s mid-infrared instrument requires an even colder environment than passive sunshield cooling can provide",
+      "duration_sec": 8.486,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide | sub-shot 3 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Chilling MIRI Down to Seven Kelvin \u2014 ~6.7 K detector temp \u2014 Webb\u2019s Mid-Infrared Instrument requires an even colder environment than passive sunshield cooling can provide (close detail insert of key visual element). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across chilling miri down to seven kelvin \u2014 ~6.7 k detector temp \u2014 webb\u2019s mid-infrared instrument requires an even colder environment than passive sunshield cooling can provide.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across nanometer precision in mirror alignment \u2014 10 nm steps; 2023 commissioning \u2014 each of webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho",
+      "duration_sec": 9.161,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho (establishing the full scene context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across nanometer precision in mirror alignment \u2014 10 nm steps; 2023 commissioning \u2014 each of webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across nanometer precision in mirror alignment \u2014 10 nm steps; 2023 commissioning \u2014 each of webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho",
+      "duration_sec": 9.161,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho (medium view of the subject in context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across nanometer precision in mirror alignment \u2014 10 nm steps; 2023 commissioning \u2014 each of webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across nanometer precision in mirror alignment \u2014 10 nm steps; 2023 commissioning \u2014 each of webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho",
+      "duration_sec": 9.161,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Nanometer Precision in Mirror Alignment \u2014 10 nm steps; 2023 commissioning \u2014 Each of Webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho (close detail insert of key visual element). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across nanometer precision in mirror alignment \u2014 10 nm steps; 2023 commissioning \u2014 each of webb\u2019s 18 mirror segments rides on seven tiny cryogenic actuators capable of shifting position in steps of 10 nanometers\u2014one ten-tho.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across confirming jades-gs-z14-0 at 290 million years \u2014 z = 14.32; ~290-300 myr \u2014 using its nirspec microshutter spectrometer in 2024, webb confirmed galaxy jades-gs-z14-0 at a spectroscopic redshift of 14",
+      "duration_sec": 11.634,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 (establishing the full scene context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across confirming jades-gs-z14-0 at 290 million years \u2014 z = 14.32; ~290-300 myr \u2014 using its nirspec microshutter spectrometer in 2024, webb confirmed galaxy jades-gs-z14-0 at a spectroscopic redshift of 14.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across confirming jades-gs-z14-0 at 290 million years \u2014 z = 14.32; ~290-300 myr \u2014 using its nirspec microshutter spectrometer in 2024, webb confirmed galaxy jades-gs-z14-0 at a spectroscopic redshift of 14",
+      "duration_sec": 11.634,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 (medium view of the subject in context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across confirming jades-gs-z14-0 at 290 million years \u2014 z = 14.32; ~290-300 myr \u2014 using its nirspec microshutter spectrometer in 2024, webb confirmed galaxy jades-gs-z14-0 at a spectroscopic redshift of 14.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across confirming jades-gs-z14-0 at 290 million years \u2014 z = 14.32; ~290-300 myr \u2014 using its nirspec microshutter spectrometer in 2024, webb confirmed galaxy jades-gs-z14-0 at a spectroscopic redshift of 14",
+      "duration_sec": 11.633,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Confirming JADES-GS-z14-0 at 290 Million Years \u2014 z = 14.32; ~290-300 Myr \u2014 Using its NIRSpec microshutter spectrometer in 2024, Webb confirmed galaxy JADES-GS-z14-0 at a spectroscopic redshift of 14 (close detail insert of key visual element). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across confirming jades-gs-z14-0 at 290 million years \u2014 z = 14.32; ~290-300 myr \u2014 using its nirspec microshutter spectrometer in 2024, webb confirmed galaxy jades-gs-z14-0 at a spectroscopic redshift of 14.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across surprise abundance of bright early galaxies \u2014 z > 10 galaxy abundance \u2014 before webb launched, cosmological models predicted early galaxies three hundred million years after the big bang would be dim, small, and r",
+      "duration_sec": 9.531,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r | sub-shot 1 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r (establishing the full scene context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across surprise abundance of bright early galaxies \u2014 z > 10 galaxy abundance \u2014 before webb launched, cosmological models predicted early galaxies three hundred million years after the big bang would be dim, small, and r.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across surprise abundance of bright early galaxies \u2014 z > 10 galaxy abundance \u2014 before webb launched, cosmological models predicted early galaxies three hundred million years after the big bang would be dim, small, and r",
+      "duration_sec": 9.531,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r | sub-shot 2 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r (medium view of the subject in context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across surprise abundance of bright early galaxies \u2014 z > 10 galaxy abundance \u2014 before webb launched, cosmological models predicted early galaxies three hundred million years after the big bang would be dim, small, and r.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across surprise abundance of bright early galaxies \u2014 z > 10 galaxy abundance \u2014 before webb launched, cosmological models predicted early galaxies three hundred million years after the big bang would be dim, small, and r",
+      "duration_sec": 9.53,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r | sub-shot 3 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Surprise Abundance of Bright Early Galaxies \u2014 z > 10 galaxy abundance \u2014 Before Webb launched, cosmological models predicted early galaxies three hundred million years after the Big Bang would be dim, small, and r (close detail insert of key visual element). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across surprise abundance of bright early galaxies \u2014 z > 10 galaxy abundance \u2014 before webb launched, cosmological models predicted early galaxies three hundred million years after the big bang would be dim, small, and r.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across gravitational lensing magnifies distant starlight \u2014 z > 10 lensing amplification \u2014 when webb points toward massive foreground galaxy clusters like smacs 0723 or abell 2744, einstein\u2019s gravity bends spacetime like a natural",
+      "duration_sec": 9.623,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural | sub-shot 1 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural (establishing the full scene context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across gravitational lensing magnifies distant starlight \u2014 z > 10 lensing amplification \u2014 when webb points toward massive foreground galaxy clusters like smacs 0723 or abell 2744, einstein\u2019s gravity bends spacetime like a natural.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across gravitational lensing magnifies distant starlight \u2014 z > 10 lensing amplification \u2014 when webb points toward massive foreground galaxy clusters like smacs 0723 or abell 2744, einstein\u2019s gravity bends spacetime like a natural",
+      "duration_sec": 9.623,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural | sub-shot 2 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural (medium view of the subject in context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across gravitational lensing magnifies distant starlight \u2014 z > 10 lensing amplification \u2014 when webb points toward massive foreground galaxy clusters like smacs 0723 or abell 2744, einstein\u2019s gravity bends spacetime like a natural.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across gravitational lensing magnifies distant starlight \u2014 z > 10 lensing amplification \u2014 when webb points toward massive foreground galaxy clusters like smacs 0723 or abell 2744, einstein\u2019s gravity bends spacetime like a natural",
+      "duration_sec": 9.624,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural | sub-shot 3 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Gravitational Lensing Magnifies Distant Starlight \u2014 z > 10 lensing amplification \u2014 When Webb points toward massive foreground galaxy clusters like SMACS 0723 or Abell 2744, Einstein\u2019s gravity bends spacetime like a natural (close detail insert of key visual element). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across gravitational lensing magnifies distant starlight \u2014 z > 10 lensing amplification \u2014 when webb points toward massive foreground galaxy clusters like smacs 0723 or abell 2744, einstein\u2019s gravity bends spacetime like a natural.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across peering inside stellar nurseries through dust \u2014 0.6-28.5 um wavelength \u2014 closer to home inside the milky way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars",
+      "duration_sec": 8.144,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars (establishing the full scene context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across peering inside stellar nurseries through dust \u2014 0.6-28.5 um wavelength \u2014 closer to home inside the milky way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across peering inside stellar nurseries through dust \u2014 0.6-28.5 um wavelength \u2014 closer to home inside the milky way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars",
+      "duration_sec": 8.144,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars (medium view of the subject in context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across peering inside stellar nurseries through dust \u2014 0.6-28.5 um wavelength \u2014 closer to home inside the milky way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across peering inside stellar nurseries through dust \u2014 0.6-28.5 um wavelength \u2014 closer to home inside the milky way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars",
+      "duration_sec": 8.144,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Peering Inside Stellar Nurseries Through Dust \u2014 0.6-28.5 um wavelength \u2014 Closer to home inside the Milky Way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars (close detail insert of key visual element). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across peering inside stellar nurseries through dust \u2014 0.6-28.5 um wavelength \u2014 closer to home inside the milky way, thick clouds of silicate and carbon dust block visible telescopes completely from seeing newborn stars.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across reading exoplanet atmospheres via starlight spectra \u2014 2022 wasp-39b co2 detection \u2014 whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r",
+      "duration_sec": 9.218,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r (establishing the full scene context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across reading exoplanet atmospheres via starlight spectra \u2014 2022 wasp-39b co2 detection \u2014 whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across reading exoplanet atmospheres via starlight spectra \u2014 2022 wasp-39b co2 detection \u2014 whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r",
+      "duration_sec": 9.218,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r (medium view of the subject in context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across reading exoplanet atmospheres via starlight spectra \u2014 2022 wasp-39b co2 detection \u2014 whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across reading exoplanet atmospheres via starlight spectra \u2014 2022 wasp-39b co2 detection \u2014 whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r",
+      "duration_sec": 9.218,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Reading Exoplanet Atmospheres via Starlight Spectra \u2014 2022 WASP-39b CO2 detection \u2014 Whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r (close detail insert of key visual element). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across reading exoplanet atmospheres via starlight spectra \u2014 2022 wasp-39b co2 detection \u2014 whenever a distant planet passes in front of its host star, a fraction of starlight filters sideways through the planet\u2019s thin atmospheric r.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across unexpected red dots and early black holes \u2014 z ~ 4-9 compact sources \u2014 survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1",
+      "duration_sec": 9.14,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 | sub-shot 1 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 (establishing the full scene context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across unexpected red dots and early black holes \u2014 z ~ 4-9 compact sources \u2014 survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across unexpected red dots and early black holes \u2014 z ~ 4-9 compact sources \u2014 survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1",
+      "duration_sec": 9.14,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 | sub-shot 2 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 (medium view of the subject in context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across unexpected red dots and early black holes \u2014 z ~ 4-9 compact sources \u2014 survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across unexpected red dots and early black holes \u2014 z ~ 4-9 compact sources \u2014 survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1",
+      "duration_sec": 9.139,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 | sub-shot 3 of 3. Setting: stacked paper moon phases with crater textures cut from grey cardstock and silver paper, grounded in visual context of Unexpected Red Dots and Early Black Holes \u2014 z ~ 4-9 compact sources \u2014 Survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1 (close detail insert of key visual element). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across unexpected red dots and early black holes \u2014 z ~ 4-9 compact sources \u2014 survey data also uncovered compact objects nicknamed little red dots dating between 600 million and 1.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across two decades of discovery ahead at l2 \u2014 >20 years fuel lifetime \u2014 thanks to an exceptionally accurate ariane 5 insertion trajectory in december 2021, webb consumed far less propellant during orbital correct",
+      "duration_sec": 8.798,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct | sub-shot 1 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct (establishing the full scene context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across two decades of discovery ahead at l2 \u2014 >20 years fuel lifetime \u2014 thanks to an exceptionally accurate ariane 5 insertion trajectory in december 2021, webb consumed far less propellant during orbital correct.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across two decades of discovery ahead at l2 \u2014 >20 years fuel lifetime \u2014 thanks to an exceptionally accurate ariane 5 insertion trajectory in december 2021, webb consumed far less propellant during orbital correct",
+      "duration_sec": 8.798,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct | sub-shot 2 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct (medium view of the subject in context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across two decades of discovery ahead at l2 \u2014 >20 years fuel lifetime \u2014 thanks to an exceptionally accurate ariane 5 insertion trajectory in december 2021, webb consumed far less propellant during orbital correct.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across two decades of discovery ahead at l2 \u2014 >20 years fuel lifetime \u2014 thanks to an exceptionally accurate ariane 5 insertion trajectory in december 2021, webb consumed far less propellant during orbital correct",
+      "duration_sec": 8.799,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct | sub-shot 3 of 3. Setting: multi-layer paper galaxy with purple and blue crepe-paper nebula swirls and foil stars, grounded in visual context of Two Decades of Discovery Ahead at L2 \u2014 >20 years fuel lifetime \u2014 Thanks to an exceptionally accurate Ariane 5 insertion trajectory in December 2021, Webb consumed far less propellant during orbital correct (close detail insert of key visual element). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, inspecting crinkled gold foil thermal shielding under directional bay lamps). Lighting & atmosphere: flat craft-paper cosmic lighting on layered paper starfield and planet strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across two decades of discovery ahead at l2 \u2014 >20 years fuel lifetime \u2014 thanks to an exceptionally accurate ariane 5 insertion trajectory in december 2021, webb consumed far less propellant during orbital correct.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi",
+      "duration_sec": 9.353,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi | sub-shot 1 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (establishing the full scene context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi",
+      "duration_sec": 9.353,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi | sub-shot 2 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (medium view of the subject in context). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "optician",
+          "role": "Cryogenic Mirror Optical Engineer",
+          "wardrobe": "White cleanroom coverall hood and ESD boots",
+          "appearance": "Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        },
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi",
+      "duration_sec": 9.353,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi | sub-shot 3 of 3. Setting: layered cut-paper cosmos with black cardstock space, silver foil stars, and colored paper planets, grounded in visual context of Why Webb Observes in Infrared Light \u2014 Dec 25, 2021 launch \u2014 Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmi (close detail insert of key visual element). Subjects: Cryogenic Mirror Optical Engineer wearing White cleanroom coverall hood and ESD boots (Optical engineer in her thirties inspecting hexagonal mirror alignment, natural skin pores, candid expression, calibrating multi-pin avionics connectors with a torque-limited anodized wrench); Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: deep black craft-paper space with backlit paper planet layers and foil star glint, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across why webb observes in infrared light \u2014 dec 25, 2021 launch \u2014 launched on december 25, 2021 aboard an ariane 5 rocket from kourou, the james webb space telescope was engineered to look back toward cosmi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6",
+      "duration_sec": 9.559,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 | sub-shot 1 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (establishing the full scene context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6",
+      "duration_sec": 9.559,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 | sub-shot 2 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (medium view of the subject in context). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "cosmologist",
+          "role": "Extragalactic Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark shirt",
+          "appearance": "Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6",
+      "duration_sec": 9.56,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 | sub-shot 3 of 3. Setting: paper-craft rocket with folded paper fins and crepe-paper flame exhaust on black paper sky, grounded in visual context of Eighteen Gold-Coated Beryllium Hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 To catch sparse photons arriving from over thirteen billion light-years away, Webb unfolded a 6 (close detail insert of key visual element). Subjects: Extragalactic Astrophysicist wearing Charcoal wool jacket over dark shirt (Astronomer in his forties reviewing infrared spectral emission lines, natural skin pores, candid expression, studying star-chart telemetry printouts beside an illuminated dark console). Lighting & atmosphere: soft paper-glow behind cut-paper nebula layers with subtle cardstock shadow, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across eighteen gold-coated beryllium hexagons \u2014 6.5 m; 18 segments; 100 nm gold \u2014 to catch sparse photons arriving from over thirteen billion light-years away, webb unfolded a 6.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    }
+  ]
+}

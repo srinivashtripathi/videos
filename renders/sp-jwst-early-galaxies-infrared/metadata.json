@@ -1,0 +1,192 @@
+{
+  "video_id": "sp-jwst-early-galaxies-infrared",
+  "topic": "How the James Webb Space Telescope Sees Light From 300 Million Years After the Big Bang",
+  "category": "space_facts",
+  "category_label": "Space Facts",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 300,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-26T11:13:32.125Z",
+  "updated_at": "2026-12-26T11:26:13Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 14,
+    "verified_count": 14,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "How the James Webb Space Telescope Sees Light From 300 Million Years After the Big Bang",
+    "description": "Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmic dawn. As the universe expands over billions of years, visible ultraviolet light emitted by the earliest galaxies stretches into longer infrared wavelengths. Optical glass telescopes like Hubble cannot capture that deeply redshifted faint glow.\n\nCategory: Space Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#SpaceFacts #Astronomy #Cosmos #NASA",
+    "tags": [
+      "space facts",
+      "astronomy documentary",
+      "nasa",
+      "astrophysics",
+      "cosmos",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#SpaceFacts",
+      "#Astronomy",
+      "#Cosmos",
+      "#NASA"
+    ],
+    "categoryId": "28"
+  },
+  "title": "How the James Webb Space Telescope Sees Light From 300 Million Years After the Big Bang",
+  "description": "Launched on December 25, 2021 aboard an Ariane 5 rocket from Kourou, the James Webb Space Telescope was engineered to look back toward cosmic dawn. As the universe expands over billions of years, visible ultraviolet light emitted by the earliest galaxies stretches into longer infrared wavelengths. Optical glass telescopes like Hubble cannot capture that deeply redshifted faint glow.\n\nCategory: Space Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#SpaceFacts #Astronomy #Cosmos #NASA",
+  "tags": [
+    "space facts",
+    "astronomy documentary",
+    "nasa",
+    "astrophysics",
+    "cosmos",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#SpaceFacts",
+    "#Astronomy",
+    "#Cosmos",
+    "#NASA"
+  ],
+  "categoryId": "28",
+  "citations_summary": {
+    "total_citations": 14,
+    "verified_scenes": 14,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "NASA / ESA / CSA Webb Mission Overview",
+      "NASA Goddard Space Flight Center Mirror Specs",
+      "NASA / Northrop Grumman Sunshield Technical Data",
+      "ESA / NASA MIRI Instrument Handbook",
+      "Publications of the Astronomical Society of the Pacific (Rigby et al., 2023)",
+      "Nature (Carniani et al., July 2024) / NASA Webb Release",
+      "Astrophysical Journal Letters / Nature Astronomy (2023-2024)",
+      "NASA / STScI Webb First Deep Field & UNCOVER Survey",
+      "STScI / NASA Webb Science Releases",
+      "Nature (JWST Transiting Exoplanet Community, 2022)",
+      "Astrophysical Journal (Matthee et al., 2024)",
+      "NASA Webb Launch & Propellant Assessment (2022)"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "JWST launched December 25, 2021 to detect redshifted infrared photons from the earliest galaxies",
+        "source": "NASA / ESA / CSA Webb Mission Overview",
+        "date_or_metric": "Dec 25, 2021 launch"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "JWST primary mirror spans 6.5 meters across 18 beryllium segments coated in ~100 nm of gold",
+        "source": "NASA Goddard Space Flight Center Mirror Specs",
+        "date_or_metric": "6.5 m; 18 segments; 100 nm gold"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Five-layer Kapton sunshield at Sun-Earth L2 (1.5M km) separates ~110 C hot side from -233 C cold side",
+        "source": "NASA / Northrop Grumman Sunshield Technical Data",
+        "date_or_metric": "1.5M km L2; +110 C to -233 C"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "MIRI closed-cycle cryocooler maintains detectors at approximately 6.7 Kelvin",
+        "source": "ESA / NASA MIRI Instrument Handbook",
+        "date_or_metric": "~6.7 K detector temp"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "Mirror actuators align 18 segments in ~10 nanometer increments achieving diffraction-limited focus",
+        "source": "Publications of the Astronomical Society of the Pacific (Rigby et al., 2023)",
+        "date_or_metric": "10 nm steps; 2023 commissioning"
+      },
+      {
+        "scene_id": "scene_6",
+        "claim": "Spectroscopic confirmation of galaxy JADES-GS-z14-0 at z = 14.32 (~290-300 Myr post-Big Bang)",
+        "source": "Nature (Carniani et al., July 2024) / NASA Webb Release",
+        "date_or_metric": "z = 14.32; ~290-300 Myr"
+      },
+      {
+        "scene_id": "scene_7",
+        "claim": "JWST deep surveys observed higher numbers of UV-bright galaxies at z > 10 than baseline models predicted",
+        "source": "Astrophysical Journal Letters / Nature Astronomy (2023-2024)",
+        "date_or_metric": "z > 10 galaxy abundance"
+      },
+      {
+        "scene_id": "scene_8",
+        "claim": "Galaxy cluster gravitational lensing magnifies background z > 10 sources behind Abell 2744 and SMACS 0723",
+        "source": "NASA / STScI Webb First Deep Field & UNCOVER Survey",
+        "date_or_metric": "z > 10 lensing amplification"
+      },
+      {
+        "scene_id": "scene_9",
+        "claim": "Near- and mid-infrared imaging penetrates interstellar dust clouds in Carina and Eagle nebulae",
+        "source": "STScI / NASA Webb Science Releases",
+        "date_or_metric": "0.6-28.5 um wavelength"
+      },
+      {
+        "scene_id": "scene_10",
+        "claim": "JWST delivered the first clear carbon dioxide spectral detection on exoplanet WASP-39b in 2022",
+        "source": "Nature (JWST Transiting Exoplanet Community, 2022)",
+        "date_or_metric": "2022 WASP-39b CO2 detection"
+      },
+      {
+        "scene_id": "scene_11",
+        "claim": "JWST identified compact high-redshift AGN candidates (\"little red dots\") at z ~ 4 to 9",
+        "source": "Astrophysical Journal (Matthee et al., 2024)",
+        "date_or_metric": "z ~ 4-9 compact sources"
+      },
+      {
+        "scene_id": "scene_12",
+        "claim": "Precise Ariane 5 launch conserved propellant enabling over 20 years of expected L2 operations",
+        "source": "NASA Webb Launch & Propellant Assessment (2022)",
+        "date_or_metric": ">20 years fuel lifetime"
+      },
+      {
+        "scene_id": "scene_13",
+        "claim": "JWST launched December 25, 2021 to detect redshifted infrared photons from the earliest galaxies",
+        "source": "NASA / ESA / CSA Webb Mission Overview",
+        "date_or_metric": "Dec 25, 2021 launch"
+      },
+      {
+        "scene_id": "scene_14",
+        "claim": "JWST primary mirror spans 6.5 meters across 18 beryllium segments coated in ~100 nm of gold",
+        "source": "NASA Goddard Space Flight Center Mirror Specs",
+        "date_or_metric": "6.5 m; 18 segments; 100 nm gold"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/sp-jwst-early-galaxies-infrared.json",
+    "script_json": "scripts/sp-jwst-early-galaxies-infrared.json",
+    "metadata_json": "renders/sp-jwst-early-galaxies-infrared/metadata.json",
+    "timestamps": "audio/sp-jwst-early-galaxies-infrared/timestamps.json",
+    "shots": "shots/sp-jwst-early-galaxies-infrared/shots.json",
+    "raw_dir": "renders/sp-jwst-early-galaxies-infrared/raw",
+    "graded_dir": "renders/sp-jwst-early-galaxies-infrared/graded",
+    "final_mp4": "renders/sp-jwst-early-galaxies-infrared/final.mp4",
+    "captions_srt": "renders/sp-jwst-early-galaxies-infrared/captions.srt",
+    "thumbnail_png": "renders/sp-jwst-early-galaxies-infrared/thumbnail.png",
+    "qc_report": "renders/sp-jwst-early-galaxies-infrared/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/sp-jwst-early-galaxies-infrared/qc_report.json",
+    "checked_at": "2026-12-26T11:26:13Z",
+    "duration_sec": 394.625,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  },
+  "approved_by": "auto_qc_gate",
+  "auto_approved_by_qc": true,
+  "youtube_video_id": "f67o8conhQ4",
+  "youtube_url": "https://www.youtube.com/watch?v=f67o8conhQ4",
+  "published_at": "2026-12-26T11:26:21Z"
+}

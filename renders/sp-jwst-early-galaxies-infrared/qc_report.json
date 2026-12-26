@@ -1,0 +1,948 @@
+{
+  "video_id": "sp-jwst-early-galaxies-infrared",
+  "checked_at": "2026-12-26T11:26:13Z",
+  "aspect_ratio": "16:9",
+  "target_resolution": "1920x1080",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_1_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.353,
+      "duration_diff_sec": 0.0197,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_1_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.375,
+      "expected_duration_sec": 9.353,
+      "duration_diff_sec": 0.022,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_1_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.353,
+      "duration_diff_sec": 0.0197,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_2_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5833,
+      "expected_duration_sec": 9.559,
+      "duration_diff_sec": 0.0243,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_2_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5417,
+      "expected_duration_sec": 9.559,
+      "duration_diff_sec": 0.0173,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_2_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5833,
+      "expected_duration_sec": 9.56,
+      "duration_diff_sec": 0.0233,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_3_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.9583,
+      "expected_duration_sec": 9.979,
+      "duration_diff_sec": 0.0207,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_3_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.0,
+      "expected_duration_sec": 9.979,
+      "duration_diff_sec": 0.021,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_3_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.9583,
+      "expected_duration_sec": 9.978,
+      "duration_diff_sec": 0.0197,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_4_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.5,
+      "expected_duration_sec": 8.485,
+      "duration_diff_sec": 0.015,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_4_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.4583,
+      "expected_duration_sec": 8.485,
+      "duration_diff_sec": 0.0267,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_4_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.5,
+      "expected_duration_sec": 8.486,
+      "duration_diff_sec": 0.014,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_5_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.1667,
+      "expected_duration_sec": 9.161,
+      "duration_diff_sec": 0.0057,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_5_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.1667,
+      "expected_duration_sec": 9.161,
+      "duration_diff_sec": 0.0057,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_5_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.1667,
+      "expected_duration_sec": 9.161,
+      "duration_diff_sec": 0.0057,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_6_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.625,
+      "expected_duration_sec": 11.634,
+      "duration_diff_sec": 0.009,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_6_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.625,
+      "expected_duration_sec": 11.634,
+      "duration_diff_sec": 0.009,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_6_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 11.625,
+      "expected_duration_sec": 11.633,
+      "duration_diff_sec": 0.008,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_7_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5417,
+      "expected_duration_sec": 9.531,
+      "duration_diff_sec": 0.0107,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_7_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5417,
+      "expected_duration_sec": 9.531,
+      "duration_diff_sec": 0.0107,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_7_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5417,
+      "expected_duration_sec": 9.53,
+      "duration_diff_sec": 0.0117,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_8_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5833,
+      "expected_duration_sec": 9.623,
+      "duration_diff_sec": 0.0397,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_8_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.625,
+      "expected_duration_sec": 9.623,
+      "duration_diff_sec": 0.002,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_8_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.625,
+      "expected_duration_sec": 9.624,
+      "duration_diff_sec": 0.001,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_9_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.1667,
+      "expected_duration_sec": 8.144,
+      "duration_diff_sec": 0.0227,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_9_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.125,
+      "expected_duration_sec": 8.144,
+      "duration_diff_sec": 0.019,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_9_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.1667,
+      "expected_duration_sec": 8.144,
+      "duration_diff_sec": 0.0227,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_10_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.218,
+      "duration_diff_sec": 0.0097,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_10_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.218,
+      "duration_diff_sec": 0.0097,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_10_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.218,
+      "duration_diff_sec": 0.0097,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_11_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.1667,
+      "expected_duration_sec": 9.14,
+      "duration_diff_sec": 0.0267,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_11_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.125,
+      "expected_duration_sec": 9.14,
+      "duration_diff_sec": 0.015,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_11_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.1667,
+      "expected_duration_sec": 9.139,
+      "duration_diff_sec": 0.0277,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_12_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.798,
+      "duration_diff_sec": 0.0063,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_12_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.798,
+      "duration_diff_sec": 0.0063,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_12_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7917,
+      "expected_duration_sec": 8.799,
+      "duration_diff_sec": 0.0073,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_13_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.353,
+      "duration_diff_sec": 0.0197,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_13_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.375,
+      "expected_duration_sec": 9.353,
+      "duration_diff_sec": 0.022,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_13_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.3333,
+      "expected_duration_sec": 9.353,
+      "duration_diff_sec": 0.0197,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_14_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5833,
+      "expected_duration_sec": 9.559,
+      "duration_diff_sec": 0.0243,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_14_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5417,
+      "expected_duration_sec": 9.559,
+      "duration_diff_sec": 0.0173,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/graded/scene_14_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5833,
+      "expected_duration_sec": 9.56,
+      "duration_diff_sec": 0.0233,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/final.mp4",
+    "duration_sec": 394.625,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": null,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 394.612,
+    "duration_diff_sec": 0.013,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -26.5,
+      "max_volume_db": -3.0,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 42
+  },
+  "render_backends": {
+    "scene_1_shot1": "craft_paper_scroll:scene_1",
+    "scene_1_shot2": "craft_paper_scroll:scene_1",
+    "scene_1_shot3": "craft_paper_scroll:scene_1",
+    "scene_2_shot1": "craft_paper_scroll:scene_2",
+    "scene_2_shot2": "craft_paper_scroll:scene_2",
+    "scene_2_shot3": "craft_paper_scroll:scene_2",
+    "scene_3_shot1": "craft_paper_scroll:scene_3",
+    "scene_3_shot2": "craft_paper_scroll:scene_3",
+    "scene_3_shot3": "craft_paper_scroll:scene_3",
+    "scene_4_shot1": "craft_paper_scroll:scene_4",
+    "scene_4_shot2": "craft_paper_scroll:scene_4",
+    "scene_4_shot3": "craft_paper_scroll:scene_4",
+    "scene_5_shot1": "craft_paper_scroll:scene_5",
+    "scene_5_shot2": "craft_paper_scroll:scene_5",
+    "scene_5_shot3": "craft_paper_scroll:scene_5",
+    "scene_6_shot1": "craft_paper_scroll:scene_6",
+    "scene_6_shot2": "craft_paper_scroll:scene_6",
+    "scene_6_shot3": "craft_paper_scroll:scene_6",
+    "scene_7_shot1": "craft_paper_scroll:scene_7",
+    "scene_7_shot2": "craft_paper_scroll:scene_7",
+    "scene_7_shot3": "craft_paper_scroll:scene_7",
+    "scene_8_shot1": "craft_paper_scroll:scene_8",
+    "scene_8_shot2": "craft_paper_scroll:scene_8",
+    "scene_8_shot3": "craft_paper_scroll:scene_8",
+    "scene_9_shot1": "craft_paper_scroll:scene_9",
+    "scene_9_shot2": "craft_paper_scroll:scene_9",
+    "scene_9_shot3": "craft_paper_scroll:scene_9",
+    "scene_10_shot1": "craft_paper_scroll:scene_10",
+    "scene_10_shot2": "craft_paper_scroll:scene_10",
+    "scene_10_shot3": "craft_paper_scroll:scene_10",
+    "scene_11_shot1": "craft_paper_scroll:scene_11",
+    "scene_11_shot2": "craft_paper_scroll:scene_11",
+    "scene_11_shot3": "craft_paper_scroll:scene_11",
+    "scene_12_shot1": "craft_paper_scroll:scene_12",
+    "scene_12_shot2": "craft_paper_scroll:scene_12",
+    "scene_12_shot3": "craft_paper_scroll:scene_12",
+    "scene_13_shot1": "craft_paper_scroll:scene_13",
+    "scene_13_shot2": "craft_paper_scroll:scene_13",
+    "scene_13_shot3": "craft_paper_scroll:scene_13",
+    "scene_14_shot1": "craft_paper_scroll:scene_14",
+    "scene_14_shot2": "craft_paper_scroll:scene_14",
+    "scene_14_shot3": "craft_paper_scroll:scene_14"
+  },
+  "captions": {
+    "cue_count": 132,
+    "path": "/home/runner/work/videos/videos/renders/sp-jwst-early-galaxies-infrared/captions.srt"
+  }
+}
