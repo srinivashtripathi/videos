@@ -96,7 +96,7 @@ jobs:
       - name: Install FFmpeg and documentary pipeline dependencies
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg blender
-          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub pyyaml
+          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub pyyaml google-api-python-client google-auth
 
       - name: Download Kokoro v1.0 TTS models
         run: |
