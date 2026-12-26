@@ -46,8 +46,9 @@
       "category": "scientific_facts",
       "hook": "Without relativistic timing corrections to atomic clocks orbiting 20,200 kilometers above Earth, GPS positioning would drift by roughly 11 kilometers every single day.",
       "source_notes": "Special relativity slows satellite clocks by ~7 microseconds/day at ~14,000 km/h orbital velocity; general relativity speeds them up by ~45 microseconds/day in weaker gravity; net +38 microseconds/day offset (NIST / GPS ICD-200).",
-      "status": "queued",
-      "target_duration_sec": 300
+      "status": "script_verified",
+      "target_duration_sec": 300,
+      "updated_at": "2026-12-26T09:03:26.529Z"
     },
     {
       "video_id": "sf-chernobyl-radiotrophic-fungi",

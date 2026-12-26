@@ -1,0 +1,5940 @@
+{
+  "video_id": "sf-atomic-clocks-and-gps-relativity",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 373.107,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 25.99,
+      "duration_sec": 25.99,
+      "narration": "Whenever a phone pinpoints your car within a few meters on a city street, it is quietly solving Albert Einstein\u2019s relativity equations. The Global Positioning System operates roughly 31 operational satellites orbiting 20,200 kilometers above Earth. Without relativistic timing corrections built into every satellite clock, navigation accuracy would fail within hours.",
+      "segments": [
+        {
+          "text": "Whenever a phone pinpoints your car within a few meters on a city street, it is quietly",
+          "start": 0.0,
+          "end": 4.64,
+          "global_start": 0.0,
+          "global_end": 4.64
+        },
+        {
+          "text": "solving Albert Einstein's relativity equations.",
+          "start": 4.64,
+          "end": 7.76,
+          "global_start": 4.64,
+          "global_end": 7.76
+        },
+        {
+          "text": "The global positioning system operates roughly 31 operational satellites orbiting 20,200 kilometers",
+          "start": 8.7,
+          "end": 15.8,
+          "global_start": 8.7,
+          "global_end": 15.8
+        },
+        {
+          "text": "above Earth.",
+          "start": 16.32,
+          "end": 16.96,
+          "global_start": 16.32,
+          "global_end": 16.96
+        },
+        {
+          "text": "Without relativistic timing corrections built into every satellite clock, navigation accuracy",
+          "start": 17.78,
+          "end": 23.72,
+          "global_start": 17.78,
+          "global_end": 23.72
+        },
+        {
+          "text": "would fail within hours.",
+          "start": 23.72,
+          "end": 25.32,
+          "global_start": 23.72,
+          "global_end": 25.32
+        }
+      ],
+      "words": [
+        {
+          "word": "Whenever",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 0.0,
+          "global_end": 0.14
+        },
+        {
+          "word": "a",
+          "start": 0.14,
+          "end": 0.38,
+          "global_start": 0.14,
+          "global_end": 0.38
+        },
+        {
+          "word": "phone",
+          "start": 0.38,
+          "end": 0.72,
+          "global_start": 0.38,
+          "global_end": 0.72
+        },
+        {
+          "word": "pinpoints",
+          "start": 0.72,
+          "end": 1.38,
+          "global_start": 0.72,
+          "global_end": 1.38
+        },
+        {
+          "word": "your",
+          "start": 1.38,
+          "end": 1.6,
+          "global_start": 1.38,
+          "global_end": 1.6
+        },
+        {
+          "word": "car",
+          "start": 1.6,
+          "end": 1.9,
+          "global_start": 1.6,
+          "global_end": 1.9
+        },
+        {
+          "word": "within",
+          "start": 1.9,
+          "end": 2.18,
+          "global_start": 1.9,
+          "global_end": 2.18
+        },
+        {
+          "word": "a",
+          "start": 2.18,
+          "end": 2.34,
+          "global_start": 2.18,
+          "global_end": 2.34
+        },
+        {
+          "word": "few",
+          "start": 2.34,
+          "end": 2.52,
+          "global_start": 2.34,
+          "global_end": 2.52
+        },
+        {
+          "word": "meters",
+          "start": 2.52,
+          "end": 2.82,
+          "global_start": 2.52,
+          "global_end": 2.82
+        },
+        {
+          "word": "on",
+          "start": 2.82,
+          "end": 3.04,
+          "global_start": 2.82,
+          "global_end": 3.04
+        },
+        {
+          "word": "a",
+          "start": 3.04,
+          "end": 3.1,
+          "global_start": 3.04,
+          "global_end": 3.1
+        },
+        {
+          "word": "city",
+          "start": 3.1,
+          "end": 3.26,
+          "global_start": 3.1,
+          "global_end": 3.26
+        },
+        {
+          "word": "street,",
+          "start": 3.26,
+          "end": 3.6,
+          "global_start": 3.26,
+          "global_end": 3.6
+        },
+        {
+          "word": "it",
+          "start": 4.16,
+          "end": 4.26,
+          "global_start": 4.16,
+          "global_end": 4.26
+        },
+        {
+          "word": "is",
+          "start": 4.26,
+          "end": 4.34,
+          "global_start": 4.26,
+          "global_end": 4.34
+        },
+        {
+          "word": "quietly",
+          "start": 4.34,
+          "end": 4.64,
+          "global_start": 4.34,
+          "global_end": 4.64
+        },
+        {
+          "word": "solving",
+          "start": 4.64,
+          "end": 5.36,
+          "global_start": 4.64,
+          "global_end": 5.36
+        },
+        {
+          "word": "Albert",
+          "start": 5.36,
+          "end": 5.8,
+          "global_start": 5.36,
+          "global_end": 5.8
+        },
+        {
+          "word": "Einstein's",
+          "start": 5.8,
+          "end": 6.34,
+          "global_start": 5.8,
+          "global_end": 6.34
+        },
+        {
+          "word": "relativity",
+          "start": 6.34,
+          "end": 6.94,
+          "global_start": 6.34,
+          "global_end": 6.94
+        },
+        {
+          "word": "equations.",
+          "start": 6.94,
+          "end": 7.76,
+          "global_start": 6.94,
+          "global_end": 7.76
+        },
+        {
+          "word": "The",
+          "start": 8.7,
+          "end": 8.8,
+          "global_start": 8.7,
+          "global_end": 8.8
+        },
+        {
+          "word": "global",
+          "start": 8.8,
+          "end": 9.04,
+          "global_start": 8.8,
+          "global_end": 9.04
+        },
+        {
+          "word": "positioning",
+          "start": 9.04,
+          "end": 9.6,
+          "global_start": 9.04,
+          "global_end": 9.6
+        },
+        {
+          "word": "system",
+          "start": 9.6,
+          "end": 10.22,
+          "global_start": 9.6,
+          "global_end": 10.22
+        },
+        {
+          "word": "operates",
+          "start": 10.22,
+          "end": 10.84,
+          "global_start": 10.22,
+          "global_end": 10.84
+        },
+        {
+          "word": "roughly",
+          "start": 10.84,
+          "end": 11.32,
+          "global_start": 10.84,
+          "global_end": 11.32
+        },
+        {
+          "word": "31",
+          "start": 11.32,
+          "end": 12.0,
+          "global_start": 11.32,
+          "global_end": 12.0
+        },
+        {
+          "word": "operational",
+          "start": 12.0,
+          "end": 12.52,
+          "global_start": 12.0,
+          "global_end": 12.52
+        },
+        {
+          "word": "satellites",
+          "start": 12.52,
+          "end": 13.3,
+          "global_start": 12.52,
+          "global_end": 13.3
+        },
+        {
+          "word": "orbiting",
+          "start": 13.3,
+          "end": 13.86,
+          "global_start": 13.3,
+          "global_end": 13.86
+        },
+        {
+          "word": "20",
+          "start": 13.86,
+          "end": 14.48,
+          "global_start": 13.86,
+          "global_end": 14.48
+        },
+        {
+          "word": ",200",
+          "start": 14.48,
+          "end": 15.56,
+          "global_start": 14.48,
+          "global_end": 15.56
+        },
+        {
+          "word": "kilometers",
+          "start": 15.56,
+          "end": 15.8,
+          "global_start": 15.56,
+          "global_end": 15.8
+        },
+        {
+          "word": "above",
+          "start": 16.12,
+          "end": 16.56,
+          "global_start": 16.12,
+          "global_end": 16.56
+        },
+        {
+          "word": "Earth.",
+          "start": 16.56,
+          "end": 16.96,
+          "global_start": 16.56,
+          "global_end": 16.96
+        },
+        {
+          "word": "Without",
+          "start": 17.78,
+          "end": 17.98,
+          "global_start": 17.78,
+          "global_end": 17.98
+        },
+        {
+          "word": "relativistic",
+          "start": 17.98,
+          "end": 18.82,
+          "global_start": 17.98,
+          "global_end": 18.82
+        },
+        {
+          "word": "timing",
+          "start": 18.82,
+          "end": 19.18,
+          "global_start": 18.82,
+          "global_end": 19.18
+        },
+        {
+          "word": "corrections",
+          "start": 19.18,
+          "end": 19.7,
+          "global_start": 19.18,
+          "global_end": 19.7
+        },
+        {
+          "word": "built",
+          "start": 19.7,
+          "end": 20.32,
+          "global_start": 19.7,
+          "global_end": 20.32
+        },
+        {
+          "word": "into",
+          "start": 20.32,
+          "end": 20.6,
+          "global_start": 20.32,
+          "global_end": 20.6
+        },
+        {
+          "word": "every",
+          "start": 20.6,
+          "end": 21.02,
+          "global_start": 20.6,
+          "global_end": 21.02
+        },
+        {
+          "word": "satellite",
+          "start": 21.02,
+          "end": 21.46,
+          "global_start": 21.02,
+          "global_end": 21.46
+        },
+        {
+          "word": "clock,",
+          "start": 21.46,
+          "end": 21.96,
+          "global_start": 21.46,
+          "global_end": 21.96
+        },
+        {
+          "word": "navigation",
+          "start": 22.68,
+          "end": 22.92,
+          "global_start": 22.68,
+          "global_end": 22.92
+        },
+        {
+          "word": "accuracy",
+          "start": 22.92,
+          "end": 23.72,
+          "global_start": 22.92,
+          "global_end": 23.72
+        },
+        {
+          "word": "would",
+          "start": 23.72,
+          "end": 24.22,
+          "global_start": 23.72,
+          "global_end": 24.22
+        },
+        {
+          "word": "fail",
+          "start": 24.22,
+          "end": 24.46,
+          "global_start": 24.22,
+          "global_end": 24.46
+        },
+        {
+          "word": "within",
+          "start": 24.46,
+          "end": 24.84,
+          "global_start": 24.46,
+          "global_end": 24.84
+        },
+        {
+          "word": "hours.",
+          "start": 24.84,
+          "end": 25.32,
+          "global_start": 24.84,
+          "global_end": 25.32
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_2.wav",
+      "start_sec": 25.99,
+      "end_sec": 52.47,
+      "duration_sec": 26.48,
+      "narration": "Each GPS satellite broadcasts continuous radio timestamps generated by onboard rubidium and cesium atomic clocks. Because radio waves travel at the speed of light\u2014roughly 300,000 kilometers per second\u2014a timing error of just one microsecond translates to 300 meters of distance error. Measuring distance within meters demands nanosecond precision.",
+      "segments": [
+        {
+          "text": "Each GPS satellite broadcasts continuous radio timestamps generated by on-board rubidium and",
+          "start": 0.0,
+          "end": 6.58,
+          "global_start": 25.99,
+          "global_end": 32.57
+        },
+        {
+          "text": "cesium atomic clocks.",
+          "start": 6.58,
+          "end": 7.96,
+          "global_start": 32.57,
+          "global_end": 33.95
+        },
+        {
+          "text": "Because radio waves travel at the speed of light, roughly 300,000 km per second, a timing",
+          "start": 9.02,
+          "end": 15.82,
+          "global_start": 35.01,
+          "global_end": 41.81
+        },
+        {
+          "text": "error of just one microsecond translates to 300 m of distance error.",
+          "start": 15.82,
+          "end": 21.14,
+          "global_start": 41.81,
+          "global_end": 47.13
+        },
+        {
+          "text": "Measuring distance within meters demands nanosecond precision.",
+          "start": 21.14,
+          "end": 26.06,
+          "global_start": 47.13,
+          "global_end": 52.05
+        }
+      ],
+      "words": [
+        {
+          "word": "Each",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 25.99,
+          "global_end": 26.19
+        },
+        {
+          "word": "GPS",
+          "start": 0.2,
+          "end": 0.66,
+          "global_start": 26.19,
+          "global_end": 26.65
+        },
+        {
+          "word": "satellite",
+          "start": 0.66,
+          "end": 1.3,
+          "global_start": 26.65,
+          "global_end": 27.29
+        },
+        {
+          "word": "broadcasts",
+          "start": 1.3,
+          "end": 1.98,
+          "global_start": 27.29,
+          "global_end": 27.97
+        },
+        {
+          "word": "continuous",
+          "start": 1.98,
+          "end": 2.66,
+          "global_start": 27.97,
+          "global_end": 28.65
+        },
+        {
+          "word": "radio",
+          "start": 2.66,
+          "end": 3.12,
+          "global_start": 28.65,
+          "global_end": 29.11
+        },
+        {
+          "word": "timestamps",
+          "start": 3.12,
+          "end": 4.0,
+          "global_start": 29.11,
+          "global_end": 29.99
+        },
+        {
+          "word": "generated",
+          "start": 4.0,
+          "end": 4.66,
+          "global_start": 29.99,
+          "global_end": 30.65
+        },
+        {
+          "word": "by",
+          "start": 4.66,
+          "end": 5.2,
+          "global_start": 30.65,
+          "global_end": 31.19
+        },
+        {
+          "word": "on",
+          "start": 5.2,
+          "end": 5.46,
+          "global_start": 31.19,
+          "global_end": 31.45
+        },
+        {
+          "word": "-board",
+          "start": 5.46,
+          "end": 5.76,
+          "global_start": 31.45,
+          "global_end": 31.75
+        },
+        {
+          "word": "rubidium",
+          "start": 5.76,
+          "end": 6.36,
+          "global_start": 31.75,
+          "global_end": 32.35
+        },
+        {
+          "word": "and",
+          "start": 6.36,
+          "end": 6.58,
+          "global_start": 32.35,
+          "global_end": 32.57
+        },
+        {
+          "word": "cesium",
+          "start": 6.58,
+          "end": 7.18,
+          "global_start": 32.57,
+          "global_end": 33.17
+        },
+        {
+          "word": "atomic",
+          "start": 7.18,
+          "end": 7.42,
+          "global_start": 33.17,
+          "global_end": 33.41
+        },
+        {
+          "word": "clocks.",
+          "start": 7.42,
+          "end": 7.96,
+          "global_start": 33.41,
+          "global_end": 33.95
+        },
+        {
+          "word": "Because",
+          "start": 9.02,
+          "end": 9.03,
+          "global_start": 35.01,
+          "global_end": 35.02
+        },
+        {
+          "word": "radio",
+          "start": 9.02,
+          "end": 9.32,
+          "global_start": 35.01,
+          "global_end": 35.31
+        },
+        {
+          "word": "waves",
+          "start": 9.32,
+          "end": 9.8,
+          "global_start": 35.31,
+          "global_end": 35.79
+        },
+        {
+          "word": "travel",
+          "start": 9.8,
+          "end": 10.26,
+          "global_start": 35.79,
+          "global_end": 36.25
+        },
+        {
+          "word": "at",
+          "start": 10.26,
+          "end": 10.6,
+          "global_start": 36.25,
+          "global_end": 36.59
+        },
+        {
+          "word": "the",
+          "start": 10.6,
+          "end": 10.68,
+          "global_start": 36.59,
+          "global_end": 36.67
+        },
+        {
+          "word": "speed",
+          "start": 10.68,
+          "end": 10.9,
+          "global_start": 36.67,
+          "global_end": 36.89
+        },
+        {
+          "word": "of",
+          "start": 10.9,
+          "end": 11.08,
+          "global_start": 36.89,
+          "global_end": 37.07
+        },
+        {
+          "word": "light,",
+          "start": 11.08,
+          "end": 11.36,
+          "global_start": 37.07,
+          "global_end": 37.35
+        },
+        {
+          "word": "roughly",
+          "start": 12.02,
+          "end": 12.3,
+          "global_start": 38.01,
+          "global_end": 38.29
+        },
+        {
+          "word": "300",
+          "start": 12.3,
+          "end": 12.86,
+          "global_start": 38.29,
+          "global_end": 38.85
+        },
+        {
+          "word": ",000",
+          "start": 12.86,
+          "end": 13.6,
+          "global_start": 38.85,
+          "global_end": 39.59
+        },
+        {
+          "word": "km",
+          "start": 13.6,
+          "end": 13.8,
+          "global_start": 39.59,
+          "global_end": 39.79
+        },
+        {
+          "word": "per",
+          "start": 13.8,
+          "end": 14.44,
+          "global_start": 39.79,
+          "global_end": 40.43
+        },
+        {
+          "word": "second,",
+          "start": 14.44,
+          "end": 14.76,
+          "global_start": 40.43,
+          "global_end": 40.75
+        },
+        {
+          "word": "a",
+          "start": 15.4,
+          "end": 15.5,
+          "global_start": 41.39,
+          "global_end": 41.49
+        },
+        {
+          "word": "timing",
+          "start": 15.5,
+          "end": 15.82,
+          "global_start": 41.49,
+          "global_end": 41.81
+        },
+        {
+          "word": "error",
+          "start": 15.82,
+          "end": 16.26,
+          "global_start": 41.81,
+          "global_end": 42.25
+        },
+        {
+          "word": "of",
+          "start": 16.26,
+          "end": 16.5,
+          "global_start": 42.25,
+          "global_end": 42.49
+        },
+        {
+          "word": "just",
+          "start": 16.5,
+          "end": 16.76,
+          "global_start": 42.49,
+          "global_end": 42.75
+        },
+        {
+          "word": "one",
+          "start": 16.76,
+          "end": 17.04,
+          "global_start": 42.75,
+          "global_end": 43.03
+        },
+        {
+          "word": "microsecond",
+          "start": 17.04,
+          "end": 17.78,
+          "global_start": 43.03,
+          "global_end": 43.77
+        },
+        {
+          "word": "translates",
+          "start": 17.78,
+          "end": 18.64,
+          "global_start": 43.77,
+          "global_end": 44.63
+        },
+        {
+          "word": "to",
+          "start": 18.64,
+          "end": 19.02,
+          "global_start": 44.63,
+          "global_end": 45.01
+        },
+        {
+          "word": "300",
+          "start": 19.02,
+          "end": 19.38,
+          "global_start": 45.01,
+          "global_end": 45.37
+        },
+        {
+          "word": "m",
+          "start": 19.38,
+          "end": 19.7,
+          "global_start": 45.37,
+          "global_end": 45.69
+        },
+        {
+          "word": "of",
+          "start": 19.7,
+          "end": 20.76,
+          "global_start": 45.69,
+          "global_end": 46.75
+        },
+        {
+          "word": "distance",
+          "start": 20.76,
+          "end": 20.77,
+          "global_start": 46.75,
+          "global_end": 46.76
+        },
+        {
+          "word": "error.",
+          "start": 20.76,
+          "end": 21.14,
+          "global_start": 46.75,
+          "global_end": 47.13
+        },
+        {
+          "word": "Measuring",
+          "start": 21.14,
+          "end": 22.42,
+          "global_start": 47.13,
+          "global_end": 48.41
+        },
+        {
+          "word": "distance",
+          "start": 22.42,
+          "end": 22.76,
+          "global_start": 48.41,
+          "global_end": 48.75
+        },
+        {
+          "word": "within",
+          "start": 22.76,
+          "end": 23.24,
+          "global_start": 48.75,
+          "global_end": 49.23
+        },
+        {
+          "word": "meters",
+          "start": 23.24,
+          "end": 23.68,
+          "global_start": 49.23,
+          "global_end": 49.67
+        },
+        {
+          "word": "demands",
+          "start": 23.68,
+          "end": 24.48,
+          "global_start": 49.67,
+          "global_end": 50.47
+        },
+        {
+          "word": "nanosecond",
+          "start": 24.48,
+          "end": 25.42,
+          "global_start": 50.47,
+          "global_end": 51.41
+        },
+        {
+          "word": "precision.",
+          "start": 25.42,
+          "end": 26.06,
+          "global_start": 51.41,
+          "global_end": 52.05
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_3.wav",
+      "start_sec": 52.47,
+      "end_sec": 78.694,
+      "duration_sec": 26.224,
+      "narration": "Orbiting satellites race around Earth at roughly 14,000 kilometers per hour\u2014nearly four kilometers every second. According to Einstein\u2019s 1905 Special Theory of Relativity, a moving clock ticks slightly slower relative to a stationary observer on the ground. For GPS orbital speeds, time dilation slows satellite clocks by about 7 microseconds per day.",
+      "segments": [
+        {
+          "text": "Orbiting satellites race around Earth at roughly 14,000 kilometers per hour, nearly",
+          "start": 0.0,
+          "end": 5.48,
+          "global_start": 52.47,
+          "global_end": 57.95
+        },
+        {
+          "text": "four kilometers every second.",
+          "start": 5.48,
+          "end": 7.28,
+          "global_start": 57.95,
+          "global_end": 59.75
+        },
+        {
+          "text": "According to Einstein's 1905 special theory of relativity, a moving clock ticks slightly",
+          "start": 8.06,
+          "end": 14.32,
+          "global_start": 60.53,
+          "global_end": 66.79
+        },
+        {
+          "text": "slower relative to a stationary observer on the ground.",
+          "start": 14.32,
+          "end": 17.54,
+          "global_start": 66.79,
+          "global_end": 70.01
+        },
+        {
+          "text": "For GPS orbital speeds, time dilation slows satellite clocks by about seven microseconds",
+          "start": 18.38,
+          "end": 25.14,
+          "global_start": 70.85,
+          "global_end": 77.61
+        },
+        {
+          "text": "per day.",
+          "start": 25.14,
+          "end": 25.78,
+          "global_start": 77.61,
+          "global_end": 78.25
+        }
+      ],
+      "words": [
+        {
+          "word": "Orbiting",
+          "start": 0.0,
+          "end": 0.32,
+          "global_start": 52.47,
+          "global_end": 52.79
+        },
+        {
+          "word": "satellites",
+          "start": 0.32,
+          "end": 0.7,
+          "global_start": 52.79,
+          "global_end": 53.17
+        },
+        {
+          "word": "race",
+          "start": 0.7,
+          "end": 1.22,
+          "global_start": 53.17,
+          "global_end": 53.69
+        },
+        {
+          "word": "around",
+          "start": 1.22,
+          "end": 1.64,
+          "global_start": 53.69,
+          "global_end": 54.11
+        },
+        {
+          "word": "Earth",
+          "start": 1.64,
+          "end": 1.92,
+          "global_start": 54.11,
+          "global_end": 54.39
+        },
+        {
+          "word": "at",
+          "start": 1.92,
+          "end": 2.2,
+          "global_start": 54.39,
+          "global_end": 54.67
+        },
+        {
+          "word": "roughly",
+          "start": 2.2,
+          "end": 2.48,
+          "global_start": 54.67,
+          "global_end": 54.95
+        },
+        {
+          "word": "14",
+          "start": 2.48,
+          "end": 3.0,
+          "global_start": 54.95,
+          "global_end": 55.47
+        },
+        {
+          "word": ",000",
+          "start": 3.0,
+          "end": 3.62,
+          "global_start": 55.47,
+          "global_end": 56.09
+        },
+        {
+          "word": "kilometers",
+          "start": 3.62,
+          "end": 3.76,
+          "global_start": 56.09,
+          "global_end": 56.23
+        },
+        {
+          "word": "per",
+          "start": 3.76,
+          "end": 3.77,
+          "global_start": 56.23,
+          "global_end": 56.24
+        },
+        {
+          "word": "hour,",
+          "start": 3.76,
+          "end": 4.76,
+          "global_start": 56.23,
+          "global_end": 57.23
+        },
+        {
+          "word": "nearly",
+          "start": 5.42,
+          "end": 5.48,
+          "global_start": 57.89,
+          "global_end": 57.95
+        },
+        {
+          "word": "four",
+          "start": 5.48,
+          "end": 5.86,
+          "global_start": 57.95,
+          "global_end": 58.33
+        },
+        {
+          "word": "kilometers",
+          "start": 5.86,
+          "end": 6.4,
+          "global_start": 58.33,
+          "global_end": 58.87
+        },
+        {
+          "word": "every",
+          "start": 6.4,
+          "end": 6.76,
+          "global_start": 58.87,
+          "global_end": 59.23
+        },
+        {
+          "word": "second.",
+          "start": 6.76,
+          "end": 7.28,
+          "global_start": 59.23,
+          "global_end": 59.75
+        },
+        {
+          "word": "According",
+          "start": 8.06,
+          "end": 8.32,
+          "global_start": 60.53,
+          "global_end": 60.79
+        },
+        {
+          "word": "to",
+          "start": 8.32,
+          "end": 8.58,
+          "global_start": 60.79,
+          "global_end": 61.05
+        },
+        {
+          "word": "Einstein's",
+          "start": 8.58,
+          "end": 9.32,
+          "global_start": 61.05,
+          "global_end": 61.79
+        },
+        {
+          "word": "1905",
+          "start": 9.32,
+          "end": 10.02,
+          "global_start": 61.79,
+          "global_end": 62.49
+        },
+        {
+          "word": "special",
+          "start": 10.02,
+          "end": 11.02,
+          "global_start": 62.49,
+          "global_end": 63.49
+        },
+        {
+          "word": "theory",
+          "start": 11.02,
+          "end": 11.46,
+          "global_start": 63.49,
+          "global_end": 63.93
+        },
+        {
+          "word": "of",
+          "start": 11.46,
+          "end": 11.72,
+          "global_start": 63.93,
+          "global_end": 64.19
+        },
+        {
+          "word": "relativity,",
+          "start": 11.72,
+          "end": 12.12,
+          "global_start": 64.19,
+          "global_end": 64.59
+        },
+        {
+          "word": "a",
+          "start": 12.86,
+          "end": 12.98,
+          "global_start": 65.33,
+          "global_end": 65.45
+        },
+        {
+          "word": "moving",
+          "start": 12.98,
+          "end": 13.22,
+          "global_start": 65.45,
+          "global_end": 65.69
+        },
+        {
+          "word": "clock",
+          "start": 13.22,
+          "end": 13.56,
+          "global_start": 65.69,
+          "global_end": 66.03
+        },
+        {
+          "word": "ticks",
+          "start": 13.56,
+          "end": 13.84,
+          "global_start": 66.03,
+          "global_end": 66.31
+        },
+        {
+          "word": "slightly",
+          "start": 13.84,
+          "end": 14.32,
+          "global_start": 66.31,
+          "global_end": 66.79
+        },
+        {
+          "word": "slower",
+          "start": 14.32,
+          "end": 14.84,
+          "global_start": 66.79,
+          "global_end": 67.31
+        },
+        {
+          "word": "relative",
+          "start": 14.84,
+          "end": 15.18,
+          "global_start": 67.31,
+          "global_end": 67.65
+        },
+        {
+          "word": "to",
+          "start": 15.18,
+          "end": 15.68,
+          "global_start": 67.65,
+          "global_end": 68.15
+        },
+        {
+          "word": "a",
+          "start": 15.68,
+          "end": 15.8,
+          "global_start": 68.15,
+          "global_end": 68.27
+        },
+        {
+          "word": "stationary",
+          "start": 15.8,
+          "end": 16.18,
+          "global_start": 68.27,
+          "global_end": 68.65
+        },
+        {
+          "word": "observer",
+          "start": 16.18,
+          "end": 16.7,
+          "global_start": 68.65,
+          "global_end": 69.17
+        },
+        {
+          "word": "on",
+          "start": 16.7,
+          "end": 17.12,
+          "global_start": 69.17,
+          "global_end": 69.59
+        },
+        {
+          "word": "the",
+          "start": 17.12,
+          "end": 17.24,
+          "global_start": 69.59,
+          "global_end": 69.71
+        },
+        {
+          "word": "ground.",
+          "start": 17.24,
+          "end": 17.54,
+          "global_start": 69.71,
+          "global_end": 70.01
+        },
+        {
+          "word": "For",
+          "start": 18.38,
+          "end": 18.5,
+          "global_start": 70.85,
+          "global_end": 70.97
+        },
+        {
+          "word": "GPS",
+          "start": 18.5,
+          "end": 18.8,
+          "global_start": 70.97,
+          "global_end": 71.27
+        },
+        {
+          "word": "orbital",
+          "start": 18.8,
+          "end": 19.64,
+          "global_start": 71.27,
+          "global_end": 72.11
+        },
+        {
+          "word": "speeds,",
+          "start": 19.64,
+          "end": 20.14,
+          "global_start": 72.11,
+          "global_end": 72.61
+        },
+        {
+          "word": "time",
+          "start": 20.88,
+          "end": 21.12,
+          "global_start": 73.35,
+          "global_end": 73.59
+        },
+        {
+          "word": "dilation",
+          "start": 21.12,
+          "end": 21.64,
+          "global_start": 73.59,
+          "global_end": 74.11
+        },
+        {
+          "word": "slows",
+          "start": 21.64,
+          "end": 22.16,
+          "global_start": 74.11,
+          "global_end": 74.63
+        },
+        {
+          "word": "satellite",
+          "start": 22.16,
+          "end": 22.64,
+          "global_start": 74.63,
+          "global_end": 75.11
+        },
+        {
+          "word": "clocks",
+          "start": 22.64,
+          "end": 23.14,
+          "global_start": 75.11,
+          "global_end": 75.61
+        },
+        {
+          "word": "by",
+          "start": 23.14,
+          "end": 23.56,
+          "global_start": 75.61,
+          "global_end": 76.03
+        },
+        {
+          "word": "about",
+          "start": 23.56,
+          "end": 23.78,
+          "global_start": 76.03,
+          "global_end": 76.25
+        },
+        {
+          "word": "seven",
+          "start": 23.78,
+          "end": 24.48,
+          "global_start": 76.25,
+          "global_end": 76.95
+        },
+        {
+          "word": "microseconds",
+          "start": 24.48,
+          "end": 25.14,
+          "global_start": 76.95,
+          "global_end": 77.61
+        },
+        {
+          "word": "per",
+          "start": 25.14,
+          "end": 25.52,
+          "global_start": 77.61,
+          "global_end": 77.99
+        },
+        {
+          "word": "day.",
+          "start": 25.52,
+          "end": 25.78,
+          "global_start": 77.99,
+          "global_end": 78.25
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_4.wav",
+      "start_sec": 78.694,
+      "end_sec": 104.726,
+      "duration_sec": 26.032,
+      "narration": "A second, much stronger gravitational effect pulls in the opposite direction. Einstein\u2019s 1915 General Theory of Relativity predicts that clocks placed further from massive gravitational wells run faster than clocks deep inside gravity. At 20,200 kilometers altitude where Earth\u2019s gravity is weaker, satellite clocks gain roughly 45 microseconds every day.",
+      "segments": [
+        {
+          "text": "A second, much stronger gravitational effect pulls in the opposite direction.",
+          "start": 0.0,
+          "end": 4.22,
+          "global_start": 78.694,
+          "global_end": 82.914
+        },
+        {
+          "text": "Einstein's 1915 general theory of relativity predicts that clocks placed further from massive",
+          "start": 5.0,
+          "end": 11.32,
+          "global_start": 83.694,
+          "global_end": 90.014
+        },
+        {
+          "text": "gravitational wells run faster than clocks deep inside gravity.",
+          "start": 11.32,
+          "end": 15.52,
+          "global_start": 90.014,
+          "global_end": 94.214
+        },
+        {
+          "text": "At 20,200 kilometers altitude where Earth's gravity is weaker, satellite clocks gain roughly",
+          "start": 16.48,
+          "end": 23.36,
+          "global_start": 95.174,
+          "global_end": 102.054
+        },
+        {
+          "text": "45 microseconds every day.",
+          "start": 23.36,
+          "end": 25.52,
+          "global_start": 102.054,
+          "global_end": 104.214
+        }
+      ],
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 78.694,
+          "global_end": 78.774
+        },
+        {
+          "word": "second,",
+          "start": 0.08,
+          "end": 0.4,
+          "global_start": 78.774,
+          "global_end": 79.094
+        },
+        {
+          "word": "much",
+          "start": 0.64,
+          "end": 0.82,
+          "global_start": 79.334,
+          "global_end": 79.514
+        },
+        {
+          "word": "stronger",
+          "start": 0.82,
+          "end": 1.28,
+          "global_start": 79.514,
+          "global_end": 79.974
+        },
+        {
+          "word": "gravitational",
+          "start": 1.28,
+          "end": 1.58,
+          "global_start": 79.974,
+          "global_end": 80.274
+        },
+        {
+          "word": "effect",
+          "start": 1.58,
+          "end": 2.46,
+          "global_start": 80.274,
+          "global_end": 81.154
+        },
+        {
+          "word": "pulls",
+          "start": 2.46,
+          "end": 2.8,
+          "global_start": 81.154,
+          "global_end": 81.494
+        },
+        {
+          "word": "in",
+          "start": 2.8,
+          "end": 3.12,
+          "global_start": 81.494,
+          "global_end": 81.814
+        },
+        {
+          "word": "the",
+          "start": 3.12,
+          "end": 3.22,
+          "global_start": 81.814,
+          "global_end": 81.914
+        },
+        {
+          "word": "opposite",
+          "start": 3.22,
+          "end": 3.52,
+          "global_start": 81.914,
+          "global_end": 82.214
+        },
+        {
+          "word": "direction.",
+          "start": 3.52,
+          "end": 4.22,
+          "global_start": 82.214,
+          "global_end": 82.914
+        },
+        {
+          "word": "Einstein's",
+          "start": 5.0,
+          "end": 5.62,
+          "global_start": 83.694,
+          "global_end": 84.314
+        },
+        {
+          "word": "1915",
+          "start": 5.62,
+          "end": 6.72,
+          "global_start": 84.314,
+          "global_end": 85.414
+        },
+        {
+          "word": "general",
+          "start": 6.72,
+          "end": 7.32,
+          "global_start": 85.414,
+          "global_end": 86.014
+        },
+        {
+          "word": "theory",
+          "start": 7.32,
+          "end": 7.74,
+          "global_start": 86.014,
+          "global_end": 86.434
+        },
+        {
+          "word": "of",
+          "start": 7.74,
+          "end": 8.02,
+          "global_start": 86.434,
+          "global_end": 86.714
+        },
+        {
+          "word": "relativity",
+          "start": 8.02,
+          "end": 8.4,
+          "global_start": 86.714,
+          "global_end": 87.094
+        },
+        {
+          "word": "predicts",
+          "start": 8.4,
+          "end": 9.36,
+          "global_start": 87.094,
+          "global_end": 88.054
+        },
+        {
+          "word": "that",
+          "start": 9.36,
+          "end": 9.64,
+          "global_start": 88.054,
+          "global_end": 88.334
+        },
+        {
+          "word": "clocks",
+          "start": 9.64,
+          "end": 9.88,
+          "global_start": 88.334,
+          "global_end": 88.574
+        },
+        {
+          "word": "placed",
+          "start": 9.88,
+          "end": 10.26,
+          "global_start": 88.574,
+          "global_end": 88.954
+        },
+        {
+          "word": "further",
+          "start": 10.26,
+          "end": 10.7,
+          "global_start": 88.954,
+          "global_end": 89.394
+        },
+        {
+          "word": "from",
+          "start": 10.7,
+          "end": 11.0,
+          "global_start": 89.394,
+          "global_end": 89.694
+        },
+        {
+          "word": "massive",
+          "start": 11.0,
+          "end": 11.32,
+          "global_start": 89.694,
+          "global_end": 90.014
+        },
+        {
+          "word": "gravitational",
+          "start": 11.32,
+          "end": 12.04,
+          "global_start": 90.014,
+          "global_end": 90.734
+        },
+        {
+          "word": "wells",
+          "start": 12.04,
+          "end": 12.56,
+          "global_start": 90.734,
+          "global_end": 91.254
+        },
+        {
+          "word": "run",
+          "start": 12.56,
+          "end": 13.0,
+          "global_start": 91.254,
+          "global_end": 91.694
+        },
+        {
+          "word": "faster",
+          "start": 13.0,
+          "end": 13.46,
+          "global_start": 91.694,
+          "global_end": 92.154
+        },
+        {
+          "word": "than",
+          "start": 13.46,
+          "end": 13.86,
+          "global_start": 92.154,
+          "global_end": 92.554
+        },
+        {
+          "word": "clocks",
+          "start": 13.86,
+          "end": 14.12,
+          "global_start": 92.554,
+          "global_end": 92.814
+        },
+        {
+          "word": "deep",
+          "start": 14.12,
+          "end": 14.54,
+          "global_start": 92.814,
+          "global_end": 93.234
+        },
+        {
+          "word": "inside",
+          "start": 14.54,
+          "end": 14.9,
+          "global_start": 93.234,
+          "global_end": 93.594
+        },
+        {
+          "word": "gravity.",
+          "start": 14.9,
+          "end": 15.52,
+          "global_start": 93.594,
+          "global_end": 94.214
+        },
+        {
+          "word": "At",
+          "start": 16.48,
+          "end": 16.58,
+          "global_start": 95.174,
+          "global_end": 95.274
+        },
+        {
+          "word": "20",
+          "start": 16.58,
+          "end": 16.9,
+          "global_start": 95.274,
+          "global_end": 95.594
+        },
+        {
+          "word": ",200",
+          "start": 16.9,
+          "end": 18.06,
+          "global_start": 95.594,
+          "global_end": 96.754
+        },
+        {
+          "word": "kilometers",
+          "start": 18.06,
+          "end": 18.36,
+          "global_start": 96.754,
+          "global_end": 97.054
+        },
+        {
+          "word": "altitude",
+          "start": 18.36,
+          "end": 19.12,
+          "global_start": 97.054,
+          "global_end": 97.814
+        },
+        {
+          "word": "where",
+          "start": 19.12,
+          "end": 19.72,
+          "global_start": 97.814,
+          "global_end": 98.414
+        },
+        {
+          "word": "Earth's",
+          "start": 19.72,
+          "end": 20.16,
+          "global_start": 98.414,
+          "global_end": 98.854
+        },
+        {
+          "word": "gravity",
+          "start": 20.16,
+          "end": 20.38,
+          "global_start": 98.854,
+          "global_end": 99.074
+        },
+        {
+          "word": "is",
+          "start": 20.38,
+          "end": 20.8,
+          "global_start": 99.074,
+          "global_end": 99.494
+        },
+        {
+          "word": "weaker,",
+          "start": 20.8,
+          "end": 21.12,
+          "global_start": 99.494,
+          "global_end": 99.814
+        },
+        {
+          "word": "satellite",
+          "start": 22.12,
+          "end": 22.13,
+          "global_start": 100.814,
+          "global_end": 100.824
+        },
+        {
+          "word": "clocks",
+          "start": 22.12,
+          "end": 22.58,
+          "global_start": 100.814,
+          "global_end": 101.274
+        },
+        {
+          "word": "gain",
+          "start": 22.58,
+          "end": 23.0,
+          "global_start": 101.274,
+          "global_end": 101.694
+        },
+        {
+          "word": "roughly",
+          "start": 23.0,
+          "end": 23.36,
+          "global_start": 101.694,
+          "global_end": 102.054
+        },
+        {
+          "word": "45",
+          "start": 23.36,
+          "end": 23.88,
+          "global_start": 102.054,
+          "global_end": 102.574
+        },
+        {
+          "word": "microseconds",
+          "start": 23.88,
+          "end": 24.82,
+          "global_start": 102.574,
+          "global_end": 103.514
+        },
+        {
+          "word": "every",
+          "start": 24.82,
+          "end": 25.26,
+          "global_start": 103.514,
+          "global_end": 103.954
+        },
+        {
+          "word": "day.",
+          "start": 25.26,
+          "end": 25.52,
+          "global_start": 103.954,
+          "global_end": 104.214
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_5.wav",
+      "start_sec": 104.726,
+      "end_sec": 131.185,
+      "duration_sec": 26.459,
+      "narration": "Combining minus 7 microseconds from speed with plus 45 microseconds from weaker gravity leaves a net gain of roughly 38 microseconds every single day. Multiplied by the speed of light, 38 microseconds equals about 11.4 kilometers of daily navigation drift. Left uncorrected, cross-country highways would miss entire cities before breakfast tomorrow.",
+      "segments": [
+        {
+          "text": "Combining minus seven microseconds from speed",
+          "start": 0.0,
+          "end": 2.58,
+          "global_start": 104.726,
+          "global_end": 107.306
+        },
+        {
+          "text": "with plus 45 microseconds from weaker gravity",
+          "start": 3.16,
+          "end": 5.98,
+          "global_start": 107.886,
+          "global_end": 110.706
+        },
+        {
+          "text": "leaves a net gain of roughly 38 microseconds",
+          "start": 6.6,
+          "end": 9.4,
+          "global_start": 111.326,
+          "global_end": 114.126
+        },
+        {
+          "text": "every single day.",
+          "start": 9.4,
+          "end": 10.84,
+          "global_start": 114.126,
+          "global_end": 115.566
+        },
+        {
+          "text": "Multiplied by the speed of light,",
+          "start": 11.48,
+          "end": 13.12,
+          "global_start": 116.206,
+          "global_end": 117.846
+        },
+        {
+          "text": "38 microseconds equals about 11.4 kilometers",
+          "start": 13.7,
+          "end": 17.44,
+          "global_start": 118.426,
+          "global_end": 122.166
+        },
+        {
+          "text": "of daily navigation drift.",
+          "start": 17.96,
+          "end": 19.28,
+          "global_start": 122.686,
+          "global_end": 124.006
+        },
+        {
+          "text": "Left uncorrected, cross-country highways",
+          "start": 20.12,
+          "end": 22.78,
+          "global_start": 124.846,
+          "global_end": 127.506
+        },
+        {
+          "text": "would miss entire cities before breakfast tomorrow.",
+          "start": 22.78,
+          "end": 25.78,
+          "global_start": 127.506,
+          "global_end": 130.506
+        }
+      ],
+      "words": [
+        {
+          "word": "Combining",
+          "start": 0.0,
+          "end": 0.42,
+          "global_start": 104.726,
+          "global_end": 105.146
+        },
+        {
+          "word": "minus",
+          "start": 0.42,
+          "end": 0.72,
+          "global_start": 105.146,
+          "global_end": 105.446
+        },
+        {
+          "word": "seven",
+          "start": 0.72,
+          "end": 1.24,
+          "global_start": 105.446,
+          "global_end": 105.966
+        },
+        {
+          "word": "microseconds",
+          "start": 1.24,
+          "end": 1.88,
+          "global_start": 105.966,
+          "global_end": 106.606
+        },
+        {
+          "word": "from",
+          "start": 1.88,
+          "end": 2.26,
+          "global_start": 106.606,
+          "global_end": 106.986
+        },
+        {
+          "word": "speed",
+          "start": 2.26,
+          "end": 2.58,
+          "global_start": 106.986,
+          "global_end": 107.306
+        },
+        {
+          "word": "with",
+          "start": 2.8,
+          "end": 3.22,
+          "global_start": 107.526,
+          "global_end": 107.946
+        },
+        {
+          "word": "plus",
+          "start": 3.22,
+          "end": 3.46,
+          "global_start": 107.946,
+          "global_end": 108.186
+        },
+        {
+          "word": "45",
+          "start": 3.46,
+          "end": 3.98,
+          "global_start": 108.186,
+          "global_end": 108.706
+        },
+        {
+          "word": "microseconds",
+          "start": 3.98,
+          "end": 4.84,
+          "global_start": 108.706,
+          "global_end": 109.566
+        },
+        {
+          "word": "from",
+          "start": 4.84,
+          "end": 5.2,
+          "global_start": 109.566,
+          "global_end": 109.926
+        },
+        {
+          "word": "weaker",
+          "start": 5.2,
+          "end": 5.42,
+          "global_start": 109.926,
+          "global_end": 110.146
+        },
+        {
+          "word": "gravity",
+          "start": 5.42,
+          "end": 5.98,
+          "global_start": 110.146,
+          "global_end": 110.706
+        },
+        {
+          "word": "leaves",
+          "start": 6.28,
+          "end": 6.7,
+          "global_start": 111.006,
+          "global_end": 111.426
+        },
+        {
+          "word": "a",
+          "start": 6.7,
+          "end": 6.92,
+          "global_start": 111.426,
+          "global_end": 111.646
+        },
+        {
+          "word": "net",
+          "start": 6.92,
+          "end": 7.08,
+          "global_start": 111.646,
+          "global_end": 111.806
+        },
+        {
+          "word": "gain",
+          "start": 7.08,
+          "end": 7.36,
+          "global_start": 111.806,
+          "global_end": 112.086
+        },
+        {
+          "word": "of",
+          "start": 7.36,
+          "end": 7.72,
+          "global_start": 112.086,
+          "global_end": 112.446
+        },
+        {
+          "word": "roughly",
+          "start": 7.72,
+          "end": 8.04,
+          "global_start": 112.446,
+          "global_end": 112.766
+        },
+        {
+          "word": "38",
+          "start": 8.04,
+          "end": 8.46,
+          "global_start": 112.766,
+          "global_end": 113.186
+        },
+        {
+          "word": "microseconds",
+          "start": 8.46,
+          "end": 9.4,
+          "global_start": 113.186,
+          "global_end": 114.126
+        },
+        {
+          "word": "every",
+          "start": 9.4,
+          "end": 9.82,
+          "global_start": 114.126,
+          "global_end": 114.546
+        },
+        {
+          "word": "single",
+          "start": 9.82,
+          "end": 10.18,
+          "global_start": 114.546,
+          "global_end": 114.906
+        },
+        {
+          "word": "day.",
+          "start": 10.18,
+          "end": 10.84,
+          "global_start": 114.906,
+          "global_end": 115.566
+        },
+        {
+          "word": "Multiplied",
+          "start": 11.48,
+          "end": 12.2,
+          "global_start": 116.206,
+          "global_end": 116.926
+        },
+        {
+          "word": "by",
+          "start": 12.2,
+          "end": 12.38,
+          "global_start": 116.926,
+          "global_end": 117.106
+        },
+        {
+          "word": "the",
+          "start": 12.38,
+          "end": 12.52,
+          "global_start": 117.106,
+          "global_end": 117.246
+        },
+        {
+          "word": "speed",
+          "start": 12.52,
+          "end": 12.72,
+          "global_start": 117.246,
+          "global_end": 117.446
+        },
+        {
+          "word": "of",
+          "start": 12.72,
+          "end": 12.9,
+          "global_start": 117.446,
+          "global_end": 117.626
+        },
+        {
+          "word": "light,",
+          "start": 12.9,
+          "end": 13.12,
+          "global_start": 117.626,
+          "global_end": 117.846
+        },
+        {
+          "word": "38",
+          "start": 13.7,
+          "end": 14.0,
+          "global_start": 118.426,
+          "global_end": 118.726
+        },
+        {
+          "word": "microseconds",
+          "start": 14.0,
+          "end": 14.82,
+          "global_start": 118.726,
+          "global_end": 119.546
+        },
+        {
+          "word": "equals",
+          "start": 14.82,
+          "end": 15.36,
+          "global_start": 119.546,
+          "global_end": 120.086
+        },
+        {
+          "word": "about",
+          "start": 15.36,
+          "end": 15.7,
+          "global_start": 120.086,
+          "global_end": 120.426
+        },
+        {
+          "word": "11",
+          "start": 15.7,
+          "end": 16.42,
+          "global_start": 120.426,
+          "global_end": 121.146
+        },
+        {
+          "word": ".4",
+          "start": 16.42,
+          "end": 17.18,
+          "global_start": 121.146,
+          "global_end": 121.906
+        },
+        {
+          "word": "kilometers",
+          "start": 17.18,
+          "end": 17.44,
+          "global_start": 121.906,
+          "global_end": 122.166
+        },
+        {
+          "word": "of",
+          "start": 17.58,
+          "end": 18.0,
+          "global_start": 122.306,
+          "global_end": 122.726
+        },
+        {
+          "word": "daily",
+          "start": 18.0,
+          "end": 18.18,
+          "global_start": 122.726,
+          "global_end": 122.906
+        },
+        {
+          "word": "navigation",
+          "start": 18.18,
+          "end": 18.78,
+          "global_start": 122.906,
+          "global_end": 123.506
+        },
+        {
+          "word": "drift.",
+          "start": 18.78,
+          "end": 19.28,
+          "global_start": 123.506,
+          "global_end": 124.006
+        },
+        {
+          "word": "Left",
+          "start": 20.12,
+          "end": 20.36,
+          "global_start": 124.846,
+          "global_end": 125.086
+        },
+        {
+          "word": "uncorrected,",
+          "start": 20.36,
+          "end": 21.4,
+          "global_start": 125.086,
+          "global_end": 126.126
+        },
+        {
+          "word": "cross",
+          "start": 21.72,
+          "end": 21.92,
+          "global_start": 126.446,
+          "global_end": 126.646
+        },
+        {
+          "word": "-country",
+          "start": 21.92,
+          "end": 22.42,
+          "global_start": 126.646,
+          "global_end": 127.146
+        },
+        {
+          "word": "highways",
+          "start": 22.42,
+          "end": 22.78,
+          "global_start": 127.146,
+          "global_end": 127.506
+        },
+        {
+          "word": "would",
+          "start": 22.78,
+          "end": 23.26,
+          "global_start": 127.506,
+          "global_end": 127.986
+        },
+        {
+          "word": "miss",
+          "start": 23.26,
+          "end": 23.44,
+          "global_start": 127.986,
+          "global_end": 128.166
+        },
+        {
+          "word": "entire",
+          "start": 23.44,
+          "end": 24.0,
+          "global_start": 128.166,
+          "global_end": 128.726
+        },
+        {
+          "word": "cities",
+          "start": 24.0,
+          "end": 24.5,
+          "global_start": 128.726,
+          "global_end": 129.226
+        },
+        {
+          "word": "before",
+          "start": 24.5,
+          "end": 24.9,
+          "global_start": 129.226,
+          "global_end": 129.626
+        },
+        {
+          "word": "breakfast",
+          "start": 24.9,
+          "end": 25.32,
+          "global_start": 129.626,
+          "global_end": 130.046
+        },
+        {
+          "word": "tomorrow.",
+          "start": 25.32,
+          "end": 25.78,
+          "global_start": 130.046,
+          "global_end": 130.506
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_6.wav",
+      "start_sec": 131.185,
+      "end_sec": 158.049,
+      "duration_sec": 26.864,
+      "narration": "When engineers launched the first experimental Navstar-1 GPS satellite in 1978, some skeptics doubted whether relativistic shifts were physically real. Mission planners included a frequency synthesizer switch to toggle corrections off or on in orbit. Within weeks, telemetry confirmed the predicted 38-microsecond drift, and engineers permanently adjusted factory clock rates.",
+      "segments": [
+        {
+          "text": "When engineers launched the first experimental NavStar 1 GPS satellite in 1978, some skeptics",
+          "start": 0.0,
+          "end": 7.4,
+          "global_start": 131.185,
+          "global_end": 138.585
+        },
+        {
+          "text": "doubted whether relativistic shifts were physically real. Mission planners included",
+          "start": 7.4,
+          "end": 12.46,
+          "global_start": 138.585,
+          "global_end": 143.645
+        },
+        {
+          "text": "a frequency synthesizer switched to toggle corrections off or on in orbit. Within weeks,",
+          "start": 12.46,
+          "end": 18.38,
+          "global_start": 143.645,
+          "global_end": 149.565
+        },
+        {
+          "text": "telemetry confirmed the predicted 38 microsecond drift and engineers permanently adjusted factory",
+          "start": 19.1,
+          "end": 25.64,
+          "global_start": 150.285,
+          "global_end": 156.825
+        },
+        {
+          "text": "clock rates.",
+          "start": 25.64,
+          "end": 26.3,
+          "global_start": 156.825,
+          "global_end": 157.485
+        }
+      ],
+      "words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 131.185,
+          "global_end": 131.305
+        },
+        {
+          "word": "engineers",
+          "start": 0.12,
+          "end": 0.36,
+          "global_start": 131.305,
+          "global_end": 131.545
+        },
+        {
+          "word": "launched",
+          "start": 0.36,
+          "end": 0.96,
+          "global_start": 131.545,
+          "global_end": 132.145
+        },
+        {
+          "word": "the",
+          "start": 0.96,
+          "end": 1.28,
+          "global_start": 132.145,
+          "global_end": 132.465
+        },
+        {
+          "word": "first",
+          "start": 1.28,
+          "end": 1.54,
+          "global_start": 132.465,
+          "global_end": 132.725
+        },
+        {
+          "word": "experimental",
+          "start": 1.54,
+          "end": 2.18,
+          "global_start": 132.725,
+          "global_end": 133.365
+        },
+        {
+          "word": "NavStar",
+          "start": 2.18,
+          "end": 2.96,
+          "global_start": 133.365,
+          "global_end": 134.145
+        },
+        {
+          "word": "1",
+          "start": 2.96,
+          "end": 3.3,
+          "global_start": 134.145,
+          "global_end": 134.485
+        },
+        {
+          "word": "GPS",
+          "start": 3.3,
+          "end": 3.76,
+          "global_start": 134.485,
+          "global_end": 134.945
+        },
+        {
+          "word": "satellite",
+          "start": 3.76,
+          "end": 4.56,
+          "global_start": 134.945,
+          "global_end": 135.745
+        },
+        {
+          "word": "in",
+          "start": 4.56,
+          "end": 4.92,
+          "global_start": 135.745,
+          "global_end": 136.105
+        },
+        {
+          "word": "1978,",
+          "start": 4.92,
+          "end": 5.9,
+          "global_start": 136.105,
+          "global_end": 137.085
+        },
+        {
+          "word": "some",
+          "start": 6.64,
+          "end": 6.92,
+          "global_start": 137.825,
+          "global_end": 138.105
+        },
+        {
+          "word": "skeptics",
+          "start": 6.92,
+          "end": 7.4,
+          "global_start": 138.105,
+          "global_end": 138.585
+        },
+        {
+          "word": "doubted",
+          "start": 7.4,
+          "end": 7.8,
+          "global_start": 138.585,
+          "global_end": 138.985
+        },
+        {
+          "word": "whether",
+          "start": 7.8,
+          "end": 8.2,
+          "global_start": 138.985,
+          "global_end": 139.385
+        },
+        {
+          "word": "relativistic",
+          "start": 8.2,
+          "end": 8.96,
+          "global_start": 139.385,
+          "global_end": 140.145
+        },
+        {
+          "word": "shifts",
+          "start": 8.96,
+          "end": 9.3,
+          "global_start": 140.145,
+          "global_end": 140.485
+        },
+        {
+          "word": "were",
+          "start": 9.3,
+          "end": 9.62,
+          "global_start": 140.485,
+          "global_end": 140.805
+        },
+        {
+          "word": "physically",
+          "start": 9.62,
+          "end": 9.88,
+          "global_start": 140.805,
+          "global_end": 141.065
+        },
+        {
+          "word": "real.",
+          "start": 9.88,
+          "end": 10.52,
+          "global_start": 141.065,
+          "global_end": 141.705
+        },
+        {
+          "word": "Mission",
+          "start": 11.54,
+          "end": 11.55,
+          "global_start": 142.725,
+          "global_end": 142.735
+        },
+        {
+          "word": "planners",
+          "start": 11.54,
+          "end": 11.84,
+          "global_start": 142.725,
+          "global_end": 143.025
+        },
+        {
+          "word": "included",
+          "start": 11.84,
+          "end": 12.46,
+          "global_start": 143.025,
+          "global_end": 143.645
+        },
+        {
+          "word": "a",
+          "start": 12.46,
+          "end": 12.66,
+          "global_start": 143.645,
+          "global_end": 143.845
+        },
+        {
+          "word": "frequency",
+          "start": 12.66,
+          "end": 12.92,
+          "global_start": 143.845,
+          "global_end": 144.105
+        },
+        {
+          "word": "synthesizer",
+          "start": 12.92,
+          "end": 14.02,
+          "global_start": 144.105,
+          "global_end": 145.205
+        },
+        {
+          "word": "switched",
+          "start": 14.02,
+          "end": 14.4,
+          "global_start": 145.205,
+          "global_end": 145.585
+        },
+        {
+          "word": "to",
+          "start": 14.4,
+          "end": 14.68,
+          "global_start": 145.585,
+          "global_end": 145.865
+        },
+        {
+          "word": "toggle",
+          "start": 14.68,
+          "end": 14.98,
+          "global_start": 145.865,
+          "global_end": 146.165
+        },
+        {
+          "word": "corrections",
+          "start": 14.98,
+          "end": 15.5,
+          "global_start": 146.165,
+          "global_end": 146.685
+        },
+        {
+          "word": "off",
+          "start": 15.5,
+          "end": 15.96,
+          "global_start": 146.685,
+          "global_end": 147.145
+        },
+        {
+          "word": "or",
+          "start": 15.96,
+          "end": 16.32,
+          "global_start": 147.145,
+          "global_end": 147.505
+        },
+        {
+          "word": "on",
+          "start": 16.32,
+          "end": 16.54,
+          "global_start": 147.505,
+          "global_end": 147.725
+        },
+        {
+          "word": "in",
+          "start": 16.54,
+          "end": 16.72,
+          "global_start": 147.725,
+          "global_end": 147.905
+        },
+        {
+          "word": "orbit.",
+          "start": 16.72,
+          "end": 17.04,
+          "global_start": 147.905,
+          "global_end": 148.225
+        },
+        {
+          "word": "Within",
+          "start": 18.02,
+          "end": 18.03,
+          "global_start": 149.205,
+          "global_end": 149.215
+        },
+        {
+          "word": "weeks,",
+          "start": 18.02,
+          "end": 18.38,
+          "global_start": 149.205,
+          "global_end": 149.565
+        },
+        {
+          "word": "telemetry",
+          "start": 19.1,
+          "end": 19.48,
+          "global_start": 150.285,
+          "global_end": 150.665
+        },
+        {
+          "word": "confirmed",
+          "start": 19.48,
+          "end": 20.04,
+          "global_start": 150.665,
+          "global_end": 151.225
+        },
+        {
+          "word": "the",
+          "start": 20.04,
+          "end": 20.36,
+          "global_start": 151.225,
+          "global_end": 151.545
+        },
+        {
+          "word": "predicted",
+          "start": 20.36,
+          "end": 20.64,
+          "global_start": 151.545,
+          "global_end": 151.825
+        },
+        {
+          "word": "38",
+          "start": 20.64,
+          "end": 21.4,
+          "global_start": 151.825,
+          "global_end": 152.585
+        },
+        {
+          "word": "microsecond",
+          "start": 21.4,
+          "end": 22.24,
+          "global_start": 152.585,
+          "global_end": 153.425
+        },
+        {
+          "word": "drift",
+          "start": 22.24,
+          "end": 22.66,
+          "global_start": 153.425,
+          "global_end": 153.845
+        },
+        {
+          "word": "and",
+          "start": 22.66,
+          "end": 23.42,
+          "global_start": 153.845,
+          "global_end": 154.605
+        },
+        {
+          "word": "engineers",
+          "start": 23.42,
+          "end": 23.86,
+          "global_start": 154.605,
+          "global_end": 155.045
+        },
+        {
+          "word": "permanently",
+          "start": 23.86,
+          "end": 24.44,
+          "global_start": 155.045,
+          "global_end": 155.625
+        },
+        {
+          "word": "adjusted",
+          "start": 24.44,
+          "end": 24.92,
+          "global_start": 155.625,
+          "global_end": 156.105
+        },
+        {
+          "word": "factory",
+          "start": 24.92,
+          "end": 25.64,
+          "global_start": 156.105,
+          "global_end": 156.825
+        },
+        {
+          "word": "clock",
+          "start": 25.64,
+          "end": 25.96,
+          "global_start": 156.825,
+          "global_end": 157.145
+        },
+        {
+          "word": "rates.",
+          "start": 25.96,
+          "end": 26.3,
+          "global_start": 157.145,
+          "global_end": 157.485
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_7.wav",
+      "start_sec": 158.049,
+      "end_sec": 191.478,
+      "duration_sec": 33.429,
+      "narration": "Rather than quartz crystals that drift with temperature, each satellite carries multiple rubidium and cesium atomic clocks. These clocks measure hyperfine microwave transitions inside rubidium-87 atoms oscillating at 6.834 billion cycles per second. Factory technicians tune the reference synthesizer slightly lower\u2014to 10.22999999543 megahertz\u2014so it ticks at exactly 10.23 megahertz in orbit.",
+      "segments": [
+        {
+          "text": "Rather than quartz crystals that drift with temperature,",
+          "start": 0.0,
+          "end": 2.44,
+          "global_start": 158.049,
+          "global_end": 160.489
+        },
+        {
+          "text": "each satellite carries multiple rubidium",
+          "start": 3.18,
+          "end": 5.66,
+          "global_start": 161.229,
+          "global_end": 163.709
+        },
+        {
+          "text": "and cesium atomic clocks.",
+          "start": 5.66,
+          "end": 7.44,
+          "global_start": 163.709,
+          "global_end": 165.489
+        },
+        {
+          "text": "These clocks measure hyperfine microwave transitions",
+          "start": 8.36,
+          "end": 11.3,
+          "global_start": 166.409,
+          "global_end": 169.349
+        },
+        {
+          "text": "inside rubidium 87 atoms",
+          "start": 12.04,
+          "end": 14.42,
+          "global_start": 170.089,
+          "global_end": 172.469
+        },
+        {
+          "text": "oscillating at 6.834 billion cycles per second.",
+          "start": 14.42,
+          "end": 18.74,
+          "global_start": 172.469,
+          "global_end": 176.789
+        },
+        {
+          "text": "Factory technicians tune the reference synthesizer",
+          "start": 19.24,
+          "end": 21.82,
+          "global_start": 177.289,
+          "global_end": 179.869
+        },
+        {
+          "text": "slightly lower to 10.22999999543 megahertz.",
+          "start": 21.82,
+          "end": 28.82,
+          "global_start": 179.869,
+          "global_end": 186.869
+        },
+        {
+          "text": "So it ticks at exactly 10.23 megahertz in orbit.",
+          "start": 28.82,
+          "end": 32.88,
+          "global_start": 186.869,
+          "global_end": 190.929
+        }
+      ],
+      "words": [
+        {
+          "word": "Rather",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 158.049,
+          "global_end": 158.209
+        },
+        {
+          "word": "than",
+          "start": 0.16,
+          "end": 0.46,
+          "global_start": 158.209,
+          "global_end": 158.509
+        },
+        {
+          "word": "quartz",
+          "start": 0.46,
+          "end": 0.7,
+          "global_start": 158.509,
+          "global_end": 158.749
+        },
+        {
+          "word": "crystals",
+          "start": 0.7,
+          "end": 1.2,
+          "global_start": 158.749,
+          "global_end": 159.249
+        },
+        {
+          "word": "that",
+          "start": 1.2,
+          "end": 1.54,
+          "global_start": 159.249,
+          "global_end": 159.589
+        },
+        {
+          "word": "drift",
+          "start": 1.54,
+          "end": 1.76,
+          "global_start": 159.589,
+          "global_end": 159.809
+        },
+        {
+          "word": "with",
+          "start": 1.76,
+          "end": 2.04,
+          "global_start": 159.809,
+          "global_end": 160.089
+        },
+        {
+          "word": "temperature,",
+          "start": 2.04,
+          "end": 2.44,
+          "global_start": 160.089,
+          "global_end": 160.489
+        },
+        {
+          "word": "each",
+          "start": 3.18,
+          "end": 3.38,
+          "global_start": 161.229,
+          "global_end": 161.429
+        },
+        {
+          "word": "satellite",
+          "start": 3.38,
+          "end": 3.84,
+          "global_start": 161.429,
+          "global_end": 161.889
+        },
+        {
+          "word": "carries",
+          "start": 3.84,
+          "end": 4.44,
+          "global_start": 161.889,
+          "global_end": 162.489
+        },
+        {
+          "word": "multiple",
+          "start": 4.44,
+          "end": 4.82,
+          "global_start": 162.489,
+          "global_end": 162.869
+        },
+        {
+          "word": "rubidium",
+          "start": 4.82,
+          "end": 5.66,
+          "global_start": 162.869,
+          "global_end": 163.709
+        },
+        {
+          "word": "and",
+          "start": 5.66,
+          "end": 6.04,
+          "global_start": 163.709,
+          "global_end": 164.089
+        },
+        {
+          "word": "cesium",
+          "start": 6.04,
+          "end": 6.64,
+          "global_start": 164.089,
+          "global_end": 164.689
+        },
+        {
+          "word": "atomic",
+          "start": 6.64,
+          "end": 6.9,
+          "global_start": 164.689,
+          "global_end": 164.949
+        },
+        {
+          "word": "clocks.",
+          "start": 6.9,
+          "end": 7.44,
+          "global_start": 164.949,
+          "global_end": 165.489
+        },
+        {
+          "word": "These",
+          "start": 8.36,
+          "end": 8.56,
+          "global_start": 166.409,
+          "global_end": 166.609
+        },
+        {
+          "word": "clocks",
+          "start": 8.56,
+          "end": 8.84,
+          "global_start": 166.609,
+          "global_end": 166.889
+        },
+        {
+          "word": "measure",
+          "start": 8.84,
+          "end": 9.34,
+          "global_start": 166.889,
+          "global_end": 167.389
+        },
+        {
+          "word": "hyperfine",
+          "start": 9.34,
+          "end": 10.14,
+          "global_start": 167.389,
+          "global_end": 168.189
+        },
+        {
+          "word": "microwave",
+          "start": 10.14,
+          "end": 10.42,
+          "global_start": 168.189,
+          "global_end": 168.469
+        },
+        {
+          "word": "transitions",
+          "start": 10.42,
+          "end": 11.3,
+          "global_start": 168.469,
+          "global_end": 169.349
+        },
+        {
+          "word": "inside",
+          "start": 11.88,
+          "end": 12.32,
+          "global_start": 169.929,
+          "global_end": 170.369
+        },
+        {
+          "word": "rubidium",
+          "start": 12.32,
+          "end": 13.14,
+          "global_start": 170.369,
+          "global_end": 171.189
+        },
+        {
+          "word": "87",
+          "start": 13.14,
+          "end": 13.52,
+          "global_start": 171.189,
+          "global_end": 171.569
+        },
+        {
+          "word": "atoms",
+          "start": 13.52,
+          "end": 14.42,
+          "global_start": 171.569,
+          "global_end": 172.469
+        },
+        {
+          "word": "oscillating",
+          "start": 14.42,
+          "end": 15.46,
+          "global_start": 172.469,
+          "global_end": 173.509
+        },
+        {
+          "word": "at",
+          "start": 15.46,
+          "end": 15.64,
+          "global_start": 173.509,
+          "global_end": 173.689
+        },
+        {
+          "word": "6",
+          "start": 15.64,
+          "end": 15.94,
+          "global_start": 173.689,
+          "global_end": 173.989
+        },
+        {
+          "word": ".834",
+          "start": 15.94,
+          "end": 16.86,
+          "global_start": 173.989,
+          "global_end": 174.909
+        },
+        {
+          "word": "billion",
+          "start": 16.86,
+          "end": 17.54,
+          "global_start": 174.909,
+          "global_end": 175.589
+        },
+        {
+          "word": "cycles",
+          "start": 17.54,
+          "end": 17.98,
+          "global_start": 175.589,
+          "global_end": 176.029
+        },
+        {
+          "word": "per",
+          "start": 17.98,
+          "end": 18.36,
+          "global_start": 176.029,
+          "global_end": 176.409
+        },
+        {
+          "word": "second.",
+          "start": 18.36,
+          "end": 18.74,
+          "global_start": 176.409,
+          "global_end": 176.789
+        },
+        {
+          "word": "Factory",
+          "start": 19.24,
+          "end": 19.5,
+          "global_start": 177.289,
+          "global_end": 177.549
+        },
+        {
+          "word": "technicians",
+          "start": 19.5,
+          "end": 19.94,
+          "global_start": 177.549,
+          "global_end": 177.989
+        },
+        {
+          "word": "tune",
+          "start": 19.94,
+          "end": 20.52,
+          "global_start": 177.989,
+          "global_end": 178.569
+        },
+        {
+          "word": "the",
+          "start": 20.52,
+          "end": 20.72,
+          "global_start": 178.569,
+          "global_end": 178.769
+        },
+        {
+          "word": "reference",
+          "start": 20.72,
+          "end": 20.96,
+          "global_start": 178.769,
+          "global_end": 179.009
+        },
+        {
+          "word": "synthesizer",
+          "start": 20.96,
+          "end": 21.82,
+          "global_start": 179.009,
+          "global_end": 179.869
+        },
+        {
+          "word": "slightly",
+          "start": 21.82,
+          "end": 22.18,
+          "global_start": 179.869,
+          "global_end": 180.229
+        },
+        {
+          "word": "lower",
+          "start": 22.18,
+          "end": 22.74,
+          "global_start": 180.229,
+          "global_end": 180.789
+        },
+        {
+          "word": "to",
+          "start": 22.74,
+          "end": 23.5,
+          "global_start": 180.789,
+          "global_end": 181.549
+        },
+        {
+          "word": "10",
+          "start": 23.5,
+          "end": 23.78,
+          "global_start": 181.549,
+          "global_end": 181.829
+        },
+        {
+          "word": ".22999999543",
+          "start": 23.78,
+          "end": 27.86,
+          "global_start": 181.829,
+          "global_end": 185.909
+        },
+        {
+          "word": "megahertz.",
+          "start": 27.86,
+          "end": 28.82,
+          "global_start": 185.909,
+          "global_end": 186.869
+        },
+        {
+          "word": "So",
+          "start": 28.82,
+          "end": 29.46,
+          "global_start": 186.869,
+          "global_end": 187.509
+        },
+        {
+          "word": "it",
+          "start": 29.46,
+          "end": 29.58,
+          "global_start": 187.509,
+          "global_end": 187.629
+        },
+        {
+          "word": "ticks",
+          "start": 29.58,
+          "end": 29.76,
+          "global_start": 187.629,
+          "global_end": 187.809
+        },
+        {
+          "word": "at",
+          "start": 29.76,
+          "end": 30.0,
+          "global_start": 187.809,
+          "global_end": 188.049
+        },
+        {
+          "word": "exactly",
+          "start": 30.0,
+          "end": 30.24,
+          "global_start": 188.049,
+          "global_end": 188.289
+        },
+        {
+          "word": "10",
+          "start": 30.24,
+          "end": 30.9,
+          "global_start": 188.289,
+          "global_end": 188.949
+        },
+        {
+          "word": ".23",
+          "start": 30.9,
+          "end": 31.58,
+          "global_start": 188.949,
+          "global_end": 189.629
+        },
+        {
+          "word": "megahertz",
+          "start": 31.58,
+          "end": 32.48,
+          "global_start": 189.629,
+          "global_end": 190.529
+        },
+        {
+          "word": "in",
+          "start": 32.48,
+          "end": 32.6,
+          "global_start": 190.529,
+          "global_end": 190.649
+        },
+        {
+          "word": "orbit.",
+          "start": 32.6,
+          "end": 32.88,
+          "global_start": 190.649,
+          "global_end": 190.929
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_8.wav",
+      "start_sec": 191.478,
+      "end_sec": 217.361,
+      "duration_sec": 25.883,
+      "narration": "Even a satellite\u2019s orbit is never a perfect circle; its slight eccentricity moves the spacecraft closer to and farther from Earth twice daily. As altitude and speed fluctuate along the ellipse, relativistic clock rate shifts sinusoidally by tens of nanoseconds. Ground-based receivers run a built-in algebraic eccentricity formula in real time to cancel this wobble.",
+      "segments": [
+        {
+          "text": "Even a satellite's orbit is never a perfect circle, its slight eccentricity moves the spacecraft",
+          "start": 0.0,
+          "end": 5.62,
+          "global_start": 191.478,
+          "global_end": 197.098
+        },
+        {
+          "text": "closer to and farther from Earth twice daily.",
+          "start": 5.62,
+          "end": 8.46,
+          "global_start": 197.098,
+          "global_end": 199.938
+        },
+        {
+          "text": "As altitude and speed fluctuate along the ellipse, relativistic clock rate shifts sinusoidally",
+          "start": 9.32,
+          "end": 15.36,
+          "global_start": 200.798,
+          "global_end": 206.838
+        },
+        {
+          "text": "by tens of nanoseconds.",
+          "start": 15.36,
+          "end": 17.46,
+          "global_start": 206.838,
+          "global_end": 208.938
+        },
+        {
+          "text": "Ground-based receivers run a built-in algebraic eccentricity formula in real time to cancel",
+          "start": 18.02,
+          "end": 24.72,
+          "global_start": 209.498,
+          "global_end": 216.198
+        },
+        {
+          "text": "this wobble.",
+          "start": 24.72,
+          "end": 25.5,
+          "global_start": 216.198,
+          "global_end": 216.978
+        }
+      ],
+      "words": [
+        {
+          "word": "Even",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 191.478,
+          "global_end": 191.698
+        },
+        {
+          "word": "a",
+          "start": 0.22,
+          "end": 0.34,
+          "global_start": 191.698,
+          "global_end": 191.818
+        },
+        {
+          "word": "satellite's",
+          "start": 0.34,
+          "end": 1.02,
+          "global_start": 191.818,
+          "global_end": 192.498
+        },
+        {
+          "word": "orbit",
+          "start": 1.02,
+          "end": 1.32,
+          "global_start": 192.498,
+          "global_end": 192.798
+        },
+        {
+          "word": "is",
+          "start": 1.32,
+          "end": 1.64,
+          "global_start": 192.798,
+          "global_end": 193.118
+        },
+        {
+          "word": "never",
+          "start": 1.64,
+          "end": 1.88,
+          "global_start": 193.118,
+          "global_end": 193.358
+        },
+        {
+          "word": "a",
+          "start": 1.88,
+          "end": 2.06,
+          "global_start": 193.358,
+          "global_end": 193.538
+        },
+        {
+          "word": "perfect",
+          "start": 2.06,
+          "end": 2.42,
+          "global_start": 193.538,
+          "global_end": 193.898
+        },
+        {
+          "word": "circle,",
+          "start": 2.42,
+          "end": 2.88,
+          "global_start": 193.898,
+          "global_end": 194.358
+        },
+        {
+          "word": "its",
+          "start": 3.62,
+          "end": 3.66,
+          "global_start": 195.098,
+          "global_end": 195.138
+        },
+        {
+          "word": "slight",
+          "start": 3.66,
+          "end": 3.92,
+          "global_start": 195.138,
+          "global_end": 195.398
+        },
+        {
+          "word": "eccentricity",
+          "start": 3.92,
+          "end": 4.8,
+          "global_start": 195.398,
+          "global_end": 196.278
+        },
+        {
+          "word": "moves",
+          "start": 4.8,
+          "end": 5.0,
+          "global_start": 196.278,
+          "global_end": 196.478
+        },
+        {
+          "word": "the",
+          "start": 5.0,
+          "end": 5.28,
+          "global_start": 196.478,
+          "global_end": 196.758
+        },
+        {
+          "word": "spacecraft",
+          "start": 5.28,
+          "end": 5.62,
+          "global_start": 196.758,
+          "global_end": 197.098
+        },
+        {
+          "word": "closer",
+          "start": 5.62,
+          "end": 6.18,
+          "global_start": 197.098,
+          "global_end": 197.658
+        },
+        {
+          "word": "to",
+          "start": 6.18,
+          "end": 6.56,
+          "global_start": 197.658,
+          "global_end": 198.038
+        },
+        {
+          "word": "and",
+          "start": 6.56,
+          "end": 6.76,
+          "global_start": 198.038,
+          "global_end": 198.238
+        },
+        {
+          "word": "farther",
+          "start": 6.76,
+          "end": 7.08,
+          "global_start": 198.238,
+          "global_end": 198.558
+        },
+        {
+          "word": "from",
+          "start": 7.08,
+          "end": 7.42,
+          "global_start": 198.558,
+          "global_end": 198.898
+        },
+        {
+          "word": "Earth",
+          "start": 7.42,
+          "end": 7.62,
+          "global_start": 198.898,
+          "global_end": 199.098
+        },
+        {
+          "word": "twice",
+          "start": 7.62,
+          "end": 8.02,
+          "global_start": 199.098,
+          "global_end": 199.498
+        },
+        {
+          "word": "daily.",
+          "start": 8.02,
+          "end": 8.46,
+          "global_start": 199.498,
+          "global_end": 199.938
+        },
+        {
+          "word": "As",
+          "start": 9.32,
+          "end": 9.4,
+          "global_start": 200.798,
+          "global_end": 200.878
+        },
+        {
+          "word": "altitude",
+          "start": 9.4,
+          "end": 9.78,
+          "global_start": 200.878,
+          "global_end": 201.258
+        },
+        {
+          "word": "and",
+          "start": 9.78,
+          "end": 10.28,
+          "global_start": 201.258,
+          "global_end": 201.758
+        },
+        {
+          "word": "speed",
+          "start": 10.28,
+          "end": 10.56,
+          "global_start": 201.758,
+          "global_end": 202.038
+        },
+        {
+          "word": "fluctuate",
+          "start": 10.56,
+          "end": 11.24,
+          "global_start": 202.038,
+          "global_end": 202.718
+        },
+        {
+          "word": "along",
+          "start": 11.24,
+          "end": 11.56,
+          "global_start": 202.718,
+          "global_end": 203.038
+        },
+        {
+          "word": "the",
+          "start": 11.56,
+          "end": 11.82,
+          "global_start": 203.038,
+          "global_end": 203.298
+        },
+        {
+          "word": "ellipse,",
+          "start": 11.82,
+          "end": 12.3,
+          "global_start": 203.298,
+          "global_end": 203.778
+        },
+        {
+          "word": "relativistic",
+          "start": 12.94,
+          "end": 13.36,
+          "global_start": 204.418,
+          "global_end": 204.838
+        },
+        {
+          "word": "clock",
+          "start": 13.36,
+          "end": 13.64,
+          "global_start": 204.838,
+          "global_end": 205.118
+        },
+        {
+          "word": "rate",
+          "start": 13.64,
+          "end": 13.96,
+          "global_start": 205.118,
+          "global_end": 205.438
+        },
+        {
+          "word": "shifts",
+          "start": 13.96,
+          "end": 14.32,
+          "global_start": 205.438,
+          "global_end": 205.798
+        },
+        {
+          "word": "sinusoidally",
+          "start": 14.32,
+          "end": 15.36,
+          "global_start": 205.798,
+          "global_end": 206.838
+        },
+        {
+          "word": "by",
+          "start": 15.36,
+          "end": 15.88,
+          "global_start": 206.838,
+          "global_end": 207.358
+        },
+        {
+          "word": "tens",
+          "start": 15.88,
+          "end": 16.16,
+          "global_start": 207.358,
+          "global_end": 207.638
+        },
+        {
+          "word": "of",
+          "start": 16.16,
+          "end": 16.44,
+          "global_start": 207.638,
+          "global_end": 207.918
+        },
+        {
+          "word": "nanoseconds.",
+          "start": 16.44,
+          "end": 17.46,
+          "global_start": 207.918,
+          "global_end": 208.938
+        },
+        {
+          "word": "Ground",
+          "start": 18.02,
+          "end": 18.2,
+          "global_start": 209.498,
+          "global_end": 209.678
+        },
+        {
+          "word": "-based",
+          "start": 18.2,
+          "end": 18.62,
+          "global_start": 209.678,
+          "global_end": 210.098
+        },
+        {
+          "word": "receivers",
+          "start": 18.62,
+          "end": 19.16,
+          "global_start": 210.098,
+          "global_end": 210.638
+        },
+        {
+          "word": "run",
+          "start": 19.16,
+          "end": 19.7,
+          "global_start": 210.638,
+          "global_end": 211.178
+        },
+        {
+          "word": "a",
+          "start": 19.7,
+          "end": 19.86,
+          "global_start": 211.178,
+          "global_end": 211.338
+        },
+        {
+          "word": "built",
+          "start": 19.86,
+          "end": 20.1,
+          "global_start": 211.338,
+          "global_end": 211.578
+        },
+        {
+          "word": "-in",
+          "start": 20.1,
+          "end": 20.4,
+          "global_start": 211.578,
+          "global_end": 211.878
+        },
+        {
+          "word": "algebraic",
+          "start": 20.4,
+          "end": 21.24,
+          "global_start": 211.878,
+          "global_end": 212.718
+        },
+        {
+          "word": "eccentricity",
+          "start": 21.24,
+          "end": 21.98,
+          "global_start": 212.718,
+          "global_end": 213.458
+        },
+        {
+          "word": "formula",
+          "start": 21.98,
+          "end": 22.24,
+          "global_start": 213.458,
+          "global_end": 213.718
+        },
+        {
+          "word": "in",
+          "start": 22.24,
+          "end": 23.02,
+          "global_start": 213.718,
+          "global_end": 214.498
+        },
+        {
+          "word": "real",
+          "start": 23.02,
+          "end": 23.24,
+          "global_start": 214.498,
+          "global_end": 214.718
+        },
+        {
+          "word": "time",
+          "start": 23.24,
+          "end": 23.9,
+          "global_start": 214.718,
+          "global_end": 215.378
+        },
+        {
+          "word": "to",
+          "start": 23.9,
+          "end": 24.34,
+          "global_start": 215.378,
+          "global_end": 215.818
+        },
+        {
+          "word": "cancel",
+          "start": 24.34,
+          "end": 24.72,
+          "global_start": 215.818,
+          "global_end": 216.198
+        },
+        {
+          "word": "this",
+          "start": 24.72,
+          "end": 24.96,
+          "global_start": 216.198,
+          "global_end": 216.438
+        },
+        {
+          "word": "wobble.",
+          "start": 24.96,
+          "end": 25.5,
+          "global_start": 216.438,
+          "global_end": 216.978
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_9.wav",
+      "start_sec": 217.361,
+      "end_sec": 242.263,
+      "duration_sec": 24.902,
+      "narration": "Between the instant a radio pulse leaves a satellite and the millisecond it reaches a handheld phone, Earth itself rotates eastward beneath the signal. At the equator, ground receivers move eastward at roughly 465 meters per second. Navigation software applies a Sagnac coordinate correction so distance calculations stay aligned with Earth\u2019s spinning frame.",
+      "segments": [
+        {
+          "text": "Between the instant, a radio pulse leaves a satellite and the millisecond it reaches",
+          "start": 0.0,
+          "end": 4.24,
+          "global_start": 217.361,
+          "global_end": 221.601
+        },
+        {
+          "text": "a handheld phone.",
+          "start": 4.24,
+          "end": 5.42,
+          "global_start": 221.601,
+          "global_end": 222.781
+        },
+        {
+          "text": "Earth itself rotates eastward beneath the signal.",
+          "start": 6.12,
+          "end": 8.7,
+          "global_start": 223.481,
+          "global_end": 226.061
+        },
+        {
+          "text": "At the equator, ground receivers move eastward at roughly 465 meters per second.",
+          "start": 9.52,
+          "end": 15.62,
+          "global_start": 226.881,
+          "global_end": 232.981
+        },
+        {
+          "text": "Navigation software applies a SAGNAC coordinate correction, so distance calculations stay aligned",
+          "start": 16.94,
+          "end": 22.66,
+          "global_start": 234.301,
+          "global_end": 240.021
+        },
+        {
+          "text": "with Earth's spinning frame.",
+          "start": 22.66,
+          "end": 24.26,
+          "global_start": 240.021,
+          "global_end": 241.621
+        }
+      ],
+      "words": [
+        {
+          "word": "Between",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 217.361,
+          "global_end": 217.581
+        },
+        {
+          "word": "the",
+          "start": 0.22,
+          "end": 0.38,
+          "global_start": 217.581,
+          "global_end": 217.741
+        },
+        {
+          "word": "instant,",
+          "start": 0.38,
+          "end": 0.7,
+          "global_start": 217.741,
+          "global_end": 218.061
+        },
+        {
+          "word": "a",
+          "start": 1.0,
+          "end": 1.14,
+          "global_start": 218.361,
+          "global_end": 218.501
+        },
+        {
+          "word": "radio",
+          "start": 1.14,
+          "end": 1.48,
+          "global_start": 218.501,
+          "global_end": 218.841
+        },
+        {
+          "word": "pulse",
+          "start": 1.48,
+          "end": 1.82,
+          "global_start": 218.841,
+          "global_end": 219.181
+        },
+        {
+          "word": "leaves",
+          "start": 1.82,
+          "end": 2.18,
+          "global_start": 219.181,
+          "global_end": 219.541
+        },
+        {
+          "word": "a",
+          "start": 2.18,
+          "end": 2.34,
+          "global_start": 219.541,
+          "global_end": 219.701
+        },
+        {
+          "word": "satellite",
+          "start": 2.34,
+          "end": 2.68,
+          "global_start": 219.701,
+          "global_end": 220.041
+        },
+        {
+          "word": "and",
+          "start": 2.68,
+          "end": 3.3,
+          "global_start": 220.041,
+          "global_end": 220.661
+        },
+        {
+          "word": "the",
+          "start": 3.3,
+          "end": 3.4,
+          "global_start": 220.661,
+          "global_end": 220.761
+        },
+        {
+          "word": "millisecond",
+          "start": 3.4,
+          "end": 3.94,
+          "global_start": 220.761,
+          "global_end": 221.301
+        },
+        {
+          "word": "it",
+          "start": 3.94,
+          "end": 4.04,
+          "global_start": 221.301,
+          "global_end": 221.401
+        },
+        {
+          "word": "reaches",
+          "start": 4.04,
+          "end": 4.24,
+          "global_start": 221.401,
+          "global_end": 221.601
+        },
+        {
+          "word": "a",
+          "start": 4.24,
+          "end": 4.5,
+          "global_start": 221.601,
+          "global_end": 221.861
+        },
+        {
+          "word": "handheld",
+          "start": 4.5,
+          "end": 4.72,
+          "global_start": 221.861,
+          "global_end": 222.081
+        },
+        {
+          "word": "phone.",
+          "start": 4.72,
+          "end": 5.42,
+          "global_start": 222.081,
+          "global_end": 222.781
+        },
+        {
+          "word": "Earth",
+          "start": 6.12,
+          "end": 6.2,
+          "global_start": 223.481,
+          "global_end": 223.561
+        },
+        {
+          "word": "itself",
+          "start": 6.2,
+          "end": 6.6,
+          "global_start": 223.561,
+          "global_end": 223.961
+        },
+        {
+          "word": "rotates",
+          "start": 6.6,
+          "end": 7.24,
+          "global_start": 223.961,
+          "global_end": 224.601
+        },
+        {
+          "word": "eastward",
+          "start": 7.24,
+          "end": 7.88,
+          "global_start": 224.601,
+          "global_end": 225.241
+        },
+        {
+          "word": "beneath",
+          "start": 7.88,
+          "end": 8.14,
+          "global_start": 225.241,
+          "global_end": 225.501
+        },
+        {
+          "word": "the",
+          "start": 8.14,
+          "end": 8.4,
+          "global_start": 225.501,
+          "global_end": 225.761
+        },
+        {
+          "word": "signal.",
+          "start": 8.4,
+          "end": 8.7,
+          "global_start": 225.761,
+          "global_end": 226.061
+        },
+        {
+          "word": "At",
+          "start": 9.52,
+          "end": 9.62,
+          "global_start": 226.881,
+          "global_end": 226.981
+        },
+        {
+          "word": "the",
+          "start": 9.62,
+          "end": 9.74,
+          "global_start": 226.981,
+          "global_end": 227.101
+        },
+        {
+          "word": "equator,",
+          "start": 9.74,
+          "end": 10.18,
+          "global_start": 227.101,
+          "global_end": 227.541
+        },
+        {
+          "word": "ground",
+          "start": 10.74,
+          "end": 10.94,
+          "global_start": 228.101,
+          "global_end": 228.301
+        },
+        {
+          "word": "receivers",
+          "start": 10.94,
+          "end": 11.42,
+          "global_start": 228.301,
+          "global_end": 228.781
+        },
+        {
+          "word": "move",
+          "start": 11.42,
+          "end": 12.02,
+          "global_start": 228.781,
+          "global_end": 229.381
+        },
+        {
+          "word": "eastward",
+          "start": 12.02,
+          "end": 12.62,
+          "global_start": 229.381,
+          "global_end": 229.981
+        },
+        {
+          "word": "at",
+          "start": 12.62,
+          "end": 12.76,
+          "global_start": 229.981,
+          "global_end": 230.121
+        },
+        {
+          "word": "roughly",
+          "start": 12.76,
+          "end": 13.1,
+          "global_start": 230.121,
+          "global_end": 230.461
+        },
+        {
+          "word": "465",
+          "start": 13.1,
+          "end": 13.6,
+          "global_start": 230.461,
+          "global_end": 230.961
+        },
+        {
+          "word": "meters",
+          "start": 13.6,
+          "end": 14.96,
+          "global_start": 230.961,
+          "global_end": 232.321
+        },
+        {
+          "word": "per",
+          "start": 14.96,
+          "end": 15.3,
+          "global_start": 232.321,
+          "global_end": 232.661
+        },
+        {
+          "word": "second.",
+          "start": 15.3,
+          "end": 15.62,
+          "global_start": 232.661,
+          "global_end": 232.981
+        },
+        {
+          "word": "Navigation",
+          "start": 16.94,
+          "end": 16.95,
+          "global_start": 234.301,
+          "global_end": 234.311
+        },
+        {
+          "word": "software",
+          "start": 16.94,
+          "end": 17.46,
+          "global_start": 234.301,
+          "global_end": 234.821
+        },
+        {
+          "word": "applies",
+          "start": 17.46,
+          "end": 18.18,
+          "global_start": 234.821,
+          "global_end": 235.541
+        },
+        {
+          "word": "a",
+          "start": 18.18,
+          "end": 18.5,
+          "global_start": 235.541,
+          "global_end": 235.861
+        },
+        {
+          "word": "SAGNAC",
+          "start": 18.5,
+          "end": 19.06,
+          "global_start": 235.861,
+          "global_end": 236.421
+        },
+        {
+          "word": "coordinate",
+          "start": 19.06,
+          "end": 19.46,
+          "global_start": 236.421,
+          "global_end": 236.821
+        },
+        {
+          "word": "correction,",
+          "start": 19.46,
+          "end": 20.12,
+          "global_start": 236.821,
+          "global_end": 237.481
+        },
+        {
+          "word": "so",
+          "start": 20.72,
+          "end": 20.8,
+          "global_start": 238.081,
+          "global_end": 238.161
+        },
+        {
+          "word": "distance",
+          "start": 20.8,
+          "end": 21.1,
+          "global_start": 238.161,
+          "global_end": 238.461
+        },
+        {
+          "word": "calculations",
+          "start": 21.1,
+          "end": 21.56,
+          "global_start": 238.461,
+          "global_end": 238.921
+        },
+        {
+          "word": "stay",
+          "start": 21.56,
+          "end": 22.3,
+          "global_start": 238.921,
+          "global_end": 239.661
+        },
+        {
+          "word": "aligned",
+          "start": 22.3,
+          "end": 22.66,
+          "global_start": 239.661,
+          "global_end": 240.021
+        },
+        {
+          "word": "with",
+          "start": 22.66,
+          "end": 23.04,
+          "global_start": 240.021,
+          "global_end": 240.401
+        },
+        {
+          "word": "Earth's",
+          "start": 23.04,
+          "end": 23.6,
+          "global_start": 240.401,
+          "global_end": 240.961
+        },
+        {
+          "word": "spinning",
+          "start": 23.6,
+          "end": 23.86,
+          "global_start": 240.961,
+          "global_end": 241.221
+        },
+        {
+          "word": "frame.",
+          "start": 23.86,
+          "end": 24.26,
+          "global_start": 241.221,
+          "global_end": 241.621
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_10.wav",
+      "start_sec": 242.263,
+      "end_sec": 268.85,
+      "duration_sec": 26.587,
+      "narration": "Charged particles high in Earth\u2019s ionosphere bend and slow passing GPS radio waves depending on solar storm activity. Modern Block IIF and GPS III satellites transmit civilian signals on multiple frequency bands such as L1 and L5. Comparing how two frequencies delay differently lets survey receivers strip away atmospheric distortion.",
+      "segments": [
+        {
+          "text": "Charged particles high in Earth's ionosphere bend, and slow passing GPS radio waves depending",
+          "start": 0.0,
+          "end": 6.8,
+          "global_start": 242.263,
+          "global_end": 249.063
+        },
+        {
+          "text": "on solar storm activity.",
+          "start": 6.8,
+          "end": 8.44,
+          "global_start": 249.063,
+          "global_end": 250.703
+        },
+        {
+          "text": "Modern block IIF and GPS Roman III satellites transmit civilian signals on multiple frequency",
+          "start": 9.2,
+          "end": 16.22,
+          "global_start": 251.463,
+          "global_end": 258.483
+        },
+        {
+          "text": "bands such as L1 and L5.",
+          "start": 16.22,
+          "end": 19.14,
+          "global_start": 258.483,
+          "global_end": 261.403
+        },
+        {
+          "text": "Comparing how two frequencies delay differently lets survey receivers strip away atmospheric",
+          "start": 19.92,
+          "end": 25.02,
+          "global_start": 262.183,
+          "global_end": 267.283
+        }
+      ],
+      "words": [
+        {
+          "word": "Charged",
+          "start": 0.0,
+          "end": 0.48,
+          "global_start": 242.263,
+          "global_end": 242.743
+        },
+        {
+          "word": "particles",
+          "start": 0.48,
+          "end": 0.7,
+          "global_start": 242.743,
+          "global_end": 242.963
+        },
+        {
+          "word": "high",
+          "start": 0.7,
+          "end": 1.26,
+          "global_start": 242.963,
+          "global_end": 243.523
+        },
+        {
+          "word": "in",
+          "start": 1.26,
+          "end": 1.56,
+          "global_start": 243.523,
+          "global_end": 243.823
+        },
+        {
+          "word": "Earth's",
+          "start": 1.56,
+          "end": 2.02,
+          "global_start": 243.823,
+          "global_end": 244.283
+        },
+        {
+          "word": "ionosphere",
+          "start": 2.02,
+          "end": 2.62,
+          "global_start": 244.283,
+          "global_end": 244.883
+        },
+        {
+          "word": "bend,",
+          "start": 2.62,
+          "end": 2.92,
+          "global_start": 244.883,
+          "global_end": 245.183
+        },
+        {
+          "word": "and",
+          "start": 3.6,
+          "end": 3.66,
+          "global_start": 245.863,
+          "global_end": 245.923
+        },
+        {
+          "word": "slow",
+          "start": 3.66,
+          "end": 3.94,
+          "global_start": 245.923,
+          "global_end": 246.203
+        },
+        {
+          "word": "passing",
+          "start": 3.94,
+          "end": 4.52,
+          "global_start": 246.203,
+          "global_end": 246.783
+        },
+        {
+          "word": "GPS",
+          "start": 4.52,
+          "end": 4.84,
+          "global_start": 246.783,
+          "global_end": 247.103
+        },
+        {
+          "word": "radio",
+          "start": 4.84,
+          "end": 5.5,
+          "global_start": 247.103,
+          "global_end": 247.763
+        },
+        {
+          "word": "waves",
+          "start": 5.5,
+          "end": 6.04,
+          "global_start": 247.763,
+          "global_end": 248.303
+        },
+        {
+          "word": "depending",
+          "start": 6.04,
+          "end": 6.8,
+          "global_start": 248.303,
+          "global_end": 249.063
+        },
+        {
+          "word": "on",
+          "start": 6.8,
+          "end": 7.12,
+          "global_start": 249.063,
+          "global_end": 249.383
+        },
+        {
+          "word": "solar",
+          "start": 7.12,
+          "end": 7.44,
+          "global_start": 249.383,
+          "global_end": 249.703
+        },
+        {
+          "word": "storm",
+          "start": 7.44,
+          "end": 7.92,
+          "global_start": 249.703,
+          "global_end": 250.183
+        },
+        {
+          "word": "activity.",
+          "start": 7.92,
+          "end": 8.44,
+          "global_start": 250.183,
+          "global_end": 250.703
+        },
+        {
+          "word": "Modern",
+          "start": 9.2,
+          "end": 9.52,
+          "global_start": 251.463,
+          "global_end": 251.783
+        },
+        {
+          "word": "block",
+          "start": 9.52,
+          "end": 9.78,
+          "global_start": 251.783,
+          "global_end": 252.043
+        },
+        {
+          "word": "IIF",
+          "start": 9.78,
+          "end": 10.64,
+          "global_start": 252.043,
+          "global_end": 252.903
+        },
+        {
+          "word": "and",
+          "start": 10.64,
+          "end": 10.94,
+          "global_start": 252.903,
+          "global_end": 253.203
+        },
+        {
+          "word": "GPS",
+          "start": 10.94,
+          "end": 11.24,
+          "global_start": 253.203,
+          "global_end": 253.503
+        },
+        {
+          "word": "Roman",
+          "start": 11.24,
+          "end": 11.84,
+          "global_start": 253.503,
+          "global_end": 254.103
+        },
+        {
+          "word": "III",
+          "start": 11.84,
+          "end": 12.26,
+          "global_start": 254.103,
+          "global_end": 254.523
+        },
+        {
+          "word": "satellites",
+          "start": 12.26,
+          "end": 12.92,
+          "global_start": 254.523,
+          "global_end": 255.183
+        },
+        {
+          "word": "transmit",
+          "start": 12.92,
+          "end": 13.68,
+          "global_start": 255.183,
+          "global_end": 255.943
+        },
+        {
+          "word": "civilian",
+          "start": 13.68,
+          "end": 14.26,
+          "global_start": 255.943,
+          "global_end": 256.523
+        },
+        {
+          "word": "signals",
+          "start": 14.26,
+          "end": 14.94,
+          "global_start": 256.523,
+          "global_end": 257.203
+        },
+        {
+          "word": "on",
+          "start": 14.94,
+          "end": 15.28,
+          "global_start": 257.203,
+          "global_end": 257.543
+        },
+        {
+          "word": "multiple",
+          "start": 15.28,
+          "end": 15.64,
+          "global_start": 257.543,
+          "global_end": 257.903
+        },
+        {
+          "word": "frequency",
+          "start": 15.64,
+          "end": 16.22,
+          "global_start": 257.903,
+          "global_end": 258.483
+        },
+        {
+          "word": "bands",
+          "start": 16.22,
+          "end": 16.64,
+          "global_start": 258.483,
+          "global_end": 258.903
+        },
+        {
+          "word": "such",
+          "start": 16.64,
+          "end": 16.96,
+          "global_start": 258.903,
+          "global_end": 259.223
+        },
+        {
+          "word": "as",
+          "start": 16.96,
+          "end": 17.22,
+          "global_start": 259.223,
+          "global_end": 259.483
+        },
+        {
+          "word": "L1",
+          "start": 17.22,
+          "end": 17.82,
+          "global_start": 259.483,
+          "global_end": 260.083
+        },
+        {
+          "word": "and",
+          "start": 17.82,
+          "end": 18.5,
+          "global_start": 260.083,
+          "global_end": 260.763
+        },
+        {
+          "word": "L5.",
+          "start": 18.5,
+          "end": 19.14,
+          "global_start": 260.763,
+          "global_end": 261.403
+        },
+        {
+          "word": "Comparing",
+          "start": 19.92,
+          "end": 20.28,
+          "global_start": 262.183,
+          "global_end": 262.543
+        },
+        {
+          "word": "how",
+          "start": 20.28,
+          "end": 20.56,
+          "global_start": 262.543,
+          "global_end": 262.823
+        },
+        {
+          "word": "two",
+          "start": 20.56,
+          "end": 20.82,
+          "global_start": 262.823,
+          "global_end": 263.083
+        },
+        {
+          "word": "frequencies",
+          "start": 20.82,
+          "end": 21.3,
+          "global_start": 263.083,
+          "global_end": 263.563
+        },
+        {
+          "word": "delay",
+          "start": 21.3,
+          "end": 21.86,
+          "global_start": 263.563,
+          "global_end": 264.123
+        },
+        {
+          "word": "differently",
+          "start": 21.86,
+          "end": 22.34,
+          "global_start": 264.123,
+          "global_end": 264.603
+        },
+        {
+          "word": "lets",
+          "start": 22.34,
+          "end": 22.68,
+          "global_start": 264.603,
+          "global_end": 264.943
+        },
+        {
+          "word": "survey",
+          "start": 22.68,
+          "end": 23.06,
+          "global_start": 264.943,
+          "global_end": 265.323
+        },
+        {
+          "word": "receivers",
+          "start": 23.06,
+          "end": 23.76,
+          "global_start": 265.323,
+          "global_end": 266.023
+        },
+        {
+          "word": "strip",
+          "start": 23.76,
+          "end": 24.16,
+          "global_start": 266.023,
+          "global_end": 266.423
+        },
+        {
+          "word": "away",
+          "start": 24.16,
+          "end": 24.58,
+          "global_start": 266.423,
+          "global_end": 266.843
+        },
+        {
+          "word": "atmospheric",
+          "start": 24.58,
+          "end": 25.02,
+          "global_start": 266.843,
+          "global_end": 267.283
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_11.wav",
+      "start_sec": 268.85,
+      "end_sec": 293.154,
+      "duration_sec": 24.304,
+      "narration": "Satellite timing reaches far beyond turn-by-turn street maps. Stock exchanges stamp high-frequency trades to the microsecond using disciplined GPS receivers, while electrical grids monitor phase angles across continents. Cellular base stations synchronize handover signals across millions of phones using the same orbital atomic clocks.",
+      "segments": [
+        {
+          "text": "Satellite timing reaches far beyond turn-by-turn street maps.",
+          "start": 0.0,
+          "end": 3.86,
+          "global_start": 268.85,
+          "global_end": 272.71
+        },
+        {
+          "text": "Stock exchanges stamp high-frequency trades to the microsecond using disciplined GPS receivers",
+          "start": 4.44,
+          "end": 10.9,
+          "global_start": 273.29,
+          "global_end": 279.75
+        },
+        {
+          "text": "while electrical grids monitor phase angles across continents.",
+          "start": 11.72,
+          "end": 15.18,
+          "global_start": 280.57,
+          "global_end": 284.03
+        },
+        {
+          "text": "Cellular base stations synchronize hand-over signals across millions of phones",
+          "start": 16.16,
+          "end": 20.82,
+          "global_start": 285.01,
+          "global_end": 289.67
+        },
+        {
+          "text": "using the same orbital atomic clocks.",
+          "start": 21.4,
+          "end": 23.62,
+          "global_start": 290.25,
+          "global_end": 292.47
+        }
+      ],
+      "words": [
+        {
+          "word": "Satellite",
+          "start": 0.0,
+          "end": 0.34,
+          "global_start": 268.85,
+          "global_end": 269.19
+        },
+        {
+          "word": "timing",
+          "start": 0.34,
+          "end": 0.92,
+          "global_start": 269.19,
+          "global_end": 269.77
+        },
+        {
+          "word": "reaches",
+          "start": 0.92,
+          "end": 1.34,
+          "global_start": 269.77,
+          "global_end": 270.19
+        },
+        {
+          "word": "far",
+          "start": 1.34,
+          "end": 1.72,
+          "global_start": 270.19,
+          "global_end": 270.57
+        },
+        {
+          "word": "beyond",
+          "start": 1.72,
+          "end": 2.22,
+          "global_start": 270.57,
+          "global_end": 271.07
+        },
+        {
+          "word": "turn",
+          "start": 2.22,
+          "end": 2.52,
+          "global_start": 271.07,
+          "global_end": 271.37
+        },
+        {
+          "word": "-by",
+          "start": 2.52,
+          "end": 2.8,
+          "global_start": 271.37,
+          "global_end": 271.65
+        },
+        {
+          "word": "-turn",
+          "start": 2.8,
+          "end": 3.1,
+          "global_start": 271.65,
+          "global_end": 271.95
+        },
+        {
+          "word": "street",
+          "start": 3.1,
+          "end": 3.34,
+          "global_start": 271.95,
+          "global_end": 272.19
+        },
+        {
+          "word": "maps.",
+          "start": 3.34,
+          "end": 3.86,
+          "global_start": 272.19,
+          "global_end": 272.71
+        },
+        {
+          "word": "Stock",
+          "start": 4.44,
+          "end": 4.76,
+          "global_start": 273.29,
+          "global_end": 273.61
+        },
+        {
+          "word": "exchanges",
+          "start": 4.76,
+          "end": 5.44,
+          "global_start": 273.61,
+          "global_end": 274.29
+        },
+        {
+          "word": "stamp",
+          "start": 5.44,
+          "end": 5.96,
+          "global_start": 274.29,
+          "global_end": 274.81
+        },
+        {
+          "word": "high",
+          "start": 5.96,
+          "end": 6.32,
+          "global_start": 274.81,
+          "global_end": 275.17
+        },
+        {
+          "word": "-frequency",
+          "start": 6.32,
+          "end": 6.7,
+          "global_start": 275.17,
+          "global_end": 275.55
+        },
+        {
+          "word": "trades",
+          "start": 6.7,
+          "end": 7.32,
+          "global_start": 275.55,
+          "global_end": 276.17
+        },
+        {
+          "word": "to",
+          "start": 7.32,
+          "end": 7.66,
+          "global_start": 276.17,
+          "global_end": 276.51
+        },
+        {
+          "word": "the",
+          "start": 7.66,
+          "end": 7.74,
+          "global_start": 276.51,
+          "global_end": 276.59
+        },
+        {
+          "word": "microsecond",
+          "start": 7.74,
+          "end": 8.38,
+          "global_start": 276.59,
+          "global_end": 277.23
+        },
+        {
+          "word": "using",
+          "start": 8.38,
+          "end": 9.08,
+          "global_start": 277.23,
+          "global_end": 277.93
+        },
+        {
+          "word": "disciplined",
+          "start": 9.08,
+          "end": 9.58,
+          "global_start": 277.93,
+          "global_end": 278.43
+        },
+        {
+          "word": "GPS",
+          "start": 9.58,
+          "end": 10.08,
+          "global_start": 278.43,
+          "global_end": 278.93
+        },
+        {
+          "word": "receivers",
+          "start": 10.08,
+          "end": 10.9,
+          "global_start": 278.93,
+          "global_end": 279.75
+        },
+        {
+          "word": "while",
+          "start": 11.48,
+          "end": 11.92,
+          "global_start": 280.33,
+          "global_end": 280.77
+        },
+        {
+          "word": "electrical",
+          "start": 11.92,
+          "end": 12.38,
+          "global_start": 280.77,
+          "global_end": 281.23
+        },
+        {
+          "word": "grids",
+          "start": 12.38,
+          "end": 12.82,
+          "global_start": 281.23,
+          "global_end": 281.67
+        },
+        {
+          "word": "monitor",
+          "start": 12.82,
+          "end": 13.36,
+          "global_start": 281.67,
+          "global_end": 282.21
+        },
+        {
+          "word": "phase",
+          "start": 13.36,
+          "end": 13.72,
+          "global_start": 282.21,
+          "global_end": 282.57
+        },
+        {
+          "word": "angles",
+          "start": 13.72,
+          "end": 14.32,
+          "global_start": 282.57,
+          "global_end": 283.17
+        },
+        {
+          "word": "across",
+          "start": 14.32,
+          "end": 14.68,
+          "global_start": 283.17,
+          "global_end": 283.53
+        },
+        {
+          "word": "continents.",
+          "start": 14.68,
+          "end": 15.18,
+          "global_start": 283.53,
+          "global_end": 284.03
+        },
+        {
+          "word": "Cellular",
+          "start": 16.16,
+          "end": 16.48,
+          "global_start": 285.01,
+          "global_end": 285.33
+        },
+        {
+          "word": "base",
+          "start": 16.48,
+          "end": 16.8,
+          "global_start": 285.33,
+          "global_end": 285.65
+        },
+        {
+          "word": "stations",
+          "start": 16.8,
+          "end": 17.14,
+          "global_start": 285.65,
+          "global_end": 285.99
+        },
+        {
+          "word": "synchronize",
+          "start": 17.14,
+          "end": 18.26,
+          "global_start": 285.99,
+          "global_end": 287.11
+        },
+        {
+          "word": "hand",
+          "start": 18.26,
+          "end": 18.54,
+          "global_start": 287.11,
+          "global_end": 287.39
+        },
+        {
+          "word": "-over",
+          "start": 18.54,
+          "end": 18.82,
+          "global_start": 287.39,
+          "global_end": 287.67
+        },
+        {
+          "word": "signals",
+          "start": 18.82,
+          "end": 19.14,
+          "global_start": 287.67,
+          "global_end": 287.99
+        },
+        {
+          "word": "across",
+          "start": 19.14,
+          "end": 19.62,
+          "global_start": 287.99,
+          "global_end": 288.47
+        },
+        {
+          "word": "millions",
+          "start": 19.62,
+          "end": 20.1,
+          "global_start": 288.47,
+          "global_end": 288.95
+        },
+        {
+          "word": "of",
+          "start": 20.1,
+          "end": 20.4,
+          "global_start": 288.95,
+          "global_end": 289.25
+        },
+        {
+          "word": "phones",
+          "start": 20.4,
+          "end": 20.82,
+          "global_start": 289.25,
+          "global_end": 289.67
+        },
+        {
+          "word": "using",
+          "start": 21.16,
+          "end": 21.6,
+          "global_start": 290.01,
+          "global_end": 290.45
+        },
+        {
+          "word": "the",
+          "start": 21.6,
+          "end": 21.84,
+          "global_start": 290.45,
+          "global_end": 290.69
+        },
+        {
+          "word": "same",
+          "start": 21.84,
+          "end": 22.16,
+          "global_start": 290.69,
+          "global_end": 291.01
+        },
+        {
+          "word": "orbital",
+          "start": 22.16,
+          "end": 22.6,
+          "global_start": 291.01,
+          "global_end": 291.45
+        },
+        {
+          "word": "atomic",
+          "start": 22.6,
+          "end": 23.28,
+          "global_start": 291.45,
+          "global_end": 292.13
+        },
+        {
+          "word": "clocks.",
+          "start": 23.28,
+          "end": 23.62,
+          "global_start": 292.13,
+          "global_end": 292.47
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_12.wav",
+      "start_sec": 293.154,
+      "end_sec": 320.637,
+      "duration_sec": 27.483,
+      "narration": "Since the first GPS orbit in 1978, whenever a driver follows a blue dot on a screen or a jet lands through fog, century-old equations of curved spacetime do the arithmetic. General and special relativity are not abstract chalkboard puzzles isolated in particle accelerators. They are foundational engineering tolerances built directly into modern global infrastructure.",
+      "segments": [
+        {
+          "text": "Since the first GPS orbit in 1978, whenever a driver follows a blue dot on a screen, or",
+          "start": 0.0,
+          "end": 7.16,
+          "global_start": 293.154,
+          "global_end": 300.314
+        },
+        {
+          "text": "a jet lands through fog, century-old equations of curved spacetime, do the arithmetic.",
+          "start": 7.16,
+          "end": 12.82,
+          "global_start": 300.314,
+          "global_end": 305.974
+        },
+        {
+          "text": "General and special relativity are not abstract chalkboard puzzles isolated in particle accelerators.",
+          "start": 13.92,
+          "end": 20.78,
+          "global_start": 307.074,
+          "global_end": 313.934
+        },
+        {
+          "text": "They are foundational engineering tolerances built directly into modern global infrastructure.",
+          "start": 21.22,
+          "end": 26.78,
+          "global_start": 314.374,
+          "global_end": 319.934
+        }
+      ],
+      "words": [
+        {
+          "word": "Since",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 293.154,
+          "global_end": 293.314
+        },
+        {
+          "word": "the",
+          "start": 0.16,
+          "end": 0.34,
+          "global_start": 293.314,
+          "global_end": 293.494
+        },
+        {
+          "word": "first",
+          "start": 0.34,
+          "end": 0.64,
+          "global_start": 293.494,
+          "global_end": 293.794
+        },
+        {
+          "word": "GPS",
+          "start": 0.64,
+          "end": 1.0,
+          "global_start": 293.794,
+          "global_end": 294.154
+        },
+        {
+          "word": "orbit",
+          "start": 1.0,
+          "end": 1.7,
+          "global_start": 294.154,
+          "global_end": 294.854
+        },
+        {
+          "word": "in",
+          "start": 1.7,
+          "end": 1.92,
+          "global_start": 294.854,
+          "global_end": 295.074
+        },
+        {
+          "word": "1978,",
+          "start": 1.92,
+          "end": 2.9,
+          "global_start": 295.074,
+          "global_end": 296.054
+        },
+        {
+          "word": "whenever",
+          "start": 3.58,
+          "end": 3.88,
+          "global_start": 296.734,
+          "global_end": 297.034
+        },
+        {
+          "word": "a",
+          "start": 3.88,
+          "end": 4.18,
+          "global_start": 297.034,
+          "global_end": 297.334
+        },
+        {
+          "word": "driver",
+          "start": 4.18,
+          "end": 4.44,
+          "global_start": 297.334,
+          "global_end": 297.594
+        },
+        {
+          "word": "follows",
+          "start": 4.44,
+          "end": 5.04,
+          "global_start": 297.594,
+          "global_end": 298.194
+        },
+        {
+          "word": "a",
+          "start": 5.04,
+          "end": 5.22,
+          "global_start": 298.194,
+          "global_end": 298.374
+        },
+        {
+          "word": "blue",
+          "start": 5.22,
+          "end": 5.42,
+          "global_start": 298.374,
+          "global_end": 298.574
+        },
+        {
+          "word": "dot",
+          "start": 5.42,
+          "end": 5.78,
+          "global_start": 298.574,
+          "global_end": 298.934
+        },
+        {
+          "word": "on",
+          "start": 5.78,
+          "end": 5.98,
+          "global_start": 298.934,
+          "global_end": 299.134
+        },
+        {
+          "word": "a",
+          "start": 5.98,
+          "end": 6.06,
+          "global_start": 299.134,
+          "global_end": 299.214
+        },
+        {
+          "word": "screen,",
+          "start": 6.06,
+          "end": 6.36,
+          "global_start": 299.214,
+          "global_end": 299.514
+        },
+        {
+          "word": "or",
+          "start": 7.04,
+          "end": 7.16,
+          "global_start": 300.194,
+          "global_end": 300.314
+        },
+        {
+          "word": "a",
+          "start": 7.16,
+          "end": 7.42,
+          "global_start": 300.314,
+          "global_end": 300.574
+        },
+        {
+          "word": "jet",
+          "start": 7.42,
+          "end": 7.64,
+          "global_start": 300.574,
+          "global_end": 300.794
+        },
+        {
+          "word": "lands",
+          "start": 7.64,
+          "end": 7.92,
+          "global_start": 300.794,
+          "global_end": 301.074
+        },
+        {
+          "word": "through",
+          "start": 7.92,
+          "end": 8.4,
+          "global_start": 301.074,
+          "global_end": 301.554
+        },
+        {
+          "word": "fog,",
+          "start": 8.4,
+          "end": 8.76,
+          "global_start": 301.554,
+          "global_end": 301.914
+        },
+        {
+          "word": "century",
+          "start": 9.2,
+          "end": 9.52,
+          "global_start": 302.354,
+          "global_end": 302.674
+        },
+        {
+          "word": "-old",
+          "start": 9.52,
+          "end": 9.96,
+          "global_start": 302.674,
+          "global_end": 303.114
+        },
+        {
+          "word": "equations",
+          "start": 9.96,
+          "end": 10.46,
+          "global_start": 303.114,
+          "global_end": 303.614
+        },
+        {
+          "word": "of",
+          "start": 10.46,
+          "end": 10.82,
+          "global_start": 303.614,
+          "global_end": 303.974
+        },
+        {
+          "word": "curved",
+          "start": 10.82,
+          "end": 11.1,
+          "global_start": 303.974,
+          "global_end": 304.254
+        },
+        {
+          "word": "spacetime,",
+          "start": 11.1,
+          "end": 11.92,
+          "global_start": 304.254,
+          "global_end": 305.074
+        },
+        {
+          "word": "do",
+          "start": 12.34,
+          "end": 12.42,
+          "global_start": 305.494,
+          "global_end": 305.574
+        },
+        {
+          "word": "the",
+          "start": 12.42,
+          "end": 12.58,
+          "global_start": 305.574,
+          "global_end": 305.734
+        },
+        {
+          "word": "arithmetic.",
+          "start": 12.58,
+          "end": 12.82,
+          "global_start": 305.734,
+          "global_end": 305.974
+        },
+        {
+          "word": "General",
+          "start": 13.92,
+          "end": 14.26,
+          "global_start": 307.074,
+          "global_end": 307.414
+        },
+        {
+          "word": "and",
+          "start": 14.26,
+          "end": 14.56,
+          "global_start": 307.414,
+          "global_end": 307.714
+        },
+        {
+          "word": "special",
+          "start": 14.56,
+          "end": 14.86,
+          "global_start": 307.714,
+          "global_end": 308.014
+        },
+        {
+          "word": "relativity",
+          "start": 14.86,
+          "end": 15.44,
+          "global_start": 308.014,
+          "global_end": 308.594
+        },
+        {
+          "word": "are",
+          "start": 15.44,
+          "end": 16.16,
+          "global_start": 308.594,
+          "global_end": 309.314
+        },
+        {
+          "word": "not",
+          "start": 16.16,
+          "end": 16.36,
+          "global_start": 309.314,
+          "global_end": 309.514
+        },
+        {
+          "word": "abstract",
+          "start": 16.36,
+          "end": 16.88,
+          "global_start": 309.514,
+          "global_end": 310.034
+        },
+        {
+          "word": "chalkboard",
+          "start": 16.88,
+          "end": 17.66,
+          "global_start": 310.034,
+          "global_end": 310.814
+        },
+        {
+          "word": "puzzles",
+          "start": 17.66,
+          "end": 17.96,
+          "global_start": 310.814,
+          "global_end": 311.114
+        },
+        {
+          "word": "isolated",
+          "start": 17.96,
+          "end": 18.82,
+          "global_start": 311.114,
+          "global_end": 311.974
+        },
+        {
+          "word": "in",
+          "start": 18.82,
+          "end": 19.28,
+          "global_start": 311.974,
+          "global_end": 312.434
+        },
+        {
+          "word": "particle",
+          "start": 19.28,
+          "end": 19.56,
+          "global_start": 312.434,
+          "global_end": 312.714
+        },
+        {
+          "word": "accelerators.",
+          "start": 19.56,
+          "end": 20.78,
+          "global_start": 312.714,
+          "global_end": 313.934
+        },
+        {
+          "word": "They",
+          "start": 21.22,
+          "end": 21.54,
+          "global_start": 314.374,
+          "global_end": 314.694
+        },
+        {
+          "word": "are",
+          "start": 21.54,
+          "end": 21.66,
+          "global_start": 314.694,
+          "global_end": 314.814
+        },
+        {
+          "word": "foundational",
+          "start": 21.66,
+          "end": 22.1,
+          "global_start": 314.814,
+          "global_end": 315.254
+        },
+        {
+          "word": "engineering",
+          "start": 22.1,
+          "end": 22.98,
+          "global_start": 315.254,
+          "global_end": 316.134
+        },
+        {
+          "word": "tolerances",
+          "start": 22.98,
+          "end": 23.8,
+          "global_start": 316.134,
+          "global_end": 316.954
+        },
+        {
+          "word": "built",
+          "start": 23.8,
+          "end": 24.26,
+          "global_start": 316.954,
+          "global_end": 317.414
+        },
+        {
+          "word": "directly",
+          "start": 24.26,
+          "end": 24.74,
+          "global_start": 317.414,
+          "global_end": 317.894
+        },
+        {
+          "word": "into",
+          "start": 24.74,
+          "end": 25.22,
+          "global_start": 317.894,
+          "global_end": 318.374
+        },
+        {
+          "word": "modern",
+          "start": 25.22,
+          "end": 25.6,
+          "global_start": 318.374,
+          "global_end": 318.754
+        },
+        {
+          "word": "global",
+          "start": 25.6,
+          "end": 26.1,
+          "global_start": 318.754,
+          "global_end": 319.254
+        },
+        {
+          "word": "infrastructure.",
+          "start": 26.1,
+          "end": 26.78,
+          "global_start": 319.254,
+          "global_end": 319.934
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_13.wav",
+      "start_sec": 320.637,
+      "end_sec": 346.627,
+      "duration_sec": 25.99,
+      "narration": "Whenever a phone pinpoints your car within a few meters on a city street, it is quietly solving Albert Einstein\u2019s relativity equations. The Global Positioning System operates roughly 31 operational satellites orbiting 20,200 kilometers above Earth. Without relativistic timing corrections built into every satellite clock, navigation accuracy would fail within hours.",
+      "segments": [
+        {
+          "text": "Whenever a phone pinpoints your car within a few meters on a city street, it is quietly",
+          "start": 0.0,
+          "end": 4.64,
+          "global_start": 320.637,
+          "global_end": 325.277
+        },
+        {
+          "text": "solving Albert Einstein's relativity equations.",
+          "start": 4.64,
+          "end": 7.76,
+          "global_start": 325.277,
+          "global_end": 328.397
+        },
+        {
+          "text": "The global positioning system operates roughly 31 operational satellites orbiting 20,200 kilometers",
+          "start": 8.7,
+          "end": 15.8,
+          "global_start": 329.337,
+          "global_end": 336.437
+        },
+        {
+          "text": "above Earth.",
+          "start": 16.32,
+          "end": 16.96,
+          "global_start": 336.957,
+          "global_end": 337.597
+        },
+        {
+          "text": "Without relativistic timing corrections built into every satellite clock, navigation accuracy",
+          "start": 17.78,
+          "end": 23.72,
+          "global_start": 338.417,
+          "global_end": 344.357
+        },
+        {
+          "text": "would fail within hours.",
+          "start": 23.72,
+          "end": 25.32,
+          "global_start": 344.357,
+          "global_end": 345.957
+        }
+      ],
+      "words": [
+        {
+          "word": "Whenever",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 320.637,
+          "global_end": 320.777
+        },
+        {
+          "word": "a",
+          "start": 0.14,
+          "end": 0.38,
+          "global_start": 320.777,
+          "global_end": 321.017
+        },
+        {
+          "word": "phone",
+          "start": 0.38,
+          "end": 0.72,
+          "global_start": 321.017,
+          "global_end": 321.357
+        },
+        {
+          "word": "pinpoints",
+          "start": 0.72,
+          "end": 1.38,
+          "global_start": 321.357,
+          "global_end": 322.017
+        },
+        {
+          "word": "your",
+          "start": 1.38,
+          "end": 1.6,
+          "global_start": 322.017,
+          "global_end": 322.237
+        },
+        {
+          "word": "car",
+          "start": 1.6,
+          "end": 1.9,
+          "global_start": 322.237,
+          "global_end": 322.537
+        },
+        {
+          "word": "within",
+          "start": 1.9,
+          "end": 2.18,
+          "global_start": 322.537,
+          "global_end": 322.817
+        },
+        {
+          "word": "a",
+          "start": 2.18,
+          "end": 2.34,
+          "global_start": 322.817,
+          "global_end": 322.977
+        },
+        {
+          "word": "few",
+          "start": 2.34,
+          "end": 2.52,
+          "global_start": 322.977,
+          "global_end": 323.157
+        },
+        {
+          "word": "meters",
+          "start": 2.52,
+          "end": 2.82,
+          "global_start": 323.157,
+          "global_end": 323.457
+        },
+        {
+          "word": "on",
+          "start": 2.82,
+          "end": 3.04,
+          "global_start": 323.457,
+          "global_end": 323.677
+        },
+        {
+          "word": "a",
+          "start": 3.04,
+          "end": 3.1,
+          "global_start": 323.677,
+          "global_end": 323.737
+        },
+        {
+          "word": "city",
+          "start": 3.1,
+          "end": 3.26,
+          "global_start": 323.737,
+          "global_end": 323.897
+        },
+        {
+          "word": "street,",
+          "start": 3.26,
+          "end": 3.6,
+          "global_start": 323.897,
+          "global_end": 324.237
+        },
+        {
+          "word": "it",
+          "start": 4.16,
+          "end": 4.26,
+          "global_start": 324.797,
+          "global_end": 324.897
+        },
+        {
+          "word": "is",
+          "start": 4.26,
+          "end": 4.34,
+          "global_start": 324.897,
+          "global_end": 324.977
+        },
+        {
+          "word": "quietly",
+          "start": 4.34,
+          "end": 4.64,
+          "global_start": 324.977,
+          "global_end": 325.277
+        },
+        {
+          "word": "solving",
+          "start": 4.64,
+          "end": 5.36,
+          "global_start": 325.277,
+          "global_end": 325.997
+        },
+        {
+          "word": "Albert",
+          "start": 5.36,
+          "end": 5.8,
+          "global_start": 325.997,
+          "global_end": 326.437
+        },
+        {
+          "word": "Einstein's",
+          "start": 5.8,
+          "end": 6.34,
+          "global_start": 326.437,
+          "global_end": 326.977
+        },
+        {
+          "word": "relativity",
+          "start": 6.34,
+          "end": 6.94,
+          "global_start": 326.977,
+          "global_end": 327.577
+        },
+        {
+          "word": "equations.",
+          "start": 6.94,
+          "end": 7.76,
+          "global_start": 327.577,
+          "global_end": 328.397
+        },
+        {
+          "word": "The",
+          "start": 8.7,
+          "end": 8.8,
+          "global_start": 329.337,
+          "global_end": 329.437
+        },
+        {
+          "word": "global",
+          "start": 8.8,
+          "end": 9.04,
+          "global_start": 329.437,
+          "global_end": 329.677
+        },
+        {
+          "word": "positioning",
+          "start": 9.04,
+          "end": 9.6,
+          "global_start": 329.677,
+          "global_end": 330.237
+        },
+        {
+          "word": "system",
+          "start": 9.6,
+          "end": 10.22,
+          "global_start": 330.237,
+          "global_end": 330.857
+        },
+        {
+          "word": "operates",
+          "start": 10.22,
+          "end": 10.84,
+          "global_start": 330.857,
+          "global_end": 331.477
+        },
+        {
+          "word": "roughly",
+          "start": 10.84,
+          "end": 11.32,
+          "global_start": 331.477,
+          "global_end": 331.957
+        },
+        {
+          "word": "31",
+          "start": 11.32,
+          "end": 12.0,
+          "global_start": 331.957,
+          "global_end": 332.637
+        },
+        {
+          "word": "operational",
+          "start": 12.0,
+          "end": 12.52,
+          "global_start": 332.637,
+          "global_end": 333.157
+        },
+        {
+          "word": "satellites",
+          "start": 12.52,
+          "end": 13.3,
+          "global_start": 333.157,
+          "global_end": 333.937
+        },
+        {
+          "word": "orbiting",
+          "start": 13.3,
+          "end": 13.86,
+          "global_start": 333.937,
+          "global_end": 334.497
+        },
+        {
+          "word": "20",
+          "start": 13.86,
+          "end": 14.48,
+          "global_start": 334.497,
+          "global_end": 335.117
+        },
+        {
+          "word": ",200",
+          "start": 14.48,
+          "end": 15.56,
+          "global_start": 335.117,
+          "global_end": 336.197
+        },
+        {
+          "word": "kilometers",
+          "start": 15.56,
+          "end": 15.8,
+          "global_start": 336.197,
+          "global_end": 336.437
+        },
+        {
+          "word": "above",
+          "start": 16.12,
+          "end": 16.56,
+          "global_start": 336.757,
+          "global_end": 337.197
+        },
+        {
+          "word": "Earth.",
+          "start": 16.56,
+          "end": 16.96,
+          "global_start": 337.197,
+          "global_end": 337.597
+        },
+        {
+          "word": "Without",
+          "start": 17.78,
+          "end": 17.98,
+          "global_start": 338.417,
+          "global_end": 338.617
+        },
+        {
+          "word": "relativistic",
+          "start": 17.98,
+          "end": 18.82,
+          "global_start": 338.617,
+          "global_end": 339.457
+        },
+        {
+          "word": "timing",
+          "start": 18.82,
+          "end": 19.18,
+          "global_start": 339.457,
+          "global_end": 339.817
+        },
+        {
+          "word": "corrections",
+          "start": 19.18,
+          "end": 19.7,
+          "global_start": 339.817,
+          "global_end": 340.337
+        },
+        {
+          "word": "built",
+          "start": 19.7,
+          "end": 20.32,
+          "global_start": 340.337,
+          "global_end": 340.957
+        },
+        {
+          "word": "into",
+          "start": 20.32,
+          "end": 20.6,
+          "global_start": 340.957,
+          "global_end": 341.237
+        },
+        {
+          "word": "every",
+          "start": 20.6,
+          "end": 21.02,
+          "global_start": 341.237,
+          "global_end": 341.657
+        },
+        {
+          "word": "satellite",
+          "start": 21.02,
+          "end": 21.46,
+          "global_start": 341.657,
+          "global_end": 342.097
+        },
+        {
+          "word": "clock,",
+          "start": 21.46,
+          "end": 21.96,
+          "global_start": 342.097,
+          "global_end": 342.597
+        },
+        {
+          "word": "navigation",
+          "start": 22.68,
+          "end": 22.92,
+          "global_start": 343.317,
+          "global_end": 343.557
+        },
+        {
+          "word": "accuracy",
+          "start": 22.92,
+          "end": 23.72,
+          "global_start": 343.557,
+          "global_end": 344.357
+        },
+        {
+          "word": "would",
+          "start": 23.72,
+          "end": 24.22,
+          "global_start": 344.357,
+          "global_end": 344.857
+        },
+        {
+          "word": "fail",
+          "start": 24.22,
+          "end": 24.46,
+          "global_start": 344.857,
+          "global_end": 345.097
+        },
+        {
+          "word": "within",
+          "start": 24.46,
+          "end": 24.84,
+          "global_start": 345.097,
+          "global_end": 345.477
+        },
+        {
+          "word": "hours.",
+          "start": 24.84,
+          "end": 25.32,
+          "global_start": 345.477,
+          "global_end": 345.957
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "wav_path": "audio/sf-atomic-clocks-and-gps-relativity/scene_14.wav",
+      "start_sec": 346.627,
+      "end_sec": 373.107,
+      "duration_sec": 26.48,
+      "narration": "Each GPS satellite broadcasts continuous radio timestamps generated by onboard rubidium and cesium atomic clocks. Because radio waves travel at the speed of light\u2014roughly 300,000 kilometers per second\u2014a timing error of just one microsecond translates to 300 meters of distance error. Measuring distance within meters demands nanosecond precision.",
+      "segments": [
+        {
+          "text": "Each GPS satellite broadcasts continuous radio timestamps generated by on-board rubidium and",
+          "start": 0.0,
+          "end": 6.58,
+          "global_start": 346.627,
+          "global_end": 353.207
+        },
+        {
+          "text": "cesium atomic clocks.",
+          "start": 6.58,
+          "end": 7.96,
+          "global_start": 353.207,
+          "global_end": 354.587
+        },
+        {
+          "text": "Because radio waves travel at the speed of light, roughly 300,000 km per second, a timing",
+          "start": 9.02,
+          "end": 15.82,
+          "global_start": 355.647,
+          "global_end": 362.447
+        },
+        {
+          "text": "error of just one microsecond translates to 300 m of distance error.",
+          "start": 15.82,
+          "end": 21.14,
+          "global_start": 362.447,
+          "global_end": 367.767
+        },
+        {
+          "text": "Measuring distance within meters demands nanosecond precision.",
+          "start": 21.14,
+          "end": 26.06,
+          "global_start": 367.767,
+          "global_end": 372.687
+        }
+      ],
+      "words": [
+        {
+          "word": "Each",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 346.627,
+          "global_end": 346.827
+        },
+        {
+          "word": "GPS",
+          "start": 0.2,
+          "end": 0.66,
+          "global_start": 346.827,
+          "global_end": 347.287
+        },
+        {
+          "word": "satellite",
+          "start": 0.66,
+          "end": 1.3,
+          "global_start": 347.287,
+          "global_end": 347.927
+        },
+        {
+          "word": "broadcasts",
+          "start": 1.3,
+          "end": 1.98,
+          "global_start": 347.927,
+          "global_end": 348.607
+        },
+        {
+          "word": "continuous",
+          "start": 1.98,
+          "end": 2.66,
+          "global_start": 348.607,
+          "global_end": 349.287
+        },
+        {
+          "word": "radio",
+          "start": 2.66,
+          "end": 3.12,
+          "global_start": 349.287,
+          "global_end": 349.747
+        },
+        {
+          "word": "timestamps",
+          "start": 3.12,
+          "end": 4.0,
+          "global_start": 349.747,
+          "global_end": 350.627
+        },
+        {
+          "word": "generated",
+          "start": 4.0,
+          "end": 4.66,
+          "global_start": 350.627,
+          "global_end": 351.287
+        },
+        {
+          "word": "by",
+          "start": 4.66,
+          "end": 5.2,
+          "global_start": 351.287,
+          "global_end": 351.827
+        },
+        {
+          "word": "on",
+          "start": 5.2,
+          "end": 5.46,
+          "global_start": 351.827,
+          "global_end": 352.087
+        },
+        {
+          "word": "-board",
+          "start": 5.46,
+          "end": 5.76,
+          "global_start": 352.087,
+          "global_end": 352.387
+        },
+        {
+          "word": "rubidium",
+          "start": 5.76,
+          "end": 6.36,
+          "global_start": 352.387,
+          "global_end": 352.987
+        },
+        {
+          "word": "and",
+          "start": 6.36,
+          "end": 6.58,
+          "global_start": 352.987,
+          "global_end": 353.207
+        },
+        {
+          "word": "cesium",
+          "start": 6.58,
+          "end": 7.18,
+          "global_start": 353.207,
+          "global_end": 353.807
+        },
+        {
+          "word": "atomic",
+          "start": 7.18,
+          "end": 7.42,
+          "global_start": 353.807,
+          "global_end": 354.047
+        },
+        {
+          "word": "clocks.",
+          "start": 7.42,
+          "end": 7.96,
+          "global_start": 354.047,
+          "global_end": 354.587
+        },
+        {
+          "word": "Because",
+          "start": 9.02,
+          "end": 9.03,
+          "global_start": 355.647,
+          "global_end": 355.657
+        },
+        {
+          "word": "radio",
+          "start": 9.02,
+          "end": 9.32,
+          "global_start": 355.647,
+          "global_end": 355.947
+        },
+        {
+          "word": "waves",
+          "start": 9.32,
+          "end": 9.8,
+          "global_start": 355.947,
+          "global_end": 356.427
+        },
+        {
+          "word": "travel",
+          "start": 9.8,
+          "end": 10.26,
+          "global_start": 356.427,
+          "global_end": 356.887
+        },
+        {
+          "word": "at",
+          "start": 10.26,
+          "end": 10.6,
+          "global_start": 356.887,
+          "global_end": 357.227
+        },
+        {
+          "word": "the",
+          "start": 10.6,
+          "end": 10.68,
+          "global_start": 357.227,
+          "global_end": 357.307
+        },
+        {
+          "word": "speed",
+          "start": 10.68,
+          "end": 10.9,
+          "global_start": 357.307,
+          "global_end": 357.527
+        },
+        {
+          "word": "of",
+          "start": 10.9,
+          "end": 11.08,
+          "global_start": 357.527,
+          "global_end": 357.707
+        },
+        {
+          "word": "light,",
+          "start": 11.08,
+          "end": 11.36,
+          "global_start": 357.707,
+          "global_end": 357.987
+        },
+        {
+          "word": "roughly",
+          "start": 12.02,
+          "end": 12.3,
+          "global_start": 358.647,
+          "global_end": 358.927
+        },
+        {
+          "word": "300",
+          "start": 12.3,
+          "end": 12.86,
+          "global_start": 358.927,
+          "global_end": 359.487
+        },
+        {
+          "word": ",000",
+          "start": 12.86,
+          "end": 13.6,
+          "global_start": 359.487,
+          "global_end": 360.227
+        },
+        {
+          "word": "km",
+          "start": 13.6,
+          "end": 13.8,
+          "global_start": 360.227,
+          "global_end": 360.427
+        },
+        {
+          "word": "per",
+          "start": 13.8,
+          "end": 14.44,
+          "global_start": 360.427,
+          "global_end": 361.067
+        },
+        {
+          "word": "second,",
+          "start": 14.44,
+          "end": 14.76,
+          "global_start": 361.067,
+          "global_end": 361.387
+        },
+        {
+          "word": "a",
+          "start": 15.4,
+          "end": 15.5,
+          "global_start": 362.027,
+          "global_end": 362.127
+        },
+        {
+          "word": "timing",
+          "start": 15.5,
+          "end": 15.82,
+          "global_start": 362.127,
+          "global_end": 362.447
+        },
+        {
+          "word": "error",
+          "start": 15.82,
+          "end": 16.26,
+          "global_start": 362.447,
+          "global_end": 362.887
+        },
+        {
+          "word": "of",
+          "start": 16.26,
+          "end": 16.5,
+          "global_start": 362.887,
+          "global_end": 363.127
+        },
+        {
+          "word": "just",
+          "start": 16.5,
+          "end": 16.76,
+          "global_start": 363.127,
+          "global_end": 363.387
+        },
+        {
+          "word": "one",
+          "start": 16.76,
+          "end": 17.04,
+          "global_start": 363.387,
+          "global_end": 363.667
+        },
+        {
+          "word": "microsecond",
+          "start": 17.04,
+          "end": 17.78,
+          "global_start": 363.667,
+          "global_end": 364.407
+        },
+        {
+          "word": "translates",
+          "start": 17.78,
+          "end": 18.64,
+          "global_start": 364.407,
+          "global_end": 365.267
+        },
+        {
+          "word": "to",
+          "start": 18.64,
+          "end": 19.02,
+          "global_start": 365.267,
+          "global_end": 365.647
+        },
+        {
+          "word": "300",
+          "start": 19.02,
+          "end": 19.38,
+          "global_start": 365.647,
+          "global_end": 366.007
+        },
+        {
+          "word": "m",
+          "start": 19.38,
+          "end": 19.7,
+          "global_start": 366.007,
+          "global_end": 366.327
+        },
+        {
+          "word": "of",
+          "start": 19.7,
+          "end": 20.76,
+          "global_start": 366.327,
+          "global_end": 367.387
+        },
+        {
+          "word": "distance",
+          "start": 20.76,
+          "end": 20.77,
+          "global_start": 367.387,
+          "global_end": 367.397
+        },
+        {
+          "word": "error.",
+          "start": 20.76,
+          "end": 21.14,
+          "global_start": 367.387,
+          "global_end": 367.767
+        },
+        {
+          "word": "Measuring",
+          "start": 21.14,
+          "end": 22.42,
+          "global_start": 367.767,
+          "global_end": 369.047
+        },
+        {
+          "word": "distance",
+          "start": 22.42,
+          "end": 22.76,
+          "global_start": 369.047,
+          "global_end": 369.387
+        },
+        {
+          "word": "within",
+          "start": 22.76,
+          "end": 23.24,
+          "global_start": 369.387,
+          "global_end": 369.867
+        },
+        {
+          "word": "meters",
+          "start": 23.24,
+          "end": 23.68,
+          "global_start": 369.867,
+          "global_end": 370.307
+        },
+        {
+          "word": "demands",
+          "start": 23.68,
+          "end": 24.48,
+          "global_start": 370.307,
+          "global_end": 371.107
+        },
+        {
+          "word": "nanosecond",
+          "start": 24.48,
+          "end": 25.42,
+          "global_start": 371.107,
+          "global_end": 372.047
+        },
+        {
+          "word": "precision.",
+          "start": 25.42,
+          "end": 26.06,
+          "global_start": 372.047,
+          "global_end": 372.687
+        }
+      ]
+    }
+  ]
+}
