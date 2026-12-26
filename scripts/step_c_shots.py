@@ -33,6 +33,9 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parent.parent
 NVIDIA_BASE = "https://integrate.api.nvidia.com/v1"
 
+# Shot recipe system — 124+ cinematic shot recipes for dynamic video generation
+from shot_recipes import SHOT_RECIPES, get_recipe, list_recipes_by_category, build_shot_prompt, build_negative_prompt
+
 CAMERA_ANGLES = [
     "wide establishing",
     "over-the-shoulder",
@@ -695,6 +698,7 @@ def generate_shots_with_qwen(
 def generate_deterministic_shots(
     script_data: dict[str, Any],
     aspect_ratio: str,
+    ts_by_scene: dict[str, dict[str, Any]] | None = None,
     style: str = "photorealistic",
 ) -> tuple[str, list[dict[str, Any]]]:
     category = str(script_data.get("category") or "world_facts")
@@ -711,28 +715,74 @@ def generate_deterministic_shots(
     prev_angle: str | None = None
     for idx, sc in enumerate(scenes):
         scene_id = str(sc.get("scene_id") or f"scene_{idx + 1}")
-        angle = normalize_camera_angle(None, prev_angle, idx)
-        prev_angle = angle
-        profile = ANGLE_PROFILES[angle]
+        scene_number = int(sc.get("scene_number") or (idx + 1))
+        ts_entry = ts_by_scene.get(scene_id) if ts_by_scene else None
+        scene_dur = round(float(ts_entry["duration_sec"]), 3) if ts_entry else 10.0
         cue = extract_scene_cue(sc)
-        env = f"{envs[idx % len(envs)]}, grounded in visual context of {cue}"
-        lighting = lights[idx % len(lights)]
-        motion = profile["motion"]
+
+        # Use visual_direction from script, or fall back to recipe selection
         vd = sc.get("visual_direction") or {}
-        shots.append({
-            "scene_id": scene_id,
-            "camera_angle": angle,
-            "lens_mm": profile["lens_mm"],
-            "lighting": lighting,
-            "environment": env,
-            "motion_prompt": motion,
-            "visual_direction": {
-                "shot_type": vd.get("shot_type") or angle,
-                "camera_movement": vd.get("camera_movement") or "slow_push_in",
-                "visual_focus": vd.get("visual_focus") or cue,
-            },
-        })
-    return "deterministic_photographic_director", shots
+        shot_type = str(vd.get("shot_type") or "wide_establishing")
+        camera_movement = str(vd.get("camera_movement") or "slow_push_in")
+        visual_focus = str(vd.get("visual_focus") or cue)
+        lighting_mood = str(sc.get("lighting_mood") or lights[idx % len(lights)])
+
+        # Select 2-3 shot recipes per scene based on duration
+        num_subshots = min(3, max(2, round(scene_dur / 8.0)))
+        per_shot_dur = round(scene_dur / num_subshots, 3)
+
+        # Pick diverse recipes for this scene
+        recipe_categories = ["establishing", "character", "action", "detail", "mood"]
+        cat_idx = idx % len(recipe_categories)
+        available_recipes = list_recipes_by_category(recipe_categories[cat_idx])
+        if not available_recipes:
+            available_recipes = list(SHOT_RECIPES.values())
+
+        for s_idx in range(num_subshots):
+            recipe = available_recipes[s_idx % len(available_recipes)]
+
+            # Rotate camera angle so consecutive shots never repeat
+            if prev_angle is not None and recipe.camera_angle.lower() == prev_angle.lower():
+                # Find a different angle
+                other_recipes = [r for r in SHOT_RECIPES.values() if r.camera_angle.lower() != prev_angle.lower()]
+                if other_recipes:
+                    recipe = other_recipes[s_idx % len(other_recipes)]
+            prev_angle = recipe.camera_angle
+
+            env = f"{envs[idx % len(envs)]}, grounded in visual context of {cue}"
+            shot_dur = round(per_shot_dur, 3)
+            if s_idx == num_subshots - 1:
+                shot_dur = round(scene_dur - (per_shot_dur * (num_subshots - 1)), 3)
+
+            # Build detailed visual prompt from recipe
+            shot_cast = build_shot_cast(script_cast, None, idx, category)
+            visual_prompt = build_shot_prompt(
+                recipe=recipe,
+                subject=visual_focus or cue,
+                environment=env,
+                aspect_ratio=args.aspect if 'args' in locals() else "16:9",
+            )
+
+            shots.append({
+                "scene_id": scene_id,
+                "scene_number": scene_number,
+                "shot_number": s_idx + 1,
+                "total_shots_in_scene": num_subshots,
+                "camera_angle": recipe.camera_angle,
+                "lens_mm": recipe.lens_mm,
+                "lighting": f"{recipe.lighting}, {lighting_mood}",
+                "character_cast": shot_cast,
+                "environment": env,
+                "motion_prompt": f"{recipe.camera_movement} - {visual_focus}",
+                "duration_sec": shot_dur,
+                "visual_prompt": visual_prompt,
+                "negative_constraints": list(build_negative_prompt(recipe).split(", "))[:8],
+                "recipe_id": recipe.id,
+                "recipe_name": recipe.name,
+                "style": "photorealistic",
+            })
+
+    return "shot_recipe_director", shots
 
 
 def generate_craft_paper_shots(
@@ -963,6 +1013,7 @@ def main() -> int:
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline director without NVIDIA NIM call")
     parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
     parser.add_argument("--root", default=str(REPO_ROOT), help="Workspace root directory (default: repository root)")
+    parser.add_argument("--provider", default="procedural", choices=["procedural", "wan2_2", "cogvideox", "hunyuanvideo", "svd", "huggingface"], help="Video generation backend (default: procedural)")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()

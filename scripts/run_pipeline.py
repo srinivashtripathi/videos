@@ -164,6 +164,7 @@ def main() -> int:
     parser.add_argument("--skip-align", action="store_true", help="Skip faster-whisper alignment in Step B")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline mode in Step C")
     parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
+    parser.add_argument("--provider", default="procedural", choices=["procedural", "wan2_2", "cogvideox", "hunyuanvideo", "svd", "huggingface"], help="Video generation backend (default: procedural)")
     parser.add_argument("--skip-trend-swarm", action="store_true", help="Skip YouTube trend swarm scan and use queue topic directly")
     args = parser.parse_args()
 
@@ -241,6 +242,7 @@ def main() -> int:
         "--video-id", video_id,
         "--aspect", args.aspect,
         "--style", args.style,
+        "--provider", args.provider,
     ]
     if args.offline:
         step_c_cmd.append("--offline")
@@ -257,6 +259,7 @@ def main() -> int:
         str(REPO_ROOT / "scripts" / "step_d_render_qc.py"),
         "--video-id", video_id,
         "--aspect", args.aspect,
+        "--provider", args.provider,
     ]
     if args.burn_captions:
         step_d_cmd.append("--burn-captions")
@@ -267,6 +270,19 @@ def main() -> int:
         run_step("Step D (scripts/step_d_render_qc.py)", step_d_cmd)
     except subprocess.CalledProcessError as exc:
         print(f"Step D failed with exit code {exc.returncode}", file=sys.stderr)
+        return exc.returncode
+
+    # Step E: Assemble with transitions & beat sync using VideoEditor
+    step_e_cmd = [
+        sys.executable,
+        str(REPO_ROOT / "scripts" / "step_e_assemble.py"),
+        "--video-id", video_id,
+        "--aspect", args.aspect,
+    ]
+    try:
+        run_step("Step E (scripts/step_e_assemble.py)", step_e_cmd)
+    except subprocess.CalledProcessError as exc:
+        print(f"Step E failed with exit code {exc.returncode}", file=sys.stderr)
         return exc.returncode
 
     print_human_approval_summary(video_id, args.aspect)

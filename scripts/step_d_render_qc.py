@@ -41,6 +41,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
+# Video generation backend — supports Wan2.2, CogVideoX, HunyuanVideo, SVD, HF
+from video_backend import VideoBackend
+
 FORBIDDEN_BUZZWORDS = [
     "3d render",
     "3d-render",
@@ -2119,6 +2122,7 @@ def main() -> int:
     parser.add_argument("--aspect", choices=["16:9", "9:16"], default=None, help="Target aspect ratio (default: from shots.json or 16:9)")
     parser.add_argument("--burn-captions", action="store_true", help="Burn captions.srt directly into final.mp4 video frames")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
+    parser.add_argument("--provider", default="procedural", choices=["procedural", "wan2_2", "cogvideox", "hunyuanvideo", "svd", "huggingface"], help="Video generation backend (default: procedural)")
     args = parser.parse_args()
 
     video_id = args.video_id.strip()
@@ -2194,15 +2198,54 @@ def main() -> int:
         raw_mp4 = raw_dir / f"{shot_suffix}.mp4"
         graded_mp4 = graded_dir / f"{shot_suffix}.mp4"
 
+        # Initialize video backend for model-based generation
+        video_backend = VideoBackend(
+            provider=args.provider,
+            model=os.environ.get("VIDEO_MODEL", ""),
+            base_url=os.environ.get("VIDEO_BASE_URL", ""),
+        )
+
         backend: str | None = None
-        if shot.get("style") == "craft_paper":
-            backend = render_craft_paper_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
-        elif not args.skip_media_api:
-            backend = try_media_tool_hook(shot, video_id, aspect, raw_w, raw_h, n_frames / 24.0, raw_mp4, n_frames)
-            if backend is None:
-                backend = try_huggingface_media(shot, aspect, raw_w, raw_h, raw_mp4, n_frames)
+        if args.provider != "procedural" and video_backend.supports_image_to_video():
+            # Use real generative video model (image-to-video from shot visual prompt)
+            # First generate a still image from the prompt, then animate to video
+            still_path = raw_mp4.with_suffix(".still.png")
+            # Use the visual_prompt as the image generation prompt
+            visual_prompt = str(shot.get("visual_prompt", ""))
+            try:
+                from huggingface_hub import InferenceClient
+                hf_client = InferenceClient(api_key=os.environ.get("HF_TOKEN", ""))
+                img = hf_client.text_to_image(
+                    visual_prompt,
+                    model="black-forest-labs/FLUX.1-schnell",
+                    width=raw_w,
+                    height=raw_h,
+                )
+                img.save(still_path)
+                backend = video_backend.generate(
+                    prompt=visual_prompt,
+                    negative_prompt=str(shot.get("negative_constraints", [""])[0] if shot.get("negative_constraints") else ""),
+                    duration_sec=n_frames / 24.0,
+                    width=raw_w,
+                    height=raw_h,
+                    fps=24,
+                    image_path=str(still_path),
+                    output_path=str(raw_mp4),
+                )
+                still_path.unlink(missing_ok=True)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[Step D] Image generation failed ({exc}); falling back to procedural.")
+                backend = None
+
         if backend is None:
-            backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
+            if shot.get("style") == "craft_paper":
+                backend = render_craft_paper_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
+            elif not args.skip_media_api:
+                backend = try_media_tool_hook(shot, video_id, aspect, raw_w, raw_h, n_frames / 24.0, raw_mp4, n_frames)
+                if backend is None:
+                    backend = try_huggingface_media(shot, aspect, raw_w, raw_h, raw_mp4, n_frames)
+            if backend is None:
+                backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
 
         grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h)
         graded_probe = ffprobe_inspect(graded_mp4)

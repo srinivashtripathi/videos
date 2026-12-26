@@ -46,6 +46,18 @@ on:
         options:
           - "craft_paper"
           - "photorealistic"
+      provider:
+        description: "Video generation backend: procedural, wan2_2, cogvideox, hunyuanvideo, svd, huggingface"
+        required: false
+        default: "procedural"
+        type: choice
+        options:
+          - "procedural"
+          - "wan2_2"
+          - "cogvideox"
+          - "hunyuanvideo"
+          - "svd"
+          - "huggingface"
       burn_captions:
         description: "Burn captions.srt directly into final.mp4"
         required: false
@@ -197,20 +209,33 @@ jobs:
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
           STYLE="${{ github.event.inputs.style || 'craft_paper' }}"
-          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT" --style "$STYLE"
+          PROVIDER="${{ github.event.inputs.provider || 'procedural' }}"
+          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT" --style "$STYLE" --provider "$PROVIDER"
 
       - name: "Step D: Craft paper render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
         id: step_d
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          VIDEO_API_KEY: ${{ secrets.VIDEO_API_KEY }}
+          VIDEO_MODEL: ${{ secrets.VIDEO_MODEL || '' }}
+          VIDEO_BASE_URL: ${{ secrets.VIDEO_BASE_URL || '' }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
-          ARGS=(--video-id "$VID" --aspect "$ASPECT")
+          PROVIDER="${{ github.event.inputs.provider || 'procedural' }}"
+          ARGS=(--video-id "$VID" --aspect "$ASPECT" --provider "$PROVIDER")
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
             ARGS+=(--burn-captions)
           fi
           python3 scripts/step_d_render_qc.py "${ARGS[@]}"
+
+      - name: "Step E: Assemble with transitions & beat sync (scripts/step_e_assemble.py)"
+        id: step_e
+        run: |
+          VID="${{ steps.step_a.outputs.video_id }}"
+          ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
+          python3 scripts/step_e_assemble.py --video-id "$VID" --aspect "$ASPECT"
 
       - name: Auto-publish verified & QC-passed video to YouTube
         env:

@@ -73,7 +73,8 @@ python3 scripts/run_pipeline.py \
   --category ancient_civilizations \
   --aspect 16:9 \
   --duration 300 \
-  --style craft_paper
+  --style craft_paper \
+  --provider wan2_2
 ```
 
 Fast test run (3 scenes, 30 seconds, craft paper scrolling style):
@@ -87,7 +88,8 @@ python3 scripts/run_pipeline.py \
   --duration 30 \
   --aspect 16:9 \
   --skip-media-api \
-  --style craft_paper
+  --style craft_paper \
+  --provider procedural
 ```
 
 ### Step 0 — YouTube Trend Scanning Swarm ([`scripts/youtube_trend_swarm.py`](scripts/youtube_trend_swarm.py))
@@ -109,7 +111,11 @@ Trend swarm insights (recommended camera techniques, atmosphere, pacing) are app
 - **`photorealistic`** renderer: multi-layer procedural plates with lens depth-of-field, lighting tints, optical vignette, and camera moves matched to lens focal length (24/35/50/85mm).
 - Both output `1920x1080` (16:9) or `1080x1920` (9:16), `fps=24`, `yuv420p`, with automated QC (ffprobe, blackdetect, volumedetect, SRT validity, thumbnail validity, photorealism audit).
 
----
+### Step E — Assemble with Transitions & Beat Sync ([`scripts/step_e_assemble.py`](scripts/step_e_assemble.py))
+- VideoEditor assembles all rendered clips with transitions: crossfade, wipe_left, wipe_right, slide_left, slide_right, fade, zoom.
+- Beat-synchronized cuts via librosa beat detection on the voiceover audio.
+- Produces `renders/{video_id}/final.mp4` and `assembly_report.json`.
+
 
 ## 4. Guardrails, Photorealism & Automated QC
 
