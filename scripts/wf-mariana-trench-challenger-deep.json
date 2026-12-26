@@ -1,0 +1,234 @@
+{
+  "video_id": "wf-mariana-trench-challenger-deep",
+  "topic": "Challenger Deep: What Really Exists 10,935 Meters Beneath the Pacific Ocean",
+  "category": "world_facts",
+  "target_duration_sec": 300,
+  "created_at": "2026-12-26T06:55:19.640Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 12,
+    "verified_count": 12,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "oceanographer",
+      "role": "Deep-Sea Bathymetry Researcher",
+      "wardrobe": "Weatherproof navy deck jacket over wool turtleneck",
+      "appearance": "Seasoned marine scientist in her forties with windblown dark hair"
+    },
+    {
+      "cast_id": "sub_pilot",
+      "role": "Submersible Systems Engineer",
+      "wardrobe": "Dark utility flight suit with mission patches",
+      "appearance": "Focused engineer in his thirties with short beard and tired eyes"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "The Deepest Point on Earth",
+      "narration": "Two hundred miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly 10,935 meters below sea level. If Mount Everest were placed at the trench floor, its peak would still sit more than two kilometers underwater. Sunlight vanishes completely long before the first thousand meters.",
+      "citations": [
+        {
+          "claim": "Challenger Deep measures approximately 10,935 meters deep in the western Pacific Ocean",
+          "source": "NOAA Ocean Exploration & WHOI Bathymetry Survey",
+          "date_or_metric": "10,935 m depth"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Crushing Hydrostatic Pressure at the Hadal Zone",
+      "narration": "At the bottom of Challenger Deep, the weight of nearly eleven kilometers of seawater creates roughly 1,086 bars of pressure. That force exceeds one thousand times sea-level atmospheric pressure, equivalent to balancing heavy industrial machinery on every square centimeter. Ordinary steel ship hulls buckle violently long before reaching hadal depths.",
+      "citations": [
+        {
+          "claim": "Hydrostatic pressure at Challenger Deep exceeds 1,086 bars or 1,000 atmospheres",
+          "source": "NOAA / Scripps Institution of Oceanography",
+          "date_or_metric": "1,086 bars pressure"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "How Subduction Carved the Mariana Trench",
+      "narration": "The trench formed where the dense Pacific tectonic plate bends downward beneath the smaller Mariana plate along a subduction zone. Over tens of millions of years, that slow geological collision dragged the ocean crust deep into Earth’s mantle. Frequent deep earthquakes track the descending slab descending beneath the island arc.",
+      "citations": [
+        {
+          "claim": "Pacific Plate subduction beneath the Mariana Plate creates the hadal trench system",
+          "source": "U.S. Geological Survey (USGS)",
+          "date_or_metric": "~10,935 m subduction trench"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "The 1960 Trieste Bathyscaphe Descent",
+      "narration": "On January 23, 1960, Swiss oceanographer Jacques Piccard and U.S. Navy Lieutenant Don Walsh descended inside the bathyscaphe Trieste. Protected by a forged steel sphere with walls 12.7 centimeters thick, they spent nearly five hours sinking into pitch darkness. Through the acrylic viewport they spotted a flatfish-like creature and shrimp thriving on the silt floor.",
+      "citations": [
+        {
+          "claim": "Jacques Piccard and Don Walsh reached Challenger Deep aboard Trieste on January 23, 1960",
+          "source": "U.S. Naval History and Heritage Command",
+          "date_or_metric": "Jan 23, 1960; 12.7 cm steel sphere"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "Syntactic Foam and Titanium Spheres",
+      "narration": "Modern full-ocean-depth submersibles replace Trieste’s bulky gasoline flotation tank with solid syntactic foam packed with microscopic glass spheres. Crew compartments are machined from Grade 5 titanium alloys that compress elastically by millimeters under pressure without cracking. Every viewport uses thick conical acrylic engineered to wedge tighter as water pressure rises.",
+      "citations": [
+        {
+          "claim": "Modern deep submersibles utilize Grade 5 titanium pressure spheres and hollow glass-microsphere syntactic foam",
+          "source": "Woods Hole Oceanographic Institution",
+          "date_or_metric": "Grade 5 Ti-6Al-4V hull"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "title": "Life Engineered for Extreme Pressure",
+      "narration": "How do delicate cell membranes function at over a thousand atmospheres without turning rigid like cold wax? Hadal amphipods such as Hirondellea gigas concentrate special molecules called piezolytes inside their cells to stabilize proteins. Their bodies also contain high ratios of unsaturated fatty acids that keep membranes fluid in near-freezing water.",
+      "citations": [
+        {
+          "claim": "Hadal amphipods use piezolytes such as TMAO and unsaturated lipids to resist protein compression",
+          "source": "Proceedings of the National Academy of Sciences (PNAS)",
+          "date_or_metric": "1-4 C water; >1,000 atm"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "title": "The Surprising Soundscape of the Trench",
+      "narration": "In 2015, NOAA researchers lowered a titanium-encased hydrophone to the bottom of Challenger Deep for 23 days. Rather than dead silence, recordings revealed constant acoustic vibrations from distant ship propellers, baleen whale calls, and passing typhoons overhead. Even at eleven kilometers depth, surface weather and human shipping echo downward.",
+      "citations": [
+        {
+          "claim": "NOAA 2015 hydrophone deployment recorded 23 days of seismic, whale, and shipping acoustics",
+          "source": "NOAA Pacific Marine Environmental Laboratory",
+          "date_or_metric": "2015; 23-day deployment"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "title": "Microplastics Reach the Abyssal Silt",
+      "narration": "Recent robotic lander sampling revealed a sobering human fingerprint even in the deepest ocean basin. Studies of amphipods collected below ten thousand meters found synthetic microfibers including nylon and polyester inside their digestive tracts. Ocean currents transport coastal plastic debris down submarine canyons into hadal sediments.",
+      "citations": [
+        {
+          "claim": "Microplastic fibers detected inside hadal amphipods sampled from the Mariana Trench",
+          "source": "Royal Society Open Science (Jamieson et al., 2019)",
+          "date_or_metric": "2019; >10,000 m depth"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "title": "Why Carbonate Shells Dissolve at Depth",
+      "narration": "Below roughly 4,500 meters in the Pacific, cold high-pressure water becomes undersaturated with calcium carbonate, crossing the carbonate compensation depth. Snail shells and coral skeletons slowly dissolve before reaching the trench floor. To survive, hadal amphipods coat their exoskeletons with a protective aluminum hydroxide gel extracted from sediment.",
+      "citations": [
+        {
+          "claim": "Hadal amphipod Hirondellea gigas forms an aluminum hydroxide gel shield against shell dissolution",
+          "source": "PLOS ONE (Kobayashi et al., 2019)",
+          "date_or_metric": ">4,500 m CCD boundary"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "title": "Acoustic Mapping Across Three Basins",
+      "narration": "Challenger Deep is not a single circular hole but a narrow valley roughly 11 kilometers long containing three distinct eastern, central, and western pools. Multibeam sonar ships map these contours by timing sound pulses bouncing off basalt ridges and fine pelagic clay. Each acoustic ping takes nearly fifteen seconds to travel down and return.",
+      "citations": [
+        {
+          "claim": "Multibeam sonar confirms three distinct sub-basins across an 11-kilometer floor valley",
+          "source": "Geophysical Research Letters / NOAA Bathymetry",
+          "date_or_metric": "~11 km valley; ~15 s roundtrip ping"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "title": "Microbial Carbon Factories in the Trench",
+      "narration": "Organic marine snow drifting down from sunlit surface waters feeds dense microbial colonies trapped by the V-shaped trench walls. Sediment cores show higher microbial respiration inside Challenger Deep than on surrounding abyssal plains at 6,000 meters. The trench acts as a giant funnel concentrating deep-ocean carbon cycling.",
+      "citations": [
+        {
+          "claim": "Mariana Trench sediments exhibit elevated microbial carbon turnover compared with adjacent abyssal plains",
+          "source": "Nature Geoscience (Glud et al., 2013)",
+          "date_or_metric": "2013 study; ~6,000 vs 10,900 m"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "title": "Why Exploration Still Trails Spaceflight",
+      "narration": "More than a dozen spacecraft have sent high-resolution radar maps of Mars and Venus back to Earth, yet less than a quarter of Earth’s seafloor is mapped at comparable resolution. Saltwater blocks radio waves and optical lasers within meters, forcing engineers to rely on slow acoustics. Every descent into Challenger Deep remains a triumph of pressure engineering.",
+      "citations": [
+        {
+          "claim": "Roughly 25 percent of global seafloor mapped at modern multibeam resolution as of 2023-2024",
+          "source": "Seabed 2030 / GEBCO",
+          "date_or_metric": "~25-26% mapped seafloor"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 25
+    }
+  ]
+}

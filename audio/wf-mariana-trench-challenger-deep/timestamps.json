@@ -1,0 +1,4983 @@
+{
+  "video_id": "wf-mariana-trench-challenger-deep",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 295.938,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 22.064,
+      "duration_sec": 22.064,
+      "narration": "Two hundred miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly 10,935 meters below sea level. If Mount Everest were placed at the trench floor, its peak would still sit more than two kilometers underwater. Sunlight vanishes completely long before the first thousand meters.",
+      "segments": [
+        {
+          "text": "200 miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly",
+          "start": 0.0,
+          "end": 6.28,
+          "global_start": 0.0,
+          "global_end": 6.28
+        },
+        {
+          "text": "10,935 meters below sea level.",
+          "start": 6.28,
+          "end": 10.08,
+          "global_start": 6.28,
+          "global_end": 10.08
+        },
+        {
+          "text": "If Mount Everest were placed at the trench floor, its peak would still sit more than",
+          "start": 10.66,
+          "end": 15.28,
+          "global_start": 10.66,
+          "global_end": 15.28
+        },
+        {
+          "text": "two kilometers underwater.",
+          "start": 15.28,
+          "end": 16.78,
+          "global_start": 15.28,
+          "global_end": 16.78
+        },
+        {
+          "text": "Sunlight vanishes completely long before the first thousand meters.",
+          "start": 16.78,
+          "end": 21.34,
+          "global_start": 16.78,
+          "global_end": 21.34
+        }
+      ],
+      "words": [
+        {
+          "word": "200",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 0.0,
+          "global_end": 0.22
+        },
+        {
+          "word": "miles",
+          "start": 0.22,
+          "end": 0.78,
+          "global_start": 0.22,
+          "global_end": 0.78
+        },
+        {
+          "word": "southwest",
+          "start": 0.78,
+          "end": 1.24,
+          "global_start": 0.78,
+          "global_end": 1.24
+        },
+        {
+          "word": "of",
+          "start": 1.24,
+          "end": 1.7,
+          "global_start": 1.24,
+          "global_end": 1.7
+        },
+        {
+          "word": "Guam",
+          "start": 1.7,
+          "end": 1.9,
+          "global_start": 1.7,
+          "global_end": 1.9
+        },
+        {
+          "word": "in",
+          "start": 1.9,
+          "end": 2.4,
+          "global_start": 1.9,
+          "global_end": 2.4
+        },
+        {
+          "word": "the",
+          "start": 2.4,
+          "end": 2.5,
+          "global_start": 2.4,
+          "global_end": 2.5
+        },
+        {
+          "word": "western",
+          "start": 2.5,
+          "end": 2.82,
+          "global_start": 2.5,
+          "global_end": 2.82
+        },
+        {
+          "word": "Pacific",
+          "start": 2.82,
+          "end": 3.32,
+          "global_start": 2.82,
+          "global_end": 3.32
+        },
+        {
+          "word": "lies",
+          "start": 3.32,
+          "end": 4.06,
+          "global_start": 3.32,
+          "global_end": 4.06
+        },
+        {
+          "word": "Challenger",
+          "start": 4.06,
+          "end": 4.56,
+          "global_start": 4.06,
+          "global_end": 4.56
+        },
+        {
+          "word": "Deep,",
+          "start": 4.56,
+          "end": 5.02,
+          "global_start": 4.56,
+          "global_end": 5.02
+        },
+        {
+          "word": "reaching",
+          "start": 5.48,
+          "end": 5.88,
+          "global_start": 5.48,
+          "global_end": 5.88
+        },
+        {
+          "word": "roughly",
+          "start": 5.88,
+          "end": 6.28,
+          "global_start": 5.88,
+          "global_end": 6.28
+        },
+        {
+          "word": "10",
+          "start": 6.28,
+          "end": 6.72,
+          "global_start": 6.28,
+          "global_end": 6.72
+        },
+        {
+          "word": ",935",
+          "start": 6.72,
+          "end": 7.98,
+          "global_start": 6.72,
+          "global_end": 7.98
+        },
+        {
+          "word": "meters",
+          "start": 7.98,
+          "end": 8.98,
+          "global_start": 7.98,
+          "global_end": 8.98
+        },
+        {
+          "word": "below",
+          "start": 8.98,
+          "end": 9.42,
+          "global_start": 8.98,
+          "global_end": 9.42
+        },
+        {
+          "word": "sea",
+          "start": 9.42,
+          "end": 9.7,
+          "global_start": 9.42,
+          "global_end": 9.7
+        },
+        {
+          "word": "level.",
+          "start": 9.7,
+          "end": 10.08,
+          "global_start": 9.7,
+          "global_end": 10.08
+        },
+        {
+          "word": "If",
+          "start": 10.66,
+          "end": 10.88,
+          "global_start": 10.66,
+          "global_end": 10.88
+        },
+        {
+          "word": "Mount",
+          "start": 10.88,
+          "end": 11.06,
+          "global_start": 10.88,
+          "global_end": 11.06
+        },
+        {
+          "word": "Everest",
+          "start": 11.06,
+          "end": 11.46,
+          "global_start": 11.06,
+          "global_end": 11.46
+        },
+        {
+          "word": "were",
+          "start": 11.46,
+          "end": 11.74,
+          "global_start": 11.46,
+          "global_end": 11.74
+        },
+        {
+          "word": "placed",
+          "start": 11.74,
+          "end": 11.94,
+          "global_start": 11.74,
+          "global_end": 11.94
+        },
+        {
+          "word": "at",
+          "start": 11.94,
+          "end": 12.18,
+          "global_start": 11.94,
+          "global_end": 12.18
+        },
+        {
+          "word": "the",
+          "start": 12.18,
+          "end": 12.26,
+          "global_start": 12.18,
+          "global_end": 12.26
+        },
+        {
+          "word": "trench",
+          "start": 12.26,
+          "end": 12.44,
+          "global_start": 12.26,
+          "global_end": 12.44
+        },
+        {
+          "word": "floor,",
+          "start": 12.44,
+          "end": 12.88,
+          "global_start": 12.44,
+          "global_end": 12.88
+        },
+        {
+          "word": "its",
+          "start": 13.5,
+          "end": 13.62,
+          "global_start": 13.5,
+          "global_end": 13.62
+        },
+        {
+          "word": "peak",
+          "start": 13.62,
+          "end": 13.84,
+          "global_start": 13.62,
+          "global_end": 13.84
+        },
+        {
+          "word": "would",
+          "start": 13.84,
+          "end": 14.14,
+          "global_start": 13.84,
+          "global_end": 14.14
+        },
+        {
+          "word": "still",
+          "start": 14.14,
+          "end": 14.42,
+          "global_start": 14.14,
+          "global_end": 14.42
+        },
+        {
+          "word": "sit",
+          "start": 14.42,
+          "end": 14.74,
+          "global_start": 14.42,
+          "global_end": 14.74
+        },
+        {
+          "word": "more",
+          "start": 14.74,
+          "end": 15.02,
+          "global_start": 14.74,
+          "global_end": 15.02
+        },
+        {
+          "word": "than",
+          "start": 15.02,
+          "end": 15.28,
+          "global_start": 15.02,
+          "global_end": 15.28
+        },
+        {
+          "word": "two",
+          "start": 15.28,
+          "end": 15.52,
+          "global_start": 15.28,
+          "global_end": 15.52
+        },
+        {
+          "word": "kilometers",
+          "start": 15.52,
+          "end": 15.98,
+          "global_start": 15.52,
+          "global_end": 15.98
+        },
+        {
+          "word": "underwater.",
+          "start": 15.98,
+          "end": 16.78,
+          "global_start": 15.98,
+          "global_end": 16.78
+        },
+        {
+          "word": "Sunlight",
+          "start": 16.78,
+          "end": 18.1,
+          "global_start": 16.78,
+          "global_end": 18.1
+        },
+        {
+          "word": "vanishes",
+          "start": 18.1,
+          "end": 18.62,
+          "global_start": 18.1,
+          "global_end": 18.62
+        },
+        {
+          "word": "completely",
+          "start": 18.62,
+          "end": 19.2,
+          "global_start": 18.62,
+          "global_end": 19.2
+        },
+        {
+          "word": "long",
+          "start": 19.2,
+          "end": 19.72,
+          "global_start": 19.2,
+          "global_end": 19.72
+        },
+        {
+          "word": "before",
+          "start": 19.72,
+          "end": 20.06,
+          "global_start": 19.72,
+          "global_end": 20.06
+        },
+        {
+          "word": "the",
+          "start": 20.06,
+          "end": 20.24,
+          "global_start": 20.06,
+          "global_end": 20.24
+        },
+        {
+          "word": "first",
+          "start": 20.24,
+          "end": 20.52,
+          "global_start": 20.24,
+          "global_end": 20.52
+        },
+        {
+          "word": "thousand",
+          "start": 20.52,
+          "end": 20.96,
+          "global_start": 20.52,
+          "global_end": 20.96
+        },
+        {
+          "word": "meters.",
+          "start": 20.96,
+          "end": 21.34,
+          "global_start": 20.96,
+          "global_end": 21.34
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_2.wav",
+      "start_sec": 22.064,
+      "end_sec": 46.39,
+      "duration_sec": 24.326,
+      "narration": "At the bottom of Challenger Deep, the weight of nearly eleven kilometers of seawater creates roughly 1,086 bars of pressure. That force exceeds one thousand times sea-level atmospheric pressure, equivalent to balancing heavy industrial machinery on every square centimeter. Ordinary steel ship hulls buckle violently long before reaching hadal depths.",
+      "segments": [
+        {
+          "text": "At the bottom of Challenger Deep, the weight of nearly 11 kilometers of seawater creates",
+          "start": 0.0,
+          "end": 5.1,
+          "global_start": 22.064,
+          "global_end": 27.164
+        },
+        {
+          "text": "roughly 1,086 bars of pressure.",
+          "start": 5.1,
+          "end": 7.92,
+          "global_start": 27.164,
+          "global_end": 29.984
+        },
+        {
+          "text": "That force exceeds 1,000 times sea-level atmospheric pressure, equivalent to balancing heavy industrial",
+          "start": 8.72,
+          "end": 15.64,
+          "global_start": 30.784,
+          "global_end": 37.704
+        },
+        {
+          "text": "machinery on every square centimeter.",
+          "start": 15.64,
+          "end": 18.04,
+          "global_start": 37.704,
+          "global_end": 40.104
+        },
+        {
+          "text": "Ordinary steel ship holds buckle violently long before reaching paddle depths.",
+          "start": 18.92,
+          "end": 23.7,
+          "global_start": 40.984,
+          "global_end": 45.764
+        }
+      ],
+      "words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 22.064,
+          "global_end": 22.164
+        },
+        {
+          "word": "the",
+          "start": 0.1,
+          "end": 0.2,
+          "global_start": 22.164,
+          "global_end": 22.264
+        },
+        {
+          "word": "bottom",
+          "start": 0.2,
+          "end": 0.54,
+          "global_start": 22.264,
+          "global_end": 22.604
+        },
+        {
+          "word": "of",
+          "start": 0.54,
+          "end": 0.72,
+          "global_start": 22.604,
+          "global_end": 22.784
+        },
+        {
+          "word": "Challenger",
+          "start": 0.72,
+          "end": 1.08,
+          "global_start": 22.784,
+          "global_end": 23.144
+        },
+        {
+          "word": "Deep,",
+          "start": 1.08,
+          "end": 1.46,
+          "global_start": 23.144,
+          "global_end": 23.524
+        },
+        {
+          "word": "the",
+          "start": 2.08,
+          "end": 2.1,
+          "global_start": 24.144,
+          "global_end": 24.164
+        },
+        {
+          "word": "weight",
+          "start": 2.1,
+          "end": 2.32,
+          "global_start": 24.164,
+          "global_end": 24.384
+        },
+        {
+          "word": "of",
+          "start": 2.32,
+          "end": 2.5,
+          "global_start": 24.384,
+          "global_end": 24.564
+        },
+        {
+          "word": "nearly",
+          "start": 2.5,
+          "end": 2.74,
+          "global_start": 24.564,
+          "global_end": 24.804
+        },
+        {
+          "word": "11",
+          "start": 2.74,
+          "end": 3.34,
+          "global_start": 24.804,
+          "global_end": 25.404
+        },
+        {
+          "word": "kilometers",
+          "start": 3.34,
+          "end": 3.58,
+          "global_start": 25.404,
+          "global_end": 25.644
+        },
+        {
+          "word": "of",
+          "start": 3.58,
+          "end": 4.14,
+          "global_start": 25.644,
+          "global_end": 26.204
+        },
+        {
+          "word": "seawater",
+          "start": 4.14,
+          "end": 4.66,
+          "global_start": 26.204,
+          "global_end": 26.724
+        },
+        {
+          "word": "creates",
+          "start": 4.66,
+          "end": 5.1,
+          "global_start": 26.724,
+          "global_end": 27.164
+        },
+        {
+          "word": "roughly",
+          "start": 5.1,
+          "end": 5.56,
+          "global_start": 27.164,
+          "global_end": 27.624
+        },
+        {
+          "word": "1",
+          "start": 5.56,
+          "end": 5.88,
+          "global_start": 27.624,
+          "global_end": 27.944
+        },
+        {
+          "word": ",086",
+          "start": 5.88,
+          "end": 6.96,
+          "global_start": 27.944,
+          "global_end": 29.024
+        },
+        {
+          "word": "bars",
+          "start": 6.96,
+          "end": 7.26,
+          "global_start": 29.024,
+          "global_end": 29.324
+        },
+        {
+          "word": "of",
+          "start": 7.26,
+          "end": 7.58,
+          "global_start": 29.324,
+          "global_end": 29.644
+        },
+        {
+          "word": "pressure.",
+          "start": 7.58,
+          "end": 7.92,
+          "global_start": 29.644,
+          "global_end": 29.984
+        },
+        {
+          "word": "That",
+          "start": 8.72,
+          "end": 8.86,
+          "global_start": 30.784,
+          "global_end": 30.924
+        },
+        {
+          "word": "force",
+          "start": 8.86,
+          "end": 9.16,
+          "global_start": 30.924,
+          "global_end": 31.224
+        },
+        {
+          "word": "exceeds",
+          "start": 9.16,
+          "end": 9.48,
+          "global_start": 31.224,
+          "global_end": 31.544
+        },
+        {
+          "word": "1",
+          "start": 9.48,
+          "end": 10.14,
+          "global_start": 31.544,
+          "global_end": 32.204
+        },
+        {
+          "word": ",000",
+          "start": 10.14,
+          "end": 10.64,
+          "global_start": 32.204,
+          "global_end": 32.704
+        },
+        {
+          "word": "times",
+          "start": 10.64,
+          "end": 11.12,
+          "global_start": 32.704,
+          "global_end": 33.184
+        },
+        {
+          "word": "sea",
+          "start": 11.12,
+          "end": 11.46,
+          "global_start": 33.184,
+          "global_end": 33.524
+        },
+        {
+          "word": "-level",
+          "start": 11.46,
+          "end": 11.82,
+          "global_start": 33.524,
+          "global_end": 33.884
+        },
+        {
+          "word": "atmospheric",
+          "start": 11.82,
+          "end": 12.16,
+          "global_start": 33.884,
+          "global_end": 34.224
+        },
+        {
+          "word": "pressure,",
+          "start": 12.16,
+          "end": 13.12,
+          "global_start": 34.224,
+          "global_end": 35.184
+        },
+        {
+          "word": "equivalent",
+          "start": 13.58,
+          "end": 13.98,
+          "global_start": 35.644,
+          "global_end": 36.044
+        },
+        {
+          "word": "to",
+          "start": 13.98,
+          "end": 14.28,
+          "global_start": 36.044,
+          "global_end": 36.344
+        },
+        {
+          "word": "balancing",
+          "start": 14.28,
+          "end": 14.66,
+          "global_start": 36.344,
+          "global_end": 36.724
+        },
+        {
+          "word": "heavy",
+          "start": 14.66,
+          "end": 15.1,
+          "global_start": 36.724,
+          "global_end": 37.164
+        },
+        {
+          "word": "industrial",
+          "start": 15.1,
+          "end": 15.64,
+          "global_start": 37.164,
+          "global_end": 37.704
+        },
+        {
+          "word": "machinery",
+          "start": 15.64,
+          "end": 16.34,
+          "global_start": 37.704,
+          "global_end": 38.404
+        },
+        {
+          "word": "on",
+          "start": 16.34,
+          "end": 16.74,
+          "global_start": 38.404,
+          "global_end": 38.804
+        },
+        {
+          "word": "every",
+          "start": 16.74,
+          "end": 17.04,
+          "global_start": 38.804,
+          "global_end": 39.104
+        },
+        {
+          "word": "square",
+          "start": 17.04,
+          "end": 17.42,
+          "global_start": 39.104,
+          "global_end": 39.484
+        },
+        {
+          "word": "centimeter.",
+          "start": 17.42,
+          "end": 18.04,
+          "global_start": 39.484,
+          "global_end": 40.104
+        },
+        {
+          "word": "Ordinary",
+          "start": 18.92,
+          "end": 19.32,
+          "global_start": 40.984,
+          "global_end": 41.384
+        },
+        {
+          "word": "steel",
+          "start": 19.32,
+          "end": 19.7,
+          "global_start": 41.384,
+          "global_end": 41.764
+        },
+        {
+          "word": "ship",
+          "start": 19.7,
+          "end": 20.24,
+          "global_start": 41.764,
+          "global_end": 42.304
+        },
+        {
+          "word": "holds",
+          "start": 20.24,
+          "end": 20.64,
+          "global_start": 42.304,
+          "global_end": 42.704
+        },
+        {
+          "word": "buckle",
+          "start": 20.64,
+          "end": 21.1,
+          "global_start": 42.704,
+          "global_end": 43.164
+        },
+        {
+          "word": "violently",
+          "start": 21.1,
+          "end": 21.6,
+          "global_start": 43.164,
+          "global_end": 43.664
+        },
+        {
+          "word": "long",
+          "start": 21.6,
+          "end": 22.1,
+          "global_start": 43.664,
+          "global_end": 44.164
+        },
+        {
+          "word": "before",
+          "start": 22.1,
+          "end": 22.5,
+          "global_start": 44.164,
+          "global_end": 44.564
+        },
+        {
+          "word": "reaching",
+          "start": 22.5,
+          "end": 22.98,
+          "global_start": 44.564,
+          "global_end": 45.044
+        },
+        {
+          "word": "paddle",
+          "start": 22.98,
+          "end": 23.32,
+          "global_start": 45.044,
+          "global_end": 45.384
+        },
+        {
+          "word": "depths.",
+          "start": 23.32,
+          "end": 23.7,
+          "global_start": 45.384,
+          "global_end": 45.764
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_3.wav",
+      "start_sec": 46.39,
+      "end_sec": 68.433,
+      "duration_sec": 22.043,
+      "narration": "The trench formed where the dense Pacific tectonic plate bends downward beneath the smaller Mariana plate along a subduction zone. Over tens of millions of years, that slow geological collision dragged the ocean crust deep into Earth\u2019s mantle. Frequent deep earthquakes track the descending slab descending beneath the island arc.",
+      "segments": [
+        {
+          "text": "The trench formed where the dense Pacific tectonic plate bends downward beneath the smaller",
+          "start": 0.0,
+          "end": 4.9,
+          "global_start": 46.39,
+          "global_end": 51.29
+        },
+        {
+          "text": "mariana plate along a subduction zone.",
+          "start": 4.9,
+          "end": 7.62,
+          "global_start": 51.29,
+          "global_end": 54.01
+        },
+        {
+          "text": "Over tens of millions of years, that slow geological collision dragged the ocean crust",
+          "start": 8.38,
+          "end": 14.12,
+          "global_start": 54.77,
+          "global_end": 60.51
+        },
+        {
+          "text": "deep into Earth's mantle.",
+          "start": 14.12,
+          "end": 15.54,
+          "global_start": 60.51,
+          "global_end": 61.93
+        },
+        {
+          "text": "Frequent deep earthquakes tracked the descending slab descending beneath the island arc.",
+          "start": 16.56,
+          "end": 21.48,
+          "global_start": 62.95,
+          "global_end": 67.87
+        }
+      ],
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 46.39,
+          "global_end": 46.47
+        },
+        {
+          "word": "trench",
+          "start": 0.08,
+          "end": 0.24,
+          "global_start": 46.47,
+          "global_end": 46.63
+        },
+        {
+          "word": "formed",
+          "start": 0.24,
+          "end": 0.76,
+          "global_start": 46.63,
+          "global_end": 47.15
+        },
+        {
+          "word": "where",
+          "start": 0.76,
+          "end": 1.06,
+          "global_start": 47.15,
+          "global_end": 47.45
+        },
+        {
+          "word": "the",
+          "start": 1.06,
+          "end": 1.2,
+          "global_start": 47.45,
+          "global_end": 47.59
+        },
+        {
+          "word": "dense",
+          "start": 1.2,
+          "end": 1.44,
+          "global_start": 47.59,
+          "global_end": 47.83
+        },
+        {
+          "word": "Pacific",
+          "start": 1.44,
+          "end": 1.96,
+          "global_start": 47.83,
+          "global_end": 48.35
+        },
+        {
+          "word": "tectonic",
+          "start": 1.96,
+          "end": 2.6,
+          "global_start": 48.35,
+          "global_end": 48.99
+        },
+        {
+          "word": "plate",
+          "start": 2.6,
+          "end": 2.96,
+          "global_start": 48.99,
+          "global_end": 49.35
+        },
+        {
+          "word": "bends",
+          "start": 2.96,
+          "end": 3.3,
+          "global_start": 49.35,
+          "global_end": 49.69
+        },
+        {
+          "word": "downward",
+          "start": 3.3,
+          "end": 3.96,
+          "global_start": 49.69,
+          "global_end": 50.35
+        },
+        {
+          "word": "beneath",
+          "start": 3.96,
+          "end": 4.32,
+          "global_start": 50.35,
+          "global_end": 50.71
+        },
+        {
+          "word": "the",
+          "start": 4.32,
+          "end": 4.56,
+          "global_start": 50.71,
+          "global_end": 50.95
+        },
+        {
+          "word": "smaller",
+          "start": 4.56,
+          "end": 4.9,
+          "global_start": 50.95,
+          "global_end": 51.29
+        },
+        {
+          "word": "mariana",
+          "start": 4.9,
+          "end": 5.4,
+          "global_start": 51.29,
+          "global_end": 51.79
+        },
+        {
+          "word": "plate",
+          "start": 5.4,
+          "end": 5.82,
+          "global_start": 51.79,
+          "global_end": 52.21
+        },
+        {
+          "word": "along",
+          "start": 5.82,
+          "end": 6.54,
+          "global_start": 52.21,
+          "global_end": 52.93
+        },
+        {
+          "word": "a",
+          "start": 6.54,
+          "end": 6.76,
+          "global_start": 52.93,
+          "global_end": 53.15
+        },
+        {
+          "word": "subduction",
+          "start": 6.76,
+          "end": 7.14,
+          "global_start": 53.15,
+          "global_end": 53.53
+        },
+        {
+          "word": "zone.",
+          "start": 7.14,
+          "end": 7.62,
+          "global_start": 53.53,
+          "global_end": 54.01
+        },
+        {
+          "word": "Over",
+          "start": 8.38,
+          "end": 8.5,
+          "global_start": 54.77,
+          "global_end": 54.89
+        },
+        {
+          "word": "tens",
+          "start": 8.5,
+          "end": 8.82,
+          "global_start": 54.89,
+          "global_end": 55.21
+        },
+        {
+          "word": "of",
+          "start": 8.82,
+          "end": 9.08,
+          "global_start": 55.21,
+          "global_end": 55.47
+        },
+        {
+          "word": "millions",
+          "start": 9.08,
+          "end": 9.3,
+          "global_start": 55.47,
+          "global_end": 55.69
+        },
+        {
+          "word": "of",
+          "start": 9.3,
+          "end": 9.64,
+          "global_start": 55.69,
+          "global_end": 56.03
+        },
+        {
+          "word": "years,",
+          "start": 9.64,
+          "end": 9.92,
+          "global_start": 56.03,
+          "global_end": 56.31
+        },
+        {
+          "word": "that",
+          "start": 10.66,
+          "end": 10.72,
+          "global_start": 57.05,
+          "global_end": 57.11
+        },
+        {
+          "word": "slow",
+          "start": 10.72,
+          "end": 11.0,
+          "global_start": 57.11,
+          "global_end": 57.39
+        },
+        {
+          "word": "geological",
+          "start": 11.0,
+          "end": 11.6,
+          "global_start": 57.39,
+          "global_end": 57.99
+        },
+        {
+          "word": "collision",
+          "start": 11.6,
+          "end": 12.6,
+          "global_start": 57.99,
+          "global_end": 58.99
+        },
+        {
+          "word": "dragged",
+          "start": 12.6,
+          "end": 13.1,
+          "global_start": 58.99,
+          "global_end": 59.49
+        },
+        {
+          "word": "the",
+          "start": 13.1,
+          "end": 13.48,
+          "global_start": 59.49,
+          "global_end": 59.87
+        },
+        {
+          "word": "ocean",
+          "start": 13.48,
+          "end": 13.82,
+          "global_start": 59.87,
+          "global_end": 60.21
+        },
+        {
+          "word": "crust",
+          "start": 13.82,
+          "end": 14.12,
+          "global_start": 60.21,
+          "global_end": 60.51
+        },
+        {
+          "word": "deep",
+          "start": 14.12,
+          "end": 14.52,
+          "global_start": 60.51,
+          "global_end": 60.91
+        },
+        {
+          "word": "into",
+          "start": 14.52,
+          "end": 14.82,
+          "global_start": 60.91,
+          "global_end": 61.21
+        },
+        {
+          "word": "Earth's",
+          "start": 14.82,
+          "end": 15.32,
+          "global_start": 61.21,
+          "global_end": 61.71
+        },
+        {
+          "word": "mantle.",
+          "start": 15.32,
+          "end": 15.54,
+          "global_start": 61.71,
+          "global_end": 61.93
+        },
+        {
+          "word": "Frequent",
+          "start": 16.56,
+          "end": 17.02,
+          "global_start": 62.95,
+          "global_end": 63.41
+        },
+        {
+          "word": "deep",
+          "start": 17.02,
+          "end": 17.18,
+          "global_start": 63.41,
+          "global_end": 63.57
+        },
+        {
+          "word": "earthquakes",
+          "start": 17.18,
+          "end": 17.66,
+          "global_start": 63.57,
+          "global_end": 64.05
+        },
+        {
+          "word": "tracked",
+          "start": 17.66,
+          "end": 18.34,
+          "global_start": 64.05,
+          "global_end": 64.73
+        },
+        {
+          "word": "the",
+          "start": 18.34,
+          "end": 18.66,
+          "global_start": 64.73,
+          "global_end": 65.05
+        },
+        {
+          "word": "descending",
+          "start": 18.66,
+          "end": 19.02,
+          "global_start": 65.05,
+          "global_end": 65.41
+        },
+        {
+          "word": "slab",
+          "start": 19.02,
+          "end": 19.42,
+          "global_start": 65.41,
+          "global_end": 65.81
+        },
+        {
+          "word": "descending",
+          "start": 19.42,
+          "end": 19.8,
+          "global_start": 65.81,
+          "global_end": 66.19
+        },
+        {
+          "word": "beneath",
+          "start": 19.8,
+          "end": 20.58,
+          "global_start": 66.19,
+          "global_end": 66.97
+        },
+        {
+          "word": "the",
+          "start": 20.58,
+          "end": 20.76,
+          "global_start": 66.97,
+          "global_end": 67.15
+        },
+        {
+          "word": "island",
+          "start": 20.76,
+          "end": 21.12,
+          "global_start": 67.15,
+          "global_end": 67.51
+        },
+        {
+          "word": "arc.",
+          "start": 21.12,
+          "end": 21.48,
+          "global_start": 67.51,
+          "global_end": 67.87
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_4.wav",
+      "start_sec": 68.433,
+      "end_sec": 94.764,
+      "duration_sec": 26.331,
+      "narration": "On January 23, 1960, Swiss oceanographer Jacques Piccard and U.S. Navy Lieutenant Don Walsh descended inside the bathyscaphe Trieste. Protected by a forged steel sphere with walls 12.7 centimeters thick, they spent nearly five hours sinking into pitch darkness. Through the acrylic viewport they spotted a flatfish-like creature and shrimp thriving on the silt floor.",
+      "segments": [
+        {
+          "text": "On January 23, 1960, Swiss oceanographer Jack Pickard and U.S., Navy Lieutenant Don Walsh",
+          "start": 0.0,
+          "end": 8.02,
+          "global_start": 68.433,
+          "global_end": 76.453
+        },
+        {
+          "text": "descended inside the Bathyskaff Trize.",
+          "start": 8.02,
+          "end": 10.48,
+          "global_start": 76.453,
+          "global_end": 78.913
+        },
+        {
+          "text": "Protected by a forged steel sphere with walls 12.7 centimeters thick, they spent nearly five",
+          "start": 10.82,
+          "end": 17.54,
+          "global_start": 79.253,
+          "global_end": 85.973
+        },
+        {
+          "text": "hours sinking into pitch darkness.",
+          "start": 17.54,
+          "end": 19.2,
+          "global_start": 85.973,
+          "global_end": 87.633
+        },
+        {
+          "text": "Through the acrylic viewport, they spotted a flatfish-like creature and shrimp thriving",
+          "start": 20.16,
+          "end": 24.58,
+          "global_start": 88.593,
+          "global_end": 93.013
+        },
+        {
+          "text": "on the silt floor.",
+          "start": 24.58,
+          "end": 25.82,
+          "global_start": 93.013,
+          "global_end": 94.253
+        }
+      ],
+      "words": [
+        {
+          "word": "On",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 68.433,
+          "global_end": 68.573
+        },
+        {
+          "word": "January",
+          "start": 0.14,
+          "end": 0.4,
+          "global_start": 68.573,
+          "global_end": 68.833
+        },
+        {
+          "word": "23,",
+          "start": 0.4,
+          "end": 1.14,
+          "global_start": 68.833,
+          "global_end": 69.573
+        },
+        {
+          "word": "1960,",
+          "start": 1.78,
+          "end": 3.0,
+          "global_start": 70.213,
+          "global_end": 71.433
+        },
+        {
+          "word": "Swiss",
+          "start": 3.46,
+          "end": 3.7,
+          "global_start": 71.893,
+          "global_end": 72.133
+        },
+        {
+          "word": "oceanographer",
+          "start": 3.7,
+          "end": 4.54,
+          "global_start": 72.133,
+          "global_end": 72.973
+        },
+        {
+          "word": "Jack",
+          "start": 4.54,
+          "end": 4.96,
+          "global_start": 72.973,
+          "global_end": 73.393
+        },
+        {
+          "word": "Pickard",
+          "start": 4.96,
+          "end": 5.46,
+          "global_start": 73.393,
+          "global_end": 73.893
+        },
+        {
+          "word": "and",
+          "start": 5.46,
+          "end": 5.62,
+          "global_start": 73.893,
+          "global_end": 74.053
+        },
+        {
+          "word": "U",
+          "start": 5.62,
+          "end": 5.8,
+          "global_start": 74.053,
+          "global_end": 74.233
+        },
+        {
+          "word": ".S.,",
+          "start": 5.8,
+          "end": 6.76,
+          "global_start": 74.233,
+          "global_end": 75.193
+        },
+        {
+          "word": "Navy",
+          "start": 6.76,
+          "end": 6.92,
+          "global_start": 75.193,
+          "global_end": 75.353
+        },
+        {
+          "word": "Lieutenant",
+          "start": 6.92,
+          "end": 7.28,
+          "global_start": 75.353,
+          "global_end": 75.713
+        },
+        {
+          "word": "Don",
+          "start": 7.28,
+          "end": 7.64,
+          "global_start": 75.713,
+          "global_end": 76.073
+        },
+        {
+          "word": "Walsh",
+          "start": 7.64,
+          "end": 8.02,
+          "global_start": 76.073,
+          "global_end": 76.453
+        },
+        {
+          "word": "descended",
+          "start": 8.02,
+          "end": 8.44,
+          "global_start": 76.453,
+          "global_end": 76.873
+        },
+        {
+          "word": "inside",
+          "start": 8.44,
+          "end": 9.16,
+          "global_start": 76.873,
+          "global_end": 77.593
+        },
+        {
+          "word": "the",
+          "start": 9.16,
+          "end": 9.36,
+          "global_start": 77.593,
+          "global_end": 77.793
+        },
+        {
+          "word": "Bathyskaff",
+          "start": 9.36,
+          "end": 9.9,
+          "global_start": 77.793,
+          "global_end": 78.333
+        },
+        {
+          "word": "Trize.",
+          "start": 9.9,
+          "end": 10.48,
+          "global_start": 78.333,
+          "global_end": 78.913
+        },
+        {
+          "word": "Protected",
+          "start": 10.82,
+          "end": 11.48,
+          "global_start": 79.253,
+          "global_end": 79.913
+        },
+        {
+          "word": "by",
+          "start": 11.48,
+          "end": 11.8,
+          "global_start": 79.913,
+          "global_end": 80.233
+        },
+        {
+          "word": "a",
+          "start": 11.8,
+          "end": 11.92,
+          "global_start": 80.233,
+          "global_end": 80.353
+        },
+        {
+          "word": "forged",
+          "start": 11.92,
+          "end": 12.26,
+          "global_start": 80.353,
+          "global_end": 80.693
+        },
+        {
+          "word": "steel",
+          "start": 12.26,
+          "end": 12.76,
+          "global_start": 80.693,
+          "global_end": 81.193
+        },
+        {
+          "word": "sphere",
+          "start": 12.76,
+          "end": 13.18,
+          "global_start": 81.193,
+          "global_end": 81.613
+        },
+        {
+          "word": "with",
+          "start": 13.18,
+          "end": 13.48,
+          "global_start": 81.613,
+          "global_end": 81.913
+        },
+        {
+          "word": "walls",
+          "start": 13.48,
+          "end": 13.7,
+          "global_start": 81.913,
+          "global_end": 82.133
+        },
+        {
+          "word": "12",
+          "start": 13.7,
+          "end": 14.3,
+          "global_start": 82.133,
+          "global_end": 82.733
+        },
+        {
+          "word": ".7",
+          "start": 14.3,
+          "end": 15.0,
+          "global_start": 82.733,
+          "global_end": 83.433
+        },
+        {
+          "word": "centimeters",
+          "start": 15.0,
+          "end": 15.26,
+          "global_start": 83.433,
+          "global_end": 83.693
+        },
+        {
+          "word": "thick,",
+          "start": 15.26,
+          "end": 15.88,
+          "global_start": 83.693,
+          "global_end": 84.313
+        },
+        {
+          "word": "they",
+          "start": 16.44,
+          "end": 16.52,
+          "global_start": 84.873,
+          "global_end": 84.953
+        },
+        {
+          "word": "spent",
+          "start": 16.52,
+          "end": 16.68,
+          "global_start": 84.953,
+          "global_end": 85.113
+        },
+        {
+          "word": "nearly",
+          "start": 16.68,
+          "end": 17.02,
+          "global_start": 85.113,
+          "global_end": 85.453
+        },
+        {
+          "word": "five",
+          "start": 17.02,
+          "end": 17.54,
+          "global_start": 85.453,
+          "global_end": 85.973
+        },
+        {
+          "word": "hours",
+          "start": 17.54,
+          "end": 17.98,
+          "global_start": 85.973,
+          "global_end": 86.413
+        },
+        {
+          "word": "sinking",
+          "start": 17.98,
+          "end": 18.3,
+          "global_start": 86.413,
+          "global_end": 86.733
+        },
+        {
+          "word": "into",
+          "start": 18.3,
+          "end": 18.64,
+          "global_start": 86.733,
+          "global_end": 87.073
+        },
+        {
+          "word": "pitch",
+          "start": 18.64,
+          "end": 18.86,
+          "global_start": 87.073,
+          "global_end": 87.293
+        },
+        {
+          "word": "darkness.",
+          "start": 18.86,
+          "end": 19.2,
+          "global_start": 87.293,
+          "global_end": 87.633
+        },
+        {
+          "word": "Through",
+          "start": 20.16,
+          "end": 20.34,
+          "global_start": 88.593,
+          "global_end": 88.773
+        },
+        {
+          "word": "the",
+          "start": 20.34,
+          "end": 20.5,
+          "global_start": 88.773,
+          "global_end": 88.933
+        },
+        {
+          "word": "acrylic",
+          "start": 20.5,
+          "end": 20.74,
+          "global_start": 88.933,
+          "global_end": 89.173
+        },
+        {
+          "word": "viewport,",
+          "start": 20.74,
+          "end": 21.44,
+          "global_start": 89.173,
+          "global_end": 89.873
+        },
+        {
+          "word": "they",
+          "start": 21.62,
+          "end": 21.68,
+          "global_start": 90.053,
+          "global_end": 90.113
+        },
+        {
+          "word": "spotted",
+          "start": 21.68,
+          "end": 21.94,
+          "global_start": 90.113,
+          "global_end": 90.373
+        },
+        {
+          "word": "a",
+          "start": 21.94,
+          "end": 22.26,
+          "global_start": 90.373,
+          "global_end": 90.693
+        },
+        {
+          "word": "flatfish",
+          "start": 22.26,
+          "end": 22.74,
+          "global_start": 90.693,
+          "global_end": 91.173
+        },
+        {
+          "word": "-like",
+          "start": 22.74,
+          "end": 23.04,
+          "global_start": 91.173,
+          "global_end": 91.473
+        },
+        {
+          "word": "creature",
+          "start": 23.04,
+          "end": 23.44,
+          "global_start": 91.473,
+          "global_end": 91.873
+        },
+        {
+          "word": "and",
+          "start": 23.44,
+          "end": 23.94,
+          "global_start": 91.873,
+          "global_end": 92.373
+        },
+        {
+          "word": "shrimp",
+          "start": 23.94,
+          "end": 24.18,
+          "global_start": 92.373,
+          "global_end": 92.613
+        },
+        {
+          "word": "thriving",
+          "start": 24.18,
+          "end": 24.58,
+          "global_start": 92.613,
+          "global_end": 93.013
+        },
+        {
+          "word": "on",
+          "start": 24.58,
+          "end": 25.08,
+          "global_start": 93.013,
+          "global_end": 93.513
+        },
+        {
+          "word": "the",
+          "start": 25.08,
+          "end": 25.22,
+          "global_start": 93.513,
+          "global_end": 93.653
+        },
+        {
+          "word": "silt",
+          "start": 25.22,
+          "end": 25.48,
+          "global_start": 93.653,
+          "global_end": 93.913
+        },
+        {
+          "word": "floor.",
+          "start": 25.48,
+          "end": 25.82,
+          "global_start": 93.913,
+          "global_end": 94.253
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_5.wav",
+      "start_sec": 94.764,
+      "end_sec": 120.732,
+      "duration_sec": 25.968,
+      "narration": "Modern full-ocean-depth submersibles replace Trieste\u2019s bulky gasoline flotation tank with solid syntactic foam packed with microscopic glass spheres. Crew compartments are machined from Grade 5 titanium alloys that compress elastically by millimeters under pressure without cracking. Every viewport uses thick conical acrylic engineered to wedge tighter as water pressure rises.",
+      "segments": [
+        {
+          "text": "Modern full-ocean depth submersibles replace trist's bulky gasoline flotation tank with",
+          "start": 0.0,
+          "end": 5.84,
+          "global_start": 94.764,
+          "global_end": 100.604
+        },
+        {
+          "text": "solid syntactic foam packed with microscopic glass spheres.",
+          "start": 5.84,
+          "end": 9.76,
+          "global_start": 100.604,
+          "global_end": 104.524
+        },
+        {
+          "text": "Crew compartments are machined from grade 5 titanium alloys that compress elastically",
+          "start": 10.64,
+          "end": 16.14,
+          "global_start": 105.404,
+          "global_end": 110.904
+        },
+        {
+          "text": "by millimeters under pressure without cracking.",
+          "start": 16.14,
+          "end": 18.78,
+          "global_start": 110.904,
+          "global_end": 113.544
+        },
+        {
+          "text": "Every viewport uses thick conical acrylic engineered to wedge tighter as water pressure",
+          "start": 19.78,
+          "end": 24.8,
+          "global_start": 114.544,
+          "global_end": 119.564
+        },
+        {
+          "text": "rises.",
+          "start": 24.8,
+          "end": 25.36,
+          "global_start": 119.564,
+          "global_end": 120.124
+        }
+      ],
+      "words": [
+        {
+          "word": "Modern",
+          "start": 0.0,
+          "end": 0.3,
+          "global_start": 94.764,
+          "global_end": 95.064
+        },
+        {
+          "word": "full",
+          "start": 0.3,
+          "end": 0.6,
+          "global_start": 95.064,
+          "global_end": 95.364
+        },
+        {
+          "word": "-ocean",
+          "start": 0.6,
+          "end": 1.02,
+          "global_start": 95.364,
+          "global_end": 95.784
+        },
+        {
+          "word": "depth",
+          "start": 1.02,
+          "end": 1.22,
+          "global_start": 95.784,
+          "global_end": 95.984
+        },
+        {
+          "word": "submersibles",
+          "start": 1.22,
+          "end": 2.04,
+          "global_start": 95.984,
+          "global_end": 96.804
+        },
+        {
+          "word": "replace",
+          "start": 2.04,
+          "end": 2.56,
+          "global_start": 96.804,
+          "global_end": 97.324
+        },
+        {
+          "word": "trist's",
+          "start": 2.56,
+          "end": 3.36,
+          "global_start": 97.324,
+          "global_end": 98.124
+        },
+        {
+          "word": "bulky",
+          "start": 3.36,
+          "end": 3.46,
+          "global_start": 98.124,
+          "global_end": 98.224
+        },
+        {
+          "word": "gasoline",
+          "start": 3.46,
+          "end": 4.0,
+          "global_start": 98.224,
+          "global_end": 98.764
+        },
+        {
+          "word": "flotation",
+          "start": 4.0,
+          "end": 4.78,
+          "global_start": 98.764,
+          "global_end": 99.544
+        },
+        {
+          "word": "tank",
+          "start": 4.78,
+          "end": 5.36,
+          "global_start": 99.544,
+          "global_end": 100.124
+        },
+        {
+          "word": "with",
+          "start": 5.36,
+          "end": 5.84,
+          "global_start": 100.124,
+          "global_end": 100.604
+        },
+        {
+          "word": "solid",
+          "start": 5.84,
+          "end": 6.18,
+          "global_start": 100.604,
+          "global_end": 100.944
+        },
+        {
+          "word": "syntactic",
+          "start": 6.18,
+          "end": 6.78,
+          "global_start": 100.944,
+          "global_end": 101.544
+        },
+        {
+          "word": "foam",
+          "start": 6.78,
+          "end": 7.24,
+          "global_start": 101.544,
+          "global_end": 102.004
+        },
+        {
+          "word": "packed",
+          "start": 7.24,
+          "end": 7.98,
+          "global_start": 102.004,
+          "global_end": 102.744
+        },
+        {
+          "word": "with",
+          "start": 7.98,
+          "end": 8.3,
+          "global_start": 102.744,
+          "global_end": 103.064
+        },
+        {
+          "word": "microscopic",
+          "start": 8.3,
+          "end": 8.92,
+          "global_start": 103.064,
+          "global_end": 103.684
+        },
+        {
+          "word": "glass",
+          "start": 8.92,
+          "end": 9.38,
+          "global_start": 103.684,
+          "global_end": 104.144
+        },
+        {
+          "word": "spheres.",
+          "start": 9.38,
+          "end": 9.76,
+          "global_start": 104.144,
+          "global_end": 104.524
+        },
+        {
+          "word": "Crew",
+          "start": 10.64,
+          "end": 10.86,
+          "global_start": 105.404,
+          "global_end": 105.624
+        },
+        {
+          "word": "compartments",
+          "start": 10.86,
+          "end": 11.36,
+          "global_start": 105.624,
+          "global_end": 106.124
+        },
+        {
+          "word": "are",
+          "start": 11.36,
+          "end": 11.68,
+          "global_start": 106.124,
+          "global_end": 106.444
+        },
+        {
+          "word": "machined",
+          "start": 11.68,
+          "end": 12.18,
+          "global_start": 106.444,
+          "global_end": 106.944
+        },
+        {
+          "word": "from",
+          "start": 12.18,
+          "end": 12.38,
+          "global_start": 106.944,
+          "global_end": 107.144
+        },
+        {
+          "word": "grade",
+          "start": 12.38,
+          "end": 12.64,
+          "global_start": 107.144,
+          "global_end": 107.404
+        },
+        {
+          "word": "5",
+          "start": 12.64,
+          "end": 13.32,
+          "global_start": 107.404,
+          "global_end": 108.084
+        },
+        {
+          "word": "titanium",
+          "start": 13.32,
+          "end": 13.82,
+          "global_start": 108.084,
+          "global_end": 108.584
+        },
+        {
+          "word": "alloys",
+          "start": 13.82,
+          "end": 14.72,
+          "global_start": 108.584,
+          "global_end": 109.484
+        },
+        {
+          "word": "that",
+          "start": 14.72,
+          "end": 15.06,
+          "global_start": 109.484,
+          "global_end": 109.824
+        },
+        {
+          "word": "compress",
+          "start": 15.06,
+          "end": 15.36,
+          "global_start": 109.824,
+          "global_end": 110.124
+        },
+        {
+          "word": "elastically",
+          "start": 15.36,
+          "end": 16.14,
+          "global_start": 110.124,
+          "global_end": 110.904
+        },
+        {
+          "word": "by",
+          "start": 16.14,
+          "end": 16.58,
+          "global_start": 110.904,
+          "global_end": 111.344
+        },
+        {
+          "word": "millimeters",
+          "start": 16.58,
+          "end": 17.1,
+          "global_start": 111.344,
+          "global_end": 111.864
+        },
+        {
+          "word": "under",
+          "start": 17.1,
+          "end": 17.46,
+          "global_start": 111.864,
+          "global_end": 112.224
+        },
+        {
+          "word": "pressure",
+          "start": 17.46,
+          "end": 17.84,
+          "global_start": 112.224,
+          "global_end": 112.604
+        },
+        {
+          "word": "without",
+          "start": 17.84,
+          "end": 18.24,
+          "global_start": 112.604,
+          "global_end": 113.004
+        },
+        {
+          "word": "cracking.",
+          "start": 18.24,
+          "end": 18.78,
+          "global_start": 113.004,
+          "global_end": 113.544
+        },
+        {
+          "word": "Every",
+          "start": 19.78,
+          "end": 19.79,
+          "global_start": 114.544,
+          "global_end": 114.554
+        },
+        {
+          "word": "viewport",
+          "start": 19.78,
+          "end": 20.34,
+          "global_start": 114.544,
+          "global_end": 115.104
+        },
+        {
+          "word": "uses",
+          "start": 20.34,
+          "end": 20.72,
+          "global_start": 115.104,
+          "global_end": 115.484
+        },
+        {
+          "word": "thick",
+          "start": 20.72,
+          "end": 21.16,
+          "global_start": 115.484,
+          "global_end": 115.924
+        },
+        {
+          "word": "conical",
+          "start": 21.16,
+          "end": 21.8,
+          "global_start": 115.924,
+          "global_end": 116.564
+        },
+        {
+          "word": "acrylic",
+          "start": 21.8,
+          "end": 22.18,
+          "global_start": 116.564,
+          "global_end": 116.944
+        },
+        {
+          "word": "engineered",
+          "start": 22.18,
+          "end": 22.76,
+          "global_start": 116.944,
+          "global_end": 117.524
+        },
+        {
+          "word": "to",
+          "start": 22.76,
+          "end": 23.18,
+          "global_start": 117.524,
+          "global_end": 117.944
+        },
+        {
+          "word": "wedge",
+          "start": 23.18,
+          "end": 23.42,
+          "global_start": 117.944,
+          "global_end": 118.184
+        },
+        {
+          "word": "tighter",
+          "start": 23.42,
+          "end": 23.84,
+          "global_start": 118.184,
+          "global_end": 118.604
+        },
+        {
+          "word": "as",
+          "start": 23.84,
+          "end": 24.24,
+          "global_start": 118.604,
+          "global_end": 119.004
+        },
+        {
+          "word": "water",
+          "start": 24.24,
+          "end": 24.5,
+          "global_start": 119.004,
+          "global_end": 119.264
+        },
+        {
+          "word": "pressure",
+          "start": 24.5,
+          "end": 24.8,
+          "global_start": 119.264,
+          "global_end": 119.564
+        },
+        {
+          "word": "rises.",
+          "start": 24.8,
+          "end": 25.36,
+          "global_start": 119.564,
+          "global_end": 120.124
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_6.wav",
+      "start_sec": 120.732,
+      "end_sec": 145.868,
+      "duration_sec": 25.136,
+      "narration": "How do delicate cell membranes function at over a thousand atmospheres without turning rigid like cold wax? Hadal amphipods such as Hirondellea gigas concentrate special molecules called piezolytes inside their cells to stabilize proteins. Their bodies also contain high ratios of unsaturated fatty acids that keep membranes fluid in near-freezing water.",
+      "segments": [
+        {
+          "text": "How do delicate cell membranes function at over 1,000 atmospheres without turning rigid",
+          "start": 0.0,
+          "end": 5.12,
+          "global_start": 120.732,
+          "global_end": 125.852
+        },
+        {
+          "text": "like cold wax?",
+          "start": 5.12,
+          "end": 6.2,
+          "global_start": 125.852,
+          "global_end": 126.932
+        },
+        {
+          "text": "Hattle amphipods such as Hyrndalea gigas concentrate special molecules called piezolites",
+          "start": 7.18,
+          "end": 13.04,
+          "global_start": 127.912,
+          "global_end": 133.772
+        },
+        {
+          "text": "inside their cells to stabilize proteins.",
+          "start": 13.04,
+          "end": 15.8,
+          "global_start": 133.772,
+          "global_end": 136.532
+        },
+        {
+          "text": "Their bodies also contain high ratios of unsaturated fatty acids that keep membranes fluid in",
+          "start": 16.82,
+          "end": 23.64,
+          "global_start": 137.552,
+          "global_end": 144.372
+        },
+        {
+          "text": "near-freezing water.",
+          "start": 23.64,
+          "end": 24.68,
+          "global_start": 144.372,
+          "global_end": 145.412
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 120.732,
+          "global_end": 120.892
+        },
+        {
+          "word": "do",
+          "start": 0.16,
+          "end": 0.32,
+          "global_start": 120.892,
+          "global_end": 121.052
+        },
+        {
+          "word": "delicate",
+          "start": 0.32,
+          "end": 0.64,
+          "global_start": 121.052,
+          "global_end": 121.372
+        },
+        {
+          "word": "cell",
+          "start": 0.64,
+          "end": 1.02,
+          "global_start": 121.372,
+          "global_end": 121.752
+        },
+        {
+          "word": "membranes",
+          "start": 1.02,
+          "end": 1.3,
+          "global_start": 121.752,
+          "global_end": 122.032
+        },
+        {
+          "word": "function",
+          "start": 1.3,
+          "end": 2.02,
+          "global_start": 122.032,
+          "global_end": 122.752
+        },
+        {
+          "word": "at",
+          "start": 2.02,
+          "end": 2.32,
+          "global_start": 122.752,
+          "global_end": 123.052
+        },
+        {
+          "word": "over",
+          "start": 2.32,
+          "end": 2.52,
+          "global_start": 123.052,
+          "global_end": 123.252
+        },
+        {
+          "word": "1",
+          "start": 2.52,
+          "end": 2.72,
+          "global_start": 123.252,
+          "global_end": 123.452
+        },
+        {
+          "word": ",000",
+          "start": 2.72,
+          "end": 3.16,
+          "global_start": 123.452,
+          "global_end": 123.892
+        },
+        {
+          "word": "atmospheres",
+          "start": 3.16,
+          "end": 3.9,
+          "global_start": 123.892,
+          "global_end": 124.632
+        },
+        {
+          "word": "without",
+          "start": 3.9,
+          "end": 4.28,
+          "global_start": 124.632,
+          "global_end": 125.012
+        },
+        {
+          "word": "turning",
+          "start": 4.28,
+          "end": 4.84,
+          "global_start": 125.012,
+          "global_end": 125.572
+        },
+        {
+          "word": "rigid",
+          "start": 4.84,
+          "end": 5.12,
+          "global_start": 125.572,
+          "global_end": 125.852
+        },
+        {
+          "word": "like",
+          "start": 5.12,
+          "end": 5.52,
+          "global_start": 125.852,
+          "global_end": 126.252
+        },
+        {
+          "word": "cold",
+          "start": 5.52,
+          "end": 5.9,
+          "global_start": 126.252,
+          "global_end": 126.632
+        },
+        {
+          "word": "wax?",
+          "start": 5.9,
+          "end": 6.2,
+          "global_start": 126.632,
+          "global_end": 126.932
+        },
+        {
+          "word": "Hattle",
+          "start": 7.18,
+          "end": 7.38,
+          "global_start": 127.912,
+          "global_end": 128.112
+        },
+        {
+          "word": "amphipods",
+          "start": 7.38,
+          "end": 8.12,
+          "global_start": 128.112,
+          "global_end": 128.852
+        },
+        {
+          "word": "such",
+          "start": 8.12,
+          "end": 8.38,
+          "global_start": 128.852,
+          "global_end": 129.112
+        },
+        {
+          "word": "as",
+          "start": 8.38,
+          "end": 8.56,
+          "global_start": 129.112,
+          "global_end": 129.292
+        },
+        {
+          "word": "Hyrndalea",
+          "start": 8.56,
+          "end": 9.28,
+          "global_start": 129.292,
+          "global_end": 130.012
+        },
+        {
+          "word": "gigas",
+          "start": 9.28,
+          "end": 9.66,
+          "global_start": 130.012,
+          "global_end": 130.392
+        },
+        {
+          "word": "concentrate",
+          "start": 9.66,
+          "end": 10.54,
+          "global_start": 130.392,
+          "global_end": 131.272
+        },
+        {
+          "word": "special",
+          "start": 10.54,
+          "end": 11.1,
+          "global_start": 131.272,
+          "global_end": 131.832
+        },
+        {
+          "word": "molecules",
+          "start": 11.1,
+          "end": 11.66,
+          "global_start": 131.832,
+          "global_end": 132.392
+        },
+        {
+          "word": "called",
+          "start": 11.66,
+          "end": 12.36,
+          "global_start": 132.392,
+          "global_end": 133.092
+        },
+        {
+          "word": "piezolites",
+          "start": 12.36,
+          "end": 13.04,
+          "global_start": 133.092,
+          "global_end": 133.772
+        },
+        {
+          "word": "inside",
+          "start": 13.04,
+          "end": 13.36,
+          "global_start": 133.772,
+          "global_end": 134.092
+        },
+        {
+          "word": "their",
+          "start": 13.36,
+          "end": 13.8,
+          "global_start": 134.092,
+          "global_end": 134.532
+        },
+        {
+          "word": "cells",
+          "start": 13.8,
+          "end": 14.14,
+          "global_start": 134.532,
+          "global_end": 134.872
+        },
+        {
+          "word": "to",
+          "start": 14.14,
+          "end": 14.76,
+          "global_start": 134.872,
+          "global_end": 135.492
+        },
+        {
+          "word": "stabilize",
+          "start": 14.76,
+          "end": 15.1,
+          "global_start": 135.492,
+          "global_end": 135.832
+        },
+        {
+          "word": "proteins.",
+          "start": 15.1,
+          "end": 15.8,
+          "global_start": 135.832,
+          "global_end": 136.532
+        },
+        {
+          "word": "Their",
+          "start": 16.82,
+          "end": 16.92,
+          "global_start": 137.552,
+          "global_end": 137.652
+        },
+        {
+          "word": "bodies",
+          "start": 16.92,
+          "end": 17.26,
+          "global_start": 137.652,
+          "global_end": 137.992
+        },
+        {
+          "word": "also",
+          "start": 17.26,
+          "end": 17.62,
+          "global_start": 137.992,
+          "global_end": 138.352
+        },
+        {
+          "word": "contain",
+          "start": 17.62,
+          "end": 18.18,
+          "global_start": 138.352,
+          "global_end": 138.912
+        },
+        {
+          "word": "high",
+          "start": 18.18,
+          "end": 18.6,
+          "global_start": 138.912,
+          "global_end": 139.332
+        },
+        {
+          "word": "ratios",
+          "start": 18.6,
+          "end": 19.22,
+          "global_start": 139.332,
+          "global_end": 139.952
+        },
+        {
+          "word": "of",
+          "start": 19.22,
+          "end": 19.54,
+          "global_start": 139.952,
+          "global_end": 140.272
+        },
+        {
+          "word": "unsaturated",
+          "start": 19.54,
+          "end": 20.26,
+          "global_start": 140.272,
+          "global_end": 140.992
+        },
+        {
+          "word": "fatty",
+          "start": 20.26,
+          "end": 20.74,
+          "global_start": 140.992,
+          "global_end": 141.472
+        },
+        {
+          "word": "acids",
+          "start": 20.74,
+          "end": 21.32,
+          "global_start": 141.472,
+          "global_end": 142.052
+        },
+        {
+          "word": "that",
+          "start": 21.32,
+          "end": 21.98,
+          "global_start": 142.052,
+          "global_end": 142.712
+        },
+        {
+          "word": "keep",
+          "start": 21.98,
+          "end": 22.18,
+          "global_start": 142.712,
+          "global_end": 142.912
+        },
+        {
+          "word": "membranes",
+          "start": 22.18,
+          "end": 22.6,
+          "global_start": 142.912,
+          "global_end": 143.332
+        },
+        {
+          "word": "fluid",
+          "start": 22.6,
+          "end": 23.16,
+          "global_start": 143.332,
+          "global_end": 143.892
+        },
+        {
+          "word": "in",
+          "start": 23.16,
+          "end": 23.64,
+          "global_start": 143.892,
+          "global_end": 144.372
+        },
+        {
+          "word": "near",
+          "start": 23.64,
+          "end": 23.86,
+          "global_start": 144.372,
+          "global_end": 144.592
+        },
+        {
+          "word": "-freezing",
+          "start": 23.86,
+          "end": 24.32,
+          "global_start": 144.592,
+          "global_end": 145.052
+        },
+        {
+          "word": "water.",
+          "start": 24.32,
+          "end": 24.68,
+          "global_start": 145.052,
+          "global_end": 145.412
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_7.wav",
+      "start_sec": 145.868,
+      "end_sec": 171.047,
+      "duration_sec": 25.179,
+      "narration": "In 2015, NOAA researchers lowered a titanium-encased hydrophone to the bottom of Challenger Deep for 23 days. Rather than dead silence, recordings revealed constant acoustic vibrations from distant ship propellers, baleen whale calls, and passing typhoons overhead. Even at eleven kilometers depth, surface weather and human shipping echo downward.",
+      "segments": [
+        {
+          "text": "In 2015, NOAA researchers lowered a titanium encased hydrophone to the bottom of Challenger",
+          "start": 0.0,
+          "end": 6.12,
+          "global_start": 145.868,
+          "global_end": 151.988
+        },
+        {
+          "text": "deep for 23 days.",
+          "start": 6.12,
+          "end": 7.66,
+          "global_start": 151.988,
+          "global_end": 153.528
+        },
+        {
+          "text": "Rather than dead silence, recordings revealed constant acoustic vibrations from distant ship",
+          "start": 8.52,
+          "end": 14.24,
+          "global_start": 154.388,
+          "global_end": 160.108
+        },
+        {
+          "text": "propellers, baleen whale calls, and passing typhoons overhead, even at 11 km depth, surface",
+          "start": 14.24,
+          "end": 22.38,
+          "global_start": 160.108,
+          "global_end": 168.248
+        },
+        {
+          "text": "weather, and human shipping echo downward.",
+          "start": 22.38,
+          "end": 24.6,
+          "global_start": 168.248,
+          "global_end": 170.468
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 145.868,
+          "global_end": 145.948
+        },
+        {
+          "word": "2015,",
+          "start": 0.08,
+          "end": 1.1,
+          "global_start": 145.948,
+          "global_end": 146.968
+        },
+        {
+          "word": "NOAA",
+          "start": 1.42,
+          "end": 1.84,
+          "global_start": 147.288,
+          "global_end": 147.708
+        },
+        {
+          "word": "researchers",
+          "start": 1.84,
+          "end": 2.38,
+          "global_start": 147.708,
+          "global_end": 148.248
+        },
+        {
+          "word": "lowered",
+          "start": 2.38,
+          "end": 2.88,
+          "global_start": 148.248,
+          "global_end": 148.748
+        },
+        {
+          "word": "a",
+          "start": 2.88,
+          "end": 3.1,
+          "global_start": 148.748,
+          "global_end": 148.968
+        },
+        {
+          "word": "titanium",
+          "start": 3.1,
+          "end": 3.54,
+          "global_start": 148.968,
+          "global_end": 149.408
+        },
+        {
+          "word": "encased",
+          "start": 3.54,
+          "end": 4.22,
+          "global_start": 149.408,
+          "global_end": 150.088
+        },
+        {
+          "word": "hydrophone",
+          "start": 4.22,
+          "end": 5.02,
+          "global_start": 150.088,
+          "global_end": 150.888
+        },
+        {
+          "word": "to",
+          "start": 5.02,
+          "end": 5.18,
+          "global_start": 150.888,
+          "global_end": 151.048
+        },
+        {
+          "word": "the",
+          "start": 5.18,
+          "end": 5.28,
+          "global_start": 151.048,
+          "global_end": 151.148
+        },
+        {
+          "word": "bottom",
+          "start": 5.28,
+          "end": 5.6,
+          "global_start": 151.148,
+          "global_end": 151.468
+        },
+        {
+          "word": "of",
+          "start": 5.6,
+          "end": 5.78,
+          "global_start": 151.468,
+          "global_end": 151.648
+        },
+        {
+          "word": "Challenger",
+          "start": 5.78,
+          "end": 6.12,
+          "global_start": 151.648,
+          "global_end": 151.988
+        },
+        {
+          "word": "deep",
+          "start": 6.12,
+          "end": 6.54,
+          "global_start": 151.988,
+          "global_end": 152.408
+        },
+        {
+          "word": "for",
+          "start": 6.54,
+          "end": 6.82,
+          "global_start": 152.408,
+          "global_end": 152.688
+        },
+        {
+          "word": "23",
+          "start": 6.82,
+          "end": 7.1,
+          "global_start": 152.688,
+          "global_end": 152.968
+        },
+        {
+          "word": "days.",
+          "start": 7.1,
+          "end": 7.66,
+          "global_start": 152.968,
+          "global_end": 153.528
+        },
+        {
+          "word": "Rather",
+          "start": 8.52,
+          "end": 8.66,
+          "global_start": 154.388,
+          "global_end": 154.528
+        },
+        {
+          "word": "than",
+          "start": 8.66,
+          "end": 8.96,
+          "global_start": 154.528,
+          "global_end": 154.828
+        },
+        {
+          "word": "dead",
+          "start": 8.96,
+          "end": 9.14,
+          "global_start": 154.828,
+          "global_end": 155.008
+        },
+        {
+          "word": "silence,",
+          "start": 9.14,
+          "end": 9.66,
+          "global_start": 155.008,
+          "global_end": 155.528
+        },
+        {
+          "word": "recordings",
+          "start": 10.34,
+          "end": 10.64,
+          "global_start": 156.208,
+          "global_end": 156.508
+        },
+        {
+          "word": "revealed",
+          "start": 10.64,
+          "end": 11.24,
+          "global_start": 156.508,
+          "global_end": 157.108
+        },
+        {
+          "word": "constant",
+          "start": 11.24,
+          "end": 12.04,
+          "global_start": 157.108,
+          "global_end": 157.908
+        },
+        {
+          "word": "acoustic",
+          "start": 12.04,
+          "end": 12.34,
+          "global_start": 157.908,
+          "global_end": 158.208
+        },
+        {
+          "word": "vibrations",
+          "start": 12.34,
+          "end": 13.02,
+          "global_start": 158.208,
+          "global_end": 158.888
+        },
+        {
+          "word": "from",
+          "start": 13.02,
+          "end": 13.62,
+          "global_start": 158.888,
+          "global_end": 159.488
+        },
+        {
+          "word": "distant",
+          "start": 13.62,
+          "end": 13.88,
+          "global_start": 159.488,
+          "global_end": 159.748
+        },
+        {
+          "word": "ship",
+          "start": 13.88,
+          "end": 14.24,
+          "global_start": 159.748,
+          "global_end": 160.108
+        },
+        {
+          "word": "propellers,",
+          "start": 14.24,
+          "end": 14.86,
+          "global_start": 160.108,
+          "global_end": 160.728
+        },
+        {
+          "word": "baleen",
+          "start": 15.46,
+          "end": 15.82,
+          "global_start": 161.328,
+          "global_end": 161.688
+        },
+        {
+          "word": "whale",
+          "start": 15.82,
+          "end": 15.98,
+          "global_start": 161.688,
+          "global_end": 161.848
+        },
+        {
+          "word": "calls,",
+          "start": 15.98,
+          "end": 16.34,
+          "global_start": 161.848,
+          "global_end": 162.208
+        },
+        {
+          "word": "and",
+          "start": 17.04,
+          "end": 17.22,
+          "global_start": 162.908,
+          "global_end": 163.088
+        },
+        {
+          "word": "passing",
+          "start": 17.22,
+          "end": 17.52,
+          "global_start": 163.088,
+          "global_end": 163.388
+        },
+        {
+          "word": "typhoons",
+          "start": 17.52,
+          "end": 18.24,
+          "global_start": 163.388,
+          "global_end": 164.108
+        },
+        {
+          "word": "overhead,",
+          "start": 18.24,
+          "end": 18.62,
+          "global_start": 164.108,
+          "global_end": 164.488
+        },
+        {
+          "word": "even",
+          "start": 19.46,
+          "end": 19.86,
+          "global_start": 165.328,
+          "global_end": 165.728
+        },
+        {
+          "word": "at",
+          "start": 19.86,
+          "end": 20.06,
+          "global_start": 165.728,
+          "global_end": 165.928
+        },
+        {
+          "word": "11",
+          "start": 20.06,
+          "end": 20.38,
+          "global_start": 165.928,
+          "global_end": 166.248
+        },
+        {
+          "word": "km",
+          "start": 20.38,
+          "end": 20.66,
+          "global_start": 166.248,
+          "global_end": 166.528
+        },
+        {
+          "word": "depth,",
+          "start": 20.66,
+          "end": 21.46,
+          "global_start": 166.528,
+          "global_end": 167.328
+        },
+        {
+          "word": "surface",
+          "start": 21.98,
+          "end": 22.38,
+          "global_start": 167.848,
+          "global_end": 168.248
+        },
+        {
+          "word": "weather,",
+          "start": 22.38,
+          "end": 22.74,
+          "global_start": 168.248,
+          "global_end": 168.608
+        },
+        {
+          "word": "and",
+          "start": 23.0,
+          "end": 23.06,
+          "global_start": 168.868,
+          "global_end": 168.928
+        },
+        {
+          "word": "human",
+          "start": 23.06,
+          "end": 23.34,
+          "global_start": 168.928,
+          "global_end": 169.208
+        },
+        {
+          "word": "shipping",
+          "start": 23.34,
+          "end": 23.7,
+          "global_start": 169.208,
+          "global_end": 169.568
+        },
+        {
+          "word": "echo",
+          "start": 23.7,
+          "end": 24.18,
+          "global_start": 169.568,
+          "global_end": 170.048
+        },
+        {
+          "word": "downward.",
+          "start": 24.18,
+          "end": 24.6,
+          "global_start": 170.048,
+          "global_end": 170.468
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_8.wav",
+      "start_sec": 171.047,
+      "end_sec": 195.991,
+      "duration_sec": 24.944,
+      "narration": "Recent robotic lander sampling revealed a sobering human fingerprint even in the deepest ocean basin. Studies of amphipods collected below ten thousand meters found synthetic microfibers including nylon and polyester inside their digestive tracts. Ocean currents transport coastal plastic debris down submarine canyons into hadal sediments.",
+      "segments": [
+        {
+          "text": "Recent robotic lander sampling revealed a sobering human fingerprint even in the deepest",
+          "start": 0.0,
+          "end": 5.46,
+          "global_start": 171.047,
+          "global_end": 176.507
+        },
+        {
+          "text": "ocean basin.",
+          "start": 5.46,
+          "end": 6.3,
+          "global_start": 176.507,
+          "global_end": 177.347
+        },
+        {
+          "text": "Studies of amphipods collected below 10,000 meters found synthetic microfibres including",
+          "start": 7.12,
+          "end": 13.26,
+          "global_start": 178.167,
+          "global_end": 184.307
+        },
+        {
+          "text": "nylon and polyester inside their digestive tracts.",
+          "start": 13.26,
+          "end": 17.36,
+          "global_start": 184.307,
+          "global_end": 188.407
+        },
+        {
+          "text": "Ocean currents transport coastal plastic debris down submarine canyons into hattel",
+          "start": 18.14,
+          "end": 23.94,
+          "global_start": 189.187,
+          "global_end": 194.987
+        },
+        {
+          "text": "sediments.",
+          "start": 23.94,
+          "end": 24.42,
+          "global_start": 194.987,
+          "global_end": 195.467
+        }
+      ],
+      "words": [
+        {
+          "word": "Recent",
+          "start": 0.0,
+          "end": 0.36,
+          "global_start": 171.047,
+          "global_end": 171.407
+        },
+        {
+          "word": "robotic",
+          "start": 0.36,
+          "end": 0.82,
+          "global_start": 171.407,
+          "global_end": 171.867
+        },
+        {
+          "word": "lander",
+          "start": 0.82,
+          "end": 1.56,
+          "global_start": 171.867,
+          "global_end": 172.607
+        },
+        {
+          "word": "sampling",
+          "start": 1.56,
+          "end": 1.92,
+          "global_start": 172.607,
+          "global_end": 172.967
+        },
+        {
+          "word": "revealed",
+          "start": 1.92,
+          "end": 2.66,
+          "global_start": 172.967,
+          "global_end": 173.707
+        },
+        {
+          "word": "a",
+          "start": 2.66,
+          "end": 2.98,
+          "global_start": 173.707,
+          "global_end": 174.027
+        },
+        {
+          "word": "sobering",
+          "start": 2.98,
+          "end": 3.56,
+          "global_start": 174.027,
+          "global_end": 174.607
+        },
+        {
+          "word": "human",
+          "start": 3.56,
+          "end": 3.8,
+          "global_start": 174.607,
+          "global_end": 174.847
+        },
+        {
+          "word": "fingerprint",
+          "start": 3.8,
+          "end": 4.44,
+          "global_start": 174.847,
+          "global_end": 175.487
+        },
+        {
+          "word": "even",
+          "start": 4.44,
+          "end": 4.82,
+          "global_start": 175.487,
+          "global_end": 175.867
+        },
+        {
+          "word": "in",
+          "start": 4.82,
+          "end": 5.06,
+          "global_start": 175.867,
+          "global_end": 176.107
+        },
+        {
+          "word": "the",
+          "start": 5.06,
+          "end": 5.16,
+          "global_start": 176.107,
+          "global_end": 176.207
+        },
+        {
+          "word": "deepest",
+          "start": 5.16,
+          "end": 5.46,
+          "global_start": 176.207,
+          "global_end": 176.507
+        },
+        {
+          "word": "ocean",
+          "start": 5.46,
+          "end": 5.86,
+          "global_start": 176.507,
+          "global_end": 176.907
+        },
+        {
+          "word": "basin.",
+          "start": 5.86,
+          "end": 6.3,
+          "global_start": 176.907,
+          "global_end": 177.347
+        },
+        {
+          "word": "Studies",
+          "start": 7.12,
+          "end": 7.44,
+          "global_start": 178.167,
+          "global_end": 178.487
+        },
+        {
+          "word": "of",
+          "start": 7.44,
+          "end": 7.66,
+          "global_start": 178.487,
+          "global_end": 178.707
+        },
+        {
+          "word": "amphipods",
+          "start": 7.66,
+          "end": 8.36,
+          "global_start": 178.707,
+          "global_end": 179.407
+        },
+        {
+          "word": "collected",
+          "start": 8.36,
+          "end": 8.7,
+          "global_start": 179.407,
+          "global_end": 179.747
+        },
+        {
+          "word": "below",
+          "start": 8.7,
+          "end": 9.16,
+          "global_start": 179.747,
+          "global_end": 180.207
+        },
+        {
+          "word": "10",
+          "start": 9.16,
+          "end": 9.56,
+          "global_start": 180.207,
+          "global_end": 180.607
+        },
+        {
+          "word": ",000",
+          "start": 9.56,
+          "end": 10.06,
+          "global_start": 180.607,
+          "global_end": 181.107
+        },
+        {
+          "word": "meters",
+          "start": 10.06,
+          "end": 10.4,
+          "global_start": 181.107,
+          "global_end": 181.447
+        },
+        {
+          "word": "found",
+          "start": 10.4,
+          "end": 11.2,
+          "global_start": 181.447,
+          "global_end": 182.247
+        },
+        {
+          "word": "synthetic",
+          "start": 11.2,
+          "end": 11.8,
+          "global_start": 182.247,
+          "global_end": 182.847
+        },
+        {
+          "word": "microfibres",
+          "start": 11.8,
+          "end": 12.94,
+          "global_start": 182.847,
+          "global_end": 183.987
+        },
+        {
+          "word": "including",
+          "start": 12.94,
+          "end": 13.26,
+          "global_start": 183.987,
+          "global_end": 184.307
+        },
+        {
+          "word": "nylon",
+          "start": 13.26,
+          "end": 13.68,
+          "global_start": 184.307,
+          "global_end": 184.727
+        },
+        {
+          "word": "and",
+          "start": 13.68,
+          "end": 14.38,
+          "global_start": 184.727,
+          "global_end": 185.427
+        },
+        {
+          "word": "polyester",
+          "start": 14.38,
+          "end": 15.1,
+          "global_start": 185.427,
+          "global_end": 186.147
+        },
+        {
+          "word": "inside",
+          "start": 15.1,
+          "end": 15.72,
+          "global_start": 186.147,
+          "global_end": 186.767
+        },
+        {
+          "word": "their",
+          "start": 15.72,
+          "end": 16.24,
+          "global_start": 186.767,
+          "global_end": 187.287
+        },
+        {
+          "word": "digestive",
+          "start": 16.24,
+          "end": 16.6,
+          "global_start": 187.287,
+          "global_end": 187.647
+        },
+        {
+          "word": "tracts.",
+          "start": 16.6,
+          "end": 17.36,
+          "global_start": 187.647,
+          "global_end": 188.407
+        },
+        {
+          "word": "Ocean",
+          "start": 18.14,
+          "end": 18.54,
+          "global_start": 189.187,
+          "global_end": 189.587
+        },
+        {
+          "word": "currents",
+          "start": 18.54,
+          "end": 18.86,
+          "global_start": 189.587,
+          "global_end": 189.907
+        },
+        {
+          "word": "transport",
+          "start": 18.86,
+          "end": 19.66,
+          "global_start": 189.907,
+          "global_end": 190.707
+        },
+        {
+          "word": "coastal",
+          "start": 19.66,
+          "end": 19.96,
+          "global_start": 190.707,
+          "global_end": 191.007
+        },
+        {
+          "word": "plastic",
+          "start": 19.96,
+          "end": 20.62,
+          "global_start": 191.007,
+          "global_end": 191.667
+        },
+        {
+          "word": "debris",
+          "start": 20.62,
+          "end": 21.18,
+          "global_start": 191.667,
+          "global_end": 192.227
+        },
+        {
+          "word": "down",
+          "start": 21.18,
+          "end": 21.84,
+          "global_start": 192.227,
+          "global_end": 192.887
+        },
+        {
+          "word": "submarine",
+          "start": 21.84,
+          "end": 22.44,
+          "global_start": 192.887,
+          "global_end": 193.487
+        },
+        {
+          "word": "canyons",
+          "start": 22.44,
+          "end": 23.34,
+          "global_start": 193.487,
+          "global_end": 194.387
+        },
+        {
+          "word": "into",
+          "start": 23.34,
+          "end": 23.46,
+          "global_start": 194.387,
+          "global_end": 194.507
+        },
+        {
+          "word": "hattel",
+          "start": 23.46,
+          "end": 23.94,
+          "global_start": 194.507,
+          "global_end": 194.987
+        },
+        {
+          "word": "sediments.",
+          "start": 23.94,
+          "end": 24.42,
+          "global_start": 194.987,
+          "global_end": 195.467
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_9.wav",
+      "start_sec": 195.991,
+      "end_sec": 222.471,
+      "duration_sec": 26.48,
+      "narration": "Below roughly 4,500 meters in the Pacific, cold high-pressure water becomes undersaturated with calcium carbonate, crossing the carbonate compensation depth. Snail shells and coral skeletons slowly dissolve before reaching the trench floor. To survive, hadal amphipods coat their exoskeletons with a protective aluminum hydroxide gel extracted from sediment.",
+      "segments": [
+        {
+          "text": "Below roughly 4,500 meters in the Pacific, cold high-pressure water becomes under-saturated",
+          "start": 0.0,
+          "end": 6.78,
+          "global_start": 195.991,
+          "global_end": 202.771
+        },
+        {
+          "text": "with calcium carbonate, crossing the carbonate compensation depth.",
+          "start": 6.78,
+          "end": 11.16,
+          "global_start": 202.771,
+          "global_end": 207.151
+        },
+        {
+          "text": "Snail shells and coral skeletons slowly dissolve before reaching the trench floor.",
+          "start": 12.04,
+          "end": 16.88,
+          "global_start": 208.031,
+          "global_end": 212.871
+        },
+        {
+          "text": "To survive, hattle amphipods coat their exoskeletons with a protective aluminum hydroxide gel extracted",
+          "start": 17.7,
+          "end": 24.82,
+          "global_start": 213.691,
+          "global_end": 220.811
+        },
+        {
+          "text": "from sediment.",
+          "start": 24.82,
+          "end": 25.84,
+          "global_start": 220.811,
+          "global_end": 221.831
+        }
+      ],
+      "words": [
+        {
+          "word": "Below",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 195.991,
+          "global_end": 196.191
+        },
+        {
+          "word": "roughly",
+          "start": 0.2,
+          "end": 0.62,
+          "global_start": 196.191,
+          "global_end": 196.611
+        },
+        {
+          "word": "4",
+          "start": 0.62,
+          "end": 1.06,
+          "global_start": 196.611,
+          "global_end": 197.051
+        },
+        {
+          "word": ",500",
+          "start": 1.06,
+          "end": 2.16,
+          "global_start": 197.051,
+          "global_end": 198.151
+        },
+        {
+          "word": "meters",
+          "start": 2.16,
+          "end": 2.44,
+          "global_start": 198.151,
+          "global_end": 198.431
+        },
+        {
+          "word": "in",
+          "start": 2.44,
+          "end": 2.86,
+          "global_start": 198.431,
+          "global_end": 198.851
+        },
+        {
+          "word": "the",
+          "start": 2.86,
+          "end": 2.96,
+          "global_start": 198.851,
+          "global_end": 198.951
+        },
+        {
+          "word": "Pacific,",
+          "start": 2.96,
+          "end": 3.38,
+          "global_start": 198.951,
+          "global_end": 199.371
+        },
+        {
+          "word": "cold",
+          "start": 3.8,
+          "end": 4.14,
+          "global_start": 199.791,
+          "global_end": 200.131
+        },
+        {
+          "word": "high",
+          "start": 4.14,
+          "end": 4.48,
+          "global_start": 200.131,
+          "global_end": 200.471
+        },
+        {
+          "word": "-pressure",
+          "start": 4.48,
+          "end": 4.82,
+          "global_start": 200.471,
+          "global_end": 200.811
+        },
+        {
+          "word": "water",
+          "start": 4.82,
+          "end": 5.2,
+          "global_start": 200.811,
+          "global_end": 201.191
+        },
+        {
+          "word": "becomes",
+          "start": 5.2,
+          "end": 5.84,
+          "global_start": 201.191,
+          "global_end": 201.831
+        },
+        {
+          "word": "under",
+          "start": 5.84,
+          "end": 6.18,
+          "global_start": 201.831,
+          "global_end": 202.171
+        },
+        {
+          "word": "-saturated",
+          "start": 6.18,
+          "end": 6.78,
+          "global_start": 202.171,
+          "global_end": 202.771
+        },
+        {
+          "word": "with",
+          "start": 6.78,
+          "end": 7.14,
+          "global_start": 202.771,
+          "global_end": 203.131
+        },
+        {
+          "word": "calcium",
+          "start": 7.14,
+          "end": 7.48,
+          "global_start": 203.131,
+          "global_end": 203.471
+        },
+        {
+          "word": "carbonate,",
+          "start": 7.48,
+          "end": 8.38,
+          "global_start": 203.471,
+          "global_end": 204.371
+        },
+        {
+          "word": "crossing",
+          "start": 8.66,
+          "end": 9.14,
+          "global_start": 204.651,
+          "global_end": 205.131
+        },
+        {
+          "word": "the",
+          "start": 9.14,
+          "end": 9.42,
+          "global_start": 205.131,
+          "global_end": 205.411
+        },
+        {
+          "word": "carbonate",
+          "start": 9.42,
+          "end": 9.98,
+          "global_start": 205.411,
+          "global_end": 205.971
+        },
+        {
+          "word": "compensation",
+          "start": 9.98,
+          "end": 10.4,
+          "global_start": 205.971,
+          "global_end": 206.391
+        },
+        {
+          "word": "depth.",
+          "start": 10.4,
+          "end": 11.16,
+          "global_start": 206.391,
+          "global_end": 207.151
+        },
+        {
+          "word": "Snail",
+          "start": 12.04,
+          "end": 12.3,
+          "global_start": 208.031,
+          "global_end": 208.291
+        },
+        {
+          "word": "shells",
+          "start": 12.3,
+          "end": 12.56,
+          "global_start": 208.291,
+          "global_end": 208.551
+        },
+        {
+          "word": "and",
+          "start": 12.56,
+          "end": 13.04,
+          "global_start": 208.551,
+          "global_end": 209.031
+        },
+        {
+          "word": "coral",
+          "start": 13.04,
+          "end": 13.28,
+          "global_start": 209.031,
+          "global_end": 209.271
+        },
+        {
+          "word": "skeletons",
+          "start": 13.28,
+          "end": 13.92,
+          "global_start": 209.271,
+          "global_end": 209.911
+        },
+        {
+          "word": "slowly",
+          "start": 13.92,
+          "end": 14.66,
+          "global_start": 209.911,
+          "global_end": 210.651
+        },
+        {
+          "word": "dissolve",
+          "start": 14.66,
+          "end": 15.12,
+          "global_start": 210.651,
+          "global_end": 211.111
+        },
+        {
+          "word": "before",
+          "start": 15.12,
+          "end": 15.68,
+          "global_start": 211.111,
+          "global_end": 211.671
+        },
+        {
+          "word": "reaching",
+          "start": 15.68,
+          "end": 16.12,
+          "global_start": 211.671,
+          "global_end": 212.111
+        },
+        {
+          "word": "the",
+          "start": 16.12,
+          "end": 16.34,
+          "global_start": 212.111,
+          "global_end": 212.331
+        },
+        {
+          "word": "trench",
+          "start": 16.34,
+          "end": 16.52,
+          "global_start": 212.331,
+          "global_end": 212.511
+        },
+        {
+          "word": "floor.",
+          "start": 16.52,
+          "end": 16.88,
+          "global_start": 212.511,
+          "global_end": 212.871
+        },
+        {
+          "word": "To",
+          "start": 17.7,
+          "end": 17.8,
+          "global_start": 213.691,
+          "global_end": 213.791
+        },
+        {
+          "word": "survive,",
+          "start": 17.8,
+          "end": 18.1,
+          "global_start": 213.791,
+          "global_end": 214.091
+        },
+        {
+          "word": "hattle",
+          "start": 18.92,
+          "end": 19.22,
+          "global_start": 214.911,
+          "global_end": 215.211
+        },
+        {
+          "word": "amphipods",
+          "start": 19.22,
+          "end": 20.0,
+          "global_start": 215.211,
+          "global_end": 215.991
+        },
+        {
+          "word": "coat",
+          "start": 20.0,
+          "end": 20.2,
+          "global_start": 215.991,
+          "global_end": 216.191
+        },
+        {
+          "word": "their",
+          "start": 20.2,
+          "end": 20.52,
+          "global_start": 216.191,
+          "global_end": 216.511
+        },
+        {
+          "word": "exoskeletons",
+          "start": 20.52,
+          "end": 21.56,
+          "global_start": 216.511,
+          "global_end": 217.551
+        },
+        {
+          "word": "with",
+          "start": 21.56,
+          "end": 21.76,
+          "global_start": 217.551,
+          "global_end": 217.751
+        },
+        {
+          "word": "a",
+          "start": 21.76,
+          "end": 21.84,
+          "global_start": 217.751,
+          "global_end": 217.831
+        },
+        {
+          "word": "protective",
+          "start": 21.84,
+          "end": 22.26,
+          "global_start": 217.831,
+          "global_end": 218.251
+        },
+        {
+          "word": "aluminum",
+          "start": 22.26,
+          "end": 22.76,
+          "global_start": 218.251,
+          "global_end": 218.751
+        },
+        {
+          "word": "hydroxide",
+          "start": 22.76,
+          "end": 23.88,
+          "global_start": 218.751,
+          "global_end": 219.871
+        },
+        {
+          "word": "gel",
+          "start": 23.88,
+          "end": 24.2,
+          "global_start": 219.871,
+          "global_end": 220.191
+        },
+        {
+          "word": "extracted",
+          "start": 24.2,
+          "end": 24.82,
+          "global_start": 220.191,
+          "global_end": 220.811
+        },
+        {
+          "word": "from",
+          "start": 24.82,
+          "end": 25.5,
+          "global_start": 220.811,
+          "global_end": 221.491
+        },
+        {
+          "word": "sediment.",
+          "start": 25.5,
+          "end": 25.84,
+          "global_start": 221.491,
+          "global_end": 221.831
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_10.wav",
+      "start_sec": 222.471,
+      "end_sec": 247.927,
+      "duration_sec": 25.456,
+      "narration": "Challenger Deep is not a single circular hole but a narrow valley roughly 11 kilometers long containing three distinct eastern, central, and western pools. Multibeam sonar ships map these contours by timing sound pulses bouncing off basalt ridges and fine pelagic clay. Each acoustic ping takes nearly fifteen seconds to travel down and return.",
+      "segments": [
+        {
+          "text": "Challenger Deep is not a single circular hole,",
+          "start": 0.0,
+          "end": 2.68,
+          "global_start": 222.471,
+          "global_end": 225.151
+        },
+        {
+          "text": "but a narrow valley roughly 11 kilometers long",
+          "start": 3.28,
+          "end": 6.06,
+          "global_start": 225.751,
+          "global_end": 228.531
+        },
+        {
+          "text": "containing three distinct Eastern, Central,",
+          "start": 6.06,
+          "end": 9.08,
+          "global_start": 228.531,
+          "global_end": 231.551
+        },
+        {
+          "text": "and Western pools.",
+          "start": 9.56,
+          "end": 10.26,
+          "global_start": 232.031,
+          "global_end": 232.731
+        },
+        {
+          "text": "Multibeam Sonar ships map these contours",
+          "start": 11.5,
+          "end": 13.92,
+          "global_start": 233.971,
+          "global_end": 236.391
+        },
+        {
+          "text": "by timing sound pulses, bouncing off basalt ridges",
+          "start": 13.92,
+          "end": 17.84,
+          "global_start": 236.391,
+          "global_end": 240.311
+        },
+        {
+          "text": "and fine pelagic clay.",
+          "start": 17.84,
+          "end": 19.5,
+          "global_start": 240.311,
+          "global_end": 241.971
+        },
+        {
+          "text": "Each acoustic ping takes nearly 15 seconds",
+          "start": 20.6,
+          "end": 23.22,
+          "global_start": 243.071,
+          "global_end": 245.691
+        },
+        {
+          "text": "to travel down and return.",
+          "start": 23.22,
+          "end": 24.7,
+          "global_start": 245.691,
+          "global_end": 247.171
+        }
+      ],
+      "words": [
+        {
+          "word": "Challenger",
+          "start": 0.0,
+          "end": 0.32,
+          "global_start": 222.471,
+          "global_end": 222.791
+        },
+        {
+          "word": "Deep",
+          "start": 0.32,
+          "end": 0.76,
+          "global_start": 222.791,
+          "global_end": 223.231
+        },
+        {
+          "word": "is",
+          "start": 0.76,
+          "end": 1.06,
+          "global_start": 223.231,
+          "global_end": 223.531
+        },
+        {
+          "word": "not",
+          "start": 1.06,
+          "end": 1.32,
+          "global_start": 223.531,
+          "global_end": 223.791
+        },
+        {
+          "word": "a",
+          "start": 1.32,
+          "end": 1.44,
+          "global_start": 223.791,
+          "global_end": 223.911
+        },
+        {
+          "word": "single",
+          "start": 1.44,
+          "end": 1.8,
+          "global_start": 223.911,
+          "global_end": 224.271
+        },
+        {
+          "word": "circular",
+          "start": 1.8,
+          "end": 2.24,
+          "global_start": 224.271,
+          "global_end": 224.711
+        },
+        {
+          "word": "hole,",
+          "start": 2.24,
+          "end": 2.68,
+          "global_start": 224.711,
+          "global_end": 225.151
+        },
+        {
+          "word": "but",
+          "start": 3.28,
+          "end": 3.4,
+          "global_start": 225.751,
+          "global_end": 225.871
+        },
+        {
+          "word": "a",
+          "start": 3.4,
+          "end": 3.48,
+          "global_start": 225.871,
+          "global_end": 225.951
+        },
+        {
+          "word": "narrow",
+          "start": 3.48,
+          "end": 3.68,
+          "global_start": 225.951,
+          "global_end": 226.151
+        },
+        {
+          "word": "valley",
+          "start": 3.68,
+          "end": 4.26,
+          "global_start": 226.151,
+          "global_end": 226.731
+        },
+        {
+          "word": "roughly",
+          "start": 4.26,
+          "end": 4.54,
+          "global_start": 226.731,
+          "global_end": 227.011
+        },
+        {
+          "word": "11",
+          "start": 4.54,
+          "end": 5.14,
+          "global_start": 227.011,
+          "global_end": 227.611
+        },
+        {
+          "word": "kilometers",
+          "start": 5.14,
+          "end": 5.42,
+          "global_start": 227.611,
+          "global_end": 227.891
+        },
+        {
+          "word": "long",
+          "start": 5.42,
+          "end": 6.06,
+          "global_start": 227.891,
+          "global_end": 228.531
+        },
+        {
+          "word": "containing",
+          "start": 6.06,
+          "end": 6.6,
+          "global_start": 228.531,
+          "global_end": 229.071
+        },
+        {
+          "word": "three",
+          "start": 6.6,
+          "end": 7.14,
+          "global_start": 229.071,
+          "global_end": 229.611
+        },
+        {
+          "word": "distinct",
+          "start": 7.14,
+          "end": 7.54,
+          "global_start": 229.611,
+          "global_end": 230.011
+        },
+        {
+          "word": "Eastern,",
+          "start": 7.54,
+          "end": 7.96,
+          "global_start": 230.011,
+          "global_end": 230.431
+        },
+        {
+          "word": "Central,",
+          "start": 8.68,
+          "end": 9.08,
+          "global_start": 231.151,
+          "global_end": 231.551
+        },
+        {
+          "word": "and",
+          "start": 9.56,
+          "end": 9.62,
+          "global_start": 232.031,
+          "global_end": 232.091
+        },
+        {
+          "word": "Western",
+          "start": 9.62,
+          "end": 9.84,
+          "global_start": 232.091,
+          "global_end": 232.311
+        },
+        {
+          "word": "pools.",
+          "start": 9.84,
+          "end": 10.26,
+          "global_start": 232.311,
+          "global_end": 232.731
+        },
+        {
+          "word": "Multibeam",
+          "start": 11.5,
+          "end": 11.96,
+          "global_start": 233.971,
+          "global_end": 234.431
+        },
+        {
+          "word": "Sonar",
+          "start": 11.96,
+          "end": 12.42,
+          "global_start": 234.431,
+          "global_end": 234.891
+        },
+        {
+          "word": "ships",
+          "start": 12.42,
+          "end": 12.76,
+          "global_start": 234.891,
+          "global_end": 235.231
+        },
+        {
+          "word": "map",
+          "start": 12.76,
+          "end": 13.06,
+          "global_start": 235.231,
+          "global_end": 235.531
+        },
+        {
+          "word": "these",
+          "start": 13.06,
+          "end": 13.36,
+          "global_start": 235.531,
+          "global_end": 235.831
+        },
+        {
+          "word": "contours",
+          "start": 13.36,
+          "end": 13.92,
+          "global_start": 235.831,
+          "global_end": 236.391
+        },
+        {
+          "word": "by",
+          "start": 13.92,
+          "end": 14.32,
+          "global_start": 236.391,
+          "global_end": 236.791
+        },
+        {
+          "word": "timing",
+          "start": 14.32,
+          "end": 14.74,
+          "global_start": 236.791,
+          "global_end": 237.211
+        },
+        {
+          "word": "sound",
+          "start": 14.74,
+          "end": 15.08,
+          "global_start": 237.211,
+          "global_end": 237.551
+        },
+        {
+          "word": "pulses,",
+          "start": 15.08,
+          "end": 15.56,
+          "global_start": 237.551,
+          "global_end": 238.031
+        },
+        {
+          "word": "bouncing",
+          "start": 16.16,
+          "end": 16.54,
+          "global_start": 238.631,
+          "global_end": 239.011
+        },
+        {
+          "word": "off",
+          "start": 16.54,
+          "end": 16.88,
+          "global_start": 239.011,
+          "global_end": 239.351
+        },
+        {
+          "word": "basalt",
+          "start": 16.88,
+          "end": 17.36,
+          "global_start": 239.351,
+          "global_end": 239.831
+        },
+        {
+          "word": "ridges",
+          "start": 17.36,
+          "end": 17.84,
+          "global_start": 239.831,
+          "global_end": 240.311
+        },
+        {
+          "word": "and",
+          "start": 17.84,
+          "end": 18.16,
+          "global_start": 240.311,
+          "global_end": 240.631
+        },
+        {
+          "word": "fine",
+          "start": 18.16,
+          "end": 18.48,
+          "global_start": 240.631,
+          "global_end": 240.951
+        },
+        {
+          "word": "pelagic",
+          "start": 18.48,
+          "end": 19.16,
+          "global_start": 240.951,
+          "global_end": 241.631
+        },
+        {
+          "word": "clay.",
+          "start": 19.16,
+          "end": 19.5,
+          "global_start": 241.631,
+          "global_end": 241.971
+        },
+        {
+          "word": "Each",
+          "start": 20.6,
+          "end": 20.64,
+          "global_start": 243.071,
+          "global_end": 243.111
+        },
+        {
+          "word": "acoustic",
+          "start": 20.64,
+          "end": 20.96,
+          "global_start": 243.111,
+          "global_end": 243.431
+        },
+        {
+          "word": "ping",
+          "start": 20.96,
+          "end": 21.46,
+          "global_start": 243.431,
+          "global_end": 243.931
+        },
+        {
+          "word": "takes",
+          "start": 21.46,
+          "end": 21.9,
+          "global_start": 243.931,
+          "global_end": 244.371
+        },
+        {
+          "word": "nearly",
+          "start": 21.9,
+          "end": 22.24,
+          "global_start": 244.371,
+          "global_end": 244.711
+        },
+        {
+          "word": "15",
+          "start": 22.24,
+          "end": 22.72,
+          "global_start": 244.711,
+          "global_end": 245.191
+        },
+        {
+          "word": "seconds",
+          "start": 22.72,
+          "end": 23.22,
+          "global_start": 245.191,
+          "global_end": 245.691
+        },
+        {
+          "word": "to",
+          "start": 23.22,
+          "end": 23.52,
+          "global_start": 245.691,
+          "global_end": 245.991
+        },
+        {
+          "word": "travel",
+          "start": 23.52,
+          "end": 23.8,
+          "global_start": 245.991,
+          "global_end": 246.271
+        },
+        {
+          "word": "down",
+          "start": 23.8,
+          "end": 24.14,
+          "global_start": 246.271,
+          "global_end": 246.611
+        },
+        {
+          "word": "and",
+          "start": 24.14,
+          "end": 24.46,
+          "global_start": 246.611,
+          "global_end": 246.931
+        },
+        {
+          "word": "return.",
+          "start": 24.46,
+          "end": 24.7,
+          "global_start": 246.931,
+          "global_end": 247.171
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_11.wav",
+      "start_sec": 247.927,
+      "end_sec": 271.783,
+      "duration_sec": 23.856,
+      "narration": "Organic marine snow drifting down from sunlit surface waters feeds dense microbial colonies trapped by the V-shaped trench walls. Sediment cores show higher microbial respiration inside Challenger Deep than on surrounding abyssal plains at 6,000 meters. The trench acts as a giant funnel concentrating deep-ocean carbon cycling.",
+      "segments": [
+        {
+          "text": "Organic marine snow drifting down from sunlit surface waters feeds, dense microbial colonies",
+          "start": 0.0,
+          "end": 6.24,
+          "global_start": 247.927,
+          "global_end": 254.167
+        },
+        {
+          "text": "trapped by the V-shaped trench walls.",
+          "start": 6.76,
+          "end": 8.5,
+          "global_start": 254.687,
+          "global_end": 256.427
+        },
+        {
+          "text": "Sediment cores show higher microbial respiration inside Challenger Deep than on surrounding",
+          "start": 9.24,
+          "end": 15.44,
+          "global_start": 257.167,
+          "global_end": 263.367
+        },
+        {
+          "text": "abyssal plains at 6,000 meters.",
+          "start": 15.44,
+          "end": 17.78,
+          "global_start": 263.367,
+          "global_end": 265.707
+        },
+        {
+          "text": "The trench acts as a giant funnel concentrating depotion carbon cycling.",
+          "start": 17.78,
+          "end": 23.24,
+          "global_start": 265.707,
+          "global_end": 271.167
+        }
+      ],
+      "words": [
+        {
+          "word": "Organic",
+          "start": 0.0,
+          "end": 0.38,
+          "global_start": 247.927,
+          "global_end": 248.307
+        },
+        {
+          "word": "marine",
+          "start": 0.38,
+          "end": 0.68,
+          "global_start": 248.307,
+          "global_end": 248.607
+        },
+        {
+          "word": "snow",
+          "start": 0.68,
+          "end": 1.28,
+          "global_start": 248.607,
+          "global_end": 249.207
+        },
+        {
+          "word": "drifting",
+          "start": 1.28,
+          "end": 1.66,
+          "global_start": 249.207,
+          "global_end": 249.587
+        },
+        {
+          "word": "down",
+          "start": 1.66,
+          "end": 2.1,
+          "global_start": 249.587,
+          "global_end": 250.027
+        },
+        {
+          "word": "from",
+          "start": 2.1,
+          "end": 2.42,
+          "global_start": 250.027,
+          "global_end": 250.347
+        },
+        {
+          "word": "sunlit",
+          "start": 2.42,
+          "end": 2.86,
+          "global_start": 250.347,
+          "global_end": 250.787
+        },
+        {
+          "word": "surface",
+          "start": 2.86,
+          "end": 3.26,
+          "global_start": 250.787,
+          "global_end": 251.187
+        },
+        {
+          "word": "waters",
+          "start": 3.26,
+          "end": 3.68,
+          "global_start": 251.187,
+          "global_end": 251.607
+        },
+        {
+          "word": "feeds,",
+          "start": 3.68,
+          "end": 3.98,
+          "global_start": 251.607,
+          "global_end": 251.907
+        },
+        {
+          "word": "dense",
+          "start": 4.06,
+          "end": 4.9,
+          "global_start": 251.987,
+          "global_end": 252.827
+        },
+        {
+          "word": "microbial",
+          "start": 4.9,
+          "end": 5.46,
+          "global_start": 252.827,
+          "global_end": 253.387
+        },
+        {
+          "word": "colonies",
+          "start": 5.46,
+          "end": 6.24,
+          "global_start": 253.387,
+          "global_end": 254.167
+        },
+        {
+          "word": "trapped",
+          "start": 6.46,
+          "end": 6.88,
+          "global_start": 254.387,
+          "global_end": 254.807
+        },
+        {
+          "word": "by",
+          "start": 6.88,
+          "end": 7.22,
+          "global_start": 254.807,
+          "global_end": 255.147
+        },
+        {
+          "word": "the",
+          "start": 7.22,
+          "end": 7.36,
+          "global_start": 255.147,
+          "global_end": 255.287
+        },
+        {
+          "word": "V",
+          "start": 7.36,
+          "end": 7.5,
+          "global_start": 255.287,
+          "global_end": 255.427
+        },
+        {
+          "word": "-shaped",
+          "start": 7.5,
+          "end": 7.74,
+          "global_start": 255.427,
+          "global_end": 255.667
+        },
+        {
+          "word": "trench",
+          "start": 7.74,
+          "end": 8.06,
+          "global_start": 255.667,
+          "global_end": 255.987
+        },
+        {
+          "word": "walls.",
+          "start": 8.06,
+          "end": 8.5,
+          "global_start": 255.987,
+          "global_end": 256.427
+        },
+        {
+          "word": "Sediment",
+          "start": 9.24,
+          "end": 9.66,
+          "global_start": 257.167,
+          "global_end": 257.587
+        },
+        {
+          "word": "cores",
+          "start": 9.66,
+          "end": 9.92,
+          "global_start": 257.587,
+          "global_end": 257.847
+        },
+        {
+          "word": "show",
+          "start": 9.92,
+          "end": 10.4,
+          "global_start": 257.847,
+          "global_end": 258.327
+        },
+        {
+          "word": "higher",
+          "start": 10.4,
+          "end": 10.84,
+          "global_start": 258.327,
+          "global_end": 258.767
+        },
+        {
+          "word": "microbial",
+          "start": 10.84,
+          "end": 11.42,
+          "global_start": 258.767,
+          "global_end": 259.347
+        },
+        {
+          "word": "respiration",
+          "start": 11.42,
+          "end": 12.3,
+          "global_start": 259.347,
+          "global_end": 260.227
+        },
+        {
+          "word": "inside",
+          "start": 12.3,
+          "end": 13.08,
+          "global_start": 260.227,
+          "global_end": 261.007
+        },
+        {
+          "word": "Challenger",
+          "start": 13.08,
+          "end": 13.76,
+          "global_start": 261.007,
+          "global_end": 261.687
+        },
+        {
+          "word": "Deep",
+          "start": 13.76,
+          "end": 14.08,
+          "global_start": 261.687,
+          "global_end": 262.007
+        },
+        {
+          "word": "than",
+          "start": 14.08,
+          "end": 14.78,
+          "global_start": 262.007,
+          "global_end": 262.707
+        },
+        {
+          "word": "on",
+          "start": 14.78,
+          "end": 14.9,
+          "global_start": 262.707,
+          "global_end": 262.827
+        },
+        {
+          "word": "surrounding",
+          "start": 14.9,
+          "end": 15.44,
+          "global_start": 262.827,
+          "global_end": 263.367
+        },
+        {
+          "word": "abyssal",
+          "start": 15.44,
+          "end": 15.98,
+          "global_start": 263.367,
+          "global_end": 263.907
+        },
+        {
+          "word": "plains",
+          "start": 15.98,
+          "end": 16.34,
+          "global_start": 263.907,
+          "global_end": 264.267
+        },
+        {
+          "word": "at",
+          "start": 16.34,
+          "end": 16.76,
+          "global_start": 264.267,
+          "global_end": 264.687
+        },
+        {
+          "word": "6",
+          "start": 16.76,
+          "end": 17.04,
+          "global_start": 264.687,
+          "global_end": 264.967
+        },
+        {
+          "word": ",000",
+          "start": 17.04,
+          "end": 17.54,
+          "global_start": 264.967,
+          "global_end": 265.467
+        },
+        {
+          "word": "meters.",
+          "start": 17.54,
+          "end": 17.78,
+          "global_start": 265.467,
+          "global_end": 265.707
+        },
+        {
+          "word": "The",
+          "start": 17.78,
+          "end": 18.8,
+          "global_start": 265.707,
+          "global_end": 266.727
+        },
+        {
+          "word": "trench",
+          "start": 18.8,
+          "end": 19.0,
+          "global_start": 266.727,
+          "global_end": 266.927
+        },
+        {
+          "word": "acts",
+          "start": 19.0,
+          "end": 19.48,
+          "global_start": 266.927,
+          "global_end": 267.407
+        },
+        {
+          "word": "as",
+          "start": 19.48,
+          "end": 19.74,
+          "global_start": 267.407,
+          "global_end": 267.667
+        },
+        {
+          "word": "a",
+          "start": 19.74,
+          "end": 19.88,
+          "global_start": 267.667,
+          "global_end": 267.807
+        },
+        {
+          "word": "giant",
+          "start": 19.88,
+          "end": 20.32,
+          "global_start": 267.807,
+          "global_end": 268.247
+        },
+        {
+          "word": "funnel",
+          "start": 20.32,
+          "end": 20.76,
+          "global_start": 268.247,
+          "global_end": 268.687
+        },
+        {
+          "word": "concentrating",
+          "start": 20.76,
+          "end": 21.48,
+          "global_start": 268.687,
+          "global_end": 269.407
+        },
+        {
+          "word": "depotion",
+          "start": 21.48,
+          "end": 22.42,
+          "global_start": 269.407,
+          "global_end": 270.347
+        },
+        {
+          "word": "carbon",
+          "start": 22.42,
+          "end": 22.68,
+          "global_start": 270.347,
+          "global_end": 270.607
+        },
+        {
+          "word": "cycling.",
+          "start": 22.68,
+          "end": 23.24,
+          "global_start": 270.607,
+          "global_end": 271.167
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "wav_path": "audio/wf-mariana-trench-challenger-deep/scene_12.wav",
+      "start_sec": 271.783,
+      "end_sec": 295.938,
+      "duration_sec": 24.155,
+      "narration": "More than a dozen spacecraft have sent high-resolution radar maps of Mars and Venus back to Earth, yet less than a quarter of Earth\u2019s seafloor is mapped at comparable resolution. Saltwater blocks radio waves and optical lasers within meters, forcing engineers to rely on slow acoustics. Every descent into Challenger Deep remains a triumph of pressure engineering.",
+      "segments": [
+        {
+          "text": "More than a dozen spacecraft have sent high-resolution radar maps of Mars and Venus back to Earth,",
+          "start": 0.0,
+          "end": 5.8,
+          "global_start": 271.783,
+          "global_end": 277.583
+        },
+        {
+          "text": "yet less than a quarter of Earth's seafloor is mapped at comparable resolution.",
+          "start": 6.44,
+          "end": 10.14,
+          "global_start": 278.223,
+          "global_end": 281.923
+        },
+        {
+          "text": "Saltwater blocks radio waves and optical lasers within meters,",
+          "start": 11.24,
+          "end": 14.88,
+          "global_start": 283.023,
+          "global_end": 286.663
+        },
+        {
+          "text": "forcing engineers to rely on slow acoustics.",
+          "start": 15.54,
+          "end": 18.48,
+          "global_start": 287.323,
+          "global_end": 290.263
+        },
+        {
+          "text": "Every descent into Challenger deep remains a triumph of pressure engineering.",
+          "start": 19.28,
+          "end": 23.34,
+          "global_start": 291.063,
+          "global_end": 295.123
+        }
+      ],
+      "words": [
+        {
+          "word": "More",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 271.783,
+          "global_end": 271.943
+        },
+        {
+          "word": "than",
+          "start": 0.16,
+          "end": 0.34,
+          "global_start": 271.943,
+          "global_end": 272.123
+        },
+        {
+          "word": "a",
+          "start": 0.34,
+          "end": 0.42,
+          "global_start": 272.123,
+          "global_end": 272.203
+        },
+        {
+          "word": "dozen",
+          "start": 0.42,
+          "end": 0.74,
+          "global_start": 272.203,
+          "global_end": 272.523
+        },
+        {
+          "word": "spacecraft",
+          "start": 0.74,
+          "end": 1.2,
+          "global_start": 272.523,
+          "global_end": 272.983
+        },
+        {
+          "word": "have",
+          "start": 1.2,
+          "end": 1.76,
+          "global_start": 272.983,
+          "global_end": 273.543
+        },
+        {
+          "word": "sent",
+          "start": 1.76,
+          "end": 1.98,
+          "global_start": 273.543,
+          "global_end": 273.763
+        },
+        {
+          "word": "high",
+          "start": 1.98,
+          "end": 2.26,
+          "global_start": 273.763,
+          "global_end": 274.043
+        },
+        {
+          "word": "-resolution",
+          "start": 2.26,
+          "end": 2.74,
+          "global_start": 274.043,
+          "global_end": 274.523
+        },
+        {
+          "word": "radar",
+          "start": 2.74,
+          "end": 3.24,
+          "global_start": 274.523,
+          "global_end": 275.023
+        },
+        {
+          "word": "maps",
+          "start": 3.24,
+          "end": 3.72,
+          "global_start": 275.023,
+          "global_end": 275.503
+        },
+        {
+          "word": "of",
+          "start": 3.72,
+          "end": 4.04,
+          "global_start": 275.503,
+          "global_end": 275.823
+        },
+        {
+          "word": "Mars",
+          "start": 4.04,
+          "end": 4.36,
+          "global_start": 275.823,
+          "global_end": 276.143
+        },
+        {
+          "word": "and",
+          "start": 4.36,
+          "end": 4.78,
+          "global_start": 276.143,
+          "global_end": 276.563
+        },
+        {
+          "word": "Venus",
+          "start": 4.78,
+          "end": 5.0,
+          "global_start": 276.563,
+          "global_end": 276.783
+        },
+        {
+          "word": "back",
+          "start": 5.0,
+          "end": 5.34,
+          "global_start": 276.783,
+          "global_end": 277.123
+        },
+        {
+          "word": "to",
+          "start": 5.34,
+          "end": 5.56,
+          "global_start": 277.123,
+          "global_end": 277.343
+        },
+        {
+          "word": "Earth,",
+          "start": 5.56,
+          "end": 5.8,
+          "global_start": 277.343,
+          "global_end": 277.583
+        },
+        {
+          "word": "yet",
+          "start": 6.44,
+          "end": 6.6,
+          "global_start": 278.223,
+          "global_end": 278.383
+        },
+        {
+          "word": "less",
+          "start": 6.6,
+          "end": 6.82,
+          "global_start": 278.383,
+          "global_end": 278.603
+        },
+        {
+          "word": "than",
+          "start": 6.82,
+          "end": 7.02,
+          "global_start": 278.603,
+          "global_end": 278.803
+        },
+        {
+          "word": "a",
+          "start": 7.02,
+          "end": 7.06,
+          "global_start": 278.803,
+          "global_end": 278.843
+        },
+        {
+          "word": "quarter",
+          "start": 7.06,
+          "end": 7.38,
+          "global_start": 278.843,
+          "global_end": 279.163
+        },
+        {
+          "word": "of",
+          "start": 7.38,
+          "end": 7.52,
+          "global_start": 279.163,
+          "global_end": 279.303
+        },
+        {
+          "word": "Earth's",
+          "start": 7.52,
+          "end": 7.96,
+          "global_start": 279.303,
+          "global_end": 279.743
+        },
+        {
+          "word": "seafloor",
+          "start": 7.96,
+          "end": 8.42,
+          "global_start": 279.743,
+          "global_end": 280.203
+        },
+        {
+          "word": "is",
+          "start": 8.42,
+          "end": 8.58,
+          "global_start": 280.203,
+          "global_end": 280.363
+        },
+        {
+          "word": "mapped",
+          "start": 8.58,
+          "end": 8.82,
+          "global_start": 280.363,
+          "global_end": 280.603
+        },
+        {
+          "word": "at",
+          "start": 8.82,
+          "end": 9.04,
+          "global_start": 280.603,
+          "global_end": 280.823
+        },
+        {
+          "word": "comparable",
+          "start": 9.04,
+          "end": 9.3,
+          "global_start": 280.823,
+          "global_end": 281.083
+        },
+        {
+          "word": "resolution.",
+          "start": 9.3,
+          "end": 10.14,
+          "global_start": 281.083,
+          "global_end": 281.923
+        },
+        {
+          "word": "Saltwater",
+          "start": 11.24,
+          "end": 11.5,
+          "global_start": 283.023,
+          "global_end": 283.283
+        },
+        {
+          "word": "blocks",
+          "start": 11.5,
+          "end": 11.82,
+          "global_start": 283.283,
+          "global_end": 283.603
+        },
+        {
+          "word": "radio",
+          "start": 11.82,
+          "end": 12.32,
+          "global_start": 283.603,
+          "global_end": 284.103
+        },
+        {
+          "word": "waves",
+          "start": 12.32,
+          "end": 12.86,
+          "global_start": 284.103,
+          "global_end": 284.643
+        },
+        {
+          "word": "and",
+          "start": 12.86,
+          "end": 13.22,
+          "global_start": 284.643,
+          "global_end": 285.003
+        },
+        {
+          "word": "optical",
+          "start": 13.22,
+          "end": 13.58,
+          "global_start": 285.003,
+          "global_end": 285.363
+        },
+        {
+          "word": "lasers",
+          "start": 13.58,
+          "end": 14.06,
+          "global_start": 285.363,
+          "global_end": 285.843
+        },
+        {
+          "word": "within",
+          "start": 14.06,
+          "end": 14.5,
+          "global_start": 285.843,
+          "global_end": 286.283
+        },
+        {
+          "word": "meters,",
+          "start": 14.5,
+          "end": 14.88,
+          "global_start": 286.283,
+          "global_end": 286.663
+        },
+        {
+          "word": "forcing",
+          "start": 15.54,
+          "end": 15.84,
+          "global_start": 287.323,
+          "global_end": 287.623
+        },
+        {
+          "word": "engineers",
+          "start": 15.84,
+          "end": 16.3,
+          "global_start": 287.623,
+          "global_end": 288.083
+        },
+        {
+          "word": "to",
+          "start": 16.3,
+          "end": 16.74,
+          "global_start": 288.083,
+          "global_end": 288.523
+        },
+        {
+          "word": "rely",
+          "start": 16.74,
+          "end": 16.98,
+          "global_start": 288.523,
+          "global_end": 288.763
+        },
+        {
+          "word": "on",
+          "start": 16.98,
+          "end": 17.42,
+          "global_start": 288.763,
+          "global_end": 289.203
+        },
+        {
+          "word": "slow",
+          "start": 17.42,
+          "end": 17.7,
+          "global_start": 289.203,
+          "global_end": 289.483
+        },
+        {
+          "word": "acoustics.",
+          "start": 17.7,
+          "end": 18.48,
+          "global_start": 289.483,
+          "global_end": 290.263
+        },
+        {
+          "word": "Every",
+          "start": 19.28,
+          "end": 19.4,
+          "global_start": 291.063,
+          "global_end": 291.183
+        },
+        {
+          "word": "descent",
+          "start": 19.4,
+          "end": 19.7,
+          "global_start": 291.183,
+          "global_end": 291.483
+        },
+        {
+          "word": "into",
+          "start": 19.7,
+          "end": 20.06,
+          "global_start": 291.483,
+          "global_end": 291.843
+        },
+        {
+          "word": "Challenger",
+          "start": 20.06,
+          "end": 20.52,
+          "global_start": 291.843,
+          "global_end": 292.303
+        },
+        {
+          "word": "deep",
+          "start": 20.52,
+          "end": 21.02,
+          "global_start": 292.303,
+          "global_end": 292.803
+        },
+        {
+          "word": "remains",
+          "start": 21.02,
+          "end": 21.68,
+          "global_start": 292.803,
+          "global_end": 293.463
+        },
+        {
+          "word": "a",
+          "start": 21.68,
+          "end": 21.92,
+          "global_start": 293.463,
+          "global_end": 293.703
+        },
+        {
+          "word": "triumph",
+          "start": 21.92,
+          "end": 22.34,
+          "global_start": 293.703,
+          "global_end": 294.123
+        },
+        {
+          "word": "of",
+          "start": 22.34,
+          "end": 22.62,
+          "global_start": 294.123,
+          "global_end": 294.403
+        },
+        {
+          "word": "pressure",
+          "start": 22.62,
+          "end": 22.9,
+          "global_start": 294.403,
+          "global_end": 294.683
+        },
+        {
+          "word": "engineering.",
+          "start": 22.9,
+          "end": 23.34,
+          "global_start": 294.683,
+          "global_end": 295.123
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "video_id": "wf-mariana-trench-challenger-deep",
+  "topic": "Challenger Deep: What Really Exists 10,935 Meters Beneath the Pacific Ocean",
+  "category": "world_facts",
+  "category_label": "World Facts",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 300,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-26T06:55:19.640Z",
+  "updated_at": "2026-12-26T07:05:36Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": false,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 12,
+    "verified_count": 12,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "Challenger Deep: What Really Exists 10,935 Meters Beneath the Pacific Ocean",
+    "description": "Two hundred miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly 10,935 meters below sea level. If Mount Everest were placed at the trench floor, its peak would still sit more than two kilometers underwater. Sunlight vanishes completely long before the first thousand meters.\n\nCategory: World Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldFacts #Documentary #EarthScience #Geography",
+    "tags": [
+      "world facts",
+      "documentary",
+      "earth science",
+      "global engineering",
+      "geography",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#WorldFacts",
+      "#Documentary",
+      "#EarthScience",
+      "#Geography"
+    ],
+    "categoryId": "27"
+  },
+  "title": "Challenger Deep: What Really Exists 10,935 Meters Beneath the Pacific Ocean",
+  "description": "Two hundred miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly 10,935 meters below sea level. If Mount Everest were placed at the trench floor, its peak would still sit more than two kilometers underwater. Sunlight vanishes completely long before the first thousand meters.\n\nCategory: World Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldFacts #Documentary #EarthScience #Geography",
+  "tags": [
+    "world facts",
+    "documentary",
+    "earth science",
+    "global engineering",
+    "geography",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#WorldFacts",
+    "#Documentary",
+    "#EarthScience",
+    "#Geography"
+  ],
+  "categoryId": "27",
+  "citations_summary": {
+    "total_citations": 12,
+    "verified_scenes": 12,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "NOAA Ocean Exploration & WHOI Bathymetry Survey",
+      "NOAA / Scripps Institution of Oceanography",
+      "U.S. Geological Survey (USGS)",
+      "U.S. Naval History and Heritage Command",
+      "Woods Hole Oceanographic Institution",
+      "Proceedings of the National Academy of Sciences (PNAS)",
+      "NOAA Pacific Marine Environmental Laboratory",
+      "Royal Society Open Science (Jamieson et al., 2019)",
+      "PLOS ONE (Kobayashi et al., 2019)",
+      "Geophysical Research Letters / NOAA Bathymetry",
+      "Nature Geoscience (Glud et al., 2013)",
+      "Seabed 2030 / GEBCO"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Challenger Deep measures approximately 10,935 meters deep in the western Pacific Ocean",
+        "source": "NOAA Ocean Exploration & WHOI Bathymetry Survey",
+        "date_or_metric": "10,935 m depth"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Hydrostatic pressure at Challenger Deep exceeds 1,086 bars or 1,000 atmospheres",
+        "source": "NOAA / Scripps Institution of Oceanography",
+        "date_or_metric": "1,086 bars pressure"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Pacific Plate subduction beneath the Mariana Plate creates the hadal trench system",
+        "source": "U.S. Geological Survey (USGS)",
+        "date_or_metric": "~10,935 m subduction trench"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "Jacques Piccard and Don Walsh reached Challenger Deep aboard Trieste on January 23, 1960",
+        "source": "U.S. Naval History and Heritage Command",
+        "date_or_metric": "Jan 23, 1960; 12.7 cm steel sphere"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "Modern deep submersibles utilize Grade 5 titanium pressure spheres and hollow glass-microsphere syntactic foam",
+        "source": "Woods Hole Oceanographic Institution",
+        "date_or_metric": "Grade 5 Ti-6Al-4V hull"
+      },
+      {
+        "scene_id": "scene_6",
+        "claim": "Hadal amphipods use piezolytes such as TMAO and unsaturated lipids to resist protein compression",
+        "source": "Proceedings of the National Academy of Sciences (PNAS)",
+        "date_or_metric": "1-4 C water; >1,000 atm"
+      },
+      {
+        "scene_id": "scene_7",
+        "claim": "NOAA 2015 hydrophone deployment recorded 23 days of seismic, whale, and shipping acoustics",
+        "source": "NOAA Pacific Marine Environmental Laboratory",
+        "date_or_metric": "2015; 23-day deployment"
+      },
+      {
+        "scene_id": "scene_8",
+        "claim": "Microplastic fibers detected inside hadal amphipods sampled from the Mariana Trench",
+        "source": "Royal Society Open Science (Jamieson et al., 2019)",
+        "date_or_metric": "2019; >10,000 m depth"
+      },
+      {
+        "scene_id": "scene_9",
+        "claim": "Hadal amphipod Hirondellea gigas forms an aluminum hydroxide gel shield against shell dissolution",
+        "source": "PLOS ONE (Kobayashi et al., 2019)",
+        "date_or_metric": ">4,500 m CCD boundary"
+      },
+      {
+        "scene_id": "scene_10",
+        "claim": "Multibeam sonar confirms three distinct sub-basins across an 11-kilometer floor valley",
+        "source": "Geophysical Research Letters / NOAA Bathymetry",
+        "date_or_metric": "~11 km valley; ~15 s roundtrip ping"
+      },
+      {
+        "scene_id": "scene_11",
+        "claim": "Mariana Trench sediments exhibit elevated microbial carbon turnover compared with adjacent abyssal plains",
+        "source": "Nature Geoscience (Glud et al., 2013)",
+        "date_or_metric": "2013 study; ~6,000 vs 10,900 m"
+      },
+      {
+        "scene_id": "scene_12",
+        "claim": "Roughly 25 percent of global seafloor mapped at modern multibeam resolution as of 2023-2024",
+        "source": "Seabed 2030 / GEBCO",
+        "date_or_metric": "~25-26% mapped seafloor"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/wf-mariana-trench-challenger-deep.json",
+    "script_json": "scripts/wf-mariana-trench-challenger-deep.json",
+    "metadata_json": "renders/wf-mariana-trench-challenger-deep/metadata.json",
+    "timestamps": "audio/wf-mariana-trench-challenger-deep/timestamps.json",
+    "shots": "shots/wf-mariana-trench-challenger-deep/shots.json",
+    "raw_dir": "renders/wf-mariana-trench-challenger-deep/raw",
+    "graded_dir": "renders/wf-mariana-trench-challenger-deep/graded",
+    "final_mp4": "renders/wf-mariana-trench-challenger-deep/final.mp4",
+    "captions_srt": "renders/wf-mariana-trench-challenger-deep/captions.srt",
+    "thumbnail_png": "renders/wf-mariana-trench-challenger-deep/thumbnail.png",
+    "qc_report": "renders/wf-mariana-trench-challenger-deep/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/wf-mariana-trench-challenger-deep/qc_report.json",
+    "checked_at": "2026-12-26T07:05:36Z",
+    "duration_sec": 295.958,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  },
+  "approved_by": "auto_qc_gate"
+}

@@ -1,0 +1,398 @@
+{
+  "video_id": "wf-mariana-trench-challenger-deep",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "oceanographer",
+          "role": "Deep-Sea Bathymetry Researcher",
+          "wardrobe": "Weatherproof navy deck jacket over wool turtleneck",
+          "appearance": "Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Deepest Point on Earth \u2014 10,935 m depth \u2014 Two hundred miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly 10,935 meters below sea level",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 22.064,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Deepest Point on Earth \u2014 10,935 m depth \u2014 Two hundred miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly 10,935 meters below sea level. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Deepest Point on Earth \u2014 10,935 m depth \u2014 Two hundred miles southwest of Guam in the western Pacific lies Challenger Deep, reaching roughly 10,935 meters below sea level. Subjects: Deep-Sea Bathymetry Researcher wearing Weatherproof navy deck jacket over wool turtleneck (Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Crushing Hydrostatic Pressure at the Hadal Zone \u2014 1,086 bars pressure \u2014 At the bottom of Challenger Deep, the weight of nearly eleven kilometers of seawater creates roughly 1,086 bars of pressure",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 24.326,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Crushing Hydrostatic Pressure at the Hadal Zone \u2014 1,086 bars pressure \u2014 At the bottom of Challenger Deep, the weight of nearly eleven kilometers of seawater creates roughly 1,086 bars of pressure. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Crushing Hydrostatic Pressure at the Hadal Zone \u2014 1,086 bars pressure \u2014 At the bottom of Challenger Deep, the weight of nearly eleven kilometers of seawater creates roughly 1,086 bars of pressure. Subjects: Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "oceanographer",
+          "role": "Deep-Sea Bathymetry Researcher",
+          "wardrobe": "Weatherproof navy deck jacket over wool turtleneck",
+          "appearance": "Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of How Subduction Carved the Mariana Trench \u2014 ~10,935 m subduction trench \u2014 The trench formed where the dense Pacific tectonic plate bends downward beneath the smaller Mariana plate along a subduction zone",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 22.043,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: How Subduction Carved the Mariana Trench \u2014 ~10,935 m subduction trench \u2014 The trench formed where the dense Pacific tectonic plate bends downward beneath the smaller Mariana plate along a subduction zone. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of How Subduction Carved the Mariana Trench \u2014 ~10,935 m subduction trench \u2014 The trench formed where the dense Pacific tectonic plate bends downward beneath the smaller Mariana plate along a subduction zone. Subjects: Deep-Sea Bathymetry Researcher wearing Weatherproof navy deck jacket over wool turtleneck (Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The 1960 Trieste Bathyscaphe Descent \u2014 Jan 23, 1960; 12.7 cm steel sphere \u2014 On January 23, 1960, Swiss oceanographer Jacques Piccard and U",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 26.331,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: The 1960 Trieste Bathyscaphe Descent \u2014 Jan 23, 1960; 12.7 cm steel sphere \u2014 On January 23, 1960, Swiss oceanographer Jacques Piccard and U. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The 1960 Trieste Bathyscaphe Descent \u2014 Jan 23, 1960; 12.7 cm steel sphere \u2014 On January 23, 1960, Swiss oceanographer Jacques Piccard and U. Subjects: Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "oceanographer",
+          "role": "Deep-Sea Bathymetry Researcher",
+          "wardrobe": "Weatherproof navy deck jacket over wool turtleneck",
+          "appearance": "Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Syntactic Foam and Titanium Spheres \u2014 Grade 5 Ti-6Al-4V hull \u2014 Modern full-ocean-depth submersibles replace Trieste\u2019s bulky gasoline flotation tank with solid syntactic foam packed with microscopic glass",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 25.968,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Syntactic Foam and Titanium Spheres \u2014 Grade 5 Ti-6Al-4V hull \u2014 Modern full-ocean-depth submersibles replace Trieste\u2019s bulky gasoline flotation tank with solid syntactic foam packed with microscopic glass. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Syntactic Foam and Titanium Spheres \u2014 Grade 5 Ti-6Al-4V hull \u2014 Modern full-ocean-depth submersibles replace Trieste\u2019s bulky gasoline flotation tank with solid syntactic foam packed with microscopic glass. Subjects: Deep-Sea Bathymetry Researcher wearing Weatherproof navy deck jacket over wool turtleneck (Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Life Engineered for Extreme Pressure \u2014 1-4 C water; >1,000 atm \u2014 How do delicate cell membranes function at over a thousand atmospheres without turning rigid like cold wax? Hadal amphipods such as Hirondel",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 25.136,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Life Engineered for Extreme Pressure \u2014 1-4 C water; >1,000 atm \u2014 How do delicate cell membranes function at over a thousand atmospheres without turning rigid like cold wax? Hadal amphipods such as Hirondel. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Life Engineered for Extreme Pressure \u2014 1-4 C water; >1,000 atm \u2014 How do delicate cell membranes function at over a thousand atmospheres without turning rigid like cold wax? Hadal amphipods such as Hirondel. Subjects: Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "oceanographer",
+          "role": "Deep-Sea Bathymetry Researcher",
+          "wardrobe": "Weatherproof navy deck jacket over wool turtleneck",
+          "appearance": "Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of The Surprising Soundscape of the Trench \u2014 2015; 23-day deployment \u2014 In 2015, NOAA researchers lowered a titanium-encased hydrophone to the bottom of Challenger Deep for 23 days",
+      "motion_prompt": "Slow elevated gantry drift downward with slight canted horizon tension",
+      "duration_sec": 25.179,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 24mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Surprising Soundscape of the Trench \u2014 2015; 23-day deployment \u2014 In 2015, NOAA researchers lowered a titanium-encased hydrophone to the bottom of Challenger Deep for 23 days. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of The Surprising Soundscape of the Trench \u2014 2015; 23-day deployment \u2014 In 2015, NOAA researchers lowered a titanium-encased hydrophone to the bottom of Challenger Deep for 23 days. Subjects: Deep-Sea Bathymetry Researcher wearing Weatherproof navy deck jacket over wool turtleneck (Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow elevated gantry drift downward with slight canted horizon tension.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Microplastics Reach the Abyssal Silt \u2014 2019; >10,000 m depth \u2014 Recent robotic lander sampling revealed a sobering human fingerprint even in the deepest ocean basin",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 24.944,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Microplastics Reach the Abyssal Silt \u2014 2019; >10,000 m depth \u2014 Recent robotic lander sampling revealed a sobering human fingerprint even in the deepest ocean basin. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Microplastics Reach the Abyssal Silt \u2014 2019; >10,000 m depth \u2014 Recent robotic lander sampling revealed a sobering human fingerprint even in the deepest ocean basin. Subjects: Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "oceanographer",
+          "role": "Deep-Sea Bathymetry Researcher",
+          "wardrobe": "Weatherproof navy deck jacket over wool turtleneck",
+          "appearance": "Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why Carbonate Shells Dissolve at Depth \u2014 >4,500 m CCD boundary \u2014 Below roughly 4,500 meters in the Pacific, cold high-pressure water becomes undersaturated with calcium carbonate, crossing the carbonate co",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 26.48,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Why Carbonate Shells Dissolve at Depth \u2014 >4,500 m CCD boundary \u2014 Below roughly 4,500 meters in the Pacific, cold high-pressure water becomes undersaturated with calcium carbonate, crossing the carbonate co. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why Carbonate Shells Dissolve at Depth \u2014 >4,500 m CCD boundary \u2014 Below roughly 4,500 meters in the Pacific, cold high-pressure water becomes undersaturated with calcium carbonate, crossing the carbonate co. Subjects: Deep-Sea Bathymetry Researcher wearing Weatherproof navy deck jacket over wool turtleneck (Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Acoustic Mapping Across Three Basins \u2014 ~11 km valley; ~15 s roundtrip ping \u2014 Challenger Deep is not a single circular hole but a narrow valley roughly 11 kilometers long containing three distinct eastern, central, and",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 25.456,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Acoustic Mapping Across Three Basins \u2014 ~11 km valley; ~15 s roundtrip ping \u2014 Challenger Deep is not a single circular hole but a narrow valley roughly 11 kilometers long containing three distinct eastern, central, and. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Acoustic Mapping Across Three Basins \u2014 ~11 km valley; ~15 s roundtrip ping \u2014 Challenger Deep is not a single circular hole but a narrow valley roughly 11 kilometers long containing three distinct eastern, central, and. Subjects: Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "oceanographer",
+          "role": "Deep-Sea Bathymetry Researcher",
+          "wardrobe": "Weatherproof navy deck jacket over wool turtleneck",
+          "appearance": "Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Microbial Carbon Factories in the Trench \u2014 2013 study; ~6,000 vs 10,900 m \u2014 Organic marine snow drifting down from sunlit surface waters feeds dense microbial colonies trapped by the V-shaped trench walls",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 23.856,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Microbial Carbon Factories in the Trench \u2014 2013 study; ~6,000 vs 10,900 m \u2014 Organic marine snow drifting down from sunlit surface waters feeds dense microbial colonies trapped by the V-shaped trench walls. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Microbial Carbon Factories in the Trench \u2014 2013 study; ~6,000 vs 10,900 m \u2014 Organic marine snow drifting down from sunlit surface waters feeds dense microbial colonies trapped by the V-shaped trench walls. Subjects: Deep-Sea Bathymetry Researcher wearing Weatherproof navy deck jacket over wool turtleneck (Seasoned marine scientist in her forties with windblown dark hair, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "sub_pilot",
+          "role": "Submersible Systems Engineer",
+          "wardrobe": "Dark utility flight suit with mission patches",
+          "appearance": "Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Why Exploration Still Trails Spaceflight \u2014 ~25-26% mapped seafloor \u2014 More than a dozen spacecraft have sent high-resolution radar maps of Mars and Venus back to Earth, yet less than a quarter of Earth\u2019s seaflo",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 24.155,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Why Exploration Still Trails Spaceflight \u2014 ~25-26% mapped seafloor \u2014 More than a dozen spacecraft have sent high-resolution radar maps of Mars and Venus back to Earth, yet less than a quarter of Earth\u2019s seaflo. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Why Exploration Still Trails Spaceflight \u2014 ~25-26% mapped seafloor \u2014 More than a dozen spacecraft have sent high-resolution radar maps of Mars and Venus back to Earth, yet less than a quarter of Earth\u2019s seaflo. Subjects: Submersible Systems Engineer wearing Dark utility flight suit with mission patches (Focused engineer in his thirties with short beard and tired eyes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
