@@ -43,10 +43,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install FFmpeg, TTS & YouTube API dependencies
+      - name: Install FFmpeg, TTS, Hugging Face & YouTube API dependencies
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
-          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy google-api-python-client google-auth
+          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub google-api-python-client google-auth
 
       - name: Download Kokoro v1.0 models
         run: |
@@ -104,9 +104,9 @@ jobs:
             --voice "${{ github.event.inputs.voice || 'am_michael' }}" \
             --align
 
-      - name: Generate A8 Studio Ghibli animated clips via APIMart
+      - name: Generate A8 Studio Ghibli animated clips via Hugging Face
         env:
-          API_MART_KEY: ${{ secrets.API_MART_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
           RATIO="${{ github.event.inputs.ratio || '16:9' }}"
@@ -117,13 +117,12 @@ jobs:
             const plan = JSON.parse(fs.readFileSync(path.join('$EP_DIR', 'episode_plan.json'), 'utf8'));
             plan.clips.forEach((prompt, idx) => {
               const out = path.join('$EP_DIR', 'renders', 'a8_clips', 'clip' + (idx + 1) + '.mp4');
-              execFileSync('node', [
-                'scripts/generate-a8-apimart.mjs',
+              execFileSync('python3', [
+                'scripts/generate-a8-hf.py',
                 '--prompt', prompt,
-                '--reference', 'assets/a8/coastal-courier-style.jpg',
                 '--aspect', '$RATIO',
-                '--resolution', '720p',
                 '--duration', '6',
+                '--scene-index', String(idx),
                 '--output', out
               ], { stdio: 'inherit' });
             });
