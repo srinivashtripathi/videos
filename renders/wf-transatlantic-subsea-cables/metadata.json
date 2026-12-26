@@ -1,0 +1,180 @@
+{
+  "video_id": "wf-transatlantic-subsea-cables",
+  "topic": "The Invisible Subsea Cable Network Carrying 99 Percent of Intercontinental Internet Traffic",
+  "category": "world_facts",
+  "category_label": "World Facts",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 300,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-26T07:26:56.102Z",
+  "updated_at": "2026-12-26T07:41:21Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 12,
+    "verified_count": 12,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "The Invisible Subsea Cable Network Carrying 99 Percent of Intercontinental Internet Traffic",
+    "description": "Roughly 99 percent of intercontinental internet traffic travels not through orbiting satellites, but through fiber-optic cables resting on the ocean floor. Around 600 active and planned submarine cable systems span more than 1.4 million kilometers worldwide. Every overseas video call, financial settlement, and cloud backup passes through glass strands thinner than a human hair.\n\nCategory: World Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldFacts #Documentary #EarthScience #Geography",
+    "tags": [
+      "world facts",
+      "documentary",
+      "earth science",
+      "global engineering",
+      "geography",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#WorldFacts",
+      "#Documentary",
+      "#EarthScience",
+      "#Geography"
+    ],
+    "categoryId": "27"
+  },
+  "title": "The Invisible Subsea Cable Network Carrying 99 Percent of Intercontinental Internet Traffic",
+  "description": "Roughly 99 percent of intercontinental internet traffic travels not through orbiting satellites, but through fiber-optic cables resting on the ocean floor. Around 600 active and planned submarine cable systems span more than 1.4 million kilometers worldwide. Every overseas video call, financial settlement, and cloud backup passes through glass strands thinner than a human hair.\n\nCategory: World Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldFacts #Documentary #EarthScience #Geography",
+  "tags": [
+    "world facts",
+    "documentary",
+    "earth science",
+    "global engineering",
+    "geography",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#WorldFacts",
+    "#Documentary",
+    "#EarthScience",
+    "#Geography"
+  ],
+  "categoryId": "27",
+  "citations_summary": {
+    "total_citations": 12,
+    "verified_scenes": 12,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "TeleGeography Submarine Cable Map",
+      "Submarine Telecoms Forum & ICPC",
+      "IEEE History Center & Atlantic Cable Archive",
+      "International Cable Protection Committee (ICPC)",
+      "Orange Marine & SubCom Technical Specifications",
+      "International Cable Protection Committee Fault Statistics",
+      "ICPC Cable Repair Procedures",
+      "TeleGeography & IEEE Communications Surveys",
+      "TeleGeography Landing Station Registry",
+      "Submarine Networks Technical Specifications",
+      "OECD Digital Economy Papers on Subsea Infrastructure",
+      "TeleGeography Submarine Cable FAQ"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Roughly 600 subsea systems spanning over 1.4 million km carry ~99 percent of intercontinental data",
+        "source": "TeleGeography Submarine Cable Map",
+        "date_or_metric": "~600 systems; >1.4M km"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Deep-ocean fiber cables measure 17 to 21 mm in diameter with copper power conductors",
+        "source": "Submarine Telecoms Forum & ICPC",
+        "date_or_metric": "17-21 mm diameter"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "First transatlantic telegraph cable operated briefly in August 1858 followed by durable 1866 link",
+        "source": "IEEE History Center & Atlantic Cable Archive",
+        "date_or_metric": "1858 and 1866"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "Optical repeaters spaced every 60-100 km powered by high-voltage DC from shore stations",
+        "source": "International Cable Protection Committee (ICPC)",
+        "date_or_metric": "60-100 km spacing; 25-year lifespan"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "Cable ships bury shallow coastal segments under 1 to 2 meters of sediment using towed sea plows",
+        "source": "Orange Marine & SubCom Technical Specifications",
+        "date_or_metric": "5-8 knots lay speed"
+      },
+      {
+        "scene_id": "scene_6",
+        "claim": "Commercial fishing and anchor drag account for roughly 70 percent of subsea cable faults",
+        "source": "International Cable Protection Committee Fault Statistics",
+        "date_or_metric": "~70% human maritime faults"
+      },
+      {
+        "scene_id": "scene_7",
+        "claim": "Optical time-domain reflectometry locates subsea breaks before ROV grappling and shipboard splicing",
+        "source": "ICPC Cable Repair Procedures",
+        "date_or_metric": "1-2 week repair window"
+      },
+      {
+        "scene_id": "scene_8",
+        "claim": "December 2006 Hengchun earthquake triggered submarine turbidity currents severing 9 subsea cables",
+        "source": "TeleGeography & IEEE Communications Surveys",
+        "date_or_metric": "Dec 2006; 9 cables cut"
+      },
+      {
+        "scene_id": "scene_9",
+        "claim": "Cable landing stations terminate power conductors and transition subsea fiber to terrestrial backbones",
+        "source": "TeleGeography Landing Station Registry",
+        "date_or_metric": "24/7 redundant power"
+      },
+      {
+        "scene_id": "scene_10",
+        "claim": "Modern subsea cables exceed 160 to 340 terabits per second total system capacity",
+        "source": "Submarine Networks Technical Specifications",
+        "date_or_metric": "160-340 Tbps"
+      },
+      {
+        "scene_id": "scene_11",
+        "claim": "Optical fiber provides orders of magnitude greater bandwidth than radio satellite links",
+        "source": "OECD Digital Economy Papers on Subsea Infrastructure",
+        "date_or_metric": "~99% vs ~1% share"
+      },
+      {
+        "scene_id": "scene_12",
+        "claim": "Deep-sea submarine cables rest at depths reaching 8,000 meters across oceanic trenches",
+        "source": "TeleGeography Submarine Cable FAQ",
+        "date_or_metric": "Up to 8,000 m depth"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/wf-transatlantic-subsea-cables.json",
+    "script_json": "scripts/wf-transatlantic-subsea-cables.json",
+    "metadata_json": "renders/wf-transatlantic-subsea-cables/metadata.json",
+    "timestamps": "audio/wf-transatlantic-subsea-cables/timestamps.json",
+    "shots": "shots/wf-transatlantic-subsea-cables/shots.json",
+    "raw_dir": "renders/wf-transatlantic-subsea-cables/raw",
+    "graded_dir": "renders/wf-transatlantic-subsea-cables/graded",
+    "final_mp4": "renders/wf-transatlantic-subsea-cables/final.mp4",
+    "captions_srt": "renders/wf-transatlantic-subsea-cables/captions.srt",
+    "thumbnail_png": "renders/wf-transatlantic-subsea-cables/thumbnail.png",
+    "qc_report": "renders/wf-transatlantic-subsea-cables/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/wf-transatlantic-subsea-cables/qc_report.json",
+    "checked_at": "2026-12-26T07:41:21Z",
+    "duration_sec": 308.375,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  },
+  "approved_by": "auto_qc_gate",
+  "auto_approved_by_qc": true,
+  "youtube_video_id": "HP5iqqwUH8E",
+  "youtube_url": "https://www.youtube.com/watch?v=HP5iqqwUH8E",
+  "published_at": "2026-12-26T07:41:27Z"
+}

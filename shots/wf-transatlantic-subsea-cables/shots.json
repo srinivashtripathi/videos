@@ -1,0 +1,398 @@
+{
+  "video_id": "wf-transatlantic-subsea-cables",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "cable_engineer",
+          "role": "Marine Cable Vessel Chief Engineer",
+          "wardrobe": "Orange offshore safety coveralls and hard hat",
+          "appearance": "Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Undersea Backbone of the Internet \u2014 ~600 systems; >1.4M km \u2014 Roughly 99 percent of intercontinental internet traffic travels not through orbiting satellites, but through fiber-optic cables resting on t",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 26.694,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Undersea Backbone of the Internet \u2014 ~600 systems; >1.4M km \u2014 Roughly 99 percent of intercontinental internet traffic travels not through orbiting satellites, but through fiber-optic cables resting on t. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Undersea Backbone of the Internet \u2014 ~600 systems; >1.4M km \u2014 Roughly 99 percent of intercontinental internet traffic travels not through orbiting satellites, but through fiber-optic cables resting on t. Subjects: Marine Cable Vessel Chief Engineer wearing Orange offshore safety coveralls and hard hat (Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Anatomy of a Deep-Sea Optical Cable \u2014 17-21 mm diameter \u2014 Despite carrying terabits of data per second, a deep-water submarine cable measures only 17 to 21 millimeters across\u2014roughly the width of a",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 27.142,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Anatomy of a Deep-Sea Optical Cable \u2014 17-21 mm diameter \u2014 Despite carrying terabits of data per second, a deep-water submarine cable measures only 17 to 21 millimeters across\u2014roughly the width of a . Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Anatomy of a Deep-Sea Optical Cable \u2014 17-21 mm diameter \u2014 Despite carrying terabits of data per second, a deep-water submarine cable measures only 17 to 21 millimeters across\u2014roughly the width of a. Subjects: Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "cable_engineer",
+          "role": "Marine Cable Vessel Chief Engineer",
+          "wardrobe": "Orange offshore safety coveralls and hard hat",
+          "appearance": "Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of From 1858 Telegraph Copper to Laser Photons \u2014 1858 and 1866 \u2014 Modern fiber networks follow routes pioneered in August 1858 when the first transatlantic telegraph cable linked Ireland and Newfoundland",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 30.342,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: From 1858 Telegraph Copper to Laser Photons \u2014 1858 and 1866 \u2014 Modern fiber networks follow routes pioneered in August 1858 when the first transatlantic telegraph cable linked Ireland and Newfoundland. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of From 1858 Telegraph Copper to Laser Photons \u2014 1858 and 1866 \u2014 Modern fiber networks follow routes pioneered in August 1858 when the first transatlantic telegraph cable linked Ireland and Newfoundland. Subjects: Marine Cable Vessel Chief Engineer wearing Orange offshore safety coveralls and hard hat (Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Powering Repeaters Across 6,000 Kilometers \u2014 60-100 km spacing; 25-year lifespan \u2014 Laser pulses weaken over long distances and require optical amplification every 60 to 100 kilometers along the seabed",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 25.606,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Powering Repeaters Across 6,000 Kilometers \u2014 60-100 km spacing; 25-year lifespan \u2014 Laser pulses weaken over long distances and require optical amplification every 60 to 100 kilometers along the seabed. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Powering Repeaters Across 6,000 Kilometers \u2014 60-100 km spacing; 25-year lifespan \u2014 Laser pulses weaken over long distances and require optical amplification every 60 to 100 kilometers along the seabed. Subjects: Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "cable_engineer",
+          "role": "Marine Cable Vessel Chief Engineer",
+          "wardrobe": "Orange offshore safety coveralls and hard hat",
+          "appearance": "Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Inside a Specialized Cable-Laying Ship \u2014 5-8 knots lay speed \u2014 Coiled inside massive cylindrical tanks aboard specialized vessels, thousands of kilometers of cable await deployment over the stern sheave",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 23.942,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Inside a Specialized Cable-Laying Ship \u2014 5-8 knots lay speed \u2014 Coiled inside massive cylindrical tanks aboard specialized vessels, thousands of kilometers of cable await deployment over the stern sheave. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Inside a Specialized Cable-Laying Ship \u2014 5-8 knots lay speed \u2014 Coiled inside massive cylindrical tanks aboard specialized vessels, thousands of kilometers of cable await deployment over the stern sheave. Subjects: Marine Cable Vessel Chief Engineer wearing Orange offshore safety coveralls and hard hat (Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Why Anchors and Trawlers Cause Most Outages \u2014 ~70% human maritime faults \u2014 Contrary to popular belief about shark bites, human maritime activity accounts for roughly 70 percent of all submarine cable faults",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 24.326,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Why Anchors and Trawlers Cause Most Outages \u2014 ~70% human maritime faults \u2014 Contrary to popular belief about shark bites, human maritime activity accounts for roughly 70 percent of all submarine cable faults. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Why Anchors and Trawlers Cause Most Outages \u2014 ~70% human maritime faults \u2014 Contrary to popular belief about shark bites, human maritime activity accounts for roughly 70 percent of all submarine cable faults. Subjects: Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "cable_engineer",
+          "role": "Marine Cable Vessel Chief Engineer",
+          "wardrobe": "Orange offshore safety coveralls and hard hat",
+          "appearance": "Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of How Ships Find a Snapped Fiber Four Kilometers Down \u2014 1-2 week repair window \u2014 When a break occurs, shore engineers fire optical time-domain reflectometer pulses down the broken glass to pinpoint the fault within meters",
+      "motion_prompt": "Slow elevated gantry drift downward with slight canted horizon tension",
+      "duration_sec": 24.539,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 24mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: How Ships Find a Snapped Fiber Four Kilometers Down \u2014 1-2 week repair window \u2014 When a break occurs, shore engineers fire optical time-domain reflectometer pulses down the broken glass to pinpoint the fault within meters. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of How Ships Find a Snapped Fiber Four Kilometers Down \u2014 1-2 week repair window \u2014 When a break occurs, shore engineers fire optical time-domain reflectometer pulses down the broken glass to pinpoint the fault within meters. Subjects: Marine Cable Vessel Chief Engineer wearing Orange offshore safety coveralls and hard hat (Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow elevated gantry drift downward with slight canted horizon tension.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The Geography of Chokepoints \u2014 Dec 2006; 9 cables cut \u2014 Geographic bottlenecks force dozens of vital intercontinental cables to converge along narrow ocean corridors",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 26.374,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Geography of Chokepoints \u2014 Dec 2006; 9 cables cut \u2014 Geographic bottlenecks force dozens of vital intercontinental cables to converge along narrow ocean corridors. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The Geography of Chokepoints \u2014 Dec 2006; 9 cables cut \u2014 Geographic bottlenecks force dozens of vital intercontinental cables to converge along narrow ocean corridors. Subjects: Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "cable_engineer",
+          "role": "Marine Cable Vessel Chief Engineer",
+          "wardrobe": "Orange offshore safety coveralls and hard hat",
+          "appearance": "Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Inside a Coastal Cable Landing Station \u2014 24/7 redundant power \u2014 At nondescript brick buildings near beaches in Cornwall, Marseille, or New Jersey, thick armored conduits emerge from underground manholes",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 25.84,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Inside a Coastal Cable Landing Station \u2014 24/7 redundant power \u2014 At nondescript brick buildings near beaches in Cornwall, Marseille, or New Jersey, thick armored conduits emerge from underground manholes. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Inside a Coastal Cable Landing Station \u2014 24/7 redundant power \u2014 At nondescript brick buildings near beaches in Cornwall, Marseille, or New Jersey, thick armored conduits emerge from underground manholes. Subjects: Marine Cable Vessel Chief Engineer wearing Orange offshore safety coveralls and hard hat (Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Multi-Core Fibers and Terabit Capacity \u2014 160-340 Tbps \u2014 Modern transatlantic systems such as Marea and Grace Hopper carry more than 160 to 340 terabits per second across multiple fiber pairs",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 24.859,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Multi-Core Fibers and Terabit Capacity \u2014 160-340 Tbps \u2014 Modern transatlantic systems such as Marea and Grace Hopper carry more than 160 to 340 terabits per second across multiple fiber pairs. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Multi-Core Fibers and Terabit Capacity \u2014 160-340 Tbps \u2014 Modern transatlantic systems such as Marea and Grace Hopper carry more than 160 to 340 terabits per second across multiple fiber pairs. Subjects: Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "cable_engineer",
+          "role": "Marine Cable Vessel Chief Engineer",
+          "wardrobe": "Orange offshore safety coveralls and hard hat",
+          "appearance": "Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Why Satellites Cannot Replace Subsea Glass \u2014 ~99% vs ~1% share \u2014 Even large low-Earth-orbit satellite constellations deliver a tiny fraction of the bandwidth carried by one modern ocean cable",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 25.072,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Why Satellites Cannot Replace Subsea Glass \u2014 ~99% vs ~1% share \u2014 Even large low-Earth-orbit satellite constellations deliver a tiny fraction of the bandwidth carried by one modern ocean cable. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Why Satellites Cannot Replace Subsea Glass \u2014 ~99% vs ~1% share \u2014 Even large low-Earth-orbit satellite constellations deliver a tiny fraction of the bandwidth carried by one modern ocean cable. Subjects: Marine Cable Vessel Chief Engineer wearing Orange offshore safety coveralls and hard hat (Weathered British engineer in his forties on a sunlit ship deck, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "network_ops",
+          "role": "Optical Landing Station Technician",
+          "wardrobe": "Dark utility polo shirt and ESD wrist strap",
+          "appearance": "Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The Silent Steel Thread Beneath the Waves \u2014 Up to 8,000 m depth \u2014 Every day, automated traffic engineering reroutes billions of packets instantaneously whenever maintenance ships lift a cable for repairs",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 23.622,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: The Silent Steel Thread Beneath the Waves \u2014 Up to 8,000 m depth \u2014 Every day, automated traffic engineering reroutes billions of packets instantaneously whenever maintenance ships lift a cable for repairs. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The Silent Steel Thread Beneath the Waves \u2014 Up to 8,000 m depth \u2014 Every day, automated traffic engineering reroutes billions of packets instantaneously whenever maintenance ships lift a cable for repairs. Subjects: Optical Landing Station Technician wearing Dark utility polo shirt and ESD wrist strap (Focused technician in her thirties inspecting fiber splice trays, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
