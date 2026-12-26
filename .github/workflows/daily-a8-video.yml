@@ -146,12 +146,15 @@ jobs:
           node scripts/daily-pipeline.mjs mark --episode "${{ steps.topic.outputs.ep_id }}" --status rendered
 
       - name: Post SEO-optimized video to YouTube
-        if: ${{ secrets.YOUTUBE_CLIENT_ID != '' && secrets.YOUTUBE_CLIENT_SECRET != '' && secrets.YOUTUBE_REFRESH_TOKEN != '' }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
+          if [ -z "$YOUTUBE_CLIENT_ID" ] || [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_REFRESH_TOKEN" ]; then
+            echo "YouTube OAuth secrets not set; skipping upload."
+            exit 0
+          fi
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
           python3 scripts/upload-youtube.py \
             --video "$EP_DIR/renders/final-a8.mp4" \
