@@ -1817,6 +1817,8 @@ def main() -> int:
                 )
                 if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
                     backend = f"remotion_threejs_webgl:{rig_type}"
+                else:
+                    print(f"[Step D] Remotion WebGL failed for {scene_id} (rc={proc.returncode}): {proc.stderr[-600:]}", file=sys.stderr)
         if backend is None:
             blender_bin = subprocess.run(["which", "blender"], capture_output=True, text=True).stdout.strip()
             blender_script = REPO_ROOT / "scripts" / "blender_explainer.py"
@@ -1853,6 +1855,8 @@ def main() -> int:
                 )
                 if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
                     backend = f"blender_3d_workbench:{shot_spec['rig_type']}"
+                else:
+                    print(f"[Step D] Blender 3D failed for {scene_id} (rc={proc.returncode}): {proc.stderr[-600:]}", file=sys.stderr)
         if backend is None:
             backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
 

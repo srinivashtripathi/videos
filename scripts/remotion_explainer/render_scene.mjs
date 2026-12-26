@@ -45,7 +45,7 @@ async function main() {
     height,
   };
 
-  const browserExecutable = fs.existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined;
+  const browserExecutable = process.env.REMOTION_CHROME_PATH || (fs.existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined);
 
   const composition = await selectComposition({
     serveUrl: bundleDir,

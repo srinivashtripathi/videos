@@ -98,6 +98,8 @@ jobs:
           sudo apt-get update && sudo apt-get install -y ffmpeg blender
           python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub pyyaml google-api-python-client google-auth
           npm install --prefix scripts/remotion_explainer --no-audit --no-fund
+          npm rebuild --prefix scripts/remotion_explainer esbuild || true
+          npx --prefix scripts/remotion_explainer remotion browser ensure
 
       - name: Download Kokoro v1.0 TTS models
         run: |
