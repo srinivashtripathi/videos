@@ -1,0 +1,948 @@
+{
+  "video_id": "sf-chernobyl-radiotrophic-fungi",
+  "checked_at": "2026-12-26T09:29:58Z",
+  "aspect_ratio": "16:9",
+  "target_resolution": "1920x1080",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_1_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.125,
+      "expected_duration_sec": 10.121,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_1_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.125,
+      "expected_duration_sec": 10.121,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_1_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.125,
+      "expected_duration_sec": 10.121,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_2_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.1667,
+      "expected_duration_sec": 9.197,
+      "duration_diff_sec": 0.0303,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_2_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.197,
+      "duration_diff_sec": 0.0113,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_2_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.196,
+      "duration_diff_sec": 0.0123,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_3_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.875,
+      "expected_duration_sec": 8.869,
+      "duration_diff_sec": 0.006,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_3_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.875,
+      "expected_duration_sec": 8.869,
+      "duration_diff_sec": 0.006,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_3_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.8333,
+      "expected_duration_sec": 8.87,
+      "duration_diff_sec": 0.0367,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_4_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.875,
+      "expected_duration_sec": 9.872,
+      "duration_diff_sec": 0.003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_4_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.875,
+      "expected_duration_sec": 9.872,
+      "duration_diff_sec": 0.003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_4_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.875,
+      "expected_duration_sec": 9.872,
+      "duration_diff_sec": 0.003,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_5_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.2917,
+      "expected_duration_sec": 8.272,
+      "duration_diff_sec": 0.0197,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_5_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.25,
+      "expected_duration_sec": 8.272,
+      "duration_diff_sec": 0.022,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_5_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.2917,
+      "expected_duration_sec": 8.272,
+      "duration_diff_sec": 0.0197,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_6_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.125,
+      "expected_duration_sec": 9.14,
+      "duration_diff_sec": 0.015,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_6_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.1667,
+      "expected_duration_sec": 9.14,
+      "duration_diff_sec": 0.0267,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_6_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.125,
+      "expected_duration_sec": 9.139,
+      "duration_diff_sec": 0.014,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_7_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5,
+      "expected_duration_sec": 9.517,
+      "duration_diff_sec": 0.017,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_7_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5417,
+      "expected_duration_sec": 9.517,
+      "duration_diff_sec": 0.0247,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_7_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5,
+      "expected_duration_sec": 9.516,
+      "duration_diff_sec": 0.016,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_8_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.0417,
+      "expected_duration_sec": 10.057,
+      "duration_diff_sec": 0.0153,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_8_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.0833,
+      "expected_duration_sec": 10.057,
+      "duration_diff_sec": 0.0263,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_8_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.0417,
+      "expected_duration_sec": 10.057,
+      "duration_diff_sec": 0.0153,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_9_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.7083,
+      "expected_duration_sec": 8.685,
+      "duration_diff_sec": 0.0233,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_9_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.6667,
+      "expected_duration_sec": 8.685,
+      "duration_diff_sec": 0.0183,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_9_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.6667,
+      "expected_duration_sec": 8.684,
+      "duration_diff_sec": 0.0173,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_10_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.7083,
+      "expected_duration_sec": 9.694,
+      "duration_diff_sec": 0.0143,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_10_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.7083,
+      "expected_duration_sec": 9.694,
+      "duration_diff_sec": 0.0143,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_10_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.6667,
+      "expected_duration_sec": 9.695,
+      "duration_diff_sec": 0.0283,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_11_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.0417,
+      "expected_duration_sec": 9.005,
+      "duration_diff_sec": 0.0367,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_11_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.0,
+      "expected_duration_sec": 9.005,
+      "duration_diff_sec": 0.005,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_11_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.0,
+      "expected_duration_sec": 9.004,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_12_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.0,
+      "expected_duration_sec": 9.012,
+      "duration_diff_sec": 0.012,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_12_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.0,
+      "expected_duration_sec": 9.012,
+      "duration_diff_sec": 0.012,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_12_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.0417,
+      "expected_duration_sec": 9.011,
+      "duration_diff_sec": 0.0307,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_13_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.125,
+      "expected_duration_sec": 10.121,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_13_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.0833,
+      "expected_duration_sec": 10.121,
+      "duration_diff_sec": 0.0377,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_13_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.125,
+      "expected_duration_sec": 10.121,
+      "duration_diff_sec": 0.004,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_14_shot1.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.197,
+      "duration_diff_sec": 0.0113,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_14_shot2.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.197,
+      "duration_diff_sec": 0.0113,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/graded/scene_14_shot3.mp4",
+      "passed": true,
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.2083,
+      "expected_duration_sec": 9.196,
+      "duration_diff_sec": 0.0123,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/final.mp4",
+    "duration_sec": 392.125,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": null,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 392.272,
+    "duration_diff_sec": 0.147,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -26.8,
+      "max_volume_db": -3.3,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 42
+  },
+  "render_backends": {
+    "scene_1_shot1": "craft_paper_scroll:scene_1",
+    "scene_1_shot2": "craft_paper_scroll:scene_1",
+    "scene_1_shot3": "craft_paper_scroll:scene_1",
+    "scene_2_shot1": "craft_paper_scroll:scene_2",
+    "scene_2_shot2": "craft_paper_scroll:scene_2",
+    "scene_2_shot3": "craft_paper_scroll:scene_2",
+    "scene_3_shot1": "craft_paper_scroll:scene_3",
+    "scene_3_shot2": "craft_paper_scroll:scene_3",
+    "scene_3_shot3": "craft_paper_scroll:scene_3",
+    "scene_4_shot1": "craft_paper_scroll:scene_4",
+    "scene_4_shot2": "craft_paper_scroll:scene_4",
+    "scene_4_shot3": "craft_paper_scroll:scene_4",
+    "scene_5_shot1": "craft_paper_scroll:scene_5",
+    "scene_5_shot2": "craft_paper_scroll:scene_5",
+    "scene_5_shot3": "craft_paper_scroll:scene_5",
+    "scene_6_shot1": "craft_paper_scroll:scene_6",
+    "scene_6_shot2": "craft_paper_scroll:scene_6",
+    "scene_6_shot3": "craft_paper_scroll:scene_6",
+    "scene_7_shot1": "craft_paper_scroll:scene_7",
+    "scene_7_shot2": "craft_paper_scroll:scene_7",
+    "scene_7_shot3": "craft_paper_scroll:scene_7",
+    "scene_8_shot1": "craft_paper_scroll:scene_8",
+    "scene_8_shot2": "craft_paper_scroll:scene_8",
+    "scene_8_shot3": "craft_paper_scroll:scene_8",
+    "scene_9_shot1": "craft_paper_scroll:scene_9",
+    "scene_9_shot2": "craft_paper_scroll:scene_9",
+    "scene_9_shot3": "craft_paper_scroll:scene_9",
+    "scene_10_shot1": "craft_paper_scroll:scene_10",
+    "scene_10_shot2": "craft_paper_scroll:scene_10",
+    "scene_10_shot3": "craft_paper_scroll:scene_10",
+    "scene_11_shot1": "craft_paper_scroll:scene_11",
+    "scene_11_shot2": "craft_paper_scroll:scene_11",
+    "scene_11_shot3": "craft_paper_scroll:scene_11",
+    "scene_12_shot1": "craft_paper_scroll:scene_12",
+    "scene_12_shot2": "craft_paper_scroll:scene_12",
+    "scene_12_shot3": "craft_paper_scroll:scene_12",
+    "scene_13_shot1": "craft_paper_scroll:scene_13",
+    "scene_13_shot2": "craft_paper_scroll:scene_13",
+    "scene_13_shot3": "craft_paper_scroll:scene_13",
+    "scene_14_shot1": "craft_paper_scroll:scene_14",
+    "scene_14_shot2": "craft_paper_scroll:scene_14",
+    "scene_14_shot3": "craft_paper_scroll:scene_14"
+  },
+  "captions": {
+    "cue_count": 129,
+    "path": "/home/runner/work/videos/videos/renders/sf-chernobyl-radiotrophic-fungi/captions.srt"
+  }
+}

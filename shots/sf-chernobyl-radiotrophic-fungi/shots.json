@@ -1,0 +1,1793 @@
+{
+  "video_id": "sf-chernobyl-radiotrophic-fungi",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_craft_paper_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine",
+      "duration_sec": 10.121,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine | sub-shot 1 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (establishing the full scene context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine",
+      "duration_sec": 10.121,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine | sub-shot 2 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (medium view of the subject in context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine",
+      "duration_sec": 10.121,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine | sub-shot 3 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (close detail insert of key visual element). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un",
+      "duration_sec": 9.197,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un | sub-shot 1 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (establishing the full scene context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un",
+      "duration_sec": 9.197,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un | sub-shot 2 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (medium view of the subject in context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un",
+      "duration_sec": 9.196,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un | sub-shot 3 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (close detail insert of key visual element). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across testing radiotropism in controlled labs \u2014 2004 collimated gamma assay \u2014 to test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex",
+      "duration_sec": 8.869,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex | sub-shot 1 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex (establishing the full scene context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across testing radiotropism in controlled labs \u2014 2004 collimated gamma assay \u2014 to test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across testing radiotropism in controlled labs \u2014 2004 collimated gamma assay \u2014 to test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex",
+      "duration_sec": 8.869,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex | sub-shot 2 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex (medium view of the subject in context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across testing radiotropism in controlled labs \u2014 2004 collimated gamma assay \u2014 to test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across testing radiotropism in controlled labs \u2014 2004 collimated gamma assay \u2014 to test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex",
+      "duration_sec": 8.87,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex | sub-shot 3 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Testing Radiotropism in Controlled Labs \u2014 2004 collimated gamma assay \u2014 To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex (close detail insert of key visual element). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across testing radiotropism in controlled labs \u2014 2004 collimated gamma assay \u2014 to test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes ex.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across how radiation changes melanin electron chemistry \u2014 may 2007; ~4x electron transfer \u2014 in 2007, researchers led by ekaterina dadachova and arturo casadevall published experiments showing ionizing radiation altered the electroni",
+      "duration_sec": 9.872,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni | sub-shot 1 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni (establishing the full scene context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across how radiation changes melanin electron chemistry \u2014 may 2007; ~4x electron transfer \u2014 in 2007, researchers led by ekaterina dadachova and arturo casadevall published experiments showing ionizing radiation altered the electroni.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across how radiation changes melanin electron chemistry \u2014 may 2007; ~4x electron transfer \u2014 in 2007, researchers led by ekaterina dadachova and arturo casadevall published experiments showing ionizing radiation altered the electroni",
+      "duration_sec": 9.872,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni | sub-shot 2 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni (medium view of the subject in context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across how radiation changes melanin electron chemistry \u2014 may 2007; ~4x electron transfer \u2014 in 2007, researchers led by ekaterina dadachova and arturo casadevall published experiments showing ionizing radiation altered the electroni.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across how radiation changes melanin electron chemistry \u2014 may 2007; ~4x electron transfer \u2014 in 2007, researchers led by ekaterina dadachova and arturo casadevall published experiments showing ionizing radiation altered the electroni",
+      "duration_sec": 9.872,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni | sub-shot 3 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of How Radiation Changes Melanin Electron Chemistry \u2014 May 2007; ~4x electron transfer \u2014 In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electroni (close detail insert of key visual element). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across how radiation changes melanin electron chemistry \u2014 may 2007; ~4x electron transfer \u2014 in 2007, researchers led by ekaterina dadachova and arturo casadevall published experiments showing ionizing radiation altered the electroni.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across not photosynthesis, but radiation-assisted metabolism \u2014 2007 carbon + gamma assay \u2014 scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight",
+      "duration_sec": 8.272,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight | sub-shot 1 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight (establishing the full scene context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across not photosynthesis, but radiation-assisted metabolism \u2014 2007 carbon + gamma assay \u2014 scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across not photosynthesis, but radiation-assisted metabolism \u2014 2007 carbon + gamma assay \u2014 scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight",
+      "duration_sec": 8.272,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight | sub-shot 2 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight (medium view of the subject in context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across not photosynthesis, but radiation-assisted metabolism \u2014 2007 carbon + gamma assay \u2014 scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across not photosynthesis, but radiation-assisted metabolism \u2014 2007 carbon + gamma assay \u2014 scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight",
+      "duration_sec": 8.272,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight | sub-shot 3 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Not Photosynthesis, But Radiation-Assisted Metabolism \u2014 2007 carbon + gamma assay \u2014 Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight (close detail insert of key visual element). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across not photosynthesis, but radiation-assisted metabolism \u2014 2007 carbon + gamma assay \u2014 scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across why melanin works across cosmic energies \u2014 2007 polymer electron assay \u2014 chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies",
+      "duration_sec": 9.14,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies | sub-shot 1 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies (establishing the full scene context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across why melanin works across cosmic energies \u2014 2007 polymer electron assay \u2014 chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across why melanin works across cosmic energies \u2014 2007 polymer electron assay \u2014 chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies",
+      "duration_sec": 9.14,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies | sub-shot 2 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies (medium view of the subject in context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across why melanin works across cosmic energies \u2014 2007 polymer electron assay \u2014 chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across why melanin works across cosmic energies \u2014 2007 polymer electron assay \u2014 chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies",
+      "duration_sec": 9.139,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies | sub-shot 3 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Why Melanin Works Across Cosmic Energies \u2014 2007 polymer electron assay \u2014 Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies (close detail insert of key visual element). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across why melanin works across cosmic energies \u2014 2007 polymer electron assay \u2014 chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across ancient fungal survival after mass extinctions \u2014 ~66 million years ago \u2014 fossil records across the cretaceous-paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a",
+      "duration_sec": 9.517,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a | sub-shot 1 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a (establishing the full scene context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across ancient fungal survival after mass extinctions \u2014 ~66 million years ago \u2014 fossil records across the cretaceous-paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across ancient fungal survival after mass extinctions \u2014 ~66 million years ago \u2014 fossil records across the cretaceous-paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a",
+      "duration_sec": 9.517,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a | sub-shot 2 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a (medium view of the subject in context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across ancient fungal survival after mass extinctions \u2014 ~66 million years ago \u2014 fossil records across the cretaceous-paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across ancient fungal survival after mass extinctions \u2014 ~66 million years ago \u2014 fossil records across the cretaceous-paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a",
+      "duration_sec": 9.516,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a | sub-shot 3 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Ancient Fungal Survival After Mass Extinctions \u2014 ~66 million years ago \u2014 Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a (close detail insert of key visual element). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across ancient fungal survival after mass extinctions \u2014 ~66 million years ago \u2014 fossil records across the cretaceous-paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after a.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across testing cladosporium aboard the space station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 in december 2018 and 2019, researchers sent cladosporium sphaerospermum samples to the international space station to measure cosmic ray shi",
+      "duration_sec": 10.057,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi | sub-shot 1 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi (establishing the full scene context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across testing cladosporium aboard the space station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 in december 2018 and 2019, researchers sent cladosporium sphaerospermum samples to the international space station to measure cosmic ray shi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across testing cladosporium aboard the space station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 in december 2018 and 2019, researchers sent cladosporium sphaerospermum samples to the international space station to measure cosmic ray shi",
+      "duration_sec": 10.057,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi | sub-shot 2 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi (medium view of the subject in context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across testing cladosporium aboard the space station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 in december 2018 and 2019, researchers sent cladosporium sphaerospermum samples to the international space station to measure cosmic ray shi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across testing cladosporium aboard the space station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 in december 2018 and 2019, researchers sent cladosporium sphaerospermum samples to the international space station to measure cosmic ray shi",
+      "duration_sec": 10.057,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi | sub-shot 3 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Testing Cladosporium Aboard the Space Station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shi (close detail insert of key visual element). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across testing cladosporium aboard the space station \u2014 1.7 mm layer; ~2.17% attenuation \u2014 in december 2018 and 2019, researchers sent cladosporium sphaerospermum samples to the international space station to measure cosmic ray shi.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across could fungal bio-shields protect mars habitats \u2014 2019-2022 shielding concept \u2014 launching heavy lead or water shields to mars costs tens of thousands of dollars per kilogram in rocket fuel",
+      "duration_sec": 8.685,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel | sub-shot 1 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel (establishing the full scene context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across could fungal bio-shields protect mars habitats \u2014 2019-2022 shielding concept \u2014 launching heavy lead or water shields to mars costs tens of thousands of dollars per kilogram in rocket fuel.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across could fungal bio-shields protect mars habitats \u2014 2019-2022 shielding concept \u2014 launching heavy lead or water shields to mars costs tens of thousands of dollars per kilogram in rocket fuel",
+      "duration_sec": 8.685,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel | sub-shot 2 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel (medium view of the subject in context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across could fungal bio-shields protect mars habitats \u2014 2019-2022 shielding concept \u2014 launching heavy lead or water shields to mars costs tens of thousands of dollars per kilogram in rocket fuel.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across could fungal bio-shields protect mars habitats \u2014 2019-2022 shielding concept \u2014 launching heavy lead or water shields to mars costs tens of thousands of dollars per kilogram in rocket fuel",
+      "duration_sec": 8.684,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel | sub-shot 3 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Could Fungal Bio-Shields Protect Mars Habitats \u2014 2019-2022 shielding concept \u2014 Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel (close detail insert of key visual element). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across could fungal bio-shields protect mars habitats \u2014 2019-2022 shielding concept \u2014 launching heavy lead or water shields to mars costs tens of thousands of dollars per kilogram in rocket fuel.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across bioremediation limits inside exclusion zones \u2014 cs-137 / sr-90 biosorption \u2014 despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei",
+      "duration_sec": 9.694,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei | sub-shot 1 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei (establishing the full scene context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across bioremediation limits inside exclusion zones \u2014 cs-137 / sr-90 biosorption \u2014 despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across bioremediation limits inside exclusion zones \u2014 cs-137 / sr-90 biosorption \u2014 despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei",
+      "duration_sec": 9.694,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei | sub-shot 2 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei (medium view of the subject in context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across bioremediation limits inside exclusion zones \u2014 cs-137 / sr-90 biosorption \u2014 despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across bioremediation limits inside exclusion zones \u2014 cs-137 / sr-90 biosorption \u2014 despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei",
+      "duration_sec": 9.695,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei | sub-shot 3 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of Bioremediation Limits Inside Exclusion Zones \u2014 Cs-137 / Sr-90 biosorption \u2014 Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei (close detail insert of key visual element). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across bioremediation limits inside exclusion zones \u2014 cs-137 / sr-90 biosorption \u2014 despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across life inside the new safe confinement \u2014 nov 2016; 36,000 tons \u2014 in november 2016, engineers slid the 36,000-ton new safe confinement steel arch over chernobyl\u2019s deteriorating 1986 sarcophagus",
+      "duration_sec": 9.005,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus | sub-shot 1 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus (establishing the full scene context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across life inside the new safe confinement \u2014 nov 2016; 36,000 tons \u2014 in november 2016, engineers slid the 36,000-ton new safe confinement steel arch over chernobyl\u2019s deteriorating 1986 sarcophagus.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across life inside the new safe confinement \u2014 nov 2016; 36,000 tons \u2014 in november 2016, engineers slid the 36,000-ton new safe confinement steel arch over chernobyl\u2019s deteriorating 1986 sarcophagus",
+      "duration_sec": 9.005,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus | sub-shot 2 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus (medium view of the subject in context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across life inside the new safe confinement \u2014 nov 2016; 36,000 tons \u2014 in november 2016, engineers slid the 36,000-ton new safe confinement steel arch over chernobyl\u2019s deteriorating 1986 sarcophagus.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across life inside the new safe confinement \u2014 nov 2016; 36,000 tons \u2014 in november 2016, engineers slid the 36,000-ton new safe confinement steel arch over chernobyl\u2019s deteriorating 1986 sarcophagus",
+      "duration_sec": 9.004,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus | sub-shot 3 of 3. Setting: layered paper volcano with red crepe-paper lava flow and brown cardstock rock strata, grounded in visual context of Life Inside the New Safe Confinement \u2014 Nov 2016; 36,000 tons \u2014 In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus (close detail insert of key visual element). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across life inside the new safe confinement \u2014 nov 2016; 36,000 tons \u2014 in november 2016, engineers slid the 36,000-ton new safe confinement steel arch over chernobyl\u2019s deteriorating 1986 sarcophagus.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across expanding the boundaries of extremophile biology \u2014 1991-2022 research arc \u2014 from deep ocean boiling chimneys to chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries",
+      "duration_sec": 9.012,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries | sub-shot 1 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries (establishing the full scene context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across expanding the boundaries of extremophile biology \u2014 1991-2022 research arc \u2014 from deep ocean boiling chimneys to chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across expanding the boundaries of extremophile biology \u2014 1991-2022 research arc \u2014 from deep ocean boiling chimneys to chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries",
+      "duration_sec": 9.012,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries | sub-shot 2 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries (medium view of the subject in context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across expanding the boundaries of extremophile biology \u2014 1991-2022 research arc \u2014 from deep ocean boiling chimneys to chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        }
+      ],
+      "environment": "multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across expanding the boundaries of extremophile biology \u2014 1991-2022 research arc \u2014 from deep ocean boiling chimneys to chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries",
+      "duration_sec": 9.011,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries | sub-shot 3 of 3. Setting: multi-layer paper weather system with cotton-ball cloud layers and blue paper rain streaks, grounded in visual context of Expanding the Boundaries of Extremophile Biology \u2014 1991-2022 research arc \u2014 From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries (close detail insert of key visual element). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: flat craft-paper illumination with gentle depth shadows between paper strata, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across expanding the boundaries of extremophile biology \u2014 1991-2022 research arc \u2014 from deep ocean boiling chimneys to chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine",
+      "duration_sec": 10.121,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine | sub-shot 1 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (establishing the full scene context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine",
+      "duration_sec": 10.121,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine | sub-shot 2 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (medium view of the subject in context). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "mycologist",
+          "role": "Microbiology & Mycology Researcher",
+          "wardrobe": "White sterile lab coat, nitrile gloves, protective goggles",
+          "appearance": "Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine",
+      "duration_sec": 10.121,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine | sub-shot 3 of 3. Setting: cut-paper laboratory with layered cardstock beakers, folded paper microscopes, and crepe-paper chemical swirls, grounded in visual context of Life Inside Reactor Unit Four \u2014 Apr 26, 1986; 1990s surveys \u2014 After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remaine (close detail insert of key visual element). Subjects: Microbiology & Mycology Researcher wearing White sterile lab coat, nitrile gloves, protective goggles (Researcher in her thirties examining dark petri cultures under bright light, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: bright craft-paper lab lighting with subtle shadows between paper layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across life inside reactor unit four \u2014 apr 26, 1986; 1990s surveys \u2014 after the april 26, 1986 nuclear accident at chernobyl unit 4 in northern ukraine, concrete corridors inside the containment shelter remaine.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 1,
+      "total_shots_in_scene": 3,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (establishing the full scene context)",
+      "motion_prompt": "slow_push_in across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un",
+      "duration_sec": 9.197,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un | sub-shot 1 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (establishing the full scene context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 establishing the full scene context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_push_in across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 2,
+      "total_shots_in_scene": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (medium view of the subject in context)",
+      "motion_prompt": "slow_pull_out across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un",
+      "duration_sec": 9.197,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, Dutch/high-angle overview shot on a 50mm prime lens at f/5.6 (elevated bird's-eye spatial depth capturing layout, scale, and directional shadows). Subject context: The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un | sub-shot 2 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (medium view of the subject in context). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 medium view of the subject in context, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: slow_pull_out across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "shot_number": 3,
+      "total_shots_in_scene": 3,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element",
+      "character_cast": [
+        {
+          "cast_id": "field_inspector",
+          "role": "Exclusion Zone Radiation Specialist",
+          "wardrobe": "Protective grey Tyvek suit with dosimeter badge clipped to collar",
+          "appearance": "Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (close detail insert of key visual element)",
+      "motion_prompt": "pan_right across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un",
+      "duration_sec": 9.196,
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un | sub-shot 3 of 3. Setting: paper-craft DNA helix with twisted colored paper strands on a textured craft-paper bench, grounded in visual context of The Pigmented Shield Called Melanin \u2014 2004 radiotropism study \u2014 Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried un (close detail insert of key visual element). Subjects: Exclusion Zone Radiation Specialist wearing Protective grey Tyvek suit with dosimeter badge clipped to collar (Engineer in his forties carrying handheld Geiger survey meter, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: cool white paper-studio light highlighting cut-paper experiment layers, \u2014 close detail insert of key visual element, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: pan_right across the pigmented shield called melanin \u2014 2004 radiotropism study \u2014 laboratory microscopy revealed that the dominant chernobyl fungi\u2014including cladosporium sphaerospermum and wangiella dermatitidis\u2014carried un.",
+      "negative_constraints": [
+        "photorealistic",
+        "photographic capture",
+        "real-world cinematography",
+        "real-world optical",
+        "natural skin texture",
+        "smooth photorealistic skin",
+        "realistic human",
+        "live action",
+        "cinema camera",
+        "depth of field blur",
+        "bokeh",
+        "film grain",
+        "photograph",
+        "photography"
+      ],
+      "style": "craft_paper"
+    }
+  ]
+}

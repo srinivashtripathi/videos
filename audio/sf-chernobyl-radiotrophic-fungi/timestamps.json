@@ -1,0 +1,5863 @@
+{
+  "video_id": "sf-chernobyl-radiotrophic-fungi",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 392.272,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 30.363,
+      "duration_sec": 30.363,
+      "narration": "After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remained intensely radioactive. Yet during remote robotic surveys beginning in the early 1990s, Ukrainian mycologists discovered dark fungal colonies thriving directly on ruined reactor walls. Dozens of species had colonized surfaces lethal to humans within minutes.",
+      "segments": [
+        {
+          "text": "After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete",
+          "start": 0.0,
+          "end": 7.48,
+          "global_start": 0.0,
+          "global_end": 7.48
+        },
+        {
+          "text": "corridors inside the containment shelter remained intensely radioactive.",
+          "start": 7.48,
+          "end": 11.96,
+          "global_start": 7.48,
+          "global_end": 11.96
+        },
+        {
+          "text": "Yet during remote robotic surveys beginning in the early 1990s, Ukrainian mycologists discovered",
+          "start": 13.08,
+          "end": 19.86,
+          "global_start": 13.08,
+          "global_end": 19.86
+        },
+        {
+          "text": "dark fungal colonies thriving directly on ruined reactor walls.",
+          "start": 19.86,
+          "end": 24.4,
+          "global_start": 19.86,
+          "global_end": 24.4
+        },
+        {
+          "text": "Dozens of species had colonized surfaces lethal to humans within minutes.",
+          "start": 24.4,
+          "end": 29.8,
+          "global_start": 24.4,
+          "global_end": 29.8
+        }
+      ],
+      "words": [
+        {
+          "word": "After",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 0.0,
+          "global_end": 0.22
+        },
+        {
+          "word": "the",
+          "start": 0.22,
+          "end": 0.4,
+          "global_start": 0.22,
+          "global_end": 0.4
+        },
+        {
+          "word": "April",
+          "start": 0.4,
+          "end": 0.7,
+          "global_start": 0.4,
+          "global_end": 0.7
+        },
+        {
+          "word": "26,",
+          "start": 0.7,
+          "end": 1.28,
+          "global_start": 0.7,
+          "global_end": 1.28
+        },
+        {
+          "word": "1986",
+          "start": 1.84,
+          "end": 2.82,
+          "global_start": 1.84,
+          "global_end": 2.82
+        },
+        {
+          "word": "nuclear",
+          "start": 2.82,
+          "end": 2.83,
+          "global_start": 2.82,
+          "global_end": 2.83
+        },
+        {
+          "word": "accident",
+          "start": 2.82,
+          "end": 4.12,
+          "global_start": 2.82,
+          "global_end": 4.12
+        },
+        {
+          "word": "at",
+          "start": 4.12,
+          "end": 4.42,
+          "global_start": 4.12,
+          "global_end": 4.42
+        },
+        {
+          "word": "Chernobyl",
+          "start": 4.42,
+          "end": 4.86,
+          "global_start": 4.42,
+          "global_end": 4.86
+        },
+        {
+          "word": "Unit",
+          "start": 4.86,
+          "end": 5.1,
+          "global_start": 4.86,
+          "global_end": 5.1
+        },
+        {
+          "word": "4",
+          "start": 5.1,
+          "end": 5.5,
+          "global_start": 5.1,
+          "global_end": 5.5
+        },
+        {
+          "word": "in",
+          "start": 5.5,
+          "end": 5.76,
+          "global_start": 5.5,
+          "global_end": 5.76
+        },
+        {
+          "word": "northern",
+          "start": 5.76,
+          "end": 5.92,
+          "global_start": 5.76,
+          "global_end": 5.92
+        },
+        {
+          "word": "Ukraine,",
+          "start": 5.92,
+          "end": 6.5,
+          "global_start": 5.92,
+          "global_end": 6.5
+        },
+        {
+          "word": "concrete",
+          "start": 7.12,
+          "end": 7.48,
+          "global_start": 7.12,
+          "global_end": 7.48
+        },
+        {
+          "word": "corridors",
+          "start": 7.48,
+          "end": 8.16,
+          "global_start": 7.48,
+          "global_end": 8.16
+        },
+        {
+          "word": "inside",
+          "start": 8.16,
+          "end": 8.64,
+          "global_start": 8.16,
+          "global_end": 8.64
+        },
+        {
+          "word": "the",
+          "start": 8.64,
+          "end": 8.98,
+          "global_start": 8.64,
+          "global_end": 8.98
+        },
+        {
+          "word": "containment",
+          "start": 8.98,
+          "end": 9.24,
+          "global_start": 8.98,
+          "global_end": 9.24
+        },
+        {
+          "word": "shelter",
+          "start": 9.24,
+          "end": 9.82,
+          "global_start": 9.24,
+          "global_end": 9.82
+        },
+        {
+          "word": "remained",
+          "start": 9.82,
+          "end": 10.62,
+          "global_start": 9.82,
+          "global_end": 10.62
+        },
+        {
+          "word": "intensely",
+          "start": 10.62,
+          "end": 11.28,
+          "global_start": 10.62,
+          "global_end": 11.28
+        },
+        {
+          "word": "radioactive.",
+          "start": 11.28,
+          "end": 11.96,
+          "global_start": 11.28,
+          "global_end": 11.96
+        },
+        {
+          "word": "Yet",
+          "start": 13.08,
+          "end": 13.26,
+          "global_start": 13.08,
+          "global_end": 13.26
+        },
+        {
+          "word": "during",
+          "start": 13.26,
+          "end": 13.52,
+          "global_start": 13.26,
+          "global_end": 13.52
+        },
+        {
+          "word": "remote",
+          "start": 13.52,
+          "end": 13.94,
+          "global_start": 13.52,
+          "global_end": 13.94
+        },
+        {
+          "word": "robotic",
+          "start": 13.94,
+          "end": 14.38,
+          "global_start": 13.94,
+          "global_end": 14.38
+        },
+        {
+          "word": "surveys",
+          "start": 14.38,
+          "end": 14.88,
+          "global_start": 14.38,
+          "global_end": 14.88
+        },
+        {
+          "word": "beginning",
+          "start": 14.88,
+          "end": 15.48,
+          "global_start": 14.88,
+          "global_end": 15.48
+        },
+        {
+          "word": "in",
+          "start": 15.48,
+          "end": 15.76,
+          "global_start": 15.48,
+          "global_end": 15.76
+        },
+        {
+          "word": "the",
+          "start": 15.76,
+          "end": 15.86,
+          "global_start": 15.76,
+          "global_end": 15.86
+        },
+        {
+          "word": "early",
+          "start": 15.86,
+          "end": 16.16,
+          "global_start": 15.86,
+          "global_end": 16.16
+        },
+        {
+          "word": "1990s,",
+          "start": 16.16,
+          "end": 17.72,
+          "global_start": 16.16,
+          "global_end": 17.72
+        },
+        {
+          "word": "Ukrainian",
+          "start": 18.3,
+          "end": 18.36,
+          "global_start": 18.3,
+          "global_end": 18.36
+        },
+        {
+          "word": "mycologists",
+          "start": 18.36,
+          "end": 19.26,
+          "global_start": 18.36,
+          "global_end": 19.26
+        },
+        {
+          "word": "discovered",
+          "start": 19.26,
+          "end": 19.86,
+          "global_start": 19.26,
+          "global_end": 19.86
+        },
+        {
+          "word": "dark",
+          "start": 19.86,
+          "end": 20.3,
+          "global_start": 19.86,
+          "global_end": 20.3
+        },
+        {
+          "word": "fungal",
+          "start": 20.3,
+          "end": 20.82,
+          "global_start": 20.3,
+          "global_end": 20.82
+        },
+        {
+          "word": "colonies",
+          "start": 20.82,
+          "end": 21.32,
+          "global_start": 20.82,
+          "global_end": 21.32
+        },
+        {
+          "word": "thriving",
+          "start": 21.32,
+          "end": 22.04,
+          "global_start": 21.32,
+          "global_end": 22.04
+        },
+        {
+          "word": "directly",
+          "start": 22.04,
+          "end": 22.74,
+          "global_start": 22.04,
+          "global_end": 22.74
+        },
+        {
+          "word": "on",
+          "start": 22.74,
+          "end": 23.08,
+          "global_start": 22.74,
+          "global_end": 23.08
+        },
+        {
+          "word": "ruined",
+          "start": 23.08,
+          "end": 23.38,
+          "global_start": 23.08,
+          "global_end": 23.38
+        },
+        {
+          "word": "reactor",
+          "start": 23.38,
+          "end": 23.94,
+          "global_start": 23.38,
+          "global_end": 23.94
+        },
+        {
+          "word": "walls.",
+          "start": 23.94,
+          "end": 24.4,
+          "global_start": 23.94,
+          "global_end": 24.4
+        },
+        {
+          "word": "Dozens",
+          "start": 24.4,
+          "end": 25.52,
+          "global_start": 24.4,
+          "global_end": 25.52
+        },
+        {
+          "word": "of",
+          "start": 25.52,
+          "end": 25.8,
+          "global_start": 25.52,
+          "global_end": 25.8
+        },
+        {
+          "word": "species",
+          "start": 25.8,
+          "end": 26.18,
+          "global_start": 25.8,
+          "global_end": 26.18
+        },
+        {
+          "word": "had",
+          "start": 26.18,
+          "end": 26.66,
+          "global_start": 26.18,
+          "global_end": 26.66
+        },
+        {
+          "word": "colonized",
+          "start": 26.66,
+          "end": 27.42,
+          "global_start": 26.66,
+          "global_end": 27.42
+        },
+        {
+          "word": "surfaces",
+          "start": 27.42,
+          "end": 28.0,
+          "global_start": 27.42,
+          "global_end": 28.0
+        },
+        {
+          "word": "lethal",
+          "start": 28.0,
+          "end": 28.38,
+          "global_start": 28.0,
+          "global_end": 28.38
+        },
+        {
+          "word": "to",
+          "start": 28.38,
+          "end": 28.74,
+          "global_start": 28.38,
+          "global_end": 28.74
+        },
+        {
+          "word": "humans",
+          "start": 28.74,
+          "end": 29.08,
+          "global_start": 28.74,
+          "global_end": 29.08
+        },
+        {
+          "word": "within",
+          "start": 29.08,
+          "end": 29.44,
+          "global_start": 29.08,
+          "global_end": 29.44
+        },
+        {
+          "word": "minutes.",
+          "start": 29.44,
+          "end": 29.8,
+          "global_start": 29.44,
+          "global_end": 29.8
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_2.wav",
+      "start_sec": 30.363,
+      "end_sec": 57.953,
+      "duration_sec": 27.59,
+      "narration": "Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried unusually heavy concentrations of melanin. The exact pigment family that colors human hair and skin absorbs harsh ultraviolet photons at Earth\u2019s surface. Inside the reactor, researchers noticed fungal hyphae growing straight toward radioactive graphite fragments.",
+      "segments": [
+        {
+          "text": "Laboratory microscopy revealed that the dominant Chernobyl fungi, including cladosporiums pharospermum",
+          "start": 0.0,
+          "end": 6.42,
+          "global_start": 30.363,
+          "global_end": 36.783
+        },
+        {
+          "text": "and wangiella dermatitis, carried unusually heavy concentrations of melanin.",
+          "start": 6.42,
+          "end": 11.5,
+          "global_start": 36.783,
+          "global_end": 41.863
+        },
+        {
+          "text": "The exact pigment family that colors human hair and skin absorbs harsh ultraviolet photons",
+          "start": 12.18,
+          "end": 18.08,
+          "global_start": 42.543,
+          "global_end": 48.443
+        },
+        {
+          "text": "at Earth's surface.",
+          "start": 18.08,
+          "end": 19.42,
+          "global_start": 48.443,
+          "global_end": 49.783
+        },
+        {
+          "text": "Inside the reactor, researchers noticed fungal hyphy growing straight toward radioactive graphite",
+          "start": 20.28,
+          "end": 26.48,
+          "global_start": 50.643,
+          "global_end": 56.843
+        },
+        {
+          "text": "fragments.",
+          "start": 26.48,
+          "end": 26.92,
+          "global_start": 56.843,
+          "global_end": 57.283
+        }
+      ],
+      "words": [
+        {
+          "word": "Laboratory",
+          "start": 0.0,
+          "end": 0.34,
+          "global_start": 30.363,
+          "global_end": 30.703
+        },
+        {
+          "word": "microscopy",
+          "start": 0.34,
+          "end": 1.24,
+          "global_start": 30.703,
+          "global_end": 31.603
+        },
+        {
+          "word": "revealed",
+          "start": 1.24,
+          "end": 1.56,
+          "global_start": 31.603,
+          "global_end": 31.923
+        },
+        {
+          "word": "that",
+          "start": 1.56,
+          "end": 1.98,
+          "global_start": 31.923,
+          "global_end": 32.343
+        },
+        {
+          "word": "the",
+          "start": 1.98,
+          "end": 2.1,
+          "global_start": 32.343,
+          "global_end": 32.463
+        },
+        {
+          "word": "dominant",
+          "start": 2.1,
+          "end": 2.54,
+          "global_start": 32.463,
+          "global_end": 32.903
+        },
+        {
+          "word": "Chernobyl",
+          "start": 2.54,
+          "end": 3.12,
+          "global_start": 32.903,
+          "global_end": 33.483
+        },
+        {
+          "word": "fungi,",
+          "start": 3.12,
+          "end": 3.48,
+          "global_start": 33.483,
+          "global_end": 33.843
+        },
+        {
+          "word": "including",
+          "start": 3.94,
+          "end": 4.48,
+          "global_start": 34.303,
+          "global_end": 34.843
+        },
+        {
+          "word": "cladosporiums",
+          "start": 4.48,
+          "end": 5.64,
+          "global_start": 34.843,
+          "global_end": 36.003
+        },
+        {
+          "word": "pharospermum",
+          "start": 5.64,
+          "end": 6.42,
+          "global_start": 36.003,
+          "global_end": 36.783
+        },
+        {
+          "word": "and",
+          "start": 6.42,
+          "end": 6.58,
+          "global_start": 36.783,
+          "global_end": 36.943
+        },
+        {
+          "word": "wangiella",
+          "start": 6.58,
+          "end": 7.26,
+          "global_start": 36.943,
+          "global_end": 37.623
+        },
+        {
+          "word": "dermatitis,",
+          "start": 7.26,
+          "end": 7.9,
+          "global_start": 37.623,
+          "global_end": 38.263
+        },
+        {
+          "word": "carried",
+          "start": 8.38,
+          "end": 8.84,
+          "global_start": 38.743,
+          "global_end": 39.203
+        },
+        {
+          "word": "unusually",
+          "start": 8.84,
+          "end": 9.32,
+          "global_start": 39.203,
+          "global_end": 39.683
+        },
+        {
+          "word": "heavy",
+          "start": 9.32,
+          "end": 9.92,
+          "global_start": 39.683,
+          "global_end": 40.283
+        },
+        {
+          "word": "concentrations",
+          "start": 9.92,
+          "end": 10.46,
+          "global_start": 40.283,
+          "global_end": 40.823
+        },
+        {
+          "word": "of",
+          "start": 10.46,
+          "end": 11.04,
+          "global_start": 40.823,
+          "global_end": 41.403
+        },
+        {
+          "word": "melanin.",
+          "start": 11.04,
+          "end": 11.5,
+          "global_start": 41.403,
+          "global_end": 41.863
+        },
+        {
+          "word": "The",
+          "start": 12.18,
+          "end": 12.3,
+          "global_start": 42.543,
+          "global_end": 42.663
+        },
+        {
+          "word": "exact",
+          "start": 12.3,
+          "end": 12.56,
+          "global_start": 42.663,
+          "global_end": 42.923
+        },
+        {
+          "word": "pigment",
+          "start": 12.56,
+          "end": 13.0,
+          "global_start": 42.923,
+          "global_end": 43.363
+        },
+        {
+          "word": "family",
+          "start": 13.0,
+          "end": 13.46,
+          "global_start": 43.363,
+          "global_end": 43.823
+        },
+        {
+          "word": "that",
+          "start": 13.46,
+          "end": 13.84,
+          "global_start": 43.823,
+          "global_end": 44.203
+        },
+        {
+          "word": "colors",
+          "start": 13.84,
+          "end": 14.1,
+          "global_start": 44.203,
+          "global_end": 44.463
+        },
+        {
+          "word": "human",
+          "start": 14.1,
+          "end": 14.46,
+          "global_start": 44.463,
+          "global_end": 44.823
+        },
+        {
+          "word": "hair",
+          "start": 14.46,
+          "end": 14.86,
+          "global_start": 44.823,
+          "global_end": 45.223
+        },
+        {
+          "word": "and",
+          "start": 14.86,
+          "end": 15.06,
+          "global_start": 45.223,
+          "global_end": 45.423
+        },
+        {
+          "word": "skin",
+          "start": 15.06,
+          "end": 15.38,
+          "global_start": 45.423,
+          "global_end": 45.743
+        },
+        {
+          "word": "absorbs",
+          "start": 15.38,
+          "end": 16.12,
+          "global_start": 45.743,
+          "global_end": 46.483
+        },
+        {
+          "word": "harsh",
+          "start": 16.12,
+          "end": 16.72,
+          "global_start": 46.483,
+          "global_end": 47.083
+        },
+        {
+          "word": "ultraviolet",
+          "start": 16.72,
+          "end": 17.5,
+          "global_start": 47.083,
+          "global_end": 47.863
+        },
+        {
+          "word": "photons",
+          "start": 17.5,
+          "end": 18.08,
+          "global_start": 47.863,
+          "global_end": 48.443
+        },
+        {
+          "word": "at",
+          "start": 18.08,
+          "end": 18.64,
+          "global_start": 48.443,
+          "global_end": 49.003
+        },
+        {
+          "word": "Earth's",
+          "start": 18.64,
+          "end": 19.02,
+          "global_start": 49.003,
+          "global_end": 49.383
+        },
+        {
+          "word": "surface.",
+          "start": 19.02,
+          "end": 19.42,
+          "global_start": 49.383,
+          "global_end": 49.783
+        },
+        {
+          "word": "Inside",
+          "start": 20.28,
+          "end": 20.46,
+          "global_start": 50.643,
+          "global_end": 50.823
+        },
+        {
+          "word": "the",
+          "start": 20.46,
+          "end": 20.86,
+          "global_start": 50.823,
+          "global_end": 51.223
+        },
+        {
+          "word": "reactor,",
+          "start": 20.86,
+          "end": 21.2,
+          "global_start": 51.223,
+          "global_end": 51.563
+        },
+        {
+          "word": "researchers",
+          "start": 22.0,
+          "end": 22.18,
+          "global_start": 52.363,
+          "global_end": 52.543
+        },
+        {
+          "word": "noticed",
+          "start": 22.18,
+          "end": 22.9,
+          "global_start": 52.543,
+          "global_end": 53.263
+        },
+        {
+          "word": "fungal",
+          "start": 22.9,
+          "end": 23.34,
+          "global_start": 53.263,
+          "global_end": 53.703
+        },
+        {
+          "word": "hyphy",
+          "start": 23.34,
+          "end": 23.74,
+          "global_start": 53.703,
+          "global_end": 54.103
+        },
+        {
+          "word": "growing",
+          "start": 23.74,
+          "end": 24.08,
+          "global_start": 54.103,
+          "global_end": 54.443
+        },
+        {
+          "word": "straight",
+          "start": 24.08,
+          "end": 24.56,
+          "global_start": 54.443,
+          "global_end": 54.923
+        },
+        {
+          "word": "toward",
+          "start": 24.56,
+          "end": 25.0,
+          "global_start": 54.923,
+          "global_end": 55.363
+        },
+        {
+          "word": "radioactive",
+          "start": 25.0,
+          "end": 25.56,
+          "global_start": 55.363,
+          "global_end": 55.923
+        },
+        {
+          "word": "graphite",
+          "start": 25.56,
+          "end": 26.48,
+          "global_start": 55.923,
+          "global_end": 56.843
+        },
+        {
+          "word": "fragments.",
+          "start": 26.48,
+          "end": 26.92,
+          "global_start": 56.843,
+          "global_end": 57.283
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_3.wav",
+      "start_sec": 57.953,
+      "end_sec": 84.561,
+      "duration_sec": 26.608,
+      "narration": "To test whether fungi actively sensed ionizing radiation rather than merely tolerating it, scientists placed spores in dark sealed dishes exposed to collimated gamma beams. Time-lapse microscopy documented spores germinating faster and extending hyphae preferentially toward the radiation source. Researchers named this directional growth response positive radiotropism.",
+      "segments": [
+        {
+          "text": "to test whether fungi actively sensed ionizing radiation rather than merely tolerating it.",
+          "start": 0.0,
+          "end": 5.56,
+          "global_start": 57.953,
+          "global_end": 63.513
+        },
+        {
+          "text": "Scientists place spores in dark-sealed dishes exposed to collimated gamma beams.",
+          "start": 6.04,
+          "end": 11.52,
+          "global_start": 63.993,
+          "global_end": 69.473
+        },
+        {
+          "text": "Time-lapse microscopy documented spores germinating faster and extending hyphy preferentially toward",
+          "start": 12.44,
+          "end": 19.2,
+          "global_start": 70.393,
+          "global_end": 77.153
+        },
+        {
+          "text": "the radiation source.",
+          "start": 19.2,
+          "end": 20.42,
+          "global_start": 77.153,
+          "global_end": 78.373
+        },
+        {
+          "text": "Researchers named this directional growth response positive radiotropism.",
+          "start": 21.78,
+          "end": 26.18,
+          "global_start": 79.733,
+          "global_end": 84.133
+        }
+      ],
+      "words": [
+        {
+          "word": "to",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 57.953,
+          "global_end": 58.033
+        },
+        {
+          "word": "test",
+          "start": 0.08,
+          "end": 0.3,
+          "global_start": 58.033,
+          "global_end": 58.253
+        },
+        {
+          "word": "whether",
+          "start": 0.3,
+          "end": 0.62,
+          "global_start": 58.253,
+          "global_end": 58.573
+        },
+        {
+          "word": "fungi",
+          "start": 0.62,
+          "end": 0.94,
+          "global_start": 58.573,
+          "global_end": 58.893
+        },
+        {
+          "word": "actively",
+          "start": 0.94,
+          "end": 1.66,
+          "global_start": 58.893,
+          "global_end": 59.613
+        },
+        {
+          "word": "sensed",
+          "start": 1.66,
+          "end": 1.98,
+          "global_start": 59.613,
+          "global_end": 59.933
+        },
+        {
+          "word": "ionizing",
+          "start": 1.98,
+          "end": 2.72,
+          "global_start": 59.933,
+          "global_end": 60.673
+        },
+        {
+          "word": "radiation",
+          "start": 2.72,
+          "end": 3.16,
+          "global_start": 60.673,
+          "global_end": 61.113
+        },
+        {
+          "word": "rather",
+          "start": 3.16,
+          "end": 4.0,
+          "global_start": 61.113,
+          "global_end": 61.953
+        },
+        {
+          "word": "than",
+          "start": 4.0,
+          "end": 4.28,
+          "global_start": 61.953,
+          "global_end": 62.233
+        },
+        {
+          "word": "merely",
+          "start": 4.28,
+          "end": 4.5,
+          "global_start": 62.233,
+          "global_end": 62.453
+        },
+        {
+          "word": "tolerating",
+          "start": 4.5,
+          "end": 5.34,
+          "global_start": 62.453,
+          "global_end": 63.293
+        },
+        {
+          "word": "it.",
+          "start": 5.34,
+          "end": 5.56,
+          "global_start": 63.293,
+          "global_end": 63.513
+        },
+        {
+          "word": "Scientists",
+          "start": 6.04,
+          "end": 6.5,
+          "global_start": 63.993,
+          "global_end": 64.453
+        },
+        {
+          "word": "place",
+          "start": 6.5,
+          "end": 6.94,
+          "global_start": 64.453,
+          "global_end": 64.893
+        },
+        {
+          "word": "spores",
+          "start": 6.94,
+          "end": 7.34,
+          "global_start": 64.893,
+          "global_end": 65.293
+        },
+        {
+          "word": "in",
+          "start": 7.34,
+          "end": 7.78,
+          "global_start": 65.293,
+          "global_end": 65.733
+        },
+        {
+          "word": "dark",
+          "start": 7.78,
+          "end": 8.04,
+          "global_start": 65.733,
+          "global_end": 65.993
+        },
+        {
+          "word": "-sealed",
+          "start": 8.04,
+          "end": 8.54,
+          "global_start": 65.993,
+          "global_end": 66.493
+        },
+        {
+          "word": "dishes",
+          "start": 8.54,
+          "end": 8.88,
+          "global_start": 66.493,
+          "global_end": 66.833
+        },
+        {
+          "word": "exposed",
+          "start": 8.88,
+          "end": 9.76,
+          "global_start": 66.833,
+          "global_end": 67.713
+        },
+        {
+          "word": "to",
+          "start": 9.76,
+          "end": 10.18,
+          "global_start": 67.713,
+          "global_end": 68.133
+        },
+        {
+          "word": "collimated",
+          "start": 10.18,
+          "end": 10.72,
+          "global_start": 68.133,
+          "global_end": 68.673
+        },
+        {
+          "word": "gamma",
+          "start": 10.72,
+          "end": 11.14,
+          "global_start": 68.673,
+          "global_end": 69.093
+        },
+        {
+          "word": "beams.",
+          "start": 11.14,
+          "end": 11.52,
+          "global_start": 69.093,
+          "global_end": 69.473
+        },
+        {
+          "word": "Time",
+          "start": 12.44,
+          "end": 12.62,
+          "global_start": 70.393,
+          "global_end": 70.573
+        },
+        {
+          "word": "-lapse",
+          "start": 12.62,
+          "end": 12.96,
+          "global_start": 70.573,
+          "global_end": 70.913
+        },
+        {
+          "word": "microscopy",
+          "start": 12.96,
+          "end": 13.7,
+          "global_start": 70.913,
+          "global_end": 71.653
+        },
+        {
+          "word": "documented",
+          "start": 13.7,
+          "end": 13.92,
+          "global_start": 71.653,
+          "global_end": 71.873
+        },
+        {
+          "word": "spores",
+          "start": 13.92,
+          "end": 14.74,
+          "global_start": 71.873,
+          "global_end": 72.693
+        },
+        {
+          "word": "germinating",
+          "start": 14.74,
+          "end": 15.48,
+          "global_start": 72.693,
+          "global_end": 73.433
+        },
+        {
+          "word": "faster",
+          "start": 15.48,
+          "end": 15.9,
+          "global_start": 73.433,
+          "global_end": 73.853
+        },
+        {
+          "word": "and",
+          "start": 15.9,
+          "end": 16.66,
+          "global_start": 73.853,
+          "global_end": 74.613
+        },
+        {
+          "word": "extending",
+          "start": 16.66,
+          "end": 17.02,
+          "global_start": 74.613,
+          "global_end": 74.973
+        },
+        {
+          "word": "hyphy",
+          "start": 17.02,
+          "end": 17.64,
+          "global_start": 74.973,
+          "global_end": 75.593
+        },
+        {
+          "word": "preferentially",
+          "start": 17.64,
+          "end": 18.88,
+          "global_start": 75.593,
+          "global_end": 76.833
+        },
+        {
+          "word": "toward",
+          "start": 18.88,
+          "end": 19.2,
+          "global_start": 76.833,
+          "global_end": 77.153
+        },
+        {
+          "word": "the",
+          "start": 19.2,
+          "end": 19.46,
+          "global_start": 77.153,
+          "global_end": 77.413
+        },
+        {
+          "word": "radiation",
+          "start": 19.46,
+          "end": 19.84,
+          "global_start": 77.413,
+          "global_end": 77.793
+        },
+        {
+          "word": "source.",
+          "start": 19.84,
+          "end": 20.42,
+          "global_start": 77.793,
+          "global_end": 78.373
+        },
+        {
+          "word": "Researchers",
+          "start": 21.78,
+          "end": 21.79,
+          "global_start": 79.733,
+          "global_end": 79.743
+        },
+        {
+          "word": "named",
+          "start": 21.78,
+          "end": 22.12,
+          "global_start": 79.733,
+          "global_end": 80.073
+        },
+        {
+          "word": "this",
+          "start": 22.12,
+          "end": 22.44,
+          "global_start": 80.073,
+          "global_end": 80.393
+        },
+        {
+          "word": "directional",
+          "start": 22.44,
+          "end": 22.8,
+          "global_start": 80.393,
+          "global_end": 80.753
+        },
+        {
+          "word": "growth",
+          "start": 22.8,
+          "end": 23.32,
+          "global_start": 80.753,
+          "global_end": 81.273
+        },
+        {
+          "word": "response",
+          "start": 23.32,
+          "end": 23.86,
+          "global_start": 81.273,
+          "global_end": 81.813
+        },
+        {
+          "word": "positive",
+          "start": 23.86,
+          "end": 24.9,
+          "global_start": 81.813,
+          "global_end": 82.853
+        },
+        {
+          "word": "radiotropism.",
+          "start": 24.9,
+          "end": 26.18,
+          "global_start": 82.853,
+          "global_end": 84.133
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_4.wav",
+      "start_sec": 84.561,
+      "end_sec": 114.177,
+      "duration_sec": 29.616,
+      "narration": "In 2007, researchers led by Ekaterina Dadachova and Arturo Casadevall published experiments showing ionizing radiation altered the electronic structure of fungal melanin. Exposed melanin boosted electron-transfer rates roughly fourfold in biochemical NADH oxidation assays. Under intense gamma fields, melanized cells accumulated more biomass than genetically identical albino mutants lacking melanin.",
+      "segments": [
+        {
+          "text": "In 2007, researchers led by Ekaterina Dada-Chova, an archerocassade vole, published experiments",
+          "start": 0.0,
+          "end": 6.86,
+          "global_start": 84.561,
+          "global_end": 91.421
+        },
+        {
+          "text": "showing ionizing radiation altered the electronic structure of fungal melanin.",
+          "start": 6.86,
+          "end": 11.98,
+          "global_start": 91.421,
+          "global_end": 96.541
+        },
+        {
+          "text": "Exposed melanin boosted electron transfer rates roughly fourfold in biochemical NAD oxidation",
+          "start": 12.76,
+          "end": 18.8,
+          "global_start": 97.321,
+          "global_end": 103.361
+        },
+        {
+          "text": "assays.",
+          "start": 18.8,
+          "end": 19.26,
+          "global_start": 103.361,
+          "global_end": 103.821
+        },
+        {
+          "text": "Under intense gamma fields, melanized cells accumulated more biomass than genetically",
+          "start": 20.14,
+          "end": 26.24,
+          "global_start": 104.701,
+          "global_end": 110.801
+        },
+        {
+          "text": "identical albino mutants lacking melanin.",
+          "start": 26.24,
+          "end": 29.2,
+          "global_start": 110.801,
+          "global_end": 113.761
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 84.561,
+          "global_end": 84.641
+        },
+        {
+          "word": "2007,",
+          "start": 0.08,
+          "end": 1.0,
+          "global_start": 84.641,
+          "global_end": 85.561
+        },
+        {
+          "word": "researchers",
+          "start": 1.34,
+          "end": 1.86,
+          "global_start": 85.901,
+          "global_end": 86.421
+        },
+        {
+          "word": "led",
+          "start": 1.86,
+          "end": 2.3,
+          "global_start": 86.421,
+          "global_end": 86.861
+        },
+        {
+          "word": "by",
+          "start": 2.3,
+          "end": 2.52,
+          "global_start": 86.861,
+          "global_end": 87.081
+        },
+        {
+          "word": "Ekaterina",
+          "start": 2.52,
+          "end": 3.04,
+          "global_start": 87.081,
+          "global_end": 87.601
+        },
+        {
+          "word": "Dada",
+          "start": 3.04,
+          "end": 3.42,
+          "global_start": 87.601,
+          "global_end": 87.981
+        },
+        {
+          "word": "-Chova,",
+          "start": 3.42,
+          "end": 3.82,
+          "global_start": 87.981,
+          "global_end": 88.381
+        },
+        {
+          "word": "an",
+          "start": 4.32,
+          "end": 4.33,
+          "global_start": 88.881,
+          "global_end": 88.891
+        },
+        {
+          "word": "archerocassade",
+          "start": 4.32,
+          "end": 5.3,
+          "global_start": 88.881,
+          "global_end": 89.861
+        },
+        {
+          "word": "vole,",
+          "start": 5.3,
+          "end": 5.62,
+          "global_start": 89.861,
+          "global_end": 90.181
+        },
+        {
+          "word": "published",
+          "start": 6.02,
+          "end": 6.26,
+          "global_start": 90.581,
+          "global_end": 90.821
+        },
+        {
+          "word": "experiments",
+          "start": 6.26,
+          "end": 6.86,
+          "global_start": 90.821,
+          "global_end": 91.421
+        },
+        {
+          "word": "showing",
+          "start": 6.86,
+          "end": 7.3,
+          "global_start": 91.421,
+          "global_end": 91.861
+        },
+        {
+          "word": "ionizing",
+          "start": 7.3,
+          "end": 8.14,
+          "global_start": 91.861,
+          "global_end": 92.701
+        },
+        {
+          "word": "radiation",
+          "start": 8.14,
+          "end": 8.6,
+          "global_start": 92.701,
+          "global_end": 93.161
+        },
+        {
+          "word": "altered",
+          "start": 8.6,
+          "end": 9.48,
+          "global_start": 93.161,
+          "global_end": 94.041
+        },
+        {
+          "word": "the",
+          "start": 9.48,
+          "end": 9.74,
+          "global_start": 94.041,
+          "global_end": 94.301
+        },
+        {
+          "word": "electronic",
+          "start": 9.74,
+          "end": 10.2,
+          "global_start": 94.301,
+          "global_end": 94.761
+        },
+        {
+          "word": "structure",
+          "start": 10.2,
+          "end": 10.88,
+          "global_start": 94.761,
+          "global_end": 95.441
+        },
+        {
+          "word": "of",
+          "start": 10.88,
+          "end": 11.08,
+          "global_start": 95.441,
+          "global_end": 95.641
+        },
+        {
+          "word": "fungal",
+          "start": 11.08,
+          "end": 11.5,
+          "global_start": 95.641,
+          "global_end": 96.061
+        },
+        {
+          "word": "melanin.",
+          "start": 11.5,
+          "end": 11.98,
+          "global_start": 96.061,
+          "global_end": 96.541
+        },
+        {
+          "word": "Exposed",
+          "start": 12.76,
+          "end": 13.22,
+          "global_start": 97.321,
+          "global_end": 97.781
+        },
+        {
+          "word": "melanin",
+          "start": 13.22,
+          "end": 13.8,
+          "global_start": 97.781,
+          "global_end": 98.361
+        },
+        {
+          "word": "boosted",
+          "start": 13.8,
+          "end": 14.06,
+          "global_start": 98.361,
+          "global_end": 98.621
+        },
+        {
+          "word": "electron",
+          "start": 14.06,
+          "end": 14.52,
+          "global_start": 98.621,
+          "global_end": 99.081
+        },
+        {
+          "word": "transfer",
+          "start": 14.52,
+          "end": 15.2,
+          "global_start": 99.081,
+          "global_end": 99.761
+        },
+        {
+          "word": "rates",
+          "start": 15.2,
+          "end": 15.52,
+          "global_start": 99.761,
+          "global_end": 100.081
+        },
+        {
+          "word": "roughly",
+          "start": 15.52,
+          "end": 15.96,
+          "global_start": 100.081,
+          "global_end": 100.521
+        },
+        {
+          "word": "fourfold",
+          "start": 15.96,
+          "end": 16.68,
+          "global_start": 100.521,
+          "global_end": 101.241
+        },
+        {
+          "word": "in",
+          "start": 16.68,
+          "end": 16.96,
+          "global_start": 101.241,
+          "global_end": 101.521
+        },
+        {
+          "word": "biochemical",
+          "start": 16.96,
+          "end": 17.44,
+          "global_start": 101.521,
+          "global_end": 102.001
+        },
+        {
+          "word": "NAD",
+          "start": 17.44,
+          "end": 18.06,
+          "global_start": 102.001,
+          "global_end": 102.621
+        },
+        {
+          "word": "oxidation",
+          "start": 18.06,
+          "end": 18.8,
+          "global_start": 102.621,
+          "global_end": 103.361
+        },
+        {
+          "word": "assays.",
+          "start": 18.8,
+          "end": 19.26,
+          "global_start": 103.361,
+          "global_end": 103.821
+        },
+        {
+          "word": "Under",
+          "start": 20.14,
+          "end": 20.34,
+          "global_start": 104.701,
+          "global_end": 104.901
+        },
+        {
+          "word": "intense",
+          "start": 20.34,
+          "end": 20.68,
+          "global_start": 104.901,
+          "global_end": 105.241
+        },
+        {
+          "word": "gamma",
+          "start": 20.68,
+          "end": 21.12,
+          "global_start": 105.241,
+          "global_end": 105.681
+        },
+        {
+          "word": "fields,",
+          "start": 21.12,
+          "end": 21.58,
+          "global_start": 105.681,
+          "global_end": 106.141
+        },
+        {
+          "word": "melanized",
+          "start": 22.32,
+          "end": 22.78,
+          "global_start": 106.881,
+          "global_end": 107.341
+        },
+        {
+          "word": "cells",
+          "start": 22.78,
+          "end": 23.08,
+          "global_start": 107.341,
+          "global_end": 107.641
+        },
+        {
+          "word": "accumulated",
+          "start": 23.08,
+          "end": 23.66,
+          "global_start": 107.641,
+          "global_end": 108.221
+        },
+        {
+          "word": "more",
+          "start": 23.66,
+          "end": 24.3,
+          "global_start": 108.221,
+          "global_end": 108.861
+        },
+        {
+          "word": "biomass",
+          "start": 24.3,
+          "end": 24.72,
+          "global_start": 108.861,
+          "global_end": 109.281
+        },
+        {
+          "word": "than",
+          "start": 24.72,
+          "end": 25.76,
+          "global_start": 109.281,
+          "global_end": 110.321
+        },
+        {
+          "word": "genetically",
+          "start": 25.76,
+          "end": 26.24,
+          "global_start": 110.321,
+          "global_end": 110.801
+        },
+        {
+          "word": "identical",
+          "start": 26.24,
+          "end": 27.18,
+          "global_start": 110.801,
+          "global_end": 111.741
+        },
+        {
+          "word": "albino",
+          "start": 27.18,
+          "end": 27.72,
+          "global_start": 111.741,
+          "global_end": 112.281
+        },
+        {
+          "word": "mutants",
+          "start": 27.72,
+          "end": 28.14,
+          "global_start": 112.281,
+          "global_end": 112.701
+        },
+        {
+          "word": "lacking",
+          "start": 28.14,
+          "end": 28.62,
+          "global_start": 112.701,
+          "global_end": 113.181
+        },
+        {
+          "word": "melanin.",
+          "start": 28.62,
+          "end": 29.2,
+          "global_start": 113.181,
+          "global_end": 113.761
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_5.wav",
+      "start_sec": 114.177,
+      "end_sec": 138.993,
+      "duration_sec": 24.816,
+      "narration": "Scientists are careful to clarify that these fungi do not survive on radiation alone like green plants live on sunlight. They still require carbon nutrients from decaying wood, dust, or organic films on concrete walls. However, radiation appears to supplement metabolic ATP production when melanin captures high-energy Compton electrons.",
+      "segments": [
+        {
+          "text": "Scientists are careful to clarify that these fungi do not survive on radiation alone,",
+          "start": 0.0,
+          "end": 5.02,
+          "global_start": 114.177,
+          "global_end": 119.197
+        },
+        {
+          "text": "like green plants live on sunlight. They still require carbon nutrients from decaying wood,",
+          "start": 5.44,
+          "end": 11.2,
+          "global_start": 119.617,
+          "global_end": 125.377
+        },
+        {
+          "text": "dust, or organic films on concrete walls. However, radiation appears to supplement metabolic",
+          "start": 11.7,
+          "end": 18.88,
+          "global_start": 125.877,
+          "global_end": 133.057
+        },
+        {
+          "text": "ATP production when melanin captures high-energy Compton electrons.",
+          "start": 18.88,
+          "end": 23.78,
+          "global_start": 133.057,
+          "global_end": 137.957
+        }
+      ],
+      "words": [
+        {
+          "word": "Scientists",
+          "start": 0.0,
+          "end": 0.32,
+          "global_start": 114.177,
+          "global_end": 114.497
+        },
+        {
+          "word": "are",
+          "start": 0.32,
+          "end": 0.78,
+          "global_start": 114.497,
+          "global_end": 114.957
+        },
+        {
+          "word": "careful",
+          "start": 0.78,
+          "end": 1.18,
+          "global_start": 114.957,
+          "global_end": 115.357
+        },
+        {
+          "word": "to",
+          "start": 1.18,
+          "end": 1.38,
+          "global_start": 115.357,
+          "global_end": 115.557
+        },
+        {
+          "word": "clarify",
+          "start": 1.38,
+          "end": 1.68,
+          "global_start": 115.557,
+          "global_end": 115.857
+        },
+        {
+          "word": "that",
+          "start": 1.68,
+          "end": 2.16,
+          "global_start": 115.857,
+          "global_end": 116.337
+        },
+        {
+          "word": "these",
+          "start": 2.16,
+          "end": 2.4,
+          "global_start": 116.337,
+          "global_end": 116.577
+        },
+        {
+          "word": "fungi",
+          "start": 2.4,
+          "end": 2.66,
+          "global_start": 116.577,
+          "global_end": 116.837
+        },
+        {
+          "word": "do",
+          "start": 2.66,
+          "end": 3.04,
+          "global_start": 116.837,
+          "global_end": 117.217
+        },
+        {
+          "word": "not",
+          "start": 3.04,
+          "end": 3.2,
+          "global_start": 117.217,
+          "global_end": 117.377
+        },
+        {
+          "word": "survive",
+          "start": 3.2,
+          "end": 3.58,
+          "global_start": 117.377,
+          "global_end": 117.757
+        },
+        {
+          "word": "on",
+          "start": 3.58,
+          "end": 4.0,
+          "global_start": 117.757,
+          "global_end": 118.177
+        },
+        {
+          "word": "radiation",
+          "start": 4.0,
+          "end": 4.4,
+          "global_start": 118.177,
+          "global_end": 118.577
+        },
+        {
+          "word": "alone,",
+          "start": 4.4,
+          "end": 5.02,
+          "global_start": 118.577,
+          "global_end": 119.197
+        },
+        {
+          "word": "like",
+          "start": 5.44,
+          "end": 5.56,
+          "global_start": 119.617,
+          "global_end": 119.737
+        },
+        {
+          "word": "green",
+          "start": 5.56,
+          "end": 5.86,
+          "global_start": 119.737,
+          "global_end": 120.037
+        },
+        {
+          "word": "plants",
+          "start": 5.86,
+          "end": 6.46,
+          "global_start": 120.037,
+          "global_end": 120.637
+        },
+        {
+          "word": "live",
+          "start": 6.46,
+          "end": 6.66,
+          "global_start": 120.637,
+          "global_end": 120.837
+        },
+        {
+          "word": "on",
+          "start": 6.66,
+          "end": 7.0,
+          "global_start": 120.837,
+          "global_end": 121.177
+        },
+        {
+          "word": "sunlight.",
+          "start": 7.0,
+          "end": 7.26,
+          "global_start": 121.177,
+          "global_end": 121.437
+        },
+        {
+          "word": "They",
+          "start": 8.14,
+          "end": 8.36,
+          "global_start": 122.317,
+          "global_end": 122.537
+        },
+        {
+          "word": "still",
+          "start": 8.36,
+          "end": 8.56,
+          "global_start": 122.537,
+          "global_end": 122.737
+        },
+        {
+          "word": "require",
+          "start": 8.56,
+          "end": 9.0,
+          "global_start": 122.737,
+          "global_end": 123.177
+        },
+        {
+          "word": "carbon",
+          "start": 9.0,
+          "end": 9.46,
+          "global_start": 123.177,
+          "global_end": 123.637
+        },
+        {
+          "word": "nutrients",
+          "start": 9.46,
+          "end": 9.94,
+          "global_start": 123.637,
+          "global_end": 124.117
+        },
+        {
+          "word": "from",
+          "start": 9.94,
+          "end": 10.42,
+          "global_start": 124.117,
+          "global_end": 124.597
+        },
+        {
+          "word": "decaying",
+          "start": 10.42,
+          "end": 10.7,
+          "global_start": 124.597,
+          "global_end": 124.877
+        },
+        {
+          "word": "wood,",
+          "start": 10.7,
+          "end": 11.2,
+          "global_start": 124.877,
+          "global_end": 125.377
+        },
+        {
+          "word": "dust,",
+          "start": 11.7,
+          "end": 11.94,
+          "global_start": 125.877,
+          "global_end": 126.117
+        },
+        {
+          "word": "or",
+          "start": 12.42,
+          "end": 12.66,
+          "global_start": 126.597,
+          "global_end": 126.837
+        },
+        {
+          "word": "organic",
+          "start": 12.66,
+          "end": 13.12,
+          "global_start": 126.837,
+          "global_end": 127.297
+        },
+        {
+          "word": "films",
+          "start": 13.12,
+          "end": 13.56,
+          "global_start": 127.297,
+          "global_end": 127.737
+        },
+        {
+          "word": "on",
+          "start": 13.56,
+          "end": 13.94,
+          "global_start": 127.737,
+          "global_end": 128.117
+        },
+        {
+          "word": "concrete",
+          "start": 13.94,
+          "end": 14.38,
+          "global_start": 128.117,
+          "global_end": 128.557
+        },
+        {
+          "word": "walls.",
+          "start": 14.38,
+          "end": 14.8,
+          "global_start": 128.557,
+          "global_end": 128.977
+        },
+        {
+          "word": "However,",
+          "start": 16.2,
+          "end": 16.21,
+          "global_start": 130.377,
+          "global_end": 130.387
+        },
+        {
+          "word": "radiation",
+          "start": 16.5,
+          "end": 17.06,
+          "global_start": 130.677,
+          "global_end": 131.237
+        },
+        {
+          "word": "appears",
+          "start": 17.06,
+          "end": 17.68,
+          "global_start": 131.237,
+          "global_end": 131.857
+        },
+        {
+          "word": "to",
+          "start": 17.68,
+          "end": 17.96,
+          "global_start": 131.857,
+          "global_end": 132.137
+        },
+        {
+          "word": "supplement",
+          "start": 17.96,
+          "end": 18.42,
+          "global_start": 132.137,
+          "global_end": 132.597
+        },
+        {
+          "word": "metabolic",
+          "start": 18.42,
+          "end": 18.88,
+          "global_start": 132.597,
+          "global_end": 133.057
+        },
+        {
+          "word": "ATP",
+          "start": 18.88,
+          "end": 19.52,
+          "global_start": 133.057,
+          "global_end": 133.697
+        },
+        {
+          "word": "production",
+          "start": 19.52,
+          "end": 20.28,
+          "global_start": 133.697,
+          "global_end": 134.457
+        },
+        {
+          "word": "when",
+          "start": 20.28,
+          "end": 21.02,
+          "global_start": 134.457,
+          "global_end": 135.197
+        },
+        {
+          "word": "melanin",
+          "start": 21.02,
+          "end": 21.5,
+          "global_start": 135.197,
+          "global_end": 135.677
+        },
+        {
+          "word": "captures",
+          "start": 21.5,
+          "end": 22.02,
+          "global_start": 135.677,
+          "global_end": 136.197
+        },
+        {
+          "word": "high",
+          "start": 22.02,
+          "end": 22.5,
+          "global_start": 136.197,
+          "global_end": 136.677
+        },
+        {
+          "word": "-energy",
+          "start": 22.5,
+          "end": 22.92,
+          "global_start": 136.677,
+          "global_end": 137.097
+        },
+        {
+          "word": "Compton",
+          "start": 22.92,
+          "end": 23.44,
+          "global_start": 137.097,
+          "global_end": 137.617
+        },
+        {
+          "word": "electrons.",
+          "start": 23.44,
+          "end": 23.78,
+          "global_start": 137.617,
+          "global_end": 137.957
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_6.wav",
+      "start_sec": 138.993,
+      "end_sec": 166.412,
+      "duration_sec": 27.419,
+      "narration": "Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet energies. Melanin is a disordered polymer of tightly packed aromatic rings capable of dissipating high-energy gamma photons safely into harmless heat and free electrons. That broad chemical resilience explains why melanized fungi also survive high-altitude mountain peaks and polar deserts.",
+      "segments": [
+        {
+          "text": "Chlorophyll captures narrow visible red and blue wavelengths of light, failing above ultraviolet",
+          "start": 0.0,
+          "end": 5.66,
+          "global_start": 138.993,
+          "global_end": 144.653
+        },
+        {
+          "text": "energies.",
+          "start": 5.66,
+          "end": 6.52,
+          "global_start": 144.653,
+          "global_end": 145.513
+        },
+        {
+          "text": "Melanin is a disordered polymer of tightly packed aromatic rings, capable of dissipating",
+          "start": 7.36,
+          "end": 13.1,
+          "global_start": 146.353,
+          "global_end": 152.093
+        },
+        {
+          "text": "high-energy gamma photons safely into harmless heat and free electrons.",
+          "start": 13.1,
+          "end": 17.72,
+          "global_start": 152.093,
+          "global_end": 156.713
+        },
+        {
+          "text": "That broad chemical resilience explains why melanized fungi also survive high-altitude",
+          "start": 18.82,
+          "end": 24.78,
+          "global_start": 157.813,
+          "global_end": 163.773
+        },
+        {
+          "text": "mountain peaks and polar deserts.",
+          "start": 24.78,
+          "end": 26.82,
+          "global_start": 163.773,
+          "global_end": 165.813
+        }
+      ],
+      "words": [
+        {
+          "word": "Chlorophyll",
+          "start": 0.0,
+          "end": 0.6,
+          "global_start": 138.993,
+          "global_end": 139.593
+        },
+        {
+          "word": "captures",
+          "start": 0.6,
+          "end": 1.0,
+          "global_start": 139.593,
+          "global_end": 139.993
+        },
+        {
+          "word": "narrow",
+          "start": 1.0,
+          "end": 1.42,
+          "global_start": 139.993,
+          "global_end": 140.413
+        },
+        {
+          "word": "visible",
+          "start": 1.42,
+          "end": 1.8,
+          "global_start": 140.413,
+          "global_end": 140.793
+        },
+        {
+          "word": "red",
+          "start": 1.8,
+          "end": 2.3,
+          "global_start": 140.793,
+          "global_end": 141.293
+        },
+        {
+          "word": "and",
+          "start": 2.3,
+          "end": 2.6,
+          "global_start": 141.293,
+          "global_end": 141.593
+        },
+        {
+          "word": "blue",
+          "start": 2.6,
+          "end": 2.8,
+          "global_start": 141.593,
+          "global_end": 141.793
+        },
+        {
+          "word": "wavelengths",
+          "start": 2.8,
+          "end": 3.3,
+          "global_start": 141.793,
+          "global_end": 142.293
+        },
+        {
+          "word": "of",
+          "start": 3.3,
+          "end": 3.64,
+          "global_start": 142.293,
+          "global_end": 142.633
+        },
+        {
+          "word": "light,",
+          "start": 3.64,
+          "end": 3.92,
+          "global_start": 142.633,
+          "global_end": 142.913
+        },
+        {
+          "word": "failing",
+          "start": 4.5,
+          "end": 4.8,
+          "global_start": 143.493,
+          "global_end": 143.793
+        },
+        {
+          "word": "above",
+          "start": 4.8,
+          "end": 5.12,
+          "global_start": 143.793,
+          "global_end": 144.113
+        },
+        {
+          "word": "ultraviolet",
+          "start": 5.12,
+          "end": 5.66,
+          "global_start": 144.113,
+          "global_end": 144.653
+        },
+        {
+          "word": "energies.",
+          "start": 5.66,
+          "end": 6.52,
+          "global_start": 144.653,
+          "global_end": 145.513
+        },
+        {
+          "word": "Melanin",
+          "start": 7.36,
+          "end": 7.84,
+          "global_start": 146.353,
+          "global_end": 146.833
+        },
+        {
+          "word": "is",
+          "start": 7.84,
+          "end": 8.14,
+          "global_start": 146.833,
+          "global_end": 147.133
+        },
+        {
+          "word": "a",
+          "start": 8.14,
+          "end": 8.26,
+          "global_start": 147.133,
+          "global_end": 147.253
+        },
+        {
+          "word": "disordered",
+          "start": 8.26,
+          "end": 8.66,
+          "global_start": 147.253,
+          "global_end": 147.653
+        },
+        {
+          "word": "polymer",
+          "start": 8.66,
+          "end": 9.1,
+          "global_start": 147.653,
+          "global_end": 148.093
+        },
+        {
+          "word": "of",
+          "start": 9.1,
+          "end": 9.52,
+          "global_start": 148.093,
+          "global_end": 148.513
+        },
+        {
+          "word": "tightly",
+          "start": 9.52,
+          "end": 9.78,
+          "global_start": 148.513,
+          "global_end": 148.773
+        },
+        {
+          "word": "packed",
+          "start": 9.78,
+          "end": 10.3,
+          "global_start": 148.773,
+          "global_end": 149.293
+        },
+        {
+          "word": "aromatic",
+          "start": 10.3,
+          "end": 10.58,
+          "global_start": 149.293,
+          "global_end": 149.573
+        },
+        {
+          "word": "rings,",
+          "start": 10.58,
+          "end": 11.3,
+          "global_start": 149.573,
+          "global_end": 150.293
+        },
+        {
+          "word": "capable",
+          "start": 11.96,
+          "end": 12.24,
+          "global_start": 150.953,
+          "global_end": 151.233
+        },
+        {
+          "word": "of",
+          "start": 12.24,
+          "end": 12.5,
+          "global_start": 151.233,
+          "global_end": 151.493
+        },
+        {
+          "word": "dissipating",
+          "start": 12.5,
+          "end": 13.1,
+          "global_start": 151.493,
+          "global_end": 152.093
+        },
+        {
+          "word": "high",
+          "start": 13.1,
+          "end": 13.38,
+          "global_start": 152.093,
+          "global_end": 152.373
+        },
+        {
+          "word": "-energy",
+          "start": 13.38,
+          "end": 13.74,
+          "global_start": 152.373,
+          "global_end": 152.733
+        },
+        {
+          "word": "gamma",
+          "start": 13.74,
+          "end": 14.1,
+          "global_start": 152.733,
+          "global_end": 153.093
+        },
+        {
+          "word": "photons",
+          "start": 14.1,
+          "end": 14.56,
+          "global_start": 153.093,
+          "global_end": 153.553
+        },
+        {
+          "word": "safely",
+          "start": 14.56,
+          "end": 15.26,
+          "global_start": 153.553,
+          "global_end": 154.253
+        },
+        {
+          "word": "into",
+          "start": 15.26,
+          "end": 15.86,
+          "global_start": 154.253,
+          "global_end": 154.853
+        },
+        {
+          "word": "harmless",
+          "start": 15.86,
+          "end": 16.34,
+          "global_start": 154.853,
+          "global_end": 155.333
+        },
+        {
+          "word": "heat",
+          "start": 16.34,
+          "end": 16.78,
+          "global_start": 155.333,
+          "global_end": 155.773
+        },
+        {
+          "word": "and",
+          "start": 16.78,
+          "end": 17.0,
+          "global_start": 155.773,
+          "global_end": 155.993
+        },
+        {
+          "word": "free",
+          "start": 17.0,
+          "end": 17.2,
+          "global_start": 155.993,
+          "global_end": 156.193
+        },
+        {
+          "word": "electrons.",
+          "start": 17.2,
+          "end": 17.72,
+          "global_start": 156.193,
+          "global_end": 156.713
+        },
+        {
+          "word": "That",
+          "start": 18.82,
+          "end": 18.92,
+          "global_start": 157.813,
+          "global_end": 157.913
+        },
+        {
+          "word": "broad",
+          "start": 18.92,
+          "end": 19.18,
+          "global_start": 157.913,
+          "global_end": 158.173
+        },
+        {
+          "word": "chemical",
+          "start": 19.18,
+          "end": 19.66,
+          "global_start": 158.173,
+          "global_end": 158.653
+        },
+        {
+          "word": "resilience",
+          "start": 19.66,
+          "end": 20.08,
+          "global_start": 158.653,
+          "global_end": 159.073
+        },
+        {
+          "word": "explains",
+          "start": 20.08,
+          "end": 21.12,
+          "global_start": 159.073,
+          "global_end": 160.113
+        },
+        {
+          "word": "why",
+          "start": 21.12,
+          "end": 21.6,
+          "global_start": 160.113,
+          "global_end": 160.593
+        },
+        {
+          "word": "melanized",
+          "start": 21.6,
+          "end": 22.28,
+          "global_start": 160.593,
+          "global_end": 161.273
+        },
+        {
+          "word": "fungi",
+          "start": 22.28,
+          "end": 22.54,
+          "global_start": 161.273,
+          "global_end": 161.533
+        },
+        {
+          "word": "also",
+          "start": 22.54,
+          "end": 23.28,
+          "global_start": 161.533,
+          "global_end": 162.273
+        },
+        {
+          "word": "survive",
+          "start": 23.28,
+          "end": 23.72,
+          "global_start": 162.273,
+          "global_end": 162.713
+        },
+        {
+          "word": "high",
+          "start": 23.72,
+          "end": 24.16,
+          "global_start": 162.713,
+          "global_end": 163.153
+        },
+        {
+          "word": "-altitude",
+          "start": 24.16,
+          "end": 24.78,
+          "global_start": 163.153,
+          "global_end": 163.773
+        },
+        {
+          "word": "mountain",
+          "start": 24.78,
+          "end": 25.3,
+          "global_start": 163.773,
+          "global_end": 164.293
+        },
+        {
+          "word": "peaks",
+          "start": 25.3,
+          "end": 25.64,
+          "global_start": 164.293,
+          "global_end": 164.633
+        },
+        {
+          "word": "and",
+          "start": 25.64,
+          "end": 26.06,
+          "global_start": 164.633,
+          "global_end": 165.053
+        },
+        {
+          "word": "polar",
+          "start": 26.06,
+          "end": 26.34,
+          "global_start": 165.053,
+          "global_end": 165.333
+        },
+        {
+          "word": "deserts.",
+          "start": 26.34,
+          "end": 26.82,
+          "global_start": 165.333,
+          "global_end": 165.813
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_7.wav",
+      "start_sec": 166.412,
+      "end_sec": 194.962,
+      "duration_sec": 28.55,
+      "narration": "Fossil records across the Cretaceous-Paleogene boundary 66 million years ago show a dramatic spike in dark fungal spores immediately after asteroid impact winter. Later geological strata show dark melanized fungi proliferating during epochs of elevated cosmic radiation when Earth\u2019s magnetic field weakened. Melanin has repeatedly helped microbial lineages outlast planetary crises.",
+      "segments": [
+        {
+          "text": "Fossil records across the Cretaceous-Baleo gene boundary, 66 million years ago,",
+          "start": 0.0,
+          "end": 5.28,
+          "global_start": 166.412,
+          "global_end": 171.692
+        },
+        {
+          "text": "show a dramatic spike in dark fungal spores immediately after asteroid impact winter.",
+          "start": 5.56,
+          "end": 11.16,
+          "global_start": 171.972,
+          "global_end": 177.572
+        },
+        {
+          "text": "Later geological strata show dark, melanized fungi proliferating during epochs of elevated",
+          "start": 12.1,
+          "end": 17.88,
+          "global_start": 178.512,
+          "global_end": 184.292
+        },
+        {
+          "text": "cosmic radiation, when Earth's magnetic field weakened.",
+          "start": 17.88,
+          "end": 21.66,
+          "global_start": 184.292,
+          "global_end": 188.072
+        },
+        {
+          "text": "Melanin has repeatedly helped microbial lineages outlast planetary crises.",
+          "start": 21.66,
+          "end": 27.76,
+          "global_start": 188.072,
+          "global_end": 194.172
+        }
+      ],
+      "words": [
+        {
+          "word": "Fossil",
+          "start": 0.0,
+          "end": 0.44,
+          "global_start": 166.412,
+          "global_end": 166.852
+        },
+        {
+          "word": "records",
+          "start": 0.44,
+          "end": 0.64,
+          "global_start": 166.852,
+          "global_end": 167.052
+        },
+        {
+          "word": "across",
+          "start": 0.64,
+          "end": 1.14,
+          "global_start": 167.052,
+          "global_end": 167.552
+        },
+        {
+          "word": "the",
+          "start": 1.14,
+          "end": 1.42,
+          "global_start": 167.552,
+          "global_end": 167.832
+        },
+        {
+          "word": "Cretaceous",
+          "start": 1.42,
+          "end": 1.92,
+          "global_start": 167.832,
+          "global_end": 168.332
+        },
+        {
+          "word": "-Baleo",
+          "start": 1.92,
+          "end": 2.46,
+          "global_start": 168.332,
+          "global_end": 168.872
+        },
+        {
+          "word": "gene",
+          "start": 2.46,
+          "end": 2.68,
+          "global_start": 168.872,
+          "global_end": 169.092
+        },
+        {
+          "word": "boundary,",
+          "start": 2.68,
+          "end": 3.18,
+          "global_start": 169.092,
+          "global_end": 169.592
+        },
+        {
+          "word": "66",
+          "start": 3.74,
+          "end": 3.98,
+          "global_start": 170.152,
+          "global_end": 170.392
+        },
+        {
+          "word": "million",
+          "start": 3.98,
+          "end": 4.58,
+          "global_start": 170.392,
+          "global_end": 170.992
+        },
+        {
+          "word": "years",
+          "start": 4.58,
+          "end": 4.92,
+          "global_start": 170.992,
+          "global_end": 171.332
+        },
+        {
+          "word": "ago,",
+          "start": 4.92,
+          "end": 5.28,
+          "global_start": 171.332,
+          "global_end": 171.692
+        },
+        {
+          "word": "show",
+          "start": 5.56,
+          "end": 5.78,
+          "global_start": 171.972,
+          "global_end": 172.192
+        },
+        {
+          "word": "a",
+          "start": 5.78,
+          "end": 5.94,
+          "global_start": 172.192,
+          "global_end": 172.352
+        },
+        {
+          "word": "dramatic",
+          "start": 5.94,
+          "end": 6.36,
+          "global_start": 172.352,
+          "global_end": 172.772
+        },
+        {
+          "word": "spike",
+          "start": 6.36,
+          "end": 6.76,
+          "global_start": 172.772,
+          "global_end": 173.172
+        },
+        {
+          "word": "in",
+          "start": 6.76,
+          "end": 7.08,
+          "global_start": 173.172,
+          "global_end": 173.492
+        },
+        {
+          "word": "dark",
+          "start": 7.08,
+          "end": 7.32,
+          "global_start": 173.492,
+          "global_end": 173.732
+        },
+        {
+          "word": "fungal",
+          "start": 7.32,
+          "end": 7.86,
+          "global_start": 173.732,
+          "global_end": 174.272
+        },
+        {
+          "word": "spores",
+          "start": 7.86,
+          "end": 8.14,
+          "global_start": 174.272,
+          "global_end": 174.552
+        },
+        {
+          "word": "immediately",
+          "start": 8.14,
+          "end": 9.14,
+          "global_start": 174.552,
+          "global_end": 175.552
+        },
+        {
+          "word": "after",
+          "start": 9.14,
+          "end": 9.76,
+          "global_start": 175.552,
+          "global_end": 176.172
+        },
+        {
+          "word": "asteroid",
+          "start": 9.76,
+          "end": 10.38,
+          "global_start": 176.172,
+          "global_end": 176.792
+        },
+        {
+          "word": "impact",
+          "start": 10.38,
+          "end": 10.78,
+          "global_start": 176.792,
+          "global_end": 177.192
+        },
+        {
+          "word": "winter.",
+          "start": 10.78,
+          "end": 11.16,
+          "global_start": 177.192,
+          "global_end": 177.572
+        },
+        {
+          "word": "Later",
+          "start": 12.1,
+          "end": 12.3,
+          "global_start": 178.512,
+          "global_end": 178.712
+        },
+        {
+          "word": "geological",
+          "start": 12.3,
+          "end": 12.84,
+          "global_start": 178.712,
+          "global_end": 179.252
+        },
+        {
+          "word": "strata",
+          "start": 12.84,
+          "end": 13.54,
+          "global_start": 179.252,
+          "global_end": 179.952
+        },
+        {
+          "word": "show",
+          "start": 13.54,
+          "end": 14.08,
+          "global_start": 179.952,
+          "global_end": 180.492
+        },
+        {
+          "word": "dark,",
+          "start": 14.08,
+          "end": 14.46,
+          "global_start": 180.492,
+          "global_end": 180.872
+        },
+        {
+          "word": "melanized",
+          "start": 14.66,
+          "end": 15.1,
+          "global_start": 181.072,
+          "global_end": 181.512
+        },
+        {
+          "word": "fungi",
+          "start": 15.1,
+          "end": 15.44,
+          "global_start": 181.512,
+          "global_end": 181.852
+        },
+        {
+          "word": "proliferating",
+          "start": 15.44,
+          "end": 16.42,
+          "global_start": 181.852,
+          "global_end": 182.832
+        },
+        {
+          "word": "during",
+          "start": 16.42,
+          "end": 16.66,
+          "global_start": 182.832,
+          "global_end": 183.072
+        },
+        {
+          "word": "epochs",
+          "start": 16.66,
+          "end": 17.32,
+          "global_start": 183.072,
+          "global_end": 183.732
+        },
+        {
+          "word": "of",
+          "start": 17.32,
+          "end": 17.4,
+          "global_start": 183.732,
+          "global_end": 183.812
+        },
+        {
+          "word": "elevated",
+          "start": 17.4,
+          "end": 17.88,
+          "global_start": 183.812,
+          "global_end": 184.292
+        },
+        {
+          "word": "cosmic",
+          "start": 17.88,
+          "end": 18.32,
+          "global_start": 184.292,
+          "global_end": 184.732
+        },
+        {
+          "word": "radiation,",
+          "start": 18.32,
+          "end": 19.04,
+          "global_start": 184.732,
+          "global_end": 185.452
+        },
+        {
+          "word": "when",
+          "start": 19.86,
+          "end": 19.96,
+          "global_start": 186.272,
+          "global_end": 186.372
+        },
+        {
+          "word": "Earth's",
+          "start": 19.96,
+          "end": 20.44,
+          "global_start": 186.372,
+          "global_end": 186.852
+        },
+        {
+          "word": "magnetic",
+          "start": 20.44,
+          "end": 20.74,
+          "global_start": 186.852,
+          "global_end": 187.152
+        },
+        {
+          "word": "field",
+          "start": 20.74,
+          "end": 21.24,
+          "global_start": 187.152,
+          "global_end": 187.652
+        },
+        {
+          "word": "weakened.",
+          "start": 21.24,
+          "end": 21.66,
+          "global_start": 187.652,
+          "global_end": 188.072
+        },
+        {
+          "word": "Melanin",
+          "start": 21.66,
+          "end": 23.04,
+          "global_start": 188.072,
+          "global_end": 189.452
+        },
+        {
+          "word": "has",
+          "start": 23.04,
+          "end": 23.24,
+          "global_start": 189.452,
+          "global_end": 189.652
+        },
+        {
+          "word": "repeatedly",
+          "start": 23.24,
+          "end": 23.8,
+          "global_start": 189.652,
+          "global_end": 190.212
+        },
+        {
+          "word": "helped",
+          "start": 23.8,
+          "end": 24.24,
+          "global_start": 190.212,
+          "global_end": 190.652
+        },
+        {
+          "word": "microbial",
+          "start": 24.24,
+          "end": 24.8,
+          "global_start": 190.652,
+          "global_end": 191.212
+        },
+        {
+          "word": "lineages",
+          "start": 24.8,
+          "end": 25.58,
+          "global_start": 191.212,
+          "global_end": 191.992
+        },
+        {
+          "word": "outlast",
+          "start": 25.58,
+          "end": 26.56,
+          "global_start": 191.992,
+          "global_end": 192.972
+        },
+        {
+          "word": "planetary",
+          "start": 26.56,
+          "end": 27.16,
+          "global_start": 192.972,
+          "global_end": 193.572
+        },
+        {
+          "word": "crises.",
+          "start": 27.16,
+          "end": 27.76,
+          "global_start": 193.572,
+          "global_end": 194.172
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_8.wav",
+      "start_sec": 194.962,
+      "end_sec": 225.133,
+      "duration_sec": 30.171,
+      "narration": "In December 2018 and 2019, researchers sent Cladosporium sphaerospermum samples to the International Space Station to measure cosmic ray shielding. Over 30 days in low-Earth orbit, a thin 1.7-millimeter fungal biofilm reduced measured ionizing radiation beneath the petri dish by roughly 2.17 percent. While modest, the experiment proved live self-replicating cultures grow safely in microgravity.",
+      "segments": [
+        {
+          "text": "In December 2018 and 2019,",
+          "start": 0.0,
+          "end": 2.94,
+          "global_start": 194.962,
+          "global_end": 197.902
+        },
+        {
+          "text": "researchers sent cladosporiums pharospermum samples",
+          "start": 3.32,
+          "end": 6.08,
+          "global_start": 198.282,
+          "global_end": 201.042
+        },
+        {
+          "text": "to the International Space Station",
+          "start": 6.08,
+          "end": 7.84,
+          "global_start": 201.042,
+          "global_end": 202.802
+        },
+        {
+          "text": "to measure cosmic ray shielding.",
+          "start": 8.48,
+          "end": 10.0,
+          "global_start": 203.442,
+          "global_end": 204.962
+        },
+        {
+          "text": "Over 30 days in low-Earth orbit,",
+          "start": 10.82,
+          "end": 12.62,
+          "global_start": 205.782,
+          "global_end": 207.582
+        },
+        {
+          "text": "a thin 1.7-millimeter fungal biofilm",
+          "start": 13.12,
+          "end": 15.98,
+          "global_start": 208.082,
+          "global_end": 210.942
+        },
+        {
+          "text": "reduced measured ionizing radiation beneath the petri dish",
+          "start": 16.52,
+          "end": 19.68,
+          "global_start": 211.482,
+          "global_end": 214.642
+        },
+        {
+          "text": "by roughly 2.17%.",
+          "start": 20.32,
+          "end": 22.52,
+          "global_start": 215.282,
+          "global_end": 217.482
+        },
+        {
+          "text": "While modest, the experiment proved live,",
+          "start": 23.12,
+          "end": 25.64,
+          "global_start": 218.082,
+          "global_end": 220.602
+        },
+        {
+          "text": "self-replicating cultures grow safely in microgravity.",
+          "start": 25.64,
+          "end": 29.6,
+          "global_start": 220.602,
+          "global_end": 224.562
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 194.962,
+          "global_end": 195.042
+        },
+        {
+          "word": "December",
+          "start": 0.08,
+          "end": 0.32,
+          "global_start": 195.042,
+          "global_end": 195.282
+        },
+        {
+          "word": "2018",
+          "start": 0.32,
+          "end": 1.0,
+          "global_start": 195.282,
+          "global_end": 195.962
+        },
+        {
+          "word": "and",
+          "start": 1.0,
+          "end": 1.76,
+          "global_start": 195.962,
+          "global_end": 196.722
+        },
+        {
+          "word": "2019,",
+          "start": 1.76,
+          "end": 2.94,
+          "global_start": 196.722,
+          "global_end": 197.902
+        },
+        {
+          "word": "researchers",
+          "start": 3.32,
+          "end": 3.82,
+          "global_start": 198.282,
+          "global_end": 198.782
+        },
+        {
+          "word": "sent",
+          "start": 3.82,
+          "end": 4.3,
+          "global_start": 198.782,
+          "global_end": 199.262
+        },
+        {
+          "word": "cladosporiums",
+          "start": 4.3,
+          "end": 5.28,
+          "global_start": 199.262,
+          "global_end": 200.242
+        },
+        {
+          "word": "pharospermum",
+          "start": 5.28,
+          "end": 5.86,
+          "global_start": 200.242,
+          "global_end": 200.822
+        },
+        {
+          "word": "samples",
+          "start": 5.86,
+          "end": 6.08,
+          "global_start": 200.822,
+          "global_end": 201.042
+        },
+        {
+          "word": "to",
+          "start": 6.08,
+          "end": 6.52,
+          "global_start": 201.042,
+          "global_end": 201.482
+        },
+        {
+          "word": "the",
+          "start": 6.52,
+          "end": 6.6,
+          "global_start": 201.482,
+          "global_end": 201.562
+        },
+        {
+          "word": "International",
+          "start": 6.6,
+          "end": 6.94,
+          "global_start": 201.562,
+          "global_end": 201.902
+        },
+        {
+          "word": "Space",
+          "start": 6.94,
+          "end": 7.4,
+          "global_start": 201.902,
+          "global_end": 202.362
+        },
+        {
+          "word": "Station",
+          "start": 7.4,
+          "end": 7.84,
+          "global_start": 202.362,
+          "global_end": 202.802
+        },
+        {
+          "word": "to",
+          "start": 8.16,
+          "end": 8.56,
+          "global_start": 203.122,
+          "global_end": 203.522
+        },
+        {
+          "word": "measure",
+          "start": 8.56,
+          "end": 8.78,
+          "global_start": 203.522,
+          "global_end": 203.742
+        },
+        {
+          "word": "cosmic",
+          "start": 8.78,
+          "end": 9.16,
+          "global_start": 203.742,
+          "global_end": 204.122
+        },
+        {
+          "word": "ray",
+          "start": 9.16,
+          "end": 9.56,
+          "global_start": 204.122,
+          "global_end": 204.522
+        },
+        {
+          "word": "shielding.",
+          "start": 9.56,
+          "end": 10.0,
+          "global_start": 204.522,
+          "global_end": 204.962
+        },
+        {
+          "word": "Over",
+          "start": 10.82,
+          "end": 10.92,
+          "global_start": 205.782,
+          "global_end": 205.882
+        },
+        {
+          "word": "30",
+          "start": 10.92,
+          "end": 11.24,
+          "global_start": 205.882,
+          "global_end": 206.202
+        },
+        {
+          "word": "days",
+          "start": 11.24,
+          "end": 11.52,
+          "global_start": 206.202,
+          "global_end": 206.482
+        },
+        {
+          "word": "in",
+          "start": 11.52,
+          "end": 11.78,
+          "global_start": 206.482,
+          "global_end": 206.742
+        },
+        {
+          "word": "low",
+          "start": 11.78,
+          "end": 11.98,
+          "global_start": 206.742,
+          "global_end": 206.942
+        },
+        {
+          "word": "-Earth",
+          "start": 11.98,
+          "end": 12.22,
+          "global_start": 206.942,
+          "global_end": 207.182
+        },
+        {
+          "word": "orbit,",
+          "start": 12.22,
+          "end": 12.62,
+          "global_start": 207.182,
+          "global_end": 207.582
+        },
+        {
+          "word": "a",
+          "start": 13.12,
+          "end": 13.18,
+          "global_start": 208.082,
+          "global_end": 208.142
+        },
+        {
+          "word": "thin",
+          "start": 13.18,
+          "end": 13.38,
+          "global_start": 208.142,
+          "global_end": 208.342
+        },
+        {
+          "word": "1",
+          "start": 13.38,
+          "end": 13.78,
+          "global_start": 208.342,
+          "global_end": 208.742
+        },
+        {
+          "word": ".7",
+          "start": 13.78,
+          "end": 14.48,
+          "global_start": 208.742,
+          "global_end": 209.442
+        },
+        {
+          "word": "-millimeter",
+          "start": 14.48,
+          "end": 14.98,
+          "global_start": 209.442,
+          "global_end": 209.942
+        },
+        {
+          "word": "fungal",
+          "start": 14.98,
+          "end": 15.38,
+          "global_start": 209.942,
+          "global_end": 210.342
+        },
+        {
+          "word": "biofilm",
+          "start": 15.38,
+          "end": 15.98,
+          "global_start": 210.342,
+          "global_end": 210.942
+        },
+        {
+          "word": "reduced",
+          "start": 16.32,
+          "end": 16.72,
+          "global_start": 211.282,
+          "global_end": 211.682
+        },
+        {
+          "word": "measured",
+          "start": 16.72,
+          "end": 17.14,
+          "global_start": 211.682,
+          "global_end": 212.102
+        },
+        {
+          "word": "ionizing",
+          "start": 17.14,
+          "end": 17.88,
+          "global_start": 212.102,
+          "global_end": 212.842
+        },
+        {
+          "word": "radiation",
+          "start": 17.88,
+          "end": 18.2,
+          "global_start": 212.842,
+          "global_end": 213.162
+        },
+        {
+          "word": "beneath",
+          "start": 18.2,
+          "end": 18.96,
+          "global_start": 213.162,
+          "global_end": 213.922
+        },
+        {
+          "word": "the",
+          "start": 18.96,
+          "end": 19.14,
+          "global_start": 213.922,
+          "global_end": 214.102
+        },
+        {
+          "word": "petri",
+          "start": 19.14,
+          "end": 19.48,
+          "global_start": 214.102,
+          "global_end": 214.442
+        },
+        {
+          "word": "dish",
+          "start": 19.48,
+          "end": 19.68,
+          "global_start": 214.442,
+          "global_end": 214.642
+        },
+        {
+          "word": "by",
+          "start": 20.0,
+          "end": 20.4,
+          "global_start": 214.962,
+          "global_end": 215.362
+        },
+        {
+          "word": "roughly",
+          "start": 20.4,
+          "end": 20.7,
+          "global_start": 215.362,
+          "global_end": 215.662
+        },
+        {
+          "word": "2",
+          "start": 20.7,
+          "end": 21.0,
+          "global_start": 215.662,
+          "global_end": 215.962
+        },
+        {
+          "word": ".17%.",
+          "start": 21.0,
+          "end": 22.52,
+          "global_start": 215.962,
+          "global_end": 217.482
+        },
+        {
+          "word": "While",
+          "start": 22.82,
+          "end": 23.22,
+          "global_start": 217.782,
+          "global_end": 218.182
+        },
+        {
+          "word": "modest,",
+          "start": 23.22,
+          "end": 23.6,
+          "global_start": 218.182,
+          "global_end": 218.562
+        },
+        {
+          "word": "the",
+          "start": 24.16,
+          "end": 24.34,
+          "global_start": 219.122,
+          "global_end": 219.302
+        },
+        {
+          "word": "experiment",
+          "start": 24.34,
+          "end": 24.78,
+          "global_start": 219.302,
+          "global_end": 219.742
+        },
+        {
+          "word": "proved",
+          "start": 24.78,
+          "end": 25.24,
+          "global_start": 219.742,
+          "global_end": 220.202
+        },
+        {
+          "word": "live,",
+          "start": 25.24,
+          "end": 25.64,
+          "global_start": 220.202,
+          "global_end": 220.602
+        },
+        {
+          "word": "self",
+          "start": 25.64,
+          "end": 26.14,
+          "global_start": 220.602,
+          "global_end": 221.102
+        },
+        {
+          "word": "-replicating",
+          "start": 26.14,
+          "end": 26.84,
+          "global_start": 221.102,
+          "global_end": 221.802
+        },
+        {
+          "word": "cultures",
+          "start": 26.84,
+          "end": 27.32,
+          "global_start": 221.802,
+          "global_end": 222.282
+        },
+        {
+          "word": "grow",
+          "start": 27.32,
+          "end": 27.98,
+          "global_start": 222.282,
+          "global_end": 222.942
+        },
+        {
+          "word": "safely",
+          "start": 27.98,
+          "end": 28.48,
+          "global_start": 222.942,
+          "global_end": 223.442
+        },
+        {
+          "word": "in",
+          "start": 28.48,
+          "end": 28.82,
+          "global_start": 223.442,
+          "global_end": 223.782
+        },
+        {
+          "word": "microgravity.",
+          "start": 28.82,
+          "end": 29.6,
+          "global_start": 223.782,
+          "global_end": 224.562
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_9.wav",
+      "start_sec": 225.133,
+      "end_sec": 251.187,
+      "duration_sec": 26.054,
+      "narration": "Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram in rocket fuel. Aerospace engineers study whether lightweight dried spores mixed with Martian regolith could grow self-healing, carbon-rich radiation mats inside inflatable domes. Decades of bioreactor scaling remain before any crew relies on biological walls.",
+      "segments": [
+        {
+          "text": "Launching heavy lead or water shields to Mars costs tens of thousands of dollars per kilogram",
+          "start": 0.0,
+          "end": 5.9,
+          "global_start": 225.133,
+          "global_end": 231.033
+        },
+        {
+          "text": "in rocket fuel.",
+          "start": 5.9,
+          "end": 6.84,
+          "global_start": 231.033,
+          "global_end": 231.973
+        },
+        {
+          "text": "Aerospace engineers study whether lightweight dried spores mixed with Martian regolith could",
+          "start": 7.56,
+          "end": 13.14,
+          "global_start": 232.693,
+          "global_end": 238.273
+        },
+        {
+          "text": "grow self-healing, carbon-rich radiation, mats inside inflatable domes.",
+          "start": 13.14,
+          "end": 19.04,
+          "global_start": 238.273,
+          "global_end": 244.173
+        },
+        {
+          "text": "Decades of bioreactor scaling remain before any crew relies on biological walls.",
+          "start": 19.66,
+          "end": 25.38,
+          "global_start": 244.793,
+          "global_end": 250.513
+        }
+      ],
+      "words": [
+        {
+          "word": "Launching",
+          "start": 0.0,
+          "end": 0.38,
+          "global_start": 225.133,
+          "global_end": 225.513
+        },
+        {
+          "word": "heavy",
+          "start": 0.38,
+          "end": 0.64,
+          "global_start": 225.513,
+          "global_end": 225.773
+        },
+        {
+          "word": "lead",
+          "start": 0.64,
+          "end": 1.02,
+          "global_start": 225.773,
+          "global_end": 226.153
+        },
+        {
+          "word": "or",
+          "start": 1.02,
+          "end": 1.4,
+          "global_start": 226.153,
+          "global_end": 226.533
+        },
+        {
+          "word": "water",
+          "start": 1.4,
+          "end": 1.74,
+          "global_start": 226.533,
+          "global_end": 226.873
+        },
+        {
+          "word": "shields",
+          "start": 1.74,
+          "end": 2.06,
+          "global_start": 226.873,
+          "global_end": 227.193
+        },
+        {
+          "word": "to",
+          "start": 2.06,
+          "end": 2.4,
+          "global_start": 227.193,
+          "global_end": 227.533
+        },
+        {
+          "word": "Mars",
+          "start": 2.4,
+          "end": 2.64,
+          "global_start": 227.533,
+          "global_end": 227.773
+        },
+        {
+          "word": "costs",
+          "start": 2.64,
+          "end": 3.4,
+          "global_start": 227.773,
+          "global_end": 228.533
+        },
+        {
+          "word": "tens",
+          "start": 3.4,
+          "end": 3.88,
+          "global_start": 228.533,
+          "global_end": 229.013
+        },
+        {
+          "word": "of",
+          "start": 3.88,
+          "end": 4.08,
+          "global_start": 229.013,
+          "global_end": 229.213
+        },
+        {
+          "word": "thousands",
+          "start": 4.08,
+          "end": 4.42,
+          "global_start": 229.213,
+          "global_end": 229.553
+        },
+        {
+          "word": "of",
+          "start": 4.42,
+          "end": 4.74,
+          "global_start": 229.553,
+          "global_end": 229.873
+        },
+        {
+          "word": "dollars",
+          "start": 4.74,
+          "end": 5.2,
+          "global_start": 229.873,
+          "global_end": 230.333
+        },
+        {
+          "word": "per",
+          "start": 5.2,
+          "end": 5.38,
+          "global_start": 230.333,
+          "global_end": 230.513
+        },
+        {
+          "word": "kilogram",
+          "start": 5.38,
+          "end": 5.9,
+          "global_start": 230.513,
+          "global_end": 231.033
+        },
+        {
+          "word": "in",
+          "start": 5.9,
+          "end": 6.14,
+          "global_start": 231.033,
+          "global_end": 231.273
+        },
+        {
+          "word": "rocket",
+          "start": 6.14,
+          "end": 6.32,
+          "global_start": 231.273,
+          "global_end": 231.453
+        },
+        {
+          "word": "fuel.",
+          "start": 6.32,
+          "end": 6.84,
+          "global_start": 231.453,
+          "global_end": 231.973
+        },
+        {
+          "word": "Aerospace",
+          "start": 7.56,
+          "end": 7.88,
+          "global_start": 232.693,
+          "global_end": 233.013
+        },
+        {
+          "word": "engineers",
+          "start": 7.88,
+          "end": 8.56,
+          "global_start": 233.013,
+          "global_end": 233.693
+        },
+        {
+          "word": "study",
+          "start": 8.56,
+          "end": 9.12,
+          "global_start": 233.693,
+          "global_end": 234.253
+        },
+        {
+          "word": "whether",
+          "start": 9.12,
+          "end": 9.56,
+          "global_start": 234.253,
+          "global_end": 234.693
+        },
+        {
+          "word": "lightweight",
+          "start": 9.56,
+          "end": 10.0,
+          "global_start": 234.693,
+          "global_end": 235.133
+        },
+        {
+          "word": "dried",
+          "start": 10.0,
+          "end": 10.44,
+          "global_start": 235.133,
+          "global_end": 235.573
+        },
+        {
+          "word": "spores",
+          "start": 10.44,
+          "end": 10.92,
+          "global_start": 235.573,
+          "global_end": 236.053
+        },
+        {
+          "word": "mixed",
+          "start": 10.92,
+          "end": 11.4,
+          "global_start": 236.053,
+          "global_end": 236.533
+        },
+        {
+          "word": "with",
+          "start": 11.4,
+          "end": 11.68,
+          "global_start": 236.533,
+          "global_end": 236.813
+        },
+        {
+          "word": "Martian",
+          "start": 11.68,
+          "end": 12.04,
+          "global_start": 236.813,
+          "global_end": 237.173
+        },
+        {
+          "word": "regolith",
+          "start": 12.04,
+          "end": 12.58,
+          "global_start": 237.173,
+          "global_end": 237.713
+        },
+        {
+          "word": "could",
+          "start": 12.58,
+          "end": 13.14,
+          "global_start": 237.713,
+          "global_end": 238.273
+        },
+        {
+          "word": "grow",
+          "start": 13.14,
+          "end": 13.4,
+          "global_start": 238.273,
+          "global_end": 238.533
+        },
+        {
+          "word": "self",
+          "start": 13.4,
+          "end": 13.88,
+          "global_start": 238.533,
+          "global_end": 239.013
+        },
+        {
+          "word": "-healing,",
+          "start": 13.88,
+          "end": 14.42,
+          "global_start": 239.013,
+          "global_end": 239.553
+        },
+        {
+          "word": "carbon",
+          "start": 14.8,
+          "end": 15.08,
+          "global_start": 239.933,
+          "global_end": 240.213
+        },
+        {
+          "word": "-rich",
+          "start": 15.08,
+          "end": 15.42,
+          "global_start": 240.213,
+          "global_end": 240.553
+        },
+        {
+          "word": "radiation,",
+          "start": 15.42,
+          "end": 15.94,
+          "global_start": 240.553,
+          "global_end": 241.073
+        },
+        {
+          "word": "mats",
+          "start": 16.82,
+          "end": 16.9,
+          "global_start": 241.953,
+          "global_end": 242.033
+        },
+        {
+          "word": "inside",
+          "start": 16.9,
+          "end": 17.54,
+          "global_start": 242.033,
+          "global_end": 242.673
+        },
+        {
+          "word": "inflatable",
+          "start": 17.54,
+          "end": 18.12,
+          "global_start": 242.673,
+          "global_end": 243.253
+        },
+        {
+          "word": "domes.",
+          "start": 18.12,
+          "end": 19.04,
+          "global_start": 243.253,
+          "global_end": 244.173
+        },
+        {
+          "word": "Decades",
+          "start": 19.66,
+          "end": 20.14,
+          "global_start": 244.793,
+          "global_end": 245.273
+        },
+        {
+          "word": "of",
+          "start": 20.14,
+          "end": 20.24,
+          "global_start": 245.273,
+          "global_end": 245.373
+        },
+        {
+          "word": "bioreactor",
+          "start": 20.24,
+          "end": 20.96,
+          "global_start": 245.373,
+          "global_end": 246.093
+        },
+        {
+          "word": "scaling",
+          "start": 20.96,
+          "end": 21.38,
+          "global_start": 246.093,
+          "global_end": 246.513
+        },
+        {
+          "word": "remain",
+          "start": 21.38,
+          "end": 22.08,
+          "global_start": 246.513,
+          "global_end": 247.213
+        },
+        {
+          "word": "before",
+          "start": 22.08,
+          "end": 22.58,
+          "global_start": 247.213,
+          "global_end": 247.713
+        },
+        {
+          "word": "any",
+          "start": 22.58,
+          "end": 22.88,
+          "global_start": 247.713,
+          "global_end": 248.013
+        },
+        {
+          "word": "crew",
+          "start": 22.88,
+          "end": 23.2,
+          "global_start": 248.013,
+          "global_end": 248.333
+        },
+        {
+          "word": "relies",
+          "start": 23.2,
+          "end": 23.74,
+          "global_start": 248.333,
+          "global_end": 248.873
+        },
+        {
+          "word": "on",
+          "start": 23.74,
+          "end": 24.16,
+          "global_start": 248.873,
+          "global_end": 249.293
+        },
+        {
+          "word": "biological",
+          "start": 24.16,
+          "end": 24.56,
+          "global_start": 249.293,
+          "global_end": 249.693
+        },
+        {
+          "word": "walls.",
+          "start": 24.56,
+          "end": 25.38,
+          "global_start": 249.693,
+          "global_end": 250.513
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_10.wav",
+      "start_sec": 251.187,
+      "end_sec": 280.27,
+      "duration_sec": 29.083,
+      "narration": "Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes cannot neutralize unstable atomic nuclei. Nuclear decay rates depend solely on physical half-lives inside atomic cores, not biological chemistry. However, certain fungal mats bind heavy radionuclides such as cesium-137 and strontium-90 into immobile mineral complexes inside soil.",
+      "segments": [
+        {
+          "text": "Despite popular headlines claiming fungi eat radioactive waste out of existence, microbes",
+          "start": 0.0,
+          "end": 5.5,
+          "global_start": 251.187,
+          "global_end": 256.687
+        },
+        {
+          "text": "cannot neutralize unstable atomic nuclei.",
+          "start": 5.5,
+          "end": 8.72,
+          "global_start": 256.687,
+          "global_end": 259.907
+        },
+        {
+          "text": "Nuclear decay rates depend solely on physical half-lives inside atomic cores, not biological",
+          "start": 9.48,
+          "end": 15.58,
+          "global_start": 260.667,
+          "global_end": 266.767
+        },
+        {
+          "text": "chemistry.",
+          "start": 15.58,
+          "end": 16.26,
+          "global_start": 266.767,
+          "global_end": 267.447
+        },
+        {
+          "text": "However, certain fungal mats bind heavy radionuclides such as cesium-137 and strontium-90",
+          "start": 17.24,
+          "end": 24.94,
+          "global_start": 268.427,
+          "global_end": 276.127
+        },
+        {
+          "text": "into immobile mineral complexes inside soil.",
+          "start": 24.94,
+          "end": 28.56,
+          "global_start": 276.127,
+          "global_end": 279.747
+        }
+      ],
+      "words": [
+        {
+          "word": "Despite",
+          "start": 0.0,
+          "end": 0.26,
+          "global_start": 251.187,
+          "global_end": 251.447
+        },
+        {
+          "word": "popular",
+          "start": 0.26,
+          "end": 0.84,
+          "global_start": 251.447,
+          "global_end": 252.027
+        },
+        {
+          "word": "headlines",
+          "start": 0.84,
+          "end": 1.2,
+          "global_start": 252.027,
+          "global_end": 252.387
+        },
+        {
+          "word": "claiming",
+          "start": 1.2,
+          "end": 1.82,
+          "global_start": 252.387,
+          "global_end": 253.007
+        },
+        {
+          "word": "fungi",
+          "start": 1.82,
+          "end": 2.18,
+          "global_start": 253.007,
+          "global_end": 253.367
+        },
+        {
+          "word": "eat",
+          "start": 2.18,
+          "end": 2.64,
+          "global_start": 253.367,
+          "global_end": 253.827
+        },
+        {
+          "word": "radioactive",
+          "start": 2.64,
+          "end": 3.12,
+          "global_start": 253.827,
+          "global_end": 254.307
+        },
+        {
+          "word": "waste",
+          "start": 3.12,
+          "end": 3.74,
+          "global_start": 254.307,
+          "global_end": 254.927
+        },
+        {
+          "word": "out",
+          "start": 3.74,
+          "end": 4.0,
+          "global_start": 254.927,
+          "global_end": 255.187
+        },
+        {
+          "word": "of",
+          "start": 4.0,
+          "end": 4.08,
+          "global_start": 255.187,
+          "global_end": 255.267
+        },
+        {
+          "word": "existence,",
+          "start": 4.08,
+          "end": 4.68,
+          "global_start": 255.267,
+          "global_end": 255.867
+        },
+        {
+          "word": "microbes",
+          "start": 5.26,
+          "end": 5.5,
+          "global_start": 256.447,
+          "global_end": 256.687
+        },
+        {
+          "word": "cannot",
+          "start": 5.5,
+          "end": 6.02,
+          "global_start": 256.687,
+          "global_end": 257.207
+        },
+        {
+          "word": "neutralize",
+          "start": 6.02,
+          "end": 6.84,
+          "global_start": 257.207,
+          "global_end": 258.027
+        },
+        {
+          "word": "unstable",
+          "start": 6.84,
+          "end": 7.34,
+          "global_start": 258.027,
+          "global_end": 258.527
+        },
+        {
+          "word": "atomic",
+          "start": 7.34,
+          "end": 7.98,
+          "global_start": 258.527,
+          "global_end": 259.167
+        },
+        {
+          "word": "nuclei.",
+          "start": 7.98,
+          "end": 8.72,
+          "global_start": 259.167,
+          "global_end": 259.907
+        },
+        {
+          "word": "Nuclear",
+          "start": 9.48,
+          "end": 9.49,
+          "global_start": 260.667,
+          "global_end": 260.677
+        },
+        {
+          "word": "decay",
+          "start": 9.48,
+          "end": 9.88,
+          "global_start": 260.667,
+          "global_end": 261.067
+        },
+        {
+          "word": "rates",
+          "start": 9.88,
+          "end": 10.32,
+          "global_start": 261.067,
+          "global_end": 261.507
+        },
+        {
+          "word": "depend",
+          "start": 10.32,
+          "end": 10.6,
+          "global_start": 261.507,
+          "global_end": 261.787
+        },
+        {
+          "word": "solely",
+          "start": 10.6,
+          "end": 11.22,
+          "global_start": 261.787,
+          "global_end": 262.407
+        },
+        {
+          "word": "on",
+          "start": 11.22,
+          "end": 11.56,
+          "global_start": 262.407,
+          "global_end": 262.747
+        },
+        {
+          "word": "physical",
+          "start": 11.56,
+          "end": 11.84,
+          "global_start": 262.747,
+          "global_end": 263.027
+        },
+        {
+          "word": "half",
+          "start": 11.84,
+          "end": 12.26,
+          "global_start": 263.027,
+          "global_end": 263.447
+        },
+        {
+          "word": "-lives",
+          "start": 12.26,
+          "end": 12.68,
+          "global_start": 263.447,
+          "global_end": 263.867
+        },
+        {
+          "word": "inside",
+          "start": 12.68,
+          "end": 13.14,
+          "global_start": 263.867,
+          "global_end": 264.327
+        },
+        {
+          "word": "atomic",
+          "start": 13.14,
+          "end": 13.78,
+          "global_start": 264.327,
+          "global_end": 264.967
+        },
+        {
+          "word": "cores,",
+          "start": 13.78,
+          "end": 14.16,
+          "global_start": 264.967,
+          "global_end": 265.347
+        },
+        {
+          "word": "not",
+          "start": 14.86,
+          "end": 15.1,
+          "global_start": 266.047,
+          "global_end": 266.287
+        },
+        {
+          "word": "biological",
+          "start": 15.1,
+          "end": 15.58,
+          "global_start": 266.287,
+          "global_end": 266.767
+        },
+        {
+          "word": "chemistry.",
+          "start": 15.58,
+          "end": 16.26,
+          "global_start": 266.767,
+          "global_end": 267.447
+        },
+        {
+          "word": "However,",
+          "start": 17.24,
+          "end": 17.48,
+          "global_start": 268.427,
+          "global_end": 268.667
+        },
+        {
+          "word": "certain",
+          "start": 18.0,
+          "end": 18.28,
+          "global_start": 269.187,
+          "global_end": 269.467
+        },
+        {
+          "word": "fungal",
+          "start": 18.28,
+          "end": 18.8,
+          "global_start": 269.467,
+          "global_end": 269.987
+        },
+        {
+          "word": "mats",
+          "start": 18.8,
+          "end": 19.1,
+          "global_start": 269.987,
+          "global_end": 270.287
+        },
+        {
+          "word": "bind",
+          "start": 19.1,
+          "end": 19.44,
+          "global_start": 270.287,
+          "global_end": 270.627
+        },
+        {
+          "word": "heavy",
+          "start": 19.44,
+          "end": 19.92,
+          "global_start": 270.627,
+          "global_end": 271.107
+        },
+        {
+          "word": "radionuclides",
+          "start": 19.92,
+          "end": 21.04,
+          "global_start": 271.107,
+          "global_end": 272.227
+        },
+        {
+          "word": "such",
+          "start": 21.04,
+          "end": 21.26,
+          "global_start": 272.227,
+          "global_end": 272.447
+        },
+        {
+          "word": "as",
+          "start": 21.26,
+          "end": 21.5,
+          "global_start": 272.447,
+          "global_end": 272.687
+        },
+        {
+          "word": "cesium",
+          "start": 21.5,
+          "end": 22.06,
+          "global_start": 272.687,
+          "global_end": 273.247
+        },
+        {
+          "word": "-137",
+          "start": 22.06,
+          "end": 22.52,
+          "global_start": 273.247,
+          "global_end": 273.707
+        },
+        {
+          "word": "and",
+          "start": 22.52,
+          "end": 23.92,
+          "global_start": 273.707,
+          "global_end": 275.107
+        },
+        {
+          "word": "strontium",
+          "start": 23.92,
+          "end": 24.52,
+          "global_start": 275.107,
+          "global_end": 275.707
+        },
+        {
+          "word": "-90",
+          "start": 24.52,
+          "end": 24.94,
+          "global_start": 275.707,
+          "global_end": 276.127
+        },
+        {
+          "word": "into",
+          "start": 24.94,
+          "end": 25.52,
+          "global_start": 276.127,
+          "global_end": 276.707
+        },
+        {
+          "word": "immobile",
+          "start": 25.52,
+          "end": 25.98,
+          "global_start": 276.707,
+          "global_end": 277.167
+        },
+        {
+          "word": "mineral",
+          "start": 25.98,
+          "end": 26.46,
+          "global_start": 277.167,
+          "global_end": 277.647
+        },
+        {
+          "word": "complexes",
+          "start": 26.46,
+          "end": 27.22,
+          "global_start": 277.647,
+          "global_end": 278.407
+        },
+        {
+          "word": "inside",
+          "start": 27.22,
+          "end": 27.9,
+          "global_start": 278.407,
+          "global_end": 279.087
+        },
+        {
+          "word": "soil.",
+          "start": 27.9,
+          "end": 28.56,
+          "global_start": 279.087,
+          "global_end": 279.747
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_11.wav",
+      "start_sec": 280.27,
+      "end_sec": 307.284,
+      "duration_sec": 27.014,
+      "narration": "In November 2016, engineers slid the 36,000-ton New Safe Confinement steel arch over Chernobyl\u2019s deteriorating 1986 sarcophagus. Sealed away from rain and snow for a planned century of dismantling, the dark interior remains under periodic robotic inspection. Microbial life continues slowly colonizing mineral dust across sealed concrete surfaces.",
+      "segments": [
+        {
+          "text": "In November 2016, engineers slid the 36,000-ton new safe confinement steel arch over Chernobyl's",
+          "start": 0.0,
+          "end": 7.7,
+          "global_start": 280.27,
+          "global_end": 287.97
+        },
+        {
+          "text": "deteriorating 1986 sarcophagus.",
+          "start": 7.7,
+          "end": 10.54,
+          "global_start": 287.97,
+          "global_end": 290.81
+        },
+        {
+          "text": "Sealed away from rain and snow for a planned century of dismantling, the dark interior",
+          "start": 11.4,
+          "end": 16.32,
+          "global_start": 291.67,
+          "global_end": 296.59
+        },
+        {
+          "text": "remains under periodic robotic inspection.",
+          "start": 16.32,
+          "end": 19.06,
+          "global_start": 296.59,
+          "global_end": 299.33
+        },
+        {
+          "text": "Microbial life continues slowly colonizing mineral dust across sealed concrete surfaces.",
+          "start": 20.04,
+          "end": 26.34,
+          "global_start": 300.31,
+          "global_end": 306.61
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 280.27,
+          "global_end": 280.35
+        },
+        {
+          "word": "November",
+          "start": 0.08,
+          "end": 0.38,
+          "global_start": 280.35,
+          "global_end": 280.65
+        },
+        {
+          "word": "2016,",
+          "start": 0.38,
+          "end": 1.18,
+          "global_start": 280.65,
+          "global_end": 281.45
+        },
+        {
+          "word": "engineers",
+          "start": 1.9,
+          "end": 2.56,
+          "global_start": 282.17,
+          "global_end": 282.83
+        },
+        {
+          "word": "slid",
+          "start": 2.56,
+          "end": 3.08,
+          "global_start": 282.83,
+          "global_end": 283.35
+        },
+        {
+          "word": "the",
+          "start": 3.08,
+          "end": 3.28,
+          "global_start": 283.35,
+          "global_end": 283.55
+        },
+        {
+          "word": "36",
+          "start": 3.28,
+          "end": 3.78,
+          "global_start": 283.55,
+          "global_end": 284.05
+        },
+        {
+          "word": ",000",
+          "start": 3.78,
+          "end": 4.52,
+          "global_start": 284.05,
+          "global_end": 284.79
+        },
+        {
+          "word": "-ton",
+          "start": 4.52,
+          "end": 4.74,
+          "global_start": 284.79,
+          "global_end": 285.01
+        },
+        {
+          "word": "new",
+          "start": 4.74,
+          "end": 5.02,
+          "global_start": 285.01,
+          "global_end": 285.29
+        },
+        {
+          "word": "safe",
+          "start": 5.02,
+          "end": 5.28,
+          "global_start": 285.29,
+          "global_end": 285.55
+        },
+        {
+          "word": "confinement",
+          "start": 5.28,
+          "end": 5.92,
+          "global_start": 285.55,
+          "global_end": 286.19
+        },
+        {
+          "word": "steel",
+          "start": 5.92,
+          "end": 6.26,
+          "global_start": 286.19,
+          "global_end": 286.53
+        },
+        {
+          "word": "arch",
+          "start": 6.26,
+          "end": 6.64,
+          "global_start": 286.53,
+          "global_end": 286.91
+        },
+        {
+          "word": "over",
+          "start": 6.64,
+          "end": 7.04,
+          "global_start": 286.91,
+          "global_end": 287.31
+        },
+        {
+          "word": "Chernobyl's",
+          "start": 7.04,
+          "end": 7.7,
+          "global_start": 287.31,
+          "global_end": 287.97
+        },
+        {
+          "word": "deteriorating",
+          "start": 7.7,
+          "end": 8.04,
+          "global_start": 287.97,
+          "global_end": 288.31
+        },
+        {
+          "word": "1986",
+          "start": 8.04,
+          "end": 9.44,
+          "global_start": 288.31,
+          "global_end": 289.71
+        },
+        {
+          "word": "sarcophagus.",
+          "start": 9.44,
+          "end": 10.54,
+          "global_start": 289.71,
+          "global_end": 290.81
+        },
+        {
+          "word": "Sealed",
+          "start": 11.4,
+          "end": 11.6,
+          "global_start": 291.67,
+          "global_end": 291.87
+        },
+        {
+          "word": "away",
+          "start": 11.6,
+          "end": 11.82,
+          "global_start": 291.87,
+          "global_end": 292.09
+        },
+        {
+          "word": "from",
+          "start": 11.82,
+          "end": 12.12,
+          "global_start": 292.09,
+          "global_end": 292.39
+        },
+        {
+          "word": "rain",
+          "start": 12.12,
+          "end": 12.34,
+          "global_start": 292.39,
+          "global_end": 292.61
+        },
+        {
+          "word": "and",
+          "start": 12.34,
+          "end": 12.7,
+          "global_start": 292.61,
+          "global_end": 292.97
+        },
+        {
+          "word": "snow",
+          "start": 12.7,
+          "end": 12.98,
+          "global_start": 292.97,
+          "global_end": 293.25
+        },
+        {
+          "word": "for",
+          "start": 12.98,
+          "end": 13.38,
+          "global_start": 293.25,
+          "global_end": 293.65
+        },
+        {
+          "word": "a",
+          "start": 13.38,
+          "end": 13.46,
+          "global_start": 293.65,
+          "global_end": 293.73
+        },
+        {
+          "word": "planned",
+          "start": 13.46,
+          "end": 13.7,
+          "global_start": 293.73,
+          "global_end": 293.97
+        },
+        {
+          "word": "century",
+          "start": 13.7,
+          "end": 14.24,
+          "global_start": 293.97,
+          "global_end": 294.51
+        },
+        {
+          "word": "of",
+          "start": 14.24,
+          "end": 14.46,
+          "global_start": 294.51,
+          "global_end": 294.73
+        },
+        {
+          "word": "dismantling,",
+          "start": 14.46,
+          "end": 14.82,
+          "global_start": 294.73,
+          "global_end": 295.09
+        },
+        {
+          "word": "the",
+          "start": 15.64,
+          "end": 15.74,
+          "global_start": 295.91,
+          "global_end": 296.01
+        },
+        {
+          "word": "dark",
+          "start": 15.74,
+          "end": 15.96,
+          "global_start": 296.01,
+          "global_end": 296.23
+        },
+        {
+          "word": "interior",
+          "start": 15.96,
+          "end": 16.32,
+          "global_start": 296.23,
+          "global_end": 296.59
+        },
+        {
+          "word": "remains",
+          "start": 16.32,
+          "end": 16.9,
+          "global_start": 296.59,
+          "global_end": 297.17
+        },
+        {
+          "word": "under",
+          "start": 16.9,
+          "end": 17.22,
+          "global_start": 297.17,
+          "global_end": 297.49
+        },
+        {
+          "word": "periodic",
+          "start": 17.22,
+          "end": 17.56,
+          "global_start": 297.49,
+          "global_end": 297.83
+        },
+        {
+          "word": "robotic",
+          "start": 17.56,
+          "end": 18.38,
+          "global_start": 297.83,
+          "global_end": 298.65
+        },
+        {
+          "word": "inspection.",
+          "start": 18.38,
+          "end": 19.06,
+          "global_start": 298.65,
+          "global_end": 299.33
+        },
+        {
+          "word": "Microbial",
+          "start": 20.04,
+          "end": 20.58,
+          "global_start": 300.31,
+          "global_end": 300.85
+        },
+        {
+          "word": "life",
+          "start": 20.58,
+          "end": 20.9,
+          "global_start": 300.85,
+          "global_end": 301.17
+        },
+        {
+          "word": "continues",
+          "start": 20.9,
+          "end": 21.42,
+          "global_start": 301.17,
+          "global_end": 301.69
+        },
+        {
+          "word": "slowly",
+          "start": 21.42,
+          "end": 22.16,
+          "global_start": 301.69,
+          "global_end": 302.43
+        },
+        {
+          "word": "colonizing",
+          "start": 22.16,
+          "end": 23.1,
+          "global_start": 302.43,
+          "global_end": 303.37
+        },
+        {
+          "word": "mineral",
+          "start": 23.1,
+          "end": 23.42,
+          "global_start": 303.37,
+          "global_end": 303.69
+        },
+        {
+          "word": "dust",
+          "start": 23.42,
+          "end": 23.88,
+          "global_start": 303.69,
+          "global_end": 304.15
+        },
+        {
+          "word": "across",
+          "start": 23.88,
+          "end": 24.62,
+          "global_start": 304.15,
+          "global_end": 304.89
+        },
+        {
+          "word": "sealed",
+          "start": 24.62,
+          "end": 25.1,
+          "global_start": 304.89,
+          "global_end": 305.37
+        },
+        {
+          "word": "concrete",
+          "start": 25.1,
+          "end": 25.54,
+          "global_start": 305.37,
+          "global_end": 305.81
+        },
+        {
+          "word": "surfaces.",
+          "start": 25.54,
+          "end": 26.34,
+          "global_start": 305.81,
+          "global_end": 306.61
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_12",
+      "scene_number": 12,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_12.wav",
+      "start_sec": 307.284,
+      "end_sec": 334.319,
+      "duration_sec": 27.035,
+      "narration": "From deep ocean boiling chimneys to Chernobyl\u2019s darkened concrete vaults, biology consistently pushes past textbook boundaries. Studying how melanin harvests extreme energy helps researchers design radiation-tolerant electronics, protective pharmaceuticals, and resilient life-support systems. Even inside humanity\u2019s worst nuclear ruin, evolution found an unexpected foothold.",
+      "segments": [
+        {
+          "text": "From deep ocean boiling chimneys to Chernobyl's dark and concrete vaults, biology consistently",
+          "start": 0.0,
+          "end": 6.22,
+          "global_start": 307.284,
+          "global_end": 313.504
+        },
+        {
+          "text": "pushes past textbook boundaries.",
+          "start": 6.22,
+          "end": 8.02,
+          "global_start": 313.504,
+          "global_end": 315.304
+        },
+        {
+          "text": "Studying how melanin harvests extreme energy helps researchers design radiation-tolerant",
+          "start": 9.04,
+          "end": 14.86,
+          "global_start": 316.324,
+          "global_end": 322.144
+        },
+        {
+          "text": "electronics, protective pharmaceuticals, and resilient life support systems.",
+          "start": 14.86,
+          "end": 19.82,
+          "global_start": 322.144,
+          "global_end": 327.104
+        },
+        {
+          "text": "Even inside humanity's worst nuclear ruin, evolution found an unexpected foothold.",
+          "start": 20.74,
+          "end": 26.36,
+          "global_start": 328.024,
+          "global_end": 333.644
+        }
+      ],
+      "words": [
+        {
+          "word": "From",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 307.284,
+          "global_end": 307.424
+        },
+        {
+          "word": "deep",
+          "start": 0.14,
+          "end": 0.34,
+          "global_start": 307.424,
+          "global_end": 307.624
+        },
+        {
+          "word": "ocean",
+          "start": 0.34,
+          "end": 0.62,
+          "global_start": 307.624,
+          "global_end": 307.904
+        },
+        {
+          "word": "boiling",
+          "start": 0.62,
+          "end": 1.18,
+          "global_start": 307.904,
+          "global_end": 308.464
+        },
+        {
+          "word": "chimneys",
+          "start": 1.18,
+          "end": 1.88,
+          "global_start": 308.464,
+          "global_end": 309.164
+        },
+        {
+          "word": "to",
+          "start": 1.88,
+          "end": 2.1,
+          "global_start": 309.164,
+          "global_end": 309.384
+        },
+        {
+          "word": "Chernobyl's",
+          "start": 2.1,
+          "end": 2.78,
+          "global_start": 309.384,
+          "global_end": 310.064
+        },
+        {
+          "word": "dark",
+          "start": 2.78,
+          "end": 3.0,
+          "global_start": 310.064,
+          "global_end": 310.284
+        },
+        {
+          "word": "and",
+          "start": 3.0,
+          "end": 3.22,
+          "global_start": 310.284,
+          "global_end": 310.504
+        },
+        {
+          "word": "concrete",
+          "start": 3.22,
+          "end": 3.76,
+          "global_start": 310.504,
+          "global_end": 311.044
+        },
+        {
+          "word": "vaults,",
+          "start": 3.76,
+          "end": 4.42,
+          "global_start": 311.044,
+          "global_end": 311.704
+        },
+        {
+          "word": "biology",
+          "start": 4.6,
+          "end": 5.4,
+          "global_start": 311.884,
+          "global_end": 312.684
+        },
+        {
+          "word": "consistently",
+          "start": 5.4,
+          "end": 6.22,
+          "global_start": 312.684,
+          "global_end": 313.504
+        },
+        {
+          "word": "pushes",
+          "start": 6.22,
+          "end": 6.66,
+          "global_start": 313.504,
+          "global_end": 313.944
+        },
+        {
+          "word": "past",
+          "start": 6.66,
+          "end": 7.06,
+          "global_start": 313.944,
+          "global_end": 314.344
+        },
+        {
+          "word": "textbook",
+          "start": 7.06,
+          "end": 7.64,
+          "global_start": 314.344,
+          "global_end": 314.924
+        },
+        {
+          "word": "boundaries.",
+          "start": 7.64,
+          "end": 8.02,
+          "global_start": 314.924,
+          "global_end": 315.304
+        },
+        {
+          "word": "Studying",
+          "start": 9.04,
+          "end": 9.4,
+          "global_start": 316.324,
+          "global_end": 316.684
+        },
+        {
+          "word": "how",
+          "start": 9.4,
+          "end": 9.62,
+          "global_start": 316.684,
+          "global_end": 316.904
+        },
+        {
+          "word": "melanin",
+          "start": 9.62,
+          "end": 10.14,
+          "global_start": 316.904,
+          "global_end": 317.424
+        },
+        {
+          "word": "harvests",
+          "start": 10.14,
+          "end": 10.72,
+          "global_start": 317.424,
+          "global_end": 318.004
+        },
+        {
+          "word": "extreme",
+          "start": 10.72,
+          "end": 11.08,
+          "global_start": 318.004,
+          "global_end": 318.364
+        },
+        {
+          "word": "energy",
+          "start": 11.08,
+          "end": 11.66,
+          "global_start": 318.364,
+          "global_end": 318.944
+        },
+        {
+          "word": "helps",
+          "start": 11.66,
+          "end": 12.24,
+          "global_start": 318.944,
+          "global_end": 319.524
+        },
+        {
+          "word": "researchers",
+          "start": 12.24,
+          "end": 12.64,
+          "global_start": 319.524,
+          "global_end": 319.924
+        },
+        {
+          "word": "design",
+          "start": 12.64,
+          "end": 13.36,
+          "global_start": 319.924,
+          "global_end": 320.644
+        },
+        {
+          "word": "radiation",
+          "start": 13.36,
+          "end": 14.0,
+          "global_start": 320.644,
+          "global_end": 321.284
+        },
+        {
+          "word": "-tolerant",
+          "start": 14.0,
+          "end": 14.86,
+          "global_start": 321.284,
+          "global_end": 322.144
+        },
+        {
+          "word": "electronics,",
+          "start": 14.86,
+          "end": 15.3,
+          "global_start": 322.144,
+          "global_end": 322.584
+        },
+        {
+          "word": "protective",
+          "start": 16.16,
+          "end": 16.42,
+          "global_start": 323.444,
+          "global_end": 323.704
+        },
+        {
+          "word": "pharmaceuticals,",
+          "start": 16.42,
+          "end": 17.7,
+          "global_start": 323.704,
+          "global_end": 324.984
+        },
+        {
+          "word": "and",
+          "start": 18.08,
+          "end": 18.14,
+          "global_start": 325.364,
+          "global_end": 325.424
+        },
+        {
+          "word": "resilient",
+          "start": 18.14,
+          "end": 18.46,
+          "global_start": 325.424,
+          "global_end": 325.744
+        },
+        {
+          "word": "life",
+          "start": 18.46,
+          "end": 18.94,
+          "global_start": 325.744,
+          "global_end": 326.224
+        },
+        {
+          "word": "support",
+          "start": 18.94,
+          "end": 19.26,
+          "global_start": 326.224,
+          "global_end": 326.544
+        },
+        {
+          "word": "systems.",
+          "start": 19.26,
+          "end": 19.82,
+          "global_start": 326.544,
+          "global_end": 327.104
+        },
+        {
+          "word": "Even",
+          "start": 20.74,
+          "end": 20.96,
+          "global_start": 328.024,
+          "global_end": 328.244
+        },
+        {
+          "word": "inside",
+          "start": 20.96,
+          "end": 21.44,
+          "global_start": 328.244,
+          "global_end": 328.724
+        },
+        {
+          "word": "humanity's",
+          "start": 21.44,
+          "end": 22.42,
+          "global_start": 328.724,
+          "global_end": 329.704
+        },
+        {
+          "word": "worst",
+          "start": 22.42,
+          "end": 22.62,
+          "global_start": 329.704,
+          "global_end": 329.904
+        },
+        {
+          "word": "nuclear",
+          "start": 22.62,
+          "end": 22.96,
+          "global_start": 329.904,
+          "global_end": 330.244
+        },
+        {
+          "word": "ruin,",
+          "start": 22.96,
+          "end": 23.62,
+          "global_start": 330.244,
+          "global_end": 330.904
+        },
+        {
+          "word": "evolution",
+          "start": 24.12,
+          "end": 24.5,
+          "global_start": 331.404,
+          "global_end": 331.784
+        },
+        {
+          "word": "found",
+          "start": 24.5,
+          "end": 25.0,
+          "global_start": 331.784,
+          "global_end": 332.284
+        },
+        {
+          "word": "an",
+          "start": 25.0,
+          "end": 25.22,
+          "global_start": 332.284,
+          "global_end": 332.504
+        },
+        {
+          "word": "unexpected",
+          "start": 25.22,
+          "end": 25.64,
+          "global_start": 332.504,
+          "global_end": 332.924
+        },
+        {
+          "word": "foothold.",
+          "start": 25.64,
+          "end": 26.36,
+          "global_start": 332.924,
+          "global_end": 333.644
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_13",
+      "scene_number": 13,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_13.wav",
+      "start_sec": 334.319,
+      "end_sec": 364.682,
+      "duration_sec": 30.363,
+      "narration": "After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete corridors inside the containment shelter remained intensely radioactive. Yet during remote robotic surveys beginning in the early 1990s, Ukrainian mycologists discovered dark fungal colonies thriving directly on ruined reactor walls. Dozens of species had colonized surfaces lethal to humans within minutes.",
+      "segments": [
+        {
+          "text": "After the April 26, 1986 nuclear accident at Chernobyl Unit 4 in northern Ukraine, concrete",
+          "start": 0.0,
+          "end": 7.48,
+          "global_start": 334.319,
+          "global_end": 341.799
+        },
+        {
+          "text": "corridors inside the containment shelter remained intensely radioactive.",
+          "start": 7.48,
+          "end": 11.96,
+          "global_start": 341.799,
+          "global_end": 346.279
+        },
+        {
+          "text": "Yet during remote robotic surveys beginning in the early 1990s, Ukrainian mycologists discovered",
+          "start": 13.08,
+          "end": 19.86,
+          "global_start": 347.399,
+          "global_end": 354.179
+        },
+        {
+          "text": "dark fungal colonies thriving directly on ruined reactor walls.",
+          "start": 19.86,
+          "end": 24.4,
+          "global_start": 354.179,
+          "global_end": 358.719
+        },
+        {
+          "text": "Dozens of species had colonized surfaces lethal to humans within minutes.",
+          "start": 24.4,
+          "end": 29.8,
+          "global_start": 358.719,
+          "global_end": 364.119
+        }
+      ],
+      "words": [
+        {
+          "word": "After",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 334.319,
+          "global_end": 334.539
+        },
+        {
+          "word": "the",
+          "start": 0.22,
+          "end": 0.4,
+          "global_start": 334.539,
+          "global_end": 334.719
+        },
+        {
+          "word": "April",
+          "start": 0.4,
+          "end": 0.7,
+          "global_start": 334.719,
+          "global_end": 335.019
+        },
+        {
+          "word": "26,",
+          "start": 0.7,
+          "end": 1.28,
+          "global_start": 335.019,
+          "global_end": 335.599
+        },
+        {
+          "word": "1986",
+          "start": 1.84,
+          "end": 2.82,
+          "global_start": 336.159,
+          "global_end": 337.139
+        },
+        {
+          "word": "nuclear",
+          "start": 2.82,
+          "end": 2.83,
+          "global_start": 337.139,
+          "global_end": 337.149
+        },
+        {
+          "word": "accident",
+          "start": 2.82,
+          "end": 4.12,
+          "global_start": 337.139,
+          "global_end": 338.439
+        },
+        {
+          "word": "at",
+          "start": 4.12,
+          "end": 4.42,
+          "global_start": 338.439,
+          "global_end": 338.739
+        },
+        {
+          "word": "Chernobyl",
+          "start": 4.42,
+          "end": 4.86,
+          "global_start": 338.739,
+          "global_end": 339.179
+        },
+        {
+          "word": "Unit",
+          "start": 4.86,
+          "end": 5.1,
+          "global_start": 339.179,
+          "global_end": 339.419
+        },
+        {
+          "word": "4",
+          "start": 5.1,
+          "end": 5.5,
+          "global_start": 339.419,
+          "global_end": 339.819
+        },
+        {
+          "word": "in",
+          "start": 5.5,
+          "end": 5.76,
+          "global_start": 339.819,
+          "global_end": 340.079
+        },
+        {
+          "word": "northern",
+          "start": 5.76,
+          "end": 5.92,
+          "global_start": 340.079,
+          "global_end": 340.239
+        },
+        {
+          "word": "Ukraine,",
+          "start": 5.92,
+          "end": 6.5,
+          "global_start": 340.239,
+          "global_end": 340.819
+        },
+        {
+          "word": "concrete",
+          "start": 7.12,
+          "end": 7.48,
+          "global_start": 341.439,
+          "global_end": 341.799
+        },
+        {
+          "word": "corridors",
+          "start": 7.48,
+          "end": 8.16,
+          "global_start": 341.799,
+          "global_end": 342.479
+        },
+        {
+          "word": "inside",
+          "start": 8.16,
+          "end": 8.64,
+          "global_start": 342.479,
+          "global_end": 342.959
+        },
+        {
+          "word": "the",
+          "start": 8.64,
+          "end": 8.98,
+          "global_start": 342.959,
+          "global_end": 343.299
+        },
+        {
+          "word": "containment",
+          "start": 8.98,
+          "end": 9.24,
+          "global_start": 343.299,
+          "global_end": 343.559
+        },
+        {
+          "word": "shelter",
+          "start": 9.24,
+          "end": 9.82,
+          "global_start": 343.559,
+          "global_end": 344.139
+        },
+        {
+          "word": "remained",
+          "start": 9.82,
+          "end": 10.62,
+          "global_start": 344.139,
+          "global_end": 344.939
+        },
+        {
+          "word": "intensely",
+          "start": 10.62,
+          "end": 11.28,
+          "global_start": 344.939,
+          "global_end": 345.599
+        },
+        {
+          "word": "radioactive.",
+          "start": 11.28,
+          "end": 11.96,
+          "global_start": 345.599,
+          "global_end": 346.279
+        },
+        {
+          "word": "Yet",
+          "start": 13.08,
+          "end": 13.26,
+          "global_start": 347.399,
+          "global_end": 347.579
+        },
+        {
+          "word": "during",
+          "start": 13.26,
+          "end": 13.52,
+          "global_start": 347.579,
+          "global_end": 347.839
+        },
+        {
+          "word": "remote",
+          "start": 13.52,
+          "end": 13.94,
+          "global_start": 347.839,
+          "global_end": 348.259
+        },
+        {
+          "word": "robotic",
+          "start": 13.94,
+          "end": 14.38,
+          "global_start": 348.259,
+          "global_end": 348.699
+        },
+        {
+          "word": "surveys",
+          "start": 14.38,
+          "end": 14.88,
+          "global_start": 348.699,
+          "global_end": 349.199
+        },
+        {
+          "word": "beginning",
+          "start": 14.88,
+          "end": 15.48,
+          "global_start": 349.199,
+          "global_end": 349.799
+        },
+        {
+          "word": "in",
+          "start": 15.48,
+          "end": 15.76,
+          "global_start": 349.799,
+          "global_end": 350.079
+        },
+        {
+          "word": "the",
+          "start": 15.76,
+          "end": 15.86,
+          "global_start": 350.079,
+          "global_end": 350.179
+        },
+        {
+          "word": "early",
+          "start": 15.86,
+          "end": 16.16,
+          "global_start": 350.179,
+          "global_end": 350.479
+        },
+        {
+          "word": "1990s,",
+          "start": 16.16,
+          "end": 17.72,
+          "global_start": 350.479,
+          "global_end": 352.039
+        },
+        {
+          "word": "Ukrainian",
+          "start": 18.3,
+          "end": 18.36,
+          "global_start": 352.619,
+          "global_end": 352.679
+        },
+        {
+          "word": "mycologists",
+          "start": 18.36,
+          "end": 19.26,
+          "global_start": 352.679,
+          "global_end": 353.579
+        },
+        {
+          "word": "discovered",
+          "start": 19.26,
+          "end": 19.86,
+          "global_start": 353.579,
+          "global_end": 354.179
+        },
+        {
+          "word": "dark",
+          "start": 19.86,
+          "end": 20.3,
+          "global_start": 354.179,
+          "global_end": 354.619
+        },
+        {
+          "word": "fungal",
+          "start": 20.3,
+          "end": 20.82,
+          "global_start": 354.619,
+          "global_end": 355.139
+        },
+        {
+          "word": "colonies",
+          "start": 20.82,
+          "end": 21.32,
+          "global_start": 355.139,
+          "global_end": 355.639
+        },
+        {
+          "word": "thriving",
+          "start": 21.32,
+          "end": 22.04,
+          "global_start": 355.639,
+          "global_end": 356.359
+        },
+        {
+          "word": "directly",
+          "start": 22.04,
+          "end": 22.74,
+          "global_start": 356.359,
+          "global_end": 357.059
+        },
+        {
+          "word": "on",
+          "start": 22.74,
+          "end": 23.08,
+          "global_start": 357.059,
+          "global_end": 357.399
+        },
+        {
+          "word": "ruined",
+          "start": 23.08,
+          "end": 23.38,
+          "global_start": 357.399,
+          "global_end": 357.699
+        },
+        {
+          "word": "reactor",
+          "start": 23.38,
+          "end": 23.94,
+          "global_start": 357.699,
+          "global_end": 358.259
+        },
+        {
+          "word": "walls.",
+          "start": 23.94,
+          "end": 24.4,
+          "global_start": 358.259,
+          "global_end": 358.719
+        },
+        {
+          "word": "Dozens",
+          "start": 24.4,
+          "end": 25.52,
+          "global_start": 358.719,
+          "global_end": 359.839
+        },
+        {
+          "word": "of",
+          "start": 25.52,
+          "end": 25.8,
+          "global_start": 359.839,
+          "global_end": 360.119
+        },
+        {
+          "word": "species",
+          "start": 25.8,
+          "end": 26.18,
+          "global_start": 360.119,
+          "global_end": 360.499
+        },
+        {
+          "word": "had",
+          "start": 26.18,
+          "end": 26.66,
+          "global_start": 360.499,
+          "global_end": 360.979
+        },
+        {
+          "word": "colonized",
+          "start": 26.66,
+          "end": 27.42,
+          "global_start": 360.979,
+          "global_end": 361.739
+        },
+        {
+          "word": "surfaces",
+          "start": 27.42,
+          "end": 28.0,
+          "global_start": 361.739,
+          "global_end": 362.319
+        },
+        {
+          "word": "lethal",
+          "start": 28.0,
+          "end": 28.38,
+          "global_start": 362.319,
+          "global_end": 362.699
+        },
+        {
+          "word": "to",
+          "start": 28.38,
+          "end": 28.74,
+          "global_start": 362.699,
+          "global_end": 363.059
+        },
+        {
+          "word": "humans",
+          "start": 28.74,
+          "end": 29.08,
+          "global_start": 363.059,
+          "global_end": 363.399
+        },
+        {
+          "word": "within",
+          "start": 29.08,
+          "end": 29.44,
+          "global_start": 363.399,
+          "global_end": 363.759
+        },
+        {
+          "word": "minutes.",
+          "start": 29.44,
+          "end": 29.8,
+          "global_start": 363.759,
+          "global_end": 364.119
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_14",
+      "scene_number": 14,
+      "wav_path": "audio/sf-chernobyl-radiotrophic-fungi/scene_14.wav",
+      "start_sec": 364.682,
+      "end_sec": 392.272,
+      "duration_sec": 27.59,
+      "narration": "Laboratory microscopy revealed that the dominant Chernobyl fungi\u2014including Cladosporium sphaerospermum and Wangiella dermatitidis\u2014carried unusually heavy concentrations of melanin. The exact pigment family that colors human hair and skin absorbs harsh ultraviolet photons at Earth\u2019s surface. Inside the reactor, researchers noticed fungal hyphae growing straight toward radioactive graphite fragments.",
+      "segments": [
+        {
+          "text": "Laboratory microscopy revealed that the dominant Chernobyl fungi, including cladosporiums pharospermum",
+          "start": 0.0,
+          "end": 6.42,
+          "global_start": 364.682,
+          "global_end": 371.102
+        },
+        {
+          "text": "and wangiella dermatitis, carried unusually heavy concentrations of melanin.",
+          "start": 6.42,
+          "end": 11.5,
+          "global_start": 371.102,
+          "global_end": 376.182
+        },
+        {
+          "text": "The exact pigment family that colors human hair and skin absorbs harsh ultraviolet photons",
+          "start": 12.18,
+          "end": 18.08,
+          "global_start": 376.862,
+          "global_end": 382.762
+        },
+        {
+          "text": "at Earth's surface.",
+          "start": 18.08,
+          "end": 19.42,
+          "global_start": 382.762,
+          "global_end": 384.102
+        },
+        {
+          "text": "Inside the reactor, researchers noticed fungal hyphy growing straight toward radioactive graphite",
+          "start": 20.28,
+          "end": 26.48,
+          "global_start": 384.962,
+          "global_end": 391.162
+        },
+        {
+          "text": "fragments.",
+          "start": 26.48,
+          "end": 26.92,
+          "global_start": 391.162,
+          "global_end": 391.602
+        }
+      ],
+      "words": [
+        {
+          "word": "Laboratory",
+          "start": 0.0,
+          "end": 0.34,
+          "global_start": 364.682,
+          "global_end": 365.022
+        },
+        {
+          "word": "microscopy",
+          "start": 0.34,
+          "end": 1.24,
+          "global_start": 365.022,
+          "global_end": 365.922
+        },
+        {
+          "word": "revealed",
+          "start": 1.24,
+          "end": 1.56,
+          "global_start": 365.922,
+          "global_end": 366.242
+        },
+        {
+          "word": "that",
+          "start": 1.56,
+          "end": 1.98,
+          "global_start": 366.242,
+          "global_end": 366.662
+        },
+        {
+          "word": "the",
+          "start": 1.98,
+          "end": 2.1,
+          "global_start": 366.662,
+          "global_end": 366.782
+        },
+        {
+          "word": "dominant",
+          "start": 2.1,
+          "end": 2.54,
+          "global_start": 366.782,
+          "global_end": 367.222
+        },
+        {
+          "word": "Chernobyl",
+          "start": 2.54,
+          "end": 3.12,
+          "global_start": 367.222,
+          "global_end": 367.802
+        },
+        {
+          "word": "fungi,",
+          "start": 3.12,
+          "end": 3.48,
+          "global_start": 367.802,
+          "global_end": 368.162
+        },
+        {
+          "word": "including",
+          "start": 3.94,
+          "end": 4.48,
+          "global_start": 368.622,
+          "global_end": 369.162
+        },
+        {
+          "word": "cladosporiums",
+          "start": 4.48,
+          "end": 5.64,
+          "global_start": 369.162,
+          "global_end": 370.322
+        },
+        {
+          "word": "pharospermum",
+          "start": 5.64,
+          "end": 6.42,
+          "global_start": 370.322,
+          "global_end": 371.102
+        },
+        {
+          "word": "and",
+          "start": 6.42,
+          "end": 6.58,
+          "global_start": 371.102,
+          "global_end": 371.262
+        },
+        {
+          "word": "wangiella",
+          "start": 6.58,
+          "end": 7.26,
+          "global_start": 371.262,
+          "global_end": 371.942
+        },
+        {
+          "word": "dermatitis,",
+          "start": 7.26,
+          "end": 7.9,
+          "global_start": 371.942,
+          "global_end": 372.582
+        },
+        {
+          "word": "carried",
+          "start": 8.38,
+          "end": 8.84,
+          "global_start": 373.062,
+          "global_end": 373.522
+        },
+        {
+          "word": "unusually",
+          "start": 8.84,
+          "end": 9.32,
+          "global_start": 373.522,
+          "global_end": 374.002
+        },
+        {
+          "word": "heavy",
+          "start": 9.32,
+          "end": 9.92,
+          "global_start": 374.002,
+          "global_end": 374.602
+        },
+        {
+          "word": "concentrations",
+          "start": 9.92,
+          "end": 10.46,
+          "global_start": 374.602,
+          "global_end": 375.142
+        },
+        {
+          "word": "of",
+          "start": 10.46,
+          "end": 11.04,
+          "global_start": 375.142,
+          "global_end": 375.722
+        },
+        {
+          "word": "melanin.",
+          "start": 11.04,
+          "end": 11.5,
+          "global_start": 375.722,
+          "global_end": 376.182
+        },
+        {
+          "word": "The",
+          "start": 12.18,
+          "end": 12.3,
+          "global_start": 376.862,
+          "global_end": 376.982
+        },
+        {
+          "word": "exact",
+          "start": 12.3,
+          "end": 12.56,
+          "global_start": 376.982,
+          "global_end": 377.242
+        },
+        {
+          "word": "pigment",
+          "start": 12.56,
+          "end": 13.0,
+          "global_start": 377.242,
+          "global_end": 377.682
+        },
+        {
+          "word": "family",
+          "start": 13.0,
+          "end": 13.46,
+          "global_start": 377.682,
+          "global_end": 378.142
+        },
+        {
+          "word": "that",
+          "start": 13.46,
+          "end": 13.84,
+          "global_start": 378.142,
+          "global_end": 378.522
+        },
+        {
+          "word": "colors",
+          "start": 13.84,
+          "end": 14.1,
+          "global_start": 378.522,
+          "global_end": 378.782
+        },
+        {
+          "word": "human",
+          "start": 14.1,
+          "end": 14.46,
+          "global_start": 378.782,
+          "global_end": 379.142
+        },
+        {
+          "word": "hair",
+          "start": 14.46,
+          "end": 14.86,
+          "global_start": 379.142,
+          "global_end": 379.542
+        },
+        {
+          "word": "and",
+          "start": 14.86,
+          "end": 15.06,
+          "global_start": 379.542,
+          "global_end": 379.742
+        },
+        {
+          "word": "skin",
+          "start": 15.06,
+          "end": 15.38,
+          "global_start": 379.742,
+          "global_end": 380.062
+        },
+        {
+          "word": "absorbs",
+          "start": 15.38,
+          "end": 16.12,
+          "global_start": 380.062,
+          "global_end": 380.802
+        },
+        {
+          "word": "harsh",
+          "start": 16.12,
+          "end": 16.72,
+          "global_start": 380.802,
+          "global_end": 381.402
+        },
+        {
+          "word": "ultraviolet",
+          "start": 16.72,
+          "end": 17.5,
+          "global_start": 381.402,
+          "global_end": 382.182
+        },
+        {
+          "word": "photons",
+          "start": 17.5,
+          "end": 18.08,
+          "global_start": 382.182,
+          "global_end": 382.762
+        },
+        {
+          "word": "at",
+          "start": 18.08,
+          "end": 18.64,
+          "global_start": 382.762,
+          "global_end": 383.322
+        },
+        {
+          "word": "Earth's",
+          "start": 18.64,
+          "end": 19.02,
+          "global_start": 383.322,
+          "global_end": 383.702
+        },
+        {
+          "word": "surface.",
+          "start": 19.02,
+          "end": 19.42,
+          "global_start": 383.702,
+          "global_end": 384.102
+        },
+        {
+          "word": "Inside",
+          "start": 20.28,
+          "end": 20.46,
+          "global_start": 384.962,
+          "global_end": 385.142
+        },
+        {
+          "word": "the",
+          "start": 20.46,
+          "end": 20.86,
+          "global_start": 385.142,
+          "global_end": 385.542
+        },
+        {
+          "word": "reactor,",
+          "start": 20.86,
+          "end": 21.2,
+          "global_start": 385.542,
+          "global_end": 385.882
+        },
+        {
+          "word": "researchers",
+          "start": 22.0,
+          "end": 22.18,
+          "global_start": 386.682,
+          "global_end": 386.862
+        },
+        {
+          "word": "noticed",
+          "start": 22.18,
+          "end": 22.9,
+          "global_start": 386.862,
+          "global_end": 387.582
+        },
+        {
+          "word": "fungal",
+          "start": 22.9,
+          "end": 23.34,
+          "global_start": 387.582,
+          "global_end": 388.022
+        },
+        {
+          "word": "hyphy",
+          "start": 23.34,
+          "end": 23.74,
+          "global_start": 388.022,
+          "global_end": 388.422
+        },
+        {
+          "word": "growing",
+          "start": 23.74,
+          "end": 24.08,
+          "global_start": 388.422,
+          "global_end": 388.762
+        },
+        {
+          "word": "straight",
+          "start": 24.08,
+          "end": 24.56,
+          "global_start": 388.762,
+          "global_end": 389.242
+        },
+        {
+          "word": "toward",
+          "start": 24.56,
+          "end": 25.0,
+          "global_start": 389.242,
+          "global_end": 389.682
+        },
+        {
+          "word": "radioactive",
+          "start": 25.0,
+          "end": 25.56,
+          "global_start": 389.682,
+          "global_end": 390.242
+        },
+        {
+          "word": "graphite",
+          "start": 25.56,
+          "end": 26.48,
+          "global_start": 390.242,
+          "global_end": 391.162
+        },
+        {
+          "word": "fragments.",
+          "start": 26.48,
+          "end": 26.92,
+          "global_start": 391.162,
+          "global_end": 391.602
+        }
+      ]
+    }
+  ]
+}
