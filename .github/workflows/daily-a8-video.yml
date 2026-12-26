@@ -95,50 +95,17 @@ jobs:
             --topic "$TOPIC" \
             --ratio "$RATIO"
 
-      - name: Generate Kokoro voiceover & word-aligned subtitles
-        run: |
-          EP_DIR="${{ steps.topic.outputs.ep_dir }}"
-          python3 scripts/tts-voiceover.py \
-            --text-file "$EP_DIR/script.txt" \
-            --out "$EP_DIR/renders/voiceover.wav" \
-            --voice "${{ github.event.inputs.voice || 'am_michael' }}" \
-            --align
-
-      - name: Generate A8 Studio Ghibli animated clips via Hugging Face
+      - name: Produce 5+ min chapter-synced A8 video with voiceover, music & captions
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           EP_DIR="${{ steps.topic.outputs.ep_dir }}"
           RATIO="${{ github.event.inputs.ratio || '16:9' }}"
-          node -e "
-            const fs = require('fs');
-            const path = require('path');
-            const { execFileSync } = require('child_process');
-            const plan = JSON.parse(fs.readFileSync(path.join('$EP_DIR', 'episode_plan.json'), 'utf8'));
-            plan.clips.forEach((prompt, idx) => {
-              const out = path.join('$EP_DIR', 'renders', 'a8_clips', 'clip' + (idx + 1) + '.mp4');
-              execFileSync('python3', [
-                'scripts/generate-a8-hf.py',
-                '--prompt', prompt,
-                '--aspect', '$RATIO',
-                '--duration', '6',
-                '--scene-index', String(idx),
-                '--output', out
-              ], { stdio: 'inherit' });
-            });
-          "
-
-      - name: Assemble final A8 MP4 with voiceover and captions
-        run: |
-          EP_DIR="${{ steps.topic.outputs.ep_dir }}"
-          RATIO="${{ github.event.inputs.ratio || '16:9' }}"
-          if [ "$RATIO" = "9:16" ]; then W=720; H=1280; else W=1280; H=720; fi
-          python3 scripts/assemble-a8.py \
-            --clips-dir "$EP_DIR/renders/a8_clips" \
-            --voice "$EP_DIR/renders/voiceover.wav" \
-            --srt "$EP_DIR/renders/voiceover.srt" \
-            --width "$W" --height "$H" \
-            --out "$EP_DIR/renders/final-a8.mp4"
+          VOICE="${{ github.event.inputs.voice || 'am_michael' }}"
+          python3 scripts/produce-episode.py \
+            --episode-dir "$EP_DIR" \
+            --ratio "$RATIO" \
+            --voice "$VOICE"
           node scripts/daily-pipeline.mjs mark --episode "${{ steps.topic.outputs.ep_id }}" --status rendered
 
       - name: Post SEO-optimized video to YouTube
