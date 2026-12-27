@@ -1,0 +1,132 @@
+{
+  "video_id": "ac-indus-valley-mohenjo-daro-drainage",
+  "topic": "Mohenjo-daro 2500 BCE: Standardized Bricks and Urban Sanitation in the Indus Valley",
+  "category": "ancient_civilizations",
+  "target_duration_sec": 90,
+  "created_at": "2026-12-27T05:12:32.399Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 6,
+    "verified_count": 6,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "harappan_mason",
+      "role": "Indus Valley Brick Mason",
+      "wardrobe": "Undyed woven cotton wrap and simple beaded cord",
+      "appearance": "South Asian craftsman in his thirties laying baked bricks with twine plumb line"
+    },
+    {
+      "cast_id": "archaeologist",
+      "role": "Field Archaeologist",
+      "wardrobe": "Sun-faded khaki field shirt, linen trousers, wide-brimmed cotton hat",
+      "appearance": "South Asian archaeologist in her forties brushing dust off terracotta drains"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "A Planned Brick Metropolis in 2500 BCE",
+      "narration": "Rising along the western bank of the Indus River in modern Sindh, Pakistan, Mohenjo-daro flourished between roughly 2600 and 1900 BCE. Covering more than 250 hectares at its height, the Bronze Age city housed an estimated 35,000 to 40,000 inhabitants.",
+      "citations": [
+        {
+          "claim": "Mohenjo-daro flourished ~2600-1900 BCE spanning >250 hectares with ~35,000-40,000 inhabitants",
+          "source": "UNESCO World Heritage Centre & Possehl (The Indus Civilization, 2002)",
+          "date_or_metric": "~2600-1900 BCE; >250 ha"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Covered Street Drains Beneath Every Alley",
+      "narration": "Almost every residential lane in Mohenjo-daro featured brick-lined wastewater channels laid beneath removable terracotta or limestone slabs for maintenance. Individual homes built paved interior bathing platforms sloping cleanly through wall chutes into street gutters.",
+      "citations": [
+        {
+          "claim": "Houses featured paved bathing floors connected via chutes to covered brick street drains with silt traps",
+          "source": "Jansen (Water Supply and Sewage Disposal at Mohenjo-Daro, World Archaeology 1989)",
+          "date_or_metric": "~2500 BCE urban drains"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "The Great Bath Waterproofed With Bitumen",
+      "narration": "At the summit of the elevated western Citadel rises the Great Bath, a sunken tank measuring roughly 12 meters long, 7 meters wide, and 2.4 meters deep.",
+      "citations": [
+        {
+          "claim": "The Great Bath (~12 x 7 x 2.4 m) was waterproofed using gypsum mortar and natural bitumen",
+          "source": "Sir John Marshall (Mohenjo-daro and the Indus Civilization, 1931)",
+          "date_or_metric": "12 x 7 x 2.4 m tank"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Absence of Royal Palaces or Monumental Tombs",
+      "narration": "Unlike contemporary Old Kingdom Egypt or Sumerian Ur, Mohenjo-daro displays no giant royal palaces, triumphal war reliefs, or gold-filled kingly tombs. Large public granaries, assembly halls, and uniform house amenities point toward decentralized civic councils or merchant guilds rather than autocratic monarchs.",
+      "citations": [
+        {
+          "claim": "Excavations reveal widespread municipal sanitation without monumental royal palaces or war reliefs",
+          "source": "Possehl (2002) & American Journal of Archaeology",
+          "date_or_metric": "~500,000+ km2 Harappan sphere"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "The Unsolved Riddle of the Indus Script",
+      "narration": "More than 4,000 inscribed seals, copper tablets, and pottery shards bear roughly 400 distinct Indus pictographic signs usually appearing in short sequences of five symbols.",
+      "citations": [
+        {
+          "claim": "Over 4,000 Indus inscriptions averaging ~5 signs remain undeciphered without a bilingual text",
+          "source": "Science (Rao et al., 2009) & Parpola (Deciphering the Indus Script)",
+          "date_or_metric": ">4,000 inscriptions; ~400 signs"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "title": "Preserving Baked Brick Against Modern Salinity",
+      "narration": "Designated a UNESCO World Heritage site in 1980, Mohenjo-daro’s ancient kiln-fired walls face an unexpected modern enemy: groundwater salt crystallization caused by nearby agricultural irrigation.",
+      "citations": [
+        {
+          "claim": "Saline groundwater capillary rise threatens exposed bricks managed by UNESCO and Pakistani conservation drainage",
+          "source": "UNESCO Mohenjo-daro Conservation Reports",
+          "date_or_metric": "1980 UNESCO World Heritage site"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 15
+    }
+  ]
+}

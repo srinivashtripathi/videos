@@ -1,0 +1,233 @@
+{
+  "video_id": "ac-indus-valley-mohenjo-daro-drainage",
+  "aspect_ratio": "9:16",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "Late-afternoon Sindh sun low from the west, 5000K warm raking light across the baked-brick citadel mound, long physically accurate shadows stretching east over the excavation grid, dust haze in the lower atmosphere softening the far bank of the Indus, faint bounce from pale alluvial soil filling the shadow sides",
+      "character_cast": [
+        {
+          "cast_id": "harappan_mason",
+          "role": "Indus Valley Brick Mason",
+          "wardrobe": "Undyed woven cotton wrap and simple beaded cord",
+          "appearance": "South Asian craftsman in his thirties laying baked bricks with twine plumb line, natural skin pores, candid expression",
+          "posture": "leaning carefully over calibrated brass calipers with steady weathered fingers"
+        },
+        {
+          "cast_id": "archaeologist",
+          "role": "Field Archaeologist",
+          "wardrobe": "Sun-faded khaki field shirt, linen trousers, wide-brimmed cotton hat",
+          "appearance": "South Asian archaeologist in her forties brushing dust off terracotta drains, natural skin pores, candid expression",
+          "posture": "brushing fine limestone grit off an oxidized bronze surface with a wooden-handled horsehair brush"
+        }
+      ],
+      "environment": "Modern Sindh, Pakistan: the raised mud-brick and baked-brick citadel mound of Mohenjo-daro, stepped exposure faces of standardized 26 x 13 x 6 cm fired bricks, corrugated modern conservation shelter roof of timber and mud plaster at the mound edge, dry thorn scrub, distant silver-green ribbon of the Indus River, dust suspended in still air, no vegetation on the exposed brickwork",
+      "motion_prompt": "Slow vertical tilt up from the excavated brick footing at the base of the mound to the full skyline of the citadel, then a barely perceptible push forward; heat shimmer over the exposed brick, dust drifting laterally through frame, the mason's plumb line swinging slightly and settling",
+      "duration_sec": 22.342,
+      "rig_type": "mechanical_gears",
+      "key_labels": [
+        "PLANNED BRICK METROPOLIS",
+        "~2600-1900 BCE; >250 HA"
+      ],
+      "visual_prompt": "Vertical 9:16 composition, 24mm lens, deep focus f/11, tripod-stabilized tilt, real-world textures of fired clay, salt bloom, gypsum mortar joints and wind-eroded brick arrises, natural skin pores and sun-weathered texture on both figures, visible cotton weave and frayed twine fibers, documentary framing with foreground rubble for scale, neutral warm grade, fine 35mm film-like grain, physically accurate shadows, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "Single shaft of hard midday sun entering the trench from above at a steep angle, 5600K, falling only on the exposed drain channel while the trench interior drops into cool soil-shadow, small bounce card of pale limestone slab lifting light onto the brick invert, deep accurate occlusion shadows in the silt trap",
+      "character_cast": [
+        {
+          "cast_id": "archaeologist",
+          "role": "Field Archaeologist",
+          "wardrobe": "Sun-faded khaki field shirt, linen trousers, wide-brimmed cotton hat",
+          "appearance": "South Asian archaeologist in her forties brushing dust off terracotta drains, natural skin pores, candid expression",
+          "posture": "brushing fine limestone grit off an oxidized bronze surface with a wooden-handled horsehair brush"
+        }
+      ],
+      "environment": "Residential street drain at Mohenjo-daro: corbelled and corbel-free brick-lined covered channel built of precisely molded fired bricks on a sloping brick floor, removable limestone and terracotta cover slabs set flush with the alley surface, accumulated windblown silt and a small grit hopper silt trap, wall chute opening in the adjacent house wall, dry cracked mud surface of the lane above",
+      "motion_prompt": "Locked macro frame with a slow 15cm lateral slide following the brush stroke as dust lifts away from the brick invert, then a gentle focus travel down the channel toward the silt trap; loose dust particles rising and catching the sun shaft, cover slab lifted a few centimetres and held",
+      "duration_sec": 18.928,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "COVERED STREET DRAINS",
+        "~2500 BCE URBAN DRAINS"
+      ],
+      "visual_prompt": "Vertical 9:16 macro insert, 85mm at f/4 with shallow but controlled depth, real-world textures of granular silt, spalled brick faces, chipped limestone edges, cotton weave and individual horsehair bristles, physically accurate contact shadows under the slab, neutral-to-warm grade, subtle sensor grain, candid unposed hand positions, natural skin pores, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "Bright high desert sun at 11:00, 5800K, hard top light on the surrounding brick coping with the tank interior falling into cool shadow, strong reflected fill from the pale dry plaster floor of the bath, crisp-edged shadows cast by the surrounding corridor walls, slight atmospheric haze at the horizon",
+      "character_cast": [
+        {
+          "cast_id": "harappan_mason",
+          "role": "Indus Valley Brick Mason",
+          "wardrobe": "Undyed woven cotton wrap and simple beaded cord",
+          "appearance": "South Asian craftsman in his thirties laying baked bricks with twine plumb line, natural skin pores, candid expression",
+          "posture": "surveying carved inscriptions from a slight crouch while holding a leather-bound field notebook"
+        },
+        {
+          "cast_id": "archaeologist",
+          "role": "Field Archaeologist",
+          "wardrobe": "Sun-faded khaki field shirt, linen trousers, wide-brimmed cotton hat",
+          "appearance": "South Asian archaeologist in her forties brushing dust off terracotta drains, natural skin pores, candid expression",
+          "posture": "leaning carefully over calibrated brass calipers with steady weathered fingers"
+        }
+      ],
+      "environment": "The Great Bath on the western Citadel: sunken rectangular tank of roughly 12 by 7 by 2.4 metres, fine gypsum mortar plaster with visible bitumen waterproofing layer between brick courses at the waterline, corbelled drain and well shafts, surrounding colonnaded corridor rooms, dry empty basin with wind-blown grit in the corners, low retaining walls against a flat pale sky",
+      "motion_prompt": "Slow crane-like rise from a low position at the basin floor edge, tilting up along the stepped embankment to reveal the full tank and corridor rim, camera easing to a stop as the archaeologist steps down into frame; grit loosened by footfall drifting in the sun shaft",
+      "duration_sec": 12.102,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "THE GREAT BATH",
+        "12 X 7 X 2.4 M TANK"
+      ],
+      "visual_prompt": "Vertical 9:16 low-angle framing, 35mm at f/8, verticals kept near-parallel with slight convergence, real-world textures of bitumen seep, gypsum plaster crazing, brick module repetition and dust accumulation in the corners, natural skin pores and fabric weave, physically accurate hard shadows, dry neutral palette with warm brick tones, fine grain",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 50,
+      "lighting": "Overcast-to-broken late afternoon, soft 6200K skylight with brief sun breaks raking the exposed walls, low-contrast even illumination that reads the plan of the site, faint dust in the air lifting the highlight rolloff, no harsh specular hits",
+      "character_cast": [
+        {
+          "cast_id": "archaeologist",
+          "role": "Field Archaeologist",
+          "wardrobe": "Sun-faded khaki field shirt, linen trousers, wide-brimmed cotton hat",
+          "appearance": "South Asian archaeologist in her forties brushing dust off terracotta drains, natural skin pores, candid expression",
+          "posture": "leaning carefully over calibrated brass calipers with steady weathered fingers"
+        }
+      ],
+      "environment": "High oblique view over the Mohenjo-daro residential block: repeated courtyard houses of standardized fired brick, the large brick granary platforms and the assembly hall column bases, narrow street grid running at right angles, absence of any palace mound, throne room or tomb structure, modern conservation buttresses and spoil heaps at the perimeter, dry scrubland beyond",
+      "motion_prompt": "Slow drifting lateral track across the site plan with a slight roll settling to level, camera descending a few metres over the granary platforms; dust veils thinning as the sun break arrives, both figures continuing along the street without acknowledging the camera",
+      "duration_sec": 23.856,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "ABSENCE OF ROYAL",
+        "~500,000+ KM2 HARAPPAN S"
+      ],
+      "visual_prompt": "Vertical 9:16 high oblique overview, 50mm at f/9, deep focus, real-world textures of eroded brick coursing, wind-scoured mud surfaces, gravel spoil and tire-free footpaths, natural skin tones at distance, visible cotton and linen weave, physically accurate soft shadows, muted documentary grade, subtle grain, natural skin pores, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 85,
+      "lighting": "Single soft north-facing window light from a field tent, 5200K diffused through stretched cotton, gentle falloff across the table, small warm bounce from an aged brass tray lifting the seal's carved face, deep but open shadows in the incised sign grooves",
+      "character_cast": [
+        {
+          "cast_id": "harappan_mason",
+          "role": "Indus Valley Brick Mason",
+          "wardrobe": "Undyed woven cotton wrap and simple beaded cord",
+          "appearance": "South Asian craftsman in his thirties laying baked bricks with twine plumb line, natural skin pores, candid expression",
+          "posture": "brushing fine limestone grit off an oxidized bronze surface with a wooden-handled horsehair brush"
+        },
+        {
+          "cast_id": "archaeologist",
+          "role": "Field Archaeologist",
+          "wardrobe": "Sun-faded khaki field shirt, linen trousers, wide-brimmed cotton hat",
+          "appearance": "South Asian archaeologist in her forties brushing dust off terracotta drains, natural skin pores, candid expression",
+          "posture": "surveying carved inscriptions from a slight crouch while holding a leather-bound field notebook"
+        }
+      ],
+      "environment": "Excavation record table inside a field shelter: square steatite seal roughly 3 by 3 cm with an incised animal sign and a five-symbol sequence, undeciphered pictographic marks, surrounding pottery shards with wheel-thrown slip, a copper tablet with verdigris, coarse cord-marked storage jar rim, cotton cloth padding, wooden trays and a hand-written field tag on twine",
+      "motion_prompt": "Rack focus from the blurred pottery shards in the foreground to the crisp incised signs on the steatite seal, hold, then a slow 10cm arc around the seal so the raking light travels across the carved grooves; dust motes drifting in the window shaft",
+      "duration_sec": 13.915,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "THE UNSOLVED RIDDLE",
+        ">4,000 INSCRIPTIONS; ~40"
+      ],
+      "visual_prompt": "Vertical 9:16 macro cutaway, 85mm at f/2.8 with careful focus plane on the carved face, real-world textures of porous steatite, mineral incrustation in the grooves, oxidized bronze patina, cord-marked clay and cotton weave, natural skin pores at the frame edge, physically accurate soft shadows, warm neutral grade, fine grain, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "Low winter morning sun skimming the exposed brick face at 4900K, extremely raking angle that throws every salt crystal and eroded arris into relief, cool blue sky fill in the shadowed joints, faint ground mist off the irrigated fields behind the camera",
+      "character_cast": [
+        {
+          "cast_id": "archaeologist",
+          "role": "Field Archaeologist",
+          "wardrobe": "Sun-faded khaki field shirt, linen trousers, wide-brimmed cotton hat",
+          "appearance": "South Asian archaeologist in her forties brushing dust off terracotta drains, natural skin pores, candid expression",
+          "posture": "surveying carved inscriptions from a slight crouch while holding a leather-bound field notebook"
+        }
+      ],
+      "environment": "Conservation zone at Mohenjo-daro: kiln-fired brick wall face with white salt efflorescence blooming across the lower courses, spalled and delaminating brick surfaces, modern protective revetment of dry-laid rubble, drainage channel cut along the mound base, irrigation channels and green wheat strips of contemporary Sindh farmland in the far background, frost-touched grass and dust",
+      "motion_prompt": "Slow lateral dolly tracking parallel to the wall at walking pace, holding the salt-bloomed brick courses in consistent profile while the background fields slide past; camera dips slightly to a low pass along the base course, mist thinning as the sun climbs",
+      "duration_sec": 16.518,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "PRESERVING BAKED BRICK",
+        "1980 UNESCO WORLD HERITA"
+      ],
+      "visual_prompt": "Vertical 9:16 tracking shot, 35mm at f/5.6, deep focus with the wall plane sharp, real-world textures of crystalline salt bloom, flaking fired-clay skins, dry rubble voids and frost-damp soil, natural skin pores and visible cotton and linen weave, physically accurate long raking shadows, cool-warm contrast grade, fine grain, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
