@@ -1237,6 +1237,162 @@ def try_huggingface_media(
     return None
 
 
+def _sanitize_svg_inner(svg_str: str) -> str:
+    s = str(svg_str or "").strip()
+    if not s:
+        return ""
+    s = re.sub(r"<\s*script[^>]*>.*?<\s*/\s*script\s*>", "", s, flags=re.IGNORECASE | re.DOTALL)
+    s = re.sub(r"\son[a-z]+\s*=\s*(['\"]).*?\1", "", s, flags=re.IGNORECASE | re.DOTALL)
+    m = re.search(r"<\s*svg[^>]*>(.*?)<\s*/\s*svg\s*>", s, flags=re.IGNORECASE | re.DOTALL)
+    inner = m.group(1).strip() if m else s
+    if not any(tag in inner.lower() for tag in ("<rect", "<circle", "<path", "<line", "<polygon", "<ellipse", "<text", "<g")):
+        return ""
+    return inner[:6000]
+
+
+def try_qwen_media(
+    shot: dict[str, Any],
+    sc_meta: dict[str, Any],
+    category: str,
+    aspect: str,
+    rw: int,
+    rh: int,
+    out_mp4: Path,
+    n_frames: int,
+) -> tuple[str | None, dict[str, Any]]:
+    """
+    Uses QWEN35B_API_KEY / NVIDIA_API_KEY / DASHSCOPE_API_KEY for video generation:
+    1) If a DashScope sk- key is configured, attempts Wanx T2V video synthesis.
+    2) Uses Qwen on NVIDIA NIM (https://integrate.api.nvidia.com/v1) to author
+       scene-specific 3D rig selection, key labels, and custom animated SVG diagram markup
+       matched to the scene's narration for Remotion + Three.js rendering.
+    """
+    api_key = (
+        os.environ.get("QWEN35B_API_KEY")
+        or os.environ.get("NVIDIA_API_KEY")
+        or os.environ.get("DASHSCOPE_API_KEY")
+        or ""
+    ).strip()
+    if not api_key:
+        return None, {}
+
+    import urllib.request
+    scene_id = str(shot.get("scene_id") or "scene_1")
+    title = str(sc_meta.get("title") or scene_id)
+    narration = str(sc_meta.get("narration") or "")
+
+    # 1. Optional DashScope Wanx T2V if using a DashScope sk- key
+    dash_key = os.environ.get("DASHSCOPE_API_KEY", "").strip() or (api_key if api_key.startswith("sk-") else "")
+    if dash_key:
+        try:
+            prompt = f"Photorealistic documentary cinema shot, {title}. {narration[:220]}"
+            payload = json.dumps({
+                "model": os.environ.get("QWEN_VIDEO_MODEL", "wanx2.1-t2v-turbo"),
+                "input": {"prompt": prompt},
+                "parameters": {"size": "720*1280" if aspect == "9:16" else "1280*720", "duration": 5},
+            }).encode("utf-8")
+            req = urllib.request.Request(
+                "https://dashscope.aliyuncs.com/api/v1/services/aigc/video-generation/video-synthesis",
+                data=payload,
+                headers={
+                    "Authorization": f"Bearer {dash_key}",
+                    "Content-Type": "application/json",
+                    "X-DashScope-Async": "enable",
+                },
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                task_id = json.loads(resp.read().decode("utf-8")).get("output", {}).get("task_id")
+            if task_id:
+                for _ in range(24):
+                    time.sleep(5)
+                    t_req = urllib.request.Request(
+                        f"https://dashscope.aliyuncs.com/api/v1/tasks/{task_id}",
+                        headers={"Authorization": f"Bearer {dash_key}"},
+                    )
+                    with urllib.request.urlopen(t_req, timeout=15) as t_resp:
+                        t_data = json.loads(t_resp.read().decode("utf-8"))
+                    status = t_data.get("output", {}).get("task_status")
+                    if status == "SUCCEEDED":
+                        vid_url = t_data.get("output", {}).get("video_url")
+                        if vid_url:
+                            tmp_vid = out_mp4.with_suffix(".qwen.mp4")
+                            urllib.request.urlretrieve(vid_url, str(tmp_vid))
+                            subprocess.run(
+                                [
+                                    "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(tmp_vid),
+                                    "-vf", f"scale={rw}:{rh}:force_original_aspect_ratio=increase,crop={rw}:{rh},fps=24,format=yuv420p",
+                                    "-frames:v", str(n_frames), "-an",
+                                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "fast",
+                                    str(out_mp4),
+                                ],
+                                check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                            )
+                            tmp_vid.unlink(missing_ok=True)
+                            return "qwen_wanx_video", {}
+                    elif status in ("FAILED", "CANCELED"):
+                        break
+        except Exception as exc:
+            print(f"[QWEN Wanx] {scene_id} skipped ({exc})", file=sys.stderr)
+
+    # 2. NVIDIA NIM Qwen scene visual & SVG diagram director
+    if not narration:
+        return None, {}
+    valid_rigs = [
+        "hydrothermal_vent", "microbe_chemosynthesis", "pressure_vessel", "deep_sea_trench",
+        "subsea_cable", "space_telescope", "voyager_spacecraft", "gps_relativity_sat",
+        "arctic_seed_vault", "radiation_fungi", "volcano_magma", "dna_genetics",
+        "maritime_strait", "helicopter_lift", "planetary_orbit", "mechanical_gears",
+        "ancient_monument", "geopolitical_globe", "science_atom_wave",
+    ]
+    sys_prompt = (
+        "You are an expert 3D motion-graphics director. Return ONLY valid JSON with keys: "
+        "rig_type (one of: " + ", ".join(valid_rigs) + "), "
+        "key_labels (array of 2 short uppercase labels <=24 chars), "
+        "svg_inner (clean SVG elements for a 400x280 viewBox, dark-theme high contrast using #38bdf8, #fbbf24, #34d399, #f8fafc, "
+        "visually explaining the exact objects, arrows, and numbers in the narration; NO <svg> wrapper, NO <script>)."
+    )
+    user_prompt = f"Category: {category}\nTitle: {title}\nNarration: {narration}\nCitations: {json.dumps(sc_meta.get('citations') or [])}"
+    try:
+        model = os.environ.get("QWEN_MODEL", "qwen/qwen3.5-35b-a3b")
+        req_body = json.dumps({
+            "model": model,
+            "messages": [
+                {"role": "system", "content": sys_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            "temperature": 0.25,
+            "max_tokens": 900,
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            "https://integrate.api.nvidia.com/v1/chat/completions",
+            data=req_body,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        content = data.get("choices", [{}])[0].get("message", {}).get("content", "")
+        m = re.search(r"\{[\s\S]*\}", content)
+        if m:
+            parsed = json.loads(m.group(0))
+            out_meta: dict[str, Any] = {}
+            if parsed.get("rig_type") in valid_rigs:
+                out_meta["rig_type"] = parsed["rig_type"]
+            if isinstance(parsed.get("key_labels"), list) and parsed["key_labels"]:
+                out_meta["key_labels"] = [str(x).upper()[:26] for x in parsed["key_labels"][:2]]
+            clean_svg = _sanitize_svg_inner(parsed.get("svg_inner", ""))
+            if clean_svg:
+                out_meta["custom_svg"] = clean_svg
+            return None, out_meta
+    except Exception as exc:
+        print(f"[QWEN NIM Visuals] {scene_id} fallback ({exc})", file=sys.stderr)
+    return None, {}
+
+
 def grade_and_upscale_clip(raw_mp4: Path, graded_mp4: Path, target_w: int, target_h: int) -> None:
     """
     Grade & upscale raw clip into final documentary spec:
@@ -1777,17 +1933,20 @@ def main() -> int:
         raw_mp4 = raw_dir / f"{scene_id}.mp4"
         graded_mp4 = graded_dir / f"{scene_id}.mp4"
 
+        sc_meta = next((s for s in (script_data.get("scenes") or []) if str(s.get("scene_id")) == scene_id), {})
+        qwen_meta: dict[str, Any] = {}
         backend: str | None = None
         if not args.skip_media_api:
             backend = try_media_tool_hook(shot, video_id, aspect, raw_w, raw_h, n_frames / 24.0, raw_mp4, n_frames)
             if backend is None:
+                backend, qwen_meta = try_qwen_media(shot, sc_meta, category, aspect, raw_w, raw_h, raw_mp4, n_frames)
+            if backend is None and not qwen_meta.get("custom_svg"):
                 backend = try_huggingface_media(shot, aspect, raw_w, raw_h, raw_mp4, n_frames)
         if backend is None:
             remotion_script = REPO_ROOT / "scripts" / "remotion_explainer" / "render_scene.mjs"
             remotion_modules = REPO_ROOT / "scripts" / "remotion_explainer" / "node_modules"
             node_bin = subprocess.run(["which", "node"], capture_output=True, text=True).stdout.strip()
             if node_bin and remotion_script.exists() and remotion_modules.exists():
-                sc_meta = next((s for s in (script_data.get("scenes") or []) if str(s.get("scene_id")) == scene_id), {})
                 remotion_spec_path = raw_dir / f"{scene_id}.remotion.json"
                 arch_map = {
                     "orbital_telemetry": "planetary_orbit",
@@ -1797,14 +1956,14 @@ def main() -> int:
                     "rain_street": "geopolitical_globe",
                     "optical_lab": "science_atom_wave",
                 }
-                rig_type = str(shot.get("rig_type") or _classify_archetype(shot, category))
+                rig_type = str(qwen_meta.get("rig_type") or shot.get("rig_type") or _classify_archetype(shot, category))
                 rig_type = arch_map.get(rig_type, rig_type)
                 remotion_spec = {
                     "scene_id": scene_id,
                     "title": str(sc_meta.get("title") or metadata.get("title") or scene_id),
                     "category_label": category.replace("_", " ").upper(),
                     "rig_type": rig_type,
-                    "key_labels": shot.get("key_labels") or [scene_id.upper()],
+                    "key_labels": qwen_meta.get("key_labels") or shot.get("key_labels") or [scene_id.upper()],
                     "camera_angle": shot.get("camera_angle", "wide establishing"),
                     "lens_mm": shot.get("lens_mm", 35),
                     "duration_sec": n_frames / 24.0,
@@ -1812,6 +1971,7 @@ def main() -> int:
                     "narration": str(sc_meta.get("narration") or ""),
                     "citations": sc_meta.get("citations") or [],
                     "words": sc_ts.get("words") or [],
+                    "custom_svg": qwen_meta.get("custom_svg") or "",
                 }
                 remotion_spec_path.write_text(json.dumps(remotion_spec, indent=2), encoding="utf-8")
                 proc = subprocess.run(
@@ -1819,7 +1979,8 @@ def main() -> int:
                     capture_output=True, text=True, timeout=300,
                 )
                 if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
-                    backend = f"remotion_threejs_webgl:{rig_type}"
+                    q_tag = "_qwen" if qwen_meta.get("custom_svg") else ""
+                    backend = f"remotion_threejs_webgl{q_tag}:{rig_type}"
                 else:
                     print(f"[Step D] Remotion WebGL failed for {scene_id} (rc={proc.returncode}): {proc.stderr[-600:]}", file=sys.stderr)
         if backend is None:

@@ -45,6 +45,7 @@ async function main() {
     narration: shot.narration || '',
     citations: Array.isArray(shot.citations) ? shot.citations : [],
     words: Array.isArray(shot.words) ? shot.words : [],
+    customSvg: shot.custom_svg || '',
     width,
     height,
   };

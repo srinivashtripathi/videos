@@ -27,6 +27,7 @@ export interface ExplainerProps {
   citations?: CitationItem[];
   words?: WordTiming[];
   aspectRatio?: string;
+  customSvg?: string;
 }
 
 function buildActiveWordWindow(
@@ -82,6 +83,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   narration = '',
   citations = [],
   words = [],
+  customSvg = '',
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames, width, height } = useVideoConfig();
@@ -187,6 +189,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
         rigType={rigType}
         keyLabels={keyLabels || []}
         metricBadge={metricBadge}
+        customSvg={customSvg}
         frame={frame}
         fps={fps}
         width={width}
