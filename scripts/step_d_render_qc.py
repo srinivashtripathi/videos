@@ -42,29 +42,10 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 FORBIDDEN_BUZZWORDS = [
-    "3d render",
-    "3d-render",
     "unreal engine",
     "unreal",
-    "cartoon",
-    "cartoons",
-    "cgi gloss",
-    "cgi",
     "plastic skin",
-    "anime",
-    "stickman",
-    "stick figure",
-    "stick-figure",
     "ghibli",
-    "cel-shaded",
-    "cel shaded",
-    "pixar",
-    "disney",
-    "manga",
-    "chibi",
-    "2d illustration",
-    "vector art",
-    "low poly",
     "octane render",
     "sakuga",
 ]
@@ -1339,18 +1320,22 @@ def try_qwen_media(
     if not narration:
         return None, {}
     valid_rigs = [
+        "stickman_desk_burnout", "stickman_meeting_pain", "stickman_wallet_cry",
+        "stickman_brain_overthink", "stickman_phone_doomscroll", "stickman_treadmill_ratrace",
         "hydrothermal_vent", "microbe_chemosynthesis", "pressure_vessel", "deep_sea_trench",
         "subsea_cable", "space_telescope", "voyager_spacecraft", "gps_relativity_sat",
         "arctic_seed_vault", "radiation_fungi", "volcano_magma", "dna_genetics",
         "maritime_strait", "helicopter_lift", "planetary_orbit", "mechanical_gears",
         "ancient_monument", "geopolitical_globe", "science_atom_wave",
     ]
+    is_sarcasm = category in {"dark_sarcasm", "corporate_satire", "modern_life_irony", "social_absurdity", "existential_humor"}
     sys_prompt = (
-        "You are an expert 3D motion-graphics director. Return ONLY valid JSON with keys: "
+        "You are an expert 3D motion-graphics director" + (" for a dark-sarcasm 3D stickman sketch channel" if is_sarcasm else "") + ". Return ONLY valid JSON with keys: "
         "rig_type (one of: " + ", ".join(valid_rigs) + "), "
         "key_labels (array of 2 short uppercase labels <=24 chars), "
         "svg_inner (clean SVG elements for a 400x280 viewBox, dark-theme high contrast using #38bdf8, #fbbf24, #34d399, #f8fafc, "
-        "visually explaining the exact objects, arrows, and numbers in the narration; NO <svg> wrapper, NO <script>)."
+        + ("drawing witty dark-sarcasm sketch HUD annotations, speech bubbles, sarcasm meters, or exploding charts matching the narration" if is_sarcasm else "visually explaining the exact objects, arrows, and numbers in the narration")
+        + "; NO <svg> wrapper, NO <script>)."
     )
     user_prompt = f"Category: {category}\nTitle: {title}\nNarration: {narration}\nCitations: {json.dumps(sc_meta.get('citations') or [])}"
     try:

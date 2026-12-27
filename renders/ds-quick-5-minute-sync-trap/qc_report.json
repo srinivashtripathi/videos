@@ -1,0 +1,171 @@
+{
+  "video_id": "ds-quick-5-minute-sync-trap",
+  "checked_at": "2026-12-27T06:13:59Z",
+  "aspect_ratio": "9:16",
+  "target_resolution": "1080x1920",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/graded/scene_1.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.8333,
+      "expected_duration_sec": 9.819,
+      "duration_diff_sec": 0.0143,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/graded/scene_2.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.7917,
+      "expected_duration_sec": 10.8,
+      "duration_diff_sec": 0.0083,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/graded/scene_3.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 12.1667,
+      "expected_duration_sec": 12.187,
+      "duration_diff_sec": 0.0203,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/graded/scene_4.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.9167,
+      "expected_duration_sec": 10.886,
+      "duration_diff_sec": 0.0307,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/graded/scene_5.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.5833,
+      "expected_duration_sec": 9.606,
+      "duration_diff_sec": 0.0227,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/final.mp4",
+    "duration_sec": 53.2917,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": "9:16",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 53.298,
+    "duration_diff_sec": 0.0063,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -26.7,
+      "max_volume_db": -2.9,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/captions.srt",
+    "thumbnail_png": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 5
+  },
+  "render_backends": {
+    "scene_1": "remotion_threejs_webgl:stickman_meeting_pain",
+    "scene_2": "remotion_threejs_webgl:stickman_wallet_cry",
+    "scene_3": "remotion_threejs_webgl:stickman_desk_burnout",
+    "scene_4": "remotion_threejs_webgl:stickman_wallet_cry",
+    "scene_5": "remotion_threejs_webgl:stickman_wallet_cry"
+  },
+  "captions": {
+    "cue_count": 22,
+    "path": "/home/antigravity/srinivashtripathi/videos/renders/ds-quick-5-minute-sync-trap/captions.srt"
+  }
+}

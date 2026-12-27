@@ -23,6 +23,11 @@ const EPISODES_DIR = path.join(ROOT, 'episodes');
 const HISTORY_PATH = path.join(EPISODES_DIR, 'history.json');
 
 const ALLOWED_CATEGORIES = [
+  'dark_sarcasm',
+  'corporate_satire',
+  'modern_life_irony',
+  'social_absurdity',
+  'existential_humor',
   'world_facts',
   'scientific_facts',
   'space_facts',
@@ -32,6 +37,49 @@ const ALLOWED_CATEGORIES = [
 ];
 
 const CATEGORY_SEARCH_MAP = {
+  dark_sarcasm: {
+    label: 'Dark Sarcasm',
+    queries: [
+      'dark sarcasm stickman animation shorts',
+      'dark humor stick figure animation',
+      'sarcastic 3d stickman sketch',
+    ],
+    keywords: ['sarcasm', 'dark humor', 'stickman', 'monday', 'gym', 'caffeine', 'burnout', 'irony'],
+  },
+  corporate_satire: {
+    label: 'Corporate & Work Satire',
+    queries: [
+      'corporate humor stickman animation shorts',
+      'office satire animated sketch',
+      'workplace sarcasm animation',
+    ],
+    keywords: ['sync', 'meeting', 'email', 'office', 'family', 'overtime', 'pto', 'corporate', 'manager'],
+  },
+  modern_life_irony: {
+    label: 'Modern Life & Tech Irony',
+    queries: [
+      'modern life irony stickman animation shorts',
+      'phone addiction sarcasm animation',
+      'coffee economy dark humor animation',
+    ],
+    keywords: ['coffee', 'latte', 'economy', 'app', 'productivity', 'algorithm', 'phone', 'dopamine'],
+  },
+  social_absurdity: {
+    label: 'Social Absurdity',
+    queries: [
+      'social satire stickman animation shorts',
+      'imposter syndrome dark humor animation',
+    ],
+    keywords: ['no worries', 'imposter', 'social', 'polite', 'synergy', 'awkward'],
+  },
+  existential_humor: {
+    label: 'Existential Dark Humor',
+    queries: [
+      'existential dark humor stickman animation shorts',
+      'overthinking 3am stickman animation',
+    ],
+    keywords: ['sleep', 'brain', '3am', 'therapist', 'existential', 'overthink', 'anxiety'],
+  },
   world_facts: {
     label: 'World Facts',
     queries: [

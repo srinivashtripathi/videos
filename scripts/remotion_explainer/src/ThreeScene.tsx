@@ -110,6 +110,22 @@ function getEnvPalette(rigType: string): EnvPalette {
         hexGrid: 0x1e2959,
         kind: 'space',
       };
+    case 'stickman_desk_burnout':
+    case 'stickman_meeting_pain':
+    case 'stickman_wallet_cry':
+    case 'stickman_brain_overthink':
+    case 'stickman_phone_doomscroll':
+    case 'stickman_treadmill_ratrace':
+      return {
+        top: '#0a0b10',
+        mid: '#141722',
+        bottom: '#1c2030',
+        grid: 'rgba(148, 163, 184, 0.16)',
+        particle: 'rgba(226, 232, 240, 0.42)',
+        hexBg: 0x10121a,
+        hexGrid: 0x334155,
+        kind: 'lab',
+      };
     default:
       return {
         top: '#070b14',
@@ -256,7 +272,204 @@ function drawCanvas3DFallback(
     ctx.fill();
   };
 
-  if (rigType === 'hydrothermal_vent') {
+  const drawStickman3D = (
+    base: THREE.Vector3,
+    pose: 'slump' | 'typing' | 'facepalm' | 'point' | 'run' | 'shock' | 'scroll',
+    accent = '#f8fafc',
+    mood: 'deadpan' | 'stressed' | 'smug' = 'deadpan',
+  ) => {
+    const hip = project3D(new THREE.Vector3(base.x, base.y + 0.72, base.z), camera, width, height);
+    const sh = project3D(new THREE.Vector3(base.x + (pose === 'slump' ? 0.12 : 0), base.y + (pose === 'slump' ? 1.48 : 1.62), base.z), camera, width, height);
+    const headP = project3D(new THREE.Vector3(base.x + (pose === 'slump' ? 0.2 : 0), base.y + (pose === 'slump' ? 1.92 : 2.12), base.z), camera, width, height);
+
+    const shdw = project3D(new THREE.Vector3(base.x, -1.58, base.z), camera, width, height);
+    ctx.fillStyle = 'rgba(0,0,0,0.45)';
+    ctx.beginPath();
+    ctx.ellipse(shdw.x, shdw.y, width * 0.08, height * 0.025, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    const legSwing = pose === 'run' ? Math.sin(t * 11) * 0.55 : 0.22;
+    const footL = project3D(new THREE.Vector3(base.x - 0.28 + legSwing * 0.4, base.y, base.z + legSwing * 0.3), camera, width, height);
+    const footR = project3D(new THREE.Vector3(base.x + 0.28 - legSwing * 0.4, base.y, base.z - legSwing * 0.3), camera, width, height);
+
+    const drawLimb = (a: { x: number; y: number }, b: { x: number; y: number }, lw = 6) => {
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = Math.max(4, lw * (width / 540));
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.lineTo(b.x, b.y);
+      ctx.stroke();
+    };
+
+    drawLimb(hip, footL, 7);
+    drawLimb(hip, footR, 7);
+    drawLimb(hip, sh, 8);
+
+    let handL3 = new THREE.Vector3(base.x - 0.55, base.y + 1.05, base.z + 0.2);
+    let handR3 = new THREE.Vector3(base.x + 0.55, base.y + 1.05, base.z + 0.2);
+    if (pose === 'typing') {
+      handL3 = new THREE.Vector3(base.x + 0.42, base.y + 1.12 + Math.sin(t * 18) * 0.08, base.z + 0.35);
+      handR3 = new THREE.Vector3(base.x + 0.56, base.y + 1.12 + Math.cos(t * 18) * 0.08, base.z + 0.25);
+    } else if (pose === 'facepalm') {
+      handL3 = new THREE.Vector3(base.x + 0.14, base.y + 1.98, base.z + 0.25);
+      handR3 = new THREE.Vector3(base.x - 0.38, base.y + 0.95, base.z);
+    } else if (pose === 'point') {
+      handR3 = new THREE.Vector3(base.x + 0.95, base.y + 1.72 + Math.sin(t * 4) * 0.08, base.z + 0.2);
+    } else if (pose === 'shock') {
+      handL3 = new THREE.Vector3(base.x - 0.65, base.y + 2.05 + Math.sin(t * 6) * 0.06, base.z + 0.2);
+      handR3 = new THREE.Vector3(base.x + 0.65, base.y + 2.05 + Math.cos(t * 6) * 0.06, base.z + 0.2);
+    } else if (pose === 'scroll') {
+      handL3 = new THREE.Vector3(base.x + 0.42, base.y + 1.38, base.z + 0.3);
+      handR3 = new THREE.Vector3(base.x + 0.46, base.y + 1.44 + Math.sin(t * 6) * 0.12, base.z + 0.32);
+    } else if (pose === 'run') {
+      handL3 = new THREE.Vector3(base.x - 0.45 + Math.cos(t * 11) * 0.4, base.y + 1.35, base.z + 0.2);
+      handR3 = new THREE.Vector3(base.x + 0.45 - Math.cos(t * 11) * 0.4, base.y + 1.35, base.z - 0.2);
+    }
+    drawLimb(sh, project3D(handL3, camera, width, height), 6);
+    drawLimb(sh, project3D(handR3, camera, width, height), 6);
+
+    const hr = Math.max(18, width * 0.056);
+    const hGrad = ctx.createRadialGradient(headP.x - hr * 0.28, headP.y - hr * 0.28, hr * 0.1, headP.x, headP.y, hr);
+    hGrad.addColorStop(0, '#ffffff');
+    hGrad.addColorStop(0.65, '#cbd5e1');
+    hGrad.addColorStop(1, '#475569');
+    ctx.fillStyle = hGrad;
+    ctx.strokeStyle = '#0f172a';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.arc(headP.x, headP.y, hr, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.fillStyle = '#0f172a';
+    ctx.strokeStyle = '#0f172a';
+    ctx.lineWidth = 2.2;
+    const eyeY = headP.y - hr * 0.12;
+    const eyeDx = hr * 0.32;
+    ctx.beginPath();
+    ctx.arc(headP.x - eyeDx, eyeY, hr * 0.11, 0, Math.PI * 2);
+    ctx.arc(headP.x + eyeDx, eyeY, hr * 0.11, 0, Math.PI * 2);
+    ctx.fill();
+    if (mood === 'deadpan') {
+      ctx.beginPath();
+      ctx.moveTo(headP.x - eyeDx - hr * 0.18, eyeY - hr * 0.08);
+      ctx.lineTo(headP.x - eyeDx + hr * 0.18, eyeY - hr * 0.08);
+      ctx.moveTo(headP.x + eyeDx - hr * 0.18, eyeY - hr * 0.08);
+      ctx.lineTo(headP.x + eyeDx + hr * 0.18, eyeY - hr * 0.08);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(headP.x - hr * 0.25, headP.y + hr * 0.36);
+      ctx.lineTo(headP.x + hr * 0.25, headP.y + hr * 0.32);
+      ctx.stroke();
+    } else if (mood === 'stressed') {
+      ctx.beginPath();
+      ctx.moveTo(headP.x - eyeDx - hr * 0.15, eyeY - hr * 0.28);
+      ctx.lineTo(headP.x - eyeDx + hr * 0.15, eyeY - hr * 0.16);
+      ctx.moveTo(headP.x + eyeDx + hr * 0.15, eyeY - hr * 0.28);
+      ctx.lineTo(headP.x + eyeDx - hr * 0.15, eyeY - hr * 0.16);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(headP.x, headP.y + hr * 0.42, hr * 0.18, Math.PI, 0);
+      ctx.stroke();
+    } else {
+      ctx.beginPath();
+      ctx.arc(headP.x, headP.y + hr * 0.24, hr * 0.24, 0.15, Math.PI - 0.15);
+      ctx.stroke();
+    }
+  };
+
+  if (rigType === 'stickman_desk_burnout') {
+    const dL = project3D(new THREE.Vector3(-0.3, -0.45, -0.5), camera, width, height);
+    const dR = project3D(new THREE.Vector3(1.6, -0.45, 0.5), camera, width, height);
+    ctx.fillStyle = '#334155';
+    ctx.strokeStyle = '#64748b';
+    ctx.lineWidth = 2;
+    ctx.fillRect(Math.min(dL.x, dR.x), Math.min(dL.y, dR.y), Math.abs(dR.x - dL.x) + 40, 18);
+    const lap = project3D(new THREE.Vector3(0.75, -0.1, 0), camera, width, height);
+    ctx.fillStyle = '#38bdf8';
+    ctx.fillRect(lap.x - 18, lap.y - 26, 36, 26);
+    const mug = project3D(new THREE.Vector3(1.25, -0.35, 0.2), camera, width, height);
+    ctx.fillStyle = '#f59e0b';
+    ctx.fillRect(mug.x - 8, mug.y - 14, 16, 16);
+    drawStickman3D(new THREE.Vector3(-0.55, -1.55, 0), 'typing', '#f8fafc', 'deadpan');
+    for (let e = 0; e < 4; e++) {
+      const ey = 1.8 - ((t * 0.9 + e * 0.65) % 2.4);
+      const ep = project3D(new THREE.Vector3(0.4 + e * 0.35, ey, 0.1), camera, width, height);
+      ctx.fillStyle = '#ef4444';
+      ctx.fillRect(ep.x - 11, ep.y - 7, 22, 14);
+    }
+  } else if (rigType === 'stickman_meeting_pain') {
+    const tL = project3D(new THREE.Vector3(-1.2, -0.5, 0), camera, width, height);
+    const tR = project3D(new THREE.Vector3(1.2, -0.5, 0), camera, width, height);
+    ctx.fillStyle = '#475569';
+    ctx.fillRect(tL.x, tL.y, tR.x - tL.x, 14);
+    drawStickman3D(new THREE.Vector3(-1.25, -1.55, 0), 'facepalm', '#f8fafc', 'stressed');
+    drawStickman3D(new THREE.Vector3(1.25, -1.55, 0), 'point', '#fde68a', 'smug');
+    const clk = project3D(new THREE.Vector3(0, 1.35, -0.4), camera, width, height);
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(clk.x, clk.y, 26 * (width / 540), 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(clk.x, clk.y);
+    ctx.lineTo(clk.x + Math.cos(t * 6) * 18, clk.y + Math.sin(t * 6) * 18);
+    ctx.stroke();
+  } else if (rigType === 'stickman_wallet_cry') {
+    drawStickman3D(new THREE.Vector3(-0.9, -1.55, 0), 'shock', '#f8fafc', 'stressed');
+    const cup = project3D(new THREE.Vector3(1.05, -0.6, 0), camera, width, height);
+    ctx.fillStyle = '#fbbf24';
+    ctx.fillRect(cup.x - 24, cup.y - 38, 48, 64);
+    ctx.fillStyle = '#f8fafc';
+    ctx.fillRect(cup.x - 28, cup.y - 46, 56, 10);
+    for (let c = 0; c < 5; c++) {
+      const f = (t * 0.8 + c / 5) % 1;
+      const cp = project3D(new THREE.Vector3(-0.4 + f * 1.45, -0.2 + Math.sin(f * Math.PI) * 0.9, 0), camera, width, height);
+      ctx.fillStyle = '#fbbf24';
+      ctx.beginPath();
+      ctx.arc(cp.x, cp.y, 8 * (width / 540), 0, Math.PI * 2);
+      ctx.fill();
+    }
+  } else if (rigType === 'stickman_brain_overthink') {
+    drawStickman3D(new THREE.Vector3(0, -1.55, 0), 'facepalm', '#f8fafc', 'stressed');
+    const br = project3D(new THREE.Vector3(0, 1.45, 0), camera, width, height);
+    ctx.strokeStyle = '#ec4899';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(br.x - 18, br.y, 20, t * 3, t * 3 + Math.PI * 1.5);
+    ctx.stroke();
+    ctx.strokeStyle = '#38bdf8';
+    ctx.beginPath();
+    ctx.arc(br.x + 18, br.y, 18, -t * 4, -t * 4 + Math.PI * 1.5);
+    ctx.stroke();
+  } else if (rigType === 'stickman_phone_doomscroll') {
+    drawStickman3D(new THREE.Vector3(-0.95, -1.55, 0), 'scroll', '#f8fafc', 'deadpan');
+    const ph = project3D(new THREE.Vector3(0.85, -0.2, 0.2), camera, width, height);
+    ctx.fillStyle = '#1e293b';
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 3;
+    ctx.fillRect(ph.x - 38, ph.y - 72, 76, 144);
+    ctx.strokeRect(ph.x - 38, ph.y - 72, 76, 144);
+    for (let card = 0; card < 4; card++) {
+      const cy = ((t * 50 + card * 34) % 120) - 56;
+      ctx.fillStyle = card % 2 === 0 ? 'rgba(56, 189, 248, 0.35)' : 'rgba(251, 191, 36, 0.35)';
+      ctx.fillRect(ph.x - 28, ph.y + cy, 56, 22);
+    }
+  } else if (rigType === 'stickman_treadmill_ratrace') {
+    const tmL = project3D(new THREE.Vector3(-1.3, -1.45, 0), camera, width, height);
+    const tmR = project3D(new THREE.Vector3(1.3, -1.45, 0), camera, width, height);
+    ctx.strokeStyle = '#64748b';
+    ctx.lineWidth = 10;
+    ctx.beginPath();
+    ctx.moveTo(tmL.x, tmL.y);
+    ctx.lineTo(tmR.x, tmR.y);
+    ctx.stroke();
+    drawStickman3D(new THREE.Vector3(-0.2, -1.4, 0), 'run', '#f8fafc', 'deadpan');
+    const dol = project3D(new THREE.Vector3(1.25, 0.85 + Math.sin(t * 4) * 0.1, 0), camera, width, height);
+    ctx.fillStyle = '#22c55e';
+    ctx.fillRect(dol.x - 16, dol.y - 10, 32, 20);
+  } else if (rigType === 'hydrothermal_vent') {
     // 3D rocky chimneys venting glowing mineral plumes + Alvin submersible
     const chimneys = [
       { x: -0.9, h: 2.0, r: 0.42 },
@@ -723,7 +936,8 @@ export const ThreeScene: React.FC<ThreeSceneProps> = ({
     const canvas = canvasRef.current;
     if (!canvas) return;
 
-    const fov = Math.max(24, Math.min(68, (35 / Math.max(18, lensMm || 35)) * 45));
+    const minFov = height > width ? 38 : 24;
+    const fov = Math.max(minFov, Math.min(68, (35 / Math.max(18, lensMm || 35)) * 45));
     const camera = new THREE.PerspectiveCamera(fov, width / height, 0.1, 100);
     const scene = new THREE.Scene();
 
@@ -901,25 +1115,27 @@ export const ThreeScene: React.FC<ThreeSceneProps> = ({
     const t = frame / Math.max(1, fps);
     const u = frame / Math.max(1, durationInFrames - 1);
 
+    const isPortrait = height > width;
+    const zMul = isPortrait ? 1.32 : 1.0;
     const ang = (cameraAngle || '').toLowerCase();
-    let p0 = new THREE.Vector3(-3.2, 2.2, 8.6);
-    let p1 = new THREE.Vector3(2.4, 2.0, 7.8);
+    let p0 = new THREE.Vector3(-3.2, 2.2, 8.6 * zMul);
+    let p1 = new THREE.Vector3(2.4, 2.0, 7.8 * zMul);
     if (ang.includes('low-angle')) {
-      p0 = new THREE.Vector3(-2.4, -0.1, 7.6);
-      p1 = new THREE.Vector3(2.0, 0.5, 7.0);
+      p0 = new THREE.Vector3(-2.4, -0.1, 7.6 * zMul);
+      p1 = new THREE.Vector3(2.0, 0.5, 7.0 * zMul);
     } else if (ang.includes('high-angle') || ang.includes('dutch')) {
-      p0 = new THREE.Vector3(-2.6, 4.6, 7.8);
-      p1 = new THREE.Vector3(2.2, 4.0, 7.2);
+      p0 = new THREE.Vector3(-2.6, 4.6, 7.8 * zMul);
+      p1 = new THREE.Vector3(2.2, 4.0, 7.2 * zMul);
     } else if (ang.includes('macro')) {
-      p0 = new THREE.Vector3(-1.0, 0.9, 5.2);
-      p1 = new THREE.Vector3(1.0, 0.7, 4.8);
+      p0 = new THREE.Vector3(-1.0, 0.9, (isPortrait ? 7.4 : 5.2));
+      p1 = new THREE.Vector3(1.0, 0.7, (isPortrait ? 6.8 : 4.8));
     } else if (ang.includes('over-the-shoulder')) {
-      p0 = new THREE.Vector3(-3.6, 1.9, 6.8);
-      p1 = new THREE.Vector3(-1.4, 1.7, 7.2);
+      p0 = new THREE.Vector3(-3.6, 1.9, 6.8 * zMul);
+      p1 = new THREE.Vector3(-1.4, 1.7, 7.2 * zMul);
     }
 
     st.camera.position.lerpVectors(p0, p1, u);
-    st.camera.lookAt(0, 0.25, 0);
+    st.camera.lookAt(0, 0.2, 0);
     st.camera.updateMatrixWorld();
 
     if (st.mode === 'webgl' && st.renderer) {

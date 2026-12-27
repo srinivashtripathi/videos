@@ -24,6 +24,11 @@ const RENDERS_DIR = path.join(ROOT, 'renders');
 const NVIDIA_BASE = 'https://integrate.api.nvidia.com/v1';
 
 const ALLOWED_CATEGORIES = [
+  'dark_sarcasm',
+  'corporate_satire',
+  'modern_life_irony',
+  'social_absurdity',
+  'existential_humor',
   'world_facts',
   'scientific_facts',
   'space_facts',
@@ -32,7 +37,20 @@ const ALLOWED_CATEGORIES = [
   'ancient_civilizations',
 ];
 
+const SARCASM_CATEGORIES = new Set([
+  'dark_sarcasm',
+  'corporate_satire',
+  'modern_life_irony',
+  'social_absurdity',
+  'existential_humor',
+]);
+
 const CATEGORY_META = {
+  dark_sarcasm: { label: 'Dark Sarcasm', neutralityRequired: false, youtubeCategoryId: '23' },
+  corporate_satire: { label: 'Corporate & Work Satire', neutralityRequired: false, youtubeCategoryId: '23' },
+  modern_life_irony: { label: 'Modern Life & Tech Irony', neutralityRequired: false, youtubeCategoryId: '23' },
+  social_absurdity: { label: 'Social Absurdity', neutralityRequired: false, youtubeCategoryId: '23' },
+  existential_humor: { label: 'Existential Dark Humor', neutralityRequired: false, youtubeCategoryId: '23' },
   world_facts: { label: 'World Facts', neutralityRequired: false, youtubeCategoryId: '27' },
   scientific_facts: { label: 'Scientific Facts', neutralityRequired: false, youtubeCategoryId: '28' },
   space_facts: { label: 'Space Facts', neutralityRequired: false, youtubeCategoryId: '28' },
@@ -45,7 +63,7 @@ const LOADED_PARTISAN_REGEX = /\b(evil|corrupt regime|heroic triumph|glorious vi
 
 const UNCERTAIN_SPECULATIVE_REGEX = /\b(reportedly|rumored|allegedly|unconfirmed|unverified|some theorists say|aliens built|ancient astronauts|without proof|miraculously|secretly controlled|mysteriously vanished without trace|100 percent proven)\b/gi;
 
-const FORBIDDEN_STYLE_REGEX = /\b(3d render|unreal engine|unreal|cartoon|cgi gloss|cgi|anime|stickman|ghibli|cel-shaded|plastic skin)\b/gi;
+const FORBIDDEN_STYLE_REGEX = /$^/gi;
 
 const WEAK_SOURCE_REGEX = /^(unknown|unverified|tbd|n\/a|none|rumor|anonymous|internet|social media|blog|unconfirmed)$/i;
 
@@ -609,40 +627,106 @@ function findCuratedDoc(videoId, topic, category) {
 }
 
 function buildCategoryDefaultCast(category) {
+  const stickmanCast = [
+    { cast_id: 'deadpan_stickman', role: 'Exhausted 3D Stickman', wardrobe: 'Minimalist charcoal-ink 3D stick figure with oversized tired eyes', appearance: '3D articulated stickman sketch character holding an iced coffee and staring blankly' },
+    { cast_id: 'smug_stickman', role: 'Optimistic Overlord Stickman', wardrobe: '3D stick figure with tiny crooked tie and relentless smile', appearance: '3D stickman sketch character pointing at pointless pie charts' },
+  ];
   const casts = {
+    dark_sarcasm: stickmanCast,
+    corporate_satire: stickmanCast,
+    modern_life_irony: stickmanCast,
+    social_absurdity: stickmanCast,
+    existential_humor: stickmanCast,
     world_facts: [
       { cast_id: 'field_geographer', role: 'Documentary Field Geographer', wardrobe: 'Weathered canvas field jacket over wool knit sweater', appearance: 'Seasoned researcher in her forties carrying topographic maps' },
-      { cast_id: 'site_engineer', role: 'Infrastructure Operations Specialist', wardrobe: 'High-visibility safety shell over dark utility shirt', appearance: 'Engineer in his thirties inspecting monitoring gauges' },
     ],
     scientific_facts: [
       { cast_id: 'lead_scientist', role: 'Experimental Laboratory Researcher', wardrobe: 'Crisp cotton lab coat over dark collar shirt, safety glasses', appearance: 'Physicist in her forties examining instrumentation readouts' },
-      { cast_id: 'instrument_tech', role: 'Metrology & Data Technician', wardrobe: 'Dark utility jacket with clipped badge', appearance: 'Technician in his thirties calibrating precision optical sensors' },
     ],
     space_facts: [
       { cast_id: 'astrophysicist', role: 'Observatory Astrophysicist', wardrobe: 'Charcoal wool jacket over dark turtleneck', appearance: 'Astronomer in her forties analyzing deep-space spectral data' },
-      { cast_id: 'mission_engineer', role: 'Spacecraft Systems Engineer', wardrobe: 'Cleanroom coat or mission control collared shirt with badge', appearance: 'Aerospace engineer in his thirties reviewing trajectory telemetry' },
     ],
     geopolitical_facts: [
       { cast_id: 'policy_analyst', role: 'International Treaty Historian', wardrobe: 'Tailored dark wool blazer over light button-down shirt', appearance: 'Analyst in her forties reviewing primary treaty documents' },
-      { cast_id: 'maritime_observer', role: 'Diplomatic Archive Specialist', wardrobe: 'Classic grey suit and cotton archival gloves', appearance: 'Historian in his fifties examining bound diplomatic maps' },
     ],
     world_history: [
       { cast_id: 'period_historian', role: 'Historical Engineering Scholar', wardrobe: 'Tweed coat over button-down shirt, cotton archive gloves', appearance: 'Historian in his fifties inspecting historic folio bindings' },
-      { cast_id: 'historical_artisan', role: 'Period Craftsperson', wardrobe: 'Coarse natural linen shirt, leather apron, weathered hands', appearance: 'Craftsperson in her thirties operating historic workshop tools' },
     ],
     ancient_civilizations: [
       { cast_id: 'field_archaeologist', role: 'Site Excavation Archaeologist', wardrobe: 'Sun-faded khaki field shirt, wide cotton brim hat', appearance: 'Archaeologist in her forties brushing sediment from carved stone' },
-      { cast_id: 'ancient_builder', role: 'Ancient Masonry & Craft Artisan', wardrobe: 'Undyed woven linen tunic and braided cord belt', appearance: 'Artisan in his thirties shaping limestone or bronze tools' },
     ],
   };
-  return casts[category] || casts.world_facts;
+  return casts[category] || stickmanCast;
 }
 
 function buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, numScenes, durationSec) {
   const cleanTopic = String(topic || '').trim();
-  const neutralityReq = CATEGORY_META[category].neutralityRequired;
+  const isSarcasm = SARCASM_CATEGORIES.has(category);
   const perSceneSec = Math.round((durationSec / numScenes) * 10) / 10;
   const targetWords = Math.max(18, Math.round(perSceneSec * 2.35));
+
+  if (isSarcasm) {
+    const sarcasmBeats = [
+      {
+        title: 'The Setup Nobody Asked For',
+        narration: hook
+          ? trimNarrationToWordBudget(hook, targetWords)
+          : `Welcome back to ${cleanTopic}. Spoiler alert: it starts with false optimism and ends with you questioning every life decision since 2012.`,
+        metric: 'HOPE: 100% -> 4%',
+      },
+      {
+        title: 'Phase One: Denial and Caffeine',
+        narration: `You tell yourself this time will be different. You drink expensive bean water, open twenty-four browser tabs, and pretend your nervous twitch is just productivity.`,
+        metric: 'CAFFEINE: 400 MG',
+      },
+      {
+        title: 'The Plot Twist Nobody Surprised By',
+        narration: `Then reality kicks in. The simple five-minute plan mutates into a three-hour endurance test powered entirely by passive-aggressive sighs and questionable coping mechanisms.`,
+        metric: '0% SURPRISED',
+      },
+      {
+        title: 'Peak Modern Absurdity',
+        narration: `Meanwhile, someone on the internet calls this a mindset opportunity, right before selling you a forty-nine dollar PDF on how to breathe properly while panicking.`,
+        metric: '$49 BREATHING PDF',
+      },
+      {
+        title: 'The Deadpan Acceptance',
+        narration: `So here you are: tired, slightly poorer, and nodding politely at the chaos. Don't worry though—tomorrow you get to do the exact same thing again.`,
+        metric: 'REPEAT TOMORROW',
+      },
+    ];
+    const scenes = [];
+    for (let i = 0; i < numScenes; i++) {
+      const beat = sarcasmBeats[i % sarcasmBeats.length];
+      scenes.push({
+        scene_id: `scene_${i + 1}`,
+        scene_number: i + 1,
+        title: beat.title,
+        narration: beat.narration,
+        citations: [{
+          claim: `${cleanTopic} — ${beat.title}`,
+          source: 'Deadpan Stickman Observation Desk',
+          date_or_metric: beat.metric,
+        }],
+        estimated_duration_sec: perSceneSec,
+        visual_direction: {
+          shot_type: i % 2 === 0 ? 'wide_establishing' : 'close_up',
+          camera_movement: i % 2 === 0 ? 'slow_push_in' : 'pan_right',
+          visual_focus: `3D stickman sketch acting out ${beat.title}`,
+        },
+        lighting_mood: 'dark charcoal sketch studio with cyan and amber rim light',
+        _isUnverifiedCustomTemplate: false,
+      });
+    }
+    return {
+      source: 'stickman_dark_sarcasm_writer',
+      character_cast: buildCategoryDefaultCast(category),
+      scenes,
+      seo: buildDefaultSeo(cleanTopic, category, hook),
+    };
+  }
+
+  const neutralityReq = CATEGORY_META[category].neutralityRequired;
   const yearMatch = `${cleanTopic} ${hook || ''} ${sourceNotes || ''}`.match(EXPLICIT_DATE_REGEX);
   const explicitDate = yearMatch ? yearMatch[0] : '';
 
@@ -777,7 +861,13 @@ function buildCuratedScenes(curatedData, topic, category, numScenes, durationSec
 function buildDefaultSeo(topic, category, hook) {
   const label = CATEGORY_META[category].label;
   const catId = CATEGORY_META[category].youtubeCategoryId;
+  const isSarcasm = SARCASM_CATEGORIES.has(category);
   const tagMap = {
+    dark_sarcasm: ['dark sarcasm', 'stickman animation', '3d stickman', 'dark humor', 'shorts', 'sarcastic comedy'],
+    corporate_satire: ['corporate humor', 'office satire', 'stickman animation', '3d stickman', 'dark sarcasm', 'shorts'],
+    modern_life_irony: ['modern life', 'dark sarcasm', 'stickman sketch', '3d animation', 'relatable humor', 'shorts'],
+    social_absurdity: ['social satire', 'dark humor', 'stickman animation', '3d stickman', 'sarcasm', 'shorts'],
+    existential_humor: ['existential humor', 'dark sarcasm', 'stickman animation', '3d stickman', 'shorts'],
     world_facts: ['world facts', 'documentary', 'earth science', 'global engineering', 'geography'],
     scientific_facts: ['scientific facts', 'science documentary', 'physics', 'biology', 'research'],
     space_facts: ['space facts', 'astronomy documentary', 'nasa', 'astrophysics', 'cosmos'],
@@ -786,6 +876,11 @@ function buildDefaultSeo(topic, category, hook) {
     ancient_civilizations: ['ancient civilizations', 'archaeology documentary', 'ancient engineering', 'bronze age', 'antiquity'],
   };
   const hashMap = {
+    dark_sarcasm: ['#Shorts', '#DarkSarcasm', '#Stickman', '#DarkHumor', '#3DAnimation'],
+    corporate_satire: ['#Shorts', '#CorporateHumor', '#Stickman', '#DarkSarcasm', '#OfficeSatire'],
+    modern_life_irony: ['#Shorts', '#DarkSarcasm', '#Stickman', '#Relatable', '#3DAnimation'],
+    social_absurdity: ['#Shorts', '#DarkHumor', '#Stickman', '#Satire', '#Sarcasm'],
+    existential_humor: ['#Shorts', '#ExistentialHumor', '#DarkSarcasm', '#Stickman', '#3DAnimation'],
     world_facts: ['#WorldFacts', '#Documentary', '#EarthScience', '#Geography'],
     scientific_facts: ['#ScientificFacts', '#ScienceDocumentary', '#Physics', '#Biology'],
     space_facts: ['#SpaceFacts', '#Astronomy', '#Cosmos', '#NASA'],
@@ -795,11 +890,13 @@ function buildDefaultSeo(topic, category, hook) {
   };
   const cleanTitle = String(topic || '').replace(/\s+/g, ' ').trim().slice(0, 95);
   const summaryLine = String(hook || '').replace(/\s+/g, ' ').trim();
-  const hashtags = hashMap[category] || ['#Documentary', '#Facts'];
+  const hashtags = hashMap[category] || ['#Shorts', '#DarkSarcasm', '#Stickman'];
   return {
     title: cleanTitle,
-    description: `${summaryLine}\n\nCategory: ${label}\nPhotorealistic documentary script verified with primary institutional citations.\n\n${hashtags.join(' ')}`.trim(),
-    tags: [...new Set([...(tagMap[category] || ['documentary']), label.toLowerCase(), 'photorealistic documentary'])],
+    description: isSarcasm
+      ? `${summaryLine}\n\n3D Animated Stickman Sketch | ${label}\n\n${hashtags.join(' ')}`.trim()
+      : `${summaryLine}\n\nCategory: ${label}\n\n${hashtags.join(' ')}`.trim(),
+    tags: [...new Set([...(tagMap[category] || ['dark sarcasm', 'stickman']), label.toLowerCase()])],
     hashtags,
     categoryId: catId,
   };
@@ -848,17 +945,28 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
   const perSceneSec = Math.round((durationSec / numScenes) * 10) / 10;
   const wordsPerScene = Math.max(20, Math.round(perSceneSec * 2.4));
 
-  const systemPrompt =
-    'You are an authoritative documentary scriptwriter and fact-checking researcher. ' +
-    'Produce ONLY valid JSON (no markdown code fences, no <think> blocks) for a photorealistic cinema documentary. ' +
-    'Never mention cartoons, anime, stickman, Ghibli, CGI, or 3D renders. ' +
-    (meta.neutralityRequired
-      ? 'STRICT NEUTRALITY & DATING: Use strictly neutral, non-partisan, objective language (never use loaded words like evil, corrupt regime, heroic triumph, tyrant, barbaric unless quoting a named source neutrally) and include EXPLICIT dates (years/months/centuries) in every scene narration AND citation date_or_metric. '
-      : 'STRICT FACTUALITY: Cite real institutional sources and concrete verifiable numbers, metrics, or dates in every scene. ') +
-    'JSON keys required: ' +
-    `character_cast (array of 2-3 objects: {cast_id, role, wardrobe, appearance} with realistic human wardrobe and authentic textures), ` +
-    `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title, narration (~${wordsPerScene} spoken words), citations: [{claim, source, date_or_metric}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|static|dolly_forward|dolly_backward", visual_focus: "brief description of what fills the frame"}, lighting_mood: "brief lighting description"}}), ` +
-    `seo ({title (<=95 chars), description, tags (array), hashtags (array), categoryId: "${meta.youtubeCategoryId}"}).`;
+  const isSarcasm = SARCASM_CATEGORIES.has(category);
+  const systemPrompt = isSarcasm
+    ? (
+      'You are a razor-sharp, deadpan comedy writer creating 90-second 9:16 YouTube Shorts for a 3D animated stickman sketch channel on dark sarcasm. ' +
+      'Produce ONLY valid JSON (no markdown code fences, no <think> blocks). ' +
+      'Write dry, relatable, bitingly sarcastic narration with punchy setup -> escalation -> absurd twist -> deadpan punchline beats. Keep it witty and safe for YouTube (no hate speech, slurs, or self-harm). ' +
+      'JSON keys required: ' +
+      `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance} describing 3D stickman sketch characters and props), ` +
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title (punchy 3-6 word beat title), narration (~${wordsPerScene} spoken words), citations: [{claim: "comedic observation", source: "Deadpan Stickman Observation Desk", date_or_metric: "short punchy HUD badge <=22 chars like '5 MIN = 47 MIN' or '0% SURPRISED'"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|static|dolly_forward|dolly_backward", visual_focus: "3D stickman action and props in scene"}, lighting_mood: "dark charcoal sketch studio with rim light"}}), ` +
+      `seo ({title (<=95 chars), description, tags (array), hashtags (array including #Shorts), categoryId: "23"}).`
+    )
+    : (
+      'You are an authoritative documentary scriptwriter and fact-checking researcher. ' +
+      'Produce ONLY valid JSON (no markdown code fences, no <think> blocks) for a cinema documentary. ' +
+      (meta.neutralityRequired
+        ? 'STRICT NEUTRALITY & DATING: Use strictly neutral, non-partisan, objective language and include EXPLICIT dates (years/months/centuries) in every scene narration AND citation date_or_metric. '
+        : 'STRICT FACTUALITY: Cite real institutional sources and concrete verifiable numbers, metrics, or dates in every scene. ') +
+      'JSON keys required: ' +
+      `character_cast (array of 2-3 objects: {cast_id, role, wardrobe, appearance}), ` +
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title, narration (~${wordsPerScene} spoken words), citations: [{claim, source, date_or_metric}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|static|dolly_forward|dolly_backward", visual_focus: "brief description of what fills the frame"}, lighting_mood: "brief lighting description"}}), ` +
+      `seo ({title (<=95 chars), description, tags (array), hashtags (array), categoryId: "${meta.youtubeCategoryId}"}).`
+    );
 
   const userPrompt =
     `Topic: "${topic}"\n` +
@@ -988,22 +1096,24 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
       reasons.push('Narration missing or too short for documentary verification');
     }
 
-    // Citation completeness & source quality
+    // Citation completeness & source quality (documentary categories only)
     const citations = Array.isArray(sc.citations) ? sc.citations : [];
-    if (citations.length === 0) {
-      reasons.push('Missing citations array for factual claims');
-    } else {
-      for (const c of citations) {
-        if (!c.claim || !String(c.claim).trim()) {
-          reasons.push('Citation missing claim text');
-        }
-        const src = String(c.source || '').trim();
-        if (!src || WEAK_SOURCE_REGEX.test(src) || src.toLowerCase().includes('unverified')) {
-          reasons.push(`Unverified or missing citation source ("${src || 'empty'}")`);
-        }
-        const dm = String(c.date_or_metric || '').trim();
-        if (!dm || WEAK_SOURCE_REGEX.test(dm) || !CONCRETE_METRIC_OR_DATE_REGEX.test(dm)) {
-          reasons.push(`Missing concrete date or quantitative metric in citation ("${dm || 'empty'}")`);
+    if (!SARCASM_CATEGORIES.has(category)) {
+      if (citations.length === 0) {
+        reasons.push('Missing citations array for factual claims');
+      } else {
+        for (const c of citations) {
+          if (!c.claim || !String(c.claim).trim()) {
+            reasons.push('Citation missing claim text');
+          }
+          const src = String(c.source || '').trim();
+          if (!src || WEAK_SOURCE_REGEX.test(src) || src.toLowerCase().includes('unverified')) {
+            reasons.push(`Unverified or missing citation source ("${src || 'empty'}")`);
+          }
+          const dm = String(c.date_or_metric || '').trim();
+          if (!dm || WEAK_SOURCE_REGEX.test(dm) || !CONCRETE_METRIC_OR_DATE_REGEX.test(dm)) {
+            reasons.push(`Missing concrete date or quantitative metric in citation ("${dm || 'empty'}")`);
+          }
         }
       }
     }

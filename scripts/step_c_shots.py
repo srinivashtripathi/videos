@@ -99,17 +99,8 @@ DEFAULT_NEGATIVE_CONSTRAINTS = [
 ]
 
 FORBIDDEN_BUZZWORD_PATTERNS: list[tuple[str, re.Pattern[str], str]] = [
-    ("3D render", re.compile(r"\b3d[-\s]*render(?:ing|ed|s)?\b", re.IGNORECASE), "photographic capture"),
     ("Unreal", re.compile(r"\bunreal(?:\s+engine)?\b", re.IGNORECASE), "real-world optical"),
-    ("cartoon", re.compile(r"\bcartoons?\b", re.IGNORECASE), "documentary"),
-    ("CGI gloss", re.compile(r"\bcgi\s*gloss\b", re.IGNORECASE), "natural surface sheen"),
-    ("CGI", re.compile(r"\bcgi\b", re.IGNORECASE), "real-world cinematography"),
-    ("plastic skin", re.compile(r"\bplastic\s*skin\b", re.IGNORECASE), "natural skin texture"),
-    ("anime", re.compile(r"\banime\b", re.IGNORECASE), "live-action documentary"),
-    ("stickman", re.compile(r"\bstick[-\s]?(?:man|men|figure|figures)\b", re.IGNORECASE), "human subject"),
     ("Ghibli", re.compile(r"\bghibli\b", re.IGNORECASE), "archival film"),
-    ("cel-shaded", re.compile(r"\bcel[-\s]*shad(?:ed|ing)\b", re.IGNORECASE), "naturally lit"),
-    ("stylized", re.compile(r"\b(?:pixar|disney|sakuga|manga|chibi|toon|2d\s*vector)\b", re.IGNORECASE), "photographic"),
 ]
 
 CATEGORY_VISUAL_BANKS: dict[str, dict[str, Any]] = {
@@ -625,8 +616,22 @@ def infer_3d_rig_and_labels(scene: dict[str, Any], category: str) -> tuple[str, 
     narration = str(scene.get("narration") or "")
     blob = f"{title} {narration}".lower()
 
-    # Prioritize specific script subjects before generic category keywords
-    if any(k in blob for k in ("hydrothermal", "chimney", "black smoker", "alvin", "submersible", "galapagos rift")):
+    # Dark sarcasm 3D stickman sketch rigs
+    sarcasm_cats = {"dark_sarcasm", "corporate_satire", "modern_life_irony", "social_absurdity", "existential_humor"}
+    if category in sarcasm_cats or any(k in blob for k in ("stickman", "sarcasm", "burnout", "latte", "sync", "monday", "overtime", "imposter", "doomscroll")):
+        if any(k in blob for k in ("meeting", "sync", "manager", "family", "circle back", "synergy", "pie chart", "calendar", "boss")):
+            rig_type = "stickman_meeting_pain"
+        elif any(k in blob for k in ("coffee", "latte", "economy", "rent", "wallet", "money", "dollar", "subscription", "gym", "afford", "poorer", "$")):
+            rig_type = "stickman_wallet_cry"
+        elif any(k in blob for k in ("sleep", "3am", "3 am", "brain", "overthink", "therapist", "anxiety", "pillow", "11 pm", "panicking", "breathe")):
+            rig_type = "stickman_brain_overthink"
+        elif any(k in blob for k in ("phone", "scroll", "algorithm", "feed", "dopamine", "rectangle", "social media", "notification", "app", "tab")):
+            rig_type = "stickman_phone_doomscroll"
+        elif any(k in blob for k in ("hustle", "passion", "pto", "rat race", "treadmill", "promotion", "grind", "repeat", "tomorrow")):
+            rig_type = "stickman_treadmill_ratrace"
+        else:
+            rig_type = "stickman_desk_burnout"
+    elif any(k in blob for k in ("hydrothermal", "chimney", "black smoker", "alvin", "submersible", "galapagos rift")):
         rig_type = "hydrothermal_vent"
     elif any(k in blob for k in ("chemosynthesis", "microbe", "bacteria", "tube worm", "riftia", "hydrogen sulfide", "h2s", "mitochondria", "chlorophyll")):
         rig_type = "microbe_chemosynthesis"

@@ -1,202 +1,113 @@
 {
   "topics": [
     {
-      "video_id": "wf-svalbard-global-seed-vault",
-      "topic": "Inside the Svalbard Global Seed Vault: Earth's Backup Hard Drive in the Arctic",
-      "category": "world_facts",
-      "hook": "Buried 130 meters inside an Arctic sandstone mountain on Spitsbergen, a steel-walled vault preserves more than 1.3 million crop seed samples at minus 18 degrees Celsius.",
-      "source_notes": "Opened February 26, 2008 by the Norwegian Ministry of Agriculture and Food, Crop Trust, and NordGen at 78 degrees north latitude; permafrost rock keeps samples cold even during power outages.",
+      "video_id": "ds-quick-5-minute-sync-trap",
+      "topic": "Why Your 'Quick 5-Minute Sync' Always Lasts an Entire Afternoon",
+      "category": "corporate_satire",
+      "hook": "Nothing strikes fear into a tired human quite like a calendar invite titled 'Quick 5-Minute Sync' with fourteen attendees and zero agenda.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on endless corporate meetings, screen-sharing delays, and 'let's circle back'.",
       "status": "script_verified",
       "target_duration_sec": 90,
-      "updated_at": "2026-12-26T06:28:24.629Z"
+      "updated_at": "2026-12-27T06:07:46.985Z"
     },
     {
-      "video_id": "wf-mariana-trench-challenger-deep",
-      "topic": "Challenger Deep: What Really Exists 10,935 Meters Beneath the Pacific Ocean",
-      "category": "world_facts",
-      "hook": "At the floor of the Mariana Trench, water pressure reaches roughly 1,086 bars—over one thousand times sea-level atmospheric pressure—yet specialized amphipods and microbes still thrive.",
-      "source_notes": "NOAA Ocean Exploration and Woods Hole Oceanographic Institution bathymetry (~10,935 m depth); January 23, 1960 bathyscaphe Trieste dive by Jacques Piccard and Don Walsh; modern hadal lander surveys.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T06:55:19.640Z"
-    },
-    {
-      "video_id": "wf-transatlantic-subsea-cables",
-      "topic": "The Invisible Subsea Cable Network Carrying 99 Percent of Intercontinental Internet Traffic",
-      "category": "world_facts",
-      "hook": "Roughly 600 submarine fiber-optic cable systems spanning over 1.4 million kilometers along the ocean floor carry nearly 99 percent of intercontinental internet and financial data.",
-      "source_notes": "TeleGeography Submarine Cable Map (2024-2025); deep-sea optical cables measure roughly 17 to 21 millimeters in diameter and rest up to 8,000 meters below sea level.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T07:26:56.102Z"
-    },
-    {
-      "video_id": "sf-deep-ocean-hydrothermal-vents",
-      "topic": "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean Floor",
-      "category": "scientific_facts",
-      "hook": "In February 1977, geologists diving 2,500 meters along the Galapagos Rift discovered mineral chimneys venting 380-degree Celsius fluid surrounded by life powered without photosynthesis.",
-      "source_notes": "1977 DSV Alvin expedition (Woods Hole Oceanographic Institution; Jack Corliss and Robert Ballard); chemosynthetic bacteria oxidizing hydrogen sulfide inside Riftia pachyptila giant tube worms.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T15:59:28.026Z"
-    },
-    {
-      "video_id": "sf-atomic-clocks-and-gps-relativity",
-      "topic": "How Einstein's Relativity Keeps GPS Accurate Within Meters Every Day",
-      "category": "scientific_facts",
-      "hook": "Without relativistic timing corrections to atomic clocks orbiting 20,200 kilometers above Earth, GPS positioning would drift by roughly 11 kilometers every single day.",
-      "source_notes": "Special relativity slows satellite clocks by ~7 microseconds/day at ~14,000 km/h orbital velocity; general relativity speeds them up by ~45 microseconds/day in weaker gravity; net +38 microseconds/day offset (NIST / GPS ICD-200).",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T09:03:26.529Z"
-    },
-    {
-      "video_id": "sf-chernobyl-radiotrophic-fungi",
-      "topic": "Melanin and Extreme Radiation: How Fungi Colonized the Chernobyl Reactor Walls",
-      "category": "scientific_facts",
-      "hook": "Inside the damaged Unit 4 shelter at Chernobyl after 1986, researchers documented dark melanin-rich fungi growing inside intense gamma radiation fields.",
-      "source_notes": "1991-2007 studies (Nelli Zhdanova et al., National Academy of Sciences of Ukraine; Ekaterina Dadachova et al., 2007 PLOS ONE) examining Cladosporium sphaerospermum and Cryptococcus neoformans.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T09:12:48.516Z"
-    },
-    {
-      "video_id": "sp-voyager-golden-record-interstellar",
-      "topic": "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
-      "category": "space_facts",
-      "hook": "Launched in 1977 and now over 24 billion kilometers from Earth, Voyager 1 sends interstellar plasma measurements back across a radio delay exceeding 22 hours each way.",
-      "source_notes": "NASA Jet Propulsion Laboratory (JPL): Voyager 2 launched Aug 20, 1977; Voyager 1 launched Sep 5, 1977; Voyager 1 crossed the heliopause Aug 25, 2012 (~121 AU) and Voyager 2 crossed Nov 5, 2018 (~119 AU).",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T09:59:25.868Z"
-    },
-    {
-      "video_id": "sp-jwst-early-galaxies-infrared",
-      "topic": "How the James Webb Space Telescope Sees Light From 300 Million Years After the Big Bang",
-      "category": "space_facts",
-      "hook": "Stationed 1.5 million kilometers from Earth at Lagrange Point L2, Webb's 6.5-meter gold-coated beryllium mirror detects infrared photons stretched across more than 13.4 billion years.",
-      "source_notes": "NASA/ESA/CSA JWST (launched Dec 25, 2021; 18 hexagonal gold-coated beryllium mirror segments); spectroscopic confirmation of galaxy JADES-GS-z14-0 at redshift z = 14.32 reported in May 2024.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T11:13:32.125Z"
-    },
-    {
-      "video_id": "sp-titan-methane-lakes-cassini",
-      "topic": "Saturn's Moon Titan: Liquid Methane Rivers Under a Thick Orange Haze",
-      "category": "space_facts",
-      "hook": "At minus 179 degrees Celsius beneath a nitrogen atmosphere at 1.45 bars of pressure, Titan is the only world besides Earth confirmed to hold open liquid seas on its surface.",
-      "source_notes": "NASA/ESA/ASI Cassini-Huygens mission (2004-2017; Huygens landed Jan 14, 2005); radar mapping of Kraken Mare exceeding 400,000 square kilometers of liquid methane and ethane.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T11:54:42.102Z"
-    },
-    {
-      "video_id": "gp-strait-of-malacca-maritime-chokepoint",
-      "topic": "The Strait of Malacca: Geography, Treaties, and Global Maritime Trade",
-      "category": "geopolitical_facts",
-      "hook": "Narrowing to just 2.8 kilometers at the Phillips Channel near Singapore, the Strait of Malacca carries roughly one-third of global seaborne crude oil under international transit law.",
-      "source_notes": "U.S. Energy Information Administration (EIA), UNCTAD Review of Maritime Transport, Maritime and Port Authority of Singapore (~90,000+ vessel transits annually), and 1982 UNCLOS transit passage framework.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T13:18:05.473Z"
-    },
-    {
-      "video_id": "gp-bretton-woods-1944-architecture",
-      "topic": "The 1944 Bretton Woods Conference: How 44 Nations Designed Post-War Global Finance",
-      "category": "geopolitical_facts",
-      "hook": "From July 1 to July 22, 1944, 730 delegates representing 44 Allied nations convened in New Hampshire to draft the charters of the International Monetary Fund and the World Bank.",
-      "source_notes": "United Nations Monetary and Financial Conference, Bretton Woods, July 1944; USD 35 per troy ounce gold convertibility peg operated until August 15, 1971 (IMF and Federal Reserve archival records).",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T14:59:50.838Z"
-    },
-    {
-      "video_id": "gp-antarctic-treaty-1959-governance",
-      "topic": "The 1959 Antarctic Treaty: How Seven Territorial Claims Were Frozen for Science",
-      "category": "geopolitical_facts",
-      "hook": "Signed in Washington on December 1, 1959 by twelve nations, the Antarctic Treaty froze overlapping territorial claims and prohibited military bases and nuclear tests across an entire continent.",
-      "source_notes": "Antarctic Treaty signed Dec 1, 1959 (entered into force June 23, 1961); Article IV freezes claims of seven states; 1991 Madrid Protocol (entered into force 1998) bans non-scientific mineral extraction.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T20:44:50.612Z"
-    },
-    {
-      "video_id": "wh-1455-gutenberg-movable-type-europe",
-      "topic": "1455 Mainz: How Metal Movable Type Transformed Information Across Europe",
-      "category": "world_history",
-      "hook": "Following earlier clay and metal movable type innovations in East Asia, Johannes Gutenberg's 1455 Mainz press catalyzed printing workshops across more than 250 European cities by 1500.",
-      "source_notes": "Mainz 42-line Bible (~1455); Bi Sheng ceramic movable type (~1040 CE) and Korean Jikji metal type (1377 CE); British Library Incunabula Short Title Catalogue records (~28,000 surviving fifteenth-century editions).",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-27T02:52:44.561Z"
-    },
-    {
-      "video_id": "wh-1858-great-stink-london-sewers",
-      "topic": "London 1858: How a Summer Crisis Forced Joseph Bazalgette to Engineer Modern Sewers",
-      "category": "world_history",
-      "hook": "During the July and August 1858 heatwave in London, untreated sewage in the River Thames prompted Parliament on August 2, 1858 to fund Joseph Bazalgette's subterranean brick sewer network.",
-      "source_notes": "Metropolis Local Management Amendment Act (August 2, 1858); Joseph Bazalgette's 1859-1875 interceptor system (~132 km of brick interceptors and ~2,100 km of street sewers); John Snow's 1854 Broad Street cholera map.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-27T03:19:21.242Z"
-    },
-    {
-      "video_id": "wh-1759-harrison-marine-chronometer-longitude",
-      "topic": "The Longitude Problem: How John Harrison's 1759 Sea Watch Solved Open-Ocean Navigation",
-      "category": "world_history",
-      "hook": "Prompted by Britain's 1714 Longitude Act offering 20,000 pounds, clockmaker John Harrison built the 1759 H4 sea watch that lost only 5.1 seconds during an 81-day Atlantic crossing in 1761.",
-      "source_notes": "1707 Scilly naval disaster; July 1714 Longitude Act; HMS Deptford sea trial from Portsmouth (Nov 18, 1761) to Jamaica (Jan 19, 1762) documented by Royal Observatory Greenwich and Board of Longitude.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-27T04:53:34.419Z"
-    },
-    {
-      "video_id": "ac-indus-valley-mohenjo-daro-drainage",
-      "topic": "Mohenjo-daro 2500 BCE: Standardized Bricks and Urban Sanitation in the Indus Valley",
-      "category": "ancient_civilizations",
-      "hook": "Around 2500 BCE along the Indus River, Harappan builders laid kiln-fired bricks in a uniform 1:2:4 ratio to construct covered street drains, brick-lined wells, and the Great Bath.",
-      "source_notes": "Mature Harappan Phase (~2600-1900 BCE); Archaeological Survey of India excavations (R. D. Banerji 1922, Sir John Marshall 1924-1931); UNESCO World Heritage site documentation for Mohenjo-daro.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-27T05:12:32.399Z"
-    },
-    {
-      "video_id": "ac-antikythera-mechanism-bronze-gears",
-      "topic": "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
-      "category": "ancient_civilizations",
-      "hook": "Recovered from a first-century BCE shipwreck off Antikythera in 1901, a corroded bronze fragment held at least 30 interlocking gears built to calculate lunar phases and eclipses.",
-      "source_notes": "Antikythera wreck (~70-60 BCE), mechanism dated ~205-100 BCE; micro-focus X-ray CT scans (Freeth et al., Nature 2006 and Scientific Reports 2021) identifying 19-year Metonic and 223-month Saros gear trains.",
+      "video_id": "ds-nine-dollar-iced-coffee-economy",
+      "topic": "The Art of Paying $9 for Coffee While Complaining About the Economy",
+      "category": "modern_life_irony",
+      "hook": "You can't afford a house, your rent just went up, and your bank app sends you sad notifications—so naturally, you buy a nine-dollar iced oat latte to feel alive.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on modern spending habits, subscription traps, and financial coping.",
       "status": "queued",
       "target_duration_sec": 90
     },
     {
-      "video_id": "ac-nabataean-petra-water-engineering",
-      "topic": "Petra's Hidden Hydraulics: How the Nabataeans Captured Flash Floods in the Desert",
-      "category": "ancient_civilizations",
-      "hook": "In a sandstone gorge receiving roughly 100 millimeters of annual rainfall, Nabataean engineers between the fourth century BCE and 106 CE built dams, ceramic pipes, and an 884-meter flood tunnel.",
-      "source_notes": "Nabataean Kingdom (~4th century BCE - 106 CE Roman annexation); UNESCO Petra archaeological hydrology surveys (Charles Ortloff 2005, Ueli Bellwald) documenting Siq diversion tunnel and rock-cut cisterns.",
+      "video_id": "ds-glowing-rectangle-monday",
+      "topic": "Congratulations, You Survived Another Monday by Staring at a Glowing Rectangle",
+      "category": "dark_sarcasm",
+      "hook": "Congratulations: you woke up before the sun, drank bean water for survival, and stared at a big glowing rectangle so you could afford a tiny glowing rectangle.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on modern desk life, screen addiction, and Monday existential dread.",
       "status": "queued",
       "target_duration_sec": 90
     },
     {
-      "video_id": "sample-voyager-3scene",
-      "topic": "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
-      "category": "space_facts",
-      "hook": "Launched in 1977 and now over 24 billion kilometers from Earth, Voyager 1 sends interstellar plasma measurements back across a radio delay exceeding 22 hours each way.",
-      "source_notes": "NASA Jet Propulsion Laboratory (JPL): Voyager 2 launched Aug 20, 1977; Voyager 1 launched Sep 5, 1977; Voyager 1 crossed the heliopause Aug 25, 2012 (~121 AU) and Voyager 2 crossed Nov 5, 2018 (~119 AU).",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T06:05:57.930Z"
+      "video_id": "ds-we-are-like-a-family-overtime",
+      "topic": "Why 'We Are Like a Family Here' Means Unpaid Overtime",
+      "category": "corporate_satire",
+      "hook": "When a company says 'we are like a family here,' they mean the kind of family that guilt-trips you into working on Sunday for a cold slice of pizza.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on corporate buzzwords, pizza parties, and unpaid overtime.",
+      "status": "queued",
+      "target_duration_sec": 90
     },
     {
-      "video_id": "e2e-antikythera-3scene",
-      "topic": "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
-      "category": "ancient_civilizations",
-      "hook": "Recovered from a first-century BCE shipwreck off Antikythera in 1901, a corroded bronze fragment held at least 30 interlocking gears built to calculate lunar phases and eclipses.",
-      "source_notes": "Antikythera wreck (~70-60 BCE), mechanism dated ~205-100 BCE; micro-focus X-ray CT scans (Freeth et al., Nature 2006 and Scientific Reports 2021) identifying 19-year Metonic and 223-month Saros gear trains.",
-      "status": "script_verified",
-      "target_duration_sec": 90,
-      "updated_at": "2026-12-26T06:14:04.768Z"
+      "video_id": "ds-productivity-apps-procrastination",
+      "topic": "How Productivity Apps Help You Procrastinate With Aesthetic Charts",
+      "category": "modern_life_irony",
+      "hook": "Instead of doing the one task due in two hours, you spent forty-five minutes color-coding your to-do list app so your failure looks organized.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on Notion/to-do list obsession and productive procrastination.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ds-no-worries-internal-screaming",
+      "topic": "The Subtle Art of Saying 'No Worries!' While Internally Screaming",
+      "category": "social_absurdity",
+      "hook": "'No worries!' is the bravest lie in the English language—spoken exclusively by someone whose entire weekend was just ruined by a single text.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on polite social lies and suppressed rage.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ds-sleep-schedule-polite-suggestion",
+      "topic": "Why Your Sleep Schedule Is Just a Polite Suggestion to Your Brain",
+      "category": "existential_humor",
+      "hook": "All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on 3 AM overthinking, insomnia, and doomscrolling.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ds-per-my-last-email-warfare",
+      "topic": "Why 'Per My Last Email' Is Corporate for Legal Violence",
+      "category": "corporate_satire",
+      "hook": "Nobody in history has ever typed 'Per my last email' calmly. It is the polite office equivalent of throwing a stapler across the room.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on passive-aggressive email phrases and inbox warfare.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ds-gym-membership-monthly-donation",
+      "topic": "The Joy of Buying a Gym Membership Just to Donate Monthly",
+      "category": "dark_sarcasm",
+      "hook": "Every January, millions of optimistic humans sign a twelve-month gym contract as a charitable donation to a building they will visit twice.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on New Year resolutions, gym guilt, and canceling subscriptions.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ds-unlimited-pto-trap",
+      "topic": "The Miracle of 'Unlimited PTO' Where Nobody Takes Any Days Off",
+      "category": "corporate_satire",
+      "hook": "'Unlimited PTO' sounds like paradise until you realize you now feel guilty taking a single Tuesday off for your own funeral.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on corporate perks that subtly trap employees.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ds-imposter-syndrome-actual-imposters",
+      "topic": "Why Everyone Has Imposter Syndrome Except the Actual Imposters",
+      "category": "social_absurdity",
+      "hook": "Qualified people lie awake wondering if they are frauds, while the loudest person in the meeting just learned the word 'synergy' five minutes ago.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on workplace confidence vs competence.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ds-algorithms-know-your-fears",
+      "topic": "How Algorithms Know Your Deepest Fears Better Than Your Therapist",
+      "category": "existential_humor",
+      "hook": "You whispered one existential dread into the dark, and three seconds later your feed offered a twenty-percent discount on weighted blankets.",
+      "source_notes": "Deadpan dark sarcasm stickman sketch on creepy ad targeting and phone algorithms.",
+      "status": "queued",
+      "target_duration_sec": 90
     }
   ]
 }

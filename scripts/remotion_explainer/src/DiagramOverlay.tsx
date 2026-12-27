@@ -89,6 +89,52 @@ export const DiagramOverlay: React.FC<DiagramOverlayProps> = ({
           <g dangerouslySetInnerHTML={{ __html: customSvg }} />
         ) : (
           <>
+            {rigType === 'stickman_desk_burnout' && (
+              <g>
+                <rect x="24" y="24" width="128" height="28" rx="6" fill="rgba(239, 68, 68, 0.2)" stroke="#ef4444" strokeWidth="1.5" />
+                <text x="34" y="42" fill="#fca5a5" fontSize="11" fontWeight="800">UNREAD: 1,482</text>
+                <line x1="280" y1="68" x2="365" y2="68" stroke="#fbbf24" strokeWidth="2.5" strokeDasharray="6 4" strokeDashoffset={dashOffset} />
+                <text x="276" y="58" fill="#fde68a" fontSize="11" fontWeight="700">SOUL: DRAINING</text>
+              </g>
+            )}
+
+            {rigType === 'stickman_meeting_pain' && (
+              <g>
+                <rect x="24" y="24" width="152" height="28" rx="6" fill="rgba(56, 189, 248, 0.18)" stroke="#38bdf8" strokeWidth="1.5" />
+                <text x="34" y="42" fill="#e0f2fe" fontSize="11" fontWeight="800">5 MIN = 47 MIN</text>
+                <text x="256" y="44" fill="#fde68a" fontSize="11" fontWeight="700">&quot;LET&apos;S CIRCLE BACK&quot;</text>
+              </g>
+            )}
+
+            {rigType === 'stickman_wallet_cry' && (
+              <g>
+                <text x="30" y="44" fill="#fca5a5" fontSize="12" fontWeight="800">BANK: $0.12</text>
+                <text x="270" y="44" fill="#fde68a" fontSize="12" fontWeight="800">COFFEE: $9.00</text>
+                <path d="M 90 52 Q 200 22 300 52" fill="none" stroke="#fbbf24" strokeWidth="2.2" strokeDasharray="6 4" strokeDashoffset={dashOffset} markerEnd="url(#arrowGold)" />
+              </g>
+            )}
+
+            {rigType === 'stickman_brain_overthink' && (
+              <g>
+                <text x="30" y="44" fill="#f472b6" fontSize="12" fontWeight="800">03:00 AM · 37 TABS OPEN</text>
+                <text x="252" y="44" fill="#7dd3fc" fontSize="11" fontWeight="700">SLEEP: DENIED</text>
+              </g>
+            )}
+
+            {rigType === 'stickman_phone_doomscroll' && (
+              <g>
+                <text x="28" y="44" fill="#7dd3fc" fontSize="12" fontWeight="800">SCREEN TIME: 9H 42M</text>
+                <text x="260" y="44" fill="#fca5a5" fontSize="11" fontWeight="700">DOPAMINE: -99%</text>
+              </g>
+            )}
+
+            {rigType === 'stickman_treadmill_ratrace' && (
+              <g>
+                <text x="28" y="44" fill="#86efac" fontSize="12" fontWeight="800">HUSTLE: 100%</text>
+                <text x="250" y="44" fill="#fde68a" fontSize="11" fontWeight="700">REWARD: PIZZA</text>
+              </g>
+            )}
+
             {rigType === 'hydrothermal_vent' && (
               <g>
                 {/* Depth scale on left */}
