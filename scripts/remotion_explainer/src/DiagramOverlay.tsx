@@ -59,6 +59,9 @@ export const DiagramOverlay: React.FC<DiagramOverlayProps> = ({
           <marker id="arrowGold" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
             <path d="M0,0 L0,6 L7,3 z" fill="#fbbf24" />
           </marker>
+          <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L7,3 z" fill="#34d399" />
+          </marker>
           <filter id="glow">
             <feGaussianBlur stdDeviation="2.5" result="blur" />
             <feMerge>
@@ -75,14 +78,69 @@ export const DiagramOverlay: React.FC<DiagramOverlayProps> = ({
           width="384"
           height="264"
           rx="14"
-          fill="rgba(8, 13, 26, 0.24)"
+          fill="rgba(8, 13, 26, 0.18)"
           stroke="rgba(56, 189, 248, 0.28)"
           strokeWidth="1.2"
         />
 
+        {rigType === 'hydrothermal_vent' && (
+          <g>
+            {/* Depth scale on left */}
+            <line x1="36" y1="62" x2="36" y2="215" stroke="#38bdf8" strokeWidth="1.8" strokeDasharray="4 4" />
+            <text x="44" y="72" fill="#7dd3fc" fontSize="11" fontWeight="700">0 m</text>
+            <text x="44" y="212" fill="#fbbf24" fontSize="11" fontWeight="700">2,500 m</text>
+            {/* Thermal heat arrow */}
+            <line x1="205" y1="195" x2="205" y2="75" stroke="#f97316" strokeWidth="3" markerEnd="url(#arrowGold)" strokeDasharray="8 5" strokeDashoffset={dashOffset} />
+            <text x="218" y="92" fill="#fdba74" fontSize="12" fontWeight="700">380°C VENT PLUME</text>
+          </g>
+        )}
+
+        {rigType === 'microbe_chemosynthesis' && (
+          <g>
+            <text x="122" y="64" fill="#6ee7b7" fontSize="13" fontWeight="800">CHEMOSYNTHESIS</text>
+            <rect x="44" y="122" width="76" height="32" rx="8" fill="rgba(16, 185, 129, 0.2)" stroke="#34d399" strokeWidth="1.8" />
+            <text x="58" y="142" fill="#ecfdf5" fontSize="12" fontWeight="700">H₂S + CO₂</text>
+            <line x1="126" y1="138" x2="178" y2="138" stroke="#34d399" strokeWidth="2.8" markerEnd="url(#arrowGreen)" />
+            <line x1="222" y1="138" x2="274" y2="138" stroke="#fbbf24" strokeWidth="2.8" markerEnd="url(#arrowGold)" />
+            <rect x="280" y="122" width="84" height="32" rx="8" fill="rgba(251, 191, 36, 0.2)" stroke="#fbbf24" strokeWidth="1.8" />
+            <text x="292" y="142" fill="#fef3c7" fontSize="12" fontWeight="700">SUGARS + ATP</text>
+          </g>
+        )}
+
+        {rigType === 'pressure_vessel' && (
+          <g>
+            <text x="58" y="76" fill="#7dd3fc" fontSize="12" fontWeight="700">PRESSURE ↓</text>
+            <text x="242" y="76" fill="#fde68a" fontSize="12" fontWeight="700">BOILING PT ↑</text>
+            <path d="M 60 200 Q 170 190 330 88" fill="none" stroke="#f97316" strokeWidth="3" filter="url(#glow)" />
+            <circle cx={60 + ((t * 40) % 270)} cy={198 - ((t * 40) % 270) * 0.4} r="5" fill="#fbbf24" />
+          </g>
+        )}
+
+        {rigType === 'deep_sea_trench' && (
+          <g>
+            <line x1="40" y1="72" x2="360" y2="72" stroke="#38bdf8" strokeWidth="1.5" strokeDasharray="6 4" />
+            <text x="255" y="66" fill="#7dd3fc" fontSize="11" fontWeight="700">SEA LEVEL</text>
+            <line x1="200" y1="75" x2="200" y2="215" stroke="#fbbf24" strokeWidth="2.5" markerEnd="url(#arrowGold)" />
+            <text x="212" y="195" fill="#fde68a" fontSize="12" fontWeight="700">10,935 m DEPTH</text>
+          </g>
+        )}
+
+        {rigType === 'subsea_cable' && (
+          <g>
+            <line x1="40" y1="140" x2="360" y2="140" stroke="#38bdf8" strokeWidth="3" strokeDasharray="10 6" strokeDashoffset={dashOffset} />
+            <text x="115" y="96" fill="#e0f2fe" fontSize="12" fontWeight="700">OPTICAL FIBER DATA STREAM →</text>
+          </g>
+        )}
+
+        {(rigType === 'space_telescope' || rigType === 'voyager_spacecraft' || rigType === 'gps_relativity_sat') && (
+          <g>
+            <circle cx="200" cy="140" r={54 + pulse * 6} fill="none" stroke="rgba(56, 189, 248, 0.35)" strokeWidth="1.5" strokeDasharray="6 5" strokeDashoffset={dashOffset} />
+            <text x="242" y="72" fill="#fde68a" fontSize="11" fontWeight="700">TELEMETRY LOCK</text>
+          </g>
+        )}
+
         {rigType === 'helicopter_lift' && (
           <g>
-            {/* Airfoil / rotor disc */}
             <ellipse
               cx="200"
               cy="126"
@@ -94,88 +152,18 @@ export const DiagramOverlay: React.FC<DiagramOverlayProps> = ({
               strokeDasharray="10 6"
               strokeDashoffset={dashOffset}
             />
-            {/* Upward lift vector */}
-            <line
-              x1="200"
-              y1="120"
-              x2="200"
-              y2="46"
-              stroke="#38bdf8"
-              strokeWidth="3.5"
-              markerEnd="url(#arrowCyan)"
-              filter="url(#glow)"
-            />
-            <text x="212" y="64" fill="#7dd3fc" fontSize="13" fontWeight="700">
-              LIFT ↑
-            </text>
-            {/* Downwash / weight */}
-            <line
-              x1="200"
-              y1="142"
-              x2="200"
-              y2="216"
-              stroke="#fbbf24"
-              strokeWidth="3"
-              markerEnd="url(#arrowGold)"
-            />
-            <text x="212" y="208" fill="#fde68a" fontSize="12" fontWeight="700">
-              DOWNWASH / WEIGHT ↓
-            </text>
-            {/* Anti-torque tail vector */}
-            <path
-              d="M 308 175 A 30 30 0 1 1 325 148"
-              fill="none"
-              stroke="#22c55e"
-              strokeWidth="2.5"
-              markerEnd="url(#arrowCyan)"
-            />
-            <text x="275" y="226" fill="#86efac" fontSize="11" fontWeight="700">
-              ANTI-TORQUE
-            </text>
+            <line x1="200" y1="120" x2="200" y2="46" stroke="#38bdf8" strokeWidth="3.5" markerEnd="url(#arrowCyan)" filter="url(#glow)" />
+            <text x="212" y="64" fill="#7dd3fc" fontSize="13" fontWeight="700">LIFT ↑</text>
+            <line x1="200" y1="142" x2="200" y2="216" stroke="#fbbf24" strokeWidth="3" markerEnd="url(#arrowGold)" />
+            <text x="212" y="208" fill="#fde68a" fontSize="12" fontWeight="700">DOWNWASH / WEIGHT ↓</text>
           </g>
         )}
 
         {rigType === 'planetary_orbit' && (
           <g>
-            {/* Concentric orbits */}
-            <ellipse
-              cx="200"
-              cy="140"
-              rx="132"
-              ry="74"
-              fill="none"
-              stroke="rgba(56, 189, 248, 0.45)"
-              strokeWidth="1.8"
-              strokeDasharray="8 6"
-              strokeDashoffset={dashOffset}
-            />
-            <ellipse
-              cx="200"
-              cy="140"
-              rx="82"
-              ry="44"
-              fill="none"
-              stroke="rgba(251, 191, 36, 0.38)"
-              strokeWidth="1.4"
-            />
-            {/* Central star */}
+            <ellipse cx="200" cy="140" rx="132" ry="74" fill="none" stroke="rgba(56, 189, 248, 0.45)" strokeWidth="1.8" strokeDasharray="8 6" strokeDashoffset={dashOffset} />
             <circle cx="200" cy="140" r={18 + pulse * 3} fill="rgba(251, 191, 36, 0.25)" />
             <circle cx="200" cy="140" r="14" fill="#fbbf24" filter="url(#glow)" />
-            {/* Orbiting body + velocity vector */}
-            {(() => {
-              const ang = t * 1.1;
-              const px = 200 + Math.cos(ang) * 132;
-              const py = 140 + Math.sin(ang) * 74;
-              const vx = px - Math.sin(ang) * 42;
-              const vy = py + Math.cos(ang) * 24;
-              return (
-                <g>
-                  <line x1={px} y1={py} x2={200} y2={140} stroke="rgba(251, 191, 36, 0.65)" strokeWidth="1.5" strokeDasharray="4 4" />
-                  <line x1={px} y1={py} x2={vx} y2={vy} stroke="#38bdf8" strokeWidth="2.5" markerEnd="url(#arrowCyan)" />
-                  <circle cx={px} cy={py} r="10" fill="#38bdf8" stroke="#f8fafc" strokeWidth="2" />
-                </g>
-              );
-            })()}
           </g>
         )}
 
@@ -183,92 +171,26 @@ export const DiagramOverlay: React.FC<DiagramOverlayProps> = ({
           <g>
             <g transform={`translate(154, 140) rotate(${rotDeg})`}>
               <circle cx="0" cy="0" r="46" fill="rgba(56, 189, 248, 0.14)" stroke="#38bdf8" strokeWidth="3" strokeDasharray="10 6" />
-              <circle cx="0" cy="0" r="16" fill="#0f172a" stroke="#7dd3fc" strokeWidth="2.5" />
             </g>
             <g transform={`translate(248, 140) rotate(${-rotDeg * 1.35})`}>
               <circle cx="0" cy="0" r="34" fill="rgba(251, 191, 36, 0.14)" stroke="#fbbf24" strokeWidth="3" strokeDasharray="8 5" />
-              <circle cx="0" cy="0" r="11" fill="#0f172a" stroke="#fde68a" strokeWidth="2.5" />
             </g>
-            <text x="128" y="210" fill="#7dd3fc" fontSize="12" fontWeight="700">
-              DRIVE TORQUE ↻
-            </text>
-            <text x="220" y="210" fill="#fde68a" fontSize="12" fontWeight="700">
-              OUTPUT RATIO ↺
-            </text>
           </g>
         )}
 
         {rigType === 'ancient_monument' && (
           <g>
-            {/* Stepped monument elevation + measurement lines */}
-            <polygon
-              points="100,205 200,72 300,205"
-              fill="rgba(251, 191, 36, 0.14)"
-              stroke="#fbbf24"
-              strokeWidth="2.4"
-            />
+            <polygon points="100,205 200,72 300,205" fill="rgba(251, 191, 36, 0.14)" stroke="#fbbf24" strokeWidth="2.4" />
             <line x1="200" y1="72" x2="200" y2="205" stroke="#38bdf8" strokeWidth="1.8" strokeDasharray="6 4" />
-            <line x1="92" y1="218" x2="308" y2="218" stroke="#7dd3fc" strokeWidth="1.6" />
-            <path d="M 135 205 A 35 35 0 0 0 124 176" fill="none" stroke="#22c55e" strokeWidth="2" />
-            <text x="140" y="190" fill="#86efac" fontSize="12" fontWeight="700">
-              GEOMETRY
-            </text>
-            <text x="208" y="140" fill="#7dd3fc" fontSize="12" fontWeight="700">
-              AXIS
-            </text>
           </g>
         )}
 
-        {(rigType === 'science_atom_wave' || rigType === 'geopolitical_globe' || !['helicopter_lift', 'planetary_orbit', 'mechanical_gears', 'ancient_monument'].includes(rigType)) && (
+        {rigType === 'geopolitical_globe' && (
           <g>
-            {rigType === 'geopolitical_globe' ? (
-              <g>
-                <circle cx="200" cy="140" r="76" fill="rgba(56, 189, 248, 0.08)" stroke="#38bdf8" strokeWidth="2" />
-                <ellipse cx="200" cy="140" rx="76" ry="28" fill="none" stroke="rgba(125, 211, 252, 0.45)" strokeWidth="1.3" />
-                <ellipse cx="200" cy="140" rx="30" ry="76" fill="none" stroke="rgba(125, 211, 252, 0.45)" strokeWidth="1.3" />
-                <path
-                  d="M 150 132 Q 200 76 254 128"
-                  fill="none"
-                  stroke="#fbbf24"
-                  strokeWidth="2.5"
-                  strokeDasharray="7 5"
-                  strokeDashoffset={dashOffset}
-                  markerEnd="url(#arrowGold)"
-                />
-                <circle cx="150" cy="132" r={5 + pulse * 2} fill="#38bdf8" />
-                <circle cx="254" cy="128" r={5 + pulse * 2} fill="#fbbf24" />
-              </g>
-            ) : (
-              <g>
-                {/* Wave + Energy/Atomic schematic */}
-                <path
-                  d={Array.from({ length: 28 }, (_, i) => {
-                    const x = 64 + i * 10;
-                    const y = 148 + Math.sin(i * 0.45 - t * 4.5) * 34;
-                    return `${i === 0 ? 'M' : 'L'} ${x} ${y.toFixed(1)}`;
-                  }).join(' ')}
-                  fill="none"
-                  stroke="#38bdf8"
-                  strokeWidth="3"
-                  filter="url(#glow)"
-                />
-                <path
-                  d={Array.from({ length: 28 }, (_, i) => {
-                    const x = 64 + i * 10;
-                    const y = 148 + Math.cos(i * 0.45 + t * 3.5) * 20;
-                    return `${i === 0 ? 'M' : 'L'} ${x} ${y.toFixed(1)}`;
-                  }).join(' ')}
-                  fill="none"
-                  stroke="rgba(251, 191, 36, 0.78)"
-                  strokeWidth="2"
-                  strokeDasharray="6 4"
-                />
-                <circle cx="200" cy="148" r={10 + pulse * 3} fill="rgba(56, 189, 248, 0.3)" stroke="#7dd3fc" strokeWidth="2" />
-              </g>
-            )}
+            <circle cx="200" cy="140" r="76" fill="rgba(56, 189, 248, 0.08)" stroke="#38bdf8" strokeWidth="2" />
+            <path d="M 150 132 Q 200 76 254 128" fill="none" stroke="#fbbf24" strokeWidth="2.5" strokeDasharray="7 5" strokeDashoffset={dashOffset} markerEnd="url(#arrowGold)" />
           </g>
         )}
-
       </svg>
 
       {/* Auto-sizing top-left & bottom-right callout pills */}

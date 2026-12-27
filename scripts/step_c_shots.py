@@ -625,15 +625,42 @@ def infer_3d_rig_and_labels(scene: dict[str, Any], category: str) -> tuple[str, 
     narration = str(scene.get("narration") or "")
     blob = f"{title} {narration}".lower()
 
-    if any(k in blob for k in ("helicopter", "rotor", "aerodynamic", "lift force", "propeller", "torque", "aircraft")):
+    # Prioritize specific script subjects before generic category keywords
+    if any(k in blob for k in ("hydrothermal", "chimney", "black smoker", "alvin", "submersible", "galapagos rift")):
+        rig_type = "hydrothermal_vent"
+    elif any(k in blob for k in ("chemosynthesis", "microbe", "bacteria", "tube worm", "riftia", "hydrogen sulfide", "h2s", "mitochondria", "chlorophyll")):
+        rig_type = "microbe_chemosynthesis"
+    elif any(k in blob for k in ("boil", "pressure", "atm", "bar ", "bars", "celsius", "kelvin", "superheated", "thermodynamic", "piston")):
+        rig_type = "pressure_vessel"
+    elif any(k in blob for k in ("mariana", "challenger deep", "trench", "bathymetry", "trieste", "bathyscaphe", "hadal", "ocean floor")):
+        rig_type = "deep_sea_trench"
+    elif any(k in blob for k in ("subsea cable", "submarine cable", "fiber-optic", "fiber optic", "undersea cable")):
+        rig_type = "subsea_cable"
+    elif any(k in blob for k in ("james webb", "jwst", "beryllium mirror", "infrared", "hexagonal mirror", "sunshield")):
+        rig_type = "space_telescope"
+    elif any(k in blob for k in ("voyager", "heliopause", "interstellar", "golden record", "deep space probe")):
+        rig_type = "voyager_spacecraft"
+    elif any(k in blob for k in ("gps", "atomic clock", "relativity", "microsecond", "time dilation", "einstein")):
+        rig_type = "gps_relativity_sat"
+    elif any(k in blob for k in ("seed vault", "svalbard", "spitsbergen", "permafrost", "cryogenic", "glacier", "ice core")):
+        rig_type = "arctic_seed_vault"
+    elif any(k in blob for k in ("chernobyl", "radiation", "fungi", "melanin", "gamma", "reactor", "nuclear", "isotope")):
+        rig_type = "radiation_fungi"
+    elif any(k in blob for k in ("volcano", "magma", "eruption", "lava", "tectonic", "earthquake", "caldera")):
+        rig_type = "volcano_magma"
+    elif any(k in blob for k in ("dna", "genome", "helix", "gene", "rna", "protein", "neuron", "synapse")):
+        rig_type = "dna_genetics"
+    elif any(k in blob for k in ("strait", "canal", "shipping", "vessel", "tanker", "maritime", "chokepoint", "port")):
+        rig_type = "maritime_strait"
+    elif any(k in blob for k in ("helicopter", "rotor", "aerodynamic", "lift force", "propeller", "torque", "aircraft")):
         rig_type = "helicopter_lift"
-    elif any(k in blob for k in ("voyager", "orbit", "planet", "spacecraft", "satellite", "solar", "galaxy", "mars", "jupiter", "saturn", "telescope", "cosmic", "space")):
+    elif any(k in blob for k in ("titan", "saturn", "jupiter", "mars", "orbit", "planet", "moon", "galaxy", "cosmic", "asteroid")):
         rig_type = "planetary_orbit"
-    elif any(k in blob for k in ("gear", "mechanism", "antikythera", "clockwork", "bronze", "engine", "piston", "turbine", "machine", "calculator")):
+    elif any(k in blob for k in ("gear", "mechanism", "antikythera", "clockwork", "bronze", "engine", "turbine", "machine", "calculator")):
         rig_type = "mechanical_gears"
     elif any(k in blob for k in ("pyramid", "temple", "ancient", "civilization", "excavat", "monument", "pharaoh", "roman", "greek", "babylon", "stone", "ruins")):
         rig_type = "ancient_monument"
-    elif any(k in blob for k in ("treaty", "border", "geopolit", "diplomacy", "nation", "trade", "maritime", "strait", "arctic", "global", "empire", "war")):
+    elif any(k in blob for k in ("treaty", "border", "geopolit", "diplomacy", "nation", "trade", "global", "empire", "war", "sovereign")):
         rig_type = "geopolitical_globe"
     else:
         cat_map = {

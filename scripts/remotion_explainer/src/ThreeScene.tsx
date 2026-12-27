@@ -12,6 +12,118 @@ export interface ThreeSceneProps {
   height: number;
 }
 
+interface EnvPalette {
+  top: string;
+  mid: string;
+  bottom: string;
+  grid: string;
+  particle: string;
+  hexBg: number;
+  hexGrid: number;
+  kind: 'ocean' | 'space' | 'bio' | 'thermal' | 'arctic' | 'desert' | 'maritime' | 'lab';
+}
+
+function getEnvPalette(rigType: string): EnvPalette {
+  switch (rigType) {
+    case 'hydrothermal_vent':
+    case 'deep_sea_trench':
+    case 'subsea_cable':
+      return {
+        top: '#02121e',
+        mid: '#04263b',
+        bottom: '#06374f',
+        grid: 'rgba(34, 211, 238, 0.16)',
+        particle: 'rgba(103, 232, 249, 0.55)',
+        hexBg: 0x041e2e,
+        hexGrid: 0x0e4a66,
+        kind: 'ocean',
+      };
+    case 'microbe_chemosynthesis':
+    case 'dna_genetics':
+      return {
+        top: '#041a1a',
+        mid: '#092e2e',
+        bottom: '#0f3d38',
+        grid: 'rgba(52, 211, 153, 0.15)',
+        particle: 'rgba(110, 231, 183, 0.5)',
+        hexBg: 0x06201f,
+        hexGrid: 0x134e4a,
+        kind: 'bio',
+      };
+    case 'pressure_vessel':
+    case 'volcano_magma':
+    case 'radiation_fungi':
+      return {
+        top: '#180908',
+        mid: '#2a100c',
+        bottom: '#3a1810',
+        grid: 'rgba(251, 146, 60, 0.16)',
+        particle: 'rgba(253, 186, 116, 0.55)',
+        hexBg: 0x1c0b09,
+        hexGrid: 0x5c2416,
+        kind: 'thermal',
+      };
+    case 'arctic_seed_vault':
+      return {
+        top: '#091524',
+        mid: '#122842',
+        bottom: '#1b3a5c',
+        grid: 'rgba(147, 197, 253, 0.18)',
+        particle: 'rgba(224, 242, 254, 0.65)',
+        hexBg: 0x0d1f33,
+        hexGrid: 0x264b73,
+        kind: 'arctic',
+      };
+    case 'ancient_monument':
+      return {
+        top: '#1a120b',
+        mid: '#2b1e12',
+        bottom: '#3b2918',
+        grid: 'rgba(251, 191, 36, 0.15)',
+        particle: 'rgba(253, 230, 138, 0.45)',
+        hexBg: 0x1e150c,
+        hexGrid: 0x573d20,
+        kind: 'desert',
+      };
+    case 'maritime_strait':
+      return {
+        top: '#061526',
+        mid: '#0b2540',
+        bottom: '#103559',
+        grid: 'rgba(56, 189, 248, 0.16)',
+        particle: 'rgba(186, 230, 253, 0.45)',
+        hexBg: 0x071b2e,
+        hexGrid: 0x164268,
+        kind: 'maritime',
+      };
+    case 'space_telescope':
+    case 'voyager_spacecraft':
+    case 'gps_relativity_sat':
+    case 'planetary_orbit':
+      return {
+        top: '#03050d',
+        mid: '#080e24',
+        bottom: '#101836',
+        grid: 'rgba(99, 102, 241, 0.16)',
+        particle: 'rgba(224, 231, 255, 0.65)',
+        hexBg: 0x050816,
+        hexGrid: 0x1e2959,
+        kind: 'space',
+      };
+    default:
+      return {
+        top: '#070b14',
+        mid: '#0f172a',
+        bottom: '#162238',
+        grid: 'rgba(56, 189, 248, 0.16)',
+        particle: 'rgba(125, 211, 252, 0.5)',
+        hexBg: 0x0b101b,
+        hexGrid: 0x1e3a5f,
+        kind: 'lab',
+      };
+  }
+}
+
 function buildArrow(color: number, start: THREE.Vector3, end: THREE.Vector3): THREE.Group {
   const grp = new THREE.Group();
   const diff = new THREE.Vector3().subVectors(end, start);
@@ -63,26 +175,45 @@ function drawCanvas3DFallback(
   width: number,
   height: number,
 ) {
-  // Deep cinema gradient background
+  const pal = getEnvPalette(rigType);
   const grad = ctx.createLinearGradient(0, 0, 0, height);
-  grad.addColorStop(0, '#070b14');
-  grad.addColorStop(0.65, '#0f172a');
-  grad.addColorStop(1, '#162238');
+  grad.addColorStop(0, pal.top);
+  grad.addColorStop(0.6, pal.mid);
+  grad.addColorStop(1, pal.bottom);
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, width, height);
 
-  // Stars / atmospheric dust
-  for (let i = 0; i < 90; i++) {
-    const sx = ((Math.sin(i * 12.9898) * 0.5 + 0.5) * width + t * 4) % width;
-    const sy = (Math.cos(i * 78.233) * 0.5 + 0.5) * (height * 0.65);
-    ctx.fillStyle = `rgba(125, 211, 252, ${0.25 + (i % 5) * 0.1})`;
+  // Environment-specific background particles / light shafts
+  if (pal.kind === 'ocean') {
+    for (let r = 0; r < 5; r++) {
+      const rx = width * (0.15 + r * 0.18);
+      const rg = ctx.createLinearGradient(rx, 0, rx + 40, height * 0.7);
+      rg.addColorStop(0, 'rgba(34, 211, 238, 0.12)');
+      rg.addColorStop(1, 'rgba(34, 211, 238, 0)');
+      ctx.fillStyle = rg;
+      ctx.beginPath();
+      ctx.moveTo(rx - 20, 0);
+      ctx.lineTo(rx + 25, 0);
+      ctx.lineTo(rx + 90, height * 0.75);
+      ctx.lineTo(rx - 50, height * 0.75);
+      ctx.closePath();
+      ctx.fill();
+    }
+  }
+
+  for (let i = 0; i < 80; i++) {
+    const baseX = (Math.sin(i * 12.9898) * 0.5 + 0.5) * width;
+    const baseY = (Math.cos(i * 78.233) * 0.5 + 0.5) * height * 0.85;
+    const sx = pal.kind === 'ocean' ? baseX + Math.sin(t * 2 + i) * 6 : (baseX + t * 5) % width;
+    const sy = pal.kind === 'ocean' || pal.kind === 'thermal' ? (baseY - t * 28 + height) % height : baseY;
+    ctx.fillStyle = pal.particle;
     ctx.beginPath();
-    ctx.arc(sx, sy, i % 4 === 0 ? 2 : 1.1, 0, Math.PI * 2);
+    ctx.arc(sx, sy, i % 4 === 0 ? 2.4 : 1.3, 0, Math.PI * 2);
     ctx.fill();
   }
 
-  // 3D perspective studio floor grid
-  ctx.strokeStyle = 'rgba(56, 189, 248, 0.16)';
+  // 3D perspective floor grid
+  ctx.strokeStyle = pal.grid;
   ctx.lineWidth = 1;
   for (let gx = -10; gx <= 10; gx += 2) {
     const a = project3D(new THREE.Vector3(gx, -1.6, -10), camera, width, height);
@@ -125,20 +256,336 @@ function drawCanvas3DFallback(
     ctx.fill();
   };
 
-  if (rigType === 'helicopter_lift') {
+  if (rigType === 'hydrothermal_vent') {
+    // 3D rocky chimneys venting glowing mineral plumes + Alvin submersible
+    const chimneys = [
+      { x: -0.9, h: 2.0, r: 0.42 },
+      { x: 0.1, h: 2.7, r: 0.55 },
+      { x: 1.05, h: 1.7, r: 0.36 },
+    ];
+    for (const c of chimneys) {
+      const baseL = project3D(new THREE.Vector3(c.x - c.r, -1.6, 0), camera, width, height);
+      const baseR = project3D(new THREE.Vector3(c.x + c.r, -1.6, 0), camera, width, height);
+      const topL = project3D(new THREE.Vector3(c.x - c.r * 0.45, -1.6 + c.h, 0), camera, width, height);
+      const topR = project3D(new THREE.Vector3(c.x + c.r * 0.45, -1.6 + c.h, 0), camera, width, height);
+      ctx.fillStyle = '#334155';
+      ctx.strokeStyle = '#64748b';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(baseL.x, baseL.y);
+      ctx.lineTo(topL.x, topL.y);
+      ctx.lineTo(topR.x, topR.y);
+      ctx.lineTo(baseR.x, baseR.y);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // Glowing thermal vent mouth & rising plume particles
+      const mouth = project3D(new THREE.Vector3(c.x, -1.6 + c.h, 0), camera, width, height);
+      ctx.fillStyle = '#f97316';
+      ctx.beginPath();
+      ctx.ellipse(mouth.x, mouth.y, width * 0.03, height * 0.01, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      for (let p = 0; p < 7; p++) {
+        const life = ((t * 0.7 + p / 7 + c.x * 0.3) % 1);
+        const pt = project3D(
+          new THREE.Vector3(c.x + Math.sin(t * 2 + p) * 0.25 * life, -1.6 + c.h + life * 2.2, 0),
+          camera,
+          width,
+          height,
+        );
+        ctx.fillStyle = `rgba(251, 146, 60, ${(1 - life) * 0.65})`;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, (8 + life * 16) * (width / 540), 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    // 3D Submersible Alvin with searchlight beam
+    const subX = -2.1 + Math.sin(u * Math.PI) * 0.9;
+    const subY = 0.85 + Math.sin(t * 1.4) * 0.14;
+    const subC = project3D(new THREE.Vector3(subX, subY, 0.5), camera, width, height);
+    const beamTarget = project3D(new THREE.Vector3(0.1, -0.2, 0), camera, width, height);
+    const bGrad = ctx.createLinearGradient(subC.x, subC.y, beamTarget.x, beamTarget.y);
+    bGrad.addColorStop(0, 'rgba(254, 240, 138, 0.45)');
+    bGrad.addColorStop(1, 'rgba(254, 240, 138, 0)');
+    ctx.fillStyle = bGrad;
+    ctx.beginPath();
+    ctx.moveTo(subC.x, subC.y);
+    ctx.lineTo(beamTarget.x - 45, beamTarget.y + 40);
+    ctx.lineTo(beamTarget.x + 45, beamTarget.y - 30);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.fillStyle = '#eab308';
+    ctx.strokeStyle = '#f8fafc';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.ellipse(subC.x, subC.y, width * 0.08, height * 0.032, -0.1, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#38bdf8';
+    ctx.beginPath();
+    ctx.arc(subC.x + width * 0.045, subC.y, width * 0.018, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (rigType === 'microbe_chemosynthesis') {
+    // Translucent 3D bacterial cell + orbiting H2S / CO2 / ATP molecules
+    const cell = project3D(new THREE.Vector3(0, 0.25, 0), camera, width, height);
+    const rad = width * 0.19;
+    const cGrad = ctx.createRadialGradient(cell.x - rad * 0.25, cell.y - rad * 0.25, rad * 0.1, cell.x, cell.y, rad);
+    cGrad.addColorStop(0, 'rgba(52, 211, 153, 0.45)');
+    cGrad.addColorStop(0.7, 'rgba(16, 185, 129, 0.22)');
+    cGrad.addColorStop(1, 'rgba(6, 78, 59, 0.85)');
+    ctx.fillStyle = cGrad;
+    ctx.strokeStyle = '#34d399';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.ellipse(cell.x, cell.y, rad * 1.25, rad * 0.88, Math.sin(t * 0.5) * 0.1, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+
+    // Inner nucleus + reaction molecules
+    ctx.fillStyle = '#fbbf24';
+    ctx.beginPath();
+    ctx.arc(cell.x, cell.y, rad * 0.28 * (1 + Math.sin(t * 3) * 0.08), 0, Math.PI * 2);
+    ctx.fill();
+
+    for (let m = 0; m < 8; m++) {
+      const ang = t * 1.2 + (m * Math.PI * 2) / 8;
+      const mx = Math.cos(ang) * 2.1;
+      const my = 0.25 + Math.sin(ang * 2) * 0.7;
+      const mz = Math.sin(ang) * 1.6;
+      const mp = project3D(new THREE.Vector3(mx, my, mz), camera, width, height);
+      ctx.strokeStyle = 'rgba(52, 211, 153, 0.45)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(cell.x, cell.y);
+      ctx.lineTo(mp.x, mp.y);
+      ctx.stroke();
+      ctx.fillStyle = m % 2 === 0 ? '#38bdf8' : '#f97316';
+      ctx.beginPath();
+      ctx.arc(mp.x, mp.y, width * 0.022, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  } else if (rigType === 'pressure_vessel') {
+    // 3D cylindrical pressure column + downward pressure vectors + thermal core
+    const topC = project3D(new THREE.Vector3(0, 1.45, 0), camera, width, height);
+    const botC = project3D(new THREE.Vector3(0, -1.25, 0), camera, width, height);
+    const wPx = width * 0.22;
+    const cylGrad = ctx.createLinearGradient(topC.x - wPx, topC.y, topC.x + wPx, topC.y);
+    cylGrad.addColorStop(0, 'rgba(56, 189, 248, 0.15)');
+    cylGrad.addColorStop(0.5, 'rgba(249, 115, 22, 0.35)');
+    cylGrad.addColorStop(1, 'rgba(56, 189, 248, 0.15)');
+    ctx.fillStyle = cylGrad;
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 2.5;
+    ctx.fillRect(topC.x - wPx, topC.y, wPx * 2, botC.y - topC.y);
+    ctx.strokeRect(topC.x - wPx, topC.y, wPx * 2, botC.y - topC.y);
+
+    // Superheated thermal core at base
+    ctx.fillStyle = '#f97316';
+    ctx.beginPath();
+    ctx.ellipse(botC.x, botC.y - 12, wPx * 0.85, 18, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Downward crushing pressure arrows
+    draw3DArrow(new THREE.Vector3(-0.75, 2.3, 0), new THREE.Vector3(-0.75, 1.3, 0), '#38bdf8');
+    draw3DArrow(new THREE.Vector3(0.75, 2.3, 0), new THREE.Vector3(0.75, 1.3, 0), '#38bdf8');
+    draw3DArrow(new THREE.Vector3(0, -1.1, 0), new THREE.Vector3(0, 0.2, 0), '#fbbf24');
+  } else if (rigType === 'deep_sea_trench') {
+    // V-shaped subduction trench walls + descending bathyscaphe
+    const leftTop = project3D(new THREE.Vector3(-3.2, 0.8, 0), camera, width, height);
+    const leftBot = project3D(new THREE.Vector3(-0.5, -1.6, 0), camera, width, height);
+    const rightBot = project3D(new THREE.Vector3(0.5, -1.6, 0), camera, width, height);
+    const rightTop = project3D(new THREE.Vector3(3.2, 0.8, 0), camera, width, height);
+    ctx.fillStyle = '#0f293a';
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(leftTop.x, leftTop.y);
+    ctx.lineTo(leftBot.x, leftBot.y);
+    ctx.lineTo(rightBot.x, rightBot.y);
+    ctx.lineTo(rightTop.x, rightTop.y);
+    ctx.stroke();
+    const depthY = 1.0 - u * 2.1;
+    const pod = project3D(new THREE.Vector3(0, depthY, 0), camera, width, height);
+    ctx.fillStyle = '#fbbf24';
+    ctx.beginPath();
+    ctx.arc(pod.x, pod.y, width * 0.036, 0, Math.PI * 2);
+    ctx.fill();
+    // Sonar ring
+    ctx.strokeStyle = `rgba(34, 211, 238, ${1 - ((t * 0.8) % 1)})`;
+    ctx.beginPath();
+    ctx.arc(pod.x, pod.y, ((t * 0.8) % 1) * width * 0.25, 0, Math.PI * 2);
+    ctx.stroke();
+  } else if (rigType === 'subsea_cable') {
+    // 3D armored cable running across seafloor with pulsing light packets
+    const pA = project3D(new THREE.Vector3(-3.4, -0.3, -0.8), camera, width, height);
+    const pB = project3D(new THREE.Vector3(3.4, -0.3, 0.8), camera, width, height);
+    ctx.strokeStyle = '#475569';
+    ctx.lineWidth = 24 * (width / 540);
+    ctx.beginPath();
+    ctx.moveTo(pA.x, pA.y);
+    ctx.lineTo(pB.x, pB.y);
+    ctx.stroke();
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 6 * (width / 540);
+    ctx.beginPath();
+    ctx.moveTo(pA.x, pA.y);
+    ctx.lineTo(pB.x, pB.y);
+    ctx.stroke();
+    for (let k = 0; k < 5; k++) {
+      const f = (t * 0.8 + k / 5) % 1;
+      const pk = project3D(new THREE.Vector3(-3.4 + f * 6.8, -0.3, -0.8 + f * 1.6), camera, width, height);
+      ctx.fillStyle = '#fef08a';
+      ctx.beginPath();
+      ctx.arc(pk.x, pk.y, 7 * (width / 540), 0, Math.PI * 2);
+      ctx.fill();
+    }
+  } else if (rigType === 'space_telescope') {
+    // 18-segment hexagonal gold mirror + silver sunshield
+    const shieldL = project3D(new THREE.Vector3(-1.8, -0.6, 0), camera, width, height);
+    const shieldR = project3D(new THREE.Vector3(1.8, -0.6, 0), camera, width, height);
+    ctx.strokeStyle = '#cbd5e1';
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.moveTo(shieldL.x, shieldL.y);
+    ctx.lineTo(shieldR.x, shieldR.y);
+    ctx.stroke();
+
+    const hexOffsets = [
+      [0, 0], [0.55, 0], [-0.55, 0], [0.27, 0.48], [-0.27, 0.48], [0.27, -0.48], [-0.27, -0.48],
+    ];
+    for (const [hx, hy] of hexOffsets) {
+      const hp = project3D(new THREE.Vector3(hx, 0.55 + hy, 0), camera, width, height);
+      ctx.fillStyle = '#f59e0b';
+      ctx.strokeStyle = '#fef3c7';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(hp.x, hp.y, width * 0.04, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+    }
+    draw3DArrow(new THREE.Vector3(0, 2.2, 1.5), new THREE.Vector3(0, 0.7, 0.1), '#ef4444');
+  } else if (rigType === 'voyager_spacecraft') {
+    // High-gain parabolic dish + magnetometer boom + gold record
+    const dish = project3D(new THREE.Vector3(0, 0.4, 0), camera, width, height);
+    ctx.fillStyle = '#e2e8f0';
+    ctx.beginPath();
+    ctx.ellipse(dish.x, dish.y, width * 0.14, height * 0.06, 0.25, 0, Math.PI * 2);
+    ctx.fill();
+    const boomEnd = project3D(new THREE.Vector3(2.8, 0.9, -0.5), camera, width, height);
+    ctx.strokeStyle = '#94a3b8';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(dish.x, dish.y);
+    ctx.lineTo(boomEnd.x, boomEnd.y);
+    ctx.stroke();
+    const rec = project3D(new THREE.Vector3(-0.6, 0.05, 0.6), camera, width, height);
+    ctx.fillStyle = '#fbbf24';
+    ctx.beginPath();
+    ctx.arc(rec.x, rec.y, width * 0.04, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (rigType === 'gps_relativity_sat') {
+    const earth = project3D(new THREE.Vector3(0, 0.1, 0), camera, width, height);
+    ctx.fillStyle = '#2563eb';
+    ctx.beginPath();
+    ctx.arc(earth.x, earth.y, width * 0.13, 0, Math.PI * 2);
+    ctx.fill();
+    for (let s = 0; s < 3; s++) {
+      const a = t * 0.9 + (s * Math.PI * 2) / 3;
+      const sat = project3D(new THREE.Vector3(Math.cos(a) * 2.4, 0.2 + Math.sin(a) * 0.9, Math.sin(a) * 2.4), camera, width, height);
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.45)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(earth.x, earth.y);
+      ctx.lineTo(sat.x, sat.y);
+      ctx.stroke();
+      ctx.fillStyle = '#fbbf24';
+      ctx.fillRect(sat.x - 10, sat.y - 6, 20, 12);
+    }
+  } else if (rigType === 'arctic_seed_vault') {
+    const peak = project3D(new THREE.Vector3(0, 1.8, 0), camera, width, height);
+    const mL = project3D(new THREE.Vector3(-2.6, -1.5, 0), camera, width, height);
+    const mR = project3D(new THREE.Vector3(2.6, -1.5, 0), camera, width, height);
+    ctx.fillStyle = '#e2e8f0';
+    ctx.beginPath();
+    ctx.moveTo(mL.x, mL.y);
+    ctx.lineTo(peak.x, peak.y);
+    ctx.lineTo(mR.x, mR.y);
+    ctx.closePath();
+    ctx.fill();
+    const door = project3D(new THREE.Vector3(0, -0.5, 0.2), camera, width, height);
+    ctx.fillStyle = '#0f172a';
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 3;
+    ctx.fillRect(door.x - 24, door.y - 36, 48, 72);
+    ctx.strokeRect(door.x - 24, door.y - 36, 48, 72);
+  } else if (rigType === 'radiation_fungi') {
+    const wall = project3D(new THREE.Vector3(0, 0.2, 0), camera, width, height);
+    ctx.fillStyle = '#334155';
+    ctx.fillRect(wall.x - width * 0.16, wall.y - height * 0.08, width * 0.32, height * 0.16);
+    for (let f = -2; f <= 2; f++) {
+      const fp = project3D(new THREE.Vector3(f * 0.55, 0.9, 0), camera, width, height);
+      ctx.fillStyle = '#1e293b';
+      ctx.strokeStyle = '#a855f7';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.arc(fp.x, fp.y, width * 0.04, Math.PI, 0);
+      ctx.fill();
+      ctx.stroke();
+    }
+    draw3DArrow(new THREE.Vector3(-2.0, 1.8, 0), new THREE.Vector3(-0.3, 0.8, 0), '#a855f7');
+  } else if (rigType === 'volcano_magma') {
+    const vL = project3D(new THREE.Vector3(-2.4, -1.5, 0), camera, width, height);
+    const vR = project3D(new THREE.Vector3(2.4, -1.5, 0), camera, width, height);
+    const cL = project3D(new THREE.Vector3(-0.5, 1.1, 0), camera, width, height);
+    const cR = project3D(new THREE.Vector3(0.5, 1.1, 0), camera, width, height);
+    ctx.fillStyle = '#451a03';
+    ctx.beginPath();
+    ctx.moveTo(vL.x, vL.y);
+    ctx.lineTo(cL.x, cL.y);
+    ctx.lineTo(cR.x, cR.y);
+    ctx.lineTo(vR.x, vR.y);
+    ctx.closePath();
+    ctx.fill();
+    draw3DArrow(new THREE.Vector3(0, -1.2, 0), new THREE.Vector3(0, 1.8, 0), '#f97316');
+  } else if (rigType === 'dna_genetics') {
+    for (let i = 0; i < 14; i++) {
+      const y = -1.2 + i * 0.22;
+      const a = t * 2.2 + i * 0.48;
+      const p1 = project3D(new THREE.Vector3(Math.cos(a) * 0.9, y, Math.sin(a) * 0.9), camera, width, height);
+      const p2 = project3D(new THREE.Vector3(-Math.cos(a) * 0.9, y, -Math.sin(a) * 0.9), camera, width, height);
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.65)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(p1.x, p1.y);
+      ctx.lineTo(p2.x, p2.y);
+      ctx.stroke();
+      ctx.fillStyle = '#38bdf8';
+      ctx.beginPath();
+      ctx.arc(p1.x, p1.y, 7, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#34d399';
+      ctx.beginPath();
+      ctx.arc(p2.x, p2.y, 7, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  } else if (rigType === 'maritime_strait') {
+    const chL = project3D(new THREE.Vector3(-2.5, -0.5, 0), camera, width, height);
+    const chR = project3D(new THREE.Vector3(2.5, -0.5, 0), camera, width, height);
+    ctx.fillStyle = '#3f6212';
+    ctx.fillRect(chL.x - 60, chL.y - 30, 110, 60);
+    ctx.fillRect(chR.x - 50, chR.y - 30, 110, 60);
+    const ship = project3D(new THREE.Vector3(0, -0.4, -1.5 + ((t * 0.6) % 3)), camera, width, height);
+    ctx.fillStyle = '#f97316';
+    ctx.fillRect(ship.x - 18, ship.y - 8, 36, 16);
+  } else if (rigType === 'helicopter_lift') {
     const yOff = -0.45 + Math.sin(u * Math.PI * 0.5) * 1.15;
     const bodyC = project3D(new THREE.Vector3(0, yOff, 0), camera, width, height);
     const tailEnd = project3D(new THREE.Vector3(-2.9, yOff + 0.15, 0), camera, width, height);
     const rotorHub = project3D(new THREE.Vector3(0, yOff + 0.92, 0), camera, width, height);
 
-    // Ground shadow
-    const sh = project3D(new THREE.Vector3(0, -1.58, 0), camera, width, height);
-    ctx.fillStyle = 'rgba(0, 0, 0, 0.45)';
-    ctx.beginPath();
-    ctx.ellipse(sh.x, sh.y, width * 0.11, height * 0.04, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    // Tail boom
     ctx.strokeStyle = '#1d70b8';
     ctx.lineWidth = Math.max(8, width * 0.014);
     ctx.beginPath();
@@ -146,7 +593,6 @@ function drawCanvas3DFallback(
     ctx.lineTo(tailEnd.x, tailEnd.y);
     ctx.stroke();
 
-    // Fuselage with 3D specular highlight
     const rx = width * 0.13;
     const ry = height * 0.13;
     const fGrad = ctx.createRadialGradient(bodyC.x + rx * 0.25, bodyC.y - ry * 0.3, rx * 0.1, bodyC.x, bodyC.y, rx * 1.2);
@@ -158,7 +604,6 @@ function drawCanvas3DFallback(
     ctx.ellipse(bodyC.x, bodyC.y, rx, ry, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    // Spinning 3D rotor blades
     for (let b = 0; b < 4; b++) {
       const a = t * 18.0 + (b * Math.PI) / 2;
       const tip = project3D(new THREE.Vector3(Math.cos(a) * 2.4, yOff + 0.92, Math.sin(a) * 2.4), camera, width, height);
@@ -183,7 +628,6 @@ function drawCanvas3DFallback(
     ctx.arc(center.x, center.y, rad, 0, Math.PI * 2);
     ctx.fill();
 
-    // Atmospheric halo & orbital rings
     ctx.strokeStyle = 'rgba(56, 189, 248, 0.65)';
     ctx.lineWidth = 2.5;
     ctx.beginPath();
@@ -239,7 +683,6 @@ function drawCanvas3DFallback(
       ctx.strokeRect(Math.min(pL.x, pR.x), Math.min(pL.y, pR.y), Math.abs(pR.x - pL.x), Math.abs(pR.y - pL.y));
     }
   } else {
-    // science_atom_wave
     const core = project3D(new THREE.Vector3(0, 0.25, 0), camera, width, height);
     ctx.fillStyle = '#f97316';
     ctx.beginPath();
@@ -306,11 +749,12 @@ export const ThreeScene: React.FC<ThreeSceneProps> = ({
     let updateFn = (_t: number, _u: number) => {};
 
     if (mode === 'webgl' && renderer) {
-      scene.background = new THREE.Color(0x0b101b);
-      scene.fog = new THREE.FogExp2(0x0b101b, 0.045);
+      const pal = getEnvPalette(rigType);
+      scene.background = new THREE.Color(pal.hexBg);
+      scene.fog = new THREE.FogExp2(pal.hexBg, 0.045);
 
-      scene.add(new THREE.AmbientLight(0x8aa4c8, 0.55));
-      const keyLight = new THREE.DirectionalLight(0xfff1dc, 2.4);
+      scene.add(new THREE.AmbientLight(0x8aa4c8, 0.6));
+      const keyLight = new THREE.DirectionalLight(0xfff1dc, 2.3);
       keyLight.position.set(6, 10, 7);
       keyLight.castShadow = true;
       keyLight.shadow.mapSize.set(1024, 1024);
@@ -322,40 +766,61 @@ export const ThreeScene: React.FC<ThreeSceneProps> = ({
 
       const floor = new THREE.Mesh(
         new THREE.PlaneGeometry(40, 40),
-        new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.55, metalness: 0.25 }),
+        new THREE.MeshStandardMaterial({ color: pal.hexBg, roughness: 0.6, metalness: 0.25 }),
       );
       floor.rotation.x = -Math.PI / 2;
       floor.position.y = -1.6;
       floor.receiveShadow = true;
       scene.add(floor);
 
-      const grid = new THREE.GridHelper(30, 30, 0x1e3a5f, 0x162238);
+      const grid = new THREE.GridHelper(30, 30, pal.hexGrid, pal.hexBg);
       grid.position.y = -1.58;
       scene.add(grid);
 
-      if (rigType === 'helicopter_lift') {
+      if (rigType === 'hydrothermal_vent') {
+        const rockMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.9, metalness: 0.1 });
+        const glowMat = new THREE.MeshStandardMaterial({ color: 0xf97316, emissive: 0xea580c, emissiveIntensity: 1.2 });
+        const chimney = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.65, 2.6, 16), rockMat);
+        chimney.position.set(0.1, -0.3, 0);
+        scene.add(chimney);
+        const ventMouth = new THREE.Mesh(new THREE.SphereGeometry(0.26, 16, 12), glowMat);
+        ventMouth.position.set(0.1, 1.0, 0);
+        scene.add(ventMouth);
+        const sub = new THREE.Mesh(
+          new THREE.SphereGeometry(0.5, 24, 16),
+          new THREE.MeshStandardMaterial({ color: 0xeab308, roughness: 0.3, metalness: 0.5 }),
+        );
+        sub.scale.set(1.5, 0.85, 0.9);
+        sub.position.set(-1.7, 0.8, 0.6);
+        scene.add(sub);
+        updateFn = (t) => {
+          sub.position.y = 0.8 + Math.sin(t * 1.4) * 0.15;
+          ventMouth.scale.setScalar(1 + Math.sin(t * 5) * 0.12);
+        };
+      } else if (rigType === 'microbe_chemosynthesis' || rigType === 'dna_genetics') {
+        const cell = new THREE.Mesh(
+          new THREE.SphereGeometry(1.25, 32, 24),
+          new THREE.MeshStandardMaterial({ color: 0x10b981, transparent: true, opacity: 0.42, roughness: 0.2 }),
+        );
+        cell.scale.set(1.3, 0.9, 0.9);
+        scene.add(cell);
+        const core = new THREE.Mesh(
+          new THREE.SphereGeometry(0.42, 24, 16),
+          new THREE.MeshStandardMaterial({ color: 0xfbbf24, emissive: 0xd97706, emissiveIntensity: 0.8 }),
+        );
+        scene.add(core);
+        updateFn = (t) => {
+          cell.rotation.y = t * 0.5;
+          core.scale.setScalar(1 + Math.sin(t * 3) * 0.1);
+        };
+      } else if (rigType === 'helicopter_lift') {
         const rig = new THREE.Group();
         scene.add(rig);
         const bodyMat = new THREE.MeshStandardMaterial({ color: 0x1d70b8, roughness: 0.28, metalness: 0.45 });
         const darkMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.4, metalness: 0.65 });
-        const glassMat = new THREE.MeshStandardMaterial({ color: 0x67e8f9, roughness: 0.1, metalness: 0.15, transparent: true, opacity: 0.85 });
-
         const body = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 20), bodyMat);
         body.scale.set(1.55, 0.78, 0.85);
-        body.castShadow = true;
         rig.add(body);
-
-        const canopy = new THREE.Mesh(new THREE.SphereGeometry(0.7, 24, 16), glassMat);
-        canopy.position.set(0.62, 0.18, 0);
-        canopy.scale.set(1.05, 0.65, 0.75);
-        rig.add(canopy);
-
-        const tail = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.18, 2.6, 16), bodyMat);
-        tail.rotation.z = Math.PI / 2;
-        tail.position.set(-1.95, 0.15, 0);
-        tail.castShadow = true;
-        rig.add(tail);
-
         const mainRotor = new THREE.Group();
         mainRotor.position.set(0, 0.92, 0);
         for (let b = 0; b < 4; b++) {
@@ -364,40 +829,23 @@ export const ThreeScene: React.FC<ThreeSceneProps> = ({
           mainRotor.add(blade);
         }
         rig.add(mainRotor);
-
         rig.add(buildArrow(0x22c55e, new THREE.Vector3(0, 1.05, 0), new THREE.Vector3(0, 2.65, 0)));
-        rig.add(buildArrow(0xf97316, new THREE.Vector3(-3.15, 0.25, 0.25), new THREE.Vector3(-3.15, 0.25, 1.45)));
-
         updateFn = (t, u) => {
           mainRotor.rotation.y = t * 18.0;
           rig.position.y = -0.45 + Math.sin(u * Math.PI * 0.5) * 1.15;
         };
-      } else if (rigType === 'planetary_orbit') {
-        const planet = new THREE.Mesh(
-          new THREE.SphereGeometry(1.45, 48, 32),
-          new THREE.MeshStandardMaterial({ color: 0x2563eb, roughness: 0.55, metalness: 0.1 }),
-        );
-        scene.add(planet);
-        const pivot = new THREE.Group();
-        pivot.rotation.x = -0.28;
-        scene.add(pivot);
-        const bus = new THREE.Mesh(
-          new THREE.BoxGeometry(0.42, 0.42, 0.42),
-          new THREE.MeshStandardMaterial({ color: 0xf59e0b, roughness: 0.25, metalness: 0.85 }),
-        );
-        bus.position.set(2.55, 0, 0);
-        pivot.add(bus);
-        updateFn = (t) => {
-          planet.rotation.y = t * 0.22;
-          pivot.rotation.y = t * 0.75;
-        };
       } else if (rigType === 'mechanical_gears') {
-        const mat1 = new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.3, metalness: 0.82 });
-        const g1 = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.1, 0.24, 36), mat1);
+        const g1 = new THREE.Mesh(
+          new THREE.CylinderGeometry(1.1, 1.1, 0.24, 36),
+          new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.3, metalness: 0.82 }),
+        );
         g1.rotation.x = Math.PI / 2;
         g1.position.set(-1.1, 0.2, 0);
         scene.add(g1);
-        const g2 = new THREE.Mesh(new THREE.CylinderGeometry(0.76, 0.76, 0.24, 24), new THREE.MeshStandardMaterial({ color: 0x14b8a6, roughness: 0.3, metalness: 0.82 }));
+        const g2 = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.76, 0.76, 0.24, 24),
+          new THREE.MeshStandardMaterial({ color: 0x14b8a6, roughness: 0.3, metalness: 0.82 }),
+        );
         g2.rotation.x = Math.PI / 2;
         g2.position.set(0.95, 0.2, 0);
         scene.add(g2);
@@ -418,24 +866,23 @@ export const ThreeScene: React.FC<ThreeSceneProps> = ({
         updateFn = (_t, u) => {
           if (cutaway) cutaway.position.x = Math.sin(Math.min(1, u * 1.4) * Math.PI * 0.5) * 0.95;
         };
-      } else if (rigType === 'geopolitical_globe') {
-        const globe = new THREE.Mesh(
-          new THREE.SphereGeometry(1.5, 40, 24),
-          new THREE.MeshStandardMaterial({ color: 0x1d4ed8, roughness: 0.4, metalness: 0.2 }),
-        );
-        scene.add(globe);
-        updateFn = (t) => {
-          globe.rotation.y = t * 0.45;
-        };
       } else {
         const core = new THREE.Mesh(
-          new THREE.SphereGeometry(0.48, 32, 20),
-          new THREE.MeshStandardMaterial({ color: 0xf97316, emissive: 0xea580c, emissiveIntensity: 0.75 }),
+          new THREE.SphereGeometry(1.15, 36, 24),
+          new THREE.MeshStandardMaterial({ color: 0x2563eb, roughness: 0.4, metalness: 0.25 }),
         );
-        core.position.y = 0.25;
         scene.add(core);
+        const sat = new THREE.Mesh(
+          new THREE.BoxGeometry(0.4, 0.4, 0.4),
+          new THREE.MeshStandardMaterial({ color: 0xf59e0b, roughness: 0.25, metalness: 0.85 }),
+        );
+        const pivot = new THREE.Group();
+        sat.position.set(2.3, 0.2, 0);
+        pivot.add(sat);
+        scene.add(pivot);
         updateFn = (t) => {
-          core.scale.setScalar(1 + Math.sin(t * 4) * 0.08);
+          core.rotation.y = t * 0.4;
+          pivot.rotation.y = t * 0.85;
         };
       }
     }

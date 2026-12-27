@@ -1,6 +1,6 @@
 {
   "video_id": "sf-deep-ocean-hydrothermal-vents",
-  "checked_at": "2026-12-27T02:40:55Z",
+  "checked_at": "2026-12-27T03:46:14Z",
   "aspect_ratio": "9:16",
   "target_resolution": "1080x1920",
   "passed": true,
@@ -178,11 +178,11 @@
     "shots_audited": 6
   },
   "render_backends": {
-    "scene_1": "remotion_threejs_webgl:geopolitical_globe",
-    "scene_2": "remotion_threejs_webgl:planetary_orbit",
-    "scene_3": "remotion_threejs_webgl:science_atom_wave",
-    "scene_4": "remotion_threejs_webgl:geopolitical_globe",
-    "scene_5": "remotion_threejs_webgl:planetary_orbit",
+    "scene_1": "remotion_threejs_webgl:hydrothermal_vent",
+    "scene_2": "remotion_threejs_webgl:microbe_chemosynthesis",
+    "scene_3": "remotion_threejs_webgl:pressure_vessel",
+    "scene_4": "remotion_threejs_webgl:hydrothermal_vent",
+    "scene_5": "remotion_threejs_webgl:hydrothermal_vent",
     "scene_6": "remotion_threejs_webgl:geopolitical_globe"
   },
   "captions": {
