@@ -251,6 +251,7 @@ jobs:
           git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
           git add episodes/viral-radar-*.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "chore: documentary pipeline run (${VID})"
+          git pull --rebase origin main || true
           git push
 
       - name: Pipeline run summary

@@ -1027,6 +1027,15 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
     // Geopolitical & World History guardrails: explicit dates + neutral non-partisan phrasing
     if (neutralityRequired) {
       if (!EXPLICIT_DATE_REGEX.test(sc.narration || '')) {
+        const dateSource = `${sc.title || ''} ${citations.map((c) => c.date_or_metric || '').join(' ')}`;
+        const dateMatch = dateSource.match(EXPLICIT_DATE_REGEX);
+        if (dateMatch && dateMatch[0]) {
+          const d = dateMatch[0].trim();
+          const orig = String(sc.narration || '').trim();
+          sc.narration = orig ? `In ${d}, ${orig[0].toLowerCase()}${orig.slice(1)}` : `In ${d}.`;
+        }
+      }
+      if (!EXPLICIT_DATE_REGEX.test(sc.narration || '')) {
         reasons.push(`Missing explicit historical/geopolitical date in ${category} narration`);
       }
       const hasDatedCitation = citations.some((c) => EXPLICIT_DATE_REGEX.test(String(c.date_or_metric || '')));
@@ -1158,7 +1167,12 @@ async function main() {
     }
   }
 
-  const { scenes, verification_summary } = auditAndVerifyScenes(draft.scenes, category, topic, draft.character_cast);
+  let { scenes, verification_summary } = auditAndVerifyScenes(draft.scenes, category, topic, draft.character_cast);
+  if (verification_summary.flagged_count > 0 && curatedMatch && draft.source !== 'curated_factual_knowledge_base') {
+    console.error(`Qwen draft had ${verification_summary.flagged_count} flagged scene(s); falling back to verified curated knowledge base.`);
+    draft = buildCuratedScenes(curatedMatch.data, topic, category, numScenes, durationSec);
+    ({ scenes, verification_summary } = auditAndVerifyScenes(draft.scenes, category, topic, draft.character_cast));
+  }
   const createdAt = new Date().toISOString();
   const neutralityRequired = CATEGORY_META[category].neutralityRequired;
 

@@ -1,0 +1,112 @@
+{
+  "video_id": "wh-1759-harrison-marine-chronometer-longitude",
+  "topic": "The Longitude Problem: How John Harrison's 1759 Sea Watch Solved Open-Ocean Navigation",
+  "category": "world_history",
+  "category_label": "World History",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 90,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-27T04:53:34.419Z",
+  "updated_at": "2026-12-27T04:53:34.419Z",
+  "approval_status": "pending_human_approval",
+  "ready_for_upload": false,
+  "published": false,
+  "neutrality_required": true,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "The Longitude Problem: How John Harrison's 1759 Sea Watch Solved Open-Ocean Navigation",
+    "description": "Before the mid-18th century, ocean navigators could measure latitude—their north-south position—easily by sighting the midday sun or Polaris with a sextant. Determining longitude—how far east or west a ship stood from home port—remained deadly guesswork once land vanished. Because Earth rotates 360 degrees in 24 hours, every hour of clock error equals fifteen degrees of longitude, or roughly 1,670 kilometers at the equator.\n\nCategory: World History\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldHistory #HistoryDocumentary #EngineeringHistory #Archives",
+    "tags": [
+      "Shorts",
+      "YouTube Shorts",
+      "world history",
+      "historical documentary",
+      "engineering history",
+      "archival history",
+      "civilization",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#WorldHistory",
+      "#HistoryDocumentary",
+      "#EngineeringHistory",
+      "#Archives"
+    ],
+    "categoryId": "27"
+  },
+  "title": "The Longitude Problem: How John Harrison's 1759 Sea Watch Solved Open-Ocean Navigation",
+  "description": "Before the mid-18th century, ocean navigators could measure latitude—their north-south position—easily by sighting the midday sun or Polaris with a sextant. Determining longitude—how far east or west a ship stood from home port—remained deadly guesswork once land vanished. Because Earth rotates 360 degrees in 24 hours, every hour of clock error equals fifteen degrees of longitude, or roughly 1,670 kilometers at the equator.\n\nCategory: World History\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldHistory #HistoryDocumentary #EngineeringHistory #Archives",
+  "tags": [
+    "Shorts",
+    "YouTube Shorts",
+    "world history",
+    "historical documentary",
+    "engineering history",
+    "archival history",
+    "civilization",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#WorldHistory",
+    "#HistoryDocumentary",
+    "#EngineeringHistory",
+    "#Archives"
+  ],
+  "categoryId": "27",
+  "citations_summary": {
+    "total_citations": 5,
+    "verified_scenes": 5,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "Royal Observatory Greenwich Navigation Archive",
+      "Royal Observatory Greenwich (Gould, The Marine Chronometer)",
+      "Board of Longitude Minutes (1762) / Royal Museums Greenwich",
+      "Royal Museums Greenwich & Captain Cook’s Journals",
+      "Royal Observatory Greenwich"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Earth’s 15 degrees per hour rotation equates to ~1,670 km of longitude per hour of time error at the equator",
+        "source": "Royal Observatory Greenwich Navigation Archive",
+        "date_or_metric": "Pre-1759; 15 deg/hr = ~1,670 km/hr"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Self-taught carpenter John Harrison (born 1693) achieved <1 second/month drift in 1726 wooden regulators",
+        "source": "Royal Observatory Greenwich (Gould, The Marine Chronometer)",
+        "date_or_metric": "1693-1726; <1 sec/month"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "From Nov 18, 1761 to Jan 19, 1762 (81 days), H4 lost just 5.1 seconds aboard HMS Deptford",
+        "source": "Board of Longitude Minutes (1762) / Royal Museums Greenwich",
+        "date_or_metric": "Nov 18, 1761 - Jan 19, 1762; 5.1 s"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "Harrison received £10,000 in 1765; Larcum Kendall built K1 replica in 1769 used by James Cook (1772-1775)",
+        "source": "Royal Museums Greenwich & Captain Cook’s Journals",
+        "date_or_metric": "1765 (£10k); 1769 K1; 1772-1775"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "Harrison’s time-based longitude principle directly underpins modern maritime charts and satellite navigation",
+        "source": "Royal Observatory Greenwich",
+        "date_or_metric": "1759-present principle"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/wh-1759-harrison-marine-chronometer-longitude.json",
+    "script_json": "scripts/wh-1759-harrison-marine-chronometer-longitude.json",
+    "metadata_json": "renders/wh-1759-harrison-marine-chronometer-longitude/metadata.json"
+  }
+}

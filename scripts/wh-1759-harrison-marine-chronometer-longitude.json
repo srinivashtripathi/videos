@@ -1,0 +1,115 @@
+{
+  "video_id": "wh-1759-harrison-marine-chronometer-longitude",
+  "topic": "The Longitude Problem: How John Harrison's 1759 Sea Watch Solved Open-Ocean Navigation",
+  "category": "world_history",
+  "target_duration_sec": 90,
+  "created_at": "2026-12-27T04:53:34.419Z",
+  "neutrality_required": true,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "horologist",
+      "role": "18th-Century Master Clockmaker",
+      "wardrobe": "Linen shirt under leather-trimmed dark waistcoat, brass magnifying loupe",
+      "appearance": "Aging Yorkshire craftsman in his sixties with focused hands and spectacles"
+    },
+    {
+      "cast_id": "navigator",
+      "role": "Royal Navy HMS Deptford Navigator",
+      "wardrobe": "18th-century dark blue wool naval coat with brass buttons",
+      "appearance": "Weather-tanned British sailing master in his thirties plotting charts by lantern"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Why Open-Ocean Sailors Could Not Find East or West",
+      "narration": "Before the mid-18th century, ocean navigators could measure latitude—their north-south position—easily by sighting the midday sun or Polaris with a sextant. Determining longitude—how far east or west a ship stood from home port—remained deadly guesswork once land vanished.",
+      "citations": [
+        {
+          "claim": "Earth’s 15 degrees per hour rotation equates to ~1,670 km of longitude per hour of time error at the equator",
+          "source": "Royal Observatory Greenwich Navigation Archive",
+          "date_or_metric": "Pre-1759; 15 deg/hr = ~1,670 km/hr"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "A Yorkshire Carpenter Challenges Astronomers",
+      "narration": "John Harrison, a self-taught carpenter born in Yorkshire in 1693, approached timekeeping without formal academic guild credentials. Working with his brother James in Barrow-upon-Humber by 1726, he built longcase wooden clocks using self-lubricating tropical lignum vitae wood and bimetallic temperature compensation. Those land clocks lost less than one second per month—unheard of in the 1720s.",
+      "citations": [
+        {
+          "claim": "Self-taught carpenter John Harrison (born 1693) achieved <1 second/month drift in 1726 wooden regulators",
+          "source": "Royal Observatory Greenwich (Gould, The Marine Chronometer)",
+          "date_or_metric": "1693-1726; <1 sec/month"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "The 1761 HMS Deptford Trial to Jamaica",
+      "narration": "On November 18, 1761, John Harrison’s son William sailed aboard HMS Deptford from Portsmouth carrying H4 inside a locked wooden box toward Jamaica.",
+      "citations": [
+        {
+          "claim": "From Nov 18, 1761 to Jan 19, 1762 (81 days), H4 lost just 5.1 seconds aboard HMS Deptford",
+          "source": "Board of Longitude Minutes (1762) / Royal Museums Greenwich",
+          "date_or_metric": "Nov 18, 1761 - Jan 19, 1762; 5.1 s"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Requiring Two Working Replicas Before Reward",
+      "narration": "In 1765, Parliament paid Harrison half the prize—10,000 pounds—while requiring him to hand over H4 for disassembly and build two copies proving another watchmaker could replicate it. Watchmaker Larcum Kendall painstakingly duplicated H4 as K1 in 1769, which Captain James Cook later carried around the Pacific on his 1772–1775 voyage and praised as their trusty friend.",
+      "citations": [
+        {
+          "claim": "Harrison received £10,000 in 1765; Larcum Kendall built K1 replica in 1769 used by James Cook (1772-1775)",
+          "source": "Royal Museums Greenwich & Captain Cook’s Journals",
+          "date_or_metric": "1765 (£10k); 1769 K1; 1772-1775"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "From Brass Escapements to Atomic Orbits",
+      "narration": "Every shipboard marine chronometer after 1759 carried one core insight born in Harrison’s workshop: stable timekeeping turns rotation into spatial coordinates. Two centuries later, orbital GPS satellites carry rubidium atomic clocks executing the exact same navigational logic Harrison mastered in brass and diamond. Keeping steady time unlocked the globe.",
+      "citations": [
+        {
+          "claim": "Harrison’s time-based longitude principle directly underpins modern maritime charts and satellite navigation",
+          "source": "Royal Observatory Greenwich",
+          "date_or_metric": "1759-present principle"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 18
+    }
+  ]
+}
