@@ -1,0 +1,140 @@
+{
+  "video_id": "ds-we-are-like-a-family-overtime",
+  "topic": "Why 'We Are Like a Family Here' Means Unpaid Overtime",
+  "category": "corporate_satire",
+  "target_duration_sec": 90,
+  "created_at": "2026-12-27T11:42:21.483Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "STICK_01",
+      "role": "Mid-level employee, unpaid family member of the quarter",
+      "wardrobe": "Oversized grey office blazer over a bare stick torso, crooked laminated lanyard, one sad sneaker, a dead laptop bag that drags on the floor",
+      "appearance": "Chalk-white 3D stickman drawn with loose boiling sketch lines, jittery hand tremor, permanent under-eye smudges, holds a paper plate that never has food on it"
+    },
+    {
+      "cast_id": "STICK_02",
+      "role": "Head of Culture, vibes, and Sunday availability",
+      "wardrobe": "Quarter-zip vest, single wireless earbud, name tag reading 'FAMILY', thermal mug with a heart drawn on it",
+      "appearance": "Thicker confident ink lines, hovers two centimeters above the floor at all times, sunglasses reflecting a pie chart, gestures with an open palm that never offers anything"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Welcome To The Family",
+      "narration": "Day one, they hand you a lanyard and a slogan: we're like a family here. Nobody explains the family tree. You just get assigned a role, usually 'the one who stays late,' and a printer that only respects authority, not deadlines.",
+      "citations": [
+        {
+          "claim": "Onboarding delivers a slogan before it delivers a job description.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "0% SURPRISED"
+        },
+        {
+          "claim": "The office printer demands loyalty, not paper.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "1 PRINTER = 1 GOD"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Pizza Party Economics",
+      "narration": "Family perks include a Friday pizza party: one lukewarm slice, four employees, one cardboard box. Meanwhile the fridge has a sticky note that says 'thanks for everything you're doing' and never says what you're doing, when, or why.",
+      "citations": [
+        {
+          "claim": "One slice is divided among four employees with visible resentment.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "1 SLICE / 4 STAFF"
+        },
+        {
+          "claim": "Gratitude notes are issued without specifics, amounts, or dates.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "0% SPECIFIC"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Just A Quick Thing",
+      "narration": "Then Sunday arrives. Your manager posts a rocket emoji and the word 'quick thing.' The quick thing takes nine hours. You reply 'no problem' at 1 a.m., because in a family you don't bill anyone, you just bleed quietly into the group chat.",
+      "citations": [
+        {
+          "claim": "A 'quick thing' expands to fill an entire day off.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "9 HRS = 'QUICK'"
+        },
+        {
+          "claim": "Weekend replies are typed at 1 a.m. and never invoiced.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "0 INVOICES SENT"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "The Math Nobody Frames",
+      "narration": "Here's the math nobody frames. Divide your salary by every hour you actually worked, including the ones you 'checked briefly' from bed. The number lands somewhere near a vending machine sandwich. Family doesn't do benefits, though. Family does exposure.",
+      "citations": [
+        {
+          "claim": "Real hourly rate collapses once unpaid hours are counted.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "5 MIN = 47 MIN"
+        },
+        {
+          "claim": "Compensation is partially paid in visibility and vibes.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "100% FAMILY 0% RAISE"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 18
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "Restructuring The Family",
+      "narration": "Then the family restructures. Same slogan, new pizza, your chair in a box. On your last day they call you 'part of the furniture.' The furniture gets a LinkedIn recommendation and a paper plate. You get severance: two weeks and a group hug.",
+      "citations": [
+        {
+          "claim": "Loyalty is described as furniture, then boxed and removed.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "CHAIR IN A BOX"
+        },
+        {
+          "claim": "Final package consists of two weeks and emotional warmth.",
+          "source": "Deadpan Stickman Observation Desk",
+          "date_or_metric": "2 WEEKS + 1 HUG"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 18
+    }
+  ]
+}

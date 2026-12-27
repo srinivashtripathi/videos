@@ -1,0 +1,1700 @@
+{
+  "video_id": "ds-we-are-like-a-family-overtime",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 80.455,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/ds-we-are-like-a-family-overtime/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 15.174,
+      "duration_sec": 15.174,
+      "narration": "Day one, they hand you a lanyard and a slogan: we're like a family here. Nobody explains the family tree. You just get assigned a role, usually 'the one who stays late,' and a printer that only respects authority, not deadlines.",
+      "segments": [
+        {
+          "text": "Day one they hand you a lanyard and a slogan. We're like a family here. Nobody explains the family",
+          "start": 0.0,
+          "end": 6.3,
+          "global_start": 0.0,
+          "global_end": 6.3
+        },
+        {
+          "text": "tree. You just get assigned a role, usually the one who stays late and a printer that only",
+          "start": 6.3,
+          "end": 12.18,
+          "global_start": 6.3,
+          "global_end": 12.18
+        },
+        {
+          "text": "respects authority, not deadlines.",
+          "start": 12.18,
+          "end": 14.28,
+          "global_start": 12.18,
+          "global_end": 14.28
+        }
+      ],
+      "words": [
+        {
+          "word": "Day",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 0.0,
+          "global_end": 0.18
+        },
+        {
+          "word": "one",
+          "start": 0.18,
+          "end": 0.42,
+          "global_start": 0.18,
+          "global_end": 0.42
+        },
+        {
+          "word": "they",
+          "start": 0.42,
+          "end": 0.64,
+          "global_start": 0.42,
+          "global_end": 0.64
+        },
+        {
+          "word": "hand",
+          "start": 0.64,
+          "end": 0.9,
+          "global_start": 0.64,
+          "global_end": 0.9
+        },
+        {
+          "word": "you",
+          "start": 0.9,
+          "end": 1.12,
+          "global_start": 0.9,
+          "global_end": 1.12
+        },
+        {
+          "word": "a",
+          "start": 1.12,
+          "end": 1.22,
+          "global_start": 1.12,
+          "global_end": 1.22
+        },
+        {
+          "word": "lanyard",
+          "start": 1.22,
+          "end": 1.84,
+          "global_start": 1.22,
+          "global_end": 1.84
+        },
+        {
+          "word": "and",
+          "start": 1.84,
+          "end": 2.02,
+          "global_start": 1.84,
+          "global_end": 2.02
+        },
+        {
+          "word": "a",
+          "start": 2.02,
+          "end": 2.12,
+          "global_start": 2.02,
+          "global_end": 2.12
+        },
+        {
+          "word": "slogan.",
+          "start": 2.12,
+          "end": 2.4,
+          "global_start": 2.12,
+          "global_end": 2.4
+        },
+        {
+          "word": "We're",
+          "start": 3.06,
+          "end": 3.08,
+          "global_start": 3.06,
+          "global_end": 3.08
+        },
+        {
+          "word": "like",
+          "start": 3.08,
+          "end": 3.2,
+          "global_start": 3.08,
+          "global_end": 3.2
+        },
+        {
+          "word": "a",
+          "start": 3.2,
+          "end": 3.32,
+          "global_start": 3.2,
+          "global_end": 3.32
+        },
+        {
+          "word": "family",
+          "start": 3.32,
+          "end": 3.74,
+          "global_start": 3.32,
+          "global_end": 3.74
+        },
+        {
+          "word": "here.",
+          "start": 3.74,
+          "end": 4.12,
+          "global_start": 3.74,
+          "global_end": 4.12
+        },
+        {
+          "word": "Nobody",
+          "start": 4.78,
+          "end": 4.98,
+          "global_start": 4.78,
+          "global_end": 4.98
+        },
+        {
+          "word": "explains",
+          "start": 4.98,
+          "end": 5.6,
+          "global_start": 4.98,
+          "global_end": 5.6
+        },
+        {
+          "word": "the",
+          "start": 5.6,
+          "end": 5.96,
+          "global_start": 5.6,
+          "global_end": 5.96
+        },
+        {
+          "word": "family",
+          "start": 5.96,
+          "end": 6.3,
+          "global_start": 5.96,
+          "global_end": 6.3
+        },
+        {
+          "word": "tree.",
+          "start": 6.3,
+          "end": 6.66,
+          "global_start": 6.3,
+          "global_end": 6.66
+        },
+        {
+          "word": "You",
+          "start": 7.4,
+          "end": 7.54,
+          "global_start": 7.4,
+          "global_end": 7.54
+        },
+        {
+          "word": "just",
+          "start": 7.54,
+          "end": 7.74,
+          "global_start": 7.54,
+          "global_end": 7.74
+        },
+        {
+          "word": "get",
+          "start": 7.74,
+          "end": 7.92,
+          "global_start": 7.74,
+          "global_end": 7.92
+        },
+        {
+          "word": "assigned",
+          "start": 7.92,
+          "end": 8.26,
+          "global_start": 7.92,
+          "global_end": 8.26
+        },
+        {
+          "word": "a",
+          "start": 8.26,
+          "end": 8.54,
+          "global_start": 8.26,
+          "global_end": 8.54
+        },
+        {
+          "word": "role,",
+          "start": 8.54,
+          "end": 8.8,
+          "global_start": 8.54,
+          "global_end": 8.8
+        },
+        {
+          "word": "usually",
+          "start": 9.24,
+          "end": 9.46,
+          "global_start": 9.24,
+          "global_end": 9.46
+        },
+        {
+          "word": "the",
+          "start": 9.46,
+          "end": 9.76,
+          "global_start": 9.46,
+          "global_end": 9.76
+        },
+        {
+          "word": "one",
+          "start": 9.76,
+          "end": 9.92,
+          "global_start": 9.76,
+          "global_end": 9.92
+        },
+        {
+          "word": "who",
+          "start": 9.92,
+          "end": 10.04,
+          "global_start": 9.92,
+          "global_end": 10.04
+        },
+        {
+          "word": "stays",
+          "start": 10.04,
+          "end": 10.26,
+          "global_start": 10.04,
+          "global_end": 10.26
+        },
+        {
+          "word": "late",
+          "start": 10.26,
+          "end": 10.64,
+          "global_start": 10.26,
+          "global_end": 10.64
+        },
+        {
+          "word": "and",
+          "start": 10.64,
+          "end": 11.3,
+          "global_start": 10.64,
+          "global_end": 11.3
+        },
+        {
+          "word": "a",
+          "start": 11.3,
+          "end": 11.38,
+          "global_start": 11.3,
+          "global_end": 11.38
+        },
+        {
+          "word": "printer",
+          "start": 11.38,
+          "end": 11.58,
+          "global_start": 11.38,
+          "global_end": 11.58
+        },
+        {
+          "word": "that",
+          "start": 11.58,
+          "end": 11.94,
+          "global_start": 11.58,
+          "global_end": 11.94
+        },
+        {
+          "word": "only",
+          "start": 11.94,
+          "end": 12.18,
+          "global_start": 11.94,
+          "global_end": 12.18
+        },
+        {
+          "word": "respects",
+          "start": 12.18,
+          "end": 12.7,
+          "global_start": 12.18,
+          "global_end": 12.7
+        },
+        {
+          "word": "authority,",
+          "start": 12.7,
+          "end": 13.26,
+          "global_start": 12.7,
+          "global_end": 13.26
+        },
+        {
+          "word": "not",
+          "start": 13.78,
+          "end": 13.98,
+          "global_start": 13.78,
+          "global_end": 13.98
+        },
+        {
+          "word": "deadlines.",
+          "start": 13.98,
+          "end": 14.28,
+          "global_start": 13.98,
+          "global_end": 14.28
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/ds-we-are-like-a-family-overtime/scene_2.wav",
+      "start_sec": 15.174,
+      "end_sec": 31.18,
+      "duration_sec": 16.006,
+      "narration": "Family perks include a Friday pizza party: one lukewarm slice, four employees, one cardboard box. Meanwhile the fridge has a sticky note that says 'thanks for everything you're doing' and never says what you're doing, when, or why.",
+      "segments": [
+        {
+          "text": "Family perks include a Friday pizza party,",
+          "start": 0.0,
+          "end": 2.52,
+          "global_start": 15.174,
+          "global_end": 17.694
+        },
+        {
+          "text": "one lukewarm slice, four employees, one cardboard box.",
+          "start": 3.24,
+          "end": 7.46,
+          "global_start": 18.414,
+          "global_end": 22.634
+        },
+        {
+          "text": "Meanwhile, the fridge has a sticky note",
+          "start": 8.58,
+          "end": 10.32,
+          "global_start": 23.754,
+          "global_end": 25.494
+        },
+        {
+          "text": "that says thanks for everything you're doing",
+          "start": 10.32,
+          "end": 12.58,
+          "global_start": 25.494,
+          "global_end": 27.754
+        },
+        {
+          "text": "and never says what you're doing, when or why.",
+          "start": 12.58,
+          "end": 15.5,
+          "global_start": 27.754,
+          "global_end": 30.674
+        }
+      ],
+      "words": [
+        {
+          "word": "Family",
+          "start": 0.0,
+          "end": 0.34,
+          "global_start": 15.174,
+          "global_end": 15.514
+        },
+        {
+          "word": "perks",
+          "start": 0.34,
+          "end": 0.64,
+          "global_start": 15.514,
+          "global_end": 15.814
+        },
+        {
+          "word": "include",
+          "start": 0.64,
+          "end": 1.1,
+          "global_start": 15.814,
+          "global_end": 16.274
+        },
+        {
+          "word": "a",
+          "start": 1.1,
+          "end": 1.32,
+          "global_start": 16.274,
+          "global_end": 16.494
+        },
+        {
+          "word": "Friday",
+          "start": 1.32,
+          "end": 1.66,
+          "global_start": 16.494,
+          "global_end": 16.834
+        },
+        {
+          "word": "pizza",
+          "start": 1.66,
+          "end": 2.0,
+          "global_start": 16.834,
+          "global_end": 17.174
+        },
+        {
+          "word": "party,",
+          "start": 2.0,
+          "end": 2.52,
+          "global_start": 17.174,
+          "global_end": 17.694
+        },
+        {
+          "word": "one",
+          "start": 3.24,
+          "end": 3.28,
+          "global_start": 18.414,
+          "global_end": 18.454
+        },
+        {
+          "word": "lukewarm",
+          "start": 3.28,
+          "end": 3.88,
+          "global_start": 18.454,
+          "global_end": 19.054
+        },
+        {
+          "word": "slice,",
+          "start": 3.88,
+          "end": 4.18,
+          "global_start": 19.054,
+          "global_end": 19.354
+        },
+        {
+          "word": "four",
+          "start": 4.84,
+          "end": 4.92,
+          "global_start": 20.014,
+          "global_end": 20.094
+        },
+        {
+          "word": "employees,",
+          "start": 4.92,
+          "end": 5.32,
+          "global_start": 20.094,
+          "global_end": 20.494
+        },
+        {
+          "word": "one",
+          "start": 6.26,
+          "end": 6.44,
+          "global_start": 21.434,
+          "global_end": 21.614
+        },
+        {
+          "word": "cardboard",
+          "start": 6.44,
+          "end": 6.82,
+          "global_start": 21.614,
+          "global_end": 21.994
+        },
+        {
+          "word": "box.",
+          "start": 6.82,
+          "end": 7.46,
+          "global_start": 21.994,
+          "global_end": 22.634
+        },
+        {
+          "word": "Meanwhile,",
+          "start": 8.58,
+          "end": 8.59,
+          "global_start": 23.754,
+          "global_end": 23.764
+        },
+        {
+          "word": "the",
+          "start": 8.92,
+          "end": 9.04,
+          "global_start": 24.094,
+          "global_end": 24.214
+        },
+        {
+          "word": "fridge",
+          "start": 9.04,
+          "end": 9.24,
+          "global_start": 24.214,
+          "global_end": 24.414
+        },
+        {
+          "word": "has",
+          "start": 9.24,
+          "end": 9.6,
+          "global_start": 24.414,
+          "global_end": 24.774
+        },
+        {
+          "word": "a",
+          "start": 9.6,
+          "end": 9.72,
+          "global_start": 24.774,
+          "global_end": 24.894
+        },
+        {
+          "word": "sticky",
+          "start": 9.72,
+          "end": 9.96,
+          "global_start": 24.894,
+          "global_end": 25.134
+        },
+        {
+          "word": "note",
+          "start": 9.96,
+          "end": 10.32,
+          "global_start": 25.134,
+          "global_end": 25.494
+        },
+        {
+          "word": "that",
+          "start": 10.32,
+          "end": 10.56,
+          "global_start": 25.494,
+          "global_end": 25.734
+        },
+        {
+          "word": "says",
+          "start": 10.56,
+          "end": 10.78,
+          "global_start": 25.734,
+          "global_end": 25.954
+        },
+        {
+          "word": "thanks",
+          "start": 10.78,
+          "end": 11.28,
+          "global_start": 25.954,
+          "global_end": 26.454
+        },
+        {
+          "word": "for",
+          "start": 11.28,
+          "end": 11.48,
+          "global_start": 26.454,
+          "global_end": 26.654
+        },
+        {
+          "word": "everything",
+          "start": 11.48,
+          "end": 11.82,
+          "global_start": 26.654,
+          "global_end": 26.994
+        },
+        {
+          "word": "you're",
+          "start": 11.82,
+          "end": 12.2,
+          "global_start": 26.994,
+          "global_end": 27.374
+        },
+        {
+          "word": "doing",
+          "start": 12.2,
+          "end": 12.58,
+          "global_start": 27.374,
+          "global_end": 27.754
+        },
+        {
+          "word": "and",
+          "start": 12.58,
+          "end": 13.14,
+          "global_start": 27.754,
+          "global_end": 28.314
+        },
+        {
+          "word": "never",
+          "start": 13.14,
+          "end": 13.34,
+          "global_start": 28.314,
+          "global_end": 28.514
+        },
+        {
+          "word": "says",
+          "start": 13.34,
+          "end": 13.64,
+          "global_start": 28.514,
+          "global_end": 28.814
+        },
+        {
+          "word": "what",
+          "start": 13.64,
+          "end": 13.92,
+          "global_start": 28.814,
+          "global_end": 29.094
+        },
+        {
+          "word": "you're",
+          "start": 13.92,
+          "end": 14.06,
+          "global_start": 29.094,
+          "global_end": 29.234
+        },
+        {
+          "word": "doing,",
+          "start": 14.06,
+          "end": 14.38,
+          "global_start": 29.234,
+          "global_end": 29.554
+        },
+        {
+          "word": "when",
+          "start": 14.66,
+          "end": 14.7,
+          "global_start": 29.834,
+          "global_end": 29.874
+        },
+        {
+          "word": "or",
+          "start": 14.7,
+          "end": 15.14,
+          "global_start": 29.874,
+          "global_end": 30.314
+        },
+        {
+          "word": "why.",
+          "start": 15.14,
+          "end": 15.5,
+          "global_start": 30.314,
+          "global_end": 30.674
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/ds-we-are-like-a-family-overtime/scene_3.wav",
+      "start_sec": 31.18,
+      "end_sec": 47.783,
+      "duration_sec": 16.603,
+      "narration": "Then Sunday arrives. Your manager posts a rocket emoji and the word 'quick thing.' The quick thing takes nine hours. You reply 'no problem' at 1 a.m., because in a family you don't bill anyone, you just bleed quietly into the group chat.",
+      "segments": [
+        {
+          "text": "Then Sunday arrives.",
+          "start": 0.0,
+          "end": 0.86,
+          "global_start": 31.18,
+          "global_end": 32.04
+        },
+        {
+          "text": "Your manager posts a rocket emoji and the word quick thing.",
+          "start": 1.94,
+          "end": 5.24,
+          "global_start": 33.12,
+          "global_end": 36.42
+        },
+        {
+          "text": "The quick thing takes nine hours.",
+          "start": 5.86,
+          "end": 7.52,
+          "global_start": 37.04,
+          "global_end": 38.7
+        },
+        {
+          "text": "You reply no problem at 1 a.",
+          "start": 8.26,
+          "end": 10.16,
+          "global_start": 39.44,
+          "global_end": 41.34
+        },
+        {
+          "text": "M, because in a family you don't bill anyone,",
+          "start": 10.54,
+          "end": 13.44,
+          "global_start": 41.72,
+          "global_end": 44.62
+        },
+        {
+          "text": "you just bleed quietly into the group chat.",
+          "start": 13.86,
+          "end": 16.02,
+          "global_start": 45.04,
+          "global_end": 47.2
+        }
+      ],
+      "words": [
+        {
+          "word": "Then",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 31.18,
+          "global_end": 31.34
+        },
+        {
+          "word": "Sunday",
+          "start": 0.16,
+          "end": 0.4,
+          "global_start": 31.34,
+          "global_end": 31.58
+        },
+        {
+          "word": "arrives.",
+          "start": 0.4,
+          "end": 0.86,
+          "global_start": 31.58,
+          "global_end": 32.04
+        },
+        {
+          "word": "Your",
+          "start": 1.94,
+          "end": 1.95,
+          "global_start": 33.12,
+          "global_end": 33.13
+        },
+        {
+          "word": "manager",
+          "start": 1.94,
+          "end": 2.3,
+          "global_start": 33.12,
+          "global_end": 33.48
+        },
+        {
+          "word": "posts",
+          "start": 2.3,
+          "end": 2.74,
+          "global_start": 33.48,
+          "global_end": 33.92
+        },
+        {
+          "word": "a",
+          "start": 2.74,
+          "end": 3.04,
+          "global_start": 33.92,
+          "global_end": 34.22
+        },
+        {
+          "word": "rocket",
+          "start": 3.04,
+          "end": 3.34,
+          "global_start": 34.22,
+          "global_end": 34.52
+        },
+        {
+          "word": "emoji",
+          "start": 3.34,
+          "end": 3.74,
+          "global_start": 34.52,
+          "global_end": 34.92
+        },
+        {
+          "word": "and",
+          "start": 3.74,
+          "end": 4.24,
+          "global_start": 34.92,
+          "global_end": 35.42
+        },
+        {
+          "word": "the",
+          "start": 4.24,
+          "end": 4.38,
+          "global_start": 35.42,
+          "global_end": 35.56
+        },
+        {
+          "word": "word",
+          "start": 4.38,
+          "end": 4.62,
+          "global_start": 35.56,
+          "global_end": 35.8
+        },
+        {
+          "word": "quick",
+          "start": 4.62,
+          "end": 4.92,
+          "global_start": 35.8,
+          "global_end": 36.1
+        },
+        {
+          "word": "thing.",
+          "start": 4.92,
+          "end": 5.24,
+          "global_start": 36.1,
+          "global_end": 36.42
+        },
+        {
+          "word": "The",
+          "start": 5.86,
+          "end": 5.96,
+          "global_start": 37.04,
+          "global_end": 37.14
+        },
+        {
+          "word": "quick",
+          "start": 5.96,
+          "end": 6.12,
+          "global_start": 37.14,
+          "global_end": 37.3
+        },
+        {
+          "word": "thing",
+          "start": 6.12,
+          "end": 6.44,
+          "global_start": 37.3,
+          "global_end": 37.62
+        },
+        {
+          "word": "takes",
+          "start": 6.44,
+          "end": 6.68,
+          "global_start": 37.62,
+          "global_end": 37.86
+        },
+        {
+          "word": "nine",
+          "start": 6.68,
+          "end": 7.02,
+          "global_start": 37.86,
+          "global_end": 38.2
+        },
+        {
+          "word": "hours.",
+          "start": 7.02,
+          "end": 7.52,
+          "global_start": 38.2,
+          "global_end": 38.7
+        },
+        {
+          "word": "You",
+          "start": 8.26,
+          "end": 8.32,
+          "global_start": 39.44,
+          "global_end": 39.5
+        },
+        {
+          "word": "reply",
+          "start": 8.32,
+          "end": 8.5,
+          "global_start": 39.5,
+          "global_end": 39.68
+        },
+        {
+          "word": "no",
+          "start": 8.5,
+          "end": 8.96,
+          "global_start": 39.68,
+          "global_end": 40.14
+        },
+        {
+          "word": "problem",
+          "start": 8.96,
+          "end": 9.44,
+          "global_start": 40.14,
+          "global_end": 40.62
+        },
+        {
+          "word": "at",
+          "start": 9.44,
+          "end": 9.68,
+          "global_start": 40.62,
+          "global_end": 40.86
+        },
+        {
+          "word": "1",
+          "start": 9.68,
+          "end": 9.88,
+          "global_start": 40.86,
+          "global_end": 41.06
+        },
+        {
+          "word": "a.",
+          "start": 9.88,
+          "end": 10.16,
+          "global_start": 41.06,
+          "global_end": 41.34
+        },
+        {
+          "word": "M,",
+          "start": 10.54,
+          "end": 11.02,
+          "global_start": 41.72,
+          "global_end": 42.2
+        },
+        {
+          "word": "because",
+          "start": 11.28,
+          "end": 11.68,
+          "global_start": 42.46,
+          "global_end": 42.86
+        },
+        {
+          "word": "in",
+          "start": 11.68,
+          "end": 11.96,
+          "global_start": 42.86,
+          "global_end": 43.14
+        },
+        {
+          "word": "a",
+          "start": 11.96,
+          "end": 12.04,
+          "global_start": 43.14,
+          "global_end": 43.22
+        },
+        {
+          "word": "family",
+          "start": 12.04,
+          "end": 12.42,
+          "global_start": 43.22,
+          "global_end": 43.6
+        },
+        {
+          "word": "you",
+          "start": 12.42,
+          "end": 12.7,
+          "global_start": 43.6,
+          "global_end": 43.88
+        },
+        {
+          "word": "don't",
+          "start": 12.7,
+          "end": 12.9,
+          "global_start": 43.88,
+          "global_end": 44.08
+        },
+        {
+          "word": "bill",
+          "start": 12.9,
+          "end": 13.02,
+          "global_start": 44.08,
+          "global_end": 44.2
+        },
+        {
+          "word": "anyone,",
+          "start": 13.02,
+          "end": 13.44,
+          "global_start": 44.2,
+          "global_end": 44.62
+        },
+        {
+          "word": "you",
+          "start": 13.86,
+          "end": 13.94,
+          "global_start": 45.04,
+          "global_end": 45.12
+        },
+        {
+          "word": "just",
+          "start": 13.94,
+          "end": 14.16,
+          "global_start": 45.12,
+          "global_end": 45.34
+        },
+        {
+          "word": "bleed",
+          "start": 14.16,
+          "end": 14.44,
+          "global_start": 45.34,
+          "global_end": 45.62
+        },
+        {
+          "word": "quietly",
+          "start": 14.44,
+          "end": 14.94,
+          "global_start": 45.62,
+          "global_end": 46.12
+        },
+        {
+          "word": "into",
+          "start": 14.94,
+          "end": 15.42,
+          "global_start": 46.12,
+          "global_end": 46.6
+        },
+        {
+          "word": "the",
+          "start": 15.42,
+          "end": 15.56,
+          "global_start": 46.6,
+          "global_end": 46.74
+        },
+        {
+          "word": "group",
+          "start": 15.56,
+          "end": 15.76,
+          "global_start": 46.74,
+          "global_end": 46.94
+        },
+        {
+          "word": "chat.",
+          "start": 15.76,
+          "end": 16.02,
+          "global_start": 46.94,
+          "global_end": 47.2
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/ds-we-are-like-a-family-overtime/scene_4.wav",
+      "start_sec": 47.783,
+      "end_sec": 64.727,
+      "duration_sec": 16.944,
+      "narration": "Here's the math nobody frames. Divide your salary by every hour you actually worked, including the ones you 'checked briefly' from bed. The number lands somewhere near a vending machine sandwich. Family doesn't do benefits, though. Family does exposure.",
+      "segments": [
+        {
+          "text": "Here's the math nobody frames.",
+          "start": 0.0,
+          "end": 1.76,
+          "global_start": 47.783,
+          "global_end": 49.543
+        },
+        {
+          "text": "Divide your salary by every hour you actually worked,",
+          "start": 2.62,
+          "end": 5.5,
+          "global_start": 50.403,
+          "global_end": 53.283
+        },
+        {
+          "text": "including the ones you checked briefly from bed.",
+          "start": 5.9,
+          "end": 8.32,
+          "global_start": 53.683,
+          "global_end": 56.103
+        },
+        {
+          "text": "The number lands somewhere near a vending machine sandwich.",
+          "start": 9.1,
+          "end": 12.02,
+          "global_start": 56.883,
+          "global_end": 59.803
+        },
+        {
+          "text": "Family doesn't do benefits though.",
+          "start": 12.86,
+          "end": 14.6,
+          "global_start": 60.643,
+          "global_end": 62.383
+        },
+        {
+          "text": "Family does exposure.",
+          "start": 15.34,
+          "end": 16.22,
+          "global_start": 63.123,
+          "global_end": 64.003
+        }
+      ],
+      "words": [
+        {
+          "word": "Here's",
+          "start": 0.0,
+          "end": 0.26,
+          "global_start": 47.783,
+          "global_end": 48.043
+        },
+        {
+          "word": "the",
+          "start": 0.26,
+          "end": 0.38,
+          "global_start": 48.043,
+          "global_end": 48.163
+        },
+        {
+          "word": "math",
+          "start": 0.38,
+          "end": 0.68,
+          "global_start": 48.163,
+          "global_end": 48.463
+        },
+        {
+          "word": "nobody",
+          "start": 0.68,
+          "end": 1.12,
+          "global_start": 48.463,
+          "global_end": 48.903
+        },
+        {
+          "word": "frames.",
+          "start": 1.12,
+          "end": 1.76,
+          "global_start": 48.903,
+          "global_end": 49.543
+        },
+        {
+          "word": "Divide",
+          "start": 2.62,
+          "end": 2.72,
+          "global_start": 50.403,
+          "global_end": 50.503
+        },
+        {
+          "word": "your",
+          "start": 2.72,
+          "end": 3.06,
+          "global_start": 50.503,
+          "global_end": 50.843
+        },
+        {
+          "word": "salary",
+          "start": 3.06,
+          "end": 3.38,
+          "global_start": 50.843,
+          "global_end": 51.163
+        },
+        {
+          "word": "by",
+          "start": 3.38,
+          "end": 3.78,
+          "global_start": 51.163,
+          "global_end": 51.563
+        },
+        {
+          "word": "every",
+          "start": 3.78,
+          "end": 4.02,
+          "global_start": 51.563,
+          "global_end": 51.803
+        },
+        {
+          "word": "hour",
+          "start": 4.02,
+          "end": 4.5,
+          "global_start": 51.803,
+          "global_end": 52.283
+        },
+        {
+          "word": "you",
+          "start": 4.5,
+          "end": 4.72,
+          "global_start": 52.283,
+          "global_end": 52.503
+        },
+        {
+          "word": "actually",
+          "start": 4.72,
+          "end": 5.06,
+          "global_start": 52.503,
+          "global_end": 52.843
+        },
+        {
+          "word": "worked,",
+          "start": 5.06,
+          "end": 5.5,
+          "global_start": 52.843,
+          "global_end": 53.283
+        },
+        {
+          "word": "including",
+          "start": 5.9,
+          "end": 6.3,
+          "global_start": 53.683,
+          "global_end": 54.083
+        },
+        {
+          "word": "the",
+          "start": 6.3,
+          "end": 6.62,
+          "global_start": 54.083,
+          "global_end": 54.403
+        },
+        {
+          "word": "ones",
+          "start": 6.62,
+          "end": 6.8,
+          "global_start": 54.403,
+          "global_end": 54.583
+        },
+        {
+          "word": "you",
+          "start": 6.8,
+          "end": 7.0,
+          "global_start": 54.583,
+          "global_end": 54.783
+        },
+        {
+          "word": "checked",
+          "start": 7.0,
+          "end": 7.26,
+          "global_start": 54.783,
+          "global_end": 55.043
+        },
+        {
+          "word": "briefly",
+          "start": 7.26,
+          "end": 7.64,
+          "global_start": 55.043,
+          "global_end": 55.423
+        },
+        {
+          "word": "from",
+          "start": 7.64,
+          "end": 8.08,
+          "global_start": 55.423,
+          "global_end": 55.863
+        },
+        {
+          "word": "bed.",
+          "start": 8.08,
+          "end": 8.32,
+          "global_start": 55.863,
+          "global_end": 56.103
+        },
+        {
+          "word": "The",
+          "start": 9.1,
+          "end": 9.16,
+          "global_start": 56.883,
+          "global_end": 56.943
+        },
+        {
+          "word": "number",
+          "start": 9.16,
+          "end": 9.4,
+          "global_start": 56.943,
+          "global_end": 57.183
+        },
+        {
+          "word": "lands",
+          "start": 9.4,
+          "end": 9.74,
+          "global_start": 57.183,
+          "global_end": 57.523
+        },
+        {
+          "word": "somewhere",
+          "start": 9.74,
+          "end": 10.12,
+          "global_start": 57.523,
+          "global_end": 57.903
+        },
+        {
+          "word": "near",
+          "start": 10.12,
+          "end": 10.5,
+          "global_start": 57.903,
+          "global_end": 58.283
+        },
+        {
+          "word": "a",
+          "start": 10.5,
+          "end": 10.72,
+          "global_start": 58.283,
+          "global_end": 58.503
+        },
+        {
+          "word": "vending",
+          "start": 10.72,
+          "end": 10.96,
+          "global_start": 58.503,
+          "global_end": 58.743
+        },
+        {
+          "word": "machine",
+          "start": 10.96,
+          "end": 11.62,
+          "global_start": 58.743,
+          "global_end": 59.403
+        },
+        {
+          "word": "sandwich.",
+          "start": 11.62,
+          "end": 12.02,
+          "global_start": 59.403,
+          "global_end": 59.803
+        },
+        {
+          "word": "Family",
+          "start": 12.86,
+          "end": 13.08,
+          "global_start": 60.643,
+          "global_end": 60.863
+        },
+        {
+          "word": "doesn't",
+          "start": 13.08,
+          "end": 13.62,
+          "global_start": 60.863,
+          "global_end": 61.403
+        },
+        {
+          "word": "do",
+          "start": 13.62,
+          "end": 13.76,
+          "global_start": 61.403,
+          "global_end": 61.543
+        },
+        {
+          "word": "benefits",
+          "start": 13.76,
+          "end": 14.12,
+          "global_start": 61.543,
+          "global_end": 61.903
+        },
+        {
+          "word": "though.",
+          "start": 14.12,
+          "end": 14.6,
+          "global_start": 61.903,
+          "global_end": 62.383
+        },
+        {
+          "word": "Family",
+          "start": 15.34,
+          "end": 15.35,
+          "global_start": 63.123,
+          "global_end": 63.133
+        },
+        {
+          "word": "does",
+          "start": 15.34,
+          "end": 15.74,
+          "global_start": 63.123,
+          "global_end": 63.523
+        },
+        {
+          "word": "exposure.",
+          "start": 15.74,
+          "end": 16.22,
+          "global_start": 63.523,
+          "global_end": 64.003
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/ds-we-are-like-a-family-overtime/scene_5.wav",
+      "start_sec": 64.727,
+      "end_sec": 80.455,
+      "duration_sec": 15.728,
+      "narration": "Then the family restructures. Same slogan, new pizza, your chair in a box. On your last day they call you 'part of the furniture.' The furniture gets a LinkedIn recommendation and a paper plate. You get severance: two weeks and a group hug.",
+      "segments": [
+        {
+          "text": "Then the family restructures.",
+          "start": 0.0,
+          "end": 1.4,
+          "global_start": 64.727,
+          "global_end": 66.127
+        },
+        {
+          "text": "Same slogan, new pizza, your chair in a box.",
+          "start": 2.04,
+          "end": 4.92,
+          "global_start": 66.767,
+          "global_end": 69.647
+        },
+        {
+          "text": "On your last day they call you part of the furniture.",
+          "start": 5.6,
+          "end": 7.88,
+          "global_start": 70.327,
+          "global_end": 72.607
+        },
+        {
+          "text": "The furniture gets a linked in recommendation",
+          "start": 8.74,
+          "end": 10.66,
+          "global_start": 73.467,
+          "global_end": 75.387
+        },
+        {
+          "text": "and a paper plate.",
+          "start": 11.2,
+          "end": 11.96,
+          "global_start": 75.927,
+          "global_end": 76.687
+        },
+        {
+          "text": "You get severance, two weeks in a group hug.",
+          "start": 12.68,
+          "end": 15.18,
+          "global_start": 77.407,
+          "global_end": 79.907
+        }
+      ],
+      "words": [
+        {
+          "word": "Then",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 64.727,
+          "global_end": 64.867
+        },
+        {
+          "word": "the",
+          "start": 0.14,
+          "end": 0.26,
+          "global_start": 64.867,
+          "global_end": 64.987
+        },
+        {
+          "word": "family",
+          "start": 0.26,
+          "end": 0.64,
+          "global_start": 64.987,
+          "global_end": 65.367
+        },
+        {
+          "word": "restructures.",
+          "start": 0.64,
+          "end": 1.4,
+          "global_start": 65.367,
+          "global_end": 66.127
+        },
+        {
+          "word": "Same",
+          "start": 2.04,
+          "end": 2.26,
+          "global_start": 66.767,
+          "global_end": 66.987
+        },
+        {
+          "word": "slogan,",
+          "start": 2.26,
+          "end": 2.76,
+          "global_start": 66.987,
+          "global_end": 67.487
+        },
+        {
+          "word": "new",
+          "start": 2.8,
+          "end": 3.2,
+          "global_start": 67.527,
+          "global_end": 67.927
+        },
+        {
+          "word": "pizza,",
+          "start": 3.2,
+          "end": 3.54,
+          "global_start": 67.927,
+          "global_end": 68.267
+        },
+        {
+          "word": "your",
+          "start": 3.82,
+          "end": 3.9,
+          "global_start": 68.547,
+          "global_end": 68.627
+        },
+        {
+          "word": "chair",
+          "start": 3.9,
+          "end": 4.26,
+          "global_start": 68.627,
+          "global_end": 68.987
+        },
+        {
+          "word": "in",
+          "start": 4.26,
+          "end": 4.56,
+          "global_start": 68.987,
+          "global_end": 69.287
+        },
+        {
+          "word": "a",
+          "start": 4.56,
+          "end": 4.62,
+          "global_start": 69.287,
+          "global_end": 69.347
+        },
+        {
+          "word": "box.",
+          "start": 4.62,
+          "end": 4.92,
+          "global_start": 69.347,
+          "global_end": 69.647
+        },
+        {
+          "word": "On",
+          "start": 5.6,
+          "end": 5.76,
+          "global_start": 70.327,
+          "global_end": 70.487
+        },
+        {
+          "word": "your",
+          "start": 5.76,
+          "end": 5.86,
+          "global_start": 70.487,
+          "global_end": 70.587
+        },
+        {
+          "word": "last",
+          "start": 5.86,
+          "end": 6.1,
+          "global_start": 70.587,
+          "global_end": 70.827
+        },
+        {
+          "word": "day",
+          "start": 6.1,
+          "end": 6.44,
+          "global_start": 70.827,
+          "global_end": 71.167
+        },
+        {
+          "word": "they",
+          "start": 6.44,
+          "end": 6.62,
+          "global_start": 71.167,
+          "global_end": 71.347
+        },
+        {
+          "word": "call",
+          "start": 6.62,
+          "end": 6.86,
+          "global_start": 71.347,
+          "global_end": 71.587
+        },
+        {
+          "word": "you",
+          "start": 6.86,
+          "end": 7.1,
+          "global_start": 71.587,
+          "global_end": 71.827
+        },
+        {
+          "word": "part",
+          "start": 7.1,
+          "end": 7.32,
+          "global_start": 71.827,
+          "global_end": 72.047
+        },
+        {
+          "word": "of",
+          "start": 7.32,
+          "end": 7.5,
+          "global_start": 72.047,
+          "global_end": 72.227
+        },
+        {
+          "word": "the",
+          "start": 7.5,
+          "end": 7.6,
+          "global_start": 72.227,
+          "global_end": 72.327
+        },
+        {
+          "word": "furniture.",
+          "start": 7.6,
+          "end": 7.88,
+          "global_start": 72.327,
+          "global_end": 72.607
+        },
+        {
+          "word": "The",
+          "start": 8.74,
+          "end": 8.84,
+          "global_start": 73.467,
+          "global_end": 73.567
+        },
+        {
+          "word": "furniture",
+          "start": 8.84,
+          "end": 9.14,
+          "global_start": 73.567,
+          "global_end": 73.867
+        },
+        {
+          "word": "gets",
+          "start": 9.14,
+          "end": 9.52,
+          "global_start": 73.867,
+          "global_end": 74.247
+        },
+        {
+          "word": "a",
+          "start": 9.52,
+          "end": 9.7,
+          "global_start": 74.247,
+          "global_end": 74.427
+        },
+        {
+          "word": "linked",
+          "start": 9.7,
+          "end": 9.96,
+          "global_start": 74.427,
+          "global_end": 74.687
+        },
+        {
+          "word": "in",
+          "start": 9.96,
+          "end": 10.2,
+          "global_start": 74.687,
+          "global_end": 74.927
+        },
+        {
+          "word": "recommendation",
+          "start": 10.2,
+          "end": 10.66,
+          "global_start": 74.927,
+          "global_end": 75.387
+        },
+        {
+          "word": "and",
+          "start": 10.97,
+          "end": 11.24,
+          "global_start": 75.697,
+          "global_end": 75.967
+        },
+        {
+          "word": "a",
+          "start": 11.24,
+          "end": 11.32,
+          "global_start": 75.967,
+          "global_end": 76.047
+        },
+        {
+          "word": "paper",
+          "start": 11.32,
+          "end": 11.52,
+          "global_start": 76.047,
+          "global_end": 76.247
+        },
+        {
+          "word": "plate.",
+          "start": 11.52,
+          "end": 11.96,
+          "global_start": 76.247,
+          "global_end": 76.687
+        },
+        {
+          "word": "You",
+          "start": 12.68,
+          "end": 12.74,
+          "global_start": 77.407,
+          "global_end": 77.467
+        },
+        {
+          "word": "get",
+          "start": 12.74,
+          "end": 12.88,
+          "global_start": 77.467,
+          "global_end": 77.607
+        },
+        {
+          "word": "severance,",
+          "start": 12.88,
+          "end": 13.52,
+          "global_start": 77.607,
+          "global_end": 78.247
+        },
+        {
+          "word": "two",
+          "start": 13.82,
+          "end": 14.02,
+          "global_start": 78.547,
+          "global_end": 78.747
+        },
+        {
+          "word": "weeks",
+          "start": 14.02,
+          "end": 14.32,
+          "global_start": 78.747,
+          "global_end": 79.047
+        },
+        {
+          "word": "in",
+          "start": 14.32,
+          "end": 14.64,
+          "global_start": 79.047,
+          "global_end": 79.367
+        },
+        {
+          "word": "a",
+          "start": 14.64,
+          "end": 14.7,
+          "global_start": 79.367,
+          "global_end": 79.427
+        },
+        {
+          "word": "group",
+          "start": 14.7,
+          "end": 14.9,
+          "global_start": 79.427,
+          "global_end": 79.627
+        },
+        {
+          "word": "hug.",
+          "start": 14.9,
+          "end": 15.18,
+          "global_start": 79.627,
+          "global_end": 79.907
+        }
+      ]
+    }
+  ]
+}
