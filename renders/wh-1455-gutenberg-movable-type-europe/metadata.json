@@ -1,0 +1,144 @@
+{
+  "video_id": "wh-1455-gutenberg-movable-type-europe",
+  "topic": "1455 Mainz: How Metal Movable Type Transformed Information Across Europe",
+  "category": "world_history",
+  "category_label": "World History",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 90,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-27T02:52:44.561Z",
+  "updated_at": "2026-12-27T02:58:37Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "neutrality_required": true,
+  "verification_summary": {
+    "total_scenes": 6,
+    "verified_count": 6,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "1455 Mainz: How Metal Movable Type Transformed Information Across Europe",
+    "description": "In the year 1450, producing a single complete manuscript Bible by hand in Europe took a trained monastic scribe roughly twelve to eighteen months. Prepared sheepskin vellum for one large folio could consume the hides of over 170 calves. Historians estimate that all of Europe\u2019s libraries combined held only tens of thousands of handwritten books.\n\nCategory: World History\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldHistory #HistoryDocumentary #EngineeringHistory #Archives",
+    "tags": [
+      "Shorts",
+      "YouTube Shorts",
+      "world history",
+      "historical documentary",
+      "engineering history",
+      "archival history",
+      "civilization",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#WorldHistory",
+      "#HistoryDocumentary",
+      "#EngineeringHistory",
+      "#Archives"
+    ],
+    "categoryId": "27"
+  },
+  "title": "1455 Mainz: How Metal Movable Type Transformed Information Across Europe",
+  "description": "In the year 1450, producing a single complete manuscript Bible by hand in Europe took a trained monastic scribe roughly twelve to eighteen months. Prepared sheepskin vellum for one large folio could consume the hides of over 170 calves. Historians estimate that all of Europe\u2019s libraries combined held only tens of thousands of handwritten books.\n\nCategory: World History\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldHistory #HistoryDocumentary #EngineeringHistory #Archives",
+  "tags": [
+    "Shorts",
+    "YouTube Shorts",
+    "world history",
+    "historical documentary",
+    "engineering history",
+    "archival history",
+    "civilization",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#WorldHistory",
+    "#HistoryDocumentary",
+    "#EngineeringHistory",
+    "#Archives"
+  ],
+  "categoryId": "27",
+  "citations_summary": {
+    "total_citations": 6,
+    "verified_scenes": 6,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "British Library & Eisenstein (The Printing Press as an Agent of Change)",
+      "Gutenberg-Museum Mainz & Kapr (Johannes Gutenberg, 1996)",
+      "British Library Printing Collection Notes",
+      "British Library Incunabula Short Title Catalogue (ISTC)",
+      "Eisenstein (The Printing Press as an Agent of Change, 1979)",
+      "British Library & Times Printing Archive (1814)"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Hand-copying a single manuscript Bible circa 1450 required roughly 12-18 months and ~170 calfskins for vellum",
+        "source": "British Library & Eisenstein (The Printing Press as an Agent of Change)",
+        "date_or_metric": "~1450; 12-18 mos; ~170 calfskins"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Gutenberg began mechanical experiments in Strasbourg by 1438 and established his Mainz workshop around 1448",
+        "source": "Gutenberg-Museum Mainz & Kapr (Johannes Gutenberg, 1996)",
+        "date_or_metric": "1438 Strasbourg; ~1448 Mainz"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Linseed-oil and lampblack varnish ink adhered cleanly to cast metal type by 1455",
+        "source": "British Library Printing Collection Notes",
+        "date_or_metric": "~1450-1455 ink formulation"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "By 1500 CE, presses operated in >250 European cities producing ~28,000 recorded incunabula editions",
+        "source": "British Library Incunabula Short Title Catalogue (ISTC)",
+        "date_or_metric": "1462-1500; >250 cities; ~28,000 editions"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "16th-century print standardized astronomical tables and anatomical illustrations across Europe",
+        "source": "Eisenstein (The Printing Press as an Agent of Change, 1979)",
+        "date_or_metric": "16th century CE"
+      },
+      {
+        "scene_id": "scene_6",
+        "claim": "Wooden hand presses derived from 1450s designs dominated European printing until steam presses in 1814",
+        "source": "British Library & Times Printing Archive (1814)",
+        "date_or_metric": "1455-1814"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/wh-1455-gutenberg-movable-type-europe.json",
+    "script_json": "scripts/wh-1455-gutenberg-movable-type-europe.json",
+    "metadata_json": "renders/wh-1455-gutenberg-movable-type-europe/metadata.json",
+    "timestamps": "audio/wh-1455-gutenberg-movable-type-europe/timestamps.json",
+    "shots": "shots/wh-1455-gutenberg-movable-type-europe/shots.json",
+    "raw_dir": "renders/wh-1455-gutenberg-movable-type-europe/raw",
+    "graded_dir": "renders/wh-1455-gutenberg-movable-type-europe/graded",
+    "final_mp4": "renders/wh-1455-gutenberg-movable-type-europe/final.mp4",
+    "captions_srt": "renders/wh-1455-gutenberg-movable-type-europe/captions.srt",
+    "thumbnail_png": "renders/wh-1455-gutenberg-movable-type-europe/thumbnail.png",
+    "qc_report": "renders/wh-1455-gutenberg-movable-type-europe/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/wh-1455-gutenberg-movable-type-europe/qc_report.json",
+    "checked_at": "2026-12-27T02:58:37Z",
+    "duration_sec": 124.583,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  },
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "ba-9n4ppims",
+  "youtube_url": "https://www.youtube.com/watch?v=ba-9n4ppims",
+  "published_at": "2026-12-27T02:58:42Z",
+  "auto_approved_by_qc": true
+}

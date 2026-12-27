@@ -1,0 +1,1881 @@
+{
+  "video_id": "wh-1455-gutenberg-movable-type-europe",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 124.579,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/wh-1455-gutenberg-movable-type-europe/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 18.587,
+      "duration_sec": 18.587,
+      "narration": "In the year 1450, producing a single complete manuscript Bible by hand in Europe took a trained monastic scribe roughly twelve to eighteen months. Prepared sheepskin vellum for one large folio could consume the hides of over 170 calves.",
+      "segments": [
+        {
+          "text": "In the year 1,450, producing a single complete manuscript Bible by hand in Europe took a trained",
+          "start": 0.0,
+          "end": 7.74,
+          "global_start": 0.0,
+          "global_end": 7.74
+        },
+        {
+          "text": "monastic scribe roughly 12 to 18 months.",
+          "start": 7.74,
+          "end": 10.72,
+          "global_start": 7.74,
+          "global_end": 10.72
+        },
+        {
+          "text": "Prepared sheepskin vellum for one large folio could consume the hides of over 170 calves.",
+          "start": 11.62,
+          "end": 17.86,
+          "global_start": 11.62,
+          "global_end": 17.86
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 0.0,
+          "global_end": 0.1
+        },
+        {
+          "word": "the",
+          "start": 0.1,
+          "end": 0.16,
+          "global_start": 0.1,
+          "global_end": 0.16
+        },
+        {
+          "word": "year",
+          "start": 0.16,
+          "end": 0.38,
+          "global_start": 0.16,
+          "global_end": 0.38
+        },
+        {
+          "word": "1",
+          "start": 0.38,
+          "end": 0.7,
+          "global_start": 0.38,
+          "global_end": 0.7
+        },
+        {
+          "word": ",450,",
+          "start": 0.7,
+          "end": 1.78,
+          "global_start": 0.7,
+          "global_end": 1.78
+        },
+        {
+          "word": "producing",
+          "start": 2.62,
+          "end": 3.02,
+          "global_start": 2.62,
+          "global_end": 3.02
+        },
+        {
+          "word": "a",
+          "start": 3.02,
+          "end": 3.36,
+          "global_start": 3.02,
+          "global_end": 3.36
+        },
+        {
+          "word": "single",
+          "start": 3.36,
+          "end": 3.74,
+          "global_start": 3.36,
+          "global_end": 3.74
+        },
+        {
+          "word": "complete",
+          "start": 3.74,
+          "end": 4.22,
+          "global_start": 3.74,
+          "global_end": 4.22
+        },
+        {
+          "word": "manuscript",
+          "start": 4.22,
+          "end": 4.76,
+          "global_start": 4.22,
+          "global_end": 4.76
+        },
+        {
+          "word": "Bible",
+          "start": 4.76,
+          "end": 5.22,
+          "global_start": 4.76,
+          "global_end": 5.22
+        },
+        {
+          "word": "by",
+          "start": 5.22,
+          "end": 5.64,
+          "global_start": 5.22,
+          "global_end": 5.64
+        },
+        {
+          "word": "hand",
+          "start": 5.64,
+          "end": 5.98,
+          "global_start": 5.64,
+          "global_end": 5.98
+        },
+        {
+          "word": "in",
+          "start": 5.98,
+          "end": 6.2,
+          "global_start": 5.98,
+          "global_end": 6.2
+        },
+        {
+          "word": "Europe",
+          "start": 6.2,
+          "end": 6.54,
+          "global_start": 6.2,
+          "global_end": 6.54
+        },
+        {
+          "word": "took",
+          "start": 6.54,
+          "end": 7.22,
+          "global_start": 6.54,
+          "global_end": 7.22
+        },
+        {
+          "word": "a",
+          "start": 7.22,
+          "end": 7.4,
+          "global_start": 7.22,
+          "global_end": 7.4
+        },
+        {
+          "word": "trained",
+          "start": 7.4,
+          "end": 7.74,
+          "global_start": 7.4,
+          "global_end": 7.74
+        },
+        {
+          "word": "monastic",
+          "start": 7.74,
+          "end": 8.42,
+          "global_start": 7.74,
+          "global_end": 8.42
+        },
+        {
+          "word": "scribe",
+          "start": 8.42,
+          "end": 8.98,
+          "global_start": 8.42,
+          "global_end": 8.98
+        },
+        {
+          "word": "roughly",
+          "start": 8.98,
+          "end": 9.34,
+          "global_start": 8.98,
+          "global_end": 9.34
+        },
+        {
+          "word": "12",
+          "start": 9.34,
+          "end": 9.82,
+          "global_start": 9.34,
+          "global_end": 9.82
+        },
+        {
+          "word": "to",
+          "start": 9.82,
+          "end": 10.04,
+          "global_start": 9.82,
+          "global_end": 10.04
+        },
+        {
+          "word": "18",
+          "start": 10.04,
+          "end": 10.36,
+          "global_start": 10.04,
+          "global_end": 10.36
+        },
+        {
+          "word": "months.",
+          "start": 10.36,
+          "end": 10.72,
+          "global_start": 10.36,
+          "global_end": 10.72
+        },
+        {
+          "word": "Prepared",
+          "start": 11.62,
+          "end": 11.98,
+          "global_start": 11.62,
+          "global_end": 11.98
+        },
+        {
+          "word": "sheepskin",
+          "start": 11.98,
+          "end": 12.56,
+          "global_start": 11.98,
+          "global_end": 12.56
+        },
+        {
+          "word": "vellum",
+          "start": 12.56,
+          "end": 12.96,
+          "global_start": 12.56,
+          "global_end": 12.96
+        },
+        {
+          "word": "for",
+          "start": 12.96,
+          "end": 13.12,
+          "global_start": 12.96,
+          "global_end": 13.12
+        },
+        {
+          "word": "one",
+          "start": 13.12,
+          "end": 13.34,
+          "global_start": 13.12,
+          "global_end": 13.34
+        },
+        {
+          "word": "large",
+          "start": 13.34,
+          "end": 13.82,
+          "global_start": 13.34,
+          "global_end": 13.82
+        },
+        {
+          "word": "folio",
+          "start": 13.82,
+          "end": 14.4,
+          "global_start": 13.82,
+          "global_end": 14.4
+        },
+        {
+          "word": "could",
+          "start": 14.4,
+          "end": 14.74,
+          "global_start": 14.4,
+          "global_end": 14.74
+        },
+        {
+          "word": "consume",
+          "start": 14.74,
+          "end": 15.14,
+          "global_start": 14.74,
+          "global_end": 15.14
+        },
+        {
+          "word": "the",
+          "start": 15.14,
+          "end": 15.44,
+          "global_start": 15.14,
+          "global_end": 15.44
+        },
+        {
+          "word": "hides",
+          "start": 15.44,
+          "end": 15.76,
+          "global_start": 15.44,
+          "global_end": 15.76
+        },
+        {
+          "word": "of",
+          "start": 15.76,
+          "end": 16.08,
+          "global_start": 15.76,
+          "global_end": 16.08
+        },
+        {
+          "word": "over",
+          "start": 16.08,
+          "end": 16.32,
+          "global_start": 16.08,
+          "global_end": 16.32
+        },
+        {
+          "word": "170",
+          "start": 16.32,
+          "end": 16.84,
+          "global_start": 16.32,
+          "global_end": 16.84
+        },
+        {
+          "word": "calves.",
+          "start": 16.84,
+          "end": 17.86,
+          "global_start": 16.84,
+          "global_end": 17.86
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/wh-1455-gutenberg-movable-type-europe/scene_2.wav",
+      "start_sec": 18.587,
+      "end_sec": 33.505,
+      "duration_sec": 14.918,
+      "narration": "Trained as a goldsmith and mirror-maker in Mainz, Johannes Gutenberg began experimenting secretly in Strasbourg by 1438 before returning to Mainz around 1448.",
+      "segments": [
+        {
+          "text": "Trained as a goldsmith and mirror maker in mains,",
+          "start": 0.0,
+          "end": 2.9,
+          "global_start": 18.587,
+          "global_end": 21.487
+        },
+        {
+          "text": "Johan's Gutenberg began experimenting secretly",
+          "start": 3.8,
+          "end": 6.32,
+          "global_start": 22.387,
+          "global_end": 24.907
+        },
+        {
+          "text": "in Strasbourg by 1,438, before returning to mains",
+          "start": 6.32,
+          "end": 11.96,
+          "global_start": 24.907,
+          "global_end": 30.547
+        },
+        {
+          "text": "around 1,448.",
+          "start": 11.96,
+          "end": 13.92,
+          "global_start": 30.547,
+          "global_end": 32.507
+        }
+      ],
+      "words": [
+        {
+          "word": "Trained",
+          "start": 0.0,
+          "end": 0.4,
+          "global_start": 18.587,
+          "global_end": 18.987
+        },
+        {
+          "word": "as",
+          "start": 0.4,
+          "end": 0.6,
+          "global_start": 18.987,
+          "global_end": 19.187
+        },
+        {
+          "word": "a",
+          "start": 0.6,
+          "end": 0.74,
+          "global_start": 19.187,
+          "global_end": 19.327
+        },
+        {
+          "word": "goldsmith",
+          "start": 0.74,
+          "end": 1.44,
+          "global_start": 19.327,
+          "global_end": 20.027
+        },
+        {
+          "word": "and",
+          "start": 1.44,
+          "end": 1.74,
+          "global_start": 20.027,
+          "global_end": 20.327
+        },
+        {
+          "word": "mirror",
+          "start": 1.74,
+          "end": 1.96,
+          "global_start": 20.327,
+          "global_end": 20.547
+        },
+        {
+          "word": "maker",
+          "start": 1.96,
+          "end": 2.38,
+          "global_start": 20.547,
+          "global_end": 20.967
+        },
+        {
+          "word": "in",
+          "start": 2.38,
+          "end": 2.64,
+          "global_start": 20.967,
+          "global_end": 21.227
+        },
+        {
+          "word": "mains,",
+          "start": 2.64,
+          "end": 2.9,
+          "global_start": 21.227,
+          "global_end": 21.487
+        },
+        {
+          "word": "Johan's",
+          "start": 3.8,
+          "end": 4.16,
+          "global_start": 22.387,
+          "global_end": 22.747
+        },
+        {
+          "word": "Gutenberg",
+          "start": 4.16,
+          "end": 4.38,
+          "global_start": 22.747,
+          "global_end": 22.967
+        },
+        {
+          "word": "began",
+          "start": 4.38,
+          "end": 5.12,
+          "global_start": 22.967,
+          "global_end": 23.707
+        },
+        {
+          "word": "experimenting",
+          "start": 5.12,
+          "end": 5.94,
+          "global_start": 23.707,
+          "global_end": 24.527
+        },
+        {
+          "word": "secretly",
+          "start": 5.94,
+          "end": 6.32,
+          "global_start": 24.527,
+          "global_end": 24.907
+        },
+        {
+          "word": "in",
+          "start": 6.32,
+          "end": 6.82,
+          "global_start": 24.907,
+          "global_end": 25.407
+        },
+        {
+          "word": "Strasbourg",
+          "start": 6.82,
+          "end": 7.5,
+          "global_start": 25.407,
+          "global_end": 26.087
+        },
+        {
+          "word": "by",
+          "start": 7.5,
+          "end": 8.08,
+          "global_start": 26.087,
+          "global_end": 26.667
+        },
+        {
+          "word": "1",
+          "start": 8.08,
+          "end": 8.38,
+          "global_start": 26.667,
+          "global_end": 26.967
+        },
+        {
+          "word": ",438,",
+          "start": 8.38,
+          "end": 9.48,
+          "global_start": 26.967,
+          "global_end": 28.067
+        },
+        {
+          "word": "before",
+          "start": 10.62,
+          "end": 10.94,
+          "global_start": 29.207,
+          "global_end": 29.527
+        },
+        {
+          "word": "returning",
+          "start": 10.94,
+          "end": 11.44,
+          "global_start": 29.527,
+          "global_end": 30.027
+        },
+        {
+          "word": "to",
+          "start": 11.44,
+          "end": 11.66,
+          "global_start": 30.027,
+          "global_end": 30.247
+        },
+        {
+          "word": "mains",
+          "start": 11.66,
+          "end": 11.96,
+          "global_start": 30.247,
+          "global_end": 30.547
+        },
+        {
+          "word": "around",
+          "start": 11.96,
+          "end": 12.36,
+          "global_start": 30.547,
+          "global_end": 30.947
+        },
+        {
+          "word": "1",
+          "start": 12.36,
+          "end": 12.86,
+          "global_start": 30.947,
+          "global_end": 31.447
+        },
+        {
+          "word": ",448.",
+          "start": 12.86,
+          "end": 13.92,
+          "global_start": 31.447,
+          "global_end": 32.507
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/wh-1455-gutenberg-movable-type-europe/scene_3.wav",
+      "start_sec": 33.505,
+      "end_sec": 54.183,
+      "duration_sec": 20.678,
+      "narration": "Water-based writing inks commonly used by 15th-century scribes beaded up unevenly on polished metal type and smudged damp sheets. Drawing on Flemish oil painting recipes, Gutenberg\u2019s workshop boiled linseed oil, walnut oil, turpentine, and lampblack soot into a viscous varnish ink.",
+      "segments": [
+        {
+          "text": "Water-based riding inks commonly used by 15th century scribes",
+          "start": 0.0,
+          "end": 3.98,
+          "global_start": 33.505,
+          "global_end": 37.485
+        },
+        {
+          "text": "beat it up unevenly on polished metal type and smudged damp sheets.",
+          "start": 3.98,
+          "end": 8.16,
+          "global_start": 37.485,
+          "global_end": 41.665
+        },
+        {
+          "text": "Drawing on Flemish oil painting recipes,",
+          "start": 8.98,
+          "end": 11.32,
+          "global_start": 42.485,
+          "global_end": 44.825
+        },
+        {
+          "text": "Gutenberg's workshop boiled linseed oil, walnut oil,",
+          "start": 12.22,
+          "end": 15.84,
+          "global_start": 45.725,
+          "global_end": 49.345
+        },
+        {
+          "text": "turpentine and lamp black",
+          "start": 16.6,
+          "end": 17.98,
+          "global_start": 50.105,
+          "global_end": 51.485
+        },
+        {
+          "text": "soot into a viscous varnish ink.",
+          "start": 17.98,
+          "end": 20.16,
+          "global_start": 51.485,
+          "global_end": 53.665
+        }
+      ],
+      "words": [
+        {
+          "word": "Water",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 33.505,
+          "global_end": 33.705
+        },
+        {
+          "word": "-based",
+          "start": 0.2,
+          "end": 0.54,
+          "global_start": 33.705,
+          "global_end": 34.045
+        },
+        {
+          "word": "riding",
+          "start": 0.54,
+          "end": 0.84,
+          "global_start": 34.045,
+          "global_end": 34.345
+        },
+        {
+          "word": "inks",
+          "start": 0.84,
+          "end": 1.28,
+          "global_start": 34.345,
+          "global_end": 34.785
+        },
+        {
+          "word": "commonly",
+          "start": 1.28,
+          "end": 1.66,
+          "global_start": 34.785,
+          "global_end": 35.165
+        },
+        {
+          "word": "used",
+          "start": 1.66,
+          "end": 2.04,
+          "global_start": 35.165,
+          "global_end": 35.545
+        },
+        {
+          "word": "by",
+          "start": 2.04,
+          "end": 2.36,
+          "global_start": 35.545,
+          "global_end": 35.865
+        },
+        {
+          "word": "15th",
+          "start": 2.36,
+          "end": 3.0,
+          "global_start": 35.865,
+          "global_end": 36.505
+        },
+        {
+          "word": "century",
+          "start": 3.0,
+          "end": 3.36,
+          "global_start": 36.505,
+          "global_end": 36.865
+        },
+        {
+          "word": "scribes",
+          "start": 3.36,
+          "end": 3.98,
+          "global_start": 36.865,
+          "global_end": 37.485
+        },
+        {
+          "word": "beat",
+          "start": 3.98,
+          "end": 4.34,
+          "global_start": 37.485,
+          "global_end": 37.845
+        },
+        {
+          "word": "it",
+          "start": 4.34,
+          "end": 4.52,
+          "global_start": 37.845,
+          "global_end": 38.025
+        },
+        {
+          "word": "up",
+          "start": 4.52,
+          "end": 4.66,
+          "global_start": 38.025,
+          "global_end": 38.165
+        },
+        {
+          "word": "unevenly",
+          "start": 4.66,
+          "end": 5.42,
+          "global_start": 38.165,
+          "global_end": 38.925
+        },
+        {
+          "word": "on",
+          "start": 5.42,
+          "end": 5.6,
+          "global_start": 38.925,
+          "global_end": 39.105
+        },
+        {
+          "word": "polished",
+          "start": 5.6,
+          "end": 6.04,
+          "global_start": 39.105,
+          "global_end": 39.545
+        },
+        {
+          "word": "metal",
+          "start": 6.04,
+          "end": 6.44,
+          "global_start": 39.545,
+          "global_end": 39.945
+        },
+        {
+          "word": "type",
+          "start": 6.44,
+          "end": 6.82,
+          "global_start": 39.945,
+          "global_end": 40.325
+        },
+        {
+          "word": "and",
+          "start": 6.82,
+          "end": 7.04,
+          "global_start": 40.325,
+          "global_end": 40.545
+        },
+        {
+          "word": "smudged",
+          "start": 7.04,
+          "end": 7.52,
+          "global_start": 40.545,
+          "global_end": 41.025
+        },
+        {
+          "word": "damp",
+          "start": 7.52,
+          "end": 7.8,
+          "global_start": 41.025,
+          "global_end": 41.305
+        },
+        {
+          "word": "sheets.",
+          "start": 7.8,
+          "end": 8.16,
+          "global_start": 41.305,
+          "global_end": 41.665
+        },
+        {
+          "word": "Drawing",
+          "start": 8.98,
+          "end": 9.34,
+          "global_start": 42.485,
+          "global_end": 42.845
+        },
+        {
+          "word": "on",
+          "start": 9.34,
+          "end": 9.64,
+          "global_start": 42.845,
+          "global_end": 43.145
+        },
+        {
+          "word": "Flemish",
+          "start": 9.64,
+          "end": 10.1,
+          "global_start": 43.145,
+          "global_end": 43.605
+        },
+        {
+          "word": "oil",
+          "start": 10.1,
+          "end": 10.32,
+          "global_start": 43.605,
+          "global_end": 43.825
+        },
+        {
+          "word": "painting",
+          "start": 10.32,
+          "end": 10.74,
+          "global_start": 43.825,
+          "global_end": 44.245
+        },
+        {
+          "word": "recipes,",
+          "start": 10.74,
+          "end": 11.32,
+          "global_start": 44.245,
+          "global_end": 44.825
+        },
+        {
+          "word": "Gutenberg's",
+          "start": 12.22,
+          "end": 12.7,
+          "global_start": 45.725,
+          "global_end": 46.205
+        },
+        {
+          "word": "workshop",
+          "start": 12.7,
+          "end": 12.96,
+          "global_start": 46.205,
+          "global_end": 46.465
+        },
+        {
+          "word": "boiled",
+          "start": 12.96,
+          "end": 13.44,
+          "global_start": 46.465,
+          "global_end": 46.945
+        },
+        {
+          "word": "linseed",
+          "start": 13.44,
+          "end": 14.14,
+          "global_start": 46.945,
+          "global_end": 47.645
+        },
+        {
+          "word": "oil,",
+          "start": 14.14,
+          "end": 14.5,
+          "global_start": 47.645,
+          "global_end": 48.005
+        },
+        {
+          "word": "walnut",
+          "start": 15.22,
+          "end": 15.58,
+          "global_start": 48.725,
+          "global_end": 49.085
+        },
+        {
+          "word": "oil,",
+          "start": 15.58,
+          "end": 15.84,
+          "global_start": 49.085,
+          "global_end": 49.345
+        },
+        {
+          "word": "turpentine",
+          "start": 16.6,
+          "end": 17.08,
+          "global_start": 50.105,
+          "global_end": 50.585
+        },
+        {
+          "word": "and",
+          "start": 17.08,
+          "end": 17.42,
+          "global_start": 50.585,
+          "global_end": 50.925
+        },
+        {
+          "word": "lamp",
+          "start": 17.42,
+          "end": 17.66,
+          "global_start": 50.925,
+          "global_end": 51.165
+        },
+        {
+          "word": "black",
+          "start": 17.66,
+          "end": 17.98,
+          "global_start": 51.165,
+          "global_end": 51.485
+        },
+        {
+          "word": "soot",
+          "start": 17.98,
+          "end": 18.56,
+          "global_start": 51.485,
+          "global_end": 52.065
+        },
+        {
+          "word": "into",
+          "start": 18.56,
+          "end": 18.74,
+          "global_start": 52.065,
+          "global_end": 52.245
+        },
+        {
+          "word": "a",
+          "start": 18.74,
+          "end": 18.9,
+          "global_start": 52.245,
+          "global_end": 52.405
+        },
+        {
+          "word": "viscous",
+          "start": 18.9,
+          "end": 19.36,
+          "global_start": 52.405,
+          "global_end": 52.865
+        },
+        {
+          "word": "varnish",
+          "start": 19.36,
+          "end": 19.88,
+          "global_start": 52.865,
+          "global_end": 53.385
+        },
+        {
+          "word": "ink.",
+          "start": 19.88,
+          "end": 20.16,
+          "global_start": 53.385,
+          "global_end": 53.665
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/wh-1455-gutenberg-movable-type-europe/scene_4.wav",
+      "start_sec": 54.183,
+      "end_sec": 77.805,
+      "duration_sec": 23.622,
+      "narration": "After a local archbishop\u2019s conflict disrupted Mainz in 1462, German printers fanned out to Basel, Venice, Paris, London, and Krakow. By 1500\u2014only forty-five years after the 42-line Bible\u2014printing presses operated in more than 250 European towns and cities.",
+      "segments": [
+        {
+          "text": "After a local archbishop's conflict disrupted mains in 1462, German printers fanned out to",
+          "start": 0.0,
+          "end": 7.34,
+          "global_start": 54.183,
+          "global_end": 61.523
+        },
+        {
+          "text": "Basel, Venice, Paris, London and Krakow. By 1,500, only 45 years after the 42-line Bible,",
+          "start": 7.34,
+          "end": 17.8,
+          "global_start": 61.523,
+          "global_end": 71.983
+        },
+        {
+          "text": "printing presses operated in more than 250 European towns and cities.",
+          "start": 18.24,
+          "end": 23.02,
+          "global_start": 72.423,
+          "global_end": 77.203
+        }
+      ],
+      "words": [
+        {
+          "word": "After",
+          "start": 0.0,
+          "end": 0.34,
+          "global_start": 54.183,
+          "global_end": 54.523
+        },
+        {
+          "word": "a",
+          "start": 0.34,
+          "end": 0.48,
+          "global_start": 54.523,
+          "global_end": 54.663
+        },
+        {
+          "word": "local",
+          "start": 0.48,
+          "end": 0.8,
+          "global_start": 54.663,
+          "global_end": 54.983
+        },
+        {
+          "word": "archbishop's",
+          "start": 0.8,
+          "end": 1.36,
+          "global_start": 54.983,
+          "global_end": 55.543
+        },
+        {
+          "word": "conflict",
+          "start": 1.36,
+          "end": 2.04,
+          "global_start": 55.543,
+          "global_end": 56.223
+        },
+        {
+          "word": "disrupted",
+          "start": 2.04,
+          "end": 2.52,
+          "global_start": 56.223,
+          "global_end": 56.703
+        },
+        {
+          "word": "mains",
+          "start": 2.52,
+          "end": 3.02,
+          "global_start": 56.703,
+          "global_end": 57.203
+        },
+        {
+          "word": "in",
+          "start": 3.02,
+          "end": 3.32,
+          "global_start": 57.203,
+          "global_end": 57.503
+        },
+        {
+          "word": "1462,",
+          "start": 3.32,
+          "end": 4.9,
+          "global_start": 57.503,
+          "global_end": 59.083
+        },
+        {
+          "word": "German",
+          "start": 5.68,
+          "end": 6.08,
+          "global_start": 59.863,
+          "global_end": 60.263
+        },
+        {
+          "word": "printers",
+          "start": 6.08,
+          "end": 6.44,
+          "global_start": 60.263,
+          "global_end": 60.623
+        },
+        {
+          "word": "fanned",
+          "start": 6.44,
+          "end": 6.9,
+          "global_start": 60.623,
+          "global_end": 61.083
+        },
+        {
+          "word": "out",
+          "start": 6.9,
+          "end": 7.16,
+          "global_start": 61.083,
+          "global_end": 61.343
+        },
+        {
+          "word": "to",
+          "start": 7.16,
+          "end": 7.34,
+          "global_start": 61.343,
+          "global_end": 61.523
+        },
+        {
+          "word": "Basel,",
+          "start": 7.34,
+          "end": 7.86,
+          "global_start": 61.523,
+          "global_end": 62.043
+        },
+        {
+          "word": "Venice,",
+          "start": 8.28,
+          "end": 8.44,
+          "global_start": 62.463,
+          "global_end": 62.623
+        },
+        {
+          "word": "Paris,",
+          "start": 9.02,
+          "end": 9.4,
+          "global_start": 63.203,
+          "global_end": 63.583
+        },
+        {
+          "word": "London",
+          "start": 10.04,
+          "end": 10.28,
+          "global_start": 64.223,
+          "global_end": 64.463
+        },
+        {
+          "word": "and",
+          "start": 10.28,
+          "end": 10.62,
+          "global_start": 64.463,
+          "global_end": 64.803
+        },
+        {
+          "word": "Krakow.",
+          "start": 10.62,
+          "end": 11.16,
+          "global_start": 64.803,
+          "global_end": 65.343
+        },
+        {
+          "word": "By",
+          "start": 11.98,
+          "end": 12.1,
+          "global_start": 66.163,
+          "global_end": 66.283
+        },
+        {
+          "word": "1",
+          "start": 12.1,
+          "end": 12.38,
+          "global_start": 66.283,
+          "global_end": 66.563
+        },
+        {
+          "word": ",500,",
+          "start": 12.38,
+          "end": 13.26,
+          "global_start": 66.563,
+          "global_end": 67.443
+        },
+        {
+          "word": "only",
+          "start": 13.86,
+          "end": 14.46,
+          "global_start": 68.043,
+          "global_end": 68.643
+        },
+        {
+          "word": "45",
+          "start": 14.46,
+          "end": 14.92,
+          "global_start": 68.643,
+          "global_end": 69.103
+        },
+        {
+          "word": "years",
+          "start": 14.92,
+          "end": 15.68,
+          "global_start": 69.103,
+          "global_end": 69.863
+        },
+        {
+          "word": "after",
+          "start": 15.68,
+          "end": 16.1,
+          "global_start": 69.863,
+          "global_end": 70.283
+        },
+        {
+          "word": "the",
+          "start": 16.1,
+          "end": 16.24,
+          "global_start": 70.283,
+          "global_end": 70.423
+        },
+        {
+          "word": "42",
+          "start": 16.24,
+          "end": 16.68,
+          "global_start": 70.423,
+          "global_end": 70.863
+        },
+        {
+          "word": "-line",
+          "start": 16.68,
+          "end": 17.24,
+          "global_start": 70.863,
+          "global_end": 71.423
+        },
+        {
+          "word": "Bible,",
+          "start": 17.24,
+          "end": 17.8,
+          "global_start": 71.423,
+          "global_end": 71.983
+        },
+        {
+          "word": "printing",
+          "start": 18.24,
+          "end": 18.44,
+          "global_start": 72.423,
+          "global_end": 72.623
+        },
+        {
+          "word": "presses",
+          "start": 18.44,
+          "end": 18.88,
+          "global_start": 72.623,
+          "global_end": 73.063
+        },
+        {
+          "word": "operated",
+          "start": 18.88,
+          "end": 19.5,
+          "global_start": 73.063,
+          "global_end": 73.683
+        },
+        {
+          "word": "in",
+          "start": 19.5,
+          "end": 19.92,
+          "global_start": 73.683,
+          "global_end": 74.103
+        },
+        {
+          "word": "more",
+          "start": 19.92,
+          "end": 20.12,
+          "global_start": 74.103,
+          "global_end": 74.303
+        },
+        {
+          "word": "than",
+          "start": 20.12,
+          "end": 20.34,
+          "global_start": 74.303,
+          "global_end": 74.523
+        },
+        {
+          "word": "250",
+          "start": 20.34,
+          "end": 20.66,
+          "global_start": 74.523,
+          "global_end": 74.843
+        },
+        {
+          "word": "European",
+          "start": 20.66,
+          "end": 21.7,
+          "global_start": 74.843,
+          "global_end": 75.883
+        },
+        {
+          "word": "towns",
+          "start": 21.7,
+          "end": 22.28,
+          "global_start": 75.883,
+          "global_end": 76.463
+        },
+        {
+          "word": "and",
+          "start": 22.28,
+          "end": 22.72,
+          "global_start": 76.463,
+          "global_end": 76.903
+        },
+        {
+          "word": "cities.",
+          "start": 22.72,
+          "end": 23.02,
+          "global_start": 76.903,
+          "global_end": 77.203
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/wh-1455-gutenberg-movable-type-europe/scene_5.wav",
+      "start_sec": 77.805,
+      "end_sec": 101.939,
+      "duration_sec": 24.134,
+      "narration": "Hand-copied manuscripts before 1500 inevitably introduced scribal slips in tables, star charts, and botanical drawings over generations. Once woodcuts and copperplate engravings accompanied printed texts in the 16th century, astronomers in Prague and Padua could inspect identical lunar diagrams and mathematical tables.",
+      "segments": [
+        {
+          "text": "Hand-copied manuscripts before 1,500 inevitably introduced scribble slips in tables, star charts,",
+          "start": 0.0,
+          "end": 7.6,
+          "global_start": 77.805,
+          "global_end": 85.405
+        },
+        {
+          "text": "and botanical drawings over generations.",
+          "start": 8.36,
+          "end": 10.38,
+          "global_start": 86.165,
+          "global_end": 88.185
+        },
+        {
+          "text": "Once woodcuts and copper-plating gravings accompanied printed texts in the 16th century,",
+          "start": 11.5,
+          "end": 16.52,
+          "global_start": 89.305,
+          "global_end": 94.325
+        },
+        {
+          "text": "astronomers in Prague and Padua could inspect identical lunar diagrams and mathematical",
+          "start": 17.14,
+          "end": 22.76,
+          "global_start": 94.945,
+          "global_end": 100.565
+        },
+        {
+          "text": "tables.",
+          "start": 22.76,
+          "end": 23.38,
+          "global_start": 100.565,
+          "global_end": 101.185
+        }
+      ],
+      "words": [
+        {
+          "word": "Hand",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 77.805,
+          "global_end": 78.045
+        },
+        {
+          "word": "-copied",
+          "start": 0.24,
+          "end": 0.66,
+          "global_start": 78.045,
+          "global_end": 78.465
+        },
+        {
+          "word": "manuscripts",
+          "start": 0.66,
+          "end": 1.14,
+          "global_start": 78.465,
+          "global_end": 78.945
+        },
+        {
+          "word": "before",
+          "start": 1.14,
+          "end": 1.72,
+          "global_start": 78.945,
+          "global_end": 79.525
+        },
+        {
+          "word": "1",
+          "start": 1.72,
+          "end": 2.04,
+          "global_start": 79.525,
+          "global_end": 79.845
+        },
+        {
+          "word": ",500",
+          "start": 2.04,
+          "end": 2.94,
+          "global_start": 79.845,
+          "global_end": 80.745
+        },
+        {
+          "word": "inevitably",
+          "start": 2.94,
+          "end": 3.96,
+          "global_start": 80.745,
+          "global_end": 81.765
+        },
+        {
+          "word": "introduced",
+          "start": 3.96,
+          "end": 4.7,
+          "global_start": 81.765,
+          "global_end": 82.505
+        },
+        {
+          "word": "scribble",
+          "start": 4.7,
+          "end": 5.46,
+          "global_start": 82.505,
+          "global_end": 83.265
+        },
+        {
+          "word": "slips",
+          "start": 5.46,
+          "end": 5.78,
+          "global_start": 83.265,
+          "global_end": 83.585
+        },
+        {
+          "word": "in",
+          "start": 5.78,
+          "end": 5.98,
+          "global_start": 83.585,
+          "global_end": 83.785
+        },
+        {
+          "word": "tables,",
+          "start": 5.98,
+          "end": 6.38,
+          "global_start": 83.785,
+          "global_end": 84.185
+        },
+        {
+          "word": "star",
+          "start": 7.32,
+          "end": 7.33,
+          "global_start": 85.125,
+          "global_end": 85.135
+        },
+        {
+          "word": "charts,",
+          "start": 7.32,
+          "end": 7.6,
+          "global_start": 85.125,
+          "global_end": 85.405
+        },
+        {
+          "word": "and",
+          "start": 8.36,
+          "end": 8.44,
+          "global_start": 86.165,
+          "global_end": 86.245
+        },
+        {
+          "word": "botanical",
+          "start": 8.44,
+          "end": 8.82,
+          "global_start": 86.245,
+          "global_end": 86.625
+        },
+        {
+          "word": "drawings",
+          "start": 8.82,
+          "end": 9.32,
+          "global_start": 86.625,
+          "global_end": 87.125
+        },
+        {
+          "word": "over",
+          "start": 9.32,
+          "end": 9.78,
+          "global_start": 87.125,
+          "global_end": 87.585
+        },
+        {
+          "word": "generations.",
+          "start": 9.78,
+          "end": 10.38,
+          "global_start": 87.585,
+          "global_end": 88.185
+        },
+        {
+          "word": "Once",
+          "start": 11.5,
+          "end": 11.66,
+          "global_start": 89.305,
+          "global_end": 89.465
+        },
+        {
+          "word": "woodcuts",
+          "start": 11.66,
+          "end": 12.16,
+          "global_start": 89.465,
+          "global_end": 89.965
+        },
+        {
+          "word": "and",
+          "start": 12.16,
+          "end": 12.48,
+          "global_start": 89.965,
+          "global_end": 90.285
+        },
+        {
+          "word": "copper",
+          "start": 12.48,
+          "end": 12.72,
+          "global_start": 90.285,
+          "global_end": 90.525
+        },
+        {
+          "word": "-plating",
+          "start": 12.72,
+          "end": 13.14,
+          "global_start": 90.525,
+          "global_end": 90.945
+        },
+        {
+          "word": "gravings",
+          "start": 13.14,
+          "end": 13.8,
+          "global_start": 90.945,
+          "global_end": 91.605
+        },
+        {
+          "word": "accompanied",
+          "start": 13.8,
+          "end": 14.02,
+          "global_start": 91.605,
+          "global_end": 91.825
+        },
+        {
+          "word": "printed",
+          "start": 14.02,
+          "end": 14.62,
+          "global_start": 91.825,
+          "global_end": 92.425
+        },
+        {
+          "word": "texts",
+          "start": 14.62,
+          "end": 15.06,
+          "global_start": 92.425,
+          "global_end": 92.865
+        },
+        {
+          "word": "in",
+          "start": 15.06,
+          "end": 15.44,
+          "global_start": 92.865,
+          "global_end": 93.245
+        },
+        {
+          "word": "the",
+          "start": 15.44,
+          "end": 15.54,
+          "global_start": 93.245,
+          "global_end": 93.345
+        },
+        {
+          "word": "16th",
+          "start": 15.54,
+          "end": 16.52,
+          "global_start": 93.345,
+          "global_end": 94.325
+        },
+        {
+          "word": "century,",
+          "start": 16.52,
+          "end": 16.53,
+          "global_start": 94.325,
+          "global_end": 94.335
+        },
+        {
+          "word": "astronomers",
+          "start": 17.14,
+          "end": 17.4,
+          "global_start": 94.945,
+          "global_end": 95.205
+        },
+        {
+          "word": "in",
+          "start": 17.4,
+          "end": 17.92,
+          "global_start": 95.205,
+          "global_end": 95.725
+        },
+        {
+          "word": "Prague",
+          "start": 17.92,
+          "end": 18.2,
+          "global_start": 95.725,
+          "global_end": 96.005
+        },
+        {
+          "word": "and",
+          "start": 18.2,
+          "end": 18.6,
+          "global_start": 96.005,
+          "global_end": 96.405
+        },
+        {
+          "word": "Padua",
+          "start": 18.6,
+          "end": 19.06,
+          "global_start": 96.405,
+          "global_end": 96.865
+        },
+        {
+          "word": "could",
+          "start": 19.06,
+          "end": 19.62,
+          "global_start": 96.865,
+          "global_end": 97.425
+        },
+        {
+          "word": "inspect",
+          "start": 19.62,
+          "end": 19.96,
+          "global_start": 97.425,
+          "global_end": 97.765
+        },
+        {
+          "word": "identical",
+          "start": 19.96,
+          "end": 20.88,
+          "global_start": 97.765,
+          "global_end": 98.685
+        },
+        {
+          "word": "lunar",
+          "start": 20.88,
+          "end": 21.2,
+          "global_start": 98.685,
+          "global_end": 99.005
+        },
+        {
+          "word": "diagrams",
+          "start": 21.2,
+          "end": 21.68,
+          "global_start": 99.005,
+          "global_end": 99.485
+        },
+        {
+          "word": "and",
+          "start": 21.68,
+          "end": 22.36,
+          "global_start": 99.485,
+          "global_end": 100.165
+        },
+        {
+          "word": "mathematical",
+          "start": 22.36,
+          "end": 22.76,
+          "global_start": 100.165,
+          "global_end": 100.565
+        },
+        {
+          "word": "tables.",
+          "start": 22.76,
+          "end": 23.38,
+          "global_start": 100.565,
+          "global_end": 101.185
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/wh-1455-gutenberg-movable-type-europe/scene_6.wav",
+      "start_sec": 101.939,
+      "end_sec": 124.579,
+      "duration_sec": 22.64,
+      "narration": "Remarkably, Gutenberg\u2019s basic wooden hand-press mechanism remained largely unchanged until iron cylinder steam presses arrived in London in 1814. For over three and a half centuries, wooden screw presses multiplied literacy rates, national vernaculars, and scientific archives across continents.",
+      "segments": [
+        {
+          "text": "Remarkably, Gutenberg's basic wooden hand press mechanism remained largely unchanged",
+          "start": 0.0,
+          "end": 5.44,
+          "global_start": 101.939,
+          "global_end": 107.379
+        },
+        {
+          "text": "until iron cylinder steam presses arrived in London in 1814.",
+          "start": 6.3,
+          "end": 11.02,
+          "global_start": 108.239,
+          "global_end": 112.959
+        },
+        {
+          "text": "For over three and a half centuries, wooden screw presses multiplied literacy rates, national",
+          "start": 12.26,
+          "end": 22.62,
+          "global_start": 114.199,
+          "global_end": 124.559
+        }
+      ],
+      "words": [
+        {
+          "word": "Remarkably,",
+          "start": 0.0,
+          "end": 0.6,
+          "global_start": 101.939,
+          "global_end": 102.539
+        },
+        {
+          "word": "Gutenberg's",
+          "start": 0.88,
+          "end": 1.8,
+          "global_start": 102.819,
+          "global_end": 103.739
+        },
+        {
+          "word": "basic",
+          "start": 1.8,
+          "end": 2.2,
+          "global_start": 103.739,
+          "global_end": 104.139
+        },
+        {
+          "word": "wooden",
+          "start": 2.2,
+          "end": 2.44,
+          "global_start": 104.139,
+          "global_end": 104.379
+        },
+        {
+          "word": "hand",
+          "start": 2.44,
+          "end": 2.82,
+          "global_start": 104.379,
+          "global_end": 104.759
+        },
+        {
+          "word": "press",
+          "start": 2.82,
+          "end": 3.12,
+          "global_start": 104.759,
+          "global_end": 105.059
+        },
+        {
+          "word": "mechanism",
+          "start": 3.12,
+          "end": 3.6,
+          "global_start": 105.059,
+          "global_end": 105.539
+        },
+        {
+          "word": "remained",
+          "start": 3.6,
+          "end": 4.24,
+          "global_start": 105.539,
+          "global_end": 106.179
+        },
+        {
+          "word": "largely",
+          "start": 4.24,
+          "end": 4.72,
+          "global_start": 106.179,
+          "global_end": 106.659
+        },
+        {
+          "word": "unchanged",
+          "start": 4.72,
+          "end": 5.44,
+          "global_start": 106.659,
+          "global_end": 107.379
+        },
+        {
+          "word": "until",
+          "start": 6.1,
+          "end": 6.54,
+          "global_start": 108.039,
+          "global_end": 108.479
+        },
+        {
+          "word": "iron",
+          "start": 6.54,
+          "end": 6.9,
+          "global_start": 108.479,
+          "global_end": 108.839
+        },
+        {
+          "word": "cylinder",
+          "start": 6.9,
+          "end": 7.38,
+          "global_start": 108.839,
+          "global_end": 109.319
+        },
+        {
+          "word": "steam",
+          "start": 7.38,
+          "end": 7.9,
+          "global_start": 109.319,
+          "global_end": 109.839
+        },
+        {
+          "word": "presses",
+          "start": 7.9,
+          "end": 8.3,
+          "global_start": 109.839,
+          "global_end": 110.239
+        },
+        {
+          "word": "arrived",
+          "start": 8.3,
+          "end": 8.78,
+          "global_start": 110.239,
+          "global_end": 110.719
+        },
+        {
+          "word": "in",
+          "start": 8.78,
+          "end": 9.16,
+          "global_start": 110.719,
+          "global_end": 111.099
+        },
+        {
+          "word": "London",
+          "start": 9.16,
+          "end": 9.48,
+          "global_start": 111.099,
+          "global_end": 111.419
+        },
+        {
+          "word": "in",
+          "start": 9.48,
+          "end": 9.68,
+          "global_start": 111.419,
+          "global_end": 111.619
+        },
+        {
+          "word": "1814.",
+          "start": 9.68,
+          "end": 11.02,
+          "global_start": 111.619,
+          "global_end": 112.959
+        },
+        {
+          "word": "For",
+          "start": 12.26,
+          "end": 12.5,
+          "global_start": 114.199,
+          "global_end": 114.439
+        },
+        {
+          "word": "over",
+          "start": 12.5,
+          "end": 12.66,
+          "global_start": 114.439,
+          "global_end": 114.599
+        },
+        {
+          "word": "three",
+          "start": 12.66,
+          "end": 13.0,
+          "global_start": 114.599,
+          "global_end": 114.939
+        },
+        {
+          "word": "and",
+          "start": 13.0,
+          "end": 13.14,
+          "global_start": 114.939,
+          "global_end": 115.079
+        },
+        {
+          "word": "a",
+          "start": 13.14,
+          "end": 13.18,
+          "global_start": 115.079,
+          "global_end": 115.119
+        },
+        {
+          "word": "half",
+          "start": 13.18,
+          "end": 13.38,
+          "global_start": 115.119,
+          "global_end": 115.319
+        },
+        {
+          "word": "centuries,",
+          "start": 13.38,
+          "end": 13.94,
+          "global_start": 115.319,
+          "global_end": 115.879
+        },
+        {
+          "word": "wooden",
+          "start": 14.42,
+          "end": 14.72,
+          "global_start": 116.359,
+          "global_end": 116.659
+        },
+        {
+          "word": "screw",
+          "start": 14.72,
+          "end": 15.08,
+          "global_start": 116.659,
+          "global_end": 117.019
+        },
+        {
+          "word": "presses",
+          "start": 15.08,
+          "end": 15.52,
+          "global_start": 117.019,
+          "global_end": 117.459
+        },
+        {
+          "word": "multiplied",
+          "start": 15.52,
+          "end": 16.1,
+          "global_start": 117.459,
+          "global_end": 118.039
+        },
+        {
+          "word": "literacy",
+          "start": 16.1,
+          "end": 16.78,
+          "global_start": 118.039,
+          "global_end": 118.719
+        },
+        {
+          "word": "rates,",
+          "start": 16.78,
+          "end": 17.32,
+          "global_start": 118.719,
+          "global_end": 119.259
+        },
+        {
+          "word": "national",
+          "start": 22.62,
+          "end": 22.63,
+          "global_start": 124.559,
+          "global_end": 124.569
+        }
+      ]
+    }
+  ]
+}

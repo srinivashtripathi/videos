@@ -1,0 +1,233 @@
+{
+  "video_id": "wh-1455-gutenberg-movable-type-europe",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft north-facing window daylight slanting across parchment creases and airborne archival dust motes",
+      "character_cast": [
+        {
+          "cast_id": "master_printer",
+          "role": "15th-Century Mainz Master Printer",
+          "wardrobe": "Coarse dark wool apron over belted linen tunic, ink-stained forearms",
+          "appearance": "Artisan in his forties inspecting freshly pulled damp rag-paper sheets, natural skin pores, candid expression",
+          "posture": "turning brittle parchment edges with white cotton archival gloves under angled desk light"
+        },
+        {
+          "cast_id": "book_historian",
+          "role": "Incunabula Manuscript Historian",
+          "wardrobe": "Conservative charcoal jacket over knit shirt, cotton gloves",
+          "appearance": "Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression",
+          "posture": "tracing historical trade boundaries across an engraved vellum map with brass dividers"
+        }
+      ],
+      "environment": "vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of Before Printing: Europe\u2019s Scribal Bottleneck in 1450 \u2014 ~1450; 12-18 mos; ~170 calfskins \u2014 In the year 1450, producing a single complete manuscript Bible by hand in Europe took a trained monastic scribe roughly twelve to eighteen m",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 18.587,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "BEFORE PRINTING EUROPE",
+        "~1450; 12-18 MOS; ~170 C"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Before Printing: Europe\u2019s Scribal Bottleneck in 1450 \u2014 ~1450; 12-18 mos; ~170 calfskins \u2014 In the year 1450, producing a single complete manuscript Bible by hand in Europe took a trained monastic scribe roughly twelve to eighteen m. Setting: vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of Before Printing: Europe\u2019s Scribal Bottleneck in 1450 \u2014 ~1450; 12-18 mos; ~170 calfskins \u2014 In the year 1450, producing a single complete manuscript Bible by hand in Europe took a trained monastic scribe roughly twelve to eighteen m. Subjects: 15th-Century Mainz Master Printer wearing Coarse dark wool apron over belted linen tunic, ink-stained forearms (Artisan in his forties inspecting freshly pulled damp rag-paper sheets, natural skin pores, candid expression, turning brittle parchment edges with white cotton archival gloves under angled desk light); Incunabula Manuscript Historian wearing Conservative charcoal jacket over knit shirt, cotton gloves (Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression, tracing historical trade boundaries across an engraved vellum map with brass dividers). Lighting & atmosphere: soft north-facing window daylight slanting across parchment creases and airborne archival dust motes, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "warm incandescent brass-lamp pool contrasting against cool twilight slate shadows",
+      "character_cast": [
+        {
+          "cast_id": "book_historian",
+          "role": "Incunabula Manuscript Historian",
+          "wardrobe": "Conservative charcoal jacket over knit shirt, cotton gloves",
+          "appearance": "Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression",
+          "posture": "tracing historical trade boundaries across an engraved vellum map with brass dividers"
+        }
+      ],
+      "environment": "rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of Why Mainz Was Ready in the 1440s \u2014 1438 Strasbourg; ~1448 Mainz \u2014 Trained as a goldsmith and mirror-maker in Mainz, Johannes Gutenberg began experimenting secretly in Strasbourg by 1438 before returning to",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 14.918,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "WHY MAINZ WAS",
+        "1438 STRASBOURG; ~1448 M"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Why Mainz Was Ready in the 1440s \u2014 1438 Strasbourg; ~1448 Mainz \u2014 Trained as a goldsmith and mirror-maker in Mainz, Johannes Gutenberg began experimenting secretly in Strasbourg by 1438 before returning to . Setting: rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of Why Mainz Was Ready in the 1440s \u2014 1438 Strasbourg; ~1448 Mainz \u2014 Trained as a goldsmith and mirror-maker in Mainz, Johannes Gutenberg began experimenting secretly in Strasbourg by 1438 before returning to. Subjects: Incunabula Manuscript Historian wearing Conservative charcoal jacket over knit shirt, cotton gloves (Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression, tracing historical trade boundaries across an engraved vellum map with brass dividers). Lighting & atmosphere: warm incandescent brass-lamp pool contrasting against cool twilight slate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork",
+      "character_cast": [
+        {
+          "cast_id": "master_printer",
+          "role": "15th-Century Mainz Master Printer",
+          "wardrobe": "Coarse dark wool apron over belted linen tunic, ink-stained forearms",
+          "appearance": "Artisan in his forties inspecting freshly pulled damp rag-paper sheets, natural skin pores, candid expression",
+          "posture": "standing beside tall oak shelving while inspecting dated dispatches in natural window light"
+        },
+        {
+          "cast_id": "book_historian",
+          "role": "Incunabula Manuscript Historian",
+          "wardrobe": "Conservative charcoal jacket over knit shirt, cotton gloves",
+          "appearance": "Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression",
+          "posture": "turning brittle parchment edges with white cotton archival gloves under angled desk light"
+        }
+      ],
+      "environment": "aged maritime navigation room with salt-warped oak chart cabinets, brass sextants, and wool curtains, grounded in visual context of Oil-Based Varnish Ink and Rag Paper \u2014 ~1450-1455 ink formulation \u2014 Water-based writing inks commonly used by 15th-century scribes beaded up unevenly on polished metal type and smudged damp sheets",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 20.678,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "OIL-BASED VARNISH INK",
+        "~1450-1455 INK FORMULATI"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Oil-Based Varnish Ink and Rag Paper \u2014 ~1450-1455 ink formulation \u2014 Water-based writing inks commonly used by 15th-century scribes beaded up unevenly on polished metal type and smudged damp sheets. Setting: aged maritime navigation room with salt-warped oak chart cabinets, brass sextants, and wool curtains, grounded in visual context of Oil-Based Varnish Ink and Rag Paper \u2014 ~1450-1455 ink formulation \u2014 Water-based writing inks commonly used by 15th-century scribes beaded up unevenly on polished metal type and smudged damp sheets. Subjects: 15th-Century Mainz Master Printer wearing Coarse dark wool apron over belted linen tunic, ink-stained forearms (Artisan in his forties inspecting freshly pulled damp rag-paper sheets, natural skin pores, candid expression, standing beside tall oak shelving while inspecting dated dispatches in natural window light); Incunabula Manuscript Historian wearing Conservative charcoal jacket over knit shirt, cotton gloves (Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression, turning brittle parchment edges with white cotton archival gloves under angled desk light). Lighting & atmosphere: overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "soft north-facing window daylight slanting across parchment creases and airborne archival dust motes",
+      "character_cast": [
+        {
+          "cast_id": "book_historian",
+          "role": "Incunabula Manuscript Historian",
+          "wardrobe": "Conservative charcoal jacket over knit shirt, cotton gloves",
+          "appearance": "Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression",
+          "posture": "turning brittle parchment edges with white cotton archival gloves under angled desk light"
+        }
+      ],
+      "environment": "historic telegraph and dispatch office with inked ledger books, cast-iron presses, and drifting coal-smoke haze, grounded in visual context of Explosion Across 250 European Cities by 1500 \u2014 1462-1500; >250 cities; ~28,000 editions \u2014 After a local archbishop\u2019s conflict disrupted Mainz in 1462, German printers fanned out to Basel, Venice, Paris, London, and Krakow",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 23.622,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "EXPLOSION ACROSS 250",
+        "1462-1500; >250 CITIES;"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Explosion Across 250 European Cities by 1500 \u2014 1462-1500; >250 cities; ~28,000 editions \u2014 After a local archbishop\u2019s conflict disrupted Mainz in 1462, German printers fanned out to Basel, Venice, Paris, London, and Krakow. Setting: historic telegraph and dispatch office with inked ledger books, cast-iron presses, and drifting coal-smoke haze, grounded in visual context of Explosion Across 250 European Cities by 1500 \u2014 1462-1500; >250 cities; ~28,000 editions \u2014 After a local archbishop\u2019s conflict disrupted Mainz in 1462, German printers fanned out to Basel, Venice, Paris, London, and Krakow. Subjects: Incunabula Manuscript Historian wearing Conservative charcoal jacket over knit shirt, cotton gloves (Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression, turning brittle parchment edges with white cotton archival gloves under angled desk light). Lighting & atmosphere: soft north-facing window daylight slanting across parchment creases and airborne archival dust motes, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "warm incandescent brass-lamp pool contrasting against cool twilight slate shadows",
+      "character_cast": [
+        {
+          "cast_id": "master_printer",
+          "role": "15th-Century Mainz Master Printer",
+          "wardrobe": "Coarse dark wool apron over belted linen tunic, ink-stained forearms",
+          "appearance": "Artisan in his forties inspecting freshly pulled damp rag-paper sheets, natural skin pores, candid expression",
+          "posture": "tracing historical trade boundaries across an engraved vellum map with brass dividers"
+        },
+        {
+          "cast_id": "book_historian",
+          "role": "Incunabula Manuscript Historian",
+          "wardrobe": "Conservative charcoal jacket over knit shirt, cotton gloves",
+          "appearance": "Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression",
+          "posture": "standing beside tall oak shelving while inspecting dated dispatches in natural window light"
+        }
+      ],
+      "environment": "vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of Accelerating Science Through Identical Diagrams \u2014 16th century CE \u2014 Hand-copied manuscripts before 1500 inevitably introduced scribal slips in tables, star charts, and botanical drawings over generations",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 24.134,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "ACCELERATING SCIENCE THROU",
+        "16TH CENTURY CE"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Accelerating Science Through Identical Diagrams \u2014 16th century CE \u2014 Hand-copied manuscripts before 1500 inevitably introduced scribal slips in tables, star charts, and botanical drawings over generations. Setting: vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of Accelerating Science Through Identical Diagrams \u2014 16th century CE \u2014 Hand-copied manuscripts before 1500 inevitably introduced scribal slips in tables, star charts, and botanical drawings over generations. Subjects: 15th-Century Mainz Master Printer wearing Coarse dark wool apron over belted linen tunic, ink-stained forearms (Artisan in his forties inspecting freshly pulled damp rag-paper sheets, natural skin pores, candid expression, tracing historical trade boundaries across an engraved vellum map with brass dividers); Incunabula Manuscript Historian wearing Conservative charcoal jacket over knit shirt, cotton gloves (Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression, standing beside tall oak shelving while inspecting dated dispatches in natural window light). Lighting & atmosphere: warm incandescent brass-lamp pool contrasting against cool twilight slate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork",
+      "character_cast": [
+        {
+          "cast_id": "book_historian",
+          "role": "Incunabula Manuscript Historian",
+          "wardrobe": "Conservative charcoal jacket over knit shirt, cotton gloves",
+          "appearance": "Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression",
+          "posture": "standing beside tall oak shelving while inspecting dated dispatches in natural window light"
+        }
+      ],
+      "environment": "rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of Four Centuries Before Steam and Linotype \u2014 1455-1814 \u2014 Remarkably, Gutenberg\u2019s basic wooden hand-press mechanism remained largely unchanged until iron cylinder steam presses arrived in London in",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 22.64,
+      "rig_type": "mechanical_gears",
+      "key_labels": [
+        "FOUR CENTURIES BEFORE",
+        "1455-1814"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Four Centuries Before Steam and Linotype \u2014 1455-1814 \u2014 Remarkably, Gutenberg\u2019s basic wooden hand-press mechanism remained largely unchanged until iron cylinder steam presses arrived in London in . Setting: rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of Four Centuries Before Steam and Linotype \u2014 1455-1814 \u2014 Remarkably, Gutenberg\u2019s basic wooden hand-press mechanism remained largely unchanged until iron cylinder steam presses arrived in London in. Subjects: Incunabula Manuscript Historian wearing Conservative charcoal jacket over knit shirt, cotton gloves (Scholar in her thirties turning illuminated vellum leaves under angled desk light, natural skin pores, candid expression, standing beside tall oak shelving while inspecting dated dispatches in natural window light). Lighting & atmosphere: overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
