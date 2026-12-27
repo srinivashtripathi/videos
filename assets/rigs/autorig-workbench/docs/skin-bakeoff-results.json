@@ -1,0 +1,2636 @@
+[
+ {
+  "label": "human_sample",
+  "template": "human",
+  "source": "sample:model-human.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "CHECK",
+    "bleed_pct": 0.0,
+    "combined_tears": 1,
+    "bend_tears": 0,
+    "head_pct": 6.67,
+    "stand_folds": 14.5,
+    "max_influences": 4,
+    "skin_seconds": 10.18,
+    "bare": 0,
+    "triangles": 13757,
+    "clips": [
+     "Idle_A",
+     "Walk",
+     "Jog"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 96,
+      "worst_gap_pct": 1.2655646780072767,
+      "collapsed": 24,
+      "skate": 0.4618,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 114,
+      "worst_gap_pct": 1.6337046019930523,
+      "collapsed": 23,
+      "skate": 1.6929,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 100,
+      "worst_gap_pct": 1.2663796536796668,
+      "collapsed": 26,
+      "skate": 2.2468,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 3.51,
+    "combined_tears": 37,
+    "bend_tears": 39,
+    "head_pct": 4.48,
+    "stand_folds": 8.7,
+    "max_influences": 2,
+    "skin_seconds": 0.45,
+    "bare": 0,
+    "triangles": 13749,
+    "clips": [
+     "Idle_A",
+     "Walk",
+     "Jog"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 192,
+      "worst_gap_pct": 2.6348000924334434,
+      "collapsed": 4,
+      "skate": 0.4648,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 237,
+      "worst_gap_pct": 3.6195634933765186,
+      "collapsed": 5,
+      "skate": 1.9037,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 200,
+      "worst_gap_pct": 2.6357903569985823,
+      "collapsed": 5,
+      "skate": 2.2037,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Ice_Age26",
+  "template": "human",
+  "source": "TornadoTitans/Ice_Age26_Tripo/Ice_Age26_Tripo.glb",
+  "what": "Tripo person",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.04,
+    "combined_tears": 3,
+    "bend_tears": 1,
+    "head_pct": 7.41,
+    "stand_folds": 62.7,
+    "max_influences": 4,
+    "skin_seconds": 32.31,
+    "bare": 0,
+    "triangles": 15000,
+    "clips": [
+     "Idle_A",
+     "Walk",
+     "Jog"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 85,
+      "worst_gap_pct": 3.0747685672439067,
+      "collapsed": 3,
+      "skate": 0.5673,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 180,
+      "worst_gap_pct": 4.077009390450083,
+      "collapsed": 14,
+      "skate": 2.0125,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 105,
+      "worst_gap_pct": 3.0861526511869055,
+      "collapsed": 9,
+      "skate": 3.9121,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.85,
+    "combined_tears": 225,
+    "bend_tears": 106,
+    "head_pct": 5.48,
+    "stand_folds": 148.3,
+    "max_influences": 2,
+    "skin_seconds": 0.46,
+    "bare": 0,
+    "triangles": 14636,
+    "clips": [
+     "Idle_A",
+     "Walk",
+     "Jog"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 661,
+      "worst_gap_pct": 10.813794755471445,
+      "collapsed": 9,
+      "skate": 0.5713,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 1170,
+      "worst_gap_pct": 12.78183540946718,
+      "collapsed": 7,
+      "skate": 2.3053,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 759,
+      "worst_gap_pct": 13.274088106327559,
+      "collapsed": 7,
+      "skate": 3.972,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Laree_Age32",
+  "template": "human",
+  "source": "TornadoTitans/Laree_Age32_Tripo/Laree_Age32_Tripo.glb",
+  "what": "Tripo person",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.0,
+    "combined_tears": 3,
+    "bend_tears": 4,
+    "head_pct": 10.62,
+    "stand_folds": 52.0,
+    "max_influences": 4,
+    "skin_seconds": 24.88,
+    "bare": 0,
+    "triangles": 15000,
+    "clips": [
+     "Idle_A",
+     "Walk",
+     "Jog"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 61,
+      "worst_gap_pct": 2.131324022573788,
+      "collapsed": 7,
+      "skate": 0.5596,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 101,
+      "worst_gap_pct": 2.406922868835746,
+      "collapsed": 12,
+      "skate": 2.6112,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 68,
+      "worst_gap_pct": 2.175628265478531,
+      "collapsed": 15,
+      "skate": 2.4127,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.28,
+    "combined_tears": 243,
+    "bend_tears": 287,
+    "head_pct": 7.42,
+    "stand_folds": 126.4,
+    "max_influences": 2,
+    "skin_seconds": 0.54,
+    "bare": 0,
+    "triangles": 14721,
+    "clips": [
+     "Idle_A",
+     "Walk",
+     "Jog"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 568,
+      "worst_gap_pct": 7.643844234961153,
+      "collapsed": 4,
+      "skate": 0.5605,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 1069,
+      "worst_gap_pct": 7.517773669296453,
+      "collapsed": 8,
+      "skate": 2.5552,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 568,
+      "worst_gap_pct": 8.025218215852039,
+      "collapsed": 7,
+      "skate": 2.1269,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "horse_sample",
+  "template": "horse",
+  "source": "sample:model-horse.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "PASS",
+    "bleed_pct": 0.09,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 3.98,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 1.54,
+    "bare": 0,
+    "triangles": 3414,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Trot"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 0.0565,
+      "errors": []
+     },
+     {
+      "name": "trot",
+      "tear_edges": 2,
+      "worst_gap_pct": 3.1770373319400176,
+      "collapsed": 4,
+      "skate": 27.8405,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 8,
+      "worst_gap_pct": 4.097891098579331,
+      "collapsed": 2,
+      "skate": 25.9751,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.61,
+    "combined_tears": 55,
+    "bend_tears": 16,
+    "head_pct": 3.28,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.14,
+    "bare": 0,
+    "triangles": 3414,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Trot"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 4,
+      "worst_gap_pct": 1.7829977723824175,
+      "collapsed": 0,
+      "skate": 0.0565,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "trot",
+      "tear_edges": 30,
+      "worst_gap_pct": 6.2487402114744715,
+      "collapsed": 2,
+      "skate": 28.0664,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 31,
+      "worst_gap_pct": 6.406510784060135,
+      "collapsed": 3,
+      "skate": 26.4634,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Horse_Bay",
+  "template": "horse",
+  "source": "TornadoTitans/Horse_Bay_Tripo/Horse_Bay_Tripo.glb",
+  "what": "Tripo horse",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "PASS",
+    "bleed_pct": 0.14,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 3.55,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 25.19,
+    "bare": 0,
+    "triangles": 14999,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Trot"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 6,
+      "worst_gap_pct": 1.6204987742353922,
+      "collapsed": 0,
+      "skate": 0.2046,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "trot",
+      "tear_edges": 62,
+      "worst_gap_pct": 4.202170430561155,
+      "collapsed": 7,
+      "skate": 29.1468,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 96,
+      "worst_gap_pct": 4.272053158850311,
+      "collapsed": 10,
+      "skate": 24.0348,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.52,
+    "combined_tears": 910,
+    "bend_tears": 332,
+    "head_pct": 2.63,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.53,
+    "bare": 0,
+    "triangles": 14289,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Trot"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 278,
+      "worst_gap_pct": 4.894673304988669,
+      "collapsed": 3,
+      "skate": 0.2046,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "trot",
+      "tear_edges": 664,
+      "worst_gap_pct": 7.809208178272281,
+      "collapsed": 6,
+      "skate": 29.0276,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 562,
+      "worst_gap_pct": 8.25219222621419,
+      "collapsed": 7,
+      "skate": 23.8571,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Cow_Holstein",
+  "template": "horse",
+  "source": "TornadoTitans/Cow_Holstein_Tripo/Cow_Holstein_Tripo.glb",
+  "what": "Tripo cow",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 4.27,
+    "combined_tears": 30,
+    "bend_tears": 4,
+    "head_pct": 2.88,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 36.07,
+    "bare": 0,
+    "triangles": 14997,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Trot"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 14,
+      "worst_gap_pct": 1.9933919728854048,
+      "collapsed": 0,
+      "skate": 0.5643,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "trot",
+      "tear_edges": 94,
+      "worst_gap_pct": 6.740569636800925,
+      "collapsed": 14,
+      "skate": 44.5669,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 71,
+      "worst_gap_pct": 6.3521392188003345,
+      "collapsed": 14,
+      "skate": 36.7131,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.3,
+    "combined_tears": 960,
+    "bend_tears": 207,
+    "head_pct": 4.33,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.46,
+    "bare": 0,
+    "triangles": 14181,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Trot"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 263,
+      "worst_gap_pct": 5.048567987026168,
+      "collapsed": 4,
+      "skate": 0.5683,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "trot",
+      "tear_edges": 669,
+      "worst_gap_pct": 9.154866554299495,
+      "collapsed": 6,
+      "skate": 45.5505,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 629,
+      "worst_gap_pct": 9.751151831297564,
+      "collapsed": 6,
+      "skate": 38.2225,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "fox_sample",
+  "template": "fox",
+  "source": "sample:model-fox.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "PASS",
+    "bleed_pct": 0.0,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 4.03,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 1.53,
+    "bare": 0,
+    "triangles": 1652,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Run"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 0.1013,
+      "errors": []
+     },
+     {
+      "name": "run",
+      "tear_edges": 7,
+      "worst_gap_pct": 5.76998477678609,
+      "collapsed": 5,
+      "skate": 20.0594,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": 39.0187,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 5.08,
+    "combined_tears": 19,
+    "bend_tears": 4,
+    "head_pct": 4.98,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.1,
+    "bare": 0,
+    "triangles": 1633,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Run"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 4,
+      "skate": 0.1013,
+      "errors": []
+     },
+     {
+      "name": "run",
+      "tear_edges": 53,
+      "worst_gap_pct": 11.214120180208356,
+      "collapsed": 3,
+      "skate": 20.3873,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 5,
+      "worst_gap_pct": 4.156988904164156,
+      "collapsed": 3,
+      "skate": 39.4569,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Dog_BlackTan",
+  "template": "fox",
+  "source": "TornadoTitans/Dog_BlackTan_Tripo/Dog_BlackTan_Tripo.glb",
+  "what": "Tripo dog",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.46,
+    "combined_tears": 17,
+    "bend_tears": 3,
+    "head_pct": 4.6,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 36.74,
+    "bare": 0,
+    "triangles": 15000,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Run"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 2.1413,
+      "errors": []
+     },
+     {
+      "name": "run",
+      "tear_edges": 549,
+      "worst_gap_pct": 8.048550474446452,
+      "collapsed": 20,
+      "skate": 20.361,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 3,
+      "skate": 55.1072,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.91,
+    "combined_tears": 749,
+    "bend_tears": 130,
+    "head_pct": 2.26,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.47,
+    "bare": 0,
+    "triangles": 13597,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Run"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 20,
+      "worst_gap_pct": 1.1662977995139847,
+      "collapsed": 1,
+      "skate": 2.1565,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 845,
+      "worst_gap_pct": 6.470261012771086,
+      "collapsed": 4,
+      "skate": 20.7621,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 137,
+      "worst_gap_pct": 3.3266026045071664,
+      "collapsed": 5,
+      "skate": 53.3346,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Cat_Tabby",
+  "template": "fox",
+  "source": "TornadoTitans/Cat_Tabby_Tripo/Cat_Tabby_Tripo.glb",
+  "what": "Tripo cat",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 6.45,
+    "combined_tears": 265,
+    "bend_tears": 44,
+    "head_pct": 3.75,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 46.41,
+    "bare": 0,
+    "triangles": 14915,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Run"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": 1.378,
+      "errors": []
+     },
+     {
+      "name": "run",
+      "tear_edges": 1075,
+      "worst_gap_pct": 8.723292147870868,
+      "collapsed": 20,
+      "skate": 22.8695,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 63,
+      "worst_gap_pct": 4.574984602896364,
+      "collapsed": 10,
+      "skate": 16.5418,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.88,
+    "combined_tears": 819,
+    "bend_tears": 157,
+    "head_pct": 2.76,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.53,
+    "bare": 0,
+    "triangles": 12529,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Run"
+    ],
+    "clip_checks": [
+     {
+      "name": "idle",
+      "tear_edges": 95,
+      "worst_gap_pct": 4.429282028482777,
+      "collapsed": 2,
+      "skate": 0.6029,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "run",
+      "tear_edges": 882,
+      "worst_gap_pct": 7.263330956141985,
+      "collapsed": 4,
+      "skate": 16.9506,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 211,
+      "worst_gap_pct": 6.414404000236173,
+      "collapsed": 5,
+      "skate": 21.1691,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "bird_sample",
+  "template": "bird",
+  "source": "sample:model-bird.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "CHECK",
+    "bleed_pct": 0.78,
+    "combined_tears": 2,
+    "bend_tears": 2,
+    "head_pct": 3.12,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 3.0,
+    "bare": 0,
+    "triangles": 2164,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 19,
+      "worst_gap_pct": 4.507962966018584,
+      "collapsed": 0,
+      "skate": 3.9065,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 3,
+      "skate": 0.0019,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 23.1608,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.78,
+    "combined_tears": 26,
+    "bend_tears": 4,
+    "head_pct": 2.36,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.08,
+    "bare": 0,
+    "triangles": 2158,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 99,
+      "worst_gap_pct": 7.975637468897537,
+      "collapsed": 0,
+      "skate": 3.9067,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 20,
+      "worst_gap_pct": 6.166175429594871,
+      "collapsed": 0,
+      "skate": 0.0019,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 32,
+      "worst_gap_pct": 6.166178084800615,
+      "collapsed": 0,
+      "skate": 23.1617,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Chicken_Hen",
+  "template": "bird",
+  "source": "TornadoTitans/Chicken_Hen_Tripo/Chicken_Hen_Tripo.glb",
+  "what": "Tripo hen",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 3.37,
+    "combined_tears": 651,
+    "bend_tears": 48,
+    "head_pct": 3.48,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 68.18,
+    "bare": 0,
+    "triangles": 14917,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 1749,
+      "worst_gap_pct": 8.534639922316725,
+      "collapsed": 27,
+      "skate": 0.0,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 51,
+      "worst_gap_pct": 2.3987913913751604,
+      "collapsed": 2,
+      "skate": 0.1755,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 89,
+      "worst_gap_pct": 3.4936571611620275,
+      "collapsed": 5,
+      "skate": 77.325,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 2.1,
+    "combined_tears": 875,
+    "bend_tears": 135,
+    "head_pct": 7.07,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.48,
+    "bare": 0,
+    "triangles": 13277,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 628,
+      "worst_gap_pct": 10.810321794566152,
+      "collapsed": 2,
+      "skate": 0.0,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 532,
+      "worst_gap_pct": 10.02695815563761,
+      "collapsed": 4,
+      "skate": 0.1751,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 661,
+      "worst_gap_pct": 10.026954737723125,
+      "collapsed": 6,
+      "skate": 81.6698,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Chicken_Rooster",
+  "template": "bird",
+  "source": "TornadoTitans/Chicken_Rooster_Tripo/Chicken_Rooster_Tripo.glb",
+  "what": "Tripo rooster",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 8.93,
+    "combined_tears": 1518,
+    "bend_tears": 170,
+    "head_pct": 2.29,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 71.66,
+    "bare": 0,
+    "triangles": 14988,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 1029,
+      "worst_gap_pct": 9.16138599666834,
+      "collapsed": 12,
+      "skate": 0.0,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 39,
+      "worst_gap_pct": 3.200996340066879,
+      "collapsed": 3,
+      "skate": 0.1194,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 57,
+      "worst_gap_pct": 2.809359099457592,
+      "collapsed": 5,
+      "skate": 28.2767,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 3.31,
+    "combined_tears": 659,
+    "bend_tears": 106,
+    "head_pct": 3.49,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.46,
+    "bare": 0,
+    "triangles": 13481,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 493,
+      "worst_gap_pct": 11.38586007217704,
+      "collapsed": 0,
+      "skate": 0.0,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 335,
+      "worst_gap_pct": 8.384163362091615,
+      "collapsed": 1,
+      "skate": 0.1344,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 509,
+      "worst_gap_pct": 8.667337523831083,
+      "collapsed": 3,
+      "skate": 33.4205,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "dragon_sample",
+  "template": "dragon",
+  "source": "sample:model-dragon.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.0,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 0.63,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 5.64,
+    "bare": 0,
+    "triangles": 2994,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Fly Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 2,
+      "worst_gap_pct": 0.4921943014241298,
+      "collapsed": 1,
+      "skate": 0.6912,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 0.4928,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 2,
+      "worst_gap_pct": 0.7668029711880952,
+      "collapsed": 0,
+      "skate": 12.1511,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 3.47,
+    "combined_tears": 57,
+    "bend_tears": 10,
+    "head_pct": 1.49,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.12,
+    "bare": 0,
+    "triangles": 2980,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Fly Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 68,
+      "worst_gap_pct": 3.766581261872172,
+      "collapsed": 2,
+      "skate": 0.7655,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 0.4953,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 12,
+      "worst_gap_pct": 2.3750319377532065,
+      "collapsed": 1,
+      "skate": 12.1033,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Dragon",
+  "template": "dragon",
+  "source": "Smeltdown/dragon/Dragon.fbx",
+  "what": "Smeltdown dragon",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 10.01,
+    "combined_tears": 1211,
+    "bend_tears": 161,
+    "head_pct": 0,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 77.27,
+    "bare": 0,
+    "triangles": 14980,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Fly Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 1125,
+      "worst_gap_pct": 8.860293149458295,
+      "collapsed": 13,
+      "skate": 4.6292,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 80,
+      "worst_gap_pct": 3.8011512072072438,
+      "collapsed": 3,
+      "skate": 3.9542,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 41,
+      "worst_gap_pct": 3.0183464909744484,
+      "collapsed": 5,
+      "skate": 5.3268,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 10.77,
+    "combined_tears": 1408,
+    "bend_tears": 103,
+    "head_pct": 4.27,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.5,
+    "bare": 0,
+    "triangles": 12233,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Fly Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 1143,
+      "worst_gap_pct": 22.202821940504137,
+      "collapsed": 2,
+      "skate": 2.6162,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 352,
+      "worst_gap_pct": 6.574695929243698,
+      "collapsed": 2,
+      "skate": 3.9611,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 532,
+      "worst_gap_pct": 10.465017112363515,
+      "collapsed": 4,
+      "skate": 7.8354,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Drake",
+  "template": "dragon",
+  "source": "Smeltdown/drake/Drake.fbx",
+  "what": "Smeltdown drake",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 3.8,
+    "combined_tears": 389,
+    "bend_tears": 42,
+    "head_pct": 2.61,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 58.56,
+    "bare": 0,
+    "triangles": 14993,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Fly Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 299,
+      "worst_gap_pct": 7.834363395211222,
+      "collapsed": 10,
+      "skate": 14.9226,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 2,
+      "worst_gap_pct": 0.5830541470274864,
+      "collapsed": 2,
+      "skate": 5.5045,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 101,
+      "worst_gap_pct": 5.391839949584415,
+      "collapsed": 4,
+      "skate": 5.344,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 5.37,
+    "combined_tears": 898,
+    "bend_tears": 118,
+    "head_pct": 2.95,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.53,
+    "bare": 0,
+    "triangles": 13012,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Fly Flap"
+    ],
+    "clip_checks": [
+     {
+      "name": "fly",
+      "tear_edges": 495,
+      "worst_gap_pct": 22.10519392014489,
+      "collapsed": 3,
+      "skate": 0.0,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 170,
+      "worst_gap_pct": 6.340928103958007,
+      "collapsed": 5,
+      "skate": 0.5856,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 246,
+      "worst_gap_pct": 8.535693037928874,
+      "collapsed": 3,
+      "skate": 1.0506,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "kaiju_sample",
+  "template": "kaiju",
+  "source": "sample:model-kaiju.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.0,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 1.4,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 1.27,
+    "bare": 0,
+    "triangles": 2318,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 2,
+      "worst_gap_pct": 2.0373041876826754,
+      "collapsed": 2,
+      "skate": 10.2948,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": 0.0234,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": 7.8723,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.8,
+    "combined_tears": 33,
+    "bend_tears": 10,
+    "head_pct": 2.11,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.07,
+    "bare": 0,
+    "triangles": 2318,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 32,
+      "worst_gap_pct": 5.163489944026651,
+      "collapsed": 2,
+      "skate": 10.3349,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 6,
+      "worst_gap_pct": 5.456007132128939,
+      "collapsed": 2,
+      "skate": 0.0234,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 34,
+      "worst_gap_pct": 5.191429008826151,
+      "collapsed": 0,
+      "skate": 7.3334,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "spider_sample",
+  "template": "spider",
+  "source": "sample:model-spider.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.06,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 1.14,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 3.79,
+    "bare": 0,
+    "triangles": 1600,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 139.8416,
+      "errors": []
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 0.3692,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": 57.9339,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 7.2,
+    "combined_tears": 15,
+    "bend_tears": 2,
+    "head_pct": 2.83,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.09,
+    "bare": 0,
+    "triangles": 1600,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 8,
+      "worst_gap_pct": 5.418766506237085,
+      "collapsed": 0,
+      "skate": 139.8418,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": 0.3692,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 3,
+      "worst_gap_pct": 1.7160921329881926,
+      "collapsed": 1,
+      "skate": 57.9332,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Crawler",
+  "template": "spider",
+  "source": "Smeltdown/crawler/Crawler.fbx",
+  "what": "Smeltdown hexapod",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 6.68,
+    "combined_tears": 602,
+    "bend_tears": 11,
+    "head_pct": 5.9,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 50.98,
+    "bare": 0,
+    "triangles": 14998,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 441,
+      "worst_gap_pct": 7.9443320629280585,
+      "collapsed": 19,
+      "skate": 51.2066,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 1,
+      "worst_gap_pct": 0.6666702401121544,
+      "collapsed": 2,
+      "skate": 5.1193,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 65,
+      "worst_gap_pct": 4.719723608232579,
+      "collapsed": 21,
+      "skate": 14.3416,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 4.92,
+    "combined_tears": 567,
+    "bend_tears": 88,
+    "head_pct": 2.71,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.47,
+    "bare": 0,
+    "triangles": 11978,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 664,
+      "worst_gap_pct": 16.637751223053606,
+      "collapsed": 6,
+      "skate": 49.1713,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 36,
+      "worst_gap_pct": 2.730822012084896,
+      "collapsed": 2,
+      "skate": 4.1361,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 345,
+      "worst_gap_pct": 15.418771345248103,
+      "collapsed": 2,
+      "skate": 20.568,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "reef_crab",
+  "template": "spider",
+  "source": "Heartroot/reef_crab/tripo_convert_a26c3cfb-4b84-4c49-aed3-614135f3c96f.fbx",
+  "what": "Tripo crab",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 2.27,
+    "combined_tears": 100,
+    "bend_tears": 14,
+    "head_pct": 10.12,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 13.03,
+    "bare": 0,
+    "triangles": 7888,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 282,
+      "worst_gap_pct": 7.718619763352084,
+      "collapsed": 6,
+      "skate": 56.4313,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 2,
+      "worst_gap_pct": 2.7867177514623664,
+      "collapsed": 0,
+      "skate": 4.3103,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 27,
+      "worst_gap_pct": 3.869413640102641,
+      "collapsed": 15,
+      "skate": 15.7518,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 7.89,
+    "combined_tears": 250,
+    "bend_tears": 62,
+    "head_pct": 6.58,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.26,
+    "bare": 0,
+    "triangles": 6397,
+    "clips": [
+     "Idle",
+     "Walk",
+     "Attack"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 274,
+      "worst_gap_pct": 21.02018613397065,
+      "collapsed": 2,
+      "skate": 65.1559,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 13,
+      "worst_gap_pct": 4.6423032975043,
+      "collapsed": 0,
+      "skate": 4.2994,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 178,
+      "worst_gap_pct": 16.516108835994363,
+      "collapsed": 4,
+      "skate": 19.2277,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "snake_sample",
+  "template": "snake",
+  "source": "sample:model-snake.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "PASS",
+    "bleed_pct": 0.0,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 3.0,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 35.18,
+    "bare": 0,
+    "triangles": 1130,
+    "clips": [
+     "Idle",
+     "Side winding",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "PASS",
+    "bleed_pct": 0.0,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 4.32,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.09,
+    "bare": 0,
+    "triangles": 1130,
+    "clips": [
+     "Idle",
+     "Side winding",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 2,
+      "worst_gap_pct": 2.226817424512394,
+      "collapsed": 0,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "glass_eel",
+  "template": "snake",
+  "source": "Heartroot/glass_eel/tripo_convert_8b3f2a4e-67b2-40a6-b6fc-e2ba3bfe9bd4.fbx",
+  "what": "Tripo eel",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.27,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 0.76,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 3.23,
+    "bare": 0,
+    "triangles": 7684,
+    "clips": [
+     "Idle",
+     "Side winding",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 3,
+      "worst_gap_pct": 0.43277271719904914,
+      "collapsed": 3,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.0,
+    "combined_tears": 16,
+    "bend_tears": 27,
+    "head_pct": 4.91,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.25,
+    "bare": 0,
+    "triangles": 7609,
+    "clips": [
+     "Idle",
+     "Side winding",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 78,
+      "worst_gap_pct": 4.812435329692071,
+      "collapsed": 3,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 229,
+      "worst_gap_pct": 4.636414193751322,
+      "collapsed": 2,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 380,
+      "worst_gap_pct": 6.1303829889941985,
+      "collapsed": 3,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "sea_serpent",
+  "template": "snake",
+  "source": "Heartroot/sea_serpent/tripo_convert_fa9b8772-bcb1-44f0-bdc5-af93e2744360.fbx",
+  "what": "Tripo serpent (coiled)",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.32,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 0.15,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 2.85,
+    "bare": 0,
+    "triangles": 7803,
+    "clips": [
+     "Idle",
+     "Side winding",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 1,
+      "worst_gap_pct": 0.5089439988545564,
+      "collapsed": 2,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 3,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 6,
+      "worst_gap_pct": 2.0622098959216415,
+      "collapsed": 1,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.53,
+    "combined_tears": 2,
+    "bend_tears": 29,
+    "head_pct": 1.04,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.23,
+    "bare": 0,
+    "triangles": 7796,
+    "clips": [
+     "Idle",
+     "Side winding",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 21,
+      "worst_gap_pct": 4.384346903643651,
+      "collapsed": 4,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 24,
+      "worst_gap_pct": 4.253290998257557,
+      "collapsed": 3,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 36,
+      "worst_gap_pct": 3.182622914999596,
+      "collapsed": 0,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "shark_sample",
+  "template": "shark",
+  "source": "sample:model-shark.glb",
+  "what": "M2M sample",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "PASS",
+    "bleed_pct": 0.01,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 18.07,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 4.73,
+    "bare": 0,
+    "triangles": 6576,
+    "clips": [
+     "Idle",
+     "Swim Horizontal",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 10,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 11,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 8,
+      "skate": null,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.52,
+    "combined_tears": 116,
+    "bend_tears": 46,
+    "head_pct": 16.47,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.19,
+    "bare": 0,
+    "triangles": 6386,
+    "clips": [
+     "Idle",
+     "Swim Horizontal",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 85,
+      "worst_gap_pct": 5.6407797341256325,
+      "collapsed": 1,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 57,
+      "worst_gap_pct": 6.323261358824345,
+      "collapsed": 0,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 45,
+      "worst_gap_pct": 5.621412393305299,
+      "collapsed": 2,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "Shark",
+  "template": "shark",
+  "source": "TornadoTitans/Shark_Tripo/Shark_Tripo.glb",
+  "what": "Tripo shark",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "CHECK",
+    "bleed_pct": 0.0,
+    "combined_tears": 2,
+    "bend_tears": 1,
+    "head_pct": 22.43,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 18.74,
+    "bare": 0,
+    "triangles": 14999,
+    "clips": [
+     "Idle",
+     "Swim Horizontal",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 1,
+      "worst_gap_pct": 0.41001749982605756,
+      "collapsed": 1,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 1,
+      "skate": null,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 0.01,
+    "combined_tears": 379,
+    "bend_tears": 201,
+    "head_pct": 18.34,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.45,
+    "bare": 0,
+    "triangles": 14962,
+    "clips": [
+     "Idle",
+     "Swim Horizontal",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 222,
+      "worst_gap_pct": 3.122930378046627,
+      "collapsed": 4,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 42,
+      "worst_gap_pct": 2.929973039134825,
+      "collapsed": 0,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 167,
+      "worst_gap_pct": 2.6507789075521897,
+      "collapsed": 7,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "label": "megalodon",
+  "template": "shark",
+  "source": "Heartroot/the_megalodon/tripo_convert_1414b4ed-40c3-4662-b60f-070bdc5544c5.fbx",
+  "what": "Tripo shark",
+  "methods": {
+   "autorig": {
+    "exit": 0,
+    "grade": "PASS",
+    "bleed_pct": 0.03,
+    "combined_tears": 0,
+    "bend_tears": 0,
+    "head_pct": 25.47,
+    "stand_folds": null,
+    "max_influences": 4,
+    "skin_seconds": 14.63,
+    "bare": 0,
+    "triangles": 14999,
+    "clips": [
+     "Idle",
+     "Swim Horizontal",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "idle",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     },
+     {
+      "name": "walk",
+      "tear_edges": 0,
+      "worst_gap_pct": 0,
+      "collapsed": 0,
+      "skate": null,
+      "errors": []
+     }
+    ]
+   },
+   "m2m": {
+    "exit": 0,
+    "grade": "FAIL",
+    "bleed_pct": 1.14,
+    "combined_tears": 391,
+    "bend_tears": 191,
+    "head_pct": 21.17,
+    "stand_folds": null,
+    "max_influences": 2,
+    "skin_seconds": 0.4,
+    "bare": 0,
+    "triangles": 14919,
+    "clips": [
+     "Idle",
+     "Swim Horizontal",
+     "Bite"
+    ],
+    "clip_checks": [
+     {
+      "name": "attack",
+      "tear_edges": 260,
+      "worst_gap_pct": 5.97511504354467,
+      "collapsed": 3,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "idle",
+      "tear_edges": 204,
+      "worst_gap_pct": 6.5484111853095435,
+      "collapsed": 2,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     },
+     {
+      "name": "walk",
+      "tear_edges": 259,
+      "worst_gap_pct": 5.887330375456477,
+      "collapsed": 3,
+      "skate": null,
+      "errors": [
+       "stretched edges"
+      ]
+     }
+    ]
+   }
+  }
+ }
+]

@@ -1,0 +1,13 @@
+# Python 3.9 - 3.12 (MediaPipe has no wheels for 3.13+)
+mediapipe==0.10.14
+opencv-python>=4.8
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+PyQt5>=5.15
+# Robust 2D tracking (person detector + tracker + RTMPose)
+rtmlib>=0.0.13
+onnxruntime>=1.16
+# 3D lifting (MotionBERT). CPU build is enough:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
