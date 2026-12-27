@@ -1,0 +1,233 @@
+{
+  "video_id": "ds-glowing-rectangle-monday",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "cast_1_monday_survivor",
+          "role": "The Monday Survivor \u2014 a tired office stickman trying to earn the right to nap",
+          "wardrobe": "Crumpled charcoal hoodie, one mismatched sock, lanyard worn backwards, coffee stain shaped like a small country on the chest",
+          "appearance": "3D stickman sketch: chalk-outline wireframe limbs, hollow oval head with two dot eyes, graphite smudges under the eyes, faint pencil-hatch shading, slightly bent posture like a folding chair, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "cast_2_the_glowing_rectangle",
+          "role": "The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor",
+          "wardrobe": "Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie",
+          "appearance": "3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Congratulations, You're Awake \u2014 4 ALARMS = 0 WINS \u2014 Congratulations",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 13.83,
+      "rig_type": "stickman_desk_burnout",
+      "key_labels": [
+        "CONGRATULATIONS YOU RE",
+        "4 ALARMS = 0 WINS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Congratulations, You're Awake \u2014 4 ALARMS = 0 WINS \u2014 Congratulations. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Congratulations, You're Awake \u2014 4 ALARMS = 0 WINS \u2014 Congratulations. Subjects: The Monday Survivor \u2014 a tired office stickman trying to earn the right to nap wearing Crumpled charcoal hoodie, one mismatched sock, lanyard worn backwards, coffee stain shaped like a small country on the chest (3D stickman sketch: chalk-outline wireframe limbs, hollow oval head with two dot eyes, graphite smudges under the eyes, faint pencil-hatch shading, slightly bent posture like a folding chair, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor wearing Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie (3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "cast_2_the_glowing_rectangle",
+          "role": "The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor",
+          "wardrobe": "Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie",
+          "appearance": "3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Seven Hundred Tired Strangers \u2014 1% EYE CONTACT \u2014 On the train you hold a smaller glowing rectangle, staring at the bigger glowing rectangle's cousin",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 16.411,
+      "rig_type": "stickman_phone_doomscroll",
+      "key_labels": [
+        "SEVEN HUNDRED TIRED",
+        "1% EYE CONTACT"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Seven Hundred Tired Strangers \u2014 1% EYE CONTACT \u2014 On the train you hold a smaller glowing rectangle, staring at the bigger glowing rectangle's cousin. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Seven Hundred Tired Strangers \u2014 1% EYE CONTACT \u2014 On the train you hold a smaller glowing rectangle, staring at the bigger glowing rectangle's cousin. Subjects: The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor wearing Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie (3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "cast_1_monday_survivor",
+          "role": "The Monday Survivor \u2014 a tired office stickman trying to earn the right to nap",
+          "wardrobe": "Crumpled charcoal hoodie, one mismatched sock, lanyard worn backwards, coffee stain shaped like a small country on the chest",
+          "appearance": "3D stickman sketch: chalk-outline wireframe limbs, hollow oval head with two dot eyes, graphite smudges under the eyes, faint pencil-hatch shading, slightly bent posture like a folding chair, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "cast_2_the_glowing_rectangle",
+          "role": "The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor",
+          "wardrobe": "Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie",
+          "appearance": "3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of A Tiny Glowing Rectangle \u2014 1 JOB = 3 SCREENS \u2014 At the office you stare at a glowing rectangle so you can afford a smaller glowing rectangle",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 14.96,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "TINY GLOWING RECTANGLE",
+        "1 JOB = 3 SCREENS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: A Tiny Glowing Rectangle \u2014 1 JOB = 3 SCREENS \u2014 At the office you stare at a glowing rectangle so you can afford a smaller glowing rectangle. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of A Tiny Glowing Rectangle \u2014 1 JOB = 3 SCREENS \u2014 At the office you stare at a glowing rectangle so you can afford a smaller glowing rectangle. Subjects: The Monday Survivor \u2014 a tired office stickman trying to earn the right to nap wearing Crumpled charcoal hoodie, one mismatched sock, lanyard worn backwards, coffee stain shaped like a small country on the chest (3D stickman sketch: chalk-outline wireframe limbs, hollow oval head with two dot eyes, graphite smudges under the eyes, faint pencil-hatch shading, slightly bent posture like a folding chair, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor wearing Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie (3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "cast_2_the_glowing_rectangle",
+          "role": "The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor",
+          "wardrobe": "Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie",
+          "appearance": "3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Meeting About A Button \u2014 90 MIN = 0 ANSWERS \u2014 Then there's the meeting",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 13.958,
+      "rig_type": "stickman_meeting_pain",
+      "key_labels": [
+        "MEETING ABOUT BUTTON",
+        "90 MIN = 0 ANSWERS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Meeting About A Button \u2014 90 MIN = 0 ANSWERS \u2014 Then there's the meeting. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Meeting About A Button \u2014 90 MIN = 0 ANSWERS \u2014 Then there's the meeting. Subjects: The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor wearing Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie (3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "cast_1_monday_survivor",
+          "role": "The Monday Survivor \u2014 a tired office stickman trying to earn the right to nap",
+          "wardrobe": "Crumpled charcoal hoodie, one mismatched sock, lanyard worn backwards, coffee stain shaped like a small country on the chest",
+          "appearance": "3D stickman sketch: chalk-outline wireframe limbs, hollow oval head with two dot eyes, graphite smudges under the eyes, faint pencil-hatch shading, slightly bent posture like a folding chair, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "cast_2_the_glowing_rectangle",
+          "role": "The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor",
+          "wardrobe": "Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie",
+          "appearance": "3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Upgrading Everything Else \u2014 2 MIN = 24 PAYMENTS \u2014 At 5:58 you buy a third glowing rectangle on credit",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 15.28,
+      "rig_type": "stickman_phone_doomscroll",
+      "key_labels": [
+        "UPGRADING EVERYTHING ELSE",
+        "2 MIN = 24 PAYMENTS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Upgrading Everything Else \u2014 2 MIN = 24 PAYMENTS \u2014 At 5:58 you buy a third glowing rectangle on credit. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Upgrading Everything Else \u2014 2 MIN = 24 PAYMENTS \u2014 At 5:58 you buy a third glowing rectangle on credit. Subjects: The Monday Survivor \u2014 a tired office stickman trying to earn the right to nap wearing Crumpled charcoal hoodie, one mismatched sock, lanyard worn backwards, coffee stain shaped like a small country on the chest (3D stickman sketch: chalk-outline wireframe limbs, hollow oval head with two dot eyes, graphite smudges under the eyes, faint pencil-hatch shading, slightly bent posture like a folding chair, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor wearing Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie (3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "cast_2_the_glowing_rectangle",
+          "role": "The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor",
+          "wardrobe": "Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie",
+          "appearance": "3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Monday Blinks First \u2014 48 HRS = 0 REST \u2014 Friday arrives",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 14.982,
+      "rig_type": "stickman_phone_doomscroll",
+      "key_labels": [
+        "MONDAY BLINKS FIRST",
+        "48 HRS = 0 REST"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Monday Blinks First \u2014 48 HRS = 0 REST \u2014 Friday arrives. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Monday Blinks First \u2014 48 HRS = 0 REST \u2014 Friday arrives. Subjects: The Glowing Rectangle \u2014 desk oracle, time thief, and unpaid supervisor wearing Glossy black bezel, one cracked corner, tiny laminated badge reading EMPLOYEE ZERO, frayed charging cable worn like a necktie (3D stickman-sketch monitor with spindly stick arms and stick legs, chalk-sketched screen glow spilling onto the desk, floating pixel dust, smug pixel-smile that never changes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1734 @@
+{
+  "video_id": "ds-glowing-rectangle-monday",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 89.421,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/ds-glowing-rectangle-monday/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 13.83,
+      "duration_sec": 13.83,
+      "narration": "Congratulations. You woke up before the sun, drank bean water, and called it breakfast. Your alarm has four names now. You answered none of them. Somewhere, a clock is proud of you. You are not proud of you.",
+      "segments": [
+        {
+          "text": "Congratulations. You woke up before the sun drank bean water and called it breakfast. Your",
+          "start": 0.0,
+          "end": 5.9,
+          "global_start": 0.0,
+          "global_end": 5.9
+        },
+        {
+          "text": "alarm has four names now. You answered none of them. Somewhere a clock is proud of you.",
+          "start": 5.9,
+          "end": 11.76,
+          "global_start": 5.9,
+          "global_end": 11.76
+        },
+        {
+          "text": "You are not proud of you.",
+          "start": 12.22,
+          "end": 13.42,
+          "global_start": 12.22,
+          "global_end": 13.42
+        }
+      ],
+      "words": [
+        {
+          "word": "Congratulations.",
+          "start": 0.0,
+          "end": 0.54,
+          "global_start": 0.0,
+          "global_end": 0.54
+        },
+        {
+          "word": "You",
+          "start": 1.72,
+          "end": 1.73,
+          "global_start": 1.72,
+          "global_end": 1.73
+        },
+        {
+          "word": "woke",
+          "start": 1.72,
+          "end": 1.9,
+          "global_start": 1.72,
+          "global_end": 1.9
+        },
+        {
+          "word": "up",
+          "start": 1.9,
+          "end": 2.1,
+          "global_start": 1.9,
+          "global_end": 2.1
+        },
+        {
+          "word": "before",
+          "start": 2.1,
+          "end": 2.38,
+          "global_start": 2.1,
+          "global_end": 2.38
+        },
+        {
+          "word": "the",
+          "start": 2.38,
+          "end": 2.56,
+          "global_start": 2.38,
+          "global_end": 2.56
+        },
+        {
+          "word": "sun",
+          "start": 2.56,
+          "end": 2.8,
+          "global_start": 2.56,
+          "global_end": 2.8
+        },
+        {
+          "word": "drank",
+          "start": 2.8,
+          "end": 3.12,
+          "global_start": 2.8,
+          "global_end": 3.12
+        },
+        {
+          "word": "bean",
+          "start": 3.12,
+          "end": 3.56,
+          "global_start": 3.12,
+          "global_end": 3.56
+        },
+        {
+          "word": "water",
+          "start": 3.56,
+          "end": 4.0,
+          "global_start": 3.56,
+          "global_end": 4.0
+        },
+        {
+          "word": "and",
+          "start": 4.0,
+          "end": 4.28,
+          "global_start": 4.0,
+          "global_end": 4.28
+        },
+        {
+          "word": "called",
+          "start": 4.28,
+          "end": 4.54,
+          "global_start": 4.28,
+          "global_end": 4.54
+        },
+        {
+          "word": "it",
+          "start": 4.54,
+          "end": 4.7,
+          "global_start": 4.54,
+          "global_end": 4.7
+        },
+        {
+          "word": "breakfast.",
+          "start": 4.7,
+          "end": 4.9,
+          "global_start": 4.7,
+          "global_end": 4.9
+        },
+        {
+          "word": "Your",
+          "start": 5.84,
+          "end": 5.9,
+          "global_start": 5.84,
+          "global_end": 5.9
+        },
+        {
+          "word": "alarm",
+          "start": 5.9,
+          "end": 6.18,
+          "global_start": 5.9,
+          "global_end": 6.18
+        },
+        {
+          "word": "has",
+          "start": 6.18,
+          "end": 6.6,
+          "global_start": 6.18,
+          "global_end": 6.6
+        },
+        {
+          "word": "four",
+          "start": 6.6,
+          "end": 6.86,
+          "global_start": 6.6,
+          "global_end": 6.86
+        },
+        {
+          "word": "names",
+          "start": 6.86,
+          "end": 7.28,
+          "global_start": 6.86,
+          "global_end": 7.28
+        },
+        {
+          "word": "now.",
+          "start": 7.28,
+          "end": 7.64,
+          "global_start": 7.28,
+          "global_end": 7.64
+        },
+        {
+          "word": "You",
+          "start": 8.14,
+          "end": 8.32,
+          "global_start": 8.14,
+          "global_end": 8.32
+        },
+        {
+          "word": "answered",
+          "start": 8.32,
+          "end": 8.66,
+          "global_start": 8.32,
+          "global_end": 8.66
+        },
+        {
+          "word": "none",
+          "start": 8.66,
+          "end": 8.98,
+          "global_start": 8.66,
+          "global_end": 8.98
+        },
+        {
+          "word": "of",
+          "start": 8.98,
+          "end": 9.2,
+          "global_start": 8.98,
+          "global_end": 9.2
+        },
+        {
+          "word": "them.",
+          "start": 9.2,
+          "end": 9.38,
+          "global_start": 9.2,
+          "global_end": 9.38
+        },
+        {
+          "word": "Somewhere",
+          "start": 9.88,
+          "end": 10.06,
+          "global_start": 9.88,
+          "global_end": 10.06
+        },
+        {
+          "word": "a",
+          "start": 10.06,
+          "end": 10.5,
+          "global_start": 10.06,
+          "global_end": 10.5
+        },
+        {
+          "word": "clock",
+          "start": 10.5,
+          "end": 10.78,
+          "global_start": 10.5,
+          "global_end": 10.78
+        },
+        {
+          "word": "is",
+          "start": 10.78,
+          "end": 11.04,
+          "global_start": 10.78,
+          "global_end": 11.04
+        },
+        {
+          "word": "proud",
+          "start": 11.04,
+          "end": 11.24,
+          "global_start": 11.04,
+          "global_end": 11.24
+        },
+        {
+          "word": "of",
+          "start": 11.24,
+          "end": 11.58,
+          "global_start": 11.24,
+          "global_end": 11.58
+        },
+        {
+          "word": "you.",
+          "start": 11.58,
+          "end": 11.76,
+          "global_start": 11.58,
+          "global_end": 11.76
+        },
+        {
+          "word": "You",
+          "start": 12.22,
+          "end": 12.3,
+          "global_start": 12.22,
+          "global_end": 12.3
+        },
+        {
+          "word": "are",
+          "start": 12.3,
+          "end": 12.4,
+          "global_start": 12.3,
+          "global_end": 12.4
+        },
+        {
+          "word": "not",
+          "start": 12.4,
+          "end": 12.58,
+          "global_start": 12.4,
+          "global_end": 12.58
+        },
+        {
+          "word": "proud",
+          "start": 12.58,
+          "end": 12.92,
+          "global_start": 12.58,
+          "global_end": 12.92
+        },
+        {
+          "word": "of",
+          "start": 12.92,
+          "end": 13.22,
+          "global_start": 12.92,
+          "global_end": 13.22
+        },
+        {
+          "word": "you.",
+          "start": 13.22,
+          "end": 13.42,
+          "global_start": 13.22,
+          "global_end": 13.42
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/ds-glowing-rectangle-monday/scene_2.wav",
+      "start_sec": 13.83,
+      "end_sec": 30.241,
+      "duration_sec": 16.411,
+      "narration": "On the train you hold a smaller glowing rectangle, staring at the bigger glowing rectangle's cousin. Everyone looks equally dead. Nobody speaks. Seven hundred people, one shared personality: low battery and mild, unshakable dread.",
+      "segments": [
+        {
+          "text": "On the train you hold a smaller glowing rectangle,",
+          "start": 0.0,
+          "end": 2.52,
+          "global_start": 13.83,
+          "global_end": 16.35
+        },
+        {
+          "text": "staring at the bigger glowing rectangle's cousin.",
+          "start": 3.06,
+          "end": 5.38,
+          "global_start": 16.89,
+          "global_end": 19.21
+        },
+        {
+          "text": "Everyone looks equally dead.",
+          "start": 6.24,
+          "end": 7.66,
+          "global_start": 20.07,
+          "global_end": 21.49
+        },
+        {
+          "text": "Nobody speaks.",
+          "start": 8.52,
+          "end": 9.04,
+          "global_start": 22.35,
+          "global_end": 22.87
+        },
+        {
+          "text": "700 people, one shared personality,",
+          "start": 10.18,
+          "end": 12.38,
+          "global_start": 24.01,
+          "global_end": 26.21
+        },
+        {
+          "text": "low battery and mild, unshakable dread.",
+          "start": 13.06,
+          "end": 15.8,
+          "global_start": 26.89,
+          "global_end": 29.63
+        }
+      ],
+      "words": [
+        {
+          "word": "On",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 13.83,
+          "global_end": 14.03
+        },
+        {
+          "word": "the",
+          "start": 0.2,
+          "end": 0.3,
+          "global_start": 14.03,
+          "global_end": 14.13
+        },
+        {
+          "word": "train",
+          "start": 0.3,
+          "end": 0.54,
+          "global_start": 14.13,
+          "global_end": 14.37
+        },
+        {
+          "word": "you",
+          "start": 0.54,
+          "end": 0.8,
+          "global_start": 14.37,
+          "global_end": 14.63
+        },
+        {
+          "word": "hold",
+          "start": 0.8,
+          "end": 1.04,
+          "global_start": 14.63,
+          "global_end": 14.87
+        },
+        {
+          "word": "a",
+          "start": 1.04,
+          "end": 1.2,
+          "global_start": 14.87,
+          "global_end": 15.03
+        },
+        {
+          "word": "smaller",
+          "start": 1.2,
+          "end": 1.56,
+          "global_start": 15.03,
+          "global_end": 15.39
+        },
+        {
+          "word": "glowing",
+          "start": 1.56,
+          "end": 1.9,
+          "global_start": 15.39,
+          "global_end": 15.73
+        },
+        {
+          "word": "rectangle,",
+          "start": 1.9,
+          "end": 2.52,
+          "global_start": 15.73,
+          "global_end": 16.35
+        },
+        {
+          "word": "staring",
+          "start": 3.06,
+          "end": 3.24,
+          "global_start": 16.89,
+          "global_end": 17.07
+        },
+        {
+          "word": "at",
+          "start": 3.24,
+          "end": 3.6,
+          "global_start": 17.07,
+          "global_end": 17.43
+        },
+        {
+          "word": "the",
+          "start": 3.6,
+          "end": 3.68,
+          "global_start": 17.43,
+          "global_end": 17.51
+        },
+        {
+          "word": "bigger",
+          "start": 3.68,
+          "end": 3.96,
+          "global_start": 17.51,
+          "global_end": 17.79
+        },
+        {
+          "word": "glowing",
+          "start": 3.96,
+          "end": 4.4,
+          "global_start": 17.79,
+          "global_end": 18.23
+        },
+        {
+          "word": "rectangle's",
+          "start": 4.4,
+          "end": 5.14,
+          "global_start": 18.23,
+          "global_end": 18.97
+        },
+        {
+          "word": "cousin.",
+          "start": 5.14,
+          "end": 5.38,
+          "global_start": 18.97,
+          "global_end": 19.21
+        },
+        {
+          "word": "Everyone",
+          "start": 6.24,
+          "end": 6.44,
+          "global_start": 20.07,
+          "global_end": 20.27
+        },
+        {
+          "word": "looks",
+          "start": 6.44,
+          "end": 6.8,
+          "global_start": 20.27,
+          "global_end": 20.63
+        },
+        {
+          "word": "equally",
+          "start": 6.8,
+          "end": 7.1,
+          "global_start": 20.63,
+          "global_end": 20.93
+        },
+        {
+          "word": "dead.",
+          "start": 7.1,
+          "end": 7.66,
+          "global_start": 20.93,
+          "global_end": 21.49
+        },
+        {
+          "word": "Nobody",
+          "start": 8.52,
+          "end": 8.58,
+          "global_start": 22.35,
+          "global_end": 22.41
+        },
+        {
+          "word": "speaks.",
+          "start": 8.58,
+          "end": 9.04,
+          "global_start": 22.41,
+          "global_end": 22.87
+        },
+        {
+          "word": "700",
+          "start": 10.18,
+          "end": 10.19,
+          "global_start": 24.01,
+          "global_end": 24.02
+        },
+        {
+          "word": "people,",
+          "start": 10.18,
+          "end": 10.92,
+          "global_start": 24.01,
+          "global_end": 24.75
+        },
+        {
+          "word": "one",
+          "start": 11.18,
+          "end": 11.34,
+          "global_start": 25.01,
+          "global_end": 25.17
+        },
+        {
+          "word": "shared",
+          "start": 11.34,
+          "end": 11.66,
+          "global_start": 25.17,
+          "global_end": 25.49
+        },
+        {
+          "word": "personality,",
+          "start": 11.66,
+          "end": 12.38,
+          "global_start": 25.49,
+          "global_end": 26.21
+        },
+        {
+          "word": "low",
+          "start": 13.06,
+          "end": 13.24,
+          "global_start": 26.89,
+          "global_end": 27.07
+        },
+        {
+          "word": "battery",
+          "start": 13.24,
+          "end": 13.76,
+          "global_start": 27.07,
+          "global_end": 27.59
+        },
+        {
+          "word": "and",
+          "start": 13.76,
+          "end": 14.02,
+          "global_start": 27.59,
+          "global_end": 27.85
+        },
+        {
+          "word": "mild,",
+          "start": 14.02,
+          "end": 14.42,
+          "global_start": 27.85,
+          "global_end": 28.25
+        },
+        {
+          "word": "unshakable",
+          "start": 14.88,
+          "end": 15.44,
+          "global_start": 28.71,
+          "global_end": 29.27
+        },
+        {
+          "word": "dread.",
+          "start": 15.44,
+          "end": 15.8,
+          "global_start": 29.27,
+          "global_end": 29.63
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/ds-glowing-rectangle-monday/scene_3.wav",
+      "start_sec": 30.241,
+      "end_sec": 45.201,
+      "duration_sec": 14.96,
+      "narration": "At the office you stare at a glowing rectangle so you can afford a smaller glowing rectangle. Economists call this a career. Your spine calls it a hostage situation. The rectangle calls it Tuesday, and it wants more.",
+      "segments": [
+        {
+          "text": "At the office you stare at a glowing rectangle",
+          "start": 0.0,
+          "end": 2.08,
+          "global_start": 30.241,
+          "global_end": 32.321
+        },
+        {
+          "text": "so you can afford a smaller glowing rectangle.",
+          "start": 2.08,
+          "end": 5.14,
+          "global_start": 32.321,
+          "global_end": 35.381
+        },
+        {
+          "text": "Economists call this a career.",
+          "start": 5.86,
+          "end": 7.42,
+          "global_start": 36.101,
+          "global_end": 37.661
+        },
+        {
+          "text": "Your spine calls it a hostage situation.",
+          "start": 8.32,
+          "end": 10.68,
+          "global_start": 38.561,
+          "global_end": 40.921
+        },
+        {
+          "text": "The rectangle calls it Tuesday and it wants more.",
+          "start": 11.6,
+          "end": 14.4,
+          "global_start": 41.841,
+          "global_end": 44.641
+        }
+      ],
+      "words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 30.241,
+          "global_end": 30.381
+        },
+        {
+          "word": "the",
+          "start": 0.14,
+          "end": 0.26,
+          "global_start": 30.381,
+          "global_end": 30.501
+        },
+        {
+          "word": "office",
+          "start": 0.26,
+          "end": 0.6,
+          "global_start": 30.501,
+          "global_end": 30.841
+        },
+        {
+          "word": "you",
+          "start": 0.6,
+          "end": 0.84,
+          "global_start": 30.841,
+          "global_end": 31.081
+        },
+        {
+          "word": "stare",
+          "start": 0.84,
+          "end": 1.14,
+          "global_start": 31.081,
+          "global_end": 31.381
+        },
+        {
+          "word": "at",
+          "start": 1.14,
+          "end": 1.42,
+          "global_start": 31.381,
+          "global_end": 31.661
+        },
+        {
+          "word": "a",
+          "start": 1.42,
+          "end": 1.44,
+          "global_start": 31.661,
+          "global_end": 31.681
+        },
+        {
+          "word": "glowing",
+          "start": 1.44,
+          "end": 1.7,
+          "global_start": 31.681,
+          "global_end": 31.941
+        },
+        {
+          "word": "rectangle",
+          "start": 1.7,
+          "end": 2.08,
+          "global_start": 31.941,
+          "global_end": 32.321
+        },
+        {
+          "word": "so",
+          "start": 2.08,
+          "end": 2.66,
+          "global_start": 32.321,
+          "global_end": 32.901
+        },
+        {
+          "word": "you",
+          "start": 2.66,
+          "end": 2.82,
+          "global_start": 32.901,
+          "global_end": 33.061
+        },
+        {
+          "word": "can",
+          "start": 2.82,
+          "end": 2.94,
+          "global_start": 33.061,
+          "global_end": 33.181
+        },
+        {
+          "word": "afford",
+          "start": 2.94,
+          "end": 3.26,
+          "global_start": 33.181,
+          "global_end": 33.501
+        },
+        {
+          "word": "a",
+          "start": 3.26,
+          "end": 3.5,
+          "global_start": 33.501,
+          "global_end": 33.741
+        },
+        {
+          "word": "smaller",
+          "start": 3.5,
+          "end": 3.9,
+          "global_start": 33.741,
+          "global_end": 34.141
+        },
+        {
+          "word": "glowing",
+          "start": 3.9,
+          "end": 4.28,
+          "global_start": 34.141,
+          "global_end": 34.521
+        },
+        {
+          "word": "rectangle.",
+          "start": 4.28,
+          "end": 5.14,
+          "global_start": 34.521,
+          "global_end": 35.381
+        },
+        {
+          "word": "Economists",
+          "start": 5.86,
+          "end": 6.48,
+          "global_start": 36.101,
+          "global_end": 36.721
+        },
+        {
+          "word": "call",
+          "start": 6.48,
+          "end": 6.76,
+          "global_start": 36.721,
+          "global_end": 37.001
+        },
+        {
+          "word": "this",
+          "start": 6.76,
+          "end": 7.06,
+          "global_start": 37.001,
+          "global_end": 37.301
+        },
+        {
+          "word": "a",
+          "start": 7.06,
+          "end": 7.16,
+          "global_start": 37.301,
+          "global_end": 37.401
+        },
+        {
+          "word": "career.",
+          "start": 7.16,
+          "end": 7.42,
+          "global_start": 37.401,
+          "global_end": 37.661
+        },
+        {
+          "word": "Your",
+          "start": 8.32,
+          "end": 8.36,
+          "global_start": 38.561,
+          "global_end": 38.601
+        },
+        {
+          "word": "spine",
+          "start": 8.36,
+          "end": 8.68,
+          "global_start": 38.601,
+          "global_end": 38.921
+        },
+        {
+          "word": "calls",
+          "start": 8.68,
+          "end": 9.14,
+          "global_start": 38.921,
+          "global_end": 39.381
+        },
+        {
+          "word": "it",
+          "start": 9.14,
+          "end": 9.48,
+          "global_start": 39.381,
+          "global_end": 39.721
+        },
+        {
+          "word": "a",
+          "start": 9.48,
+          "end": 9.56,
+          "global_start": 39.721,
+          "global_end": 39.801
+        },
+        {
+          "word": "hostage",
+          "start": 9.56,
+          "end": 9.9,
+          "global_start": 39.801,
+          "global_end": 40.141
+        },
+        {
+          "word": "situation.",
+          "start": 9.9,
+          "end": 10.68,
+          "global_start": 40.141,
+          "global_end": 40.921
+        },
+        {
+          "word": "The",
+          "start": 11.6,
+          "end": 11.64,
+          "global_start": 41.841,
+          "global_end": 41.881
+        },
+        {
+          "word": "rectangle",
+          "start": 11.64,
+          "end": 11.98,
+          "global_start": 41.881,
+          "global_end": 42.221
+        },
+        {
+          "word": "calls",
+          "start": 11.98,
+          "end": 12.52,
+          "global_start": 42.221,
+          "global_end": 42.761
+        },
+        {
+          "word": "it",
+          "start": 12.52,
+          "end": 12.74,
+          "global_start": 42.761,
+          "global_end": 42.981
+        },
+        {
+          "word": "Tuesday",
+          "start": 12.74,
+          "end": 13.0,
+          "global_start": 42.981,
+          "global_end": 43.241
+        },
+        {
+          "word": "and",
+          "start": 13.0,
+          "end": 13.76,
+          "global_start": 43.241,
+          "global_end": 44.001
+        },
+        {
+          "word": "it",
+          "start": 13.76,
+          "end": 13.84,
+          "global_start": 44.001,
+          "global_end": 44.081
+        },
+        {
+          "word": "wants",
+          "start": 13.84,
+          "end": 14.04,
+          "global_start": 44.081,
+          "global_end": 44.281
+        },
+        {
+          "word": "more.",
+          "start": 14.04,
+          "end": 14.4,
+          "global_start": 44.281,
+          "global_end": 44.641
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/ds-glowing-rectangle-monday/scene_4.wav",
+      "start_sec": 45.201,
+      "end_sec": 59.159,
+      "duration_sec": 13.958,
+      "narration": "Then there's the meeting. Ninety minutes to decide the color of a button. Four people nodding, one asleep, one definitely a recruiter. You type 'per my last email' and feel absolutely nothing whatsoever.",
+      "segments": [
+        {
+          "text": "Then there's the meeting.",
+          "start": 0.0,
+          "end": 0.98,
+          "global_start": 45.201,
+          "global_end": 46.181
+        },
+        {
+          "text": "90 minutes to decide the color of a button.",
+          "start": 2.1,
+          "end": 3.94,
+          "global_start": 47.301,
+          "global_end": 49.141
+        },
+        {
+          "text": "Four people nodding, one asleep,",
+          "start": 4.7,
+          "end": 6.46,
+          "global_start": 49.901,
+          "global_end": 51.661
+        },
+        {
+          "text": "one definitely a recruiter.",
+          "start": 7.12,
+          "end": 8.82,
+          "global_start": 52.321,
+          "global_end": 54.021
+        },
+        {
+          "text": "You type per my last email",
+          "start": 9.46,
+          "end": 10.88,
+          "global_start": 54.661,
+          "global_end": 56.081
+        },
+        {
+          "text": "and feel absolutely nothing whatsoever.",
+          "start": 10.88,
+          "end": 13.18,
+          "global_start": 56.081,
+          "global_end": 58.381
+        }
+      ],
+      "words": [
+        {
+          "word": "Then",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 45.201,
+          "global_end": 45.401
+        },
+        {
+          "word": "there's",
+          "start": 0.2,
+          "end": 0.64,
+          "global_start": 45.401,
+          "global_end": 45.841
+        },
+        {
+          "word": "the",
+          "start": 0.64,
+          "end": 0.74,
+          "global_start": 45.841,
+          "global_end": 45.941
+        },
+        {
+          "word": "meeting.",
+          "start": 0.74,
+          "end": 0.98,
+          "global_start": 45.941,
+          "global_end": 46.181
+        },
+        {
+          "word": "90",
+          "start": 2.1,
+          "end": 2.11,
+          "global_start": 47.301,
+          "global_end": 47.311
+        },
+        {
+          "word": "minutes",
+          "start": 2.1,
+          "end": 2.34,
+          "global_start": 47.301,
+          "global_end": 47.541
+        },
+        {
+          "word": "to",
+          "start": 2.34,
+          "end": 2.58,
+          "global_start": 47.541,
+          "global_end": 47.781
+        },
+        {
+          "word": "decide",
+          "start": 2.58,
+          "end": 2.82,
+          "global_start": 47.781,
+          "global_end": 48.021
+        },
+        {
+          "word": "the",
+          "start": 2.82,
+          "end": 3.12,
+          "global_start": 48.021,
+          "global_end": 48.321
+        },
+        {
+          "word": "color",
+          "start": 3.12,
+          "end": 3.42,
+          "global_start": 48.321,
+          "global_end": 48.621
+        },
+        {
+          "word": "of",
+          "start": 3.42,
+          "end": 3.56,
+          "global_start": 48.621,
+          "global_end": 48.761
+        },
+        {
+          "word": "a",
+          "start": 3.56,
+          "end": 3.62,
+          "global_start": 48.761,
+          "global_end": 48.821
+        },
+        {
+          "word": "button.",
+          "start": 3.62,
+          "end": 3.94,
+          "global_start": 48.821,
+          "global_end": 49.141
+        },
+        {
+          "word": "Four",
+          "start": 4.7,
+          "end": 4.74,
+          "global_start": 49.901,
+          "global_end": 49.941
+        },
+        {
+          "word": "people",
+          "start": 4.74,
+          "end": 5.2,
+          "global_start": 49.941,
+          "global_end": 50.401
+        },
+        {
+          "word": "nodding,",
+          "start": 5.2,
+          "end": 5.48,
+          "global_start": 50.401,
+          "global_end": 50.681
+        },
+        {
+          "word": "one",
+          "start": 6.12,
+          "end": 6.16,
+          "global_start": 51.321,
+          "global_end": 51.361
+        },
+        {
+          "word": "asleep,",
+          "start": 6.16,
+          "end": 6.46,
+          "global_start": 51.361,
+          "global_end": 51.661
+        },
+        {
+          "word": "one",
+          "start": 7.12,
+          "end": 7.32,
+          "global_start": 52.321,
+          "global_end": 52.521
+        },
+        {
+          "word": "definitely",
+          "start": 7.32,
+          "end": 7.76,
+          "global_start": 52.521,
+          "global_end": 52.961
+        },
+        {
+          "word": "a",
+          "start": 7.76,
+          "end": 8.3,
+          "global_start": 52.961,
+          "global_end": 53.501
+        },
+        {
+          "word": "recruiter.",
+          "start": 8.3,
+          "end": 8.82,
+          "global_start": 53.501,
+          "global_end": 54.021
+        },
+        {
+          "word": "You",
+          "start": 9.46,
+          "end": 9.52,
+          "global_start": 54.661,
+          "global_end": 54.721
+        },
+        {
+          "word": "type",
+          "start": 9.52,
+          "end": 9.74,
+          "global_start": 54.721,
+          "global_end": 54.941
+        },
+        {
+          "word": "per",
+          "start": 9.74,
+          "end": 10.04,
+          "global_start": 54.941,
+          "global_end": 55.241
+        },
+        {
+          "word": "my",
+          "start": 10.04,
+          "end": 10.2,
+          "global_start": 55.241,
+          "global_end": 55.401
+        },
+        {
+          "word": "last",
+          "start": 10.2,
+          "end": 10.54,
+          "global_start": 55.401,
+          "global_end": 55.741
+        },
+        {
+          "word": "email",
+          "start": 10.54,
+          "end": 10.88,
+          "global_start": 55.741,
+          "global_end": 56.081
+        },
+        {
+          "word": "and",
+          "start": 10.88,
+          "end": 11.3,
+          "global_start": 56.081,
+          "global_end": 56.501
+        },
+        {
+          "word": "feel",
+          "start": 11.3,
+          "end": 11.52,
+          "global_start": 56.501,
+          "global_end": 56.721
+        },
+        {
+          "word": "absolutely",
+          "start": 11.52,
+          "end": 12.04,
+          "global_start": 56.721,
+          "global_end": 57.241
+        },
+        {
+          "word": "nothing",
+          "start": 12.04,
+          "end": 12.62,
+          "global_start": 57.241,
+          "global_end": 57.821
+        },
+        {
+          "word": "whatsoever.",
+          "start": 12.62,
+          "end": 13.18,
+          "global_start": 57.821,
+          "global_end": 58.381
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/ds-glowing-rectangle-monday/scene_5.wav",
+      "start_sec": 59.159,
+      "end_sec": 74.439,
+      "duration_sec": 15.28,
+      "narration": "At 5:58 you buy a third glowing rectangle on credit. Congratulations, you're upgrading your screens while your life buffers at nine percent. The rectangle thanks you. It has plans. It has always had plans.",
+      "segments": [
+        {
+          "text": "At 558, you buy a third glowing rectangle on credit.",
+          "start": 0.0,
+          "end": 3.82,
+          "global_start": 59.159,
+          "global_end": 62.979
+        },
+        {
+          "text": "Congratulations, you're upgrading your screens while your life buffers at 9%.",
+          "start": 5.1,
+          "end": 9.74,
+          "global_start": 64.259,
+          "global_end": 68.899
+        },
+        {
+          "text": "The rectangle thanks you. It has plans. It has always had plans.",
+          "start": 9.74,
+          "end": 14.52,
+          "global_start": 68.899,
+          "global_end": 73.679
+        }
+      ],
+      "words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 59.159,
+          "global_end": 59.359
+        },
+        {
+          "word": "558,",
+          "start": 0.2,
+          "end": 0.98,
+          "global_start": 59.359,
+          "global_end": 60.139
+        },
+        {
+          "word": "you",
+          "start": 1.38,
+          "end": 1.4,
+          "global_start": 60.539,
+          "global_end": 60.559
+        },
+        {
+          "word": "buy",
+          "start": 1.4,
+          "end": 1.6,
+          "global_start": 60.559,
+          "global_end": 60.759
+        },
+        {
+          "word": "a",
+          "start": 1.6,
+          "end": 1.78,
+          "global_start": 60.759,
+          "global_end": 60.939
+        },
+        {
+          "word": "third",
+          "start": 1.78,
+          "end": 2.1,
+          "global_start": 60.939,
+          "global_end": 61.259
+        },
+        {
+          "word": "glowing",
+          "start": 2.1,
+          "end": 2.54,
+          "global_start": 61.259,
+          "global_end": 61.699
+        },
+        {
+          "word": "rectangle",
+          "start": 2.54,
+          "end": 2.92,
+          "global_start": 61.699,
+          "global_end": 62.079
+        },
+        {
+          "word": "on",
+          "start": 2.92,
+          "end": 3.5,
+          "global_start": 62.079,
+          "global_end": 62.659
+        },
+        {
+          "word": "credit.",
+          "start": 3.5,
+          "end": 3.82,
+          "global_start": 62.659,
+          "global_end": 62.979
+        },
+        {
+          "word": "Congratulations,",
+          "start": 5.1,
+          "end": 5.12,
+          "global_start": 64.259,
+          "global_end": 64.279
+        },
+        {
+          "word": "you're",
+          "start": 5.5,
+          "end": 6.02,
+          "global_start": 64.659,
+          "global_end": 65.179
+        },
+        {
+          "word": "upgrading",
+          "start": 6.02,
+          "end": 6.38,
+          "global_start": 65.179,
+          "global_end": 65.539
+        },
+        {
+          "word": "your",
+          "start": 6.38,
+          "end": 6.72,
+          "global_start": 65.539,
+          "global_end": 65.879
+        },
+        {
+          "word": "screens",
+          "start": 6.72,
+          "end": 7.1,
+          "global_start": 65.879,
+          "global_end": 66.259
+        },
+        {
+          "word": "while",
+          "start": 7.1,
+          "end": 7.5,
+          "global_start": 66.259,
+          "global_end": 66.659
+        },
+        {
+          "word": "your",
+          "start": 7.5,
+          "end": 7.66,
+          "global_start": 66.659,
+          "global_end": 66.819
+        },
+        {
+          "word": "life",
+          "start": 7.66,
+          "end": 7.94,
+          "global_start": 66.819,
+          "global_end": 67.099
+        },
+        {
+          "word": "buffers",
+          "start": 7.94,
+          "end": 8.32,
+          "global_start": 67.099,
+          "global_end": 67.479
+        },
+        {
+          "word": "at",
+          "start": 8.32,
+          "end": 8.72,
+          "global_start": 67.479,
+          "global_end": 67.879
+        },
+        {
+          "word": "9%.",
+          "start": 8.72,
+          "end": 9.74,
+          "global_start": 67.879,
+          "global_end": 68.899
+        },
+        {
+          "word": "The",
+          "start": 9.74,
+          "end": 10.28,
+          "global_start": 68.899,
+          "global_end": 69.439
+        },
+        {
+          "word": "rectangle",
+          "start": 10.28,
+          "end": 10.58,
+          "global_start": 69.439,
+          "global_end": 69.739
+        },
+        {
+          "word": "thanks",
+          "start": 10.58,
+          "end": 11.1,
+          "global_start": 69.739,
+          "global_end": 70.259
+        },
+        {
+          "word": "you.",
+          "start": 11.1,
+          "end": 11.42,
+          "global_start": 70.259,
+          "global_end": 70.579
+        },
+        {
+          "word": "It",
+          "start": 11.84,
+          "end": 11.98,
+          "global_start": 70.999,
+          "global_end": 71.139
+        },
+        {
+          "word": "has",
+          "start": 11.98,
+          "end": 12.14,
+          "global_start": 71.139,
+          "global_end": 71.299
+        },
+        {
+          "word": "plans.",
+          "start": 12.14,
+          "end": 12.42,
+          "global_start": 71.299,
+          "global_end": 71.579
+        },
+        {
+          "word": "It",
+          "start": 13.32,
+          "end": 13.38,
+          "global_start": 72.479,
+          "global_end": 72.539
+        },
+        {
+          "word": "has",
+          "start": 13.38,
+          "end": 13.48,
+          "global_start": 72.539,
+          "global_end": 72.639
+        },
+        {
+          "word": "always",
+          "start": 13.48,
+          "end": 13.78,
+          "global_start": 72.639,
+          "global_end": 72.939
+        },
+        {
+          "word": "had",
+          "start": 13.78,
+          "end": 14.18,
+          "global_start": 72.939,
+          "global_end": 73.339
+        },
+        {
+          "word": "plans.",
+          "start": 14.18,
+          "end": 14.52,
+          "global_start": 73.339,
+          "global_end": 73.679
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/ds-glowing-rectangle-monday/scene_6.wav",
+      "start_sec": 74.439,
+      "end_sec": 89.421,
+      "duration_sec": 14.982,
+      "narration": "Friday arrives. You celebrate by staring harder. Monday returns like a landlord. The rectangle blinks first, congratulates you again, and asks you to do the same tomorrow. You say okay. You always say okay.",
+      "segments": [
+        {
+          "text": "Friday arrives. You celebrate by staring harder. Monday returns like a landlord.",
+          "start": 0.0,
+          "end": 5.34,
+          "global_start": 74.439,
+          "global_end": 79.779
+        },
+        {
+          "text": "The rectangle blinks first, congratulates you again, and asks you to do the same tomorrow.",
+          "start": 6.3,
+          "end": 10.88,
+          "global_start": 80.739,
+          "global_end": 85.319
+        },
+        {
+          "text": "You say okay. You always say okay.",
+          "start": 11.82,
+          "end": 14.4,
+          "global_start": 86.259,
+          "global_end": 88.839
+        }
+      ],
+      "words": [
+        {
+          "word": "Friday",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 74.439,
+          "global_end": 74.679
+        },
+        {
+          "word": "arrives.",
+          "start": 0.24,
+          "end": 0.76,
+          "global_start": 74.679,
+          "global_end": 75.199
+        },
+        {
+          "word": "You",
+          "start": 1.56,
+          "end": 1.58,
+          "global_start": 75.999,
+          "global_end": 76.019
+        },
+        {
+          "word": "celebrate",
+          "start": 1.58,
+          "end": 1.9,
+          "global_start": 76.019,
+          "global_end": 76.339
+        },
+        {
+          "word": "by",
+          "start": 1.9,
+          "end": 2.36,
+          "global_start": 76.339,
+          "global_end": 76.799
+        },
+        {
+          "word": "staring",
+          "start": 2.36,
+          "end": 2.7,
+          "global_start": 76.799,
+          "global_end": 77.139
+        },
+        {
+          "word": "harder.",
+          "start": 2.7,
+          "end": 3.14,
+          "global_start": 77.139,
+          "global_end": 77.579
+        },
+        {
+          "word": "Monday",
+          "start": 3.92,
+          "end": 3.96,
+          "global_start": 78.359,
+          "global_end": 78.399
+        },
+        {
+          "word": "returns",
+          "start": 3.96,
+          "end": 4.52,
+          "global_start": 78.399,
+          "global_end": 78.959
+        },
+        {
+          "word": "like",
+          "start": 4.52,
+          "end": 5.0,
+          "global_start": 78.959,
+          "global_end": 79.439
+        },
+        {
+          "word": "a",
+          "start": 5.0,
+          "end": 5.12,
+          "global_start": 79.439,
+          "global_end": 79.559
+        },
+        {
+          "word": "landlord.",
+          "start": 5.12,
+          "end": 5.34,
+          "global_start": 79.559,
+          "global_end": 79.779
+        },
+        {
+          "word": "The",
+          "start": 6.3,
+          "end": 6.32,
+          "global_start": 80.739,
+          "global_end": 80.759
+        },
+        {
+          "word": "rectangle",
+          "start": 6.32,
+          "end": 6.72,
+          "global_start": 80.759,
+          "global_end": 81.159
+        },
+        {
+          "word": "blinks",
+          "start": 6.72,
+          "end": 7.22,
+          "global_start": 81.159,
+          "global_end": 81.659
+        },
+        {
+          "word": "first,",
+          "start": 7.22,
+          "end": 7.6,
+          "global_start": 81.659,
+          "global_end": 82.039
+        },
+        {
+          "word": "congratulates",
+          "start": 7.94,
+          "end": 8.76,
+          "global_start": 82.379,
+          "global_end": 83.199
+        },
+        {
+          "word": "you",
+          "start": 8.76,
+          "end": 8.9,
+          "global_start": 83.199,
+          "global_end": 83.339
+        },
+        {
+          "word": "again,",
+          "start": 8.9,
+          "end": 9.14,
+          "global_start": 83.339,
+          "global_end": 83.579
+        },
+        {
+          "word": "and",
+          "start": 9.42,
+          "end": 9.44,
+          "global_start": 83.859,
+          "global_end": 83.879
+        },
+        {
+          "word": "asks",
+          "start": 9.44,
+          "end": 9.78,
+          "global_start": 83.879,
+          "global_end": 84.219
+        },
+        {
+          "word": "you",
+          "start": 9.78,
+          "end": 10.04,
+          "global_start": 84.219,
+          "global_end": 84.479
+        },
+        {
+          "word": "to",
+          "start": 10.04,
+          "end": 10.16,
+          "global_start": 84.479,
+          "global_end": 84.599
+        },
+        {
+          "word": "do",
+          "start": 10.16,
+          "end": 10.3,
+          "global_start": 84.599,
+          "global_end": 84.739
+        },
+        {
+          "word": "the",
+          "start": 10.3,
+          "end": 10.42,
+          "global_start": 84.739,
+          "global_end": 84.859
+        },
+        {
+          "word": "same",
+          "start": 10.42,
+          "end": 10.66,
+          "global_start": 84.859,
+          "global_end": 85.099
+        },
+        {
+          "word": "tomorrow.",
+          "start": 10.66,
+          "end": 10.88,
+          "global_start": 85.099,
+          "global_end": 85.319
+        },
+        {
+          "word": "You",
+          "start": 11.82,
+          "end": 11.88,
+          "global_start": 86.259,
+          "global_end": 86.319
+        },
+        {
+          "word": "say",
+          "start": 11.88,
+          "end": 12.08,
+          "global_start": 86.319,
+          "global_end": 86.519
+        },
+        {
+          "word": "okay.",
+          "start": 12.08,
+          "end": 12.56,
+          "global_start": 86.519,
+          "global_end": 86.999
+        },
+        {
+          "word": "You",
+          "start": 13.2,
+          "end": 13.32,
+          "global_start": 87.639,
+          "global_end": 87.759
+        },
+        {
+          "word": "always",
+          "start": 13.32,
+          "end": 13.52,
+          "global_start": 87.759,
+          "global_end": 87.959
+        },
+        {
+          "word": "say",
+          "start": 13.52,
+          "end": 13.96,
+          "global_start": 87.959,
+          "global_end": 88.399
+        },
+        {
+          "word": "okay.",
+          "start": 13.96,
+          "end": 14.4,
+          "global_start": 88.399,
+          "global_end": 88.839
+        }
+      ]
+    }
+  ]
+}
