@@ -6,83 +6,268 @@
   "speed": 1.0,
   "sample_rate": 24000,
   "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_2.wav",
-  "start_sec": 14.32,
-  "end_sec": 20.363,
-  "duration_sec": 6.043,
-  "narration": "At the surface, plants capture solar photons to convert carbon dioxide into sugars.",
+  "start_sec": 22.278,
+  "end_sec": 45.964,
+  "duration_sec": 23.686,
+  "narration": "At the surface, plants capture solar photons to convert carbon dioxide into sugars. On the dark seabed, specialized microbes oxidize hydrogen sulfide dissolved in vent plumes to drive carbon fixation. This process, called chemosynthesis, converts toxic volcanic gases into the foundational food web of the abyss.",
   "alignment_skipped": false,
   "segments": [
     {
       "text": "At the surface, plants capture solar photons to convert carbon dioxide into sugars.",
       "start": 0.0,
-      "end": 5.42
+      "end": 5.32
+    },
+    {
+      "text": "On the dark seabed, specialized microbes oxidize hydrogen sulfide to solve invent plumes to",
+      "start": 6.22,
+      "end": 13.02
+    },
+    {
+      "text": "drive carbon fixation.",
+      "start": 13.02,
+      "end": 14.18
+    },
+    {
+      "text": "This process, called chemosynthesis, converts toxic volcanic gases into the foundational",
+      "start": 15.38,
+      "end": 21.42
+    },
+    {
+      "text": "food web of the abyss.",
+      "start": 21.42,
+      "end": 23.08
     }
   ],
   "words": [
     {
       "word": "At",
       "start": 0.0,
-      "end": 0.14
+      "end": 0.12
     },
     {
       "word": "the",
-      "start": 0.14,
-      "end": 0.26
+      "start": 0.12,
+      "end": 0.22
     },
     {
       "word": "surface,",
-      "start": 0.26,
-      "end": 0.64
+      "start": 0.22,
+      "end": 0.6
     },
     {
       "word": "plants",
       "start": 1.12,
-      "end": 1.46
+      "end": 1.44
     },
     {
       "word": "capture",
-      "start": 1.46,
-      "end": 1.78
+      "start": 1.44,
+      "end": 1.9
     },
     {
       "word": "solar",
-      "start": 1.78,
-      "end": 2.28
+      "start": 1.9,
+      "end": 2.26
     },
     {
       "word": "photons",
-      "start": 2.28,
-      "end": 2.8
+      "start": 2.26,
+      "end": 2.74
     },
     {
       "word": "to",
-      "start": 2.8,
-      "end": 3.24
+      "start": 2.74,
+      "end": 3.12
     },
     {
       "word": "convert",
-      "start": 3.24,
-      "end": 3.52
+      "start": 3.12,
+      "end": 3.4
     },
     {
       "word": "carbon",
-      "start": 3.52,
-      "end": 3.9
+      "start": 3.4,
+      "end": 3.78
     },
     {
       "word": "dioxide",
-      "start": 3.9,
-      "end": 4.44
+      "start": 3.78,
+      "end": 4.26
     },
     {
       "word": "into",
-      "start": 4.44,
-      "end": 5.12
+      "start": 4.26,
+      "end": 4.94
     },
     {
       "word": "sugars.",
-      "start": 5.12,
-      "end": 5.42
+      "start": 4.94,
+      "end": 5.32
+    },
+    {
+      "word": "On",
+      "start": 6.22,
+      "end": 6.32
+    },
+    {
+      "word": "the",
+      "start": 6.32,
+      "end": 6.44
+    },
+    {
+      "word": "dark",
+      "start": 6.44,
+      "end": 6.7
+    },
+    {
+      "word": "seabed,",
+      "start": 6.7,
+      "end": 7.28
+    },
+    {
+      "word": "specialized",
+      "start": 7.58,
+      "end": 8.02
+    },
+    {
+      "word": "microbes",
+      "start": 8.02,
+      "end": 8.76
+    },
+    {
+      "word": "oxidize",
+      "start": 8.76,
+      "end": 9.68
+    },
+    {
+      "word": "hydrogen",
+      "start": 9.68,
+      "end": 10.16
+    },
+    {
+      "word": "sulfide",
+      "start": 10.16,
+      "end": 11.04
+    },
+    {
+      "word": "to",
+      "start": 11.04,
+      "end": 11.44
+    },
+    {
+      "word": "solve",
+      "start": 11.44,
+      "end": 11.72
+    },
+    {
+      "word": "invent",
+      "start": 11.72,
+      "end": 12.26
+    },
+    {
+      "word": "plumes",
+      "start": 12.26,
+      "end": 12.82
+    },
+    {
+      "word": "to",
+      "start": 12.82,
+      "end": 13.02
+    },
+    {
+      "word": "drive",
+      "start": 13.02,
+      "end": 13.26
+    },
+    {
+      "word": "carbon",
+      "start": 13.26,
+      "end": 13.68
+    },
+    {
+      "word": "fixation.",
+      "start": 13.68,
+      "end": 14.18
+    },
+    {
+      "word": "This",
+      "start": 15.38,
+      "end": 15.44
+    },
+    {
+      "word": "process,",
+      "start": 15.44,
+      "end": 15.96
+    },
+    {
+      "word": "called",
+      "start": 16.5,
+      "end": 16.8
+    },
+    {
+      "word": "chemosynthesis,",
+      "start": 16.8,
+      "end": 17.56
+    },
+    {
+      "word": "converts",
+      "start": 18.34,
+      "end": 18.64
+    },
+    {
+      "word": "toxic",
+      "start": 18.64,
+      "end": 19.08
+    },
+    {
+      "word": "volcanic",
+      "start": 19.08,
+      "end": 19.66
+    },
+    {
+      "word": "gases",
+      "start": 19.66,
+      "end": 20.46
+    },
+    {
+      "word": "into",
+      "start": 20.46,
+      "end": 20.82
+    },
+    {
+      "word": "the",
+      "start": 20.82,
+      "end": 20.98
+    },
+    {
+      "word": "foundational",
+      "start": 20.98,
+      "end": 21.42
+    },
+    {
+      "word": "food",
+      "start": 21.42,
+      "end": 22.08
+    },
+    {
+      "word": "web",
+      "start": 22.08,
+      "end": 22.48
+    },
+    {
+      "word": "of",
+      "start": 22.48,
+      "end": 22.66
+    },
+    {
+      "word": "the",
+      "start": 22.66,
+      "end": 22.8
+    },
+    {
+      "word": "abyss.",
+      "start": 22.8,
+      "end": 23.08
     }
   ]
 }

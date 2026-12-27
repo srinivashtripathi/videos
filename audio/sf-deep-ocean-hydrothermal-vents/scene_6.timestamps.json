@@ -6,83 +6,238 @@
   "speed": 1.0,
   "sample_rate": 24000,
   "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_6.wav",
-  "start_sec": 46.662,
-  "end_sec": 53.985,
-  "duration_sec": 7.323,
-  "narration": "Individual volcanic vents often go extinct within decades when magma pathways shift underground.",
+  "start_sec": 103.944,
+  "end_sec": 125.859,
+  "duration_sec": 21.915,
+  "narration": "Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields face strict environmental scrutiny. Marine ecologists warn that slow-growing vent communities recover poorly from sediment plumes and habitat scraping.",
   "alignment_skipped": false,
   "segments": [
     {
-      "text": "Individual volcanic vents often go extinct within decades when magma pathways shift underground.",
+      "text": "Under the 1994 United Nations Law of the Sea Framework, commercial deep sea mining surveys",
       "start": 0.0,
-      "end": 6.58
+      "end": 6.78
+    },
+    {
+      "text": "around inactive polymetal sulfide vent fields face strict environmental scrutiny.",
+      "start": 6.78,
+      "end": 12.96
+    },
+    {
+      "text": "Marine ecologists warn that slow growing vent communities recover poorly from sediment plumes",
+      "start": 13.92,
+      "end": 20.16
+    },
+    {
+      "text": "and habitat scraping.",
+      "start": 20.16,
+      "end": 21.34
     }
   ],
   "words": [
     {
-      "word": "Individual",
+      "word": "Under",
       "start": 0.0,
-      "end": 0.52
+      "end": 0.26
     },
     {
-      "word": "volcanic",
-      "start": 0.52,
-      "end": 1.06
+      "word": "the",
+      "start": 0.26,
+      "end": 0.4
     },
     {
-      "word": "vents",
-      "start": 1.06,
-      "end": 1.52
+      "word": "1994",
+      "start": 0.4,
+      "end": 1.44
     },
     {
-      "word": "often",
-      "start": 1.52,
-      "end": 2.24
+      "word": "United",
+      "start": 1.44,
+      "end": 2.18
     },
     {
-      "word": "go",
-      "start": 2.24,
-      "end": 2.48
+      "word": "Nations",
+      "start": 2.18,
+      "end": 2.78
     },
     {
-      "word": "extinct",
-      "start": 2.48,
-      "end": 2.9
+      "word": "Law",
+      "start": 2.78,
+      "end": 3.18
     },
     {
-      "word": "within",
-      "start": 2.9,
-      "end": 3.32
+      "word": "of",
+      "start": 3.18,
+      "end": 3.44
     },
     {
-      "word": "decades",
-      "start": 3.32,
-      "end": 3.8
+      "word": "the",
+      "start": 3.44,
+      "end": 3.54
     },
     {
-      "word": "when",
-      "start": 3.8,
-      "end": 4.64
+      "word": "Sea",
+      "start": 3.54,
+      "end": 3.74
     },
     {
-      "word": "magma",
-      "start": 4.64,
-      "end": 5.1
+      "word": "Framework,",
+      "start": 3.74,
+      "end": 4.16
     },
     {
-      "word": "pathways",
-      "start": 5.1,
+      "word": "commercial",
+      "start": 4.78,
+      "end": 5.38
+    },
+    {
+      "word": "deep",
+      "start": 5.38,
       "end": 5.62
     },
     {
-      "word": "shift",
+      "word": "sea",
       "start": 5.62,
-      "end": 6.0
+      "end": 5.9
     },
     {
-      "word": "underground.",
-      "start": 6.0,
-      "end": 6.58
+      "word": "mining",
+      "start": 5.9,
+      "end": 6.28
+    },
+    {
+      "word": "surveys",
+      "start": 6.28,
+      "end": 6.78
+    },
+    {
+      "word": "around",
+      "start": 6.78,
+      "end": 7.26
+    },
+    {
+      "word": "inactive",
+      "start": 7.26,
+      "end": 7.94
+    },
+    {
+      "word": "polymetal",
+      "start": 7.94,
+      "end": 8.8
+    },
+    {
+      "word": "sulfide",
+      "start": 8.8,
+      "end": 9.48
+    },
+    {
+      "word": "vent",
+      "start": 9.48,
+      "end": 9.7
+    },
+    {
+      "word": "fields",
+      "start": 9.7,
+      "end": 10.16
+    },
+    {
+      "word": "face",
+      "start": 10.16,
+      "end": 10.88
+    },
+    {
+      "word": "strict",
+      "start": 10.88,
+      "end": 11.24
+    },
+    {
+      "word": "environmental",
+      "start": 11.24,
+      "end": 12.2
+    },
+    {
+      "word": "scrutiny.",
+      "start": 12.2,
+      "end": 12.96
+    },
+    {
+      "word": "Marine",
+      "start": 13.92,
+      "end": 14.2
+    },
+    {
+      "word": "ecologists",
+      "start": 14.2,
+      "end": 14.9
+    },
+    {
+      "word": "warn",
+      "start": 14.9,
+      "end": 15.56
+    },
+    {
+      "word": "that",
+      "start": 15.56,
+      "end": 15.92
+    },
+    {
+      "word": "slow",
+      "start": 15.92,
+      "end": 16.22
+    },
+    {
+      "word": "growing",
+      "start": 16.22,
+      "end": 16.62
+    },
+    {
+      "word": "vent",
+      "start": 16.62,
+      "end": 17.06
+    },
+    {
+      "word": "communities",
+      "start": 17.06,
+      "end": 17.64
+    },
+    {
+      "word": "recover",
+      "start": 17.64,
+      "end": 18.32
+    },
+    {
+      "word": "poorly",
+      "start": 18.32,
+      "end": 18.82
+    },
+    {
+      "word": "from",
+      "start": 18.82,
+      "end": 19.16
+    },
+    {
+      "word": "sediment",
+      "start": 19.16,
+      "end": 19.52
+    },
+    {
+      "word": "plumes",
+      "start": 19.52,
+      "end": 20.16
+    },
+    {
+      "word": "and",
+      "start": 20.16,
+      "end": 20.44
+    },
+    {
+      "word": "habitat",
+      "start": 20.44,
+      "end": 20.8
+    },
+    {
+      "word": "scraping.",
+      "start": 20.8,
+      "end": 21.34
     }
   ]
 }

@@ -1809,6 +1809,9 @@ def main() -> int:
                     "lens_mm": shot.get("lens_mm", 35),
                     "duration_sec": n_frames / 24.0,
                     "aspect_ratio": aspect,
+                    "narration": str(sc_meta.get("narration") or ""),
+                    "citations": sc_meta.get("citations") or [],
+                    "words": sc_ts.get("words") or [],
                 }
                 remotion_spec_path.write_text(json.dumps(remotion_spec, indent=2), encoding="utf-8")
                 proc = subprocess.run(

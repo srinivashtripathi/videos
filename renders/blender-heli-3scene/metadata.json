@@ -1,0 +1,110 @@
+{
+  "video_id": "blender-heli-3scene",
+  "topic": "How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+  "category": "scientific_facts",
+  "category_label": "Scientific Facts",
+  "aspect_ratio": "16:9",
+  "target_duration_sec": 25,
+  "generation_source": "fallback_custom_template",
+  "created_at": "2026-12-26T11:40:16.695Z",
+  "updated_at": "2026-12-26T14:47:46Z",
+  "approval_status": "pending_human_approval",
+  "ready_for_upload": false,
+  "published": false,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 3,
+    "verified_count": 0,
+    "flagged_count": 3,
+    "requires_human_review": true
+  },
+  "seo": {
+    "title": "How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+    "description": "Category: Scientific Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#ScientificFacts #ScienceDocumentary #Physics #Biology",
+    "tags": [
+      "scientific facts",
+      "science documentary",
+      "physics",
+      "biology",
+      "research",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#ScientificFacts",
+      "#ScienceDocumentary",
+      "#Physics",
+      "#Biology"
+    ],
+    "categoryId": "28"
+  },
+  "title": "How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+  "description": "Category: Scientific Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#ScientificFacts #ScienceDocumentary #Physics #Biology",
+  "tags": [
+    "scientific facts",
+    "science documentary",
+    "physics",
+    "biology",
+    "research",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#ScientificFacts",
+    "#ScienceDocumentary",
+    "#Physics",
+    "#Biology"
+  ],
+  "categoryId": "28",
+  "citations_summary": {
+    "total_citations": 3,
+    "verified_scenes": 0,
+    "flagged_scenes": 3,
+    "unique_sources": [
+      "Unverified custom topic draft"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+        "source": "Unverified custom topic draft",
+        "date_or_metric": ""
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Supporting empirical evidence for How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics (section 1)",
+        "source": "Unverified custom topic draft",
+        "date_or_metric": ""
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Long-term verified significance of How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+        "source": "Unverified custom topic draft",
+        "date_or_metric": ""
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/blender-heli-3scene.json",
+    "script_json": "scripts/blender-heli-3scene.json",
+    "metadata_json": "renders/blender-heli-3scene/metadata.json",
+    "timestamps": "audio/blender-heli-3scene/timestamps.json",
+    "shots": "shots/blender-heli-3scene/shots.json",
+    "raw_dir": "renders/blender-heli-3scene/raw",
+    "graded_dir": "renders/blender-heli-3scene/graded",
+    "final_mp4": "renders/blender-heli-3scene/final.mp4",
+    "captions_srt": "renders/blender-heli-3scene/captions.srt",
+    "thumbnail_png": "renders/blender-heli-3scene/thumbnail.png",
+    "qc_report": "renders/blender-heli-3scene/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/blender-heli-3scene/qc_report.json",
+    "checked_at": "2026-12-26T14:47:46Z",
+    "duration_sec": 46.458,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  }
+}

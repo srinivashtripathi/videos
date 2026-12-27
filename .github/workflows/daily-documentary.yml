@@ -19,21 +19,21 @@ on:
         required: false
         default: ""
       aspect:
-        description: "Aspect ratio (16:9 or 9:16)"
+        description: "Aspect ratio (9:16 Shorts default)"
         required: false
-        default: "16:9"
+        default: "9:16"
         type: choice
         options:
-          - "16:9"
           - "9:16"
+          - "16:9"
       scenes:
-        description: "Optional target scene count (leave blank for default)"
+        description: "Target scene count (default 6 for 1.5-min Shorts)"
         required: false
-        default: ""
+        default: "6"
       duration:
-        description: "Target duration in seconds (default 300 for 5-min documentary)"
+        description: "Target duration in seconds (default 90 for 1.5-min Shorts)"
         required: false
-        default: "300"
+        default: "90"
       voice:
         description: "Kokoro TTS voice ID"
         required: false
@@ -138,7 +138,7 @@ jobs:
           if [ -n "${{ github.event.inputs.scenes }}" ]; then
             ARGS+=(--scenes "${{ github.event.inputs.scenes }}")
           fi
-          DUR="${{ github.event.inputs.duration || '300' }}"
+          DUR="${{ github.event.inputs.duration || '90' }}"
           ARGS+=(--duration "$DUR")
 
           OUT=$(node scripts/step_a_draft_verify.mjs "${ARGS[@]}")
@@ -167,7 +167,7 @@ jobs:
           QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
-          ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
+          ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
           python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT"
 
       - name: "Step D: Photorealistic render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
@@ -176,7 +176,7 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
-          ASPECT="${{ github.event.inputs.aspect || '16:9' }}"
+          ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
           ARGS=(--video-id "$VID" --aspect "$ASPECT")
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
             ARGS+=(--burn-captions)

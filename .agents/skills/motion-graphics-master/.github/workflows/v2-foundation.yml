@@ -1,0 +1,198 @@
+name: autonomous studio foundation checks
+on:
+  pull_request:
+  push:
+    branches: [main, feat/motion-graphics-master-v2-studio, feat/autonomous-creative-studio-v3, feat/autonomous-motion-design-engine, release/**]
+jobs:
+  python-selfchecks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install voice-check dependencies
+        run: python -m pip install numpy soundfile
+      - name: Compile studio scripts
+        run: python -m py_compile scripts/route.py scripts/beat_map.py scripts/render.py scripts/qa_check.py scripts/voice.py scripts/voice_check.py scripts/align.py scripts/studio_check.py scripts/storyboard_check.py scripts/critic_check.py scripts/visual_compile.py scripts/reference_lab.py scripts/sound_check.py scripts/release_gate.py scripts/install_skill.py scripts/pattern_catalog.py scripts/pipeline_state.py scripts/film_lint.py scripts/reference_grammar.py scripts/rhythm_check.py scripts/fill_check.py scripts/plan_check.py scripts/media.py scripts/beats.py scripts/memory.py scripts/best_of.py scripts/format_check.py scripts/a11y_check.py scripts/locale_check.py scripts/depth_check.py scripts/lexicon.py scripts/layout_check.py scripts/repair.py scripts/gates.py scripts/ideas.py scripts/spec_check.py film/mix.py film/sounds.py film/plate.py
+      - name: Validate portable skill installer
+        run: |
+          python scripts/install_skill.py --selfcheck
+          python scripts/pattern_catalog.py --check --plan examples/visual-plan.example.json --require-patterns
+          python scripts/pipeline_state.py --selfcheck
+          python scripts/film_lint.py --selfcheck
+          python scripts/fill_check.py --selfcheck
+          python scripts/depth_check.py --selfcheck
+          python scripts/lexicon.py --selfcheck
+          python scripts/layout_check.py --selfcheck
+          python scripts/repair.py --selfcheck
+          python scripts/plan_check.py --selfcheck
+          python scripts/media.py --selfcheck
+          python scripts/beats.py --selfcheck
+          python scripts/memory.py --selfcheck
+          python scripts/best_of.py --selfcheck
+          python scripts/format_check.py --selfcheck
+          python scripts/a11y_check.py --selfcheck
+          python scripts/locale_check.py --selfcheck
+          python benchmark/blind_review.py --selfcheck
+          python scripts/reference_grammar.py --selfcheck
+          python scripts/gates.py --selfcheck
+          python scripts/ideas.py --selfcheck
+          python scripts/spec_check.py --selfcheck
+          python scripts/spec_check.py film/karak/spec.md --cues film/karak/cues.json
+          python scripts/spec_check.py film/barish/spec.md --cues film/barish/cues.json
+          python scripts/logo.py --selfcheck
+          for f in film/*.mjs film/*.js; do node --check "$f"; done
+          python scripts/pipeline_state.py check examples/studio-project.example.json
+          python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Selfcheck router and beat map
+        run: |
+          python scripts/route.py --selfcheck
+          python scripts/beat_map.py --selfcheck
+      - name: Selfcheck renderer and QA
+        run: |
+          python scripts/render.py --selfcheck
+          python scripts/qa_check.py --selfcheck
+      - name: Selfcheck voice and alignment
+        run: |
+          python scripts/voice.py placeholder.txt --selfcheck
+          python scripts/voice_check.py --selfcheck
+          python scripts/align.py placeholder.wav --selfcheck
+          python scripts/studio_check.py --selfcheck
+          python scripts/storyboard_check.py --selfcheck
+          python scripts/critic_check.py --selfcheck
+          python scripts/visual_compile.py --selfcheck
+          python scripts/reference_lab.py --selfcheck
+          python scripts/sound_check.py --selfcheck
+          python scripts/release_gate.py --selfcheck
+          python -m json.tool schemas/critic-report.schema.json > /dev/null
+          python -m json.tool schemas/reference-grammar.schema.json > /dev/null
+          python -m json.tool examples/reference-profile.example.json > /dev/null
+          python -m json.tool schemas/visual-plan.schema.json > /dev/null
+          python scripts/reference_grammar.py examples/reference-profile.example.json --summary-out /tmp/reference-grammar.json --markdown-out /tmp/STYLE_GRAMMAR.md
+          test -s /tmp/reference-grammar.json
+          test -s /tmp/STYLE_GRAMMAR.md
+          python scripts/visual_compile.py examples/visual-plan.example.json --validate
+          python scripts/visual_compile.py examples/visual-plan.example.json --compile -o /tmp/motion-timeline.json
+          python scripts/studio_check.py examples/studio-project.example.json
+          python scripts/storyboard_check.py examples/beats.example.json examples/studio-project.example.json
+
+  remotion-worlds-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tests/remotion-worlds-smoke
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install pinned Remotion dependencies
+        run: npm install --no-audit --no-fund
+      - name: Link fixture dependencies for shared skill source
+        run: ln -s "$GITHUB_WORKSPACE/tests/remotion-worlds-smoke/node_modules" "$GITHUB_WORKSPACE/node_modules"
+      - name: Typecheck world components and fixture
+        run: npm run typecheck
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+      - name: Install ffmpeg and ffprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Render 3-second smoke composition
+        run: npm run render
+      - name: Verify rendered MP4
+        run: |
+          test -s out/worlds-smoke.mp4
+          ffprobe -v error -show_entries stream=codec_type,width,height -show_entries format=duration -of json out/worlds-smoke.mp4
+      - name: Render 35-second golden visual benchmark
+        run: |
+          npx remotion render src/index.ts GoldenFilm out/golden-film.mp4 --codec=h264 --scale=0.5
+          test -s out/golden-film.mp4
+          ffprobe -v error -show_entries stream=codec_type,width,height -show_entries format=duration -of json out/golden-film.mp4
+          ffmpeg -y -i out/golden-film.mp4 -vf "fps=1/5,scale=180:-1,tile=3x2" -frames:v 1 out/golden-film-contact-sheet.jpg
+      - name: Upload golden film and contact sheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-film-visual-benchmark
+          path: |
+            tests/remotion-worlds-smoke/out/golden-film.mp4
+            tests/remotion-worlds-smoke/out/golden-film-contact-sheet.jpg
+          if-no-files-found: error
+          retention-days: 14
+      - name: Render object-level motion-spec fixture
+        run: |
+          npx remotion render src/index.ts MotionSpecSmoke out/motion-spec-smoke.mp4 --codec=h264 --scale=0.25
+          test -s out/motion-spec-smoke.mp4
+          ffprobe -v error -show_entries stream=codec_type,width,height -show_entries format=duration -of json out/motion-spec-smoke.mp4
+      - name: Generate deterministic SFX fixture
+        run: |
+          python generate_test_tone.py
+          python ../../scripts/media.py check -p .
+      - name: Render compiled visual-plan primitives
+        run: |
+          npx remotion render src/index.ts VisualPlanSmoke out/visual-plan-smoke.mp4 --codec=h264 --scale=0.25
+          test -s out/visual-plan-smoke.mp4
+          ffprobe -v error -show_entries stream=codec_type,width,height -show_entries format=duration -of json out/visual-plan-smoke.mp4
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_type,sample_rate -of json out/visual-plan-smoke.mp4
+          ffmpeg -y -i out/visual-plan-smoke.mp4 -vf "fps=1/2,scale=270:-1,tile=2x2" -frames:v 1 out/visual-plan-smoke-contact-sheet.jpg
+      - name: Kit selfchecks (Node, no browser)
+        run: node selfcheck.mjs
+      - name: Render 60 fps one-take continuity fixture and gate its rhythm
+        run: |
+          python3 -m pip install --quiet numpy
+          mkdir -p public/fonts && cp ../../assets/fonts/Geist-VF.ttf public/fonts/
+          npx remotion render src/index.ts ContinuitySmoke out/continuity-smoke.mp4 --codec=h264 --scale=0.5
+          npx remotion render src/index.ts ContinuitySmokeH out/continuity-smoke-h.mp4 --codec=h264 --scale=0.25
+          python3 ../../scripts/rhythm_check.py out/continuity-smoke.mp4 --profile ui-promo
+          python3 ../../scripts/smooth_check.py out/continuity-smoke.mp4
+          python3 ../../scripts/fill_check.py out/continuity-smoke.mp4 --profile ui-promo
+          python3 ../../scripts/depth_check.py out/continuity-smoke.mp4 --profile ui-promo
+          python3 ../../scripts/fill_check.py out/continuity-smoke-h.mp4 --profile ui-promo
+          python3 ../../scripts/format_check.py out/continuity-smoke.mp4 out/continuity-smoke-h.mp4
+          python3 ../../scripts/a11y_check.py out/continuity-smoke.mp4
+          ffmpeg -y -i out/continuity-smoke.mp4 -vf "fps=4,scale=150:-1,tile=8x3" -frames:v 1 out/continuity-smoke-sheet.jpg
+          ffmpeg -y -i out/continuity-smoke-h.mp4 -vf "fps=4,scale=240:-1,tile=6x4" -frames:v 1 out/continuity-smoke-h-sheet.jpg
+      - name: Render real-fidelity UI kit fixture and gate its rhythm
+        run: |
+          npx remotion render src/index.ts UiKitSmoke out/uikit-smoke.mp4 --codec=h264 --scale=0.5
+          npx remotion render src/index.ts UiKitSmokeH out/uikit-smoke-h.mp4 --codec=h264 --scale=0.25
+          python3 ../../scripts/rhythm_check.py out/uikit-smoke.mp4 --profile ui-promo
+          python3 ../../scripts/rhythm_check.py out/uikit-smoke-h.mp4 --profile ui-promo
+          python3 ../../scripts/smooth_check.py out/uikit-smoke.mp4
+          python3 ../../scripts/fill_check.py out/uikit-smoke.mp4 --profile ui-promo
+          python3 ../../scripts/depth_check.py out/uikit-smoke.mp4 --profile ui-promo
+          python3 ../../scripts/fill_check.py out/uikit-smoke-h.mp4 --profile ui-promo
+          ffmpeg -y -i out/uikit-smoke.mp4 -vf "fps=4,scale=150:-1,tile=8x2" -frames:v 1 out/uikit-smoke-sheet.jpg
+          ffmpeg -y -i out/uikit-smoke-h.mp4 -vf "fps=4,scale=240:-1,tile=4x4" -frames:v 1 out/uikit-smoke-h-sheet.jpg
+      - name: Upload continuity fixture proof
+        uses: actions/upload-artifact@v4
+        with:
+          name: continuity-smoke
+          path: |
+            tests/remotion-worlds-smoke/out/continuity-smoke*.mp4
+            tests/remotion-worlds-smoke/out/continuity-smoke*-sheet.jpg
+            tests/remotion-worlds-smoke/out/uikit-smoke*.mp4
+            tests/remotion-worlds-smoke/out/uikit-smoke*-sheet.jpg
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload visual-plan renderer proof
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-plan-renderer-proof
+          path: |
+            tests/remotion-worlds-smoke/out/visual-plan-smoke.mp4
+            tests/remotion-worlds-smoke/out/visual-plan-smoke-contact-sheet.jpg
+          if-no-files-found: error
+          retention-days: 14
+      - name: Test resumable chunk rendering and source invalidation
+        run: |
+          echo "source revision A" > cache-probe.txt
+          python ../../scripts/render.py --composition WorldsSmoke --entry src/index.ts --out out/chunked.mp4 --chunk-frames 30 --scale 0.25 --crf 28
+          python ../../scripts/render.py --composition WorldsSmoke --entry src/index.ts --out out/chunked.mp4 --chunk-frames 30 --scale 0.25 --crf 28 > out/resume.log 2>&1
+          grep -q "Reusing cached chunk" out/resume.log
+          echo "source revision B" > cache-probe.txt
+          python ../../scripts/render.py --composition WorldsSmoke --entry src/index.ts --out out/chunked.mp4 --chunk-frames 30 --scale 0.25 --crf 28 > out/invalidate.log 2>&1
+          grep -q "Cache signature changed; invalidating cached chunks." out/invalidate.log
+          ffprobe -v error -show_entries stream=codec_type,width,height -show_entries format=duration -of json out/chunked.mp4

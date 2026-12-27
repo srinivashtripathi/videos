@@ -5,30 +5,44 @@
   "sample_rate": 24000,
   "word_time_base": "scene_relative",
   "alignment_skipped": false,
-  "total_duration_sec": 76.951,
+  "total_duration_sec": 125.859,
   "scenes": [
     {
       "scene_id": "scene_1",
       "scene_number": 1,
       "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_1.wav",
       "start_sec": 0.0,
-      "end_sec": 14.32,
-      "duration_sec": 14.32,
-      "narration": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic basalt.",
+      "end_sec": 22.278,
+      "duration_sec": 22.278,
+      "narration": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic basalt. Instead, searchlights illuminated shimmering warm springs surrounded by giant red-plumed tube worms and white clams.",
       "segments": [
         {
-          "text": "In February 1977, Marine geologists diving aboard the submersible Alvin 2,500 meters down along",
+          "text": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters",
           "start": 0.0,
-          "end": 9.9,
+          "end": 7.96,
           "global_start": 0.0,
-          "global_end": 9.9
+          "global_end": 7.96
         },
         {
-          "text": "the Galapagos Rift, expected barren volcanic basalt.",
-          "start": 9.9,
-          "end": 13.82,
-          "global_start": 9.9,
-          "global_end": 13.82
+          "text": "down, along the Galapagos rift expected barren volcanic basalt.",
+          "start": 7.96,
+          "end": 12.84,
+          "global_start": 7.96,
+          "global_end": 12.84
+        },
+        {
+          "text": "Instead, searchlights illuminated shimmering warm springs, surrounded by giant red plume",
+          "start": 13.52,
+          "end": 20.02,
+          "global_start": 13.52,
+          "global_end": 20.02
+        },
+        {
+          "text": "tube worms and white clams.",
+          "start": 20.02,
+          "end": 21.72,
+          "global_start": 20.02,
+          "global_end": 21.72
         }
       ],
       "words": [
@@ -42,149 +56,261 @@
         {
           "word": "February",
           "start": 0.08,
-          "end": 0.4,
+          "end": 0.38,
           "global_start": 0.08,
-          "global_end": 0.4
+          "global_end": 0.38
         },
         {
           "word": "1977,",
-          "start": 0.4,
-          "end": 1.82,
-          "global_start": 0.4,
-          "global_end": 1.82
+          "start": 0.38,
+          "end": 1.6,
+          "global_start": 0.38,
+          "global_end": 1.6
         },
         {
-          "word": "Marine",
-          "start": 2.76,
-          "end": 3.1,
-          "global_start": 2.76,
-          "global_end": 3.1
+          "word": "marine",
+          "start": 2.48,
+          "end": 2.82,
+          "global_start": 2.48,
+          "global_end": 2.82
         },
         {
           "word": "geologists",
-          "start": 3.1,
-          "end": 4.12,
-          "global_start": 3.1,
-          "global_end": 4.12
+          "start": 2.82,
+          "end": 3.76,
+          "global_start": 2.82,
+          "global_end": 3.76
         },
         {
           "word": "diving",
-          "start": 4.12,
-          "end": 4.46,
-          "global_start": 4.12,
-          "global_end": 4.46
+          "start": 3.76,
+          "end": 4.1,
+          "global_start": 3.76,
+          "global_end": 4.1
         },
         {
           "word": "aboard",
-          "start": 4.46,
-          "end": 5.12,
-          "global_start": 4.46,
-          "global_end": 5.12
+          "start": 4.1,
+          "end": 4.74,
+          "global_start": 4.1,
+          "global_end": 4.74
         },
         {
           "word": "the",
-          "start": 5.12,
-          "end": 5.3,
-          "global_start": 5.12,
-          "global_end": 5.3
+          "start": 4.74,
+          "end": 4.94,
+          "global_start": 4.74,
+          "global_end": 4.94
         },
         {
           "word": "submersible",
-          "start": 5.3,
-          "end": 6.02,
-          "global_start": 5.3,
-          "global_end": 6.02
+          "start": 4.94,
+          "end": 5.58,
+          "global_start": 4.94,
+          "global_end": 5.58
         },
         {
           "word": "Alvin",
-          "start": 6.02,
-          "end": 6.52,
-          "global_start": 6.02,
-          "global_end": 6.52
+          "start": 5.58,
+          "end": 6.06,
+          "global_start": 5.58,
+          "global_end": 6.06
         },
         {
           "word": "2",
-          "start": 6.52,
-          "end": 6.96,
-          "global_start": 6.52,
-          "global_end": 6.96
+          "start": 6.06,
+          "end": 6.48,
+          "global_start": 6.06,
+          "global_end": 6.48
         },
         {
           "word": ",500",
-          "start": 6.96,
-          "end": 8.2,
-          "global_start": 6.96,
-          "global_end": 8.2
+          "start": 6.48,
+          "end": 7.66,
+          "global_start": 6.48,
+          "global_end": 7.66
         },
         {
           "word": "meters",
-          "start": 8.2,
-          "end": 8.54,
-          "global_start": 8.2,
-          "global_end": 8.54
+          "start": 7.66,
+          "end": 7.96,
+          "global_start": 7.66,
+          "global_end": 7.96
         },
         {
-          "word": "down",
-          "start": 8.54,
-          "end": 9.1,
-          "global_start": 8.54,
-          "global_end": 9.1
+          "word": "down,",
+          "start": 7.96,
+          "end": 8.46,
+          "global_start": 7.96,
+          "global_end": 8.46
         },
         {
           "word": "along",
-          "start": 9.1,
-          "end": 9.9,
-          "global_start": 9.1,
-          "global_end": 9.9
+          "start": 9.28,
+          "end": 9.29,
+          "global_start": 9.28,
+          "global_end": 9.29
         },
         {
           "word": "the",
-          "start": 9.9,
-          "end": 10.12,
-          "global_start": 9.9,
-          "global_end": 10.12
+          "start": 9.28,
+          "end": 9.48,
+          "global_start": 9.28,
+          "global_end": 9.48
         },
         {
           "word": "Galapagos",
-          "start": 10.12,
-          "end": 10.68,
-          "global_start": 10.12,
-          "global_end": 10.68
+          "start": 9.48,
+          "end": 9.98,
+          "global_start": 9.48,
+          "global_end": 9.98
         },
         {
-          "word": "Rift,",
-          "start": 10.68,
-          "end": 11.26,
-          "global_start": 10.68,
-          "global_end": 11.26
+          "word": "rift",
+          "start": 9.98,
+          "end": 10.5,
+          "global_start": 9.98,
+          "global_end": 10.5
         },
         {
           "word": "expected",
-          "start": 11.62,
-          "end": 11.96,
-          "global_start": 11.62,
-          "global_end": 11.96
+          "start": 10.5,
+          "end": 11.08,
+          "global_start": 10.5,
+          "global_end": 11.08
         },
         {
           "word": "barren",
-          "start": 11.96,
-          "end": 12.48,
-          "global_start": 11.96,
-          "global_end": 12.48
+          "start": 11.08,
+          "end": 11.58,
+          "global_start": 11.08,
+          "global_end": 11.58
         },
         {
           "word": "volcanic",
-          "start": 12.48,
-          "end": 13.1,
-          "global_start": 12.48,
-          "global_end": 13.1
+          "start": 11.58,
+          "end": 12.12,
+          "global_start": 11.58,
+          "global_end": 12.12
         },
         {
           "word": "basalt.",
-          "start": 13.1,
-          "end": 13.82,
-          "global_start": 13.1,
-          "global_end": 13.82
+          "start": 12.12,
+          "end": 12.84,
+          "global_start": 12.12,
+          "global_end": 12.84
+        },
+        {
+          "word": "Instead,",
+          "start": 13.52,
+          "end": 14.08,
+          "global_start": 13.52,
+          "global_end": 14.08
+        },
+        {
+          "word": "searchlights",
+          "start": 14.68,
+          "end": 15.28,
+          "global_start": 14.68,
+          "global_end": 15.28
+        },
+        {
+          "word": "illuminated",
+          "start": 15.28,
+          "end": 15.98,
+          "global_start": 15.28,
+          "global_end": 15.98
+        },
+        {
+          "word": "shimmering",
+          "start": 15.98,
+          "end": 16.78,
+          "global_start": 15.98,
+          "global_end": 16.78
+        },
+        {
+          "word": "warm",
+          "start": 16.78,
+          "end": 16.98,
+          "global_start": 16.78,
+          "global_end": 16.98
+        },
+        {
+          "word": "springs,",
+          "start": 16.98,
+          "end": 17.42,
+          "global_start": 16.98,
+          "global_end": 17.42
+        },
+        {
+          "word": "surrounded",
+          "start": 17.62,
+          "end": 18.34,
+          "global_start": 17.62,
+          "global_end": 18.34
+        },
+        {
+          "word": "by",
+          "start": 18.34,
+          "end": 18.78,
+          "global_start": 18.34,
+          "global_end": 18.78
+        },
+        {
+          "word": "giant",
+          "start": 18.78,
+          "end": 19.32,
+          "global_start": 18.78,
+          "global_end": 19.32
+        },
+        {
+          "word": "red",
+          "start": 19.32,
+          "end": 19.62,
+          "global_start": 19.32,
+          "global_end": 19.62
+        },
+        {
+          "word": "plume",
+          "start": 19.62,
+          "end": 20.02,
+          "global_start": 19.62,
+          "global_end": 20.02
+        },
+        {
+          "word": "tube",
+          "start": 20.02,
+          "end": 20.28,
+          "global_start": 20.02,
+          "global_end": 20.28
+        },
+        {
+          "word": "worms",
+          "start": 20.28,
+          "end": 20.62,
+          "global_start": 20.28,
+          "global_end": 20.62
+        },
+        {
+          "word": "and",
+          "start": 20.62,
+          "end": 20.96,
+          "global_start": 20.62,
+          "global_end": 20.96
+        },
+        {
+          "word": "white",
+          "start": 20.96,
+          "end": 21.18,
+          "global_start": 20.96,
+          "global_end": 21.18
+        },
+        {
+          "word": "clams.",
+          "start": 21.18,
+          "end": 21.72,
+          "global_start": 21.18,
+          "global_end": 21.72
         }
       ]
     },
@@ -192,110 +318,369 @@
       "scene_id": "scene_2",
       "scene_number": 2,
       "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_2.wav",
-      "start_sec": 14.32,
-      "end_sec": 20.363,
-      "duration_sec": 6.043,
-      "narration": "At the surface, plants capture solar photons to convert carbon dioxide into sugars.",
+      "start_sec": 22.278,
+      "end_sec": 45.964,
+      "duration_sec": 23.686,
+      "narration": "At the surface, plants capture solar photons to convert carbon dioxide into sugars. On the dark seabed, specialized microbes oxidize hydrogen sulfide dissolved in vent plumes to drive carbon fixation. This process, called chemosynthesis, converts toxic volcanic gases into the foundational food web of the abyss.",
       "segments": [
         {
           "text": "At the surface, plants capture solar photons to convert carbon dioxide into sugars.",
           "start": 0.0,
-          "end": 5.42,
-          "global_start": 14.32,
-          "global_end": 19.74
+          "end": 5.32,
+          "global_start": 22.278,
+          "global_end": 27.598
+        },
+        {
+          "text": "On the dark seabed, specialized microbes oxidize hydrogen sulfide to solve invent plumes to",
+          "start": 6.22,
+          "end": 13.02,
+          "global_start": 28.498,
+          "global_end": 35.298
+        },
+        {
+          "text": "drive carbon fixation.",
+          "start": 13.02,
+          "end": 14.18,
+          "global_start": 35.298,
+          "global_end": 36.458
+        },
+        {
+          "text": "This process, called chemosynthesis, converts toxic volcanic gases into the foundational",
+          "start": 15.38,
+          "end": 21.42,
+          "global_start": 37.658,
+          "global_end": 43.698
+        },
+        {
+          "text": "food web of the abyss.",
+          "start": 21.42,
+          "end": 23.08,
+          "global_start": 43.698,
+          "global_end": 45.358
         }
       ],
       "words": [
         {
           "word": "At",
           "start": 0.0,
-          "end": 0.14,
-          "global_start": 14.32,
-          "global_end": 14.46
+          "end": 0.12,
+          "global_start": 22.278,
+          "global_end": 22.398
         },
         {
           "word": "the",
-          "start": 0.14,
-          "end": 0.26,
-          "global_start": 14.46,
-          "global_end": 14.58
+          "start": 0.12,
+          "end": 0.22,
+          "global_start": 22.398,
+          "global_end": 22.498
         },
         {
           "word": "surface,",
-          "start": 0.26,
-          "end": 0.64,
-          "global_start": 14.58,
-          "global_end": 14.96
+          "start": 0.22,
+          "end": 0.6,
+          "global_start": 22.498,
+          "global_end": 22.878
         },
         {
           "word": "plants",
           "start": 1.12,
-          "end": 1.46,
-          "global_start": 15.44,
-          "global_end": 15.78
+          "end": 1.44,
+          "global_start": 23.398,
+          "global_end": 23.718
         },
         {
           "word": "capture",
-          "start": 1.46,
-          "end": 1.78,
-          "global_start": 15.78,
-          "global_end": 16.1
+          "start": 1.44,
+          "end": 1.9,
+          "global_start": 23.718,
+          "global_end": 24.178
         },
         {
           "word": "solar",
-          "start": 1.78,
-          "end": 2.28,
-          "global_start": 16.1,
-          "global_end": 16.6
+          "start": 1.9,
+          "end": 2.26,
+          "global_start": 24.178,
+          "global_end": 24.538
         },
         {
           "word": "photons",
-          "start": 2.28,
-          "end": 2.8,
-          "global_start": 16.6,
-          "global_end": 17.12
+          "start": 2.26,
+          "end": 2.74,
+          "global_start": 24.538,
+          "global_end": 25.018
         },
         {
           "word": "to",
-          "start": 2.8,
-          "end": 3.24,
-          "global_start": 17.12,
-          "global_end": 17.56
+          "start": 2.74,
+          "end": 3.12,
+          "global_start": 25.018,
+          "global_end": 25.398
         },
         {
           "word": "convert",
-          "start": 3.24,
-          "end": 3.52,
-          "global_start": 17.56,
-          "global_end": 17.84
+          "start": 3.12,
+          "end": 3.4,
+          "global_start": 25.398,
+          "global_end": 25.678
         },
         {
           "word": "carbon",
-          "start": 3.52,
-          "end": 3.9,
-          "global_start": 17.84,
-          "global_end": 18.22
+          "start": 3.4,
+          "end": 3.78,
+          "global_start": 25.678,
+          "global_end": 26.058
         },
         {
           "word": "dioxide",
-          "start": 3.9,
-          "end": 4.44,
-          "global_start": 18.22,
-          "global_end": 18.76
+          "start": 3.78,
+          "end": 4.26,
+          "global_start": 26.058,
+          "global_end": 26.538
         },
         {
           "word": "into",
-          "start": 4.44,
-          "end": 5.12,
-          "global_start": 18.76,
-          "global_end": 19.44
+          "start": 4.26,
+          "end": 4.94,
+          "global_start": 26.538,
+          "global_end": 27.218
         },
         {
           "word": "sugars.",
-          "start": 5.12,
-          "end": 5.42,
-          "global_start": 19.44,
-          "global_end": 19.74
+          "start": 4.94,
+          "end": 5.32,
+          "global_start": 27.218,
+          "global_end": 27.598
+        },
+        {
+          "word": "On",
+          "start": 6.22,
+          "end": 6.32,
+          "global_start": 28.498,
+          "global_end": 28.598
+        },
+        {
+          "word": "the",
+          "start": 6.32,
+          "end": 6.44,
+          "global_start": 28.598,
+          "global_end": 28.718
+        },
+        {
+          "word": "dark",
+          "start": 6.44,
+          "end": 6.7,
+          "global_start": 28.718,
+          "global_end": 28.978
+        },
+        {
+          "word": "seabed,",
+          "start": 6.7,
+          "end": 7.28,
+          "global_start": 28.978,
+          "global_end": 29.558
+        },
+        {
+          "word": "specialized",
+          "start": 7.58,
+          "end": 8.02,
+          "global_start": 29.858,
+          "global_end": 30.298
+        },
+        {
+          "word": "microbes",
+          "start": 8.02,
+          "end": 8.76,
+          "global_start": 30.298,
+          "global_end": 31.038
+        },
+        {
+          "word": "oxidize",
+          "start": 8.76,
+          "end": 9.68,
+          "global_start": 31.038,
+          "global_end": 31.958
+        },
+        {
+          "word": "hydrogen",
+          "start": 9.68,
+          "end": 10.16,
+          "global_start": 31.958,
+          "global_end": 32.438
+        },
+        {
+          "word": "sulfide",
+          "start": 10.16,
+          "end": 11.04,
+          "global_start": 32.438,
+          "global_end": 33.318
+        },
+        {
+          "word": "to",
+          "start": 11.04,
+          "end": 11.44,
+          "global_start": 33.318,
+          "global_end": 33.718
+        },
+        {
+          "word": "solve",
+          "start": 11.44,
+          "end": 11.72,
+          "global_start": 33.718,
+          "global_end": 33.998
+        },
+        {
+          "word": "invent",
+          "start": 11.72,
+          "end": 12.26,
+          "global_start": 33.998,
+          "global_end": 34.538
+        },
+        {
+          "word": "plumes",
+          "start": 12.26,
+          "end": 12.82,
+          "global_start": 34.538,
+          "global_end": 35.098
+        },
+        {
+          "word": "to",
+          "start": 12.82,
+          "end": 13.02,
+          "global_start": 35.098,
+          "global_end": 35.298
+        },
+        {
+          "word": "drive",
+          "start": 13.02,
+          "end": 13.26,
+          "global_start": 35.298,
+          "global_end": 35.538
+        },
+        {
+          "word": "carbon",
+          "start": 13.26,
+          "end": 13.68,
+          "global_start": 35.538,
+          "global_end": 35.958
+        },
+        {
+          "word": "fixation.",
+          "start": 13.68,
+          "end": 14.18,
+          "global_start": 35.958,
+          "global_end": 36.458
+        },
+        {
+          "word": "This",
+          "start": 15.38,
+          "end": 15.44,
+          "global_start": 37.658,
+          "global_end": 37.718
+        },
+        {
+          "word": "process,",
+          "start": 15.44,
+          "end": 15.96,
+          "global_start": 37.718,
+          "global_end": 38.238
+        },
+        {
+          "word": "called",
+          "start": 16.5,
+          "end": 16.8,
+          "global_start": 38.778,
+          "global_end": 39.078
+        },
+        {
+          "word": "chemosynthesis,",
+          "start": 16.8,
+          "end": 17.56,
+          "global_start": 39.078,
+          "global_end": 39.838
+        },
+        {
+          "word": "converts",
+          "start": 18.34,
+          "end": 18.64,
+          "global_start": 40.618,
+          "global_end": 40.918
+        },
+        {
+          "word": "toxic",
+          "start": 18.64,
+          "end": 19.08,
+          "global_start": 40.918,
+          "global_end": 41.358
+        },
+        {
+          "word": "volcanic",
+          "start": 19.08,
+          "end": 19.66,
+          "global_start": 41.358,
+          "global_end": 41.938
+        },
+        {
+          "word": "gases",
+          "start": 19.66,
+          "end": 20.46,
+          "global_start": 41.938,
+          "global_end": 42.738
+        },
+        {
+          "word": "into",
+          "start": 20.46,
+          "end": 20.82,
+          "global_start": 42.738,
+          "global_end": 43.098
+        },
+        {
+          "word": "the",
+          "start": 20.82,
+          "end": 20.98,
+          "global_start": 43.098,
+          "global_end": 43.258
+        },
+        {
+          "word": "foundational",
+          "start": 20.98,
+          "end": 21.42,
+          "global_start": 43.258,
+          "global_end": 43.698
+        },
+        {
+          "word": "food",
+          "start": 21.42,
+          "end": 22.08,
+          "global_start": 43.698,
+          "global_end": 44.358
+        },
+        {
+          "word": "web",
+          "start": 22.08,
+          "end": 22.48,
+          "global_start": 44.358,
+          "global_end": 44.758
+        },
+        {
+          "word": "of",
+          "start": 22.48,
+          "end": 22.66,
+          "global_start": 44.758,
+          "global_end": 44.938
+        },
+        {
+          "word": "the",
+          "start": 22.66,
+          "end": 22.8,
+          "global_start": 44.938,
+          "global_end": 45.078
+        },
+        {
+          "word": "abyss.",
+          "start": 22.8,
+          "end": 23.08,
+          "global_start": 45.078,
+          "global_end": 45.358
         }
       ]
     },
@@ -303,166 +688,250 @@
       "scene_id": "scene_3",
       "scene_number": 3,
       "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_3.wav",
-      "start_sec": 20.363,
-      "end_sec": 27.707,
-      "duration_sec": 7.344,
-      "narration": "Growing up to two meters tall, Riftia pachyptila tube worms possess neither mouths nor digestive tracts.",
+      "start_sec": 45.964,
+      "end_sec": 61.138,
+      "duration_sec": 15.174,
+      "narration": "At sea level, water boils into steam at 100 degrees Celsius. Two and a half kilometers underwater, roughly 250 atmospheres of pressure raises the boiling point past 400 degrees Celsius.",
       "segments": [
         {
-          "text": "Growing up to 2 meters tall, Rift Ship Pack Up till a tube worms possess neither mouths",
+          "text": "At sea level, water boils into steam at 100 degrees Celsius.",
           "start": 0.0,
-          "end": 5.04,
-          "global_start": 20.363,
-          "global_end": 25.403
+          "end": 4.3,
+          "global_start": 45.964,
+          "global_end": 50.264
         },
         {
-          "text": "nor digestive tracts.",
-          "start": 5.04,
-          "end": 6.72,
-          "global_start": 25.403,
-          "global_end": 27.083
+          "text": "Two and a half kilometers underwater,",
+          "start": 5.3,
+          "end": 7.02,
+          "global_start": 51.264,
+          "global_end": 52.984
+        },
+        {
+          "text": "roughly 250 atmospheres of pressure",
+          "start": 8.08,
+          "end": 10.48,
+          "global_start": 54.044,
+          "global_end": 56.444
+        },
+        {
+          "text": "raises the boiling point past 400 degrees Celsius.",
+          "start": 10.48,
+          "end": 14.56,
+          "global_start": 56.444,
+          "global_end": 60.524
         }
       ],
       "words": [
         {
-          "word": "Growing",
+          "word": "At",
           "start": 0.0,
-          "end": 0.16,
-          "global_start": 20.363,
-          "global_end": 20.523
+          "end": 0.18,
+          "global_start": 45.964,
+          "global_end": 46.144
         },
         {
-          "word": "up",
-          "start": 0.16,
-          "end": 0.46,
-          "global_start": 20.523,
-          "global_end": 20.823
+          "word": "sea",
+          "start": 0.18,
+          "end": 0.38,
+          "global_start": 46.144,
+          "global_end": 46.344
         },
         {
-          "word": "to",
-          "start": 0.46,
-          "end": 0.6,
-          "global_start": 20.823,
-          "global_end": 20.963
+          "word": "level,",
+          "start": 0.38,
+          "end": 0.74,
+          "global_start": 46.344,
+          "global_end": 46.704
         },
         {
-          "word": "2",
-          "start": 0.6,
-          "end": 0.8,
-          "global_start": 20.963,
-          "global_end": 21.163
+          "word": "water",
+          "start": 0.96,
+          "end": 1.5,
+          "global_start": 46.924,
+          "global_end": 47.464
         },
         {
-          "word": "meters",
-          "start": 0.8,
-          "end": 1.02,
-          "global_start": 21.163,
-          "global_end": 21.383
+          "word": "boils",
+          "start": 1.5,
+          "end": 1.8,
+          "global_start": 47.464,
+          "global_end": 47.764
         },
         {
-          "word": "tall,",
-          "start": 1.02,
-          "end": 1.56,
-          "global_start": 21.383,
-          "global_end": 21.923
+          "word": "into",
+          "start": 1.8,
+          "end": 2.16,
+          "global_start": 47.764,
+          "global_end": 48.124
         },
         {
-          "word": "Rift",
-          "start": 2.28,
-          "end": 2.29,
-          "global_start": 22.643,
-          "global_end": 22.653
+          "word": "steam",
+          "start": 2.16,
+          "end": 2.58,
+          "global_start": 48.124,
+          "global_end": 48.544
         },
         {
-          "word": "Ship",
-          "start": 2.28,
-          "end": 2.5,
-          "global_start": 22.643,
-          "global_end": 22.863
+          "word": "at",
+          "start": 2.58,
+          "end": 2.96,
+          "global_start": 48.544,
+          "global_end": 48.924
         },
         {
-          "word": "Pack",
-          "start": 2.5,
-          "end": 2.72,
-          "global_start": 22.863,
-          "global_end": 23.083
+          "word": "100",
+          "start": 2.96,
+          "end": 3.36,
+          "global_start": 48.924,
+          "global_end": 49.324
         },
         {
-          "word": "Up",
-          "start": 2.72,
-          "end": 2.9,
-          "global_start": 23.083,
-          "global_end": 23.263
+          "word": "degrees",
+          "start": 3.36,
+          "end": 3.82,
+          "global_start": 49.324,
+          "global_end": 49.784
         },
         {
-          "word": "till",
-          "start": 2.9,
-          "end": 3.04,
-          "global_start": 23.263,
-          "global_end": 23.403
+          "word": "Celsius.",
+          "start": 3.82,
+          "end": 4.3,
+          "global_start": 49.784,
+          "global_end": 50.264
+        },
+        {
+          "word": "Two",
+          "start": 5.3,
+          "end": 5.44,
+          "global_start": 51.264,
+          "global_end": 51.404
+        },
+        {
+          "word": "and",
+          "start": 5.44,
+          "end": 5.58,
+          "global_start": 51.404,
+          "global_end": 51.544
         },
         {
           "word": "a",
-          "start": 3.04,
-          "end": 3.2,
-          "global_start": 23.403,
-          "global_end": 23.563
+          "start": 5.58,
+          "end": 5.64,
+          "global_start": 51.544,
+          "global_end": 51.604
         },
         {
-          "word": "tube",
-          "start": 3.2,
-          "end": 3.44,
-          "global_start": 23.563,
-          "global_end": 23.803
+          "word": "half",
+          "start": 5.64,
+          "end": 5.82,
+          "global_start": 51.604,
+          "global_end": 51.784
         },
         {
-          "word": "worms",
-          "start": 3.44,
-          "end": 3.72,
-          "global_start": 23.803,
-          "global_end": 24.083
+          "word": "kilometers",
+          "start": 5.82,
+          "end": 6.26,
+          "global_start": 51.784,
+          "global_end": 52.224
         },
         {
-          "word": "possess",
-          "start": 3.72,
-          "end": 4.16,
-          "global_start": 24.083,
-          "global_end": 24.523
+          "word": "underwater,",
+          "start": 6.26,
+          "end": 7.02,
+          "global_start": 52.224,
+          "global_end": 52.984
         },
         {
-          "word": "neither",
-          "start": 4.16,
-          "end": 4.6,
-          "global_start": 24.523,
-          "global_end": 24.963
+          "word": "roughly",
+          "start": 8.08,
+          "end": 8.09,
+          "global_start": 54.044,
+          "global_end": 54.054
         },
         {
-          "word": "mouths",
-          "start": 4.6,
-          "end": 5.04,
-          "global_start": 24.963,
-          "global_end": 25.403
+          "word": "250",
+          "start": 8.08,
+          "end": 8.42,
+          "global_start": 54.044,
+          "global_end": 54.384
         },
         {
-          "word": "nor",
-          "start": 5.04,
-          "end": 5.62,
-          "global_start": 25.403,
-          "global_end": 25.983
+          "word": "atmospheres",
+          "start": 8.42,
+          "end": 9.86,
+          "global_start": 54.384,
+          "global_end": 55.824
         },
         {
-          "word": "digestive",
-          "start": 5.62,
-          "end": 6.0,
-          "global_start": 25.983,
-          "global_end": 26.363
+          "word": "of",
+          "start": 9.86,
+          "end": 10.04,
+          "global_start": 55.824,
+          "global_end": 56.004
         },
         {
-          "word": "tracts.",
-          "start": 6.0,
-          "end": 6.72,
-          "global_start": 26.363,
-          "global_end": 27.083
+          "word": "pressure",
+          "start": 10.04,
+          "end": 10.48,
+          "global_start": 56.004,
+          "global_end": 56.444
+        },
+        {
+          "word": "raises",
+          "start": 10.48,
+          "end": 11.24,
+          "global_start": 56.444,
+          "global_end": 57.204
+        },
+        {
+          "word": "the",
+          "start": 11.24,
+          "end": 11.58,
+          "global_start": 57.204,
+          "global_end": 57.544
+        },
+        {
+          "word": "boiling",
+          "start": 11.58,
+          "end": 11.88,
+          "global_start": 57.544,
+          "global_end": 57.844
+        },
+        {
+          "word": "point",
+          "start": 11.88,
+          "end": 12.36,
+          "global_start": 57.844,
+          "global_end": 58.324
+        },
+        {
+          "word": "past",
+          "start": 12.36,
+          "end": 12.7,
+          "global_start": 58.324,
+          "global_end": 58.664
+        },
+        {
+          "word": "400",
+          "start": 12.7,
+          "end": 13.28,
+          "global_start": 58.664,
+          "global_end": 59.244
+        },
+        {
+          "word": "degrees",
+          "start": 13.28,
+          "end": 13.94,
+          "global_start": 59.244,
+          "global_end": 59.904
+        },
+        {
+          "word": "Celsius.",
+          "start": 13.94,
+          "end": 14.56,
+          "global_start": 59.904,
+          "global_end": 60.524
         }
       ]
     },
@@ -470,152 +939,334 @@
       "scene_id": "scene_4",
       "scene_number": 4,
       "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_4.wav",
-      "start_sec": 27.707,
-      "end_sec": 37.931,
-      "duration_sec": 10.224,
-      "narration": "At vents in the Indian Ocean discovered in 2001, the scaly-foot gastropod Chrysomallon squamiferum evolved iron-sulfide armor.",
+      "start_sec": 61.138,
+      "end_sec": 84.674,
+      "duration_sec": 23.536,
+      "narration": "Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes\u2014remarkably similar to how all living cells generate ATP energy. Many origin-of-life biochemists propose that early prebiotic chemistry began inside warm mineral pores protected from harsh ultraviolet radiation.",
       "segments": [
         {
-          "text": "At vents in the Indian Ocean discovered in 2001, the scalyfoot gastropod chrysomalan squamaphrum",
+          "text": "Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes,",
           "start": 0.0,
-          "end": 7.34,
-          "global_start": 27.707,
-          "global_end": 35.047
+          "end": 6.3,
+          "global_start": 61.138,
+          "global_end": 67.438
         },
         {
-          "text": "evolved iron-sulfide armor.",
-          "start": 7.34,
-          "end": 9.68,
-          "global_start": 35.047,
-          "global_end": 37.387
+          "text": "remarkably similar to how all living cells generate ATP energy.",
+          "start": 6.86,
+          "end": 11.38,
+          "global_start": 67.998,
+          "global_end": 72.518
+        },
+        {
+          "text": "Many origin-of-life biochemists propose that early probiotic chemistry began inside warm",
+          "start": 12.38,
+          "end": 19.06,
+          "global_start": 73.518,
+          "global_end": 80.198
+        },
+        {
+          "text": "mineral pores protected from harsh ultraviolet radiation.",
+          "start": 19.06,
+          "end": 22.88,
+          "global_start": 80.198,
+          "global_end": 84.018
         }
       ],
       "words": [
         {
-          "word": "At",
+          "word": "Alkaline",
           "start": 0.0,
-          "end": 0.2,
-          "global_start": 27.707,
-          "global_end": 27.907
+          "end": 0.5,
+          "global_start": 61.138,
+          "global_end": 61.638
+        },
+        {
+          "word": "hydrothermal",
+          "start": 0.5,
+          "end": 1.34,
+          "global_start": 61.638,
+          "global_end": 62.478
         },
         {
           "word": "vents",
-          "start": 0.2,
-          "end": 0.4,
-          "global_start": 27.907,
-          "global_end": 28.107
+          "start": 1.34,
+          "end": 1.64,
+          "global_start": 62.478,
+          "global_end": 62.778
         },
         {
-          "word": "in",
-          "start": 0.4,
-          "end": 0.7,
-          "global_start": 28.107,
-          "global_end": 28.407
+          "word": "create",
+          "start": 1.64,
+          "end": 2.06,
+          "global_start": 62.778,
+          "global_end": 63.198
         },
         {
-          "word": "the",
-          "start": 0.7,
-          "end": 0.82,
-          "global_start": 28.407,
-          "global_end": 28.527
+          "word": "natural",
+          "start": 2.06,
+          "end": 2.66,
+          "global_start": 63.198,
+          "global_end": 63.798
         },
         {
-          "word": "Indian",
-          "start": 0.82,
-          "end": 1.1,
-          "global_start": 28.527,
-          "global_end": 28.807
+          "word": "proton",
+          "start": 2.66,
+          "end": 3.22,
+          "global_start": 63.798,
+          "global_end": 64.358
         },
         {
-          "word": "Ocean",
-          "start": 1.1,
-          "end": 1.66,
-          "global_start": 28.807,
-          "global_end": 29.367
+          "word": "gradients",
+          "start": 3.22,
+          "end": 3.84,
+          "global_start": 64.358,
+          "global_end": 64.978
         },
         {
-          "word": "discovered",
-          "start": 1.66,
-          "end": 2.16,
-          "global_start": 29.367,
-          "global_end": 29.867
+          "word": "across",
+          "start": 3.84,
+          "end": 4.48,
+          "global_start": 64.978,
+          "global_end": 65.618
         },
         {
-          "word": "in",
-          "start": 2.16,
-          "end": 2.44,
-          "global_start": 29.867,
-          "global_end": 30.147
+          "word": "thin",
+          "start": 4.48,
+          "end": 4.96,
+          "global_start": 65.618,
+          "global_end": 66.098
         },
         {
-          "word": "2001,",
-          "start": 2.44,
-          "end": 3.34,
-          "global_start": 30.147,
-          "global_end": 31.047
+          "word": "porous",
+          "start": 4.96,
+          "end": 5.4,
+          "global_start": 66.098,
+          "global_end": 66.538
         },
         {
-          "word": "the",
-          "start": 4.14,
-          "end": 4.2,
-          "global_start": 31.847,
-          "global_end": 31.907
+          "word": "mineral",
+          "start": 5.4,
+          "end": 5.74,
+          "global_start": 66.538,
+          "global_end": 66.878
         },
         {
-          "word": "scalyfoot",
-          "start": 4.2,
-          "end": 4.84,
-          "global_start": 31.907,
-          "global_end": 32.547
+          "word": "membranes,",
+          "start": 5.74,
+          "end": 6.3,
+          "global_start": 66.878,
+          "global_end": 67.438
         },
         {
-          "word": "gastropod",
-          "start": 4.84,
-          "end": 5.86,
-          "global_start": 32.547,
-          "global_end": 33.567
+          "word": "remarkably",
+          "start": 6.86,
+          "end": 7.42,
+          "global_start": 67.998,
+          "global_end": 68.558
         },
         {
-          "word": "chrysomalan",
-          "start": 5.86,
-          "end": 6.46,
-          "global_start": 33.567,
-          "global_end": 34.167
+          "word": "similar",
+          "start": 7.42,
+          "end": 8.02,
+          "global_start": 68.558,
+          "global_end": 69.158
         },
         {
-          "word": "squamaphrum",
-          "start": 6.46,
-          "end": 7.34,
-          "global_start": 34.167,
-          "global_end": 35.047
+          "word": "to",
+          "start": 8.02,
+          "end": 8.32,
+          "global_start": 69.158,
+          "global_end": 69.458
         },
         {
-          "word": "evolved",
-          "start": 7.34,
-          "end": 8.0,
-          "global_start": 35.047,
-          "global_end": 35.707
+          "word": "how",
+          "start": 8.32,
+          "end": 8.52,
+          "global_start": 69.458,
+          "global_end": 69.658
         },
         {
-          "word": "iron",
-          "start": 8.0,
-          "end": 8.58,
-          "global_start": 35.707,
-          "global_end": 36.287
+          "word": "all",
+          "start": 8.52,
+          "end": 8.82,
+          "global_start": 69.658,
+          "global_end": 69.958
         },
         {
-          "word": "-sulfide",
-          "start": 8.58,
-          "end": 9.38,
-          "global_start": 36.287,
-          "global_end": 37.087
+          "word": "living",
+          "start": 8.82,
+          "end": 9.16,
+          "global_start": 69.958,
+          "global_end": 70.298
         },
         {
-          "word": "armor.",
-          "start": 9.38,
-          "end": 9.68,
-          "global_start": 37.087,
-          "global_end": 37.387
+          "word": "cells",
+          "start": 9.16,
+          "end": 9.58,
+          "global_start": 70.298,
+          "global_end": 70.718
+        },
+        {
+          "word": "generate",
+          "start": 9.58,
+          "end": 10.18,
+          "global_start": 70.718,
+          "global_end": 71.318
+        },
+        {
+          "word": "ATP",
+          "start": 10.18,
+          "end": 10.6,
+          "global_start": 71.318,
+          "global_end": 71.738
+        },
+        {
+          "word": "energy.",
+          "start": 10.6,
+          "end": 11.38,
+          "global_start": 71.738,
+          "global_end": 72.518
+        },
+        {
+          "word": "Many",
+          "start": 12.38,
+          "end": 12.56,
+          "global_start": 73.518,
+          "global_end": 73.698
+        },
+        {
+          "word": "origin",
+          "start": 12.56,
+          "end": 12.98,
+          "global_start": 73.698,
+          "global_end": 74.118
+        },
+        {
+          "word": "-of",
+          "start": 12.98,
+          "end": 13.34,
+          "global_start": 74.118,
+          "global_end": 74.478
+        },
+        {
+          "word": "-life",
+          "start": 13.34,
+          "end": 13.54,
+          "global_start": 74.478,
+          "global_end": 74.678
+        },
+        {
+          "word": "biochemists",
+          "start": 13.54,
+          "end": 14.56,
+          "global_start": 74.678,
+          "global_end": 75.698
+        },
+        {
+          "word": "propose",
+          "start": 14.56,
+          "end": 14.82,
+          "global_start": 75.698,
+          "global_end": 75.958
+        },
+        {
+          "word": "that",
+          "start": 14.82,
+          "end": 15.34,
+          "global_start": 75.958,
+          "global_end": 76.478
+        },
+        {
+          "word": "early",
+          "start": 15.34,
+          "end": 15.82,
+          "global_start": 76.478,
+          "global_end": 76.958
+        },
+        {
+          "word": "probiotic",
+          "start": 15.82,
+          "end": 16.52,
+          "global_start": 76.958,
+          "global_end": 77.658
+        },
+        {
+          "word": "chemistry",
+          "start": 16.52,
+          "end": 17.0,
+          "global_start": 77.658,
+          "global_end": 78.138
+        },
+        {
+          "word": "began",
+          "start": 17.0,
+          "end": 17.9,
+          "global_start": 78.138,
+          "global_end": 79.038
+        },
+        {
+          "word": "inside",
+          "start": 17.9,
+          "end": 18.44,
+          "global_start": 79.038,
+          "global_end": 79.578
+        },
+        {
+          "word": "warm",
+          "start": 18.44,
+          "end": 19.06,
+          "global_start": 79.578,
+          "global_end": 80.198
+        },
+        {
+          "word": "mineral",
+          "start": 19.06,
+          "end": 19.52,
+          "global_start": 80.198,
+          "global_end": 80.658
+        },
+        {
+          "word": "pores",
+          "start": 19.52,
+          "end": 19.92,
+          "global_start": 80.658,
+          "global_end": 81.058
+        },
+        {
+          "word": "protected",
+          "start": 19.92,
+          "end": 20.46,
+          "global_start": 81.058,
+          "global_end": 81.598
+        },
+        {
+          "word": "from",
+          "start": 20.46,
+          "end": 20.88,
+          "global_start": 81.598,
+          "global_end": 82.018
+        },
+        {
+          "word": "harsh",
+          "start": 20.88,
+          "end": 21.26,
+          "global_start": 82.018,
+          "global_end": 82.398
+        },
+        {
+          "word": "ultraviolet",
+          "start": 21.26,
+          "end": 22.0,
+          "global_start": 82.398,
+          "global_end": 83.138
+        },
+        {
+          "word": "radiation.",
+          "start": 22.0,
+          "end": 22.88,
+          "global_start": 83.138,
+          "global_end": 84.018
         }
       ]
     },
@@ -623,159 +1274,278 @@
       "scene_id": "scene_5",
       "scene_number": 5,
       "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_5.wav",
-      "start_sec": 37.931,
-      "end_sec": 46.662,
-      "duration_sec": 8.731,
-      "narration": "In December 2000, researchers discovered a fundamentally different vent system named Lost City west of the Mid-Atlantic Ridge.",
+      "start_sec": 84.674,
+      "end_sec": 103.944,
+      "duration_sec": 19.27,
+      "narration": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit planetary surfaces. Jupiter\u2019s moon Europa and Saturn\u2019s moon Enceladus both harbor global liquid water oceans beneath thick ice shells warmed by tidal flexing.",
       "segments": [
         {
-          "text": "In December 2000, researchers discovered a fundamentally different vent system named Lost",
+          "text": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit",
           "start": 0.0,
-          "end": 6.0,
-          "global_start": 37.931,
-          "global_end": 43.931
+          "end": 6.46,
+          "global_start": 84.674,
+          "global_end": 91.134
         },
         {
-          "text": "City West of the Mid-Atlantic Ridge.",
-          "start": 6.0,
-          "end": 8.12,
-          "global_start": 43.931,
-          "global_end": 46.051
+          "text": "planetary surfaces.",
+          "start": 6.46,
+          "end": 7.76,
+          "global_start": 91.134,
+          "global_end": 92.434
+        },
+        {
+          "text": "Jupiter's moon Europa and Saturn's moon Enceladus, both harbor global liquid water",
+          "start": 8.58,
+          "end": 14.42,
+          "global_start": 93.254,
+          "global_end": 99.094
+        },
+        {
+          "text": "oceans beneath thick ice shells warmed by tidal flexing.",
+          "start": 14.42,
+          "end": 18.94,
+          "global_start": 99.094,
+          "global_end": 103.614
         }
       ],
       "words": [
         {
-          "word": "In",
+          "word": "Hydrothermal",
           "start": 0.0,
-          "end": 0.08,
-          "global_start": 37.931,
-          "global_end": 38.011
+          "end": 0.68,
+          "global_start": 84.674,
+          "global_end": 85.354
         },
         {
-          "word": "December",
-          "start": 0.08,
-          "end": 0.32,
-          "global_start": 38.011,
-          "global_end": 38.251
+          "word": "vents",
+          "start": 0.68,
+          "end": 0.94,
+          "global_start": 85.354,
+          "global_end": 85.614
         },
         {
-          "word": "2000,",
-          "start": 0.32,
-          "end": 1.28,
-          "global_start": 38.251,
-          "global_end": 39.211
+          "word": "transformed",
+          "start": 0.94,
+          "end": 1.6,
+          "global_start": 85.614,
+          "global_end": 86.274
         },
         {
-          "word": "researchers",
-          "start": 1.76,
-          "end": 2.2,
-          "global_start": 39.691,
-          "global_end": 40.131
+          "word": "astrobiology",
+          "start": 1.6,
+          "end": 2.88,
+          "global_start": 86.274,
+          "global_end": 87.554
         },
         {
-          "word": "discovered",
-          "start": 2.2,
-          "end": 2.9,
-          "global_start": 40.131,
-          "global_end": 40.831
+          "word": "by",
+          "start": 2.88,
+          "end": 3.56,
+          "global_start": 87.554,
+          "global_end": 88.234
         },
         {
-          "word": "a",
-          "start": 2.9,
-          "end": 3.2,
-          "global_start": 40.831,
-          "global_end": 41.131
-        },
-        {
-          "word": "fundamentally",
-          "start": 3.2,
-          "end": 3.68,
-          "global_start": 41.131,
-          "global_end": 41.611
-        },
-        {
-          "word": "different",
-          "start": 3.68,
-          "end": 4.38,
-          "global_start": 41.611,
-          "global_end": 42.311
-        },
-        {
-          "word": "vent",
-          "start": 4.38,
-          "end": 4.62,
-          "global_start": 42.311,
-          "global_end": 42.551
-        },
-        {
-          "word": "system",
-          "start": 4.62,
-          "end": 5.04,
-          "global_start": 42.551,
-          "global_end": 42.971
-        },
-        {
-          "word": "named",
-          "start": 5.04,
-          "end": 5.5,
-          "global_start": 42.971,
-          "global_end": 43.431
-        },
-        {
-          "word": "Lost",
-          "start": 5.5,
-          "end": 6.0,
-          "global_start": 43.431,
-          "global_end": 43.931
-        },
-        {
-          "word": "City",
-          "start": 6.0,
-          "end": 6.42,
-          "global_start": 43.931,
-          "global_end": 44.351
-        },
-        {
-          "word": "West",
-          "start": 6.42,
-          "end": 6.76,
-          "global_start": 44.351,
-          "global_end": 44.691
-        },
-        {
-          "word": "of",
-          "start": 6.76,
-          "end": 7.08,
-          "global_start": 44.691,
-          "global_end": 45.011
+          "word": "expanding",
+          "start": 3.56,
+          "end": 4.08,
+          "global_start": 88.234,
+          "global_end": 88.754
         },
         {
           "word": "the",
-          "start": 7.08,
-          "end": 7.2,
-          "global_start": 45.011,
-          "global_end": 45.131
+          "start": 4.08,
+          "end": 4.32,
+          "global_start": 88.754,
+          "global_end": 88.994
         },
         {
-          "word": "Mid",
-          "start": 7.2,
-          "end": 7.34,
-          "global_start": 45.131,
-          "global_end": 45.271
+          "word": "habitable",
+          "start": 4.32,
+          "end": 4.66,
+          "global_start": 88.994,
+          "global_end": 89.334
         },
         {
-          "word": "-Atlantic",
-          "start": 7.34,
-          "end": 7.74,
-          "global_start": 45.271,
-          "global_end": 45.671
+          "word": "zone",
+          "start": 4.66,
+          "end": 5.22,
+          "global_start": 89.334,
+          "global_end": 89.894
         },
         {
-          "word": "Ridge.",
-          "start": 7.74,
-          "end": 8.12,
-          "global_start": 45.671,
-          "global_end": 46.051
+          "word": "beyond",
+          "start": 5.22,
+          "end": 5.82,
+          "global_start": 89.894,
+          "global_end": 90.494
+        },
+        {
+          "word": "sunlit",
+          "start": 5.82,
+          "end": 6.46,
+          "global_start": 90.494,
+          "global_end": 91.134
+        },
+        {
+          "word": "planetary",
+          "start": 6.46,
+          "end": 6.76,
+          "global_start": 91.134,
+          "global_end": 91.434
+        },
+        {
+          "word": "surfaces.",
+          "start": 6.76,
+          "end": 7.76,
+          "global_start": 91.434,
+          "global_end": 92.434
+        },
+        {
+          "word": "Jupiter's",
+          "start": 8.58,
+          "end": 9.1,
+          "global_start": 93.254,
+          "global_end": 93.774
+        },
+        {
+          "word": "moon",
+          "start": 9.1,
+          "end": 9.28,
+          "global_start": 93.774,
+          "global_end": 93.954
+        },
+        {
+          "word": "Europa",
+          "start": 9.28,
+          "end": 9.64,
+          "global_start": 93.954,
+          "global_end": 94.314
+        },
+        {
+          "word": "and",
+          "start": 9.64,
+          "end": 10.32,
+          "global_start": 94.314,
+          "global_end": 94.994
+        },
+        {
+          "word": "Saturn's",
+          "start": 10.32,
+          "end": 10.88,
+          "global_start": 94.994,
+          "global_end": 95.554
+        },
+        {
+          "word": "moon",
+          "start": 10.88,
+          "end": 11.16,
+          "global_start": 95.554,
+          "global_end": 95.834
+        },
+        {
+          "word": "Enceladus,",
+          "start": 11.16,
+          "end": 12.1,
+          "global_start": 95.834,
+          "global_end": 96.774
+        },
+        {
+          "word": "both",
+          "start": 12.38,
+          "end": 12.68,
+          "global_start": 97.054,
+          "global_end": 97.354
+        },
+        {
+          "word": "harbor",
+          "start": 12.68,
+          "end": 13.1,
+          "global_start": 97.354,
+          "global_end": 97.774
+        },
+        {
+          "word": "global",
+          "start": 13.1,
+          "end": 13.54,
+          "global_start": 97.774,
+          "global_end": 98.214
+        },
+        {
+          "word": "liquid",
+          "start": 13.54,
+          "end": 14.08,
+          "global_start": 98.214,
+          "global_end": 98.754
+        },
+        {
+          "word": "water",
+          "start": 14.08,
+          "end": 14.42,
+          "global_start": 98.754,
+          "global_end": 99.094
+        },
+        {
+          "word": "oceans",
+          "start": 14.42,
+          "end": 15.02,
+          "global_start": 99.094,
+          "global_end": 99.694
+        },
+        {
+          "word": "beneath",
+          "start": 15.02,
+          "end": 15.82,
+          "global_start": 99.694,
+          "global_end": 100.494
+        },
+        {
+          "word": "thick",
+          "start": 15.82,
+          "end": 16.18,
+          "global_start": 100.494,
+          "global_end": 100.854
+        },
+        {
+          "word": "ice",
+          "start": 16.18,
+          "end": 16.5,
+          "global_start": 100.854,
+          "global_end": 101.174
+        },
+        {
+          "word": "shells",
+          "start": 16.5,
+          "end": 16.98,
+          "global_start": 101.174,
+          "global_end": 101.654
+        },
+        {
+          "word": "warmed",
+          "start": 16.98,
+          "end": 17.56,
+          "global_start": 101.654,
+          "global_end": 102.234
+        },
+        {
+          "word": "by",
+          "start": 17.56,
+          "end": 17.92,
+          "global_start": 102.234,
+          "global_end": 102.594
+        },
+        {
+          "word": "tidal",
+          "start": 17.92,
+          "end": 18.16,
+          "global_start": 102.594,
+          "global_end": 102.834
+        },
+        {
+          "word": "flexing.",
+          "start": 18.16,
+          "end": 18.94,
+          "global_start": 102.834,
+          "global_end": 103.614
         }
       ]
     },
@@ -783,430 +1553,327 @@
       "scene_id": "scene_6",
       "scene_number": 6,
       "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_6.wav",
-      "start_sec": 46.662,
-      "end_sec": 53.985,
-      "duration_sec": 7.323,
-      "narration": "Individual volcanic vents often go extinct within decades when magma pathways shift underground.",
-      "segments": [
-        {
-          "text": "Individual volcanic vents often go extinct within decades when magma pathways shift underground.",
-          "start": 0.0,
-          "end": 6.58,
-          "global_start": 46.662,
-          "global_end": 53.242
-        }
-      ],
-      "words": [
-        {
-          "word": "Individual",
-          "start": 0.0,
-          "end": 0.52,
-          "global_start": 46.662,
-          "global_end": 47.182
-        },
-        {
-          "word": "volcanic",
-          "start": 0.52,
-          "end": 1.06,
-          "global_start": 47.182,
-          "global_end": 47.722
-        },
-        {
-          "word": "vents",
-          "start": 1.06,
-          "end": 1.52,
-          "global_start": 47.722,
-          "global_end": 48.182
-        },
-        {
-          "word": "often",
-          "start": 1.52,
-          "end": 2.24,
-          "global_start": 48.182,
-          "global_end": 48.902
-        },
-        {
-          "word": "go",
-          "start": 2.24,
-          "end": 2.48,
-          "global_start": 48.902,
-          "global_end": 49.142
-        },
-        {
-          "word": "extinct",
-          "start": 2.48,
-          "end": 2.9,
-          "global_start": 49.142,
-          "global_end": 49.562
-        },
-        {
-          "word": "within",
-          "start": 2.9,
-          "end": 3.32,
-          "global_start": 49.562,
-          "global_end": 49.982
-        },
-        {
-          "word": "decades",
-          "start": 3.32,
-          "end": 3.8,
-          "global_start": 49.982,
-          "global_end": 50.462
-        },
-        {
-          "word": "when",
-          "start": 3.8,
-          "end": 4.64,
-          "global_start": 50.462,
-          "global_end": 51.302
-        },
-        {
-          "word": "magma",
-          "start": 4.64,
-          "end": 5.1,
-          "global_start": 51.302,
-          "global_end": 51.762
-        },
-        {
-          "word": "pathways",
-          "start": 5.1,
-          "end": 5.62,
-          "global_start": 51.762,
-          "global_end": 52.282
-        },
-        {
-          "word": "shift",
-          "start": 5.62,
-          "end": 6.0,
-          "global_start": 52.282,
-          "global_end": 52.662
-        },
-        {
-          "word": "underground.",
-          "start": 6.0,
-          "end": 6.58,
-          "global_start": 52.662,
-          "global_end": 53.242
-        }
-      ]
-    },
-    {
-      "scene_id": "scene_7",
-      "scene_number": 7,
-      "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_7.wav",
-      "start_sec": 53.985,
-      "end_sec": 62.801,
-      "duration_sec": 8.816,
-      "narration": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit planetary surfaces.",
-      "segments": [
-        {
-          "text": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit",
-          "start": 0.0,
-          "end": 6.96,
-          "global_start": 53.985,
-          "global_end": 60.945
-        },
-        {
-          "text": "planetary surfaces.",
-          "start": 6.96,
-          "end": 8.12,
-          "global_start": 60.945,
-          "global_end": 62.105
-        }
-      ],
-      "words": [
-        {
-          "word": "Hydrothermal",
-          "start": 0.0,
-          "end": 0.72,
-          "global_start": 53.985,
-          "global_end": 54.705
-        },
-        {
-          "word": "vents",
-          "start": 0.72,
-          "end": 0.98,
-          "global_start": 54.705,
-          "global_end": 54.965
-        },
-        {
-          "word": "transformed",
-          "start": 0.98,
-          "end": 1.58,
-          "global_start": 54.965,
-          "global_end": 55.565
-        },
-        {
-          "word": "astrobiology",
-          "start": 1.58,
-          "end": 2.72,
-          "global_start": 55.565,
-          "global_end": 56.705
-        },
-        {
-          "word": "by",
-          "start": 2.72,
-          "end": 3.8,
-          "global_start": 56.705,
-          "global_end": 57.785
-        },
-        {
-          "word": "expanding",
-          "start": 3.8,
-          "end": 4.34,
-          "global_start": 57.785,
-          "global_end": 58.325
-        },
-        {
-          "word": "the",
-          "start": 4.34,
-          "end": 4.58,
-          "global_start": 58.325,
-          "global_end": 58.565
-        },
-        {
-          "word": "habitable",
-          "start": 4.58,
-          "end": 4.86,
-          "global_start": 58.565,
-          "global_end": 58.845
-        },
-        {
-          "word": "zone",
-          "start": 4.86,
-          "end": 5.48,
-          "global_start": 58.845,
-          "global_end": 59.465
-        },
-        {
-          "word": "beyond",
-          "start": 5.48,
-          "end": 6.28,
-          "global_start": 59.465,
-          "global_end": 60.265
-        },
-        {
-          "word": "sunlit",
-          "start": 6.28,
-          "end": 6.96,
-          "global_start": 60.265,
-          "global_end": 60.945
-        },
-        {
-          "word": "planetary",
-          "start": 6.96,
-          "end": 7.56,
-          "global_start": 60.945,
-          "global_end": 61.545
-        },
-        {
-          "word": "surfaces.",
-          "start": 7.56,
-          "end": 8.12,
-          "global_start": 61.545,
-          "global_end": 62.105
-        }
-      ]
-    },
-    {
-      "scene_id": "scene_8",
-      "scene_number": 8,
-      "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_8.wav",
-      "start_sec": 62.801,
-      "end_sec": 76.951,
-      "duration_sec": 14.15,
-      "narration": "Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields face strict environmental scrutiny.",
+      "start_sec": 103.944,
+      "end_sec": 125.859,
+      "duration_sec": 21.915,
+      "narration": "Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields face strict environmental scrutiny. Marine ecologists warn that slow-growing vent communities recover poorly from sediment plumes and habitat scraping.",
       "segments": [
         {
           "text": "Under the 1994 United Nations Law of the Sea Framework, commercial deep sea mining surveys",
           "start": 0.0,
-          "end": 7.0,
-          "global_start": 62.801,
-          "global_end": 69.801
+          "end": 6.78,
+          "global_start": 103.944,
+          "global_end": 110.724
         },
         {
           "text": "around inactive polymetal sulfide vent fields face strict environmental scrutiny.",
-          "start": 7.0,
-          "end": 13.52,
-          "global_start": 69.801,
-          "global_end": 76.321
+          "start": 6.78,
+          "end": 12.96,
+          "global_start": 110.724,
+          "global_end": 116.904
+        },
+        {
+          "text": "Marine ecologists warn that slow growing vent communities recover poorly from sediment plumes",
+          "start": 13.92,
+          "end": 20.16,
+          "global_start": 117.864,
+          "global_end": 124.104
+        },
+        {
+          "text": "and habitat scraping.",
+          "start": 20.16,
+          "end": 21.34,
+          "global_start": 124.104,
+          "global_end": 125.284
         }
       ],
       "words": [
         {
           "word": "Under",
           "start": 0.0,
-          "end": 0.3,
-          "global_start": 62.801,
-          "global_end": 63.101
+          "end": 0.26,
+          "global_start": 103.944,
+          "global_end": 104.204
         },
         {
           "word": "the",
-          "start": 0.3,
-          "end": 0.42,
-          "global_start": 63.101,
-          "global_end": 63.221
+          "start": 0.26,
+          "end": 0.4,
+          "global_start": 104.204,
+          "global_end": 104.344
         },
         {
           "word": "1994",
-          "start": 0.42,
-          "end": 1.54,
-          "global_start": 63.221,
-          "global_end": 64.341
+          "start": 0.4,
+          "end": 1.44,
+          "global_start": 104.344,
+          "global_end": 105.384
         },
         {
           "word": "United",
-          "start": 1.54,
-          "end": 2.26,
-          "global_start": 64.341,
-          "global_end": 65.061
+          "start": 1.44,
+          "end": 2.18,
+          "global_start": 105.384,
+          "global_end": 106.124
         },
         {
           "word": "Nations",
-          "start": 2.26,
-          "end": 2.94,
-          "global_start": 65.061,
-          "global_end": 65.741
+          "start": 2.18,
+          "end": 2.78,
+          "global_start": 106.124,
+          "global_end": 106.724
         },
         {
           "word": "Law",
-          "start": 2.94,
-          "end": 3.32,
-          "global_start": 65.741,
-          "global_end": 66.121
+          "start": 2.78,
+          "end": 3.18,
+          "global_start": 106.724,
+          "global_end": 107.124
         },
         {
           "word": "of",
-          "start": 3.32,
-          "end": 3.58,
-          "global_start": 66.121,
-          "global_end": 66.381
+          "start": 3.18,
+          "end": 3.44,
+          "global_start": 107.124,
+          "global_end": 107.384
         },
         {
           "word": "the",
-          "start": 3.58,
-          "end": 3.68,
-          "global_start": 66.381,
-          "global_end": 66.481
+          "start": 3.44,
+          "end": 3.54,
+          "global_start": 107.384,
+          "global_end": 107.484
         },
         {
           "word": "Sea",
-          "start": 3.68,
-          "end": 3.88,
-          "global_start": 66.481,
-          "global_end": 66.681
+          "start": 3.54,
+          "end": 3.74,
+          "global_start": 107.484,
+          "global_end": 107.684
         },
         {
           "word": "Framework,",
-          "start": 3.88,
-          "end": 4.3,
-          "global_start": 66.681,
-          "global_end": 67.101
+          "start": 3.74,
+          "end": 4.16,
+          "global_start": 107.684,
+          "global_end": 108.104
         },
         {
           "word": "commercial",
-          "start": 4.92,
-          "end": 5.56,
-          "global_start": 67.721,
-          "global_end": 68.361
+          "start": 4.78,
+          "end": 5.38,
+          "global_start": 108.724,
+          "global_end": 109.324
         },
         {
           "word": "deep",
-          "start": 5.56,
-          "end": 5.84,
-          "global_start": 68.361,
-          "global_end": 68.641
+          "start": 5.38,
+          "end": 5.62,
+          "global_start": 109.324,
+          "global_end": 109.564
         },
         {
           "word": "sea",
-          "start": 5.84,
-          "end": 6.16,
-          "global_start": 68.641,
-          "global_end": 68.961
+          "start": 5.62,
+          "end": 5.9,
+          "global_start": 109.564,
+          "global_end": 109.844
         },
         {
           "word": "mining",
-          "start": 6.16,
-          "end": 6.54,
-          "global_start": 68.961,
-          "global_end": 69.341
+          "start": 5.9,
+          "end": 6.28,
+          "global_start": 109.844,
+          "global_end": 110.224
         },
         {
           "word": "surveys",
-          "start": 6.54,
-          "end": 7.0,
-          "global_start": 69.341,
-          "global_end": 69.801
+          "start": 6.28,
+          "end": 6.78,
+          "global_start": 110.224,
+          "global_end": 110.724
         },
         {
           "word": "around",
-          "start": 7.0,
-          "end": 7.58,
-          "global_start": 69.801,
-          "global_end": 70.381
+          "start": 6.78,
+          "end": 7.26,
+          "global_start": 110.724,
+          "global_end": 111.204
         },
         {
           "word": "inactive",
-          "start": 7.58,
-          "end": 8.34,
-          "global_start": 70.381,
-          "global_end": 71.141
+          "start": 7.26,
+          "end": 7.94,
+          "global_start": 111.204,
+          "global_end": 111.884
         },
         {
           "word": "polymetal",
-          "start": 8.34,
-          "end": 9.34,
-          "global_start": 71.141,
-          "global_end": 72.141
+          "start": 7.94,
+          "end": 8.8,
+          "global_start": 111.884,
+          "global_end": 112.744
         },
         {
           "word": "sulfide",
-          "start": 9.34,
-          "end": 10.04,
-          "global_start": 72.141,
-          "global_end": 72.841
+          "start": 8.8,
+          "end": 9.48,
+          "global_start": 112.744,
+          "global_end": 113.424
         },
         {
           "word": "vent",
-          "start": 10.04,
-          "end": 10.24,
-          "global_start": 72.841,
-          "global_end": 73.041
+          "start": 9.48,
+          "end": 9.7,
+          "global_start": 113.424,
+          "global_end": 113.644
         },
         {
           "word": "fields",
-          "start": 10.24,
-          "end": 10.82,
-          "global_start": 73.041,
-          "global_end": 73.621
+          "start": 9.7,
+          "end": 10.16,
+          "global_start": 113.644,
+          "global_end": 114.104
         },
         {
           "word": "face",
-          "start": 10.82,
-          "end": 11.52,
-          "global_start": 73.621,
-          "global_end": 74.321
+          "start": 10.16,
+          "end": 10.88,
+          "global_start": 114.104,
+          "global_end": 114.824
         },
         {
           "word": "strict",
-          "start": 11.52,
-          "end": 11.9,
-          "global_start": 74.321,
-          "global_end": 74.701
+          "start": 10.88,
+          "end": 11.24,
+          "global_start": 114.824,
+          "global_end": 115.184
         },
         {
           "word": "environmental",
-          "start": 11.9,
-          "end": 12.84,
-          "global_start": 74.701,
-          "global_end": 75.641
+          "start": 11.24,
+          "end": 12.2,
+          "global_start": 115.184,
+          "global_end": 116.144
         },
         {
           "word": "scrutiny.",
-          "start": 12.84,
-          "end": 13.52,
-          "global_start": 75.641,
-          "global_end": 76.321
+          "start": 12.2,
+          "end": 12.96,
+          "global_start": 116.144,
+          "global_end": 116.904
+        },
+        {
+          "word": "Marine",
+          "start": 13.92,
+          "end": 14.2,
+          "global_start": 117.864,
+          "global_end": 118.144
+        },
+        {
+          "word": "ecologists",
+          "start": 14.2,
+          "end": 14.9,
+          "global_start": 118.144,
+          "global_end": 118.844
+        },
+        {
+          "word": "warn",
+          "start": 14.9,
+          "end": 15.56,
+          "global_start": 118.844,
+          "global_end": 119.504
+        },
+        {
+          "word": "that",
+          "start": 15.56,
+          "end": 15.92,
+          "global_start": 119.504,
+          "global_end": 119.864
+        },
+        {
+          "word": "slow",
+          "start": 15.92,
+          "end": 16.22,
+          "global_start": 119.864,
+          "global_end": 120.164
+        },
+        {
+          "word": "growing",
+          "start": 16.22,
+          "end": 16.62,
+          "global_start": 120.164,
+          "global_end": 120.564
+        },
+        {
+          "word": "vent",
+          "start": 16.62,
+          "end": 17.06,
+          "global_start": 120.564,
+          "global_end": 121.004
+        },
+        {
+          "word": "communities",
+          "start": 17.06,
+          "end": 17.64,
+          "global_start": 121.004,
+          "global_end": 121.584
+        },
+        {
+          "word": "recover",
+          "start": 17.64,
+          "end": 18.32,
+          "global_start": 121.584,
+          "global_end": 122.264
+        },
+        {
+          "word": "poorly",
+          "start": 18.32,
+          "end": 18.82,
+          "global_start": 122.264,
+          "global_end": 122.764
+        },
+        {
+          "word": "from",
+          "start": 18.82,
+          "end": 19.16,
+          "global_start": 122.764,
+          "global_end": 123.104
+        },
+        {
+          "word": "sediment",
+          "start": 19.16,
+          "end": 19.52,
+          "global_start": 123.104,
+          "global_end": 123.464
+        },
+        {
+          "word": "plumes",
+          "start": 19.52,
+          "end": 20.16,
+          "global_start": 123.464,
+          "global_end": 124.104
+        },
+        {
+          "word": "and",
+          "start": 20.16,
+          "end": 20.44,
+          "global_start": 124.104,
+          "global_end": 124.384
+        },
+        {
+          "word": "habitat",
+          "start": 20.44,
+          "end": 20.8,
+          "global_start": 124.384,
+          "global_end": 124.744
+        },
+        {
+          "word": "scraping.",
+          "start": 20.8,
+          "end": 21.34,
+          "global_start": 124.744,
+          "global_end": 125.284
         }
       ]
     }

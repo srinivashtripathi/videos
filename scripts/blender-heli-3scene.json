@@ -1,0 +1,81 @@
+{
+  "video_id": "blender-heli-3scene",
+  "topic": "How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+  "category": "scientific_facts",
+  "target_duration_sec": 25,
+  "created_at": "2026-12-26T11:40:16.695Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 3,
+    "verified_count": 0,
+    "flagged_count": 3,
+    "requires_human_review": true
+  },
+  "character_cast": [
+    {
+      "cast_id": "lead_scientist",
+      "role": "Experimental Laboratory Researcher",
+      "wardrobe": "Crisp cotton lab coat over dark collar shirt, safety glasses",
+      "appearance": "Physicist in her forties examining instrumentation readouts"
+    },
+    {
+      "cast_id": "instrument_tech",
+      "role": "Metrology & Data Technician",
+      "wardrobe": "Dark utility jacket with clipped badge",
+      "appearance": "Technician in his thirties calibrating precision optical sensors"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Documentary Overview and Context",
+      "narration": "This documentary examines How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics, drawing upon verified public records and peer-reviewed measurements.",
+      "citations": [
+        {
+          "claim": "How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+          "source": "Unverified custom topic draft",
+          "date_or_metric": ""
+        }
+      ],
+      "verification_flag": "needs_human_review",
+      "review_notes": "Custom uncached topic drafted offline without external Qwen verification or primary source confirmation; Unverified or missing citation source (\"Unverified custom topic draft\"); Missing concrete date or quantitative metric in citation (\"empty\")",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 8.3
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Primary Evidence Analysis Part 1",
+      "narration": "Archival surveys and empirical measurements examining How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics require exact quantitative citations and primary institutional confirmation across each stage of analysis.",
+      "citations": [
+        {
+          "claim": "Supporting empirical evidence for How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics (section 1)",
+          "source": "Unverified custom topic draft",
+          "date_or_metric": ""
+        }
+      ],
+      "verification_flag": "needs_human_review",
+      "review_notes": "Custom uncached topic drafted offline without external Qwen verification or primary source confirmation; Unverified or missing citation source (\"Unverified custom topic draft\"); Missing concrete date or quantitative metric in citation (\"empty\")",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 8.3
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Verified Findings and Long-Term Significance",
+      "narration": "Evidence documented regarding How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics demonstrates measurable physical and institutional impacts that merit rigorous source verification before final broadcast.",
+      "citations": [
+        {
+          "claim": "Long-term verified significance of How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics",
+          "source": "Unverified custom topic draft",
+          "date_or_metric": ""
+        }
+      ],
+      "verification_flag": "needs_human_review",
+      "review_notes": "Custom uncached topic drafted offline without external Qwen verification or primary source confirmation; Unverified or missing citation source (\"Unverified custom topic draft\"); Missing concrete date or quantitative metric in citation (\"empty\")",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 8.3
+    }
+  ]
+}

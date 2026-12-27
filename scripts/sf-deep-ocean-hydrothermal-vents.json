@@ -2,12 +2,12 @@
   "video_id": "sf-deep-ocean-hydrothermal-vents",
   "topic": "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean Floor",
   "category": "scientific_facts",
-  "target_duration_sec": 30,
-  "created_at": "2026-12-26T15:59:28.026Z",
+  "target_duration_sec": 90,
+  "created_at": "2026-12-27T02:35:45.744Z",
   "neutrality_required": false,
   "verification_summary": {
-    "total_scenes": 8,
-    "verified_count": 8,
+    "total_scenes": 6,
+    "verified_count": 6,
     "flagged_count": 0,
     "requires_human_review": false
   },
@@ -30,7 +30,7 @@
       "scene_id": "scene_1",
       "scene_number": 1,
       "title": "The 1977 Galapagos Rift Discovery",
-      "narration": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic basalt.",
+      "narration": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic basalt. Instead, searchlights illuminated shimmering warm springs surrounded by giant red-plumed tube worms and white clams.",
       "citations": [
         {
           "claim": "DSV Alvin expedition discovered hydrothermal vent ecosystems along the Galapagos Rift in February 1977",
@@ -41,13 +41,13 @@
       "verification_flag": "verified",
       "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
       "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 3.7
+      "estimated_duration_sec": 15
     },
     {
       "scene_id": "scene_2",
       "scene_number": 2,
       "title": "Chemosynthesis Replaces Photosynthesis",
-      "narration": "At the surface, plants capture solar photons to convert carbon dioxide into sugars.",
+      "narration": "At the surface, plants capture solar photons to convert carbon dioxide into sugars. On the dark seabed, specialized microbes oxidize hydrogen sulfide dissolved in vent plumes to drive carbon fixation. This process, called chemosynthesis, converts toxic volcanic gases into the foundational food web of the abyss.",
       "citations": [
         {
           "claim": "Chemosynthetic bacteria oxidize hydrogen sulfide to synthesize organic carbon without sunlight",
@@ -58,81 +58,47 @@
       "verification_flag": "verified",
       "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
       "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 3.7
+      "estimated_duration_sec": 15
     },
     {
       "scene_id": "scene_3",
       "scene_number": 3,
-      "title": "Inside the Giant Tube Worm Riftia pachyptila",
-      "narration": "Growing up to two meters tall, Riftia pachyptila tube worms possess neither mouths nor digestive tracts.",
+      "title": "Boiling Fluids Under Crushing Pressure",
+      "narration": "At sea level, water boils into steam at 100 degrees Celsius. Two and a half kilometers underwater, roughly 250 atmospheres of pressure raises the boiling point past 400 degrees Celsius.",
       "citations": [
         {
-          "claim": "Riftia pachyptila lacks a digestive tract and hosts sulfide-oxidizing endosymbionts in its trophosome",
-          "source": "Marine Biological Laboratory & Cavanaugh et al. (Science 1981)",
-          "date_or_metric": "Up to 2 m height; 1981 discovery"
+          "claim": "At 2,500 meters depth, hydrostatic pressure (~250 atm) prevents seawater from boiling at 380 C",
+          "source": "USGS Marine Chemistry",
+          "date_or_metric": "~250 atm; >380 C liquid"
         }
       ],
       "verification_flag": "verified",
       "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
       "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 3.7
+      "estimated_duration_sec": 15
     },
     {
       "scene_id": "scene_4",
       "scene_number": 4,
-      "title": "Scale-Footed Snails and Armored Shells",
-      "narration": "At vents in the Indian Ocean discovered in 2001, the scaly-foot gastropod Chrysomallon squamiferum evolved iron-sulfide armor.",
+      "title": "Clues to the Origin of Early Life",
+      "narration": "Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes—remarkably similar to how all living cells generate ATP energy. Many origin-of-life biochemists propose that early prebiotic chemistry began inside warm mineral pores protected from harsh ultraviolet radiation.",
       "citations": [
         {
-          "claim": "Scaly-foot snail discovered in 2001 builds iron-sulfide outer shell layers in the Indian Ocean",
-          "source": "Science (Warén et al., 2003) & Nature Materials",
-          "date_or_metric": "2001 discovery; FeS2 shell"
+          "claim": "Alkaline vent mineral pores generate natural proton gradients analogous to cellular chemiosmosis",
+          "source": "Philosophical Transactions of the Royal Society B (Lane & Martin)",
+          "date_or_metric": "pH 9-11 alkaline pore gradients (2012)"
         }
       ],
       "verification_flag": "verified",
       "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
       "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 3.7
+      "estimated_duration_sec": 15
     },
     {
       "scene_id": "scene_5",
       "scene_number": 5,
-      "title": "Lost City and Alkaline White Vents",
-      "narration": "In December 2000, researchers discovered a fundamentally different vent system named Lost City west of the Mid-Atlantic Ridge.",
-      "citations": [
-        {
-          "claim": "Lost City hydrothermal field discovered December 2000 features 60-meter carbonate chimneys",
-          "source": "Nature (Kelley et al., 2001)",
-          "date_or_metric": "Dec 2000; 60 m towers"
-        }
-      ],
-      "verification_flag": "verified",
-      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
-      "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 3.7
-    },
-    {
-      "scene_id": "scene_6",
-      "scene_number": 6,
-      "title": "How Vent Larvae Colonize Distant Ridges",
-      "narration": "Individual volcanic vents often go extinct within decades when magma pathways shift underground.",
-      "citations": [
-        {
-          "claim": "Vent larvae disperse along the 65,000-kilometer global mid-ocean ridge network",
-          "source": "InterRidge Scientific Database",
-          "date_or_metric": "65,000 km ridge chain"
-        }
-      ],
-      "verification_flag": "verified",
-      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
-      "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 3.7
-    },
-    {
-      "scene_id": "scene_7",
-      "scene_number": 7,
       "title": "A Blueprint for Exploring Ocean Worlds",
-      "narration": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit planetary surfaces.",
+      "narration": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit planetary surfaces. Jupiter’s moon Europa and Saturn’s moon Enceladus both harbor global liquid water oceans beneath thick ice shells warmed by tidal flexing.",
       "citations": [
         {
           "claim": "Cassini detected molecular hydrogen in Enceladus plumes indicating hydrothermal rock-water reactions",
@@ -143,13 +109,13 @@
       "verification_flag": "verified",
       "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
       "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 3.7
+      "estimated_duration_sec": 15
     },
     {
-      "scene_id": "scene_8",
-      "scene_number": 8,
+      "scene_id": "scene_6",
+      "scene_number": 6,
       "title": "Protecting Deep Sea Mineral Ecosystems",
-      "narration": "Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields face strict environmental scrutiny.",
+      "narration": "Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields face strict environmental scrutiny. Marine ecologists warn that slow-growing vent communities recover poorly from sediment plumes and habitat scraping.",
       "citations": [
         {
           "claim": "Polymetal sulfide deposits around vents attract mineral surveying regulated by the International Seabed Authority",
@@ -160,7 +126,7 @@
       "verification_flag": "verified",
       "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
       "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 4.1
+      "estimated_duration_sec": 15
     }
   ]
 }

@@ -9,8 +9,8 @@ export const RemotionRoot: React.FC = () => {
       component={ExplainerComposition}
       durationInFrames={144}
       fps={24}
-      width={960}
-      height={540}
+      width={540}
+      height={960}
       defaultProps={{
         sceneId: 'scene_1',
         title: 'How a Helicopter Flies',
@@ -19,6 +19,10 @@ export const RemotionRoot: React.FC = () => {
         keyLabels: ['MAIN ROTOR LIFT', 'ANTI-TORQUE'],
         cameraAngle: 'wide establishing',
         lensMm: 35,
+        narration: 'Spinning rotor blades push air downward to create lift.',
+        citations: [{ source: 'NASA Aeronautics', date_or_metric: 'Newton 3rd Law' }],
+        words: [],
+        aspectRatio: '9:16',
       } satisfies ExplainerProps}
       calculateMetadata={({ props }) => {
         const p = props as ExplainerProps & { durationSec?: number; width?: number; height?: number };
@@ -26,8 +30,8 @@ export const RemotionRoot: React.FC = () => {
         return {
           durationInFrames: Math.max(24, Math.round(dur * 24)),
           fps: 24,
-          width: Number(p.width || 960),
-          height: Number(p.height || 540),
+          width: Number(p.width || 540),
+          height: Number(p.height || 960),
         };
       }}
     />

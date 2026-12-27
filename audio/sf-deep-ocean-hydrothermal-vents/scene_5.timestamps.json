@@ -6,118 +6,203 @@
   "speed": 1.0,
   "sample_rate": 24000,
   "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_5.wav",
-  "start_sec": 37.931,
-  "end_sec": 46.662,
-  "duration_sec": 8.731,
-  "narration": "In December 2000, researchers discovered a fundamentally different vent system named Lost City west of the Mid-Atlantic Ridge.",
+  "start_sec": 84.674,
+  "end_sec": 103.944,
+  "duration_sec": 19.27,
+  "narration": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit planetary surfaces. Jupiter\u2019s moon Europa and Saturn\u2019s moon Enceladus both harbor global liquid water oceans beneath thick ice shells warmed by tidal flexing.",
   "alignment_skipped": false,
   "segments": [
     {
-      "text": "In December 2000, researchers discovered a fundamentally different vent system named Lost",
+      "text": "Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit",
       "start": 0.0,
-      "end": 6.0
+      "end": 6.46
     },
     {
-      "text": "City West of the Mid-Atlantic Ridge.",
-      "start": 6.0,
-      "end": 8.12
+      "text": "planetary surfaces.",
+      "start": 6.46,
+      "end": 7.76
+    },
+    {
+      "text": "Jupiter's moon Europa and Saturn's moon Enceladus, both harbor global liquid water",
+      "start": 8.58,
+      "end": 14.42
+    },
+    {
+      "text": "oceans beneath thick ice shells warmed by tidal flexing.",
+      "start": 14.42,
+      "end": 18.94
     }
   ],
   "words": [
     {
-      "word": "In",
+      "word": "Hydrothermal",
       "start": 0.0,
-      "end": 0.08
+      "end": 0.68
     },
     {
-      "word": "December",
-      "start": 0.08,
-      "end": 0.32
+      "word": "vents",
+      "start": 0.68,
+      "end": 0.94
     },
     {
-      "word": "2000,",
-      "start": 0.32,
-      "end": 1.28
+      "word": "transformed",
+      "start": 0.94,
+      "end": 1.6
     },
     {
-      "word": "researchers",
-      "start": 1.76,
-      "end": 2.2
+      "word": "astrobiology",
+      "start": 1.6,
+      "end": 2.88
     },
     {
-      "word": "discovered",
-      "start": 2.2,
-      "end": 2.9
+      "word": "by",
+      "start": 2.88,
+      "end": 3.56
     },
     {
-      "word": "a",
-      "start": 2.9,
-      "end": 3.2
-    },
-    {
-      "word": "fundamentally",
-      "start": 3.2,
-      "end": 3.68
-    },
-    {
-      "word": "different",
-      "start": 3.68,
-      "end": 4.38
-    },
-    {
-      "word": "vent",
-      "start": 4.38,
-      "end": 4.62
-    },
-    {
-      "word": "system",
-      "start": 4.62,
-      "end": 5.04
-    },
-    {
-      "word": "named",
-      "start": 5.04,
-      "end": 5.5
-    },
-    {
-      "word": "Lost",
-      "start": 5.5,
-      "end": 6.0
-    },
-    {
-      "word": "City",
-      "start": 6.0,
-      "end": 6.42
-    },
-    {
-      "word": "West",
-      "start": 6.42,
-      "end": 6.76
-    },
-    {
-      "word": "of",
-      "start": 6.76,
-      "end": 7.08
+      "word": "expanding",
+      "start": 3.56,
+      "end": 4.08
     },
     {
       "word": "the",
-      "start": 7.08,
-      "end": 7.2
+      "start": 4.08,
+      "end": 4.32
     },
     {
-      "word": "Mid",
-      "start": 7.2,
-      "end": 7.34
+      "word": "habitable",
+      "start": 4.32,
+      "end": 4.66
     },
     {
-      "word": "-Atlantic",
-      "start": 7.34,
-      "end": 7.74
+      "word": "zone",
+      "start": 4.66,
+      "end": 5.22
     },
     {
-      "word": "Ridge.",
-      "start": 7.74,
-      "end": 8.12
+      "word": "beyond",
+      "start": 5.22,
+      "end": 5.82
+    },
+    {
+      "word": "sunlit",
+      "start": 5.82,
+      "end": 6.46
+    },
+    {
+      "word": "planetary",
+      "start": 6.46,
+      "end": 6.76
+    },
+    {
+      "word": "surfaces.",
+      "start": 6.76,
+      "end": 7.76
+    },
+    {
+      "word": "Jupiter's",
+      "start": 8.58,
+      "end": 9.1
+    },
+    {
+      "word": "moon",
+      "start": 9.1,
+      "end": 9.28
+    },
+    {
+      "word": "Europa",
+      "start": 9.28,
+      "end": 9.64
+    },
+    {
+      "word": "and",
+      "start": 9.64,
+      "end": 10.32
+    },
+    {
+      "word": "Saturn's",
+      "start": 10.32,
+      "end": 10.88
+    },
+    {
+      "word": "moon",
+      "start": 10.88,
+      "end": 11.16
+    },
+    {
+      "word": "Enceladus,",
+      "start": 11.16,
+      "end": 12.1
+    },
+    {
+      "word": "both",
+      "start": 12.38,
+      "end": 12.68
+    },
+    {
+      "word": "harbor",
+      "start": 12.68,
+      "end": 13.1
+    },
+    {
+      "word": "global",
+      "start": 13.1,
+      "end": 13.54
+    },
+    {
+      "word": "liquid",
+      "start": 13.54,
+      "end": 14.08
+    },
+    {
+      "word": "water",
+      "start": 14.08,
+      "end": 14.42
+    },
+    {
+      "word": "oceans",
+      "start": 14.42,
+      "end": 15.02
+    },
+    {
+      "word": "beneath",
+      "start": 15.02,
+      "end": 15.82
+    },
+    {
+      "word": "thick",
+      "start": 15.82,
+      "end": 16.18
+    },
+    {
+      "word": "ice",
+      "start": 16.18,
+      "end": 16.5
+    },
+    {
+      "word": "shells",
+      "start": 16.5,
+      "end": 16.98
+    },
+    {
+      "word": "warmed",
+      "start": 16.98,
+      "end": 17.56
+    },
+    {
+      "word": "by",
+      "start": 17.56,
+      "end": 17.92
+    },
+    {
+      "word": "tidal",
+      "start": 17.92,
+      "end": 18.16
+    },
+    {
+      "word": "flexing.",
+      "start": 18.16,
+      "end": 18.94
     }
   ]
 }

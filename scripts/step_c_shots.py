@@ -764,7 +764,8 @@ def main() -> int:
         description="Step C: Plan multi-angle photorealistic documentary shots aligned to audio timestamps."
     )
     parser.add_argument("--video-id", required=True, help="Video ID matching scripts/{video_id}.json and audio/{video_id}/timestamps.json")
-    parser.add_argument("--aspect", default="16:9", choices=["16:9", "9:16"], help="Target aspect ratio (default: 16:9)")
+    parser.add_argument("--aspect", default="9:16", choices=["16:9", "9:16"], help="Target aspect ratio (default: 9:16)")
+    parser.add_argument("--style", default="craft_paper", help="Visual style hint (default: craft_paper)")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline director without NVIDIA NIM call")
     parser.add_argument("--root", default=str(REPO_ROOT), help="Workspace root directory (default: repository root)")
     args = parser.parse_args()

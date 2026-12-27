@@ -1,6 +1,19 @@
 import React from 'react';
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ThreeScene } from './ThreeScene';
+import { DiagramOverlay } from './DiagramOverlay';
+
+export interface WordTiming {
+  word: string;
+  start: number;
+  end: number;
+}
+
+export interface CitationItem {
+  claim?: string;
+  source?: string;
+  date_or_metric?: string;
+}
 
 export interface ExplainerProps {
   sceneId: string;
@@ -10,6 +23,53 @@ export interface ExplainerProps {
   keyLabels: string[];
   cameraAngle: string;
   lensMm: number;
+  narration?: string;
+  citations?: CitationItem[];
+  words?: WordTiming[];
+  aspectRatio?: string;
+}
+
+function buildActiveWordWindow(
+  words: WordTiming[],
+  narration: string,
+  currentTimeSec: number,
+  totalDurSec: number,
+): { items: Array<{ text: string; active: boolean }> } {
+  let list: WordTiming[] = Array.isArray(words) ? words.filter((w) => w && w.word) : [];
+  if (list.length === 0 && narration.trim()) {
+    const tokens = narration.trim().split(/\s+/);
+    const step = Math.max(0.15, totalDurSec / Math.max(1, tokens.length));
+    list = tokens.map((word, idx) => ({
+      word,
+      start: idx * step,
+      end: (idx + 1) * step,
+    }));
+  }
+  if (list.length === 0) {
+    return { items: [] };
+  }
+
+  let activeIdx = list.findIndex((w) => currentTimeSec >= w.start && currentTimeSec <= w.end);
+  if (activeIdx === -1) {
+    // Pick last word that already started, or first word if before start
+    for (let i = list.length - 1; i >= 0; i--) {
+      if (currentTimeSec >= list[i].start) {
+        activeIdx = i;
+        break;
+      }
+    }
+    if (activeIdx === -1) activeIdx = 0;
+  }
+
+  const chunkSize = 4;
+  const chunkStart = Math.floor(activeIdx / chunkSize) * chunkSize;
+  const slice = list.slice(chunkStart, chunkStart + chunkSize);
+  return {
+    items: slice.map((w, idx) => ({
+      text: w.word,
+      active: chunkStart + idx === activeIdx,
+    })),
+  };
 }
 
 export const ExplainerComposition: React.FC<ExplainerProps> = ({
@@ -19,13 +79,28 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   keyLabels,
   cameraAngle,
   lensMm,
+  narration = '',
+  citations = [],
+  words = [],
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames, width, height } = useVideoConfig();
 
+  const isPortrait = height > width;
+  const currentTimeSec = frame / fps;
+  const totalDurSec = durationInFrames / fps;
+
   const titleEnter = spring({ frame, fps, config: { damping: 14, stiffness: 120 } });
-  const labelEnter = spring({ frame: Math.max(0, frame - 8), fps, config: { damping: 15, stiffness: 110 } });
   const progress = Math.min(1, frame / Math.max(1, durationInFrames - 1));
+
+  const primaryCitation = Array.isArray(citations) && citations.length > 0 ? citations[0] : {};
+  const metricBadge = String(primaryCitation?.date_or_metric || '').trim();
+  const sourceBadge = String(primaryCitation?.source || '').trim();
+  const captionWindow = buildActiveWordWindow(words, narration, currentTimeSec, totalDurSec);
+
+  const pillFont = isPortrait ? 13 : 15;
+  const titleFont = isPortrait ? 23 : 28;
+  const captionFont = isPortrait ? 24 : 26;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#0b101b', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
@@ -40,21 +115,21 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
         height={height}
       />
 
-      {/* Subtle cinema vignette */}
+      {/* Cinema vignette */}
       <AbsoluteFill
         style={{
           pointerEvents: 'none',
-          background: 'radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 52%, rgba(4,8,18,0.62) 100%)',
+          background: 'radial-gradient(circle at 50% 44%, rgba(0,0,0,0) 46%, rgba(4,8,18,0.68) 100%)',
         }}
       />
 
-      {/* Top-left Category & Scene Title Overlay (video-talkcraft / Vox style) */}
+      {/* Top Safe Zone: Category, Verified Metric Badge, and Scene Headline */}
       <div
         style={{
           position: 'absolute',
-          top: Math.round(height * 0.055),
-          left: Math.round(width * 0.045),
-          right: Math.round(width * 0.045),
+          top: isPortrait ? Math.round(height * 0.055) : Math.round(height * 0.05),
+          left: Math.round(width * 0.05),
+          right: Math.round(width * 0.05),
           transform: `translateY(${interpolate(titleEnter, [0, 1], [-18, 0])}px)`,
           opacity: titleEnter,
           display: 'flex',
@@ -62,29 +137,44 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
           gap: 8,
         }}
       >
-        <div
-          style={{
-            alignSelf: 'flex-start',
-            backgroundColor: 'rgba(56, 189, 248, 0.16)',
-            border: '1px solid rgba(56, 189, 248, 0.55)',
-            color: '#7dd3fc',
-            padding: '5px 14px',
-            borderRadius: 6,
-            fontSize: Math.round(width * 0.014),
-            fontWeight: 700,
-            letterSpacing: 1.4,
-            textTransform: 'uppercase',
-          }}
-        >
-          {categoryLabel}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+          <div
+            style={{
+              backgroundColor: 'rgba(56, 189, 248, 0.2)',
+              border: '1px solid rgba(56, 189, 248, 0.65)',
+              color: '#7dd3fc',
+              padding: '4px 12px',
+              borderRadius: 6,
+              fontSize: pillFont,
+              fontWeight: 700,
+              letterSpacing: 1.2,
+              textTransform: 'uppercase',
+            }}
+          >
+            {categoryLabel}
+          </div>
+          {metricBadge ? (
+            <div
+              style={{
+                backgroundColor: 'rgba(251, 191, 36, 0.18)',
+                border: '1px solid rgba(251, 191, 36, 0.68)',
+                color: '#fde68a',
+                padding: '4px 12px',
+                borderRadius: 6,
+                fontSize: pillFont,
+                fontWeight: 700,
+              }}
+            >
+              {metricBadge}
+            </div>
+          ) : null}
         </div>
         <div
           style={{
             color: '#f8fafc',
-            fontSize: Math.round(width * 0.026),
-            fontWeight: 700,
-            textShadow: '0 2px 14px rgba(0,0,0,0.75)',
-            maxWidth: '75%',
+            fontSize: titleFont,
+            fontWeight: 800,
+            textShadow: '0 2px 16px rgba(0,0,0,0.85)',
             lineHeight: 1.2,
           }}
         >
@@ -92,57 +182,97 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
         </div>
       </div>
 
-      {/* Animated 3D Callout Badges from narration */}
-      <div
-        style={{
-          position: 'absolute',
-          bottom: Math.round(height * 0.11),
-          left: Math.round(width * 0.045),
-          display: 'flex',
-          gap: 14,
-          flexWrap: 'wrap',
-          transform: `translateY(${interpolate(labelEnter, [0, 1], [16, 0])}px)`,
-          opacity: labelEnter,
-        }}
-      >
-        {(keyLabels || []).slice(0, 2).map((lbl, idx) => (
+      {/* Center Stage: Script-matched SVG Explainer Diagram */}
+      <DiagramOverlay
+        rigType={rigType}
+        keyLabels={keyLabels || []}
+        metricBadge={metricBadge}
+        frame={frame}
+        fps={fps}
+        width={width}
+        height={height}
+      />
+
+      {/* Lower-Middle Safe Zone: Active Word-by-Word Kinetic Captions */}
+      {captionWindow.items.length > 0 ? (
+        <div
+          style={{
+            position: 'absolute',
+            bottom: isPortrait ? Math.round(height * 0.13) : Math.round(height * 0.12),
+            left: Math.round(width * 0.06),
+            right: Math.round(width * 0.06),
+            display: 'flex',
+            justifyContent: 'center',
+          }}
+        >
           <div
-            key={idx}
             style={{
+              backgroundColor: 'rgba(8, 13, 26, 0.86)',
+              border: '1px solid rgba(148, 163, 184, 0.35)',
+              borderRadius: 12,
+              padding: '10px 16px',
               display: 'flex',
-              alignItems: 'center',
-              gap: 8,
-              backgroundColor: 'rgba(15, 23, 42, 0.82)',
-              border: '1px solid rgba(251, 191, 36, 0.55)',
-              color: '#fef3c7',
-              padding: '8px 14px',
-              borderRadius: 8,
-              fontSize: Math.round(width * 0.015),
-              fontWeight: 600,
-              boxShadow: '0 4px 16px rgba(0,0,0,0.45)',
+              flexWrap: 'wrap',
+              justifyContent: 'center',
+              gap: '6px 10px',
+              boxShadow: '0 8px 24px rgba(0,0,0,0.55)',
             }}
           >
-            <span
-              style={{
-                width: 8,
-                height: 8,
-                borderRadius: '50%',
-                backgroundColor: idx === 0 ? '#22c55e' : '#f59e0b',
-                display: 'inline-block',
-              }}
-            />
-            {lbl}
+            {captionWindow.items.map((item, idx) => (
+              <span
+                key={idx}
+                style={{
+                  fontSize: captionFont,
+                  fontWeight: 800,
+                  lineHeight: 1.22,
+                  color: item.active ? '#fbbf24' : '#f8fafc',
+                  transform: item.active ? 'scale(1.06)' : 'scale(1)',
+                  textShadow: item.active ? '0 0 12px rgba(251, 191, 36, 0.55)' : 'none',
+                }}
+              >
+                {item.text}
+              </span>
+            ))}
           </div>
-        ))}
-      </div>
+        </div>
+      ) : null}
 
-      {/* Thin bottom progress bar */}
+      {/* Bottom Verified Source Attribution */}
+      {sourceBadge ? (
+        <div
+          style={{
+            position: 'absolute',
+            bottom: Math.round(height * 0.045),
+            left: Math.round(width * 0.05),
+            right: Math.round(width * 0.05),
+            display: 'flex',
+            justifyContent: 'center',
+          }}
+        >
+          <div
+            style={{
+              backgroundColor: 'rgba(15, 23, 42, 0.8)',
+              border: '1px solid rgba(56, 189, 248, 0.35)',
+              color: '#cbd5e1',
+              padding: '4px 12px',
+              borderRadius: 6,
+              fontSize: 11,
+              fontWeight: 600,
+              letterSpacing: 0.4,
+            }}
+          >
+            SOURCE: {sourceBadge}
+          </div>
+        </div>
+      ) : null}
+
+      {/* Bottom Progress Bar */}
       <div
         style={{
           position: 'absolute',
           bottom: 0,
           left: 0,
-          height: 4,
+          height: 5,
           width: `${Math.round(progress * 1000) / 10}%`,
           backgroundColor: '#38bdf8',
         }}

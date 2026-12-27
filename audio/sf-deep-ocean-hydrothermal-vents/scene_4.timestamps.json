@@ -6,113 +6,243 @@
   "speed": 1.0,
   "sample_rate": 24000,
   "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_4.wav",
-  "start_sec": 27.707,
-  "end_sec": 37.931,
-  "duration_sec": 10.224,
-  "narration": "At vents in the Indian Ocean discovered in 2001, the scaly-foot gastropod Chrysomallon squamiferum evolved iron-sulfide armor.",
+  "start_sec": 61.138,
+  "end_sec": 84.674,
+  "duration_sec": 23.536,
+  "narration": "Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes\u2014remarkably similar to how all living cells generate ATP energy. Many origin-of-life biochemists propose that early prebiotic chemistry began inside warm mineral pores protected from harsh ultraviolet radiation.",
   "alignment_skipped": false,
   "segments": [
     {
-      "text": "At vents in the Indian Ocean discovered in 2001, the scalyfoot gastropod chrysomalan squamaphrum",
+      "text": "Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes,",
       "start": 0.0,
-      "end": 7.34
+      "end": 6.3
     },
     {
-      "text": "evolved iron-sulfide armor.",
-      "start": 7.34,
-      "end": 9.68
+      "text": "remarkably similar to how all living cells generate ATP energy.",
+      "start": 6.86,
+      "end": 11.38
+    },
+    {
+      "text": "Many origin-of-life biochemists propose that early probiotic chemistry began inside warm",
+      "start": 12.38,
+      "end": 19.06
+    },
+    {
+      "text": "mineral pores protected from harsh ultraviolet radiation.",
+      "start": 19.06,
+      "end": 22.88
     }
   ],
   "words": [
     {
-      "word": "At",
+      "word": "Alkaline",
       "start": 0.0,
-      "end": 0.2
+      "end": 0.5
+    },
+    {
+      "word": "hydrothermal",
+      "start": 0.5,
+      "end": 1.34
     },
     {
       "word": "vents",
-      "start": 0.2,
-      "end": 0.4
+      "start": 1.34,
+      "end": 1.64
     },
     {
-      "word": "in",
-      "start": 0.4,
-      "end": 0.7
+      "word": "create",
+      "start": 1.64,
+      "end": 2.06
     },
     {
-      "word": "the",
-      "start": 0.7,
-      "end": 0.82
+      "word": "natural",
+      "start": 2.06,
+      "end": 2.66
     },
     {
-      "word": "Indian",
-      "start": 0.82,
-      "end": 1.1
+      "word": "proton",
+      "start": 2.66,
+      "end": 3.22
     },
     {
-      "word": "Ocean",
-      "start": 1.1,
-      "end": 1.66
+      "word": "gradients",
+      "start": 3.22,
+      "end": 3.84
     },
     {
-      "word": "discovered",
-      "start": 1.66,
-      "end": 2.16
+      "word": "across",
+      "start": 3.84,
+      "end": 4.48
     },
     {
-      "word": "in",
-      "start": 2.16,
-      "end": 2.44
+      "word": "thin",
+      "start": 4.48,
+      "end": 4.96
     },
     {
-      "word": "2001,",
-      "start": 2.44,
-      "end": 3.34
+      "word": "porous",
+      "start": 4.96,
+      "end": 5.4
     },
     {
-      "word": "the",
-      "start": 4.14,
-      "end": 4.2
+      "word": "mineral",
+      "start": 5.4,
+      "end": 5.74
     },
     {
-      "word": "scalyfoot",
-      "start": 4.2,
-      "end": 4.84
+      "word": "membranes,",
+      "start": 5.74,
+      "end": 6.3
     },
     {
-      "word": "gastropod",
-      "start": 4.84,
-      "end": 5.86
+      "word": "remarkably",
+      "start": 6.86,
+      "end": 7.42
     },
     {
-      "word": "chrysomalan",
-      "start": 5.86,
-      "end": 6.46
+      "word": "similar",
+      "start": 7.42,
+      "end": 8.02
     },
     {
-      "word": "squamaphrum",
-      "start": 6.46,
-      "end": 7.34
+      "word": "to",
+      "start": 8.02,
+      "end": 8.32
     },
     {
-      "word": "evolved",
-      "start": 7.34,
-      "end": 8.0
+      "word": "how",
+      "start": 8.32,
+      "end": 8.52
     },
     {
-      "word": "iron",
-      "start": 8.0,
-      "end": 8.58
+      "word": "all",
+      "start": 8.52,
+      "end": 8.82
     },
     {
-      "word": "-sulfide",
-      "start": 8.58,
-      "end": 9.38
+      "word": "living",
+      "start": 8.82,
+      "end": 9.16
     },
     {
-      "word": "armor.",
-      "start": 9.38,
-      "end": 9.68
+      "word": "cells",
+      "start": 9.16,
+      "end": 9.58
+    },
+    {
+      "word": "generate",
+      "start": 9.58,
+      "end": 10.18
+    },
+    {
+      "word": "ATP",
+      "start": 10.18,
+      "end": 10.6
+    },
+    {
+      "word": "energy.",
+      "start": 10.6,
+      "end": 11.38
+    },
+    {
+      "word": "Many",
+      "start": 12.38,
+      "end": 12.56
+    },
+    {
+      "word": "origin",
+      "start": 12.56,
+      "end": 12.98
+    },
+    {
+      "word": "-of",
+      "start": 12.98,
+      "end": 13.34
+    },
+    {
+      "word": "-life",
+      "start": 13.34,
+      "end": 13.54
+    },
+    {
+      "word": "biochemists",
+      "start": 13.54,
+      "end": 14.56
+    },
+    {
+      "word": "propose",
+      "start": 14.56,
+      "end": 14.82
+    },
+    {
+      "word": "that",
+      "start": 14.82,
+      "end": 15.34
+    },
+    {
+      "word": "early",
+      "start": 15.34,
+      "end": 15.82
+    },
+    {
+      "word": "probiotic",
+      "start": 15.82,
+      "end": 16.52
+    },
+    {
+      "word": "chemistry",
+      "start": 16.52,
+      "end": 17.0
+    },
+    {
+      "word": "began",
+      "start": 17.0,
+      "end": 17.9
+    },
+    {
+      "word": "inside",
+      "start": 17.9,
+      "end": 18.44
+    },
+    {
+      "word": "warm",
+      "start": 18.44,
+      "end": 19.06
+    },
+    {
+      "word": "mineral",
+      "start": 19.06,
+      "end": 19.52
+    },
+    {
+      "word": "pores",
+      "start": 19.52,
+      "end": 19.92
+    },
+    {
+      "word": "protected",
+      "start": 19.92,
+      "end": 20.46
+    },
+    {
+      "word": "from",
+      "start": 20.46,
+      "end": 20.88
+    },
+    {
+      "word": "harsh",
+      "start": 20.88,
+      "end": 21.26
+    },
+    {
+      "word": "ultraviolet",
+      "start": 21.26,
+      "end": 22.0
+    },
+    {
+      "word": "radiation.",
+      "start": 22.0,
+      "end": 22.88
     }
   ]
 }

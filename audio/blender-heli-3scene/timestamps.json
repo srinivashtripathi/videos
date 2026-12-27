@@ -1,0 +1,743 @@
+{
+  "video_id": "blender-heli-3scene",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 46.46,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/blender-heli-3scene/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 12.358,
+      "duration_sec": 12.358,
+      "narration": "This documentary examines How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics, drawing upon verified public records and peer-reviewed measurements.",
+      "segments": [
+        {
+          "text": "This documentary examines how a helicopter flies, rotor lift, swash plate pitch, and",
+          "start": 0.0,
+          "end": 6.42,
+          "global_start": 0.0,
+          "global_end": 6.42
+        },
+        {
+          "text": "anti-torque physics drawing upon verified public records and peer-reviewed measurements.",
+          "start": 6.42,
+          "end": 11.76,
+          "global_start": 6.42,
+          "global_end": 11.76
+        }
+      ],
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 0.0,
+          "global_end": 0.12
+        },
+        {
+          "word": "documentary",
+          "start": 0.12,
+          "end": 0.62,
+          "global_start": 0.12,
+          "global_end": 0.62
+        },
+        {
+          "word": "examines",
+          "start": 0.62,
+          "end": 1.3,
+          "global_start": 0.62,
+          "global_end": 1.3
+        },
+        {
+          "word": "how",
+          "start": 1.3,
+          "end": 1.78,
+          "global_start": 1.3,
+          "global_end": 1.78
+        },
+        {
+          "word": "a",
+          "start": 1.78,
+          "end": 1.92,
+          "global_start": 1.78,
+          "global_end": 1.92
+        },
+        {
+          "word": "helicopter",
+          "start": 1.92,
+          "end": 2.3,
+          "global_start": 1.92,
+          "global_end": 2.3
+        },
+        {
+          "word": "flies,",
+          "start": 2.3,
+          "end": 2.9,
+          "global_start": 2.3,
+          "global_end": 2.9
+        },
+        {
+          "word": "rotor",
+          "start": 4.08,
+          "end": 4.09,
+          "global_start": 4.08,
+          "global_end": 4.09
+        },
+        {
+          "word": "lift,",
+          "start": 4.08,
+          "end": 4.38,
+          "global_start": 4.08,
+          "global_end": 4.38
+        },
+        {
+          "word": "swash",
+          "start": 4.94,
+          "end": 5.32,
+          "global_start": 4.94,
+          "global_end": 5.32
+        },
+        {
+          "word": "plate",
+          "start": 5.32,
+          "end": 5.58,
+          "global_start": 5.32,
+          "global_end": 5.58
+        },
+        {
+          "word": "pitch,",
+          "start": 5.58,
+          "end": 6.0,
+          "global_start": 5.58,
+          "global_end": 6.0
+        },
+        {
+          "word": "and",
+          "start": 6.36,
+          "end": 6.42,
+          "global_start": 6.36,
+          "global_end": 6.42
+        },
+        {
+          "word": "anti",
+          "start": 6.42,
+          "end": 6.8,
+          "global_start": 6.42,
+          "global_end": 6.8
+        },
+        {
+          "word": "-torque",
+          "start": 6.8,
+          "end": 7.22,
+          "global_start": 6.8,
+          "global_end": 7.22
+        },
+        {
+          "word": "physics",
+          "start": 7.22,
+          "end": 7.5,
+          "global_start": 7.22,
+          "global_end": 7.5
+        },
+        {
+          "word": "drawing",
+          "start": 7.5,
+          "end": 8.3,
+          "global_start": 7.5,
+          "global_end": 8.3
+        },
+        {
+          "word": "upon",
+          "start": 8.3,
+          "end": 8.8,
+          "global_start": 8.3,
+          "global_end": 8.8
+        },
+        {
+          "word": "verified",
+          "start": 8.8,
+          "end": 9.24,
+          "global_start": 8.8,
+          "global_end": 9.24
+        },
+        {
+          "word": "public",
+          "start": 9.24,
+          "end": 9.84,
+          "global_start": 9.24,
+          "global_end": 9.84
+        },
+        {
+          "word": "records",
+          "start": 9.84,
+          "end": 10.4,
+          "global_start": 9.84,
+          "global_end": 10.4
+        },
+        {
+          "word": "and",
+          "start": 10.4,
+          "end": 10.68,
+          "global_start": 10.4,
+          "global_end": 10.68
+        },
+        {
+          "word": "peer",
+          "start": 10.68,
+          "end": 10.88,
+          "global_start": 10.68,
+          "global_end": 10.88
+        },
+        {
+          "word": "-reviewed",
+          "start": 10.88,
+          "end": 11.22,
+          "global_start": 10.88,
+          "global_end": 11.22
+        },
+        {
+          "word": "measurements.",
+          "start": 11.22,
+          "end": 11.76,
+          "global_start": 11.22,
+          "global_end": 11.76
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/blender-heli-3scene/scene_2.wav",
+      "start_sec": 12.358,
+      "end_sec": 30.07,
+      "duration_sec": 17.712,
+      "narration": "Archival surveys and empirical measurements examining How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics require exact quantitative citations and primary institutional confirmation across each stage of analysis.",
+      "segments": [
+        {
+          "text": "archival surveys and empirical measurements examining how a helicopter flies, rotor lift,",
+          "start": 0.0,
+          "end": 5.86,
+          "global_start": 12.358,
+          "global_end": 18.218
+        },
+        {
+          "text": "swash plate pitch, and anti-torque physics require exact quantitative citations and primary",
+          "start": 6.52,
+          "end": 13.08,
+          "global_start": 18.878,
+          "global_end": 25.438
+        },
+        {
+          "text": "institutional confirmation across each stage of analysis.",
+          "start": 13.08,
+          "end": 16.92,
+          "global_start": 25.438,
+          "global_end": 29.278
+        }
+      ],
+      "words": [
+        {
+          "word": "archival",
+          "start": 0.0,
+          "end": 0.42,
+          "global_start": 12.358,
+          "global_end": 12.778
+        },
+        {
+          "word": "surveys",
+          "start": 0.42,
+          "end": 0.88,
+          "global_start": 12.778,
+          "global_end": 13.238
+        },
+        {
+          "word": "and",
+          "start": 0.88,
+          "end": 1.2,
+          "global_start": 13.238,
+          "global_end": 13.558
+        },
+        {
+          "word": "empirical",
+          "start": 1.2,
+          "end": 1.62,
+          "global_start": 13.558,
+          "global_end": 13.978
+        },
+        {
+          "word": "measurements",
+          "start": 1.62,
+          "end": 2.28,
+          "global_start": 13.978,
+          "global_end": 14.638
+        },
+        {
+          "word": "examining",
+          "start": 2.28,
+          "end": 2.78,
+          "global_start": 14.638,
+          "global_end": 15.138
+        },
+        {
+          "word": "how",
+          "start": 2.78,
+          "end": 3.22,
+          "global_start": 15.138,
+          "global_end": 15.578
+        },
+        {
+          "word": "a",
+          "start": 3.22,
+          "end": 3.38,
+          "global_start": 15.578,
+          "global_end": 15.738
+        },
+        {
+          "word": "helicopter",
+          "start": 3.38,
+          "end": 3.76,
+          "global_start": 15.738,
+          "global_end": 16.118
+        },
+        {
+          "word": "flies,",
+          "start": 3.76,
+          "end": 4.46,
+          "global_start": 16.118,
+          "global_end": 16.818
+        },
+        {
+          "word": "rotor",
+          "start": 5.2,
+          "end": 5.42,
+          "global_start": 17.558,
+          "global_end": 17.778
+        },
+        {
+          "word": "lift,",
+          "start": 5.42,
+          "end": 5.86,
+          "global_start": 17.778,
+          "global_end": 18.218
+        },
+        {
+          "word": "swash",
+          "start": 6.52,
+          "end": 6.86,
+          "global_start": 18.878,
+          "global_end": 19.218
+        },
+        {
+          "word": "plate",
+          "start": 6.86,
+          "end": 7.1,
+          "global_start": 19.218,
+          "global_end": 19.458
+        },
+        {
+          "word": "pitch,",
+          "start": 7.1,
+          "end": 7.44,
+          "global_start": 19.458,
+          "global_end": 19.798
+        },
+        {
+          "word": "and",
+          "start": 8.0,
+          "end": 8.06,
+          "global_start": 20.358,
+          "global_end": 20.418
+        },
+        {
+          "word": "anti",
+          "start": 8.06,
+          "end": 8.28,
+          "global_start": 20.418,
+          "global_end": 20.638
+        },
+        {
+          "word": "-torque",
+          "start": 8.28,
+          "end": 8.82,
+          "global_start": 20.638,
+          "global_end": 21.178
+        },
+        {
+          "word": "physics",
+          "start": 8.82,
+          "end": 9.14,
+          "global_start": 21.178,
+          "global_end": 21.498
+        },
+        {
+          "word": "require",
+          "start": 9.14,
+          "end": 10.02,
+          "global_start": 21.498,
+          "global_end": 22.378
+        },
+        {
+          "word": "exact",
+          "start": 10.02,
+          "end": 10.54,
+          "global_start": 22.378,
+          "global_end": 22.898
+        },
+        {
+          "word": "quantitative",
+          "start": 10.54,
+          "end": 11.34,
+          "global_start": 22.898,
+          "global_end": 23.698
+        },
+        {
+          "word": "citations",
+          "start": 11.34,
+          "end": 11.9,
+          "global_start": 23.698,
+          "global_end": 24.258
+        },
+        {
+          "word": "and",
+          "start": 11.9,
+          "end": 12.76,
+          "global_start": 24.258,
+          "global_end": 25.118
+        },
+        {
+          "word": "primary",
+          "start": 12.76,
+          "end": 13.08,
+          "global_start": 25.118,
+          "global_end": 25.438
+        },
+        {
+          "word": "institutional",
+          "start": 13.08,
+          "end": 13.94,
+          "global_start": 25.438,
+          "global_end": 26.298
+        },
+        {
+          "word": "confirmation",
+          "start": 13.94,
+          "end": 14.78,
+          "global_start": 26.298,
+          "global_end": 27.138
+        },
+        {
+          "word": "across",
+          "start": 14.78,
+          "end": 15.54,
+          "global_start": 27.138,
+          "global_end": 27.898
+        },
+        {
+          "word": "each",
+          "start": 15.54,
+          "end": 15.94,
+          "global_start": 27.898,
+          "global_end": 28.298
+        },
+        {
+          "word": "stage",
+          "start": 15.94,
+          "end": 16.4,
+          "global_start": 28.298,
+          "global_end": 28.758
+        },
+        {
+          "word": "of",
+          "start": 16.4,
+          "end": 16.64,
+          "global_start": 28.758,
+          "global_end": 28.998
+        },
+        {
+          "word": "analysis.",
+          "start": 16.64,
+          "end": 16.92,
+          "global_start": 28.998,
+          "global_end": 29.278
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/blender-heli-3scene/scene_3.wav",
+      "start_sec": 30.07,
+      "end_sec": 46.46,
+      "duration_sec": 16.39,
+      "narration": "Evidence documented regarding How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics demonstrates measurable physical and institutional impacts that merit rigorous source verification before final broadcast.",
+      "segments": [
+        {
+          "text": "evidence documented regarding how a helicopter flies.",
+          "start": 0.0,
+          "end": 3.22,
+          "global_start": 30.07,
+          "global_end": 33.29
+        },
+        {
+          "text": "Road or lift, swash plate pitch,",
+          "start": 3.96,
+          "end": 6.08,
+          "global_start": 34.03,
+          "global_end": 36.15
+        },
+        {
+          "text": "and anti-torque physics demonstrates measurable physical",
+          "start": 6.62,
+          "end": 9.82,
+          "global_start": 36.69,
+          "global_end": 39.89
+        },
+        {
+          "text": "and institutional impacts",
+          "start": 9.82,
+          "end": 11.56,
+          "global_start": 39.89,
+          "global_end": 41.63
+        },
+        {
+          "text": "that merit rigorous source verification",
+          "start": 12.08,
+          "end": 13.94,
+          "global_start": 42.15,
+          "global_end": 44.01
+        },
+        {
+          "text": "before final broadcast.",
+          "start": 13.94,
+          "end": 15.58,
+          "global_start": 44.01,
+          "global_end": 45.65
+        }
+      ],
+      "words": [
+        {
+          "word": "evidence",
+          "start": 0.0,
+          "end": 0.28,
+          "global_start": 30.07,
+          "global_end": 30.35
+        },
+        {
+          "word": "documented",
+          "start": 0.28,
+          "end": 0.86,
+          "global_start": 30.35,
+          "global_end": 30.93
+        },
+        {
+          "word": "regarding",
+          "start": 0.86,
+          "end": 1.46,
+          "global_start": 30.93,
+          "global_end": 31.53
+        },
+        {
+          "word": "how",
+          "start": 1.46,
+          "end": 1.92,
+          "global_start": 31.53,
+          "global_end": 31.99
+        },
+        {
+          "word": "a",
+          "start": 1.92,
+          "end": 2.08,
+          "global_start": 31.99,
+          "global_end": 32.15
+        },
+        {
+          "word": "helicopter",
+          "start": 2.08,
+          "end": 2.48,
+          "global_start": 32.15,
+          "global_end": 32.55
+        },
+        {
+          "word": "flies.",
+          "start": 2.48,
+          "end": 3.22,
+          "global_start": 32.55,
+          "global_end": 33.29
+        },
+        {
+          "word": "Road",
+          "start": 3.96,
+          "end": 4.14,
+          "global_start": 34.03,
+          "global_end": 34.21
+        },
+        {
+          "word": "or",
+          "start": 4.14,
+          "end": 4.32,
+          "global_start": 34.21,
+          "global_end": 34.39
+        },
+        {
+          "word": "lift,",
+          "start": 4.32,
+          "end": 4.58,
+          "global_start": 34.39,
+          "global_end": 34.65
+        },
+        {
+          "word": "swash",
+          "start": 5.3,
+          "end": 5.52,
+          "global_start": 35.37,
+          "global_end": 35.59
+        },
+        {
+          "word": "plate",
+          "start": 5.52,
+          "end": 5.76,
+          "global_start": 35.59,
+          "global_end": 35.83
+        },
+        {
+          "word": "pitch,",
+          "start": 5.76,
+          "end": 6.08,
+          "global_start": 35.83,
+          "global_end": 36.15
+        },
+        {
+          "word": "and",
+          "start": 6.62,
+          "end": 6.68,
+          "global_start": 36.69,
+          "global_end": 36.75
+        },
+        {
+          "word": "anti",
+          "start": 6.68,
+          "end": 7.04,
+          "global_start": 36.75,
+          "global_end": 37.11
+        },
+        {
+          "word": "-torque",
+          "start": 7.04,
+          "end": 7.46,
+          "global_start": 37.11,
+          "global_end": 37.53
+        },
+        {
+          "word": "physics",
+          "start": 7.46,
+          "end": 7.76,
+          "global_start": 37.53,
+          "global_end": 37.83
+        },
+        {
+          "word": "demonstrates",
+          "start": 7.76,
+          "end": 8.5,
+          "global_start": 37.83,
+          "global_end": 38.57
+        },
+        {
+          "word": "measurable",
+          "start": 8.5,
+          "end": 9.26,
+          "global_start": 38.57,
+          "global_end": 39.33
+        },
+        {
+          "word": "physical",
+          "start": 9.26,
+          "end": 9.82,
+          "global_start": 39.33,
+          "global_end": 39.89
+        },
+        {
+          "word": "and",
+          "start": 9.82,
+          "end": 10.2,
+          "global_start": 39.89,
+          "global_end": 40.27
+        },
+        {
+          "word": "institutional",
+          "start": 10.2,
+          "end": 10.68,
+          "global_start": 40.27,
+          "global_end": 40.75
+        },
+        {
+          "word": "impacts",
+          "start": 10.68,
+          "end": 11.56,
+          "global_start": 40.75,
+          "global_end": 41.63
+        },
+        {
+          "word": "that",
+          "start": 11.74,
+          "end": 12.18,
+          "global_start": 41.81,
+          "global_end": 42.25
+        },
+        {
+          "word": "merit",
+          "start": 12.18,
+          "end": 12.52,
+          "global_start": 42.25,
+          "global_end": 42.59
+        },
+        {
+          "word": "rigorous",
+          "start": 12.52,
+          "end": 12.96,
+          "global_start": 42.59,
+          "global_end": 43.03
+        },
+        {
+          "word": "source",
+          "start": 12.96,
+          "end": 13.4,
+          "global_start": 43.03,
+          "global_end": 43.47
+        },
+        {
+          "word": "verification",
+          "start": 13.4,
+          "end": 13.94,
+          "global_start": 43.47,
+          "global_end": 44.01
+        },
+        {
+          "word": "before",
+          "start": 13.94,
+          "end": 14.64,
+          "global_start": 44.01,
+          "global_end": 44.71
+        },
+        {
+          "word": "final",
+          "start": 14.64,
+          "end": 15.0,
+          "global_start": 44.71,
+          "global_end": 45.07
+        },
+        {
+          "word": "broadcast.",
+          "start": 15.0,
+          "end": 15.58,
+          "global_start": 45.07,
+          "global_end": 45.65
+        }
+      ]
+    }
+  ]
+}

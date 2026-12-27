@@ -28,7 +28,7 @@ async function main() {
     });
   }
 
-  const aspect = shot.aspect_ratio || '16:9';
+  const aspect = shot.aspect_ratio || '9:16';
   const width = aspect === '9:16' ? 540 : 960;
   const height = aspect === '9:16' ? 960 : 540;
 
@@ -41,6 +41,10 @@ async function main() {
     cameraAngle: shot.camera_angle || 'wide establishing',
     lensMm: Number(shot.lens_mm || 35),
     durationSec: Number(shot.duration_sec || 6),
+    aspectRatio: aspect,
+    narration: shot.narration || '',
+    citations: Array.isArray(shot.citations) ? shot.citations : [],
+    words: Array.isArray(shot.words) ? shot.words : [],
     width,
     height,
   };

@@ -1,0 +1,124 @@
+{
+  "video_id": "blender-heli-3scene",
+  "aspect_ratio": "16:9",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "crisp directional laboratory task lighting catching faint glass reflections and suspended dust particles",
+      "character_cast": [
+        {
+          "cast_id": "lead_scientist",
+          "role": "Experimental Laboratory Researcher",
+          "wardrobe": "Crisp cotton lab coat over dark collar shirt, safety glasses",
+          "appearance": "Physicist in her forties examining instrumentation readouts, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        },
+        {
+          "cast_id": "instrument_tech",
+          "role": "Metrology & Data Technician",
+          "wardrobe": "Dark utility jacket with clipped badge",
+          "appearance": "Technician in his thirties calibrating precision optical sensors, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "working physics laboratory bench with brushed stainless steel optical rails, quartz prisms, and worn calibration dials, grounded in visual context of Documentary Overview and Context \u2014 This documentary examines How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics, drawing upon verified public record",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 12.358,
+      "rig_type": "helicopter_lift",
+      "key_labels": [
+        "DOCUMENTARY OVERVIEW AND",
+        "SCIENTIFIC FACTS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Documentary Overview and Context \u2014 This documentary examines How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics, drawing upon verified public record. Setting: working physics laboratory bench with brushed stainless steel optical rails, quartz prisms, and worn calibration dials, grounded in visual context of Documentary Overview and Context \u2014 This documentary examines How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics, drawing upon verified public record. Subjects: Experimental Laboratory Researcher wearing Crisp cotton lab coat over dark collar shirt, safety glasses (Physicist in her forties examining instrumentation readouts, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Metrology & Data Technician wearing Dark utility jacket with clipped badge (Technician in his thirties calibrating precision optical sensors, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: crisp directional laboratory task lighting catching faint glass reflections and suspended dust particles, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "sharp collimated beam light cutting through subtle atmospheric vapor against matte charcoal surfaces",
+      "character_cast": [
+        {
+          "cast_id": "instrument_tech",
+          "role": "Metrology & Data Technician",
+          "wardrobe": "Dark utility jacket with clipped badge",
+          "appearance": "Technician in his thirties calibrating precision optical sensors, natural skin pores, candid expression",
+          "posture": "recording instrument readings in a grease-smudged bound laboratory logbook"
+        }
+      ],
+      "environment": "high-desert geological research station with stratified sandstone cliffs, brass inclinometers, and canvas gear bags, grounded in visual context of Primary Evidence Analysis Part 1 \u2014 Archival surveys and empirical measurements examining How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics require",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 17.712,
+      "rig_type": "helicopter_lift",
+      "key_labels": [
+        "PRIMARY EVIDENCE ANALYSIS",
+        "SCIENTIFIC FACTS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Primary Evidence Analysis Part 1 \u2014 Archival surveys and empirical measurements examining How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics require . Setting: high-desert geological research station with stratified sandstone cliffs, brass inclinometers, and canvas gear bags, grounded in visual context of Primary Evidence Analysis Part 1 \u2014 Archival surveys and empirical measurements examining How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics require. Subjects: Metrology & Data Technician wearing Dark utility jacket with clipped badge (Technician in his thirties calibrating precision optical sensors, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: sharp collimated beam light cutting through subtle atmospheric vapor against matte charcoal surfaces, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "natural desert morning sunlight revealing mineral grain and weathered instrument housing",
+      "character_cast": [
+        {
+          "cast_id": "lead_scientist",
+          "role": "Experimental Laboratory Researcher",
+          "wardrobe": "Crisp cotton lab coat over dark collar shirt, safety glasses",
+          "appearance": "Physicist in her forties examining instrumentation readouts, natural skin pores, candid expression",
+          "posture": "inspecting refracted light across a beveled quartz prism on a dampened optical table"
+        },
+        {
+          "cast_id": "instrument_tech",
+          "role": "Metrology & Data Technician",
+          "wardrobe": "Dark utility jacket with clipped badge",
+          "appearance": "Technician in his thirties calibrating precision optical sensors, natural skin pores, candid expression",
+          "posture": "adjusting an anodized brass micrometer screw with steady ungloved fingertips"
+        }
+      ],
+      "environment": "clean glass-walled microbiology preparation bench with borosilicate flasks, copper piping, and slate countertops, grounded in visual context of Verified Findings and Long-Term Significance \u2014 Evidence documented regarding How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics demonstrates measurable physical",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 16.39,
+      "rig_type": "helicopter_lift",
+      "key_labels": [
+        "VERIFIED FINDINGS AND",
+        "SCIENTIFIC FACTS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 16:9 widescreen theatrical documentary frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Verified Findings and Long-Term Significance \u2014 Evidence documented regarding How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics demonstrates measurable physical. Setting: clean glass-walled microbiology preparation bench with borosilicate flasks, copper piping, and slate countertops, grounded in visual context of Verified Findings and Long-Term Significance \u2014 Evidence documented regarding How a Helicopter Flies: Rotor Lift, Swashplate Pitch, and Anti-Torque Physics demonstrates measurable physical. Subjects: Experimental Laboratory Researcher wearing Crisp cotton lab coat over dark collar shirt, safety glasses (Physicist in her forties examining instrumentation readouts, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Metrology & Data Technician wearing Dark utility jacket with clipped badge (Technician in his thirties calibrating precision optical sensors, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: natural desert morning sunlight revealing mineral grain and weathered instrument housing, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

@@ -3,10 +3,10 @@
   "mode": "photorealistic-documentary",
   "visualStyle": "photorealistic-cinema-documentary",
   "defaultLanguage": "en",
-  "defaultAspectRatio": "16:9",
+  "defaultAspectRatio": "9:16",
   "supportedAspectRatios": [
-    "16:9",
-    "9:16"
+    "9:16",
+    "16:9"
   ],
   "allowedCategories": [
     "world_facts",
@@ -60,15 +60,15 @@
       "ratio": "9:16",
       "resolution": "1080x1920",
       "fps": 24,
-      "targetDurationSec": 55,
+      "targetDurationSec": 90,
       "sampleDurationSec": 15
     }
   },
   "dailySchedule": {
     "runsPerDay": 2,
     "cronUtc": "0 5,17 * * *",
-    "longFormPerDay": 2,
-    "shortsPerDay": 0,
+    "longFormPerDay": 0,
+    "shortsPerDay": 2,
     "rotateCategories": true
   },
   "photorealism": {

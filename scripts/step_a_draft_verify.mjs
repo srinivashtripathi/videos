@@ -1126,8 +1126,8 @@ async function main() {
     videoId = selectedQueueEntry?.video_id || `${category.slice(0, 2)}-${slugify(topic)}`;
   }
 
-  const durationSec = Number(args.duration) || Number(selectedQueueEntry?.target_duration_sec) || Number(config?.formats?.longForm?.targetDurationSec) || 300;
-  const numScenes = Math.max(8, Number(args.scenes) || (durationSec >= 180 ? 14 : Math.max(8, Math.round(durationSec / 22))));
+  const durationSec = Number(args.duration) || Number(config?.formats?.shorts?.targetDurationSec) || Number(selectedQueueEntry?.target_duration_sec) || 90;
+  const numScenes = Math.max(4, Number(args.scenes) || (durationSec >= 180 ? 14 : (durationSec <= 105 ? 5 : Math.max(6, Math.round(durationSec / 18)))));
   const hook = selectedQueueEntry?.hook || '';
   const sourceNotes = selectedQueueEntry?.source_notes || '';
 
@@ -1192,13 +1192,21 @@ async function main() {
     }
   }
 
+  const resolvedAspectRatio = args.aspect || args.ratio || config?.defaultAspectRatio || '9:16';
+  const seoTags = Array.isArray(draft.seo?.tags) ? [...draft.seo.tags] : [];
+  const seoHashtags = Array.isArray(draft.seo?.hashtags) ? [...draft.seo.hashtags] : [];
+  if (resolvedAspectRatio === '9:16') {
+    if (!seoTags.some((t) => String(t).toLowerCase() === 'shorts')) seoTags.unshift('Shorts', 'YouTube Shorts');
+    if (!seoHashtags.some((h) => String(h).toLowerCase() === '#shorts')) seoHashtags.unshift('#Shorts');
+  }
+
   const metadataPath = path.join(RENDERS_DIR, videoId, 'metadata.json');
   const metadataPayload = {
     video_id: videoId,
     topic,
     category,
     category_label: CATEGORY_META[category].label,
-    aspect_ratio: args.aspect || args.ratio || config?.defaultAspectRatio || '16:9',
+    aspect_ratio: resolvedAspectRatio,
     target_duration_sec: durationSec,
     generation_source: draft.source,
     created_at: createdAt,
@@ -1208,11 +1216,11 @@ async function main() {
     published: false,
     neutrality_required: neutralityRequired,
     verification_summary,
-    seo: draft.seo,
+    seo: { ...draft.seo, tags: seoTags, hashtags: seoHashtags },
     title: draft.seo.title,
     description: draft.seo.description,
-    tags: draft.seo.tags,
-    hashtags: draft.seo.hashtags,
+    tags: seoTags,
+    hashtags: seoHashtags,
     categoryId: draft.seo.categoryId,
     citations_summary: {
       total_citations: flattenedCitations.length,

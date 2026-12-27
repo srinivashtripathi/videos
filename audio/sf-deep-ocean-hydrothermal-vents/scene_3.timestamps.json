@@ -6,123 +6,183 @@
   "speed": 1.0,
   "sample_rate": 24000,
   "wav_path": "audio/sf-deep-ocean-hydrothermal-vents/scene_3.wav",
-  "start_sec": 20.363,
-  "end_sec": 27.707,
-  "duration_sec": 7.344,
-  "narration": "Growing up to two meters tall, Riftia pachyptila tube worms possess neither mouths nor digestive tracts.",
+  "start_sec": 45.964,
+  "end_sec": 61.138,
+  "duration_sec": 15.174,
+  "narration": "At sea level, water boils into steam at 100 degrees Celsius. Two and a half kilometers underwater, roughly 250 atmospheres of pressure raises the boiling point past 400 degrees Celsius.",
   "alignment_skipped": false,
   "segments": [
     {
-      "text": "Growing up to 2 meters tall, Rift Ship Pack Up till a tube worms possess neither mouths",
+      "text": "At sea level, water boils into steam at 100 degrees Celsius.",
       "start": 0.0,
-      "end": 5.04
+      "end": 4.3
     },
     {
-      "text": "nor digestive tracts.",
-      "start": 5.04,
-      "end": 6.72
+      "text": "Two and a half kilometers underwater,",
+      "start": 5.3,
+      "end": 7.02
+    },
+    {
+      "text": "roughly 250 atmospheres of pressure",
+      "start": 8.08,
+      "end": 10.48
+    },
+    {
+      "text": "raises the boiling point past 400 degrees Celsius.",
+      "start": 10.48,
+      "end": 14.56
     }
   ],
   "words": [
     {
-      "word": "Growing",
+      "word": "At",
       "start": 0.0,
-      "end": 0.16
+      "end": 0.18
     },
     {
-      "word": "up",
-      "start": 0.16,
-      "end": 0.46
+      "word": "sea",
+      "start": 0.18,
+      "end": 0.38
     },
     {
-      "word": "to",
-      "start": 0.46,
-      "end": 0.6
+      "word": "level,",
+      "start": 0.38,
+      "end": 0.74
     },
     {
-      "word": "2",
-      "start": 0.6,
-      "end": 0.8
+      "word": "water",
+      "start": 0.96,
+      "end": 1.5
     },
     {
-      "word": "meters",
-      "start": 0.8,
-      "end": 1.02
+      "word": "boils",
+      "start": 1.5,
+      "end": 1.8
     },
     {
-      "word": "tall,",
-      "start": 1.02,
-      "end": 1.56
+      "word": "into",
+      "start": 1.8,
+      "end": 2.16
     },
     {
-      "word": "Rift",
-      "start": 2.28,
-      "end": 2.29
+      "word": "steam",
+      "start": 2.16,
+      "end": 2.58
     },
     {
-      "word": "Ship",
-      "start": 2.28,
-      "end": 2.5
+      "word": "at",
+      "start": 2.58,
+      "end": 2.96
     },
     {
-      "word": "Pack",
-      "start": 2.5,
-      "end": 2.72
+      "word": "100",
+      "start": 2.96,
+      "end": 3.36
     },
     {
-      "word": "Up",
-      "start": 2.72,
-      "end": 2.9
+      "word": "degrees",
+      "start": 3.36,
+      "end": 3.82
     },
     {
-      "word": "till",
-      "start": 2.9,
-      "end": 3.04
+      "word": "Celsius.",
+      "start": 3.82,
+      "end": 4.3
+    },
+    {
+      "word": "Two",
+      "start": 5.3,
+      "end": 5.44
+    },
+    {
+      "word": "and",
+      "start": 5.44,
+      "end": 5.58
     },
     {
       "word": "a",
-      "start": 3.04,
-      "end": 3.2
+      "start": 5.58,
+      "end": 5.64
     },
     {
-      "word": "tube",
-      "start": 3.2,
-      "end": 3.44
+      "word": "half",
+      "start": 5.64,
+      "end": 5.82
     },
     {
-      "word": "worms",
-      "start": 3.44,
-      "end": 3.72
+      "word": "kilometers",
+      "start": 5.82,
+      "end": 6.26
     },
     {
-      "word": "possess",
-      "start": 3.72,
-      "end": 4.16
+      "word": "underwater,",
+      "start": 6.26,
+      "end": 7.02
     },
     {
-      "word": "neither",
-      "start": 4.16,
-      "end": 4.6
+      "word": "roughly",
+      "start": 8.08,
+      "end": 8.09
     },
     {
-      "word": "mouths",
-      "start": 4.6,
-      "end": 5.04
+      "word": "250",
+      "start": 8.08,
+      "end": 8.42
     },
     {
-      "word": "nor",
-      "start": 5.04,
-      "end": 5.62
+      "word": "atmospheres",
+      "start": 8.42,
+      "end": 9.86
     },
     {
-      "word": "digestive",
-      "start": 5.62,
-      "end": 6.0
+      "word": "of",
+      "start": 9.86,
+      "end": 10.04
     },
     {
-      "word": "tracts.",
-      "start": 6.0,
-      "end": 6.72
+      "word": "pressure",
+      "start": 10.04,
+      "end": 10.48
+    },
+    {
+      "word": "raises",
+      "start": 10.48,
+      "end": 11.24
+    },
+    {
+      "word": "the",
+      "start": 11.24,
+      "end": 11.58
+    },
+    {
+      "word": "boiling",
+      "start": 11.58,
+      "end": 11.88
+    },
+    {
+      "word": "point",
+      "start": 11.88,
+      "end": 12.36
+    },
+    {
+      "word": "past",
+      "start": 12.36,
+      "end": 12.7
+    },
+    {
+      "word": "400",
+      "start": 12.7,
+      "end": 13.28
+    },
+    {
+      "word": "degrees",
+      "start": 13.28,
+      "end": 13.94
+    },
+    {
+      "word": "Celsius.",
+      "start": 13.94,
+      "end": 14.56
     }
   ]
 }
