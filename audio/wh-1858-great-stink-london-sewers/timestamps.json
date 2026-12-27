@@ -1,0 +1,1860 @@
+{
+  "video_id": "wh-1858-great-stink-london-sewers",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 121.336,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/wh-1858-great-stink-london-sewers/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 22.342,
+      "duration_sec": 22.342,
+      "narration": "Between 1800 and 1858, London\u2019s population more than doubled from roughly one million to nearly three million residents. Flush water closets became fashionable in middle-class townhouses, yet those pipes connected to overflowing brick cesspools and open street drains built to carry rainwater.",
+      "segments": [
+        {
+          "text": "Between 1,800 and 1,858, London's population more than doubled from roughly 1 million to",
+          "start": 0.0,
+          "end": 8.28,
+          "global_start": 0.0,
+          "global_end": 8.28
+        },
+        {
+          "text": "nearly 3 million residents.",
+          "start": 8.28,
+          "end": 9.84,
+          "global_start": 8.28,
+          "global_end": 9.84
+        },
+        {
+          "text": "Flush water closets became fashionable in middle-class townhouses, yet those pipes connected to overflowing",
+          "start": 10.84,
+          "end": 17.48,
+          "global_start": 10.84,
+          "global_end": 17.48
+        },
+        {
+          "text": "brick cesspools and open street drains built to carry rainwater.",
+          "start": 17.48,
+          "end": 21.84,
+          "global_start": 17.48,
+          "global_end": 21.84
+        }
+      ],
+      "words": [
+        {
+          "word": "Between",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 0.0,
+          "global_end": 0.24
+        },
+        {
+          "word": "1",
+          "start": 0.24,
+          "end": 0.52,
+          "global_start": 0.24,
+          "global_end": 0.52
+        },
+        {
+          "word": ",800",
+          "start": 0.52,
+          "end": 1.08,
+          "global_start": 0.52,
+          "global_end": 1.08
+        },
+        {
+          "word": "and",
+          "start": 1.08,
+          "end": 2.16,
+          "global_start": 1.08,
+          "global_end": 2.16
+        },
+        {
+          "word": "1",
+          "start": 2.16,
+          "end": 2.36,
+          "global_start": 2.16,
+          "global_end": 2.36
+        },
+        {
+          "word": ",858,",
+          "start": 2.36,
+          "end": 3.64,
+          "global_start": 2.36,
+          "global_end": 3.64
+        },
+        {
+          "word": "London's",
+          "start": 4.4,
+          "end": 4.92,
+          "global_start": 4.4,
+          "global_end": 4.92
+        },
+        {
+          "word": "population",
+          "start": 4.92,
+          "end": 5.44,
+          "global_start": 4.92,
+          "global_end": 5.44
+        },
+        {
+          "word": "more",
+          "start": 5.44,
+          "end": 5.86,
+          "global_start": 5.44,
+          "global_end": 5.86
+        },
+        {
+          "word": "than",
+          "start": 5.86,
+          "end": 6.14,
+          "global_start": 5.86,
+          "global_end": 6.14
+        },
+        {
+          "word": "doubled",
+          "start": 6.14,
+          "end": 6.4,
+          "global_start": 6.14,
+          "global_end": 6.4
+        },
+        {
+          "word": "from",
+          "start": 6.4,
+          "end": 6.72,
+          "global_start": 6.4,
+          "global_end": 6.72
+        },
+        {
+          "word": "roughly",
+          "start": 6.72,
+          "end": 6.98,
+          "global_start": 6.72,
+          "global_end": 6.98
+        },
+        {
+          "word": "1",
+          "start": 6.98,
+          "end": 7.38,
+          "global_start": 6.98,
+          "global_end": 7.38
+        },
+        {
+          "word": "million",
+          "start": 7.38,
+          "end": 7.68,
+          "global_start": 7.38,
+          "global_end": 7.68
+        },
+        {
+          "word": "to",
+          "start": 7.68,
+          "end": 8.28,
+          "global_start": 7.68,
+          "global_end": 8.28
+        },
+        {
+          "word": "nearly",
+          "start": 8.28,
+          "end": 8.54,
+          "global_start": 8.28,
+          "global_end": 8.54
+        },
+        {
+          "word": "3",
+          "start": 8.54,
+          "end": 8.94,
+          "global_start": 8.54,
+          "global_end": 8.94
+        },
+        {
+          "word": "million",
+          "start": 8.94,
+          "end": 9.4,
+          "global_start": 8.94,
+          "global_end": 9.4
+        },
+        {
+          "word": "residents.",
+          "start": 9.4,
+          "end": 9.84,
+          "global_start": 9.4,
+          "global_end": 9.84
+        },
+        {
+          "word": "Flush",
+          "start": 10.84,
+          "end": 11.12,
+          "global_start": 10.84,
+          "global_end": 11.12
+        },
+        {
+          "word": "water",
+          "start": 11.12,
+          "end": 11.34,
+          "global_start": 11.12,
+          "global_end": 11.34
+        },
+        {
+          "word": "closets",
+          "start": 11.34,
+          "end": 11.98,
+          "global_start": 11.34,
+          "global_end": 11.98
+        },
+        {
+          "word": "became",
+          "start": 11.98,
+          "end": 12.32,
+          "global_start": 11.98,
+          "global_end": 12.32
+        },
+        {
+          "word": "fashionable",
+          "start": 12.32,
+          "end": 12.88,
+          "global_start": 12.32,
+          "global_end": 12.88
+        },
+        {
+          "word": "in",
+          "start": 12.88,
+          "end": 13.38,
+          "global_start": 12.88,
+          "global_end": 13.38
+        },
+        {
+          "word": "middle",
+          "start": 13.38,
+          "end": 13.62,
+          "global_start": 13.38,
+          "global_end": 13.62
+        },
+        {
+          "word": "-class",
+          "start": 13.62,
+          "end": 13.96,
+          "global_start": 13.62,
+          "global_end": 13.96
+        },
+        {
+          "word": "townhouses,",
+          "start": 13.96,
+          "end": 14.66,
+          "global_start": 13.96,
+          "global_end": 14.66
+        },
+        {
+          "word": "yet",
+          "start": 15.58,
+          "end": 15.59,
+          "global_start": 15.58,
+          "global_end": 15.59
+        },
+        {
+          "word": "those",
+          "start": 15.58,
+          "end": 15.8,
+          "global_start": 15.58,
+          "global_end": 15.8
+        },
+        {
+          "word": "pipes",
+          "start": 15.8,
+          "end": 16.1,
+          "global_start": 15.8,
+          "global_end": 16.1
+        },
+        {
+          "word": "connected",
+          "start": 16.1,
+          "end": 16.6,
+          "global_start": 16.1,
+          "global_end": 16.6
+        },
+        {
+          "word": "to",
+          "start": 16.6,
+          "end": 16.9,
+          "global_start": 16.6,
+          "global_end": 16.9
+        },
+        {
+          "word": "overflowing",
+          "start": 16.9,
+          "end": 17.48,
+          "global_start": 16.9,
+          "global_end": 17.48
+        },
+        {
+          "word": "brick",
+          "start": 17.48,
+          "end": 17.86,
+          "global_start": 17.48,
+          "global_end": 17.86
+        },
+        {
+          "word": "cesspools",
+          "start": 17.86,
+          "end": 18.72,
+          "global_start": 17.86,
+          "global_end": 18.72
+        },
+        {
+          "word": "and",
+          "start": 18.72,
+          "end": 18.94,
+          "global_start": 18.72,
+          "global_end": 18.94
+        },
+        {
+          "word": "open",
+          "start": 18.94,
+          "end": 19.24,
+          "global_start": 18.94,
+          "global_end": 19.24
+        },
+        {
+          "word": "street",
+          "start": 19.24,
+          "end": 19.76,
+          "global_start": 19.24,
+          "global_end": 19.76
+        },
+        {
+          "word": "drains",
+          "start": 19.76,
+          "end": 20.12,
+          "global_start": 19.76,
+          "global_end": 20.12
+        },
+        {
+          "word": "built",
+          "start": 20.12,
+          "end": 20.66,
+          "global_start": 20.12,
+          "global_end": 20.66
+        },
+        {
+          "word": "to",
+          "start": 20.66,
+          "end": 20.86,
+          "global_start": 20.66,
+          "global_end": 20.86
+        },
+        {
+          "word": "carry",
+          "start": 20.86,
+          "end": 21.1,
+          "global_start": 20.86,
+          "global_end": 21.1
+        },
+        {
+          "word": "rainwater.",
+          "start": 21.1,
+          "end": 21.84,
+          "global_start": 21.1,
+          "global_end": 21.84
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/wh-1858-great-stink-london-sewers/scene_2.wav",
+      "start_sec": 22.342,
+      "end_sec": 42.636,
+      "duration_sec": 20.294,
+      "narration": "During July and August 1858, summer temperatures in London climbed past 34 degrees Celsius during a prolonged drought. Low river levels exposed wide banks of rotting organic sludge along the Thames just outside the newly built Houses of Parliament at Westminster.",
+      "segments": [
+        {
+          "text": "During July and August 1858, summer temperatures in London climbed past 34 degrees Celsius during",
+          "start": 0.0,
+          "end": 8.18,
+          "global_start": 22.342,
+          "global_end": 30.522
+        },
+        {
+          "text": "a prolonged drought.",
+          "start": 8.18,
+          "end": 9.2,
+          "global_start": 30.522,
+          "global_end": 31.542
+        },
+        {
+          "text": "Low river levels exposed wide banks of rotting organic sludge along the Thames, just outside",
+          "start": 10.08,
+          "end": 16.44,
+          "global_start": 32.422,
+          "global_end": 38.782
+        },
+        {
+          "text": "the newly built houses of Parliament at Westminster.",
+          "start": 16.44,
+          "end": 19.56,
+          "global_start": 38.782,
+          "global_end": 41.902
+        }
+      ],
+      "words": [
+        {
+          "word": "During",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 22.342,
+          "global_end": 22.542
+        },
+        {
+          "word": "July",
+          "start": 0.2,
+          "end": 0.6,
+          "global_start": 22.542,
+          "global_end": 22.942
+        },
+        {
+          "word": "and",
+          "start": 0.6,
+          "end": 0.98,
+          "global_start": 22.942,
+          "global_end": 23.322
+        },
+        {
+          "word": "August",
+          "start": 0.98,
+          "end": 1.36,
+          "global_start": 23.322,
+          "global_end": 23.702
+        },
+        {
+          "word": "1858,",
+          "start": 1.36,
+          "end": 3.22,
+          "global_start": 23.702,
+          "global_end": 25.562
+        },
+        {
+          "word": "summer",
+          "start": 3.78,
+          "end": 4.04,
+          "global_start": 26.122,
+          "global_end": 26.382
+        },
+        {
+          "word": "temperatures",
+          "start": 4.04,
+          "end": 4.58,
+          "global_start": 26.382,
+          "global_end": 26.922
+        },
+        {
+          "word": "in",
+          "start": 4.58,
+          "end": 4.96,
+          "global_start": 26.922,
+          "global_end": 27.302
+        },
+        {
+          "word": "London",
+          "start": 4.96,
+          "end": 5.26,
+          "global_start": 27.302,
+          "global_end": 27.602
+        },
+        {
+          "word": "climbed",
+          "start": 5.26,
+          "end": 5.6,
+          "global_start": 27.602,
+          "global_end": 27.942
+        },
+        {
+          "word": "past",
+          "start": 5.6,
+          "end": 6.14,
+          "global_start": 27.942,
+          "global_end": 28.482
+        },
+        {
+          "word": "34",
+          "start": 6.14,
+          "end": 6.7,
+          "global_start": 28.482,
+          "global_end": 29.042
+        },
+        {
+          "word": "degrees",
+          "start": 6.7,
+          "end": 7.14,
+          "global_start": 29.042,
+          "global_end": 29.482
+        },
+        {
+          "word": "Celsius",
+          "start": 7.14,
+          "end": 7.6,
+          "global_start": 29.482,
+          "global_end": 29.942
+        },
+        {
+          "word": "during",
+          "start": 7.6,
+          "end": 8.18,
+          "global_start": 29.942,
+          "global_end": 30.522
+        },
+        {
+          "word": "a",
+          "start": 8.18,
+          "end": 8.34,
+          "global_start": 30.522,
+          "global_end": 30.682
+        },
+        {
+          "word": "prolonged",
+          "start": 8.34,
+          "end": 8.52,
+          "global_start": 30.682,
+          "global_end": 30.862
+        },
+        {
+          "word": "drought.",
+          "start": 8.52,
+          "end": 9.2,
+          "global_start": 30.862,
+          "global_end": 31.542
+        },
+        {
+          "word": "Low",
+          "start": 10.08,
+          "end": 10.26,
+          "global_start": 32.422,
+          "global_end": 32.602
+        },
+        {
+          "word": "river",
+          "start": 10.26,
+          "end": 10.54,
+          "global_start": 32.602,
+          "global_end": 32.882
+        },
+        {
+          "word": "levels",
+          "start": 10.54,
+          "end": 10.98,
+          "global_start": 32.882,
+          "global_end": 33.322
+        },
+        {
+          "word": "exposed",
+          "start": 10.98,
+          "end": 11.38,
+          "global_start": 33.322,
+          "global_end": 33.722
+        },
+        {
+          "word": "wide",
+          "start": 11.38,
+          "end": 12.06,
+          "global_start": 33.722,
+          "global_end": 34.402
+        },
+        {
+          "word": "banks",
+          "start": 12.06,
+          "end": 12.5,
+          "global_start": 34.402,
+          "global_end": 34.842
+        },
+        {
+          "word": "of",
+          "start": 12.5,
+          "end": 12.8,
+          "global_start": 34.842,
+          "global_end": 35.142
+        },
+        {
+          "word": "rotting",
+          "start": 12.8,
+          "end": 13.08,
+          "global_start": 35.142,
+          "global_end": 35.422
+        },
+        {
+          "word": "organic",
+          "start": 13.08,
+          "end": 13.72,
+          "global_start": 35.422,
+          "global_end": 36.062
+        },
+        {
+          "word": "sludge",
+          "start": 13.72,
+          "end": 14.4,
+          "global_start": 36.062,
+          "global_end": 36.742
+        },
+        {
+          "word": "along",
+          "start": 14.4,
+          "end": 14.7,
+          "global_start": 36.742,
+          "global_end": 37.042
+        },
+        {
+          "word": "the",
+          "start": 14.7,
+          "end": 14.98,
+          "global_start": 37.042,
+          "global_end": 37.322
+        },
+        {
+          "word": "Thames,",
+          "start": 14.98,
+          "end": 15.2,
+          "global_start": 37.322,
+          "global_end": 37.542
+        },
+        {
+          "word": "just",
+          "start": 15.88,
+          "end": 16.02,
+          "global_start": 38.222,
+          "global_end": 38.362
+        },
+        {
+          "word": "outside",
+          "start": 16.02,
+          "end": 16.44,
+          "global_start": 38.362,
+          "global_end": 38.782
+        },
+        {
+          "word": "the",
+          "start": 16.44,
+          "end": 16.92,
+          "global_start": 38.782,
+          "global_end": 39.262
+        },
+        {
+          "word": "newly",
+          "start": 16.92,
+          "end": 17.22,
+          "global_start": 39.262,
+          "global_end": 39.562
+        },
+        {
+          "word": "built",
+          "start": 17.22,
+          "end": 17.62,
+          "global_start": 39.562,
+          "global_end": 39.962
+        },
+        {
+          "word": "houses",
+          "start": 17.62,
+          "end": 17.98,
+          "global_start": 39.962,
+          "global_end": 40.322
+        },
+        {
+          "word": "of",
+          "start": 17.98,
+          "end": 18.38,
+          "global_start": 40.322,
+          "global_end": 40.722
+        },
+        {
+          "word": "Parliament",
+          "start": 18.38,
+          "end": 18.66,
+          "global_start": 40.722,
+          "global_end": 41.002
+        },
+        {
+          "word": "at",
+          "start": 18.66,
+          "end": 19.16,
+          "global_start": 41.002,
+          "global_end": 41.502
+        },
+        {
+          "word": "Westminster.",
+          "start": 19.16,
+          "end": 19.56,
+          "global_start": 41.502,
+          "global_end": 41.902
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/wh-1858-great-stink-london-sewers/scene_3.wav",
+      "start_sec": 42.636,
+      "end_sec": 56.935,
+      "duration_sec": 14.299,
+      "narration": "Starting in 1858, rather than dumping wastewater into central London where tides sloshed it back and forth, Bazalgette planned vast brick intercepting sewers running parallel to the Thames.",
+      "segments": [
+        {
+          "text": "Starting in 1858, rather than dumping wastewater into central London where tides sloshed it",
+          "start": 0.0,
+          "end": 7.32,
+          "global_start": 42.636,
+          "global_end": 49.956
+        },
+        {
+          "text": "back and forth, Baseljet planned vast brick intercepting sewers running parallel to the",
+          "start": 7.32,
+          "end": 13.36,
+          "global_start": 49.956,
+          "global_end": 55.996
+        },
+        {
+          "text": "Thames.",
+          "start": 13.36,
+          "end": 13.6,
+          "global_start": 55.996,
+          "global_end": 56.236
+        }
+      ],
+      "words": [
+        {
+          "word": "Starting",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 42.636,
+          "global_end": 42.876
+        },
+        {
+          "word": "in",
+          "start": 0.24,
+          "end": 0.48,
+          "global_start": 42.876,
+          "global_end": 43.116
+        },
+        {
+          "word": "1858,",
+          "start": 0.48,
+          "end": 2.22,
+          "global_start": 43.116,
+          "global_end": 44.856
+        },
+        {
+          "word": "rather",
+          "start": 2.9,
+          "end": 3.2,
+          "global_start": 45.536,
+          "global_end": 45.836
+        },
+        {
+          "word": "than",
+          "start": 3.2,
+          "end": 3.52,
+          "global_start": 45.836,
+          "global_end": 46.156
+        },
+        {
+          "word": "dumping",
+          "start": 3.52,
+          "end": 3.88,
+          "global_start": 46.156,
+          "global_end": 46.516
+        },
+        {
+          "word": "wastewater",
+          "start": 3.88,
+          "end": 4.24,
+          "global_start": 46.516,
+          "global_end": 46.876
+        },
+        {
+          "word": "into",
+          "start": 4.24,
+          "end": 4.84,
+          "global_start": 46.876,
+          "global_end": 47.476
+        },
+        {
+          "word": "central",
+          "start": 4.84,
+          "end": 5.12,
+          "global_start": 47.476,
+          "global_end": 47.756
+        },
+        {
+          "word": "London",
+          "start": 5.12,
+          "end": 5.62,
+          "global_start": 47.756,
+          "global_end": 48.256
+        },
+        {
+          "word": "where",
+          "start": 5.62,
+          "end": 6.08,
+          "global_start": 48.256,
+          "global_end": 48.716
+        },
+        {
+          "word": "tides",
+          "start": 6.08,
+          "end": 6.36,
+          "global_start": 48.716,
+          "global_end": 48.996
+        },
+        {
+          "word": "sloshed",
+          "start": 6.36,
+          "end": 7.18,
+          "global_start": 48.996,
+          "global_end": 49.816
+        },
+        {
+          "word": "it",
+          "start": 7.18,
+          "end": 7.32,
+          "global_start": 49.816,
+          "global_end": 49.956
+        },
+        {
+          "word": "back",
+          "start": 7.32,
+          "end": 7.54,
+          "global_start": 49.956,
+          "global_end": 50.176
+        },
+        {
+          "word": "and",
+          "start": 7.54,
+          "end": 7.76,
+          "global_start": 50.176,
+          "global_end": 50.396
+        },
+        {
+          "word": "forth,",
+          "start": 7.76,
+          "end": 8.1,
+          "global_start": 50.396,
+          "global_end": 50.736
+        },
+        {
+          "word": "Baseljet",
+          "start": 8.98,
+          "end": 9.34,
+          "global_start": 51.616,
+          "global_end": 51.976
+        },
+        {
+          "word": "planned",
+          "start": 9.34,
+          "end": 9.82,
+          "global_start": 51.976,
+          "global_end": 52.456
+        },
+        {
+          "word": "vast",
+          "start": 9.82,
+          "end": 10.32,
+          "global_start": 52.456,
+          "global_end": 52.956
+        },
+        {
+          "word": "brick",
+          "start": 10.32,
+          "end": 10.72,
+          "global_start": 52.956,
+          "global_end": 53.356
+        },
+        {
+          "word": "intercepting",
+          "start": 10.72,
+          "end": 11.52,
+          "global_start": 53.356,
+          "global_end": 54.156
+        },
+        {
+          "word": "sewers",
+          "start": 11.52,
+          "end": 12.08,
+          "global_start": 54.156,
+          "global_end": 54.716
+        },
+        {
+          "word": "running",
+          "start": 12.08,
+          "end": 12.44,
+          "global_start": 54.716,
+          "global_end": 55.076
+        },
+        {
+          "word": "parallel",
+          "start": 12.44,
+          "end": 12.82,
+          "global_start": 55.076,
+          "global_end": 55.456
+        },
+        {
+          "word": "to",
+          "start": 12.82,
+          "end": 13.26,
+          "global_start": 55.456,
+          "global_end": 55.896
+        },
+        {
+          "word": "the",
+          "start": 13.26,
+          "end": 13.36,
+          "global_start": 55.896,
+          "global_end": 55.996
+        },
+        {
+          "word": "Thames.",
+          "start": 13.36,
+          "end": 13.6,
+          "global_start": 55.996,
+          "global_end": 56.236
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/wh-1858-great-stink-london-sewers/scene_4.wav",
+      "start_sec": 56.935,
+      "end_sec": 76.162,
+      "duration_sec": 19.227,
+      "narration": "To carry the lowest northern interceptor past Westminster without tearing down historic riverside streets, Bazalgette built the Victoria, Chelsea, and Albert Embankments directly into the riverbed between 1864 and 1874.",
+      "segments": [
+        {
+          "text": "to carry the lowest northern interceptor past Westminster without tearing down historic",
+          "start": 0.0,
+          "end": 5.24,
+          "global_start": 56.935,
+          "global_end": 62.175
+        },
+        {
+          "text": "Riverside streets.",
+          "start": 5.24,
+          "end": 6.5,
+          "global_start": 62.175,
+          "global_end": 63.435
+        },
+        {
+          "text": "Basil Jett built the Victoria, Chelsea and Albert embankments directly into the riverbed",
+          "start": 7.28,
+          "end": 13.16,
+          "global_start": 64.215,
+          "global_end": 70.095
+        },
+        {
+          "text": "between 1,864 and 1,874.",
+          "start": 13.16,
+          "end": 18.34,
+          "global_start": 70.095,
+          "global_end": 75.275
+        }
+      ],
+      "words": [
+        {
+          "word": "to",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 56.935,
+          "global_end": 57.035
+        },
+        {
+          "word": "carry",
+          "start": 0.1,
+          "end": 0.3,
+          "global_start": 57.035,
+          "global_end": 57.235
+        },
+        {
+          "word": "the",
+          "start": 0.3,
+          "end": 0.58,
+          "global_start": 57.235,
+          "global_end": 57.515
+        },
+        {
+          "word": "lowest",
+          "start": 0.58,
+          "end": 0.94,
+          "global_start": 57.515,
+          "global_end": 57.875
+        },
+        {
+          "word": "northern",
+          "start": 0.94,
+          "end": 1.4,
+          "global_start": 57.875,
+          "global_end": 58.335
+        },
+        {
+          "word": "interceptor",
+          "start": 1.4,
+          "end": 2.18,
+          "global_start": 58.335,
+          "global_end": 59.115
+        },
+        {
+          "word": "past",
+          "start": 2.18,
+          "end": 2.42,
+          "global_start": 59.115,
+          "global_end": 59.355
+        },
+        {
+          "word": "Westminster",
+          "start": 2.42,
+          "end": 3.06,
+          "global_start": 59.355,
+          "global_end": 59.995
+        },
+        {
+          "word": "without",
+          "start": 3.06,
+          "end": 3.9,
+          "global_start": 59.995,
+          "global_end": 60.835
+        },
+        {
+          "word": "tearing",
+          "start": 3.9,
+          "end": 4.42,
+          "global_start": 60.835,
+          "global_end": 61.355
+        },
+        {
+          "word": "down",
+          "start": 4.42,
+          "end": 4.78,
+          "global_start": 61.355,
+          "global_end": 61.715
+        },
+        {
+          "word": "historic",
+          "start": 4.78,
+          "end": 5.24,
+          "global_start": 61.715,
+          "global_end": 62.175
+        },
+        {
+          "word": "Riverside",
+          "start": 5.24,
+          "end": 5.78,
+          "global_start": 62.175,
+          "global_end": 62.715
+        },
+        {
+          "word": "streets.",
+          "start": 5.78,
+          "end": 6.5,
+          "global_start": 62.715,
+          "global_end": 63.435
+        },
+        {
+          "word": "Basil",
+          "start": 7.28,
+          "end": 7.52,
+          "global_start": 64.215,
+          "global_end": 64.455
+        },
+        {
+          "word": "Jett",
+          "start": 7.52,
+          "end": 7.94,
+          "global_start": 64.455,
+          "global_end": 64.875
+        },
+        {
+          "word": "built",
+          "start": 7.94,
+          "end": 8.22,
+          "global_start": 64.875,
+          "global_end": 65.155
+        },
+        {
+          "word": "the",
+          "start": 8.22,
+          "end": 8.4,
+          "global_start": 65.155,
+          "global_end": 65.335
+        },
+        {
+          "word": "Victoria,",
+          "start": 8.4,
+          "end": 8.7,
+          "global_start": 65.335,
+          "global_end": 65.635
+        },
+        {
+          "word": "Chelsea",
+          "start": 9.64,
+          "end": 9.78,
+          "global_start": 66.575,
+          "global_end": 66.715
+        },
+        {
+          "word": "and",
+          "start": 9.78,
+          "end": 10.32,
+          "global_start": 66.715,
+          "global_end": 67.255
+        },
+        {
+          "word": "Albert",
+          "start": 10.32,
+          "end": 10.72,
+          "global_start": 67.255,
+          "global_end": 67.655
+        },
+        {
+          "word": "embankments",
+          "start": 10.72,
+          "end": 11.64,
+          "global_start": 67.655,
+          "global_end": 68.575
+        },
+        {
+          "word": "directly",
+          "start": 11.64,
+          "end": 12.02,
+          "global_start": 68.575,
+          "global_end": 68.955
+        },
+        {
+          "word": "into",
+          "start": 12.02,
+          "end": 12.5,
+          "global_start": 68.955,
+          "global_end": 69.435
+        },
+        {
+          "word": "the",
+          "start": 12.5,
+          "end": 12.66,
+          "global_start": 69.435,
+          "global_end": 69.595
+        },
+        {
+          "word": "riverbed",
+          "start": 12.66,
+          "end": 13.16,
+          "global_start": 69.595,
+          "global_end": 70.095
+        },
+        {
+          "word": "between",
+          "start": 13.16,
+          "end": 13.8,
+          "global_start": 70.095,
+          "global_end": 70.735
+        },
+        {
+          "word": "1",
+          "start": 13.8,
+          "end": 14.14,
+          "global_start": 70.735,
+          "global_end": 71.075
+        },
+        {
+          "word": ",864",
+          "start": 14.14,
+          "end": 15.46,
+          "global_start": 71.075,
+          "global_end": 72.395
+        },
+        {
+          "word": "and",
+          "start": 15.46,
+          "end": 16.62,
+          "global_start": 72.395,
+          "global_end": 73.555
+        },
+        {
+          "word": "1",
+          "start": 16.62,
+          "end": 16.88,
+          "global_start": 73.555,
+          "global_end": 73.815
+        },
+        {
+          "word": ",874.",
+          "start": 16.88,
+          "end": 18.34,
+          "global_start": 73.815,
+          "global_end": 75.275
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/wh-1858-great-stink-london-sewers/scene_5.wav",
+      "start_sec": 76.162,
+      "end_sec": 95.09,
+      "duration_sec": 18.928,
+      "narration": "In July 1866, a localized cholera outbreak killed over 5,500 people exclusively in East London\u2014the single district not yet linked to Bazalgette\u2019s completed interceptors and supplied by a contaminated reservoir.",
+      "segments": [
+        {
+          "text": "In July 1,866, a localized cholera outbreak killed over 5,500 people exclusively in East",
+          "start": 0.0,
+          "end": 9.64,
+          "global_start": 76.162,
+          "global_end": 85.802
+        },
+        {
+          "text": "London.",
+          "start": 9.64,
+          "end": 10.12,
+          "global_start": 85.802,
+          "global_end": 86.282
+        },
+        {
+          "text": "The single district not yet linked to basil jets completed interceptors and supplied",
+          "start": 10.84,
+          "end": 16.2,
+          "global_start": 87.002,
+          "global_end": 92.362
+        },
+        {
+          "text": "by a contaminated reservoir.",
+          "start": 16.2,
+          "end": 18.04,
+          "global_start": 92.362,
+          "global_end": 94.202
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 76.162,
+          "global_end": 76.262
+        },
+        {
+          "word": "July",
+          "start": 0.1,
+          "end": 0.3,
+          "global_start": 76.262,
+          "global_end": 76.462
+        },
+        {
+          "word": "1",
+          "start": 0.3,
+          "end": 0.78,
+          "global_start": 76.462,
+          "global_end": 76.942
+        },
+        {
+          "word": ",866,",
+          "start": 0.78,
+          "end": 2.14,
+          "global_start": 76.942,
+          "global_end": 78.302
+        },
+        {
+          "word": "a",
+          "start": 3.06,
+          "end": 3.32,
+          "global_start": 79.222,
+          "global_end": 79.482
+        },
+        {
+          "word": "localized",
+          "start": 3.32,
+          "end": 3.74,
+          "global_start": 79.482,
+          "global_end": 79.902
+        },
+        {
+          "word": "cholera",
+          "start": 3.74,
+          "end": 4.58,
+          "global_start": 79.902,
+          "global_end": 80.742
+        },
+        {
+          "word": "outbreak",
+          "start": 4.58,
+          "end": 5.1,
+          "global_start": 80.742,
+          "global_end": 81.262
+        },
+        {
+          "word": "killed",
+          "start": 5.1,
+          "end": 5.42,
+          "global_start": 81.262,
+          "global_end": 81.582
+        },
+        {
+          "word": "over",
+          "start": 5.42,
+          "end": 5.72,
+          "global_start": 81.582,
+          "global_end": 81.882
+        },
+        {
+          "word": "5",
+          "start": 5.72,
+          "end": 6.26,
+          "global_start": 81.882,
+          "global_end": 82.422
+        },
+        {
+          "word": ",500",
+          "start": 6.26,
+          "end": 6.76,
+          "global_start": 82.422,
+          "global_end": 82.922
+        },
+        {
+          "word": "people",
+          "start": 6.76,
+          "end": 7.96,
+          "global_start": 82.922,
+          "global_end": 84.122
+        },
+        {
+          "word": "exclusively",
+          "start": 7.96,
+          "end": 8.86,
+          "global_start": 84.122,
+          "global_end": 85.022
+        },
+        {
+          "word": "in",
+          "start": 8.86,
+          "end": 9.44,
+          "global_start": 85.022,
+          "global_end": 85.602
+        },
+        {
+          "word": "East",
+          "start": 9.44,
+          "end": 9.64,
+          "global_start": 85.602,
+          "global_end": 85.802
+        },
+        {
+          "word": "London.",
+          "start": 9.64,
+          "end": 10.12,
+          "global_start": 85.802,
+          "global_end": 86.282
+        },
+        {
+          "word": "The",
+          "start": 10.84,
+          "end": 10.96,
+          "global_start": 87.002,
+          "global_end": 87.122
+        },
+        {
+          "word": "single",
+          "start": 10.96,
+          "end": 11.18,
+          "global_start": 87.122,
+          "global_end": 87.342
+        },
+        {
+          "word": "district",
+          "start": 11.18,
+          "end": 11.76,
+          "global_start": 87.342,
+          "global_end": 87.922
+        },
+        {
+          "word": "not",
+          "start": 11.76,
+          "end": 12.22,
+          "global_start": 87.922,
+          "global_end": 88.382
+        },
+        {
+          "word": "yet",
+          "start": 12.22,
+          "end": 12.52,
+          "global_start": 88.382,
+          "global_end": 88.682
+        },
+        {
+          "word": "linked",
+          "start": 12.52,
+          "end": 12.78,
+          "global_start": 88.682,
+          "global_end": 88.942
+        },
+        {
+          "word": "to",
+          "start": 12.78,
+          "end": 13.04,
+          "global_start": 88.942,
+          "global_end": 89.202
+        },
+        {
+          "word": "basil",
+          "start": 13.04,
+          "end": 13.3,
+          "global_start": 89.202,
+          "global_end": 89.462
+        },
+        {
+          "word": "jets",
+          "start": 13.3,
+          "end": 13.74,
+          "global_start": 89.462,
+          "global_end": 89.902
+        },
+        {
+          "word": "completed",
+          "start": 13.74,
+          "end": 14.36,
+          "global_start": 89.902,
+          "global_end": 90.522
+        },
+        {
+          "word": "interceptors",
+          "start": 14.36,
+          "end": 15.42,
+          "global_start": 90.522,
+          "global_end": 91.582
+        },
+        {
+          "word": "and",
+          "start": 15.42,
+          "end": 15.94,
+          "global_start": 91.582,
+          "global_end": 92.102
+        },
+        {
+          "word": "supplied",
+          "start": 15.94,
+          "end": 16.2,
+          "global_start": 92.102,
+          "global_end": 92.362
+        },
+        {
+          "word": "by",
+          "start": 16.2,
+          "end": 16.76,
+          "global_start": 92.362,
+          "global_end": 92.922
+        },
+        {
+          "word": "a",
+          "start": 16.76,
+          "end": 16.9,
+          "global_start": 92.922,
+          "global_end": 93.062
+        },
+        {
+          "word": "contaminated",
+          "start": 16.9,
+          "end": 17.5,
+          "global_start": 93.062,
+          "global_end": 93.662
+        },
+        {
+          "word": "reservoir.",
+          "start": 17.5,
+          "end": 18.04,
+          "global_start": 93.662,
+          "global_end": 94.202
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/wh-1858-great-stink-london-sewers/scene_6.wav",
+      "start_sec": 95.09,
+      "end_sec": 121.336,
+      "duration_sec": 26.246,
+      "narration": "Starting construction in 2016 and completing tunneling in 2024, London\u2019s 25-kilometer Thames Tideway super-sewer relieves storm overflows from the 1860s Victorian network. While Bazalgette\u2019s bricks still carry daily flow smoothly, modern storm surges exceeded nineteenth-century overflow capacity dozens of times each year.",
+      "segments": [
+        {
+          "text": "Starting construction in 2016 and completing tunneling in 2024,",
+          "start": 0.0,
+          "end": 5.24,
+          "global_start": 95.09,
+          "global_end": 100.33
+        },
+        {
+          "text": "London's 25-kilometer Thames sideways super sewer",
+          "start": 5.86,
+          "end": 9.18,
+          "global_start": 100.95,
+          "global_end": 104.27
+        },
+        {
+          "text": "relieves storm overflows from the 1,860's Victorian network.",
+          "start": 9.18,
+          "end": 14.34,
+          "global_start": 104.27,
+          "global_end": 109.43
+        },
+        {
+          "text": "While basil jets bricks still carry daily flow smoothly,",
+          "start": 15.3,
+          "end": 18.38,
+          "global_start": 110.39,
+          "global_end": 113.47
+        },
+        {
+          "text": "modern storm surges exceeded 19th century overflow capacity",
+          "start": 19.44,
+          "end": 23.7,
+          "global_start": 114.53,
+          "global_end": 118.79
+        },
+        {
+          "text": "dozens of times each year.",
+          "start": 24.36,
+          "end": 25.8,
+          "global_start": 119.45,
+          "global_end": 120.89
+        }
+      ],
+      "words": [
+        {
+          "word": "Starting",
+          "start": 0.0,
+          "end": 0.3,
+          "global_start": 95.09,
+          "global_end": 95.39
+        },
+        {
+          "word": "construction",
+          "start": 0.3,
+          "end": 0.58,
+          "global_start": 95.39,
+          "global_end": 95.67
+        },
+        {
+          "word": "in",
+          "start": 0.58,
+          "end": 1.1,
+          "global_start": 95.67,
+          "global_end": 96.19
+        },
+        {
+          "word": "2016",
+          "start": 1.1,
+          "end": 2.04,
+          "global_start": 96.19,
+          "global_end": 97.13
+        },
+        {
+          "word": "and",
+          "start": 2.04,
+          "end": 2.88,
+          "global_start": 97.13,
+          "global_end": 97.97
+        },
+        {
+          "word": "completing",
+          "start": 2.88,
+          "end": 3.28,
+          "global_start": 97.97,
+          "global_end": 98.37
+        },
+        {
+          "word": "tunneling",
+          "start": 3.28,
+          "end": 3.94,
+          "global_start": 98.37,
+          "global_end": 99.03
+        },
+        {
+          "word": "in",
+          "start": 3.94,
+          "end": 4.04,
+          "global_start": 99.03,
+          "global_end": 99.13
+        },
+        {
+          "word": "2024,",
+          "start": 4.04,
+          "end": 5.24,
+          "global_start": 99.13,
+          "global_end": 100.33
+        },
+        {
+          "word": "London's",
+          "start": 5.86,
+          "end": 6.42,
+          "global_start": 100.95,
+          "global_end": 101.51
+        },
+        {
+          "word": "25",
+          "start": 6.42,
+          "end": 7.02,
+          "global_start": 101.51,
+          "global_end": 102.11
+        },
+        {
+          "word": "-kilometer",
+          "start": 7.02,
+          "end": 7.5,
+          "global_start": 102.11,
+          "global_end": 102.59
+        },
+        {
+          "word": "Thames",
+          "start": 7.5,
+          "end": 7.86,
+          "global_start": 102.59,
+          "global_end": 102.95
+        },
+        {
+          "word": "sideways",
+          "start": 7.86,
+          "end": 8.36,
+          "global_start": 102.95,
+          "global_end": 103.45
+        },
+        {
+          "word": "super",
+          "start": 8.36,
+          "end": 8.86,
+          "global_start": 103.45,
+          "global_end": 103.95
+        },
+        {
+          "word": "sewer",
+          "start": 8.86,
+          "end": 9.18,
+          "global_start": 103.95,
+          "global_end": 104.27
+        },
+        {
+          "word": "relieves",
+          "start": 9.18,
+          "end": 10.04,
+          "global_start": 104.27,
+          "global_end": 105.13
+        },
+        {
+          "word": "storm",
+          "start": 10.04,
+          "end": 10.3,
+          "global_start": 105.13,
+          "global_end": 105.39
+        },
+        {
+          "word": "overflows",
+          "start": 10.3,
+          "end": 11.2,
+          "global_start": 105.39,
+          "global_end": 106.29
+        },
+        {
+          "word": "from",
+          "start": 11.2,
+          "end": 11.42,
+          "global_start": 106.29,
+          "global_end": 106.51
+        },
+        {
+          "word": "the",
+          "start": 11.42,
+          "end": 11.52,
+          "global_start": 106.51,
+          "global_end": 106.61
+        },
+        {
+          "word": "1",
+          "start": 11.52,
+          "end": 11.78,
+          "global_start": 106.61,
+          "global_end": 106.87
+        },
+        {
+          "word": ",860's",
+          "start": 11.78,
+          "end": 13.52,
+          "global_start": 106.87,
+          "global_end": 108.61
+        },
+        {
+          "word": "Victorian",
+          "start": 13.52,
+          "end": 13.8,
+          "global_start": 108.61,
+          "global_end": 108.89
+        },
+        {
+          "word": "network.",
+          "start": 13.8,
+          "end": 14.34,
+          "global_start": 108.89,
+          "global_end": 109.43
+        },
+        {
+          "word": "While",
+          "start": 15.3,
+          "end": 15.46,
+          "global_start": 110.39,
+          "global_end": 110.55
+        },
+        {
+          "word": "basil",
+          "start": 15.46,
+          "end": 15.7,
+          "global_start": 110.55,
+          "global_end": 110.79
+        },
+        {
+          "word": "jets",
+          "start": 15.7,
+          "end": 16.1,
+          "global_start": 110.79,
+          "global_end": 111.19
+        },
+        {
+          "word": "bricks",
+          "start": 16.1,
+          "end": 16.42,
+          "global_start": 111.19,
+          "global_end": 111.51
+        },
+        {
+          "word": "still",
+          "start": 16.42,
+          "end": 16.84,
+          "global_start": 111.51,
+          "global_end": 111.93
+        },
+        {
+          "word": "carry",
+          "start": 16.84,
+          "end": 17.12,
+          "global_start": 111.93,
+          "global_end": 112.21
+        },
+        {
+          "word": "daily",
+          "start": 17.12,
+          "end": 17.52,
+          "global_start": 112.21,
+          "global_end": 112.61
+        },
+        {
+          "word": "flow",
+          "start": 17.52,
+          "end": 17.82,
+          "global_start": 112.61,
+          "global_end": 112.91
+        },
+        {
+          "word": "smoothly,",
+          "start": 17.82,
+          "end": 18.38,
+          "global_start": 112.91,
+          "global_end": 113.47
+        },
+        {
+          "word": "modern",
+          "start": 19.44,
+          "end": 19.45,
+          "global_start": 114.53,
+          "global_end": 114.54
+        },
+        {
+          "word": "storm",
+          "start": 19.44,
+          "end": 19.86,
+          "global_start": 114.53,
+          "global_end": 114.95
+        },
+        {
+          "word": "surges",
+          "start": 19.86,
+          "end": 20.5,
+          "global_start": 114.95,
+          "global_end": 115.59
+        },
+        {
+          "word": "exceeded",
+          "start": 20.5,
+          "end": 20.86,
+          "global_start": 115.59,
+          "global_end": 115.95
+        },
+        {
+          "word": "19th",
+          "start": 20.86,
+          "end": 22.0,
+          "global_start": 115.95,
+          "global_end": 117.09
+        },
+        {
+          "word": "century",
+          "start": 22.0,
+          "end": 22.38,
+          "global_start": 117.09,
+          "global_end": 117.47
+        },
+        {
+          "word": "overflow",
+          "start": 22.38,
+          "end": 22.8,
+          "global_start": 117.47,
+          "global_end": 117.89
+        },
+        {
+          "word": "capacity",
+          "start": 22.8,
+          "end": 23.7,
+          "global_start": 117.89,
+          "global_end": 118.79
+        },
+        {
+          "word": "dozens",
+          "start": 24.06,
+          "end": 24.48,
+          "global_start": 119.15,
+          "global_end": 119.57
+        },
+        {
+          "word": "of",
+          "start": 24.48,
+          "end": 24.78,
+          "global_start": 119.57,
+          "global_end": 119.87
+        },
+        {
+          "word": "times",
+          "start": 24.78,
+          "end": 25.0,
+          "global_start": 119.87,
+          "global_end": 120.09
+        },
+        {
+          "word": "each",
+          "start": 25.0,
+          "end": 25.42,
+          "global_start": 120.09,
+          "global_end": 120.51
+        },
+        {
+          "word": "year.",
+          "start": 25.42,
+          "end": 25.8,
+          "global_start": 120.51,
+          "global_end": 120.89
+        }
+      ]
+    }
+  ]
+}

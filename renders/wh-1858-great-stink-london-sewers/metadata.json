@@ -1,0 +1,144 @@
+{
+  "video_id": "wh-1858-great-stink-london-sewers",
+  "topic": "London 1858: How a Summer Crisis Forced Joseph Bazalgette to Engineer Modern Sewers",
+  "category": "world_history",
+  "category_label": "World History",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 90,
+  "generation_source": "curated_factual_knowledge_base",
+  "created_at": "2026-12-27T03:19:21.242Z",
+  "updated_at": "2026-12-27T03:24:43Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "neutrality_required": true,
+  "verification_summary": {
+    "total_scenes": 6,
+    "verified_count": 6,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "London 1858: How a Summer Crisis Forced Joseph Bazalgette to Engineer Modern Sewers",
+    "description": "Between 1800 and 1858, London\u2019s population more than doubled from roughly one million to nearly three million residents. Flush water closets became fashionable in middle-class townhouses, yet those pipes connected to overflowing brick cesspools and open street drains built to carry rainwater. All of it drained untreated straight into the tidal River Thames.\n\nCategory: World History\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldHistory #HistoryDocumentary #EngineeringHistory #Archives",
+    "tags": [
+      "Shorts",
+      "YouTube Shorts",
+      "world history",
+      "historical documentary",
+      "engineering history",
+      "archival history",
+      "civilization",
+      "photorealistic documentary"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#WorldHistory",
+      "#HistoryDocumentary",
+      "#EngineeringHistory",
+      "#Archives"
+    ],
+    "categoryId": "27"
+  },
+  "title": "London 1858: How a Summer Crisis Forced Joseph Bazalgette to Engineer Modern Sewers",
+  "description": "Between 1800 and 1858, London\u2019s population more than doubled from roughly one million to nearly three million residents. Flush water closets became fashionable in middle-class townhouses, yet those pipes connected to overflowing brick cesspools and open street drains built to carry rainwater. All of it drained untreated straight into the tidal River Thames.\n\nCategory: World History\nPhotorealistic documentary script verified with primary institutional citations.\n\n#WorldHistory #HistoryDocumentary #EngineeringHistory #Archives",
+  "tags": [
+    "Shorts",
+    "YouTube Shorts",
+    "world history",
+    "historical documentary",
+    "engineering history",
+    "archival history",
+    "civilization",
+    "photorealistic documentary"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#WorldHistory",
+    "#HistoryDocumentary",
+    "#EngineeringHistory",
+    "#Archives"
+  ],
+  "categoryId": "27",
+  "citations_summary": {
+    "total_citations": 6,
+    "verified_scenes": 6,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "UK Census Archives & Museum of London",
+      "UK Parliamentary Archives (\"The Great Stink\", 1858)",
+      "Institution of Civil Engineers (Bazalgette Papers, 1865)",
+      "Historic England & Institution of Civil Engineers",
+      "UK Registrar General Report (1866) / Museum of London",
+      "Tideway London Project Documentation (2024)"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "London population grew from ~1M in 1800 to nearly 3M by 1858 straining centuries-old surface drains",
+        "source": "UK Census Archives & Museum of London",
+        "date_or_metric": "1800-1858; ~1M -> ~3M"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "In July-August 1858 (~34 C), Parliament hung lime-soaked curtains against Thames odors",
+        "source": "UK Parliamentary Archives (\"The Great Stink\", 1858)",
+        "date_or_metric": "July-Aug 1858; ~34 C"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Five main interceptor sewers carried effluent eastward to Barking and Crossness outfalls",
+        "source": "Institution of Civil Engineers (Bazalgette Papers, 1865)",
+        "date_or_metric": "1858-1865 design; ~20 km east"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "Victoria, Chelsea, and Albert Embankments built 1864-1874 housed sewers and the District Railway",
+        "source": "Historic England & Institution of Civil Engineers",
+        "date_or_metric": "1864-1874; >50 acres"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "July 1866 cholera outbreak struck only East London where Bazalgette\u2019s sewers were not yet connected",
+        "source": "UK Registrar General Report (1866) / Museum of London",
+        "date_or_metric": "July 1866; ~5,500 deaths"
+      },
+      {
+        "scene_id": "scene_6",
+        "claim": "Thames Tideway 25 km super-sewer constructed 2016-2024 relieves storm overflows from the 1860s system",
+        "source": "Tideway London Project Documentation (2024)",
+        "date_or_metric": "2016-2024; 25 km tunnel"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/wh-1858-great-stink-london-sewers.json",
+    "script_json": "scripts/wh-1858-great-stink-london-sewers.json",
+    "metadata_json": "renders/wh-1858-great-stink-london-sewers/metadata.json",
+    "timestamps": "audio/wh-1858-great-stink-london-sewers/timestamps.json",
+    "shots": "shots/wh-1858-great-stink-london-sewers/shots.json",
+    "raw_dir": "renders/wh-1858-great-stink-london-sewers/raw",
+    "graded_dir": "renders/wh-1858-great-stink-london-sewers/graded",
+    "final_mp4": "renders/wh-1858-great-stink-london-sewers/final.mp4",
+    "captions_srt": "renders/wh-1858-great-stink-london-sewers/captions.srt",
+    "thumbnail_png": "renders/wh-1858-great-stink-london-sewers/thumbnail.png",
+    "qc_report": "renders/wh-1858-great-stink-london-sewers/qc_report.json"
+  },
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/wh-1858-great-stink-london-sewers/qc_report.json",
+    "checked_at": "2026-12-27T03:24:43Z",
+    "duration_sec": 121.333,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  },
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "Gxe-aOM0y7E",
+  "youtube_url": "https://www.youtube.com/watch?v=Gxe-aOM0y7E",
+  "published_at": "2026-12-27T03:24:49Z",
+  "auto_approved_by_qc": true
+}

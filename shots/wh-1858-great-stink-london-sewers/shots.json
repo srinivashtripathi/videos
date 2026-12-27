@@ -1,0 +1,233 @@
+{
+  "video_id": "wh-1858-great-stink-london-sewers",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "soft north-facing window daylight slanting across parchment creases and airborne archival dust motes",
+      "character_cast": [
+        {
+          "cast_id": "chief_engineer",
+          "role": "1858 Victorian Civil Engineer",
+          "wardrobe": "Tall wool frock coat, crisp high collar, pocket watch chain",
+          "appearance": "Mustachioed British engineer in his forties reviewing brick arch blueprints, natural skin pores, candid expression",
+          "posture": "turning brittle parchment edges with white cotton archival gloves under angled desk light"
+        },
+        {
+          "cast_id": "bricklayer",
+          "role": "Subterranean Masonry Foreman",
+          "wardrobe": "Soiled wool vest, canvas trousers, mud-splattered leather boots",
+          "appearance": "Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression",
+          "posture": "tracing historical trade boundaries across an engraved vellum map with brass dividers"
+        }
+      ],
+      "environment": "vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of London\u2019s Rapid Growth Outpaces Medieval Drains \u2014 1800-1858; ~1M -> ~3M \u2014 Between 1800 and 1858, London\u2019s population more than doubled from roughly one million to nearly three million residents",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 22.342,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "LONDON RAPID GROWTH",
+        "1800-1858; ~1M -> ~3M"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: London\u2019s Rapid Growth Outpaces Medieval Drains \u2014 1800-1858; ~1M -> ~3M \u2014 Between 1800 and 1858, London\u2019s population more than doubled from roughly one million to nearly three million residents. Setting: vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of London\u2019s Rapid Growth Outpaces Medieval Drains \u2014 1800-1858; ~1M -> ~3M \u2014 Between 1800 and 1858, London\u2019s population more than doubled from roughly one million to nearly three million residents. Subjects: 1858 Victorian Civil Engineer wearing Tall wool frock coat, crisp high collar, pocket watch chain (Mustachioed British engineer in his forties reviewing brick arch blueprints, natural skin pores, candid expression, turning brittle parchment edges with white cotton archival gloves under angled desk light); Subterranean Masonry Foreman wearing Soiled wool vest, canvas trousers, mud-splattered leather boots (Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression, tracing historical trade boundaries across an engraved vellum map with brass dividers). Lighting & atmosphere: soft north-facing window daylight slanting across parchment creases and airborne archival dust motes, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "warm incandescent brass-lamp pool contrasting against cool twilight slate shadows",
+      "character_cast": [
+        {
+          "cast_id": "bricklayer",
+          "role": "Subterranean Masonry Foreman",
+          "wardrobe": "Soiled wool vest, canvas trousers, mud-splattered leather boots",
+          "appearance": "Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression",
+          "posture": "tracing historical trade boundaries across an engraved vellum map with brass dividers"
+        }
+      ],
+      "environment": "rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of The Heatwave of July and August 1858 \u2014 July-Aug 1858; ~34 C \u2014 During July and August 1858, summer temperatures in London climbed past 34 degrees Celsius during a prolonged drought",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 20.294,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "THE HEATWAVE OF",
+        "JULY-AUG 1858; ~34 C"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: The Heatwave of July and August 1858 \u2014 July-Aug 1858; ~34 C \u2014 During July and August 1858, summer temperatures in London climbed past 34 degrees Celsius during a prolonged drought. Setting: rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of The Heatwave of July and August 1858 \u2014 July-Aug 1858; ~34 C \u2014 During July and August 1858, summer temperatures in London climbed past 34 degrees Celsius during a prolonged drought. Subjects: Subterranean Masonry Foreman wearing Soiled wool vest, canvas trousers, mud-splattered leather boots (Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression, tracing historical trade boundaries across an engraved vellum map with brass dividers). Lighting & atmosphere: warm incandescent brass-lamp pool contrasting against cool twilight slate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork",
+      "character_cast": [
+        {
+          "cast_id": "chief_engineer",
+          "role": "1858 Victorian Civil Engineer",
+          "wardrobe": "Tall wool frock coat, crisp high collar, pocket watch chain",
+          "appearance": "Mustachioed British engineer in his forties reviewing brick arch blueprints, natural skin pores, candid expression",
+          "posture": "standing beside tall oak shelving while inspecting dated dispatches in natural window light"
+        },
+        {
+          "cast_id": "bricklayer",
+          "role": "Subterranean Masonry Foreman",
+          "wardrobe": "Soiled wool vest, canvas trousers, mud-splattered leather boots",
+          "appearance": "Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression",
+          "posture": "turning brittle parchment edges with white cotton archival gloves under angled desk light"
+        }
+      ],
+      "environment": "aged maritime navigation room with salt-warped oak chart cabinets, brass sextants, and wool curtains, grounded in visual context of Designing Gravity Interceptors Eastward \u2014 1858-1865 design; ~20 km east \u2014 Starting in 1858, rather than dumping wastewater into central London where tides sloshed it back and forth, Bazalgette planned vast brick in",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 14.299,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "DESIGNING GRAVITY INTERCEP",
+        "1858-1865 DESIGN; ~20 KM"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Designing Gravity Interceptors Eastward \u2014 1858-1865 design; ~20 km east \u2014 Starting in 1858, rather than dumping wastewater into central London where tides sloshed it back and forth, Bazalgette planned vast brick in. Setting: aged maritime navigation room with salt-warped oak chart cabinets, brass sextants, and wool curtains, grounded in visual context of Designing Gravity Interceptors Eastward \u2014 1858-1865 design; ~20 km east \u2014 Starting in 1858, rather than dumping wastewater into central London where tides sloshed it back and forth, Bazalgette planned vast brick in. Subjects: 1858 Victorian Civil Engineer wearing Tall wool frock coat, crisp high collar, pocket watch chain (Mustachioed British engineer in his forties reviewing brick arch blueprints, natural skin pores, candid expression, standing beside tall oak shelving while inspecting dated dispatches in natural window light); Subterranean Masonry Foreman wearing Soiled wool vest, canvas trousers, mud-splattered leather boots (Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression, turning brittle parchment edges with white cotton archival gloves under angled desk light). Lighting & atmosphere: overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "soft north-facing window daylight slanting across parchment creases and airborne archival dust motes",
+      "character_cast": [
+        {
+          "cast_id": "bricklayer",
+          "role": "Subterranean Masonry Foreman",
+          "wardrobe": "Soiled wool vest, canvas trousers, mud-splattered leather boots",
+          "appearance": "Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression",
+          "posture": "turning brittle parchment edges with white cotton archival gloves under angled desk light"
+        }
+      ],
+      "environment": "historic telegraph and dispatch office with inked ledger books, cast-iron presses, and drifting coal-smoke haze, grounded in visual context of Reclaiming the Thames Embankments \u2014 1864-1874; >50 acres \u2014 To carry the lowest northern interceptor past Westminster without tearing down historic riverside streets, Bazalgette built the Victoria, Ch",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 19.227,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "RECLAIMING THE THAMES",
+        "1864-1874; >50 ACRES"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Reclaiming the Thames Embankments \u2014 1864-1874; >50 acres \u2014 To carry the lowest northern interceptor past Westminster without tearing down historic riverside streets, Bazalgette built the Victoria, Ch. Setting: historic telegraph and dispatch office with inked ledger books, cast-iron presses, and drifting coal-smoke haze, grounded in visual context of Reclaiming the Thames Embankments \u2014 1864-1874; >50 acres \u2014 To carry the lowest northern interceptor past Westminster without tearing down historic riverside streets, Bazalgette built the Victoria, Ch. Subjects: Subterranean Masonry Foreman wearing Soiled wool vest, canvas trousers, mud-splattered leather boots (Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression, turning brittle parchment edges with white cotton archival gloves under angled desk light). Lighting & atmosphere: soft north-facing window daylight slanting across parchment creases and airborne archival dust motes, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "warm incandescent brass-lamp pool contrasting against cool twilight slate shadows",
+      "character_cast": [
+        {
+          "cast_id": "chief_engineer",
+          "role": "1858 Victorian Civil Engineer",
+          "wardrobe": "Tall wool frock coat, crisp high collar, pocket watch chain",
+          "appearance": "Mustachioed British engineer in his forties reviewing brick arch blueprints, natural skin pores, candid expression",
+          "posture": "tracing historical trade boundaries across an engraved vellum map with brass dividers"
+        },
+        {
+          "cast_id": "bricklayer",
+          "role": "Subterranean Masonry Foreman",
+          "wardrobe": "Soiled wool vest, canvas trousers, mud-splattered leather boots",
+          "appearance": "Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression",
+          "posture": "standing beside tall oak shelving while inspecting dated dispatches in natural window light"
+        }
+      ],
+      "environment": "vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of The 1866 East London Cholera Proof \u2014 July 1866; ~5,500 deaths \u2014 In July 1866, a localized cholera outbreak killed over 5,500 people exclusively in East London\u2014the single district not yet linked to Bazalge",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 18.928,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "THE 1866 EAST",
+        "JULY 1866; ~5,500 DEATHS"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: The 1866 East London Cholera Proof \u2014 July 1866; ~5,500 deaths \u2014 In July 1866, a localized cholera outbreak killed over 5,500 people exclusively in East London\u2014the single district not yet linked to Bazalge. Setting: vaulted nineteenth-century European archival library with oak reading tables, vellum maps, and brass reading lamps, grounded in visual context of The 1866 East London Cholera Proof \u2014 July 1866; ~5,500 deaths \u2014 In July 1866, a localized cholera outbreak killed over 5,500 people exclusively in East London\u2014the single district not yet linked to Bazalge. Subjects: 1858 Victorian Civil Engineer wearing Tall wool frock coat, crisp high collar, pocket watch chain (Mustachioed British engineer in his forties reviewing brick arch blueprints, natural skin pores, candid expression, tracing historical trade boundaries across an engraved vellum map with brass dividers); Subterranean Masonry Foreman wearing Soiled wool vest, canvas trousers, mud-splattered leather boots (Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression, standing beside tall oak shelving while inspecting dated dispatches in natural window light). Lighting & atmosphere: warm incandescent brass-lamp pool contrasting against cool twilight slate shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork",
+      "character_cast": [
+        {
+          "cast_id": "bricklayer",
+          "role": "Subterranean Masonry Foreman",
+          "wardrobe": "Soiled wool vest, canvas trousers, mud-splattered leather boots",
+          "appearance": "Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression",
+          "posture": "standing beside tall oak shelving while inspecting dated dispatches in natural window light"
+        }
+      ],
+      "environment": "rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of Modernizing Victorian Tunnels With the Tideway \u2014 2016-2024; 25 km tunnel \u2014 Starting construction in 2016 and completing tunneling in 2024, London\u2019s 25-kilometer Thames Tideway super-sewer relieves storm overflows fr",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 26.246,
+      "rig_type": "ancient_monument",
+      "key_labels": [
+        "MODERNIZING VICTORIAN TUNN",
+        "2016-2024; 25 KM TUNNEL"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Modernizing Victorian Tunnels With the Tideway \u2014 2016-2024; 25 km tunnel \u2014 Starting construction in 2016 and completing tunneling in 2024, London\u2019s 25-kilometer Thames Tideway super-sewer relieves storm overflows fr. Setting: rain-slicked cobblestone civic square at dusk with granite facades, iron streetlamps, and wet slate reflections, grounded in visual context of Modernizing Victorian Tunnels With the Tideway \u2014 2016-2024; 25 km tunnel \u2014 Starting construction in 2016 and completing tunneling in 2024, London\u2019s 25-kilometer Thames Tideway super-sewer relieves storm overflows fr. Subjects: Subterranean Masonry Foreman wearing Soiled wool vest, canvas trousers, mud-splattered leather boots (Sturdy Victorian tradesman in his thirties holding brass spirit level, natural skin pores, candid expression, standing beside tall oak shelving while inspecting dated dispatches in natural window light). Lighting & atmosphere: overcast maritime dusk light reflecting off rain-slicked cobblestones and weathered ironwork, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

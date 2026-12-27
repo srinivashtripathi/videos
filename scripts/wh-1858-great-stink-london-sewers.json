@@ -1,0 +1,132 @@
+{
+  "video_id": "wh-1858-great-stink-london-sewers",
+  "topic": "London 1858: How a Summer Crisis Forced Joseph Bazalgette to Engineer Modern Sewers",
+  "category": "world_history",
+  "target_duration_sec": 90,
+  "created_at": "2026-12-27T03:19:21.242Z",
+  "neutrality_required": true,
+  "verification_summary": {
+    "total_scenes": 6,
+    "verified_count": 6,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "chief_engineer",
+      "role": "1858 Victorian Civil Engineer",
+      "wardrobe": "Tall wool frock coat, crisp high collar, pocket watch chain",
+      "appearance": "Mustachioed British engineer in his forties reviewing brick arch blueprints"
+    },
+    {
+      "cast_id": "bricklayer",
+      "role": "Subterranean Masonry Foreman",
+      "wardrobe": "Soiled wool vest, canvas trousers, mud-splattered leather boots",
+      "appearance": "Sturdy Victorian tradesman in his thirties holding brass spirit level"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "London’s Rapid Growth Outpaces Medieval Drains",
+      "narration": "Between 1800 and 1858, London’s population more than doubled from roughly one million to nearly three million residents. Flush water closets became fashionable in middle-class townhouses, yet those pipes connected to overflowing brick cesspools and open street drains built to carry rainwater.",
+      "citations": [
+        {
+          "claim": "London population grew from ~1M in 1800 to nearly 3M by 1858 straining centuries-old surface drains",
+          "source": "UK Census Archives & Museum of London",
+          "date_or_metric": "1800-1858; ~1M -> ~3M"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "The Heatwave of July and August 1858",
+      "narration": "During July and August 1858, summer temperatures in London climbed past 34 degrees Celsius during a prolonged drought. Low river levels exposed wide banks of rotting organic sludge along the Thames just outside the newly built Houses of Parliament at Westminster.",
+      "citations": [
+        {
+          "claim": "In July-August 1858 (~34 C), Parliament hung lime-soaked curtains against Thames odors",
+          "source": "UK Parliamentary Archives (\"The Great Stink\", 1858)",
+          "date_or_metric": "July-Aug 1858; ~34 C"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Designing Gravity Interceptors Eastward",
+      "narration": "Starting in 1858, rather than dumping wastewater into central London where tides sloshed it back and forth, Bazalgette planned vast brick intercepting sewers running parallel to the Thames.",
+      "citations": [
+        {
+          "claim": "Five main interceptor sewers carried effluent eastward to Barking and Crossness outfalls",
+          "source": "Institution of Civil Engineers (Bazalgette Papers, 1865)",
+          "date_or_metric": "1858-1865 design; ~20 km east"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Reclaiming the Thames Embankments",
+      "narration": "To carry the lowest northern interceptor past Westminster without tearing down historic riverside streets, Bazalgette built the Victoria, Chelsea, and Albert Embankments directly into the riverbed between 1864 and 1874.",
+      "citations": [
+        {
+          "claim": "Victoria, Chelsea, and Albert Embankments built 1864-1874 housed sewers and the District Railway",
+          "source": "Historic England & Institution of Civil Engineers",
+          "date_or_metric": "1864-1874; >50 acres"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "The 1866 East London Cholera Proof",
+      "narration": "In July 1866, a localized cholera outbreak killed over 5,500 people exclusively in East London—the single district not yet linked to Bazalgette’s completed interceptors and supplied by a contaminated reservoir.",
+      "citations": [
+        {
+          "claim": "July 1866 cholera outbreak struck only East London where Bazalgette’s sewers were not yet connected",
+          "source": "UK Registrar General Report (1866) / Museum of London",
+          "date_or_metric": "July 1866; ~5,500 deaths"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 15
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "title": "Modernizing Victorian Tunnels With the Tideway",
+      "narration": "Starting construction in 2016 and completing tunneling in 2024, London’s 25-kilometer Thames Tideway super-sewer relieves storm overflows from the 1860s Victorian network. While Bazalgette’s bricks still carry daily flow smoothly, modern storm surges exceeded nineteenth-century overflow capacity dozens of times each year.",
+      "citations": [
+        {
+          "claim": "Thames Tideway 25 km super-sewer constructed 2016-2024 relieves storm overflows from the 1860s system",
+          "source": "Tideway London Project Documentation (2024)",
+          "date_or_metric": "2016-2024; 25 km tunnel"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against primary citations; explicit dates and neutral non-partisan language confirmed.",
+      "neutrality_status": "neutral_dated",
+      "estimated_duration_sec": 15
+    }
+  ]
+}
