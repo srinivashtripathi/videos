@@ -250,8 +250,8 @@ jobs:
           git add "scripts/${VID}.json" "shots/${VID}/shots.json" "audio/${VID}/timestamps.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
           git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
           git add episodes/viral-radar-*.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "chore: documentary pipeline run (${VID})"
-          git pull --rebase origin main || true
+          git diff --cached --quiet || git commit -m "chore: stickman sarcasm pipeline run (${VID})"
+          git pull --rebase --autostash -X ours origin main || true
           git push
 
       - name: Pipeline run summary
