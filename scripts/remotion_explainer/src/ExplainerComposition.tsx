@@ -2,6 +2,7 @@ import React from 'react';
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ThreeScene } from './ThreeScene';
 import { DiagramOverlay } from './DiagramOverlay';
+import { CartoonStickmanScene } from './CartoonStickmanScene';
 
 export interface WordTiming {
   word: string;
@@ -103,6 +104,59 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   const pillFont = isPortrait ? 13 : 15;
   const titleFont = isPortrait ? 23 : 28;
   const captionFont = isPortrait ? 24 : 26;
+
+  const isStickmanCartoon = String(rigType || '').startsWith('stickman_');
+  if (isStickmanCartoon) {
+    return (
+      <AbsoluteFill style={{ backgroundColor: '#cbe7f7', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
+        <CartoonStickmanScene
+          rigType={rigType}
+          title={title}
+          keyLabels={keyLabels || []}
+          metricBadge={metricBadge}
+          frame={frame}
+          fps={fps}
+          durationInFrames={durationInFrames}
+          width={width}
+          height={height}
+        />
+
+        {/* Clean cartoon-outlined kinetic captions (no dark HUD box blocking the art) */}
+        {captionWindow.items.length > 0 ? (
+          <div
+            style={{
+              position: 'absolute',
+              bottom: isPortrait ? Math.round(height * 0.14) : Math.round(height * 0.1),
+              left: Math.round(width * 0.05),
+              right: Math.round(width * 0.05),
+              display: 'flex',
+              flexWrap: 'wrap',
+              justifyContent: 'center',
+              gap: '4px 10px',
+            }}
+          >
+            {captionWindow.items.map((item, idx) => (
+              <span
+                key={idx}
+                style={{
+                  fontSize: isPortrait ? 28 : 30,
+                  fontWeight: 900,
+                  lineHeight: 1.15,
+                  color: item.active ? '#fde047' : '#ffffff',
+                  WebkitTextStroke: '2px #0f0f0f',
+                  paintOrder: 'stroke fill',
+                  textShadow: '0 3px 0 #0f0f0f, 0 5px 12px rgba(0,0,0,0.4)',
+                  transform: item.active ? 'scale(1.08)' : 'scale(1)',
+                }}
+              >
+                {item.text}
+              </span>
+            ))}
+          </div>
+        ) : null}
+      </AbsoluteFill>
+    );
+  }
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#0b101b', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
