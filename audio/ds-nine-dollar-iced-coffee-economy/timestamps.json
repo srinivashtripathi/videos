@@ -1,0 +1,1328 @@
+{
+  "video_id": "ds-nine-dollar-iced-coffee-economy",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 67.127,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/ds-nine-dollar-iced-coffee-economy/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 11.824,
+      "duration_sec": 11.824,
+      "narration": "You can't afford a house, your rent just went up, and your bank app sends you sad notifications\u2014so naturally, you buy a nine-dollar iced oat latte to feel alive.",
+      "segments": [
+        {
+          "text": "You can't afford a house, your rent just went up,",
+          "start": 0.0,
+          "end": 2.5,
+          "global_start": 0.0,
+          "global_end": 2.5
+        },
+        {
+          "text": "and your bank app sends you sad notifications.",
+          "start": 3.0,
+          "end": 5.22,
+          "global_start": 3.0,
+          "global_end": 5.22
+        },
+        {
+          "text": "So naturally, you buy a $9 iced oat latte to feel alive.",
+          "start": 6.28,
+          "end": 11.18,
+          "global_start": 6.28,
+          "global_end": 11.18
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 0.0,
+          "global_end": 0.12
+        },
+        {
+          "word": "can't",
+          "start": 0.12,
+          "end": 0.38,
+          "global_start": 0.12,
+          "global_end": 0.38
+        },
+        {
+          "word": "afford",
+          "start": 0.38,
+          "end": 0.56,
+          "global_start": 0.38,
+          "global_end": 0.56
+        },
+        {
+          "word": "a",
+          "start": 0.56,
+          "end": 0.78,
+          "global_start": 0.56,
+          "global_end": 0.78
+        },
+        {
+          "word": "house,",
+          "start": 0.78,
+          "end": 1.1,
+          "global_start": 0.78,
+          "global_end": 1.1
+        },
+        {
+          "word": "your",
+          "start": 1.54,
+          "end": 1.6,
+          "global_start": 1.54,
+          "global_end": 1.6
+        },
+        {
+          "word": "rent",
+          "start": 1.6,
+          "end": 1.82,
+          "global_start": 1.6,
+          "global_end": 1.82
+        },
+        {
+          "word": "just",
+          "start": 1.82,
+          "end": 2.12,
+          "global_start": 1.82,
+          "global_end": 2.12
+        },
+        {
+          "word": "went",
+          "start": 2.12,
+          "end": 2.3,
+          "global_start": 2.12,
+          "global_end": 2.3
+        },
+        {
+          "word": "up,",
+          "start": 2.3,
+          "end": 2.5,
+          "global_start": 2.3,
+          "global_end": 2.5
+        },
+        {
+          "word": "and",
+          "start": 3.0,
+          "end": 3.1,
+          "global_start": 3.0,
+          "global_end": 3.1
+        },
+        {
+          "word": "your",
+          "start": 3.1,
+          "end": 3.22,
+          "global_start": 3.1,
+          "global_end": 3.22
+        },
+        {
+          "word": "bank",
+          "start": 3.22,
+          "end": 3.46,
+          "global_start": 3.22,
+          "global_end": 3.46
+        },
+        {
+          "word": "app",
+          "start": 3.46,
+          "end": 3.78,
+          "global_start": 3.46,
+          "global_end": 3.78
+        },
+        {
+          "word": "sends",
+          "start": 3.78,
+          "end": 4.12,
+          "global_start": 3.78,
+          "global_end": 4.12
+        },
+        {
+          "word": "you",
+          "start": 4.12,
+          "end": 4.3,
+          "global_start": 4.12,
+          "global_end": 4.3
+        },
+        {
+          "word": "sad",
+          "start": 4.3,
+          "end": 4.6,
+          "global_start": 4.3,
+          "global_end": 4.6
+        },
+        {
+          "word": "notifications.",
+          "start": 4.6,
+          "end": 5.22,
+          "global_start": 4.6,
+          "global_end": 5.22
+        },
+        {
+          "word": "So",
+          "start": 6.28,
+          "end": 6.36,
+          "global_start": 6.28,
+          "global_end": 6.36
+        },
+        {
+          "word": "naturally,",
+          "start": 6.36,
+          "end": 6.72,
+          "global_start": 6.36,
+          "global_end": 6.72
+        },
+        {
+          "word": "you",
+          "start": 7.44,
+          "end": 7.7,
+          "global_start": 7.44,
+          "global_end": 7.7
+        },
+        {
+          "word": "buy",
+          "start": 7.7,
+          "end": 7.9,
+          "global_start": 7.7,
+          "global_end": 7.9
+        },
+        {
+          "word": "a",
+          "start": 7.9,
+          "end": 8.08,
+          "global_start": 7.9,
+          "global_end": 8.08
+        },
+        {
+          "word": "$9",
+          "start": 8.08,
+          "end": 8.42,
+          "global_start": 8.08,
+          "global_end": 8.42
+        },
+        {
+          "word": "iced",
+          "start": 8.42,
+          "end": 9.48,
+          "global_start": 8.42,
+          "global_end": 9.48
+        },
+        {
+          "word": "oat",
+          "start": 9.48,
+          "end": 9.88,
+          "global_start": 9.48,
+          "global_end": 9.88
+        },
+        {
+          "word": "latte",
+          "start": 9.88,
+          "end": 10.34,
+          "global_start": 9.88,
+          "global_end": 10.34
+        },
+        {
+          "word": "to",
+          "start": 10.34,
+          "end": 10.54,
+          "global_start": 10.34,
+          "global_end": 10.54
+        },
+        {
+          "word": "feel",
+          "start": 10.54,
+          "end": 10.74,
+          "global_start": 10.54,
+          "global_end": 10.74
+        },
+        {
+          "word": "alive.",
+          "start": 10.74,
+          "end": 11.18,
+          "global_start": 10.74,
+          "global_end": 11.18
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/ds-nine-dollar-iced-coffee-economy/scene_2.wav",
+      "start_sec": 11.824,
+      "end_sec": 22.624,
+      "duration_sec": 10.8,
+      "narration": "You tell yourself this time will be different. You drink expensive bean water, open twenty-four browser tabs, and pretend your nervous twitch is just productivity.",
+      "segments": [
+        {
+          "text": "You tell yourself this time will be different.",
+          "start": 0.0,
+          "end": 2.06,
+          "global_start": 11.824,
+          "global_end": 13.884
+        },
+        {
+          "text": "You drink expensive bean water, open 24 browser tabs,",
+          "start": 2.86,
+          "end": 6.88,
+          "global_start": 14.684,
+          "global_end": 18.704
+        },
+        {
+          "text": "and pretend your nervous twitch is just productivity.",
+          "start": 7.64,
+          "end": 9.98,
+          "global_start": 19.464,
+          "global_end": 21.804
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 11.824,
+          "global_end": 11.924
+        },
+        {
+          "word": "tell",
+          "start": 0.1,
+          "end": 0.26,
+          "global_start": 11.924,
+          "global_end": 12.084
+        },
+        {
+          "word": "yourself",
+          "start": 0.26,
+          "end": 0.74,
+          "global_start": 12.084,
+          "global_end": 12.564
+        },
+        {
+          "word": "this",
+          "start": 0.74,
+          "end": 0.96,
+          "global_start": 12.564,
+          "global_end": 12.784
+        },
+        {
+          "word": "time",
+          "start": 0.96,
+          "end": 1.32,
+          "global_start": 12.784,
+          "global_end": 13.144
+        },
+        {
+          "word": "will",
+          "start": 1.32,
+          "end": 1.54,
+          "global_start": 13.144,
+          "global_end": 13.364
+        },
+        {
+          "word": "be",
+          "start": 1.54,
+          "end": 1.68,
+          "global_start": 13.364,
+          "global_end": 13.504
+        },
+        {
+          "word": "different.",
+          "start": 1.68,
+          "end": 2.06,
+          "global_start": 13.504,
+          "global_end": 13.884
+        },
+        {
+          "word": "You",
+          "start": 2.86,
+          "end": 2.92,
+          "global_start": 14.684,
+          "global_end": 14.744
+        },
+        {
+          "word": "drink",
+          "start": 2.92,
+          "end": 3.1,
+          "global_start": 14.744,
+          "global_end": 14.924
+        },
+        {
+          "word": "expensive",
+          "start": 3.1,
+          "end": 3.7,
+          "global_start": 14.924,
+          "global_end": 15.524
+        },
+        {
+          "word": "bean",
+          "start": 3.7,
+          "end": 4.12,
+          "global_start": 15.524,
+          "global_end": 15.944
+        },
+        {
+          "word": "water,",
+          "start": 4.12,
+          "end": 4.56,
+          "global_start": 15.944,
+          "global_end": 16.384
+        },
+        {
+          "word": "open",
+          "start": 5.06,
+          "end": 5.38,
+          "global_start": 16.884,
+          "global_end": 17.204
+        },
+        {
+          "word": "24",
+          "start": 5.38,
+          "end": 5.84,
+          "global_start": 17.204,
+          "global_end": 17.664
+        },
+        {
+          "word": "browser",
+          "start": 5.84,
+          "end": 6.42,
+          "global_start": 17.664,
+          "global_end": 18.244
+        },
+        {
+          "word": "tabs,",
+          "start": 6.42,
+          "end": 6.88,
+          "global_start": 18.244,
+          "global_end": 18.704
+        },
+        {
+          "word": "and",
+          "start": 7.64,
+          "end": 7.7,
+          "global_start": 19.464,
+          "global_end": 19.524
+        },
+        {
+          "word": "pretend",
+          "start": 7.7,
+          "end": 7.98,
+          "global_start": 19.524,
+          "global_end": 19.804
+        },
+        {
+          "word": "your",
+          "start": 7.98,
+          "end": 8.32,
+          "global_start": 19.804,
+          "global_end": 20.144
+        },
+        {
+          "word": "nervous",
+          "start": 8.32,
+          "end": 8.66,
+          "global_start": 20.144,
+          "global_end": 20.484
+        },
+        {
+          "word": "twitch",
+          "start": 8.66,
+          "end": 9.0,
+          "global_start": 20.484,
+          "global_end": 20.824
+        },
+        {
+          "word": "is",
+          "start": 9.0,
+          "end": 9.32,
+          "global_start": 20.824,
+          "global_end": 21.144
+        },
+        {
+          "word": "just",
+          "start": 9.32,
+          "end": 9.56,
+          "global_start": 21.144,
+          "global_end": 21.384
+        },
+        {
+          "word": "productivity.",
+          "start": 9.56,
+          "end": 9.98,
+          "global_start": 21.384,
+          "global_end": 21.804
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/ds-nine-dollar-iced-coffee-economy/scene_3.wav",
+      "start_sec": 22.624,
+      "end_sec": 34.811,
+      "duration_sec": 12.187,
+      "narration": "Then reality kicks in. The simple five-minute plan mutates into a three-hour endurance test powered entirely by passive-aggressive sighs and questionable coping mechanisms.",
+      "segments": [
+        {
+          "text": "then reality kicks in.",
+          "start": 0.0,
+          "end": 1.28,
+          "global_start": 22.624,
+          "global_end": 23.904
+        },
+        {
+          "text": "The simple five minute plan mutates into a three hour endurance test powered entirely",
+          "start": 2.06,
+          "end": 7.46,
+          "global_start": 24.684,
+          "global_end": 30.084
+        },
+        {
+          "text": "by passive aggressive size and questionable coping mechanisms.",
+          "start": 7.46,
+          "end": 11.5,
+          "global_start": 30.084,
+          "global_end": 34.124
+        }
+      ],
+      "words": [
+        {
+          "word": "then",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 22.624,
+          "global_end": 22.784
+        },
+        {
+          "word": "reality",
+          "start": 0.16,
+          "end": 0.5,
+          "global_start": 22.784,
+          "global_end": 23.124
+        },
+        {
+          "word": "kicks",
+          "start": 0.5,
+          "end": 0.92,
+          "global_start": 23.124,
+          "global_end": 23.544
+        },
+        {
+          "word": "in.",
+          "start": 0.92,
+          "end": 1.28,
+          "global_start": 23.544,
+          "global_end": 23.904
+        },
+        {
+          "word": "The",
+          "start": 2.06,
+          "end": 2.08,
+          "global_start": 24.684,
+          "global_end": 24.704
+        },
+        {
+          "word": "simple",
+          "start": 2.08,
+          "end": 2.34,
+          "global_start": 24.704,
+          "global_end": 24.964
+        },
+        {
+          "word": "five",
+          "start": 2.34,
+          "end": 2.72,
+          "global_start": 24.964,
+          "global_end": 25.344
+        },
+        {
+          "word": "minute",
+          "start": 2.72,
+          "end": 3.04,
+          "global_start": 25.344,
+          "global_end": 25.664
+        },
+        {
+          "word": "plan",
+          "start": 3.04,
+          "end": 3.5,
+          "global_start": 25.664,
+          "global_end": 26.124
+        },
+        {
+          "word": "mutates",
+          "start": 3.5,
+          "end": 4.1,
+          "global_start": 26.124,
+          "global_end": 26.724
+        },
+        {
+          "word": "into",
+          "start": 4.1,
+          "end": 4.44,
+          "global_start": 26.724,
+          "global_end": 27.064
+        },
+        {
+          "word": "a",
+          "start": 4.44,
+          "end": 4.58,
+          "global_start": 27.064,
+          "global_end": 27.204
+        },
+        {
+          "word": "three",
+          "start": 4.58,
+          "end": 4.82,
+          "global_start": 27.204,
+          "global_end": 27.444
+        },
+        {
+          "word": "hour",
+          "start": 4.82,
+          "end": 5.32,
+          "global_start": 27.444,
+          "global_end": 27.944
+        },
+        {
+          "word": "endurance",
+          "start": 5.32,
+          "end": 5.6,
+          "global_start": 27.944,
+          "global_end": 28.224
+        },
+        {
+          "word": "test",
+          "start": 5.6,
+          "end": 6.36,
+          "global_start": 28.224,
+          "global_end": 28.984
+        },
+        {
+          "word": "powered",
+          "start": 6.36,
+          "end": 7.04,
+          "global_start": 28.984,
+          "global_end": 29.664
+        },
+        {
+          "word": "entirely",
+          "start": 7.04,
+          "end": 7.46,
+          "global_start": 29.664,
+          "global_end": 30.084
+        },
+        {
+          "word": "by",
+          "start": 7.46,
+          "end": 8.02,
+          "global_start": 30.084,
+          "global_end": 30.644
+        },
+        {
+          "word": "passive",
+          "start": 8.02,
+          "end": 8.46,
+          "global_start": 30.644,
+          "global_end": 31.084
+        },
+        {
+          "word": "aggressive",
+          "start": 8.46,
+          "end": 8.74,
+          "global_start": 31.084,
+          "global_end": 31.364
+        },
+        {
+          "word": "size",
+          "start": 8.74,
+          "end": 9.36,
+          "global_start": 31.364,
+          "global_end": 31.984
+        },
+        {
+          "word": "and",
+          "start": 9.36,
+          "end": 9.96,
+          "global_start": 31.984,
+          "global_end": 32.584
+        },
+        {
+          "word": "questionable",
+          "start": 9.96,
+          "end": 10.36,
+          "global_start": 32.584,
+          "global_end": 32.984
+        },
+        {
+          "word": "coping",
+          "start": 10.36,
+          "end": 10.86,
+          "global_start": 32.984,
+          "global_end": 33.484
+        },
+        {
+          "word": "mechanisms.",
+          "start": 10.86,
+          "end": 11.5,
+          "global_start": 33.484,
+          "global_end": 34.124
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/ds-nine-dollar-iced-coffee-economy/scene_4.wav",
+      "start_sec": 34.811,
+      "end_sec": 45.697,
+      "duration_sec": 10.886,
+      "narration": "Meanwhile, someone on the internet calls this a mindset opportunity, right before selling you a forty-nine dollar PDF on how to breathe properly while panicking.",
+      "segments": [
+        {
+          "text": "Meanwhile, someone on the internet calls this a mindset opportunity, right before selling",
+          "start": 0.0,
+          "end": 5.52,
+          "global_start": 34.811,
+          "global_end": 40.331
+        },
+        {
+          "text": "you a $49 PDF on how to breathe properly while panicking.",
+          "start": 5.52,
+          "end": 10.44,
+          "global_start": 40.331,
+          "global_end": 45.251
+        }
+      ],
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 34.811,
+          "global_end": 35.051
+        },
+        {
+          "word": "someone",
+          "start": 0.76,
+          "end": 1.1,
+          "global_start": 35.571,
+          "global_end": 35.911
+        },
+        {
+          "word": "on",
+          "start": 1.1,
+          "end": 1.38,
+          "global_start": 35.911,
+          "global_end": 36.191
+        },
+        {
+          "word": "the",
+          "start": 1.38,
+          "end": 1.5,
+          "global_start": 36.191,
+          "global_end": 36.311
+        },
+        {
+          "word": "internet",
+          "start": 1.5,
+          "end": 1.82,
+          "global_start": 36.311,
+          "global_end": 36.631
+        },
+        {
+          "word": "calls",
+          "start": 1.82,
+          "end": 2.28,
+          "global_start": 36.631,
+          "global_end": 37.091
+        },
+        {
+          "word": "this",
+          "start": 2.28,
+          "end": 2.58,
+          "global_start": 37.091,
+          "global_end": 37.391
+        },
+        {
+          "word": "a",
+          "start": 2.58,
+          "end": 2.72,
+          "global_start": 37.391,
+          "global_end": 37.531
+        },
+        {
+          "word": "mindset",
+          "start": 2.72,
+          "end": 3.1,
+          "global_start": 37.531,
+          "global_end": 37.911
+        },
+        {
+          "word": "opportunity,",
+          "start": 3.1,
+          "end": 3.82,
+          "global_start": 37.911,
+          "global_end": 38.631
+        },
+        {
+          "word": "right",
+          "start": 4.62,
+          "end": 4.74,
+          "global_start": 39.431,
+          "global_end": 39.551
+        },
+        {
+          "word": "before",
+          "start": 4.74,
+          "end": 5.02,
+          "global_start": 39.551,
+          "global_end": 39.831
+        },
+        {
+          "word": "selling",
+          "start": 5.02,
+          "end": 5.52,
+          "global_start": 39.831,
+          "global_end": 40.331
+        },
+        {
+          "word": "you",
+          "start": 5.52,
+          "end": 5.8,
+          "global_start": 40.331,
+          "global_end": 40.611
+        },
+        {
+          "word": "a",
+          "start": 5.8,
+          "end": 6.06,
+          "global_start": 40.611,
+          "global_end": 40.871
+        },
+        {
+          "word": "$49",
+          "start": 6.06,
+          "end": 6.82,
+          "global_start": 40.871,
+          "global_end": 41.631
+        },
+        {
+          "word": "PDF",
+          "start": 6.82,
+          "end": 7.46,
+          "global_start": 41.631,
+          "global_end": 42.271
+        },
+        {
+          "word": "on",
+          "start": 7.46,
+          "end": 8.42,
+          "global_start": 42.271,
+          "global_end": 43.231
+        },
+        {
+          "word": "how",
+          "start": 8.42,
+          "end": 8.6,
+          "global_start": 43.231,
+          "global_end": 43.411
+        },
+        {
+          "word": "to",
+          "start": 8.6,
+          "end": 8.74,
+          "global_start": 43.411,
+          "global_end": 43.551
+        },
+        {
+          "word": "breathe",
+          "start": 8.74,
+          "end": 8.98,
+          "global_start": 43.551,
+          "global_end": 43.791
+        },
+        {
+          "word": "properly",
+          "start": 8.98,
+          "end": 9.52,
+          "global_start": 43.791,
+          "global_end": 44.331
+        },
+        {
+          "word": "while",
+          "start": 9.52,
+          "end": 9.88,
+          "global_start": 44.331,
+          "global_end": 44.691
+        },
+        {
+          "word": "panicking.",
+          "start": 9.88,
+          "end": 10.44,
+          "global_start": 44.691,
+          "global_end": 45.251
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/ds-nine-dollar-iced-coffee-economy/scene_5.wav",
+      "start_sec": 45.697,
+      "end_sec": 55.303,
+      "duration_sec": 9.606,
+      "narration": "So here you are: tired, slightly poorer, and nodding politely at the chaos. Don't worry though\u2014tomorrow you get to do the exact same thing again.",
+      "segments": [
+        {
+          "text": "So here you are, tired, slightly poorer and nodding politely at the chaos.",
+          "start": 0.0,
+          "end": 4.68,
+          "global_start": 45.697,
+          "global_end": 50.377
+        },
+        {
+          "text": "Don't worry though, tomorrow you get to do the exact same thing again.",
+          "start": 5.58,
+          "end": 9.12,
+          "global_start": 51.277,
+          "global_end": 54.817
+        }
+      ],
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 45.697,
+          "global_end": 45.877
+        },
+        {
+          "word": "here",
+          "start": 0.18,
+          "end": 0.44,
+          "global_start": 45.877,
+          "global_end": 46.137
+        },
+        {
+          "word": "you",
+          "start": 0.44,
+          "end": 0.66,
+          "global_start": 46.137,
+          "global_end": 46.357
+        },
+        {
+          "word": "are,",
+          "start": 0.66,
+          "end": 0.92,
+          "global_start": 46.357,
+          "global_end": 46.617
+        },
+        {
+          "word": "tired,",
+          "start": 1.26,
+          "end": 1.7,
+          "global_start": 46.957,
+          "global_end": 47.397
+        },
+        {
+          "word": "slightly",
+          "start": 2.12,
+          "end": 2.32,
+          "global_start": 47.817,
+          "global_end": 48.017
+        },
+        {
+          "word": "poorer",
+          "start": 2.32,
+          "end": 2.86,
+          "global_start": 48.017,
+          "global_end": 48.557
+        },
+        {
+          "word": "and",
+          "start": 2.86,
+          "end": 3.2,
+          "global_start": 48.557,
+          "global_end": 48.897
+        },
+        {
+          "word": "nodding",
+          "start": 3.2,
+          "end": 3.46,
+          "global_start": 48.897,
+          "global_end": 49.157
+        },
+        {
+          "word": "politely",
+          "start": 3.46,
+          "end": 3.8,
+          "global_start": 49.157,
+          "global_end": 49.497
+        },
+        {
+          "word": "at",
+          "start": 3.8,
+          "end": 4.3,
+          "global_start": 49.497,
+          "global_end": 49.997
+        },
+        {
+          "word": "the",
+          "start": 4.3,
+          "end": 4.36,
+          "global_start": 49.997,
+          "global_end": 50.057
+        },
+        {
+          "word": "chaos.",
+          "start": 4.36,
+          "end": 4.68,
+          "global_start": 50.057,
+          "global_end": 50.377
+        },
+        {
+          "word": "Don't",
+          "start": 5.58,
+          "end": 5.76,
+          "global_start": 51.277,
+          "global_end": 51.457
+        },
+        {
+          "word": "worry",
+          "start": 5.76,
+          "end": 5.96,
+          "global_start": 51.457,
+          "global_end": 51.657
+        },
+        {
+          "word": "though,",
+          "start": 5.96,
+          "end": 6.24,
+          "global_start": 51.657,
+          "global_end": 51.937
+        },
+        {
+          "word": "tomorrow",
+          "start": 6.52,
+          "end": 6.72,
+          "global_start": 52.217,
+          "global_end": 52.417
+        },
+        {
+          "word": "you",
+          "start": 6.72,
+          "end": 7.2,
+          "global_start": 52.417,
+          "global_end": 52.897
+        },
+        {
+          "word": "get",
+          "start": 7.2,
+          "end": 7.36,
+          "global_start": 52.897,
+          "global_end": 53.057
+        },
+        {
+          "word": "to",
+          "start": 7.36,
+          "end": 7.48,
+          "global_start": 53.057,
+          "global_end": 53.177
+        },
+        {
+          "word": "do",
+          "start": 7.48,
+          "end": 7.62,
+          "global_start": 53.177,
+          "global_end": 53.317
+        },
+        {
+          "word": "the",
+          "start": 7.62,
+          "end": 7.78,
+          "global_start": 53.317,
+          "global_end": 53.477
+        },
+        {
+          "word": "exact",
+          "start": 7.78,
+          "end": 8.0,
+          "global_start": 53.477,
+          "global_end": 53.697
+        },
+        {
+          "word": "same",
+          "start": 8.0,
+          "end": 8.5,
+          "global_start": 53.697,
+          "global_end": 54.197
+        },
+        {
+          "word": "thing",
+          "start": 8.5,
+          "end": 8.86,
+          "global_start": 54.197,
+          "global_end": 54.557
+        },
+        {
+          "word": "again.",
+          "start": 8.86,
+          "end": 9.12,
+          "global_start": 54.557,
+          "global_end": 54.817
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/ds-nine-dollar-iced-coffee-economy/scene_6.wav",
+      "start_sec": 55.303,
+      "end_sec": 67.127,
+      "duration_sec": 11.824,
+      "narration": "You can't afford a house, your rent just went up, and your bank app sends you sad notifications\u2014so naturally, you buy a nine-dollar iced oat latte to feel alive.",
+      "segments": [
+        {
+          "text": "You can't afford a house, your rent just went up,",
+          "start": 0.0,
+          "end": 2.5,
+          "global_start": 55.303,
+          "global_end": 57.803
+        },
+        {
+          "text": "and your bank app sends you sad notifications.",
+          "start": 3.0,
+          "end": 5.22,
+          "global_start": 58.303,
+          "global_end": 60.523
+        },
+        {
+          "text": "So naturally, you buy a $9 iced oat latte to feel alive.",
+          "start": 6.28,
+          "end": 11.18,
+          "global_start": 61.583,
+          "global_end": 66.483
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 55.303,
+          "global_end": 55.423
+        },
+        {
+          "word": "can't",
+          "start": 0.12,
+          "end": 0.38,
+          "global_start": 55.423,
+          "global_end": 55.683
+        },
+        {
+          "word": "afford",
+          "start": 0.38,
+          "end": 0.56,
+          "global_start": 55.683,
+          "global_end": 55.863
+        },
+        {
+          "word": "a",
+          "start": 0.56,
+          "end": 0.78,
+          "global_start": 55.863,
+          "global_end": 56.083
+        },
+        {
+          "word": "house,",
+          "start": 0.78,
+          "end": 1.1,
+          "global_start": 56.083,
+          "global_end": 56.403
+        },
+        {
+          "word": "your",
+          "start": 1.54,
+          "end": 1.6,
+          "global_start": 56.843,
+          "global_end": 56.903
+        },
+        {
+          "word": "rent",
+          "start": 1.6,
+          "end": 1.82,
+          "global_start": 56.903,
+          "global_end": 57.123
+        },
+        {
+          "word": "just",
+          "start": 1.82,
+          "end": 2.12,
+          "global_start": 57.123,
+          "global_end": 57.423
+        },
+        {
+          "word": "went",
+          "start": 2.12,
+          "end": 2.3,
+          "global_start": 57.423,
+          "global_end": 57.603
+        },
+        {
+          "word": "up,",
+          "start": 2.3,
+          "end": 2.5,
+          "global_start": 57.603,
+          "global_end": 57.803
+        },
+        {
+          "word": "and",
+          "start": 3.0,
+          "end": 3.1,
+          "global_start": 58.303,
+          "global_end": 58.403
+        },
+        {
+          "word": "your",
+          "start": 3.1,
+          "end": 3.22,
+          "global_start": 58.403,
+          "global_end": 58.523
+        },
+        {
+          "word": "bank",
+          "start": 3.22,
+          "end": 3.46,
+          "global_start": 58.523,
+          "global_end": 58.763
+        },
+        {
+          "word": "app",
+          "start": 3.46,
+          "end": 3.78,
+          "global_start": 58.763,
+          "global_end": 59.083
+        },
+        {
+          "word": "sends",
+          "start": 3.78,
+          "end": 4.12,
+          "global_start": 59.083,
+          "global_end": 59.423
+        },
+        {
+          "word": "you",
+          "start": 4.12,
+          "end": 4.3,
+          "global_start": 59.423,
+          "global_end": 59.603
+        },
+        {
+          "word": "sad",
+          "start": 4.3,
+          "end": 4.6,
+          "global_start": 59.603,
+          "global_end": 59.903
+        },
+        {
+          "word": "notifications.",
+          "start": 4.6,
+          "end": 5.22,
+          "global_start": 59.903,
+          "global_end": 60.523
+        },
+        {
+          "word": "So",
+          "start": 6.28,
+          "end": 6.36,
+          "global_start": 61.583,
+          "global_end": 61.663
+        },
+        {
+          "word": "naturally,",
+          "start": 6.36,
+          "end": 6.72,
+          "global_start": 61.663,
+          "global_end": 62.023
+        },
+        {
+          "word": "you",
+          "start": 7.44,
+          "end": 7.7,
+          "global_start": 62.743,
+          "global_end": 63.003
+        },
+        {
+          "word": "buy",
+          "start": 7.7,
+          "end": 7.9,
+          "global_start": 63.003,
+          "global_end": 63.203
+        },
+        {
+          "word": "a",
+          "start": 7.9,
+          "end": 8.08,
+          "global_start": 63.203,
+          "global_end": 63.383
+        },
+        {
+          "word": "$9",
+          "start": 8.08,
+          "end": 8.42,
+          "global_start": 63.383,
+          "global_end": 63.723
+        },
+        {
+          "word": "iced",
+          "start": 8.42,
+          "end": 9.48,
+          "global_start": 63.723,
+          "global_end": 64.783
+        },
+        {
+          "word": "oat",
+          "start": 9.48,
+          "end": 9.88,
+          "global_start": 64.783,
+          "global_end": 65.183
+        },
+        {
+          "word": "latte",
+          "start": 9.88,
+          "end": 10.34,
+          "global_start": 65.183,
+          "global_end": 65.643
+        },
+        {
+          "word": "to",
+          "start": 10.34,
+          "end": 10.54,
+          "global_start": 65.643,
+          "global_end": 65.843
+        },
+        {
+          "word": "feel",
+          "start": 10.54,
+          "end": 10.74,
+          "global_start": 65.843,
+          "global_end": 66.043
+        },
+        {
+          "word": "alive.",
+          "start": 10.74,
+          "end": 11.18,
+          "global_start": 66.043,
+          "global_end": 66.483
+        }
+      ]
+    }
+  ]
+}

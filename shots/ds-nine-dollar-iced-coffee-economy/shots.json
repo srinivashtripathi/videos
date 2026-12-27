@@ -1,0 +1,226 @@
+{
+  "video_id": "ds-nine-dollar-iced-coffee-economy",
+  "aspect_ratio": "9:16",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "Overcast pre-rain morning daylight raking through a rain-slicked shop window, soft grey key with cool bounce off wet asphalt, single warm tungsten pendant inside the cafe creating a faint amber pool, natural falloff and physically accurate soft shadows",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Vertical 9:16 framing of a cramped corner cafe interior: scuffed oak counter with ring stains, chipped enamel menu board, oxidized brass tip jar, condensation-fogged glass, wet pavement reflected outside, airborne dust motes in the window light, faint steam from an espresso wand",
+      "motion_prompt": "Slow 24mm push-in from the doorway toward the counter; the stick figure stands motionless, cup lifted halfway, eyes fixed past the lens; scarf edge trembles slightly from a passing draft; dust drifts through the light shaft",
+      "duration_sec": 11.824,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "THE SETUP NOBODY",
+        "HOPE: 100% -> 4%"
+      ],
+      "visual_prompt": "Photorealistic vertical documentary frame, shot on full-frame with 24mm at f/2.8, ISO 800, natural grain, real-world surface textures: wet limestone sill, oxidized brass, thermal receipt paper fibers, wool weave, condensation beading on plastic; matte charcoal figure with visible pigment grain and no waxy skin texture; candid blank expression, physically accurate contact shadows under the cup, muted desaturated palette with one warm highlight, natural skin pores, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "Cold blue-white laptop glow as primary source with a hard-edged phone screen fill from camera left, warm cafe practicals reduced to soft bokeh discs behind, deep shadow rolloff, specular highlights tracking real condensation droplets",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Vertical 9:16 macro insert of a battered laptop trackpad and keyboard with shiny worn WASD keys, dust packed in the seams, twenty-four overlapping browser tabs rendered as tiny unreadable slivers, coffee condensation pooling on scratched aluminum, crumbs and a frayed USB cable",
+      "motion_prompt": "Slow rack across the desk surface from the sweating cup to the glowing screen; a single condensation droplet slides down the plastic and breaks surface tension; pen taps once and stops; the stick figure's finger twitches involuntarily",
+      "duration_sec": 10.8,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "PHASE ONE DENIAL",
+        "CAFFEINE: 400 MG"
+      ],
+      "visual_prompt": "Photorealistic 85mm macro at f/4, focus plane razor thin across the aluminum grain and key legends, ISO 1600, shallow depth with honest bokeh; real textures of anodized metal micro-scratches, paper fiber, dried coffee ring, skin-like pores on the figure's chalky surface; cool screen light with accurate color spill, natural sensor noise, documentary stillness, authentic fabric weave, physically accurate shadows, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 35,
+      "lighting": "Late-afternoon side light through half-closed venetian blinds striping the desk, dust-charged air catching hard beams, cool skylight fill from above, long physically accurate shadow bars across scattered paper",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "Vertical 9:16 overhead-tilted view of a cluttered desk: peeling laminate edge, coffee rings, torn notepad with pencil indentations, tangled charging cable, dust bunnies under a monitor bezel, blinds shadow falling across a scuffed floor of worn concrete tile",
+      "motion_prompt": "Slight dutch tilt drift of a few degrees while the camera holds high; the figure's head drops a fraction with a slow sigh, shoulders sinking; dust swirls through the blind stripes; the clock's second hand ticks",
+      "duration_sec": 12.187,
+      "rig_type": "stickman_desk_burnout",
+      "key_labels": [
+        "THE PLOT TWIST",
+        "0% SURPRISED"
+      ],
+      "visual_prompt": "Photorealistic 35mm at f/5.6, ISO 640, natural grain, real textures of peeling laminate, oxidized brass patina, pencil graphite dust, concrete tile grit; matte charcoal figure with visible dry-stick grain and no waxy skin texture; hard directional light with accurate shadow geometry, muted earth palette, candid exhausted posture, natural skin pores, authentic fabric weave",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "Warm desk lamp key from frame right with a hard falloff, cool window fill from behind creating rim separation, printed page catching a soft specular sheen, dust visible in the lamp cone",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Vertical 9:16 over-the-shoulder framing across a shared desk: stacked printouts, a cracked tablet propped on a stack of books, oxidized brass lamp arm, corkboard with curling pins, dust on the monitor bezel, wall texture of hand-troweled plaster",
+      "motion_prompt": "Camera creeps forward over the exhausted figure's shoulder as the optimistic figure jabs the pie chart printout toward lens; paper flexes and flutters; the tie knot shifts; the exhausted figure's head rotates two degrees in flat refusal",
+      "duration_sec": 10.886,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "PEAK MODERN ABSURDITY",
+        "$49 BREATHING PDF"
+      ],
+      "visual_prompt": "Photorealistic 50mm at f/2.0, ISO 500, shallow focus on the printout ink and tie weave, background falling into honest softness; real textures of coarse polyester weave, laminated card edge chips, plaster wall grain, paper fiber; matte charcoal figures with dry-stick pigment grain, no waxy skin texture; warm-cool split lighting with accurate shadow direction, candid deadpan reaction, natural skin pores, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "Late-day interior with a single tall window as soft key, dust-charged air diffusing the beam, dim corridor falloff behind, cool ambient bounce from a scuffed floor, gentle physically accurate shadow gradient across the figure",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Vertical 9:16 corridor of a shared office building: scuffed rubber flooring, hand-troweled painted drywall with roller marks, dented metal door frame, flickering fluorescent tube with a visible filament hum pattern, dust on the baseboard, rain-streaked window at the far end",
+      "motion_prompt": "Steady lateral dolly tracking alongside the walking figure at chest height, background parallaxing past; the figure nods once, slowly, without stopping; crushed cup flexes in the grip; scarf tail swings with the stride",
+      "duration_sec": 9.606,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "THE DEADPAN ACCEPTANCE",
+        "REPEAT TOMORROW"
+      ],
+      "visual_prompt": "Photorealistic 35mm at f/2.8, ISO 1250, natural grain, real textures of rubber floor scuffing, drywall roller texture, dented painted steel, faux-leather wallet cracking; matte charcoal figure with visible dry-stick grain and no waxy skin texture; soft window key with accurate contact shadows, desaturated neutral palette, candid resigned posture, natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 85,
+      "lighting": "Early morning low sun through a dusty blind, hard warm shaft crossing the desk, deep cool shadow on the far wall, dust motes lit in the beam, physically accurate hard-edged shadow of a wall calendar",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "Vertical 9:16 cutaway of a peeling paper wall calendar with dog-eared corners and ballpoint circles on tomorrow's date, thumbtack with oxidized head, plaster wall grain, dust on the sill, a second identical receipt beside the first",
+      "motion_prompt": "Focus pulls from the creased receipt in the foreground to the calendar date behind; the optimistic figure drifts into legibility in the background; dust rotates slowly through the sun shaft; nothing else moves",
+      "duration_sec": 11.824,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "THE SETUP NOBODY",
+        "HOPE: 100% -> 4%"
+      ],
+      "visual_prompt": "Photorealistic 85mm at f/2.0, ISO 400, razor-thin focus plane resolving paper fiber and ballpoint ink indentation, background compressing into soft honest bokeh; real textures of peeling calendar paper, plaster grain, oxidized brass, dried coffee residue; matte charcoal figures with dry-stick pigment grain, no waxy skin texture; hard warm shaft with accurate shadow edges, muted palette, documentary restraint, natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
