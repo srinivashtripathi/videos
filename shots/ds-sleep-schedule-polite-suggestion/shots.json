@@ -1,0 +1,233 @@
+{
+  "video_id": "ds-sleep-schedule-polite-suggestion",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Setup Nobody Asked For \u2014 HOPE: 100% -> 4% \u2014 All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 9.99,
+      "rig_type": "stickman_street_commute",
+      "key_labels": [
+        "THE SETUP NOBODY",
+        "HOPE: 100% -> 4%"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Setup Nobody Asked For \u2014 HOPE: 100% -> 4% \u2014 All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Setup Nobody Asked For \u2014 HOPE: 100% -> 4% \u2014 All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014. Subjects: Exhausted 3D Stickman wearing Minimalist charcoal-ink 3D stick figure with oversized tired eyes (3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Phase One: Denial and Caffeine \u2014 CAFFEINE: 400 MG \u2014 You tell yourself this time will be different",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 10.8,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "PHASE ONE DENIAL",
+        "CAFFEINE: 400 MG"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Phase One: Denial and Caffeine \u2014 CAFFEINE: 400 MG \u2014 You tell yourself this time will be different. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Phase One: Denial and Caffeine \u2014 CAFFEINE: 400 MG \u2014 You tell yourself this time will be different. Subjects: Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of The Plot Twist Nobody Surprised By \u2014 0% SURPRISED \u2014 Then reality kicks in",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 12.187,
+      "rig_type": "stickman_desk_burnout",
+      "key_labels": [
+        "THE PLOT TWIST",
+        "0% SURPRISED"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: The Plot Twist Nobody Surprised By \u2014 0% SURPRISED \u2014 Then reality kicks in. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of The Plot Twist Nobody Surprised By \u2014 0% SURPRISED \u2014 Then reality kicks in. Subjects: Exhausted 3D Stickman wearing Minimalist charcoal-ink 3D stick figure with oversized tired eyes (3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Peak Modern Absurdity \u2014 $49 BREATHING PDF \u2014 Meanwhile, someone on the internet calls this a mindset opportunity, right before selling you a forty-nine dollar PDF on how to breathe prop",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 10.886,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "PEAK MODERN ABSURDITY",
+        "$49 BREATHING PDF"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Peak Modern Absurdity \u2014 $49 BREATHING PDF \u2014 Meanwhile, someone on the internet calls this a mindset opportunity, right before selling you a forty-nine dollar PDF on how to breathe prop. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Peak Modern Absurdity \u2014 $49 BREATHING PDF \u2014 Meanwhile, someone on the internet calls this a mindset opportunity, right before selling you a forty-nine dollar PDF on how to breathe prop. Subjects: Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Deadpan Acceptance \u2014 REPEAT TOMORROW \u2014 So here you are: tired, slightly poorer, and nodding politely at the chaos",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 9.606,
+      "rig_type": "stickman_wallet_cry",
+      "key_labels": [
+        "THE DEADPAN ACCEPTANCE",
+        "REPEAT TOMORROW"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: The Deadpan Acceptance \u2014 REPEAT TOMORROW \u2014 So here you are: tired, slightly poorer, and nodding politely at the chaos. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Deadpan Acceptance \u2014 REPEAT TOMORROW \u2014 So here you are: tired, slightly poorer, and nodding politely at the chaos. Subjects: Exhausted 3D Stickman wearing Minimalist charcoal-ink 3D stick figure with oversized tired eyes (3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of The Setup Nobody Asked For \u2014 HOPE: 100% -> 4% \u2014 All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 9.99,
+      "rig_type": "stickman_street_commute",
+      "key_labels": [
+        "THE SETUP NOBODY",
+        "HOPE: 100% -> 4%"
+      ],
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Setup Nobody Asked For \u2014 HOPE: 100% -> 4% \u2014 All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of The Setup Nobody Asked For \u2014 HOPE: 100% -> 4% \u2014 All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014. Subjects: Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

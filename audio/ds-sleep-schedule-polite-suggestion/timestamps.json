@@ -1,0 +1,1258 @@
+{
+  "video_id": "ds-sleep-schedule-polite-suggestion",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 63.459,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/ds-sleep-schedule-polite-suggestion/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 9.99,
+      "duration_sec": 9.99,
+      "narration": "All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014.",
+      "segments": [
+        {
+          "text": "All day long you wanted a nap, and the second your head hits the pillow at 11 p.m.",
+          "start": 0.0,
+          "end": 5.04,
+          "global_start": 0.0,
+          "global_end": 5.04
+        },
+        {
+          "text": "Your brain opens 37 tabs from 2014.",
+          "start": 5.58,
+          "end": 9.26,
+          "global_start": 5.58,
+          "global_end": 9.26
+        }
+      ],
+      "words": [
+        {
+          "word": "All",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 0.0,
+          "global_end": 0.18
+        },
+        {
+          "word": "day",
+          "start": 0.18,
+          "end": 0.38,
+          "global_start": 0.18,
+          "global_end": 0.38
+        },
+        {
+          "word": "long",
+          "start": 0.38,
+          "end": 0.72,
+          "global_start": 0.38,
+          "global_end": 0.72
+        },
+        {
+          "word": "you",
+          "start": 0.72,
+          "end": 0.96,
+          "global_start": 0.72,
+          "global_end": 0.96
+        },
+        {
+          "word": "wanted",
+          "start": 0.96,
+          "end": 1.2,
+          "global_start": 0.96,
+          "global_end": 1.2
+        },
+        {
+          "word": "a",
+          "start": 1.2,
+          "end": 1.38,
+          "global_start": 1.2,
+          "global_end": 1.38
+        },
+        {
+          "word": "nap,",
+          "start": 1.38,
+          "end": 1.6,
+          "global_start": 1.38,
+          "global_end": 1.6
+        },
+        {
+          "word": "and",
+          "start": 2.2,
+          "end": 2.24,
+          "global_start": 2.2,
+          "global_end": 2.24
+        },
+        {
+          "word": "the",
+          "start": 2.24,
+          "end": 2.34,
+          "global_start": 2.24,
+          "global_end": 2.34
+        },
+        {
+          "word": "second",
+          "start": 2.34,
+          "end": 2.6,
+          "global_start": 2.34,
+          "global_end": 2.6
+        },
+        {
+          "word": "your",
+          "start": 2.6,
+          "end": 2.8,
+          "global_start": 2.6,
+          "global_end": 2.8
+        },
+        {
+          "word": "head",
+          "start": 2.8,
+          "end": 3.06,
+          "global_start": 2.8,
+          "global_end": 3.06
+        },
+        {
+          "word": "hits",
+          "start": 3.06,
+          "end": 3.36,
+          "global_start": 3.06,
+          "global_end": 3.36
+        },
+        {
+          "word": "the",
+          "start": 3.36,
+          "end": 3.5,
+          "global_start": 3.36,
+          "global_end": 3.5
+        },
+        {
+          "word": "pillow",
+          "start": 3.5,
+          "end": 3.74,
+          "global_start": 3.5,
+          "global_end": 3.74
+        },
+        {
+          "word": "at",
+          "start": 3.74,
+          "end": 4.08,
+          "global_start": 3.74,
+          "global_end": 4.08
+        },
+        {
+          "word": "11",
+          "start": 4.08,
+          "end": 4.36,
+          "global_start": 4.08,
+          "global_end": 4.36
+        },
+        {
+          "word": "p",
+          "start": 4.36,
+          "end": 4.66,
+          "global_start": 4.36,
+          "global_end": 4.66
+        },
+        {
+          "word": ".m.",
+          "start": 4.66,
+          "end": 5.04,
+          "global_start": 4.66,
+          "global_end": 5.04
+        },
+        {
+          "word": "Your",
+          "start": 5.58,
+          "end": 5.76,
+          "global_start": 5.58,
+          "global_end": 5.76
+        },
+        {
+          "word": "brain",
+          "start": 5.76,
+          "end": 6.12,
+          "global_start": 5.76,
+          "global_end": 6.12
+        },
+        {
+          "word": "opens",
+          "start": 6.12,
+          "end": 6.58,
+          "global_start": 6.12,
+          "global_end": 6.58
+        },
+        {
+          "word": "37",
+          "start": 6.58,
+          "end": 7.14,
+          "global_start": 6.58,
+          "global_end": 7.14
+        },
+        {
+          "word": "tabs",
+          "start": 7.14,
+          "end": 7.86,
+          "global_start": 7.14,
+          "global_end": 7.86
+        },
+        {
+          "word": "from",
+          "start": 7.86,
+          "end": 8.32,
+          "global_start": 7.86,
+          "global_end": 8.32
+        },
+        {
+          "word": "2014.",
+          "start": 8.32,
+          "end": 9.26,
+          "global_start": 8.32,
+          "global_end": 9.26
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/ds-sleep-schedule-polite-suggestion/scene_2.wav",
+      "start_sec": 9.99,
+      "end_sec": 20.79,
+      "duration_sec": 10.8,
+      "narration": "You tell yourself this time will be different. You drink expensive bean water, open twenty-four browser tabs, and pretend your nervous twitch is just productivity.",
+      "segments": [
+        {
+          "text": "You tell yourself this time will be different.",
+          "start": 0.0,
+          "end": 2.06,
+          "global_start": 9.99,
+          "global_end": 12.05
+        },
+        {
+          "text": "You drink expensive bean water, open 24 browser tabs,",
+          "start": 2.86,
+          "end": 6.88,
+          "global_start": 12.85,
+          "global_end": 16.87
+        },
+        {
+          "text": "and pretend your nervous twitch is just productivity.",
+          "start": 7.64,
+          "end": 9.98,
+          "global_start": 17.63,
+          "global_end": 19.97
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 9.99,
+          "global_end": 10.09
+        },
+        {
+          "word": "tell",
+          "start": 0.1,
+          "end": 0.26,
+          "global_start": 10.09,
+          "global_end": 10.25
+        },
+        {
+          "word": "yourself",
+          "start": 0.26,
+          "end": 0.74,
+          "global_start": 10.25,
+          "global_end": 10.73
+        },
+        {
+          "word": "this",
+          "start": 0.74,
+          "end": 0.96,
+          "global_start": 10.73,
+          "global_end": 10.95
+        },
+        {
+          "word": "time",
+          "start": 0.96,
+          "end": 1.32,
+          "global_start": 10.95,
+          "global_end": 11.31
+        },
+        {
+          "word": "will",
+          "start": 1.32,
+          "end": 1.54,
+          "global_start": 11.31,
+          "global_end": 11.53
+        },
+        {
+          "word": "be",
+          "start": 1.54,
+          "end": 1.68,
+          "global_start": 11.53,
+          "global_end": 11.67
+        },
+        {
+          "word": "different.",
+          "start": 1.68,
+          "end": 2.06,
+          "global_start": 11.67,
+          "global_end": 12.05
+        },
+        {
+          "word": "You",
+          "start": 2.86,
+          "end": 2.92,
+          "global_start": 12.85,
+          "global_end": 12.91
+        },
+        {
+          "word": "drink",
+          "start": 2.92,
+          "end": 3.1,
+          "global_start": 12.91,
+          "global_end": 13.09
+        },
+        {
+          "word": "expensive",
+          "start": 3.1,
+          "end": 3.7,
+          "global_start": 13.09,
+          "global_end": 13.69
+        },
+        {
+          "word": "bean",
+          "start": 3.7,
+          "end": 4.12,
+          "global_start": 13.69,
+          "global_end": 14.11
+        },
+        {
+          "word": "water,",
+          "start": 4.12,
+          "end": 4.56,
+          "global_start": 14.11,
+          "global_end": 14.55
+        },
+        {
+          "word": "open",
+          "start": 5.06,
+          "end": 5.38,
+          "global_start": 15.05,
+          "global_end": 15.37
+        },
+        {
+          "word": "24",
+          "start": 5.38,
+          "end": 5.84,
+          "global_start": 15.37,
+          "global_end": 15.83
+        },
+        {
+          "word": "browser",
+          "start": 5.84,
+          "end": 6.42,
+          "global_start": 15.83,
+          "global_end": 16.41
+        },
+        {
+          "word": "tabs,",
+          "start": 6.42,
+          "end": 6.88,
+          "global_start": 16.41,
+          "global_end": 16.87
+        },
+        {
+          "word": "and",
+          "start": 7.64,
+          "end": 7.7,
+          "global_start": 17.63,
+          "global_end": 17.69
+        },
+        {
+          "word": "pretend",
+          "start": 7.7,
+          "end": 7.98,
+          "global_start": 17.69,
+          "global_end": 17.97
+        },
+        {
+          "word": "your",
+          "start": 7.98,
+          "end": 8.32,
+          "global_start": 17.97,
+          "global_end": 18.31
+        },
+        {
+          "word": "nervous",
+          "start": 8.32,
+          "end": 8.66,
+          "global_start": 18.31,
+          "global_end": 18.65
+        },
+        {
+          "word": "twitch",
+          "start": 8.66,
+          "end": 9.0,
+          "global_start": 18.65,
+          "global_end": 18.99
+        },
+        {
+          "word": "is",
+          "start": 9.0,
+          "end": 9.32,
+          "global_start": 18.99,
+          "global_end": 19.31
+        },
+        {
+          "word": "just",
+          "start": 9.32,
+          "end": 9.56,
+          "global_start": 19.31,
+          "global_end": 19.55
+        },
+        {
+          "word": "productivity.",
+          "start": 9.56,
+          "end": 9.98,
+          "global_start": 19.55,
+          "global_end": 19.97
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/ds-sleep-schedule-polite-suggestion/scene_3.wav",
+      "start_sec": 20.79,
+      "end_sec": 32.977,
+      "duration_sec": 12.187,
+      "narration": "Then reality kicks in. The simple five-minute plan mutates into a three-hour endurance test powered entirely by passive-aggressive sighs and questionable coping mechanisms.",
+      "segments": [
+        {
+          "text": "Then reality kicks in.",
+          "start": 0.0,
+          "end": 1.26,
+          "global_start": 20.79,
+          "global_end": 22.05
+        },
+        {
+          "text": "The simple five minute plan mutates into a three hour endurance test powered entirely",
+          "start": 2.06,
+          "end": 7.46,
+          "global_start": 22.85,
+          "global_end": 28.25
+        },
+        {
+          "text": "by passive aggressive size and questionable coping mechanisms.",
+          "start": 7.46,
+          "end": 11.5,
+          "global_start": 28.25,
+          "global_end": 32.29
+        }
+      ],
+      "words": [
+        {
+          "word": "Then",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 20.79,
+          "global_end": 20.95
+        },
+        {
+          "word": "reality",
+          "start": 0.16,
+          "end": 0.44,
+          "global_start": 20.95,
+          "global_end": 21.23
+        },
+        {
+          "word": "kicks",
+          "start": 0.44,
+          "end": 0.92,
+          "global_start": 21.23,
+          "global_end": 21.71
+        },
+        {
+          "word": "in.",
+          "start": 0.92,
+          "end": 1.26,
+          "global_start": 21.71,
+          "global_end": 22.05
+        },
+        {
+          "word": "The",
+          "start": 2.06,
+          "end": 2.08,
+          "global_start": 22.85,
+          "global_end": 22.87
+        },
+        {
+          "word": "simple",
+          "start": 2.08,
+          "end": 2.32,
+          "global_start": 22.87,
+          "global_end": 23.11
+        },
+        {
+          "word": "five",
+          "start": 2.32,
+          "end": 2.72,
+          "global_start": 23.11,
+          "global_end": 23.51
+        },
+        {
+          "word": "minute",
+          "start": 2.72,
+          "end": 3.04,
+          "global_start": 23.51,
+          "global_end": 23.83
+        },
+        {
+          "word": "plan",
+          "start": 3.04,
+          "end": 3.52,
+          "global_start": 23.83,
+          "global_end": 24.31
+        },
+        {
+          "word": "mutates",
+          "start": 3.52,
+          "end": 4.1,
+          "global_start": 24.31,
+          "global_end": 24.89
+        },
+        {
+          "word": "into",
+          "start": 4.1,
+          "end": 4.44,
+          "global_start": 24.89,
+          "global_end": 25.23
+        },
+        {
+          "word": "a",
+          "start": 4.44,
+          "end": 4.58,
+          "global_start": 25.23,
+          "global_end": 25.37
+        },
+        {
+          "word": "three",
+          "start": 4.58,
+          "end": 4.82,
+          "global_start": 25.37,
+          "global_end": 25.61
+        },
+        {
+          "word": "hour",
+          "start": 4.82,
+          "end": 5.32,
+          "global_start": 25.61,
+          "global_end": 26.11
+        },
+        {
+          "word": "endurance",
+          "start": 5.32,
+          "end": 5.6,
+          "global_start": 26.11,
+          "global_end": 26.39
+        },
+        {
+          "word": "test",
+          "start": 5.6,
+          "end": 6.36,
+          "global_start": 26.39,
+          "global_end": 27.15
+        },
+        {
+          "word": "powered",
+          "start": 6.36,
+          "end": 7.04,
+          "global_start": 27.15,
+          "global_end": 27.83
+        },
+        {
+          "word": "entirely",
+          "start": 7.04,
+          "end": 7.46,
+          "global_start": 27.83,
+          "global_end": 28.25
+        },
+        {
+          "word": "by",
+          "start": 7.46,
+          "end": 8.02,
+          "global_start": 28.25,
+          "global_end": 28.81
+        },
+        {
+          "word": "passive",
+          "start": 8.02,
+          "end": 8.48,
+          "global_start": 28.81,
+          "global_end": 29.27
+        },
+        {
+          "word": "aggressive",
+          "start": 8.48,
+          "end": 8.74,
+          "global_start": 29.27,
+          "global_end": 29.53
+        },
+        {
+          "word": "size",
+          "start": 8.74,
+          "end": 9.36,
+          "global_start": 29.53,
+          "global_end": 30.15
+        },
+        {
+          "word": "and",
+          "start": 9.36,
+          "end": 9.96,
+          "global_start": 30.15,
+          "global_end": 30.75
+        },
+        {
+          "word": "questionable",
+          "start": 9.96,
+          "end": 10.36,
+          "global_start": 30.75,
+          "global_end": 31.15
+        },
+        {
+          "word": "coping",
+          "start": 10.36,
+          "end": 10.84,
+          "global_start": 31.15,
+          "global_end": 31.63
+        },
+        {
+          "word": "mechanisms.",
+          "start": 10.84,
+          "end": 11.5,
+          "global_start": 31.63,
+          "global_end": 32.29
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/ds-sleep-schedule-polite-suggestion/scene_4.wav",
+      "start_sec": 32.977,
+      "end_sec": 43.863,
+      "duration_sec": 10.886,
+      "narration": "Meanwhile, someone on the internet calls this a mindset opportunity, right before selling you a forty-nine dollar PDF on how to breathe properly while panicking.",
+      "segments": [
+        {
+          "text": "Meanwhile, someone on the internet calls this a mindset opportunity, right before selling",
+          "start": 0.0,
+          "end": 5.52,
+          "global_start": 32.977,
+          "global_end": 38.497
+        },
+        {
+          "text": "you a $49 PDF on how to breathe properly while panicking.",
+          "start": 5.52,
+          "end": 10.44,
+          "global_start": 38.497,
+          "global_end": 43.417
+        }
+      ],
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 32.977,
+          "global_end": 33.217
+        },
+        {
+          "word": "someone",
+          "start": 0.76,
+          "end": 1.1,
+          "global_start": 33.737,
+          "global_end": 34.077
+        },
+        {
+          "word": "on",
+          "start": 1.1,
+          "end": 1.38,
+          "global_start": 34.077,
+          "global_end": 34.357
+        },
+        {
+          "word": "the",
+          "start": 1.38,
+          "end": 1.5,
+          "global_start": 34.357,
+          "global_end": 34.477
+        },
+        {
+          "word": "internet",
+          "start": 1.5,
+          "end": 1.82,
+          "global_start": 34.477,
+          "global_end": 34.797
+        },
+        {
+          "word": "calls",
+          "start": 1.82,
+          "end": 2.28,
+          "global_start": 34.797,
+          "global_end": 35.257
+        },
+        {
+          "word": "this",
+          "start": 2.28,
+          "end": 2.58,
+          "global_start": 35.257,
+          "global_end": 35.557
+        },
+        {
+          "word": "a",
+          "start": 2.58,
+          "end": 2.72,
+          "global_start": 35.557,
+          "global_end": 35.697
+        },
+        {
+          "word": "mindset",
+          "start": 2.72,
+          "end": 3.1,
+          "global_start": 35.697,
+          "global_end": 36.077
+        },
+        {
+          "word": "opportunity,",
+          "start": 3.1,
+          "end": 3.82,
+          "global_start": 36.077,
+          "global_end": 36.797
+        },
+        {
+          "word": "right",
+          "start": 4.62,
+          "end": 4.74,
+          "global_start": 37.597,
+          "global_end": 37.717
+        },
+        {
+          "word": "before",
+          "start": 4.74,
+          "end": 5.02,
+          "global_start": 37.717,
+          "global_end": 37.997
+        },
+        {
+          "word": "selling",
+          "start": 5.02,
+          "end": 5.52,
+          "global_start": 37.997,
+          "global_end": 38.497
+        },
+        {
+          "word": "you",
+          "start": 5.52,
+          "end": 5.8,
+          "global_start": 38.497,
+          "global_end": 38.777
+        },
+        {
+          "word": "a",
+          "start": 5.8,
+          "end": 6.06,
+          "global_start": 38.777,
+          "global_end": 39.037
+        },
+        {
+          "word": "$49",
+          "start": 6.06,
+          "end": 6.82,
+          "global_start": 39.037,
+          "global_end": 39.797
+        },
+        {
+          "word": "PDF",
+          "start": 6.82,
+          "end": 7.46,
+          "global_start": 39.797,
+          "global_end": 40.437
+        },
+        {
+          "word": "on",
+          "start": 7.46,
+          "end": 8.42,
+          "global_start": 40.437,
+          "global_end": 41.397
+        },
+        {
+          "word": "how",
+          "start": 8.42,
+          "end": 8.6,
+          "global_start": 41.397,
+          "global_end": 41.577
+        },
+        {
+          "word": "to",
+          "start": 8.6,
+          "end": 8.74,
+          "global_start": 41.577,
+          "global_end": 41.717
+        },
+        {
+          "word": "breathe",
+          "start": 8.74,
+          "end": 8.98,
+          "global_start": 41.717,
+          "global_end": 41.957
+        },
+        {
+          "word": "properly",
+          "start": 8.98,
+          "end": 9.52,
+          "global_start": 41.957,
+          "global_end": 42.497
+        },
+        {
+          "word": "while",
+          "start": 9.52,
+          "end": 9.88,
+          "global_start": 42.497,
+          "global_end": 42.857
+        },
+        {
+          "word": "panicking.",
+          "start": 9.88,
+          "end": 10.44,
+          "global_start": 42.857,
+          "global_end": 43.417
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/ds-sleep-schedule-polite-suggestion/scene_5.wav",
+      "start_sec": 43.863,
+      "end_sec": 53.469,
+      "duration_sec": 9.606,
+      "narration": "So here you are: tired, slightly poorer, and nodding politely at the chaos. Don't worry though\u2014tomorrow you get to do the exact same thing again.",
+      "segments": [
+        {
+          "text": "So here you are, tired, slightly poorer and nodding politely at the chaos.",
+          "start": 0.0,
+          "end": 4.68,
+          "global_start": 43.863,
+          "global_end": 48.543
+        },
+        {
+          "text": "Don't worry though, tomorrow you get to do the exact same thing again.",
+          "start": 5.58,
+          "end": 9.12,
+          "global_start": 49.443,
+          "global_end": 52.983
+        }
+      ],
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 43.863,
+          "global_end": 44.043
+        },
+        {
+          "word": "here",
+          "start": 0.18,
+          "end": 0.44,
+          "global_start": 44.043,
+          "global_end": 44.303
+        },
+        {
+          "word": "you",
+          "start": 0.44,
+          "end": 0.66,
+          "global_start": 44.303,
+          "global_end": 44.523
+        },
+        {
+          "word": "are,",
+          "start": 0.66,
+          "end": 0.92,
+          "global_start": 44.523,
+          "global_end": 44.783
+        },
+        {
+          "word": "tired,",
+          "start": 1.26,
+          "end": 1.7,
+          "global_start": 45.123,
+          "global_end": 45.563
+        },
+        {
+          "word": "slightly",
+          "start": 2.12,
+          "end": 2.32,
+          "global_start": 45.983,
+          "global_end": 46.183
+        },
+        {
+          "word": "poorer",
+          "start": 2.32,
+          "end": 2.86,
+          "global_start": 46.183,
+          "global_end": 46.723
+        },
+        {
+          "word": "and",
+          "start": 2.86,
+          "end": 3.2,
+          "global_start": 46.723,
+          "global_end": 47.063
+        },
+        {
+          "word": "nodding",
+          "start": 3.2,
+          "end": 3.46,
+          "global_start": 47.063,
+          "global_end": 47.323
+        },
+        {
+          "word": "politely",
+          "start": 3.46,
+          "end": 3.8,
+          "global_start": 47.323,
+          "global_end": 47.663
+        },
+        {
+          "word": "at",
+          "start": 3.8,
+          "end": 4.3,
+          "global_start": 47.663,
+          "global_end": 48.163
+        },
+        {
+          "word": "the",
+          "start": 4.3,
+          "end": 4.36,
+          "global_start": 48.163,
+          "global_end": 48.223
+        },
+        {
+          "word": "chaos.",
+          "start": 4.36,
+          "end": 4.68,
+          "global_start": 48.223,
+          "global_end": 48.543
+        },
+        {
+          "word": "Don't",
+          "start": 5.58,
+          "end": 5.76,
+          "global_start": 49.443,
+          "global_end": 49.623
+        },
+        {
+          "word": "worry",
+          "start": 5.76,
+          "end": 5.96,
+          "global_start": 49.623,
+          "global_end": 49.823
+        },
+        {
+          "word": "though,",
+          "start": 5.96,
+          "end": 6.24,
+          "global_start": 49.823,
+          "global_end": 50.103
+        },
+        {
+          "word": "tomorrow",
+          "start": 6.52,
+          "end": 6.72,
+          "global_start": 50.383,
+          "global_end": 50.583
+        },
+        {
+          "word": "you",
+          "start": 6.72,
+          "end": 7.2,
+          "global_start": 50.583,
+          "global_end": 51.063
+        },
+        {
+          "word": "get",
+          "start": 7.2,
+          "end": 7.36,
+          "global_start": 51.063,
+          "global_end": 51.223
+        },
+        {
+          "word": "to",
+          "start": 7.36,
+          "end": 7.48,
+          "global_start": 51.223,
+          "global_end": 51.343
+        },
+        {
+          "word": "do",
+          "start": 7.48,
+          "end": 7.62,
+          "global_start": 51.343,
+          "global_end": 51.483
+        },
+        {
+          "word": "the",
+          "start": 7.62,
+          "end": 7.78,
+          "global_start": 51.483,
+          "global_end": 51.643
+        },
+        {
+          "word": "exact",
+          "start": 7.78,
+          "end": 8.0,
+          "global_start": 51.643,
+          "global_end": 51.863
+        },
+        {
+          "word": "same",
+          "start": 8.0,
+          "end": 8.5,
+          "global_start": 51.863,
+          "global_end": 52.363
+        },
+        {
+          "word": "thing",
+          "start": 8.5,
+          "end": 8.86,
+          "global_start": 52.363,
+          "global_end": 52.723
+        },
+        {
+          "word": "again.",
+          "start": 8.86,
+          "end": 9.12,
+          "global_start": 52.723,
+          "global_end": 52.983
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/ds-sleep-schedule-polite-suggestion/scene_6.wav",
+      "start_sec": 53.469,
+      "end_sec": 63.459,
+      "duration_sec": 9.99,
+      "narration": "All day long you wanted a nap, and the second your head hits the pillow at 11 PM, your brain opens thirty-seven tabs from 2014.",
+      "segments": [
+        {
+          "text": "All day long you wanted a nap, and the second your head hits the pillow at 11 p.m.",
+          "start": 0.0,
+          "end": 5.04,
+          "global_start": 53.469,
+          "global_end": 58.509
+        },
+        {
+          "text": "Your brain opens 37 tabs from 2014.",
+          "start": 5.58,
+          "end": 9.26,
+          "global_start": 59.049,
+          "global_end": 62.729
+        }
+      ],
+      "words": [
+        {
+          "word": "All",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 53.469,
+          "global_end": 53.649
+        },
+        {
+          "word": "day",
+          "start": 0.18,
+          "end": 0.38,
+          "global_start": 53.649,
+          "global_end": 53.849
+        },
+        {
+          "word": "long",
+          "start": 0.38,
+          "end": 0.72,
+          "global_start": 53.849,
+          "global_end": 54.189
+        },
+        {
+          "word": "you",
+          "start": 0.72,
+          "end": 0.96,
+          "global_start": 54.189,
+          "global_end": 54.429
+        },
+        {
+          "word": "wanted",
+          "start": 0.96,
+          "end": 1.2,
+          "global_start": 54.429,
+          "global_end": 54.669
+        },
+        {
+          "word": "a",
+          "start": 1.2,
+          "end": 1.38,
+          "global_start": 54.669,
+          "global_end": 54.849
+        },
+        {
+          "word": "nap,",
+          "start": 1.38,
+          "end": 1.6,
+          "global_start": 54.849,
+          "global_end": 55.069
+        },
+        {
+          "word": "and",
+          "start": 2.2,
+          "end": 2.24,
+          "global_start": 55.669,
+          "global_end": 55.709
+        },
+        {
+          "word": "the",
+          "start": 2.24,
+          "end": 2.34,
+          "global_start": 55.709,
+          "global_end": 55.809
+        },
+        {
+          "word": "second",
+          "start": 2.34,
+          "end": 2.6,
+          "global_start": 55.809,
+          "global_end": 56.069
+        },
+        {
+          "word": "your",
+          "start": 2.6,
+          "end": 2.8,
+          "global_start": 56.069,
+          "global_end": 56.269
+        },
+        {
+          "word": "head",
+          "start": 2.8,
+          "end": 3.06,
+          "global_start": 56.269,
+          "global_end": 56.529
+        },
+        {
+          "word": "hits",
+          "start": 3.06,
+          "end": 3.36,
+          "global_start": 56.529,
+          "global_end": 56.829
+        },
+        {
+          "word": "the",
+          "start": 3.36,
+          "end": 3.5,
+          "global_start": 56.829,
+          "global_end": 56.969
+        },
+        {
+          "word": "pillow",
+          "start": 3.5,
+          "end": 3.74,
+          "global_start": 56.969,
+          "global_end": 57.209
+        },
+        {
+          "word": "at",
+          "start": 3.74,
+          "end": 4.08,
+          "global_start": 57.209,
+          "global_end": 57.549
+        },
+        {
+          "word": "11",
+          "start": 4.08,
+          "end": 4.36,
+          "global_start": 57.549,
+          "global_end": 57.829
+        },
+        {
+          "word": "p",
+          "start": 4.36,
+          "end": 4.66,
+          "global_start": 57.829,
+          "global_end": 58.129
+        },
+        {
+          "word": ".m.",
+          "start": 4.66,
+          "end": 5.04,
+          "global_start": 58.129,
+          "global_end": 58.509
+        },
+        {
+          "word": "Your",
+          "start": 5.58,
+          "end": 5.76,
+          "global_start": 59.049,
+          "global_end": 59.229
+        },
+        {
+          "word": "brain",
+          "start": 5.76,
+          "end": 6.12,
+          "global_start": 59.229,
+          "global_end": 59.589
+        },
+        {
+          "word": "opens",
+          "start": 6.12,
+          "end": 6.58,
+          "global_start": 59.589,
+          "global_end": 60.049
+        },
+        {
+          "word": "37",
+          "start": 6.58,
+          "end": 7.14,
+          "global_start": 60.049,
+          "global_end": 60.609
+        },
+        {
+          "word": "tabs",
+          "start": 7.14,
+          "end": 7.86,
+          "global_start": 60.609,
+          "global_end": 61.329
+        },
+        {
+          "word": "from",
+          "start": 7.86,
+          "end": 8.32,
+          "global_start": 61.329,
+          "global_end": 61.789
+        },
+        {
+          "word": "2014.",
+          "start": 8.32,
+          "end": 9.26,
+          "global_start": 61.789,
+          "global_end": 62.729
+        }
+      ]
+    }
+  ]
+}
