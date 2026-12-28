@@ -1322,6 +1322,7 @@ def try_qwen_media(
     valid_rigs = [
         "stickman_desk_burnout", "stickman_meeting_pain", "stickman_wallet_cry",
         "stickman_brain_overthink", "stickman_phone_doomscroll", "stickman_treadmill_ratrace",
+        "stickman_street_commute", "stickman_bank_chart",
         "hydrothermal_vent", "microbe_chemosynthesis", "pressure_vessel", "deep_sea_trench",
         "subsea_cable", "space_telescope", "voyager_spacecraft", "gps_relativity_sat",
         "arctic_seed_vault", "radiation_fungi", "volcano_magma", "dna_genetics",
@@ -1330,7 +1331,7 @@ def try_qwen_media(
     ]
     is_sarcasm = category in {"dark_sarcasm", "corporate_satire", "modern_life_irony", "social_absurdity", "existential_humor"}
     sys_prompt = (
-        "You are an expert 3D motion-graphics director" + (" for a dark-sarcasm 3D stickman sketch channel" if is_sarcasm else "") + ". Return ONLY valid JSON with keys: "
+        "You are an expert 2D/3D cartoon motion-graphics director" + (" for a dark-sarcasm stickman sketch channel" if is_sarcasm else "") + ". Return ONLY valid JSON with keys: "
         "rig_type (one of: " + ", ".join(valid_rigs) + "), "
         "key_labels (array of 2 short uppercase labels <=24 chars), "
         "svg_inner (clean SVG elements for a 400x280 viewBox, dark-theme high contrast using #38bdf8, #fbbf24, #34d399, #f8fafc, "
@@ -1378,21 +1379,33 @@ def try_qwen_media(
     return None, {}
 
 
-def grade_and_upscale_clip(raw_mp4: Path, graded_mp4: Path, target_w: int, target_h: int) -> None:
+def grade_and_upscale_clip(raw_mp4: Path, graded_mp4: Path, target_w: int, target_h: int, is_cartoon: bool = False) -> None:
     """
-    Grade & upscale raw clip into final documentary spec:
-    1920x1080 (16:9) or 1080x1920 (9:16), subtle film grain, documentary contrast/color grade, fps=24, yuv420p.
+    Grade & upscale raw clip into final spec:
+    - Cartoon stickman scenes (waifu2x / AnimeGANv2 line-art principle): crisp Lanczos upscale,
+      gentle unsharp mask, vibrant colors, NO noisy photographic film grain.
+    - Documentary scenes: subtle film grain, documentary contrast/color grade.
     """
     graded_mp4.parent.mkdir(parents=True, exist_ok=True)
-    vf = (
-        f"scale={target_w}:{target_h}:flags=lanczos:force_original_aspect_ratio=increase,"
-        f"crop={target_w}:{target_h},"
-        f"fps=24,"
-        f"eq=contrast=1.06:saturation=0.93:brightness=0.01,"
-        f"colorbalance=rs=-0.015:gs=0.0:bs=0.015:rm=0.01:gm=0.0:bm=-0.01:rh=0.015:gh=0.005:bh=-0.015,"
-        f"noise=alls=4:allf=t+u,"
-        f"format=yuv420p"
-    )
+    if is_cartoon:
+        vf = (
+            f"scale={target_w}:{target_h}:flags=lanczos:force_original_aspect_ratio=increase,"
+            f"crop={target_w}:{target_h},"
+            f"fps=24,"
+            f"unsharp=5:5:0.42:5:5:0.0,"
+            f"eq=contrast=1.04:saturation=1.08:brightness=0.01,"
+            f"format=yuv420p"
+        )
+    else:
+        vf = (
+            f"scale={target_w}:{target_h}:flags=lanczos:force_original_aspect_ratio=increase,"
+            f"crop={target_w}:{target_h},"
+            f"fps=24,"
+            f"eq=contrast=1.06:saturation=0.93:brightness=0.01,"
+            f"colorbalance=rs=-0.015:gs=0.0:bs=0.015:rm=0.01:gm=0.0:bm=-0.01:rh=0.015:gh=0.005:bh=-0.015,"
+            f"noise=alls=4:allf=t+u,"
+            f"format=yuv420p"
+        )
     proc = subprocess.run(
         [
             "ffmpeg", "-y",
@@ -2009,7 +2022,7 @@ def main() -> int:
         if backend is None:
             backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
 
-        grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h)
+        grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h, is_cartoon=("stickman_" in str(backend or "")))
         graded_probe = ffprobe_inspect(graded_mp4)
 
         wav_rel = sc_ts.get("wav_path") or f"audio/{video_id}/{scene_id}.wav"

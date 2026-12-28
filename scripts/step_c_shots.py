@@ -619,10 +619,14 @@ def infer_3d_rig_and_labels(scene: dict[str, Any], category: str) -> tuple[str, 
     # Dark sarcasm 3D stickman sketch rigs
     sarcasm_cats = {"dark_sarcasm", "corporate_satire", "modern_life_irony", "social_absurdity", "existential_humor"}
     if category in sarcasm_cats or any(k in blob for k in ("stickman", "sarcasm", "burnout", "latte", "sync", "monday", "overtime", "imposter", "doomscroll")):
-        if any(k in blob for k in ("meeting", "sync", "manager", "family", "circle back", "synergy", "pie chart", "calendar", "boss")):
+        if any(k in blob for k in ("meeting", "sync", "manager", "family", "circle back", "synergy", "calendar", "boss", "agenda")):
             rig_type = "stickman_meeting_pain"
-        elif any(k in blob for k in ("coffee", "latte", "economy", "rent", "wallet", "money", "dollar", "subscription", "gym", "afford", "poorer", "$")):
+        elif any(k in blob for k in ("economy", "bank", "salary", "chart", "stock", "inflation", "tax", "budget", "pie chart", "crypto", "debt")):
+            rig_type = "stickman_bank_chart"
+        elif any(k in blob for k in ("coffee", "latte", "rent", "wallet", "money", "dollar", "subscription", "gym", "afford", "poorer", "$", "pay")):
             rig_type = "stickman_wallet_cry"
+        elif any(k in blob for k in ("monday", "commute", "bus", "rain", "traffic", "outside", "weekend", "no worries", "polite", "text")):
+            rig_type = "stickman_street_commute"
         elif any(k in blob for k in ("sleep", "3am", "3 am", "brain", "overthink", "therapist", "anxiety", "pillow", "11 pm", "panicking", "breathe")):
             rig_type = "stickman_brain_overthink"
         elif any(k in blob for k in ("phone", "scroll", "algorithm", "feed", "dopamine", "rectangle", "social media", "notification", "app", "tab")):

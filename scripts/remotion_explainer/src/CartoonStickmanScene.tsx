@@ -1,75 +1,39 @@
 import React, { useEffect, useRef } from 'react';
+import {
+  WordTiming,
+  FaceMood,
+  BodyPose,
+  buildSceneBeats,
+  computeShotCamera,
+  getMouthOpenness,
+  getSquashStretch,
+  isBlinking,
+} from './cartoonMotion';
+import {
+  drawDynamicVfx,
+  drawReactionBadge,
+  drawRoundedRectPath,
+  drawSpeechBubble,
+  drawSpeedLines,
+} from './cartoonVfx';
+
+export type { FaceMood };
 
 export interface CartoonStickmanSceneProps {
   rigType: string;
   title: string;
   keyLabels: string[];
   metricBadge: string;
+  cameraAngle?: string;
+  lensMm?: number;
+  narration?: string;
+  words?: WordTiming[];
   frame: number;
   fps: number;
   durationInFrames: number;
   width: number;
   height: number;
 }
-
-export type FaceMood =
-  | 'laugh_tears'
-  | 'deadpan'
-  | 'smug'
-  | 'chug'
-  | 'exhausted'
-  | 'shock'
-  | 'focused'
-  | 'panic'
-  | 'angry_rage'
-  | 'crying_sad'
-  | 'side_eye'
-  | 'eyeroll'
-  | 'confused'
-  | 'mind_blown'
-  | 'manic_grin'
-  | 'evil_scheme'
-  | 'disgusted'
-  | 'love_hearts'
-  | 'cool_shades'
-  | 'sleepy_yawn'
-  | 'facepalm_cringe'
-  | 'blank_stare';
-
-function pickMoodFromText(text: string, fallback: FaceMood): FaceMood {
-  const s = text.toLowerCase();
-  if (/angry|furious|rage|mad|hate|yell|scream/.test(s)) return 'angry_rage';
-  if (/cry|sob|tears of sadness|depress|sad|breakup|heartbreak/.test(s)) return 'crying_sad';
-  if (/side.?eye|sus|suspicious|doubt|judg/.test(s)) return 'side_eye';
-  if (/eye.?roll|ugh|whatever|annoy|circle back|synergy/.test(s)) return 'eyeroll';
-  if (/confus|huh|wait what|mystery|agenda|why/.test(s)) return 'confused';
-  if (/mind.?blow|boom|insane|unbelievable|shock|plot twist/.test(s)) return 'mind_blown';
-  if (/this is fine|unhinged|fake smile|pretend|coping|manic/.test(s)) return 'manic_grin';
-  if (/evil|scheme|trap|scam|corporate|boss|landlord|bank/.test(s)) return 'evil_scheme';
-  if (/gross|disgust|yuck|ew|cringe|pizza|cold/.test(s)) return 'disgusted';
-  if (/love|obsess|crush|latte|coffee|heart/.test(s)) return 'love_hearts';
-  if (/cool|chill|unbothered|rich|flex|sunglass/.test(s)) return 'cool_shades';
-  if (/sleep|yawn|nap|3 am|03:00|insomnia|bed|pillow/.test(s)) return 'sleepy_yawn';
-  if (/awkward|embarrass|secondhand|oops|mistake/.test(s)) return 'facepalm_cringe';
-  if (/stare|empty|void|soul|burnout|numb|monday|tired|exhaust/.test(s)) return 'blank_stare';
-  if (/laugh|hilarious|lol|haha|joke/.test(s)) return 'laugh_tears';
-  if (/panic|stress|deadline|anxi/.test(s)) return 'panic';
-  if (/smug|proud|genius|expert/.test(s)) return 'smug';
-  return fallback;
-}
-
-type BodyPose =
-  | 'stand'
-  | 'laugh_hold_cash'
-  | 'wipe_tear'
-  | 'chug_bottle'
-  | 'point_right'
-  | 'point_left'
-  | 'exhausted_point'
-  | 'hands_up_shock'
-  | 'typing'
-  | 'scroll_phone'
-  | 'run';
 
 interface StickmanOpts {
   x: number;
@@ -87,6 +51,10 @@ interface StickmanOpts {
   holdingBottle?: boolean;
   sweat?: boolean;
   tears?: boolean;
+  mouthOpen?: number; // 0..1 lip-sync driven by faster-whisper word timings
+  blinking?: boolean; // natural 3-frame blink cycle
+  squashX?: number;
+  squashY?: number;
   t: number;
   lineW?: number;
 }
@@ -360,7 +328,7 @@ function drawCartoonStickman(ctx: CanvasRenderingContext2D, o: StickmanOpts) {
 
   ctx.save();
   ctx.translate(o.x, o.y);
-  ctx.scale(s, s);
+  ctx.scale(s * (o.squashX ?? 1), s * (o.squashY ?? 1));
 
   const bob = o.pose === 'laugh_hold_cash' || o.pose === 'wipe_tear'
     ? Math.sin(t * 14) * 3.5
@@ -1046,6 +1014,44 @@ function drawCartoonStickman(ctx: CanvasRenderingContext2D, o: StickmanOpts) {
     ctx.stroke();
   }
 
+  // Natural blinking lid overlay (for open-eye moods)
+  const openEyeMoods: FaceMood[] = ['deadpan', 'focused', 'shock', 'panic', 'side_eye', 'eyeroll', 'confused', 'blank_stare', 'exhausted'];
+  if (o.blinking && openEyeMoods.includes(o.mood)) {
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(faceX - 20, -17, 40, 17);
+    ctx.strokeStyle = '#0f0f0f';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(faceX - 17, -7);
+    ctx.lineTo(faceX - 4, -7);
+    ctx.moveTo(faceX + 4, -7);
+    ctx.lineTo(faceX + 17, -7);
+    ctx.stroke();
+  }
+
+  // Audio-synced lip-sync mouth flap (driven by faster-whisper word timestamps)
+  const lipSyncMoods: FaceMood[] = ['deadpan', 'focused', 'blank_stare', 'confused'];
+  if ((o.mouthOpen ?? 0) > 0.16 && lipSyncMoods.includes(o.mood)) {
+    const openH = 2.6 + Math.min(1, o.mouthOpen ?? 0) * 6.4;
+    // Mask static line mouth cleanly before animating open talking mouth
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath();
+    ctx.ellipse(faceX, 13, 13, 8.5, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = '#5c1414';
+    ctx.strokeStyle = '#0f0f0f';
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    ctx.ellipse(faceX, 13, 7.5, openH, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    if (openH > 5.2) {
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(faceX - 4.8, 13 - openH + 1.6, 9.6, 2.6);
+    }
+  }
+
   // Sweat drops
   if (o.sweat) {
     const sy = Math.sin(t * 7) * 3;
@@ -1101,6 +1107,10 @@ export const CartoonStickmanScene: React.FC<CartoonStickmanSceneProps> = ({
   title,
   keyLabels,
   metricBadge,
+  cameraAngle = 'wide establishing',
+  lensMm = 35,
+  narration = '',
+  words = [],
   frame,
   fps,
   durationInFrames,
@@ -1119,176 +1129,137 @@ export const CartoonStickmanScene: React.FC<CartoonStickmanSceneProps> = ({
 
     const t = frame / Math.max(1, fps);
     const u = Math.min(1, frame / Math.max(1, durationInFrames - 1));
-    // Beat phases: 0..0.34 = setup/laugh, 0.34..0.68 = action/escalation, 0.68..1 = deadpan/exhausted twist
-    const beat: 0 | 1 | 2 = u < 0.34 ? 0 : u < 0.68 ? 1 : 2;
+    const beats = buildSceneBeats(rigType, cameraAngle, title, narration, keyLabels, metricBadge, words);
+    const activeBeat = beats.find((b) => u >= b.startFrac && u <= b.endFrac) || beats[beats.length - 1];
+    const beat: 0 | 1 | 2 = activeBeat.beatIdx;
+    const beatStartFrame = Math.floor(activeBeat.startFrac * Math.max(1, durationInFrames - 1));
+    const framesSinceCut = Math.max(0, frame - beatStartFrame);
+    const beatSpan = Math.max(0.05, activeBeat.endFrac - activeBeat.startFrac);
+    const beatProgress = Math.min(1, Math.max(0, (u - activeBeat.startFrac) / beatSpan));
+
+    const cam = computeShotCamera(activeBeat.camera, beatProgress, framesSinceCut, t, lensMm);
+    const sq = getSquashStretch(framesSinceCut);
+    const blinkL = isBlinking(frame, fps, 0);
+    const blinkR = isBlinking(frame, fps, 1.7);
+    const mouthL = getMouthOpenness(words, t, activeBeat.speaker === 'left' || activeBeat.speaker === 'center' || activeBeat.speaker === 'both');
+    const mouthR = getMouthOpenness(words, t, activeBeat.speaker === 'right' || activeBeat.speaker === 'both');
+
     const signA = (keyLabels[0] || title || 'BIG IDEA').toUpperCase().slice(0, 22);
     const signB = (metricBadge || keyLabels[1] || 'FREE STRESS').toUpperCase().slice(0, 18);
 
-    // Slight gentle camera push-in
-    const zoom = 1 + u * 0.04;
+    // Apply virtual multi-angle camera transform (AnimateDiff + Anime.js easing)
     ctx.save();
-    ctx.translate(width / 2, height / 2);
-    ctx.scale(zoom, zoom);
+    ctx.translate(width / 2 + cam.panX * width, height / 2 + cam.panY * height);
+    ctx.rotate(cam.rotRad);
+    ctx.scale(cam.zoom, cam.zoom);
     ctx.translate(-width / 2, -height / 2);
 
-    const groundY = height * 0.72;
+    const groundY = height * 0.675;
+    const px = cam.parallaxX * width;
 
     if (rigType === 'stickman_wallet_cry') {
-      // Bright daytime desert / market stand backdrop matching reference screenshots
+      // 1. Bright daytime desert market stalls (matching reference cartoon comedy look)
       const sky = ctx.createLinearGradient(0, 0, 0, height * 0.56);
-      sky.addColorStop(0, '#5fb3e4');
-      sky.addColorStop(1, '#cbe7f7');
+      sky.addColorStop(0, '#58b1e6');
+      sky.addColorStop(1, '#cfe9f9');
       ctx.fillStyle = sky;
-      ctx.fillRect(0, 0, width, height);
+      ctx.fillRect(-140, -140, width + 280, height + 280);
 
-      drawCloud(ctx, width * 0.16 + Math.sin(t * 0.25) * 8, height * 0.26, 0.9);
-      drawCloud(ctx, width * 0.8 + Math.cos(t * 0.2) * 8, height * 0.22, 1.05);
+      drawCloud(ctx, width * 0.16 + Math.sin(t * 0.35) * 12 - px * 0.35, height * 0.24, 0.92);
+      drawCloud(ctx, width * 0.8 + Math.cos(t * 0.28) * 12 - px * 0.35, height * 0.2, 1.08);
+      drawCloud(ctx, width * 0.48 + Math.sin(t * 0.2) * 10 - px * 0.2, height * 0.14, 0.72);
 
-      // Dunes
+      // Dunes (mid-parallax)
       ctx.fillStyle = '#e7c98e';
       ctx.beginPath();
-      ctx.moveTo(0, height * 0.52);
-      ctx.quadraticCurveTo(width * 0.28, height * 0.44, width * 0.54, height * 0.49);
-      ctx.quadraticCurveTo(width * 0.82, height * 0.43, width, height * 0.51);
-      ctx.lineTo(width, height);
-      ctx.lineTo(0, height);
+      ctx.moveTo(-140, height * 0.50);
+      ctx.quadraticCurveTo(width * 0.28 - px * 0.2, height * 0.42, width * 0.54 - px * 0.2, height * 0.47);
+      ctx.quadraticCurveTo(width * 0.82 - px * 0.2, height * 0.41, width + 140, height * 0.49);
+      ctx.lineTo(width + 140, height + 140);
+      ctx.lineTo(-140, height + 140);
       ctx.closePath();
       ctx.fill();
 
-      // Sand floor
       ctx.fillStyle = '#efcf96';
-      ctx.fillRect(0, height * 0.56, width, height * 0.44);
+      ctx.fillRect(-140, height * 0.53, width + 280, height * 0.62);
 
-      drawCactus(ctx, width * 0.08, height * 0.48, 0.65);
-      drawCactus(ctx, width * 0.91, height * 0.49, 0.78);
-      drawCactus(ctx, width * 0.48, height * 0.48, 0.45);
+      drawCactus(ctx, width * 0.08 - px * 0.2, height * 0.46, 0.65);
+      drawCactus(ctx, width * 0.91 - px * 0.2, height * 0.47, 0.78);
+      drawCactus(ctx, width * 0.48 - px * 0.2, height * 0.46, 0.45);
 
-      // Left wooden stall
-      const lx = width * 0.02;
+      const lx = width * 0.03;
       const lwStall = width * 0.43;
-      drawWoodPlank(ctx, lx + 14, height * 0.31, 10, height * 0.25, '#a88156', '#7d5a34');
-      drawWoodPlank(ctx, lx + lwStall - 22, height * 0.31, 10, height * 0.25, '#a88156', '#7d5a34');
-      drawWoodPlank(ctx, lx, height * 0.31, lwStall, height * 0.1, '#ccac82', '#9c7b52');
-      drawWrappedSignText(ctx, signA, lx + lwStall / 2, height * 0.36, lwStall - 18, 22);
+      drawWoodPlank(ctx, lx + 14, height * 0.29, 10, height * 0.24, '#a88156', '#7d5a34');
+      drawWoodPlank(ctx, lx + lwStall - 22, height * 0.29, 10, height * 0.24, '#a88156', '#7d5a34');
+      drawWoodPlank(ctx, lx, height * 0.29, lwStall, height * 0.095, '#ccac82', '#9c7b52');
+      drawWrappedSignText(ctx, signA, lx + lwStall / 2, height * 0.338, lwStall - 18, 21);
 
-      // Right wooden stall
-      const rx = width * 0.56;
-      const rwStall = width * 0.42;
-      drawWoodPlank(ctx, rx + 12, height * 0.3, 10, height * 0.26, '#9c7b52', '#6e5232');
-      drawWoodPlank(ctx, rx + rwStall - 20, height * 0.3, 10, height * 0.26, '#9c7b52', '#6e5232');
-      drawWoodPlank(ctx, rx, height * 0.3, rwStall, height * 0.1, '#e8e2d5', '#c8bfa9');
-      drawWrappedSignText(ctx, signB, rx + rwStall / 2, height * 0.35, rwStall - 16, 21);
+      const rx = width * 0.54;
+      const rwStall = width * 0.43;
+      drawWoodPlank(ctx, rx + 12, height * 0.28, 10, height * 0.25, '#9c7b52', '#6e5232');
+      drawWoodPlank(ctx, rx + rwStall - 20, height * 0.28, 10, height * 0.25, '#9c7b52', '#6e5232');
+      drawWoodPlank(ctx, rx, height * 0.28, rwStall, height * 0.095, '#e8e2d5', '#c8bfa9');
+      drawWrappedSignText(ctx, signB, rx + rwStall / 2, height * 0.328, rwStall - 16, 20);
 
-      // Counter fronts FIRST when sellers stand in front during laughing beat 0
-      if (beat === 0) {
-        drawWoodPlank(ctx, lx - 6, height * 0.56, lwStall + 12, height * 0.13, '#b58d61', '#7d5a34');
-        drawWoodPlank(ctx, rx - 6, height * 0.56, rwStall + 12, height * 0.13, '#a67f55', '#735330');
-        for (let i = 0; i < 4; i++) {
-          drawWaterBottle(ctx, lx + 20 + i * 28, height * 0.535, 0.88, 0, 0.8);
-        }
-        drawGlassDispenser(ctx, rx + rwStall - 46, height * 0.535, 0.92, t);
-        // Sellers laughing in front of the counters with cash
-        drawCartoonStickman(ctx, {
-          x: width * 0.3,
-          y: groundY + 12,
-          scale: 0.94,
-          facing: 1,
-          mood: 'laugh_tears',
-          pose: 'laugh_hold_cash',
-          capColor: '#dc2626',
-          holdingCash: true,
-          tears: true,
-          t,
-        });
-        drawCartoonStickman(ctx, {
-          x: width * 0.68,
-          y: groundY + 12,
-          scale: 0.94,
-          facing: -1,
-          mood: 'laugh_tears',
-          pose: 'wipe_tear',
-          apronColor: '#2d6a4f',
-          tears: true,
-          t,
-        });
-      } else {
-        // Sellers standing higher BEHIND counters so faces are completely clear above bottles
-        drawCartoonStickman(ctx, {
-          x: width * 0.16,
-          y: groundY - 22,
-          scale: 0.92,
-          facing: 1,
-          mood: beat === 1 ? 'chug' : 'deadpan',
-          pose: beat === 1 ? 'chug_bottle' : 'stand',
-          capColor: '#dc2626',
-          holdingBottle: beat === 1,
-          t,
-        });
-        drawCartoonStickman(ctx, {
-          x: width * 0.72,
-          y: groundY - 22,
-          scale: 0.92,
-          facing: -1,
-          mood: beat === 1 ? 'chug' : 'deadpan',
-          pose: beat === 1 ? 'chug_bottle' : 'stand',
-          apronColor: '#2d6a4f',
-          holdingBottle: beat === 1,
-          t,
-        });
-        // Counter fronts
-        drawWoodPlank(ctx, lx - 6, height * 0.56, lwStall + 12, height * 0.13, '#b58d61', '#7d5a34');
-        drawWoodPlank(ctx, rx - 6, height * 0.56, rwStall + 12, height * 0.13, '#a67f55', '#735330');
-        for (let i = 0; i < 4; i++) {
-          drawWaterBottle(ctx, lx + 20 + i * 28, height * 0.535, 0.85, 0, 0.8);
-        }
-        drawGlassDispenser(ctx, rx + rwStall - 46, height * 0.535, 0.92, t);
-        // Customer stickmen in foreground during escalation & punchline
-        drawCartoonStickman(ctx, {
-          x: width * 0.31,
-          y: groundY + 18,
-          scale: 0.95,
-          facing: 1,
-          mood: beat === 1 ? 'chug' : 'exhausted',
-          pose: beat === 1 ? 'chug_bottle' : 'exhausted_point',
-          holdingBottle: beat === 1,
-          sweat: beat === 2,
-          t,
-        });
-        drawCartoonStickman(ctx, {
-          x: width * 0.62,
-          y: groundY + 18,
-          scale: 0.95,
-          facing: -1,
-          mood: beat === 1 ? 'chug' : 'exhausted',
-          pose: beat === 1 ? 'chug_bottle' : 'exhausted_point',
-          holdingBottle: beat === 1,
-          sweat: beat === 2,
-          t,
-        });
-      }
+      drawWoodPlank(ctx, lx - 6, height * 0.525, lwStall + 12, height * 0.12, '#b58d61', '#7d5a34');
+      drawWoodPlank(ctx, rx - 6, height * 0.525, rwStall + 12, height * 0.12, '#a67f55', '#735330');
+      for (let i = 0; i < 4; i++) drawWaterBottle(ctx, lx + 20 + i * 28, height * 0.502, 0.84, 0, 0.8);
+      drawGlassDispenser(ctx, rx + rwStall - 46, height * 0.502, 0.88, t);
+
+      // Always render exactly 2 crisp comedy characters (no duplicate clones)
+      drawCartoonStickman(ctx, {
+        x: width * 0.28, y: groundY + 4, scale: 0.94, facing: 1,
+        mood: activeBeat.moodLeft,
+        pose: beat === 1 ? 'chug_bottle' : beat === 2 ? 'exhausted_point' : activeBeat.poseLeft,
+        capColor: '#dc2626',
+        holdingCash: beat === 0,
+        holdingBottle: beat === 1,
+        tears: activeBeat.moodLeft === 'laugh_tears',
+        sweat: beat === 2,
+        mouthOpen: mouthL, blinking: blinkL, squashX: sq.sx, squashY: sq.sy, t,
+      });
+      drawCartoonStickman(ctx, {
+        x: width * 0.72, y: groundY + 4, scale: 0.94, facing: -1,
+        mood: activeBeat.moodRight,
+        pose: beat === 1 ? 'chug_bottle' : beat === 2 ? 'exhausted_point' : activeBeat.poseRight,
+        apronColor: '#2d6a4f',
+        holdingBottle: beat === 1,
+        tears: activeBeat.moodRight === 'laugh_tears',
+        sweat: beat === 2,
+        mouthOpen: mouthR, blinking: blinkR, squashX: sq.sx, squashY: sq.sy, t,
+      });
     } else if (rigType === 'stickman_meeting_pain' || rigType === 'stickman_desk_burnout') {
-      // Bright daytime cartoon office room
-      ctx.fillStyle = '#e5eef5';
-      ctx.fillRect(0, 0, width, height);
+      // 2. Bright sunlit cartoon office / burnout cubicle
+      ctx.fillStyle = rigType === 'stickman_desk_burnout' ? '#eef2f6' : '#e5eef5';
+      ctx.fillRect(-140, -140, width + 280, height + 280);
 
-      // Floor
+      // Subtle diagonal daylight window shaft
+      ctx.fillStyle = 'rgba(255, 252, 235, 0.35)';
+      ctx.beginPath();
+      ctx.moveTo(width * 0.09, height * 0.09);
+      ctx.lineTo(width * 0.39, height * 0.09);
+      ctx.lineTo(width * 0.62, height * 0.72);
+      ctx.lineTo(width * 0.14, height * 0.72);
+      ctx.closePath();
+      ctx.fill();
+
       ctx.fillStyle = '#c8a982';
-      ctx.fillRect(0, height * 0.62, width, height * 0.38);
+      ctx.fillRect(-140, height * 0.62, width + 280, height * 0.52);
       ctx.strokeStyle = '#785a3a';
       ctx.lineWidth = 3;
       ctx.beginPath();
-      ctx.moveTo(0, height * 0.62);
-      ctx.lineTo(width, height * 0.62);
+      ctx.moveTo(-140, height * 0.62);
+      ctx.lineTo(width + 140, height * 0.62);
       ctx.stroke();
 
-      // Window showing sunny sky (clearly above whiteboard)
+      // Window clear above whiteboard
       ctx.fillStyle = '#7dd3fc';
-      drawRoundedRect(ctx, width * 0.09, height * 0.09, width * 0.3, height * 0.145, 8);
+      drawRoundedRectPath(ctx, width * 0.09 - px * 0.15, height * 0.09, width * 0.3, height * 0.145, 8);
       ctx.fill();
       ctx.strokeStyle = '#64748b';
       ctx.lineWidth = 5;
       ctx.stroke();
-      drawCloud(ctx, width * 0.22, height * 0.16, 0.45);
+      drawCloud(ctx, width * 0.22 + Math.sin(t * 0.4) * 8 - px * 0.25, height * 0.16, 0.44);
 
       // Spinning office wall clock
       const clkX = width * 0.82;
@@ -1309,189 +1280,308 @@ export const CartoonStickmanScene: React.FC<CartoonStickmanSceneProps> = ({
       ctx.lineTo(clkX + Math.cos(t * 0.8) * 14, clkY + Math.sin(t * 0.8) * 14);
       ctx.stroke();
 
-      // Whiteboard in center with wood frame and handwritten sarcasm text
+      // Whiteboard with handwritten sarcasm sign
       drawWoodPlank(ctx, width * 0.1, height * 0.28, width * 0.8, height * 0.17, '#ffffff', '#f1f5f9', '#8b643c');
       drawWrappedSignText(ctx, signA, width * 0.5, height * 0.34, width * 0.72, 24, '#1e293b');
       drawWrappedSignText(ctx, signB, width * 0.5, height * 0.405, width * 0.68, 18, '#dc2626');
 
-      // Two expressive stickmen: exhausted worker & smug boss (script-driven expressions)
-      const moodCue = `${title} ${keyLabels.join(' ')} ${metricBadge}`;
-      drawCartoonStickman(ctx, {
-        x: width * 0.29,
-        y: groundY + 10,
-        scale: 0.96,
-        facing: 1,
-        mood: beat === 0 ? pickMoodFromText(moodCue, 'deadpan') : beat === 1 ? 'panic' : 'exhausted',
-        pose: beat === 0 ? 'typing' : beat === 1 ? 'hands_up_shock' : 'exhausted_point',
-        holdingMug: beat === 0,
-        sweat: beat >= 1,
-        glasses: true,
-        t,
-      });
+      if (rigType === 'stickman_desk_burnout') {
+        // Sticky notes wall accents
+        const noteColors = ['#fde047', '#f9a8d4', '#86efac', '#7dd3fc'];
+        noteColors.forEach((nc, idx) => {
+          ctx.fillStyle = nc;
+          ctx.strokeStyle = '#475569';
+          ctx.lineWidth = 1.5;
+          const nx = width * (0.48 + idx * 0.08);
+          const ny = height * (0.14 + (idx % 2) * 0.05);
+          ctx.save();
+          ctx.translate(nx, ny);
+          ctx.rotate(-0.12 + idx * 0.08);
+          ctx.fillRect(-14, -14, 28, 28);
+          ctx.strokeRect(-14, -14, 28, 28);
+          ctx.restore();
+        });
+      }
 
       drawCartoonStickman(ctx, {
-        x: width * 0.73,
-        y: groundY + 10,
-        scale: 0.96,
-        facing: -1,
-        mood: beat === 0 ? 'laugh_tears' : beat === 1 ? pickMoodFromText(moodCue, 'smug') : 'side_eye',
-        pose: beat === 0 ? 'laugh_hold_cash' : beat === 1 ? 'point_left' : 'stand',
-        tieColor: '#dc2626',
-        holdingCash: beat === 0,
-        tears: beat === 0,
-        t,
+        x: width * 0.29, y: groundY + 4, scale: 0.94, facing: 1,
+        mood: activeBeat.moodLeft, pose: activeBeat.poseLeft,
+        holdingMug: beat === 0, sweat: beat >= 1, glasses: true,
+        mouthOpen: mouthL, blinking: blinkL, squashX: sq.sx, squashY: sq.sy, t,
+      });
+      drawCartoonStickman(ctx, {
+        x: width * 0.73, y: groundY + 4, scale: 0.94, facing: -1,
+        mood: activeBeat.moodRight, pose: activeBeat.poseRight,
+        tieColor: '#dc2626', holdingCash: beat === 0, tears: activeBeat.moodRight === 'laugh_tears',
+        mouthOpen: mouthR, blinking: blinkR, squashX: sq.sx, squashY: sq.sy, t,
       });
 
-      // Wooden desk / conference table with grounded legs
-      drawWoodPlank(ctx, width * 0.1, height * 0.635, 14, height * 0.095, '#8b643c', '#5c4024');
-      drawWoodPlank(ctx, width * 0.87, height * 0.635, 14, height * 0.095, '#8b643c', '#5c4024');
-      drawWoodPlank(ctx, width * 0.06, height * 0.58, width * 0.88, height * 0.055, '#b58d61', '#7d5a34');
-      drawCoffeeMug(ctx, width * 0.18, height * 0.565, 0.75, t);
+      // Legged wooden desk / conference table
+      drawWoodPlank(ctx, width * 0.1, height * 0.595, 14, height * 0.09, '#8b643c', '#5c4024');
+      drawWoodPlank(ctx, width * 0.87, height * 0.595, 14, height * 0.09, '#8b643c', '#5c4024');
+      drawWoodPlank(ctx, width * 0.06, height * 0.545, width * 0.88, height * 0.052, '#b58d61', '#7d5a34');
+      drawCoffeeMug(ctx, width * 0.18, height * 0.532, 0.72, t);
+      // Glowing laptop prop on desk
+      ctx.fillStyle = '#334155';
+      ctx.strokeStyle = '#0f172a';
+      ctx.lineWidth = 2.5;
+      drawRoundedRectPath(ctx, width * 0.39, height * 0.483, 56, 38, 4);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#7dd3fc';
+      ctx.fillRect(width * 0.39 + 5, height * 0.483 + 5, 46, 28);
+    } else if (rigType === 'stickman_street_commute') {
+      // 3. Rainy cartoon bus stop street (for Monday / commute / social irony)
+      const sky = ctx.createLinearGradient(0, 0, 0, height * 0.62);
+      sky.addColorStop(0, '#5a708c');
+      sky.addColorStop(1, '#9ab0c7');
+      ctx.fillStyle = sky;
+      ctx.fillRect(-140, -140, width + 280, height + 280);
+
+      // Distant city silhouette (parallax)
+      ctx.fillStyle = '#6c829e';
+      for (let i = 0; i < 6; i++) {
+        const bx = i * (width * 0.19) - px * 0.35;
+        const bh = 110 + (i % 3) * 48;
+        ctx.fillRect(bx, height * 0.54 - bh, width * 0.17, bh + 40);
+      }
+      // Sidewalk & road & puddle
+      ctx.fillStyle = '#cbd5e1';
+      ctx.fillRect(-140, height * 0.56, width + 280, height * 0.52);
+      ctx.fillStyle = '#64748b';
+      ctx.fillRect(-140, height * 0.72, width + 280, height * 0.38);
+      ctx.fillStyle = 'rgba(125, 211, 252, 0.55)';
+      ctx.beginPath();
+      ctx.ellipse(width * 0.44, height * 0.695, 76, 12, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Streetlamp + warm glow cone
+      ctx.fillStyle = '#334155';
+      ctx.fillRect(width * 0.84, height * 0.19, 10, height * 0.44);
+      const lg = ctx.createRadialGradient(width * 0.845, height * 0.2, 6, width * 0.845, height * 0.2, 125);
+      lg.addColorStop(0, 'rgba(254, 240, 138, 0.78)');
+      lg.addColorStop(1, 'rgba(254, 240, 138, 0)');
+      ctx.fillStyle = lg;
+      ctx.beginPath();
+      ctx.arc(width * 0.845, height * 0.2, 125, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Bus shelter back glass & roof canopy
+      ctx.fillStyle = '#334155';
+      ctx.fillRect(width * 0.1, height * 0.36, 9, height * 0.28);
+      ctx.fillRect(width * 0.66, height * 0.36, 9, height * 0.28);
+      ctx.fillStyle = 'rgba(226, 232, 240, 0.32)';
+      ctx.fillRect(width * 0.11, height * 0.37, width * 0.55, height * 0.23);
+      ctx.fillStyle = '#475569';
+      ctx.fillRect(width * 0.06, height * 0.34, width * 0.65, 14);
+
+      // Bus stop sign positioned cleanly below upper safe band
+      drawWoodPlank(ctx, width * 0.08, height * 0.23, width * 0.58, height * 0.11, '#f8fafc', '#e2e8f0', '#334155');
+      drawWrappedSignText(ctx, signA, width * 0.37, height * 0.273, width * 0.52, 20, '#0f172a');
+      drawWrappedSignText(ctx, signB, width * 0.37, height * 0.313, width * 0.5, 15, '#dc2626');
+
+      // Proper legged wooden bench with backrest (behind characters)
+      drawWoodPlank(ctx, width * 0.15, height * 0.535, width * 0.46, 15, '#a87c4f', '#7d5a34');
+      ctx.fillStyle = '#334155';
+      ctx.fillRect(width * 0.18, height * 0.55, 8, height * 0.095);
+      ctx.fillRect(width * 0.56, height * 0.55, 8, height * 0.095);
+      drawWoodPlank(ctx, width * 0.14, height * 0.575, width * 0.48, 17, '#b58858', '#7d5a34');
+
+      drawCartoonStickman(ctx, {
+        x: width * 0.34, y: groundY + 4, scale: 0.96, facing: 1,
+        mood: activeBeat.moodLeft, pose: activeBeat.poseLeft,
+        capColor: '#1e293b', holdingMug: true, sweat: beat >= 1,
+        mouthOpen: mouthL, blinking: blinkL, squashX: sq.sx, squashY: sq.sy, t,
+      });
+      drawCartoonStickman(ctx, {
+        x: width * 0.72, y: groundY + 4, scale: 0.96, facing: -1,
+        mood: activeBeat.moodRight, pose: activeBeat.poseRight,
+        tieColor: '#dc2626', mouthOpen: mouthR, blinking: blinkR, squashX: sq.sx, squashY: sq.sy, t,
+      });
+    } else if (rigType === 'stickman_bank_chart') {
+      // 4. Crisp boardroom / economy crashing chart world
+      ctx.fillStyle = '#ecfdf5';
+      ctx.fillRect(-140, -140, width + 280, height + 280);
+      ctx.fillStyle = '#a7f3d0';
+      ctx.fillRect(-140, height * 0.58, width + 280, height * 0.56);
+
+      // Giant crashing chart board clear below upper badge/speech zone (y >= 0.23)
+      drawWoodPlank(ctx, width * 0.08, height * 0.235, width * 0.84, height * 0.285, '#ffffff', '#f8fafc', '#0f766e');
+      drawWrappedSignText(ctx, signA, width * 0.5, height * 0.282, width * 0.76, 22, '#0f172a');
+      drawWrappedSignText(ctx, signB, width * 0.5, height * 0.326, width * 0.72, 17, '#dc2626');
+      // Animated crashing line graph
+      ctx.strokeStyle = '#dc2626';
+      ctx.lineWidth = 6;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      const pts = [
+        [width * 0.16, height * 0.405],
+        [width * 0.32, height * 0.375],
+        [width * 0.48, height * 0.42],
+        [width * 0.64, height * 0.38],
+        [width * 0.82, height * (0.39 + u * 0.1)],
+      ];
+      ctx.beginPath();
+      pts.forEach(([px0, py0], idx) => (idx === 0 ? ctx.moveTo(px0, py0) : ctx.lineTo(px0, py0)));
+      ctx.stroke();
+
+      drawCartoonStickman(ctx, {
+        x: width * 0.29, y: groundY + 4, scale: 0.94, facing: 1,
+        mood: activeBeat.moodLeft, pose: activeBeat.poseLeft,
+        glasses: true, sweat: beat >= 1,
+        mouthOpen: mouthL, blinking: blinkL, squashX: sq.sx, squashY: sq.sy, t,
+      });
+      drawCartoonStickman(ctx, {
+        x: width * 0.73, y: groundY + 4, scale: 0.94, facing: -1,
+        mood: activeBeat.moodRight, pose: activeBeat.poseRight,
+        tieColor: '#16a34a', holdingCash: true,
+        mouthOpen: mouthR, blinking: blinkR, squashX: sq.sx, squashY: sq.sy, t,
+      });
     } else if (rigType === 'stickman_brain_overthink') {
-      // Cozy evening bedroom with lamp, moon window & giant 03:00 clock
+      // 5. Cozy evening bedroom with moon window & 03:00 AM clock
       const wall = ctx.createLinearGradient(0, 0, 0, height);
       wall.addColorStop(0, '#1e3a5f');
       wall.addColorStop(1, '#314e72');
       ctx.fillStyle = wall;
-      ctx.fillRect(0, 0, width, height);
-
-      // Floor
+      ctx.fillRect(-140, -140, width + 280, height + 280);
       ctx.fillStyle = '#5c4632';
-      ctx.fillRect(0, height * 0.64, width, height * 0.36);
+      ctx.fillRect(-140, height * 0.60, width + 280, height * 0.54);
 
-      // Moon window
       ctx.fillStyle = '#0f172a';
-      drawRoundedRect(ctx, width * 0.1, height * 0.13, width * 0.3, height * 0.2, 8);
+      drawRoundedRectPath(ctx, width * 0.1 - px * 0.15, height * 0.21, width * 0.3, height * 0.17, 8);
       ctx.fill();
       ctx.strokeStyle = '#cbd5e1';
       ctx.lineWidth = 4;
       ctx.stroke();
       ctx.fillStyle = '#fef08a';
       ctx.beginPath();
-      ctx.arc(width * 0.26, height * 0.21, 20, 0, Math.PI * 2);
+      ctx.arc(width * 0.26 - px * 0.18, height * 0.275, 19, 0, Math.PI * 2);
       ctx.fill();
 
-      // Digital clock sign
-      drawWoodPlank(ctx, width * 0.55, height * 0.17, width * 0.35, height * 0.09, '#1e293b', '#0f172a', '#64748b');
-      drawWrappedSignText(ctx, '03:00 AM', width * 0.725, height * 0.215, width * 0.3, 24, '#f43f5e');
+      drawWoodPlank(ctx, width * 0.55, height * 0.23, width * 0.35, height * 0.09, '#1e293b', '#0f172a', '#64748b');
+      drawWrappedSignText(ctx, '03:00 AM', width * 0.725, height * 0.275, width * 0.3, 24, '#f43f5e');
 
-      // Giant comic thought bubble with sarcasm headline
       ctx.fillStyle = '#ffffff';
       ctx.strokeStyle = '#0f172a';
       ctx.lineWidth = 3.5;
-      drawRoundedRect(ctx, width * 0.1, height * 0.33, width * 0.8, height * 0.13, 24);
+      drawRoundedRectPath(ctx, width * 0.1, height * 0.38, width * 0.8, height * 0.125, 24);
       ctx.fill();
       ctx.stroke();
-      drawWrappedSignText(ctx, signA, width * 0.5, height * 0.38, width * 0.72, 21, '#0f172a');
-      drawWrappedSignText(ctx, signB, width * 0.5, height * 0.43, width * 0.68, 17, '#e11d48');
+      drawWrappedSignText(ctx, signA, width * 0.5, height * 0.425, width * 0.72, 21, '#0f172a');
+      drawWrappedSignText(ctx, signB, width * 0.5, height * 0.472, width * 0.68, 17, '#e11d48');
 
       drawCartoonStickman(ctx, {
-        x: width * 0.5,
-        y: groundY + 12,
-        scale: 1.08,
-        facing: 1,
-        mood: beat === 0 ? 'sleepy_yawn' : beat === 1 ? 'confused' : 'blank_stare',
-        pose: beat === 0 ? 'stand' : beat === 1 ? 'hands_up_shock' : 'exhausted_point',
-        sweat: beat >= 1,
-        t,
+        x: width * 0.5, y: groundY + 4, scale: 1.04, facing: 1,
+        mood: activeBeat.moodLeft, pose: activeBeat.poseLeft, sweat: beat >= 1,
+        mouthOpen: mouthL, blinking: blinkL, squashX: sq.sx, squashY: sq.sy, t,
       });
     } else if (rigType === 'stickman_phone_doomscroll') {
-      // Bright warm living room + giant glowing cartoon phone
+      // 6. Warm living room + giant scrolling smartphone
       ctx.fillStyle = '#fef3c7';
-      ctx.fillRect(0, 0, width, height);
+      ctx.fillRect(-140, -140, width + 280, height + 280);
       ctx.fillStyle = '#d6b48c';
-      ctx.fillRect(0, height * 0.64, width, height * 0.36);
+      ctx.fillRect(-140, height * 0.60, width + 280, height * 0.54);
 
-      // Wall banner sign
-      drawWoodPlank(ctx, width * 0.08, height * 0.14, width * 0.84, height * 0.11, '#ffffff', '#f8fafc', '#334155');
-      drawWrappedSignText(ctx, signA, width * 0.5, height * 0.185, width * 0.78, 22, '#0f172a');
-      drawWrappedSignText(ctx, signB, width * 0.5, height * 0.228, width * 0.72, 17, '#0284c7');
+      drawWoodPlank(ctx, width * 0.08, height * 0.225, width * 0.84, height * 0.105, '#ffffff', '#f8fafc', '#334155');
+      drawWrappedSignText(ctx, signA, width * 0.5, height * 0.268, width * 0.78, 22, '#0f172a');
+      drawWrappedSignText(ctx, signB, width * 0.5, height * 0.308, width * 0.72, 17, '#0284c7');
 
-      // Giant smartphone prop
       ctx.fillStyle = '#1e293b';
       ctx.strokeStyle = '#0f172a';
       ctx.lineWidth = 4;
-      drawRoundedRect(ctx, width * 0.58, height * 0.31, width * 0.3, height * 0.32, 18);
+      drawRoundedRectPath(ctx, width * 0.58, height * 0.36, width * 0.3, height * 0.29, 18);
       ctx.fill();
       ctx.stroke();
       ctx.fillStyle = '#e0f2fe';
-      drawRoundedRect(ctx, width * 0.605, height * 0.335, width * 0.25, height * 0.26, 8);
+      drawRoundedRectPath(ctx, width * 0.605, height * 0.382, width * 0.25, height * 0.235, 8);
       ctx.fill();
-      // Scrolling feed cards
       for (let i = 0; i < 3; i++) {
-        const cy = height * 0.35 + (((t * 42 + i * 70) % 210));
-        if (cy < height * 0.55) {
+        const cy = height * 0.395 + ((t * 48 + i * 70) % 190);
+        if (cy < height * 0.575) {
           ctx.fillStyle = i % 2 === 0 ? '#38bdf8' : '#fbbf24';
-          drawRoundedRect(ctx, width * 0.62, cy, width * 0.22, 34, 6);
+          drawRoundedRectPath(ctx, width * 0.62, cy, width * 0.22, 30, 6);
           ctx.fill();
         }
       }
 
       drawCartoonStickman(ctx, {
-        x: width * 0.31,
-        y: groundY + 10,
-        scale: 1.0,
-        facing: 1,
-        mood: beat === 0 ? 'cool_shades' : beat === 1 ? 'eyeroll' : 'blank_stare',
-        pose: beat <= 1 ? 'scroll_phone' : 'exhausted_point',
-        sweat: beat === 2,
-        capColor: '#2563eb',
-        t,
+        x: width * 0.31, y: groundY + 4, scale: 0.98, facing: 1,
+        mood: activeBeat.moodLeft, pose: activeBeat.poseLeft,
+        sweat: beat === 2, capColor: '#2563eb',
+        mouthOpen: mouthL, blinking: blinkL, squashX: sq.sx, squashY: sq.sy, t,
       });
     } else {
-      // stickman_treadmill_ratrace: Bright sky track / gym with treadmill + dangling reward
+      // 7. Bright sky track / gym with animated treadmill belt
       const sky = ctx.createLinearGradient(0, 0, 0, height * 0.62);
       sky.addColorStop(0, '#7cc6ee');
       sky.addColorStop(1, '#dcf0fa');
       ctx.fillStyle = sky;
-      ctx.fillRect(0, 0, width, height);
-      drawCloud(ctx, width * 0.22, height * 0.22, 0.85);
-      drawCloud(ctx, width * 0.78, height * 0.26, 0.75);
+      ctx.fillRect(-140, -140, width + 280, height + 280);
+      drawCloud(ctx, width * 0.22 + Math.sin(t * 0.3) * 12 - px * 0.35, height * 0.22, 0.85);
+      drawCloud(ctx, width * 0.78 + Math.cos(t * 0.25) * 12 - px * 0.35, height * 0.26, 0.75);
 
       ctx.fillStyle = '#cbd5e1';
-      ctx.fillRect(0, height * 0.62, width, height * 0.38);
+      ctx.fillRect(-140, height * 0.58, width + 280, height * 0.56);
 
-      // Signpost
-      drawWoodPlank(ctx, width * 0.08, height * 0.14, width * 0.84, height * 0.12, '#fef9c3', '#fde047', '#854d0e');
-      drawWrappedSignText(ctx, signA, width * 0.5, height * 0.185, width * 0.78, 22, '#422006');
-      drawWrappedSignText(ctx, signB, width * 0.5, height * 0.232, width * 0.72, 17, '#dc2626');
+      drawWoodPlank(ctx, width * 0.08, height * 0.225, width * 0.84, height * 0.115, '#fef9c3', '#fde047', '#854d0e');
+      drawWrappedSignText(ctx, signA, width * 0.5, height * 0.268, width * 0.78, 22, '#422006');
+      drawWrappedSignText(ctx, signB, width * 0.5, height * 0.312, width * 0.72, 17, '#dc2626');
 
-      // Treadmill
       ctx.fillStyle = '#475569';
       ctx.strokeStyle = '#0f172a';
       ctx.lineWidth = 3.5;
-      drawRoundedRect(ctx, width * 0.16, groundY - 12, width * 0.5, 22, 10);
+      drawRoundedRectPath(ctx, width * 0.16, groundY - 12, width * 0.5, 22, 10);
       ctx.fill();
       ctx.stroke();
 
-      // Running worker stickman
       drawCartoonStickman(ctx, {
-        x: width * 0.4,
-        y: groundY - 8,
-        scale: 0.96,
-        facing: 1,
-        mood: beat === 0 ? 'manic_grin' : beat === 1 ? 'angry_rage' : 'crying_sad',
-        pose: 'run',
-        sweat: beat >= 1,
-        t,
+        x: width * 0.4, y: groundY - 10, scale: 0.94, facing: 1,
+        mood: activeBeat.moodLeft, pose: 'run', sweat: beat >= 1,
+        mouthOpen: mouthL, blinking: blinkL, squashX: sq.sx, squashY: sq.sy, t,
       });
-
-      // Smug boss dangling cash
       drawCartoonStickman(ctx, {
-        x: width * 0.78,
-        y: groundY + 12,
-        scale: 0.94,
-        facing: -1,
-        mood: beat === 0 ? 'evil_scheme' : 'cool_shades',
-        pose: 'point_left',
-        tieColor: '#dc2626',
-        holdingCash: true,
-        t,
+        x: width * 0.78, y: groundY + 4, scale: 0.92, facing: -1,
+        mood: activeBeat.moodRight, pose: 'point_left',
+        tieColor: '#dc2626', holdingCash: true,
+        mouthOpen: mouthR, blinking: blinkR, squashX: sq.sx, squashY: sq.sy, t,
       });
     }
 
+    // Dynamic comic VFX layer (in world space)
+    drawDynamicVfx(ctx, activeBeat.vfx, width, height, t, beatProgress);
     ctx.restore();
-  }, [rigType, title, keyLabels, metricBadge, frame, fps, durationInFrames, width, height]);
+
+    // Screen-space whip-pan speed lines & speech/reaction pop-ins (strictly inside upper safe band, never over signs)
+    if (cam.speedLineAlpha > 0.02) {
+      drawSpeedLines(ctx, width, height, cam.speedLineAlpha, t);
+    }
+
+    const isRightSpeaker = activeBeat.speaker === 'right';
+    drawReactionBadge(
+      ctx,
+      isRightSpeaker ? width * 0.78 : width * 0.22,
+      height * 0.068,
+      activeBeat.reactionTag,
+      beatProgress,
+      t,
+    );
+    if (activeBeat.speechText) {
+      drawSpeechBubble(
+        ctx,
+        isRightSpeaker ? width * 0.62 : width * 0.38,
+        height * 0.145,
+        activeBeat.speechText,
+        isRightSpeaker ? 'right' : 'left',
+        beatProgress,
+      );
+    }
+
+    // Brief 2-frame transition flash on intra-scene camera cuts
+    if (cam.flashAlpha > 0.01) {
+      ctx.fillStyle = `rgba(255, 255, 255, ${cam.flashAlpha})`;
+      ctx.fillRect(0, 0, width, height);
+    }
+  }, [rigType, title, keyLabels, metricBadge, cameraAngle, lensMm, narration, words, frame, fps, durationInFrames, width, height]);
 
   return <canvas ref={canvasRef} style={{ width: '100%', height: '100%', display: 'block' }} />;
 };
