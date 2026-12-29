@@ -1,7 +1,7 @@
 import React from 'react';
 import type { ComedyBeat, ComedyBlueprint } from './dailyComedyRooms';
 import type { WordTiming } from './ExplainerComposition';
-import { RicoPuppet } from './RicoPuppet';
+import { computeRicoPose, getRicoAnchorWorld, RicoPuppet } from './RicoPuppet';
 import { RicoSlapstickOverlay } from './RicoSlapstickOverlay';
 
 export interface RicoCameraStageProps {
@@ -24,6 +24,14 @@ export interface RicoCameraStageProps {
 }
 
 const INK = '#1A1A18';
+const TABLE_ROOMS = new Set([
+  'dining_table',
+  'coffee_shop',
+  'kitchen_chaos',
+  'office_cubicle',
+  'cinema_booth',
+  'bank_counter',
+]);
 
 interface PaletteCfg {
   bgTop: string;
@@ -32,6 +40,9 @@ interface PaletteCfg {
   accent: string;
   vignette: string;
   sil: string;
+  tableTop: string;
+  tableFront: string;
+  tableLeg: string;
 }
 
 const PALETTES: Record<string, PaletteCfg> = {
@@ -42,14 +53,20 @@ const PALETTES: Record<string, PaletteCfg> = {
     accent: '#C9C29B',
     vignette: 'rgba(26,26,24,0.22)',
     sil: '#23231F',
+    tableTop: '#9A6D4D',
+    tableFront: '#7D5438',
+    tableLeg: '#5E3E28',
   },
   interior_olive: {
-    bgTop: '#9B9E89',
-    bgBot: '#7E826E',
-    ground: '#6B6E5C',
-    accent: '#B0B39E',
-    vignette: 'rgba(20,22,18,0.32)',
-    sil: '#1E201C',
+    bgTop: '#9E9F8B',
+    bgBot: '#7F836F',
+    ground: '#6A6C5B',
+    accent: '#B4B6A1',
+    vignette: 'rgba(20,22,18,0.34)',
+    sil: '#1C1E1A',
+    tableTop: '#936748',
+    tableFront: '#724D34',
+    tableLeg: '#533724',
   },
   night_dread: {
     bgTop: '#4B525A',
@@ -58,6 +75,9 @@ const PALETTES: Record<string, PaletteCfg> = {
     accent: '#646D77',
     vignette: 'rgba(10,12,15,0.48)',
     sil: '#121417',
+    tableTop: '#564E49',
+    tableFront: '#403935',
+    tableLeg: '#2D2825',
   },
   gym_muted: {
     bgTop: '#C8C7B6',
@@ -66,69 +86,249 @@ const PALETTES: Record<string, PaletteCfg> = {
     accent: '#D8D7C8',
     vignette: 'rgba(26,26,22,0.28)',
     sil: '#21211D',
+    tableTop: '#8C6C54',
+    tableFront: '#6E533F',
+    tableLeg: '#523D2D',
   },
 };
 
-function renderHandInkedProp(propName: string, cx: number, cy: number, scale = 1.0): React.ReactNode {
+function wobbleRectPath(x: number, y: number, w: number, h: number, seed = 1): string {
+  const j = (n: number) => Math.sin(seed * 12.7 + n * 4.3) * 1.8;
+  return [
+    `M ${(x + j(1)).toFixed(1)} ${(y + j(2)).toFixed(1)}`,
+    `Q ${(x + w * 0.5).toFixed(1)} ${(y + j(3) * 1.2).toFixed(1)} ${(x + w + j(4)).toFixed(1)} ${(y + j(5)).toFixed(1)}`,
+    `Q ${(x + w + j(6) * 1.2).toFixed(1)} ${(y + h * 0.5).toFixed(1)} ${(x + w + j(7)).toFixed(1)} ${(y + h + j(8)).toFixed(1)}`,
+    `Q ${(x + w * 0.5).toFixed(1)} ${(y + h + j(9) * 1.2).toFixed(1)} ${(x + j(10)).toFixed(1)} ${(y + h + j(11)).toFixed(1)}`,
+    `Z`,
+  ].join(' ');
+}
+
+function renderHandInkedProp(
+  propName: string,
+  cx: number,
+  cy: number,
+  scale = 1.0,
+  options?: { fillLevel?: 'full' | 'half' | 'empty'; onTable?: boolean },
+): React.ReactNode {
   const k = String(propName || '').toLowerCase();
+  const fillLevel = options?.fillLevel || 'full';
+  const onTable = Boolean(options?.onTable);
+
+  const shadowRx = k === 'fries_tray' ? 40 : k === 'burger_box' ? 36 : k === 'hot_sauce' ? 14 : 28;
+  const shadow = onTable ? (
+    <ellipse cx={0} cy={22} rx={shadowRx} ry={6.5} fill="rgba(26,26,24,0.28)" />
+  ) : null;
+
   return (
-    <g transform={`translate(${cx}, ${cy}) scale(${scale})`}>
+    <g transform={`translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) scale(${scale})`}>
+      {shadow}
       {k === 'fries_tray' ? (
         <>
-          <rect x={-38} y={4} width={76} height={18} rx={4} fill="#DC2626" stroke={INK} strokeWidth={3.6} />
-          {[-26, -12, 2, 16, 26].map((fx, i) => (
-            <rect key={i} x={fx - 4} y={-28 + (i % 2) * 6} width={8} height={34} rx={2} fill="#FACC15" stroke={INK} strokeWidth={2.8} transform={`rotate(${(i - 2) * 5}, ${fx}, 4)`} />
-          ))}
+          {/* Fries fill state: full (7 fries), half (3 fries), empty (crumbs only!) */}
+          {fillLevel === 'full' ? (
+            <>
+              {[-27, -18, -9, 0, 9, 18, 27].map((fx, i) => (
+                <rect
+                  key={i}
+                  x={fx - 4}
+                  y={-32 + (i % 3) * 6}
+                  width={8.5}
+                  height={38}
+                  rx={2}
+                  fill="#D6B24C"
+                  stroke={INK}
+                  strokeWidth={2.6}
+                  transform={`rotate(${(i - 3) * 4.5}, ${fx}, 6)`}
+                />
+              ))}
+            </>
+          ) : fillLevel === 'half' ? (
+            <>
+              {[-22, -6, 16].map((fx, i) => (
+                <rect
+                  key={i}
+                  x={fx - 4}
+                  y={-22 + (i % 2) * 8}
+                  width={8.5}
+                  height={30}
+                  rx={2}
+                  fill="#D6B24C"
+                  stroke={INK}
+                  strokeWidth={2.6}
+                  transform={`rotate(${(i - 1) * 9}, ${fx}, 6)`}
+                />
+              ))}
+            </>
+          ) : (
+            <>
+              {/* Empty tray crumbs for instant comedic read */}
+              <circle cx={-12} cy={4} r={2.4} fill="#C9A84C" stroke={INK} strokeWidth={1.2} />
+              <circle cx={8} cy={5} r={2.0} fill="#C9A84C" stroke={INK} strokeWidth={1.2} />
+              <rect x={16} y={1} width={9} height={3.5} rx={1} fill="#C9A84C" stroke={INK} strokeWidth={1.2} transform="rotate(-18, 16, 1)" />
+            </>
+          )}
+          {/* Muted brick-red tray */}
+          <path d="M -38 2 L 38 2 L 32 22 L -32 22 Z" fill="#9E4742" stroke={INK} strokeWidth={3.4} strokeLinejoin="round" />
+          <line x1={-32} y1={9} x2={32} y2={9} stroke={INK} strokeWidth={1.8} opacity={0.35} />
         </>
       ) : k === 'burger_box' ? (
         <>
-          <rect x={-34} y={-6} width={68} height={26} rx={4} fill="#F59E0B" stroke={INK} strokeWidth={3.6} />
-          <path d="M -34 -6 L -28 -28 L 30 -28 L 34 -6 Z" fill="#FBBF24" stroke={INK} strokeWidth={3.4} />
-          <ellipse cx={0} cy={2} rx={22} ry={8} fill="#7C2D12" stroke={INK} strokeWidth={2.6} />
+          <rect x={-32} y={-2} width={64} height={24} rx={4} fill="#C99642" stroke={INK} strokeWidth={3.4} />
+          <path d="M -32 -2 L -26 -24 L 28 -24 L 32 -2 Z" fill="#D8AC58" stroke={INK} strokeWidth={3.2} strokeLinejoin="round" />
+          <ellipse cx={0} cy={4} rx={21} ry={7} fill="#6E3B28" stroke={INK} strokeWidth={2.4} />
         </>
       ) : k === 'hot_sauce' ? (
         <>
-          <rect x={-10} y={-26} width={20} height={42} rx={5} fill="#DC2626" stroke={INK} strokeWidth={3.2} />
-          <rect x={-5} y={-40} width={10} height={16} rx={2} fill="#B91C1C" stroke={INK} strokeWidth={2.8} />
-          <rect x={-10} y={-10} width={20} height={14} fill="#FEF08A" stroke={INK} strokeWidth={2.2} />
+          <rect x={-10} y={-20} width={20} height={42} rx={5} fill="#96423E" stroke={INK} strokeWidth={3.0} />
+          <rect x={-5} y={-34} width={10} height={15} rx={2} fill="#76312E" stroke={INK} strokeWidth={2.6} />
+          <rect x={-9} y={-6} width={18} height={14} fill="#E8E1BF" stroke={INK} strokeWidth={2.0} />
         </>
       ) : k === 'grocery_bag_stack' || k === 'grocery_bag' ? (
         <>
           {[-24, 0, 24].map((bx, i) => (
-            <g key={i} transform={`translate(${bx}, ${i === 1 ? -18 : 0})`}>
-              <rect x={-18} y={-22} width={36} height={40} rx={3} fill={i === 0 ? '#EF4444' : i === 1 ? '#3B82F6' : '#22C55E'} stroke={INK} strokeWidth={3.2} />
-              <path d="M -10 -22 C -10 -36, 10 -36, 10 -22" fill="none" stroke="#F5F3E8" strokeWidth={3.4} />
+            <g key={i} transform={`translate(${bx}, ${i === 1 ? -16 : 0})`}>
+              <rect x={-18} y={-20} width={36} height={40} rx={3} fill={i === 0 ? '#8E6B6B' : i === 1 ? '#58636D' : '#5C6F5B'} stroke={INK} strokeWidth={3.2} />
+              <path d="M -10 -20 C -10 -34, 10 -34, 10 -20" fill="none" stroke="#E8E4D3" strokeWidth={3.2} />
             </g>
           ))}
         </>
       ) : k === 'orange_fruit' ? (
         <>
-          <circle cx={0} cy={0} r={18} fill="#F97316" stroke={INK} strokeWidth={3.2} />
-          <path d="M 0 -18 Q 10 -28 16 -20 Q 8 -14 0 -18 Z" fill="#16A34A" stroke={INK} strokeWidth={2.2} />
+          <circle cx={0} cy={4} r={17} fill="#C97C42" stroke={INK} strokeWidth={3.2} />
+          <path d="M 0 -13 Q 10 -22 15 -15 Q 7 -9 0 -13 Z" fill="#5C6F5B" stroke={INK} strokeWidth={2.2} />
         </>
       ) : k === 'alarm_clock' ? (
         <>
-          <circle cx={0} cy={-4} r={24} fill="#EF4444" stroke={INK} strokeWidth={3.4} />
-          <circle cx={0} cy={-4} r={18} fill="#F5F3E8" stroke={INK} strokeWidth={2.6} />
-          <line x1={0} y1={-4} x2={0} y2={-16} stroke={INK} strokeWidth={3.2} strokeLinecap="round" />
-          <line x1={0} y1={-4} x2={10} y2={-2} stroke={INK} strokeWidth={3.0} strokeLinecap="round" />
+          <circle cx={0} cy={-2} r={24} fill="#8E4B4B" stroke={INK} strokeWidth={3.4} />
+          <circle cx={0} cy={-2} r={18} fill="#F2EFE0" stroke={INK} strokeWidth={2.6} />
+          <line x1={0} y1={-2} x2={0} y2={-14} stroke={INK} strokeWidth={3.0} strokeLinecap="round" />
+          <line x1={0} y1={-2} x2={10} y2={0} stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
         </>
       ) : k === 'coffee_mug' ? (
         <>
-          <rect x={-16} y={-22} width={32} height={36} rx={4} fill="#38BDF8" stroke={INK} strokeWidth={3.4} />
-          <path d="M 16 -14 C 28 -14, 28 6, 16 6" fill="none" stroke="#38BDF8" strokeWidth={6} />
-          <path d="M 16 -14 C 28 -14, 28 6, 16 6" fill="none" stroke={INK} strokeWidth={2.8} />
+          <rect x={-15} y={-14} width={30} height={36} rx={4} fill="#6F8A96" stroke={INK} strokeWidth={3.2} />
+          <path d="M 15 -7 C 27 -7, 27 11, 15 11" fill="none" stroke="#6F8A96" strokeWidth={6} />
+          <path d="M 15 -7 C 27 -7, 27 11, 15 11" fill="none" stroke={INK} strokeWidth={2.6} />
         </>
       ) : k === 'phone' ? (
         <>
-          <rect x={-14} y={-26} width={28} height={52} rx={5} fill="#262623" stroke={INK} strokeWidth={3.2} />
-          <rect x={-10} y={-20} width={20} height={38} rx={2} fill="#7DD3FC" />
+          <rect x={-13} y={-28} width={26} height={50} rx={5} fill="#2A2A26" stroke={INK} strokeWidth={3.2} />
+          <rect x={-9} y={-22} width={18} height={36} rx={2} fill="#8DA3AE" />
         </>
       ) : (
-        <rect x={-18} y={-18} width={36} height={36} rx={6} fill="#EAB308" stroke={INK} strokeWidth={3.4} />
+        <rect x={-18} y={-14} width={36} height={34} rx={5} fill="#B8B49E" stroke={INK} strokeWidth={3.2} />
       )}
     </g>
   );
+}
+
+interface CameraSolution {
+  transform: string;
+  bgBlur: number;
+  fgBlur: number;
+  stageBlur: number;
+}
+
+function solveCameraPreset(opts: {
+  camMode: string;
+  width: number;
+  height: number;
+  beatU: number;
+  localBeatFrame: number;
+  targetHeadX: number;
+  targetHeadY: number;
+  dominantHeadX: number;
+  dominantHeadY: number;
+  speaker: 'left' | 'right';
+  shakeX: number;
+  shakeY: number;
+}): CameraSolution {
+  const { camMode, width, height, beatU, localBeatFrame, targetHeadX, targetHeadY, dominantHeadX, dominantHeadY, speaker, shakeX, shakeY } = opts;
+
+  switch (camMode) {
+    case 'staring_cu_hold': {
+      // Hard 0-frame cut dead-center on reacting character's face at zoom 2.65!
+      const zoom = 2.65 + beatU * 0.04;
+      const desiredX = width * 0.5;
+      const desiredY = height * 0.44;
+      const tx = (desiredX - targetHeadX) + shakeX;
+      const ty = (desiredY - targetHeadY) + shakeY;
+      return {
+        transform: `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${zoom.toFixed(3)})`,
+        bgBlur: 5.5,
+        fgBlur: 7.0,
+        stageBlur: 0,
+      };
+    }
+    case 'snap_reaction_cu': {
+      // Hard 0-frame cut dead-center on shocked character's eyes & mouth at zoom 2.35!
+      const zoom = 2.35;
+      const desiredX = width * 0.5;
+      const desiredY = height * 0.46;
+      const tx = (desiredX - targetHeadX) + shakeX;
+      const ty = (desiredY - targetHeadY) + shakeY;
+      return {
+        transform: `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${zoom.toFixed(3)})`,
+        bgBlur: 4.0,
+        fgBlur: 5.5,
+        stageBlur: 0,
+      };
+    }
+    case 'worms_eye_looming': {
+      // True low-angle wide perspective looking UP at dominant looming character
+      const tx = (width * 0.5 - dominantHeadX) * 0.72 + shakeX;
+      const ty = (height * 0.36 - dominantHeadY) * 0.55 + height * 0.05 + shakeY;
+      return {
+        transform: `perspective(540px) translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) rotateX(-18deg) scale(1.45)`,
+        bgBlur: 2.8,
+        fgBlur: 4.0,
+        stageBlur: 0,
+      };
+    }
+    case 'rack_focus_prop_to_face': {
+      // Crisp 6-frame zoom push onto grinning character + sharp->blur foreground DoF pull!
+      const push = Math.max(0, Math.min(1, localBeatFrame / 6));
+      const pull = Math.max(0, Math.min(1, (beatU - 0.16) / 0.50));
+      const zoom = 1.06 + push * 0.24 + pull * 0.10;
+      const tx = (width * 0.5 - targetHeadX) * (0.35 + pull * 0.25) + shakeX;
+      const ty = (height * 0.47 - targetHeadY) * 0.18 + shakeY;
+      return {
+        transform: `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${zoom.toFixed(3)})`,
+        bgBlur: 1.5 + pull * 2.8,
+        fgBlur: pull * 6.5,
+        stageBlur: (1 - pull) * 3.8,
+      };
+    }
+    case 'crowd_silhouette_ots': {
+      const zoom = 1.24 + beatU * 0.06;
+      const tx = (speaker === 'left' ? width * 0.08 : -width * 0.08) + shakeX;
+      return {
+        transform: `translate(${tx.toFixed(1)}px, ${shakeY.toFixed(1)}px) scale(${zoom.toFixed(3)})`,
+        bgBlur: 2.2,
+        fgBlur: 5.0,
+        stageBlur: 0,
+      };
+    }
+    case 'overhead_pov': {
+      const rot = -3.5 + beatU * 7;
+      return {
+        transform: `translate(${shakeX.toFixed(1)}px, ${(-height * 0.04 + shakeY).toFixed(1)}px) scale(1.14) rotate(${rot.toFixed(2)}deg)`,
+        bgBlur: 1.5,
+        fgBlur: 0,
+        stageBlur: 0,
+      };
+    }
+    default: {
+      // wide_tiny_stage
+      const zoom = 1.02 + beatU * 0.05;
+      return {
+        transform: `translate(${shakeX.toFixed(1)}px, ${(8 + shakeY).toFixed(1)}px) scale(${zoom.toFixed(3)})`,
+        bgBlur: 0,
+        fgBlur: 3.2,
+        stageBlur: 0,
+      };
+    }
+  }
 }
 
 export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
@@ -162,111 +362,155 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
     }
   }
   const activeBeat: ComedyBeat & Record<string, any> = beats[activeIdx] as any;
-  const beatSpan = Math.max(0.05, (activeBeat.end_frac || 1) - (activeBeat.start_frac || 0));
-  const beatU = Math.max(0, Math.min(1, (uScene - (activeBeat.start_frac || 0)) / beatSpan));
+  const beatStartFrame = Math.floor((activeBeat.start_frac || 0) * Math.max(1, durationInFrames - 1));
+  const beatEndFrame = Math.max(beatStartFrame + 1, Math.floor((activeBeat.end_frac || 1) * Math.max(1, durationInFrames - 1)));
+  const beatDurFrames = Math.max(1, beatEndFrame - beatStartFrame);
+  const localBeatFrame = Math.max(0, frame - beatStartFrame);
+  const beatU = Math.max(0, Math.min(1, localBeatFrame / beatDurFrames));
 
-  const palKey = String(activeBeat.palette || (blueprint as any).palette || 'outdoor_parchment');
-  const pal = PALETTES[palKey] || PALETTES.outdoor_parchment;
+  const palKey = String(activeBeat.palette || (blueprint as any).palette || 'interior_olive');
+  const pal = PALETTES[palKey] || PALETTES.interior_olive;
   const camMode = String(activeBeat.rico_camera_mode || activeBeat.camera_mode || 'wide_tiny_stage');
-  const speaker = activeBeat.speaker === 'right' ? 'right' : 'left';
-  const room = String(activeBeat.room || blueprint.primary_room || 'living_room_couch');
+  const speaker: 'left' | 'right' = activeBeat.speaker === 'right' ? 'right' : 'left';
+  const room = String(activeBeat.room || blueprint.primary_room || 'dining_table');
 
-  // Physics hitstop (2-frame freeze) + damped impact camera shake
+  // Physics hitstop + damped impact camera shake
   let shakeX = 0;
   let shakeY = 0;
   for (const ev of physicsEvents || []) {
     const df = frame - Number(ev.frame ?? -999);
     if (df >= 0 && df <= 8) {
-      const amp = Number(ev.intensity || 0.7) * (1 - df / 8) * 14;
+      const amp = Number(ev.intensity || 0.7) * (1 - df / 8) * 12;
       shakeX += Math.sin(frame * 3.9) * amp;
       shakeY += Math.cos(frame * 4.7) * amp * 0.7;
     }
   }
 
   const prosIdx = Math.min(Math.max(0, prosodyFrames.length - 1), frame + 1);
-  const prosRms = prosodyFrames[prosIdx] ? Number(prosodyFrames[prosIdx].rms || 0) : (0.3 + 0.35 * Math.abs(Math.sin(frame * 0.35)));
+  const prosRms = prosodyFrames[prosIdx] ? Number(prosodyFrames[prosIdx].rms || 0) : (0.28 + 0.30 * Math.abs(Math.sin(frame * 0.35)));
 
-  // Look up character height_scale & visibility from castRegistry
-  const leftId = String(activeBeat.speaker_id === activeBeat.listener_id ? 'sam_sarcastic' : (activeBeat.speaker === 'left' ? activeBeat.speaker_id : activeBeat.listener_id) || 'sam_sarcastic');
+  const leftId = String((activeBeat.speaker === 'left' ? activeBeat.speaker_id : activeBeat.listener_id) || 'sam_sarcastic');
   const rightId = String((activeBeat.speaker === 'right' ? activeBeat.speaker_id : activeBeat.listener_id) || 'maya_spouse');
   const leftMeta = castRegistry?.[leftId] || {};
   const rightMeta = castRegistry?.[rightId] || {};
   const leftScale = Number(leftMeta.height_scale || 1.0);
   const rightScale = Number(rightMeta.height_scale || 0.96);
-  const showRight = (rightMeta.visible_on_stage !== false) && (Boolean(activeBeat.has_second_char) || camMode === 'wide_tiny_stage' || camMode === 'crowd_silhouette_ots' || camMode === 'worms_eye_looming');
+  const showRight =
+    rightMeta.visible_on_stage !== false &&
+    (Boolean(activeBeat.has_second_char) ||
+      camMode === 'wide_tiny_stage' ||
+      camMode === 'crowd_silhouette_ots' ||
+      camMode === 'worms_eye_looming' ||
+      camMode === 'rack_focus_prop_to_face');
 
-  const floorY = height * 0.66;
-  const baseLeftX = width * 0.34;
-  const baseRightX = width * 0.68;
-
-  // 6 Signature Rico Camera Transforms + CSS Rack-Focus DoF!
-  let camScale = 1.0;
-  let camTx = 0;
-  let camTy = 0;
-  let camRot = 0;
-  let bgBlur = 0;
-  let fgBlur = 0;
-  let stageBlur = 0;
-
-  switch (camMode) {
-    case 'wide_tiny_stage':
-      camScale = 1.04 + beatU * 0.06;
-      camTy = 12;
-      bgBlur = 0;
-      fgBlur = 3.5;
-      break;
-    case 'rack_focus_prop_to_face': {
-      // Animated CSS rack-focus pull from foreground prop -> puppet face!
-      const pull = Math.max(0, Math.min(1, (beatU - 0.18) / 0.55));
-      camScale = 1.18 + pull * 0.24;
-      camTx = speaker === 'left' ? width * 0.10 : -width * 0.10;
-      camTy = 0;
-      fgBlur = pull * 6.5;
-      stageBlur = (1 - pull) * 5.0;
-      bgBlur = 2.0 + pull * 2.5;
-      break;
-    }
-    case 'crowd_silhouette_ots':
-      camScale = 1.24 + beatU * 0.08;
-      camTx = speaker === 'left' ? width * 0.08 : -width * 0.08;
-      bgBlur = 2.2;
-      fgBlur = 5.0;
-      break;
-    case 'overhead_pov':
-      camScale = 1.12;
-      camRot = -4 + beatU * 8;
-      camTy = -height * 0.06;
-      bgBlur = 1.5;
-      fgBlur = 0;
-      break;
-    case 'worms_eye_looming':
-      camScale = 1.38 + beatU * 0.12;
-      camTx = speaker === 'left' ? width * 0.10 : -width * 0.10;
-      camTy = height * 0.12;
-      camRot = speaker === 'left' ? -5.5 : 5.5;
-      bgBlur = 3.0;
-      fgBlur = 4.0;
-      break;
-    case 'staring_cu_hold':
-      camScale = 1.92 + beatU * 0.08;
-      camTx = speaker === 'left' ? width * 0.16 : -width * 0.18;
-      camTy = height * 0.06;
-      bgBlur = 4.5;
-      fgBlur = 6.0;
-      break;
-  }
+  const floorY = height * 0.67;
+  const tableSurfaceY = floorY - 68;
+  const baseLeftX = width * 0.33;
+  const baseRightX = width * 0.67;
+  const charY = floorY - 134;
 
   const exprL = String(activeBeat.expression_left || activeBeat.mood_left || 'neutral_deadpan');
   const exprR = String(activeBeat.expression_right || activeBeat.mood_right || 'smug_scheming');
-  const morphL = String(activeBeat.body_morph_left || 'normal_bean');
-  const morphR = String(activeBeat.body_morph_right || 'normal_bean');
+  const morphL = String(activeBeat.body_morph_left || 'skinny_bean');
+  const morphR = String(activeBeat.body_morph_right || 'skinny_bean');
+  const activeAction = String(activeBeat.action_choreography || activeBeat.action || 'idle');
   const vfx = String(activeBeat.slapstick_vfx || 'none');
-  const allowedProps: string[] = Array.isArray(activeBeat.exact_props) && activeBeat.exact_props.length > 0
-    ? activeBeat.exact_props
-    : [activeBeat.prop || blueprint.primary_prop || 'fries_tray'];
+
+  // Assign choreography strictly to the active character (listener never mirrors speaker!)
+  const leftAction = camMode === 'staring_cu_hold' && speaker === 'left'
+    ? 'stare_silent'
+    : (speaker === 'left' ? activeAction : (exprL === 'wide_eyed_shock' ? 'look_down_shock' : 'idle'));
+  const rightAction = camMode === 'staring_cu_hold' && speaker === 'right'
+    ? 'stare_silent'
+    : (speaker === 'right' ? activeAction : (exprR === 'wide_eyed_shock' ? 'look_down_shock' : 'idle'));
+
+  const poseL = computeRicoPose({
+    action: leftAction,
+    expression: exprL,
+    bodyMorph: morphL,
+    isSpeaking: speaker === 'left' && Boolean(activeBeat.line_text),
+    facing: 1,
+    frame,
+    fps,
+  });
+  const poseR = computeRicoPose({
+    action: rightAction,
+    expression: exprR,
+    bodyMorph: morphR,
+    isSpeaking: speaker === 'right' && Boolean(activeBeat.line_text),
+    facing: -1,
+    frame,
+    fps,
+  });
+
+  const anchorL = getRicoAnchorWorld({ x: baseLeftX, y: charY, facing: 1, heightScale: leftScale, pose: poseL });
+  const anchorR = getRicoAnchorWorld({ x: baseRightX, y: charY, facing: -1, heightScale: rightScale, pose: poseR });
+
+  // Single crisp 3-frame blink right at 55% of staring_cu_hold!
+  const blinkStartU = 0.55;
+  const blinkEndU = Math.min(0.95, blinkStartU + 3 / beatDurFrames);
+  const stareForceBlink = camMode === 'staring_cu_hold' && beatU >= blinkStartU && beatU < blinkEndU;
+
+  // Center camera onto exact target (headX, headY)
+  const targetIsRight = speaker === 'right' && showRight;
+  const targetHeadX = targetIsRight ? anchorR.headX : anchorL.headX;
+  const targetHeadY = targetIsRight ? anchorR.headY : anchorL.headY;
+  const dominantHeadX = exprR === 'evil_looming' || activeBeat.rico_phase === 'abrupt_chaos_twist' ? anchorR.headX : targetHeadX;
+  const dominantHeadY = exprR === 'evil_looming' || activeBeat.rico_phase === 'abrupt_chaos_twist' ? anchorR.headY : targetHeadY;
+
+  const cam = solveCameraPreset({
+    camMode,
+    width,
+    height,
+    beatU,
+    localBeatFrame,
+    targetHeadX,
+    targetHeadY,
+    dominantHeadX,
+    dominantHeadY,
+    speaker,
+    shakeX,
+    shakeY,
+  });
+
+  // Transform origin set directly to target head in world coords so scale zooms cleanly onto the face!
+  const originX = (camMode === 'staring_cu_hold' || camMode === 'snap_reaction_cu') ? targetHeadX : width * 0.5;
+  const originY = (camMode === 'staring_cu_hold' || camMode === 'snap_reaction_cu') ? targetHeadY : height * 0.52;
+
+  const allowedProps: string[] =
+    Array.isArray(activeBeat.exact_props) && activeBeat.exact_props.length > 0
+      ? activeBeat.exact_props
+      : [activeBeat.prop || blueprint.primary_prop || 'fries_tray'];
+
+  // State-driven fries fillLevel! (supports both string and { fillLevel, anchor } object)
+  const propStateObj = (activeBeat.prop_state || {}) as Record<string, any>;
+  const rawFriesState = typeof propStateObj.fries_tray === 'object' && propStateObj.fries_tray !== null
+    ? propStateObj.fries_tray.fillLevel
+    : propStateObj.fries_tray;
+  let friesFill: 'full' | 'half' | 'empty' = 'full';
+  if (rawFriesState === 'empty' || rawFriesState === 'half' || rawFriesState === 'full') {
+    friesFill = rawFriesState;
+  } else if (activeAction === 'look_down_shock' || activeBeat.rico_phase === 'snap_cut_twist' || activeBeat.rico_phase === 'staring_cu_punchline' || activeBeat.rico_phase === 'abrupt_chaos_twist') {
+    friesFill = 'empty';
+  } else if (activeAction === 'sneak_grab_across' || activeBeat.rico_phase === 'escalation_bait') {
+    friesFill = 'half';
+  }
 
   const isOutdoor = palKey === 'outdoor_parchment';
-  const showTable = room === 'dining_table' || room === 'kitchen_chaos' || room === 'coffee_shop' || room === 'office_cubicle';
+  const showTable = TABLE_ROOMS.has(room);
+
+  // Anchor 3-frame crescent_smear directly to active swinging hand!
+  const smearX = speaker === 'left' ? anchorL.rightHandX : anchorR.rightHandX;
+  const smearY = speaker === 'left' ? anchorL.rightHandY : anchorR.rightHandY;
+  const overlayX = vfx === 'brawl_dust_cloud' ? width * 0.5 : vfx === 'crescent_smear' ? smearX : (speaker === 'left' ? baseLeftX : baseRightX);
+  const overlayY = vfx === 'crescent_smear' ? smearY : (floorY - 82);
+
+  // Tiny stolen fry held in hand during stuff_cheeks_smug!
+  const heldFryRenderer = (hx: number, hy: number) => (
+    <g transform={`translate(${hx}, ${hy}) rotate(-28)`}>
+      <rect x={-4} y={-24} width={7} height={26} rx={2} fill="#D6B24C" stroke={INK} strokeWidth={2.2} />
+    </g>
+  );
 
   // Opt-in caption word window (OFF by default!)
   let captionWords: Array<{ text: string; active: boolean }> = [];
@@ -280,15 +524,26 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
   const remainingS = (durationInFrames - frame) / Math.max(1, fps);
   const renderSub = Boolean(showSubscribePill) && Boolean(isFinalScene) && remainingS <= 2.5;
 
+  const isSpeakingL = speaker === 'left' && Boolean(activeBeat.line_text);
+  const isSpeakingR = speaker === 'right' && Boolean(activeBeat.line_text);
+
+  // Table perspective coordinates
+  const tLeftBack = width * 0.14;
+  const tRightBack = width * 0.86;
+  const tLeftFront = width * 0.08;
+  const tRightFront = width * 0.92;
+  const tBackY = tableSurfaceY - 18;
+  const tFrontY = tableSurfaceY + 24;
+
   return (
     <div style={{ position: 'relative', width, height, overflow: 'hidden', background: `linear-gradient(180deg, ${pal.bgTop} 0%, ${pal.bgBot} 100%)` }}>
-      {/* PLANE 0: Airbrushed sky/wall gradient + subtle grain/vignette */}
+      {/* PLANE 0: Airbrushed sky/wall gradient + corner depth vignette */}
       <div
         style={{
           position: 'absolute',
           inset: 0,
-          background: `radial-gradient(circle at 50% 42%, rgba(255,255,255,0) 44%, ${pal.vignette} 100%)`,
-          filter: bgBlur > 0 ? `blur(${bgBlur.toFixed(1)}px)` : undefined,
+          background: `radial-gradient(circle at 50% 42%, rgba(255,255,255,0) 40%, ${pal.vignette} 100%)`,
+          filter: cam.bgBlur > 0 ? `blur(${cam.bgBlur.toFixed(1)}px)` : undefined,
         }}
       />
 
@@ -297,49 +552,113 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
         style={{
           position: 'absolute',
           inset: 0,
-          transformOrigin: '50% 52%',
-          transform: `translate(${(camTx + shakeX).toFixed(1)}px, ${(camTy + shakeY).toFixed(1)}px) scale(${camScale.toFixed(3)}) rotate(${camRot.toFixed(2)}deg)`,
+          transformOrigin: `${originX.toFixed(1)}px ${originY.toFixed(1)}px`,
+          transform: cam.transform,
         }}
       >
-        {/* PLANE 1: Modular illustrated set + 22%-opacity diegetic background watermark */}
-        <svg width={width} height={height} style={{ position: 'absolute', inset: 0, filter: bgBlur > 0 ? `blur(${bgBlur.toFixed(1)}px)` : undefined }}>
-          {/* Ground plane */}
+        {/* PLANE 1: Rich hand-inked interior/exterior set + warm sunlight shafts + watermark */}
+        <svg width={width} height={height} style={{ position: 'absolute', inset: 0, filter: cam.bgBlur > 0 ? `blur(${cam.bgBlur.toFixed(1)}px)` : undefined }}>
+          <defs>
+            <linearGradient id="rico-sunshaft" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#FFF5CC" stopOpacity={0.14} />
+              <stop offset="65%" stopColor="#FFF1B8" stopOpacity={0.08} />
+              <stop offset="100%" stopColor="#FFF1B8" stopOpacity={0} />
+            </linearGradient>
+            <linearGradient id="rico-wall-corners" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="rgba(26,26,24,0.18)" />
+              <stop offset="18%" stopColor="rgba(26,26,24,0)" />
+              <stop offset="82%" stopColor="rgba(26,26,24,0)" />
+              <stop offset="100%" stopColor="rgba(26,26,24,0.18)" />
+            </linearGradient>
+          </defs>
+
+          {/* Soft wall corner shading */}
+          <rect x={0} y={0} width={width} height={floorY} fill="url(#rico-wall-corners)" />
+
+          {/* Ground plane + wooden baseboard */}
           <rect x={-120} y={floorY} width={width + 240} height={height - floorY + 200} fill={pal.ground} />
+          <rect x={-120} y={floorY - 14} width={width + 240} height={14} fill={pal.accent} opacity={0.55} />
+          <line x1={-120} y1={floorY - 14} x2={width + 120} y2={floorY - 14} stroke={INK} strokeWidth={2.0} opacity={0.5} />
           <line x1={-120} y1={floorY} x2={width + 120} y2={floorY} stroke={INK} strokeWidth={4} />
 
-          {/* Architectural details */}
+          {/* Subtle perspective floor plank lines */}
+          {[-0.1, 0.12, 0.35, 0.65, 0.88, 1.1].map((fx, i) => (
+            <line key={i} x1={width * (0.5 + (fx - 0.5) * 0.72)} y1={floorY} x2={width * fx} y2={height} stroke={INK} strokeWidth={1.6} opacity={0.14} />
+          ))}
+
           {isOutdoor ? (
             <>
-              <ellipse cx={width * 0.22} cy={floorY} rx={170} ry={66} fill={pal.accent} stroke={INK} strokeWidth={3.2} opacity={0.7} />
-              <ellipse cx={width * 0.78} cy={floorY} rx={190} ry={74} fill={pal.accent} stroke={INK} strokeWidth={3.2} opacity={0.7} />
+              <ellipse cx={width * 0.22} cy={floorY} rx={170} ry={66} fill={pal.accent} stroke={INK} strokeWidth={3.2} opacity={0.78} />
+              <ellipse cx={width * 0.78} cy={floorY} rx={190} ry={74} fill={pal.accent} stroke={INK} strokeWidth={3.2} opacity={0.78} />
               {room === 'front_door_porch' ? (
                 <g transform={`translate(${width * 0.5}, ${floorY})`}>
-                  <rect x={-70} y={-220} width={140} height={220} fill="#9A3412" stroke={INK} strokeWidth={4} />
-                  <rect x={-95} y={-22} width={190} height={22} fill="#CBD5E1" stroke={INK} strokeWidth={3.4} />
-                  <rect x={-110} y={0} width={220} height={20} fill="#B8C4D4" stroke={INK} strokeWidth={3.4} />
+                  <path d={wobbleRectPath(-72, -222, 144, 222, 3)} fill="#7D4A35" stroke={INK} strokeWidth={4} />
+                  <path d={wobbleRectPath(-95, -22, 190, 22, 5)} fill="#B6B5A7" stroke={INK} strokeWidth={3.4} />
+                  <path d={wobbleRectPath(-110, 0, 220, 20, 7)} fill="#9FA091" stroke={INK} strokeWidth={3.4} />
                 </g>
               ) : null}
             </>
           ) : (
             <>
-              {/* Interior window & subtle framed art */}
-              <rect x={width * 0.14} y={height * 0.24} width={width * 0.34} height={height * 0.17} fill="#BFD7E8" stroke={INK} strokeWidth={4} opacity={0.85} />
-              <line x1={width * 0.31} y1={height * 0.24} x2={width * 0.31} y2={height * 0.41} stroke={INK} strokeWidth={3} />
-              <rect x={width * 0.62} y={height * 0.26} width={width * 0.22} height={height * 0.12} fill={pal.accent} stroke={INK} strokeWidth={3.8} />
+              {/* Hand-inked window panes */}
+              <g>
+                <path d={wobbleRectPath(width * 0.12, height * 0.22, width * 0.34, height * 0.17, 11)} fill="#C9D8DC" stroke={INK} strokeWidth={4.2} />
+                <line x1={width * 0.29} y1={height * 0.22} x2={width * 0.29} y2={height * 0.39} stroke={INK} strokeWidth={3.2} />
+                <line x1={width * 0.12} y1={height * 0.305} x2={width * 0.46} y2={height * 0.305} stroke={INK} strokeWidth={2.8} />
+                {/* Window sill */}
+                <path d={wobbleRectPath(width * 0.10, height * 0.388, width * 0.38, 12, 13)} fill="#9A9682" stroke={INK} strokeWidth={3.0} />
+              </g>
+
+              {/* Soft diagonal warm sunlight shaft (14% opacity) streaming from window */}
+              <polygon
+                points={`${width * 0.12},${height * 0.23} ${width * 0.46},${height * 0.23} ${width * 0.88},${floorY} ${width * 0.38},${floorY}`}
+                fill="url(#rico-sunshaft)"
+                pointerEvents="none"
+              />
+
+              {/* Hand-inked wall frame with minimalist landscape/food doodle */}
+              <g>
+                <path d={wobbleRectPath(width * 0.60, height * 0.24, width * 0.26, height * 0.14, 17)} fill="#87664C" stroke={INK} strokeWidth={3.8} />
+                <path d={wobbleRectPath(width * 0.62, height * 0.254, width * 0.22, height * 0.112, 19)} fill="#E9E4CE" stroke={INK} strokeWidth={2.4} />
+                {room === 'dining_table' || room === 'coffee_shop' || room === 'kitchen_chaos' ? (
+                  <g transform={`translate(${width * 0.73}, ${height * 0.312})`}>
+                    {/* Minimalist plate & food doodle */}
+                    <ellipse cx={0} cy={8} rx={28} ry={8} fill="#D9D5C2" stroke={INK} strokeWidth={2.2} />
+                    <path d="M -14 4 Q -6 -16 6 -16 Q 16 -14 14 4 Z" fill="#C99642" stroke={INK} strokeWidth={2.0} />
+                    <circle cx={-4} cy={-6} r={2} fill={INK} />
+                    <circle cx={5} cy={-8} r={2} fill={INK} />
+                  </g>
+                ) : (
+                  <g transform={`translate(${width * 0.62}, ${height * 0.254})`}>
+                    {/* Minimalist hills & sun doodle */}
+                    <circle cx={width * 0.16} cy={height * 0.032} r={10} fill="#D6B24C" stroke={INK} strokeWidth={1.8} />
+                    <path d={`M 0 ${height * 0.095} Q ${width * 0.07} ${height * 0.045} ${width * 0.13} ${height * 0.095} Q ${width * 0.18} ${height * 0.058} ${width * 0.22} ${height * 0.095}`} fill="#9DA38A" stroke={INK} strokeWidth={2.0} />
+                  </g>
+                )}
+              </g>
+
+              {/* Subtle horizontal chair backs behind seated characters */}
               {showTable ? (
-                <g>
-                  <rect x={width * 0.12} y={floorY - 94} width={width * 0.76} height={22} rx={4} fill="#8C5A3C" stroke={INK} strokeWidth={3.8} />
-                  <rect x={width * 0.18} y={floorY - 72} width={18} height={74} fill="#6B4229" stroke={INK} strokeWidth={3.4} />
-                  <rect x={width * 0.79} y={floorY - 72} width={18} height={74} fill="#6B4229" stroke={INK} strokeWidth={3.4} />
-                </g>
+                <>
+                  <g opacity={0.92}>
+                    <rect x={baseLeftX - 42} y={floorY - 124} width={84} height={18} rx={4} fill="#7B553A" stroke={INK} strokeWidth={3.0} />
+                    <rect x={baseLeftX - 36} y={floorY - 106} width={12} height={106} fill="#60412B" stroke={INK} strokeWidth={2.6} />
+                    <rect x={baseLeftX + 24} y={floorY - 106} width={12} height={106} fill="#60412B" stroke={INK} strokeWidth={2.6} />
+                  </g>
+                  <g opacity={0.92}>
+                    <rect x={baseRightX - 42} y={floorY - 124} width={84} height={18} rx={4} fill="#7B553A" stroke={INK} strokeWidth={3.0} />
+                    <rect x={baseRightX - 36} y={floorY - 106} width={12} height={106} fill="#60412B" stroke={INK} strokeWidth={2.6} />
+                    <rect x={baseRightX + 24} y={floorY - 106} width={12} height={106} fill="#60412B" stroke={INK} strokeWidth={2.6} />
+                  </g>
+                </>
               ) : null}
             </>
           )}
 
-          {/* 22%-opacity diegetic background watermark */}
+          {/* 22%-opacity diegetic background watermark (clean open wall space above window) */}
           <text
             x={width * 0.5}
-            y={height * 0.48}
+            y={height * 0.175}
             textAnchor="middle"
             fontSize={26}
             fontWeight={800}
@@ -352,65 +671,149 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
           </text>
         </svg>
 
-        {/* PLANE 2: Hand-inked Rico puppets + strictly whitelisted props + slapstick VFX */}
-        <svg width={width} height={height} style={{ position: 'absolute', inset: 0, filter: stageBlur > 0 ? `blur(${stageBlur.toFixed(1)}px)` : undefined }}>
-          {/* Whitelisted scene props seated cleanly on table or floor */}
-          {allowedProps.map((pName, idx) => {
-            if (pName === 'front_stairs') return null;
-            const px = showTable
-              ? width * (0.34 + idx * 0.16)
-              : width * (0.48 + (idx - 0.5) * 0.14);
-            const py = showTable ? floorY - 108 : floorY - 22;
-            return <React.Fragment key={`${pName}-${idx}`}>{renderHandInkedProp(pName, px, py, 0.95)}</React.Fragment>;
-          })}
-
+        {/* PLANE 2: Strict 3-sub-layer Z-ordering (2A behind table -> 2B wooden table -> 2C props + reaching arm!) */}
+        <svg width={width} height={height} style={{ position: 'absolute', inset: 0, filter: cam.stageBlur > 0 ? `blur(${cam.stageBlur.toFixed(1)}px)` : undefined }}>
+          {/* SUB-LAYER 2A: Characters behind the table (waist/legs occluded by Sub-layer 2B!) */}
           <RicoPuppet
             id="left_puppet"
             x={baseLeftX}
-            y={floorY - 134}
+            y={charY}
             facing={1}
             heightScale={leftScale}
             expression={exprL}
             bodyMorph={morphL}
-            accentColor={String(activeBeat.left_color || '#ef4444')}
-            accessories={activeBeat.left_accessories || ['backward_cap', 'hoodie_collar']}
+            accentColor={String(activeBeat.left_color || '#58636D')}
+            accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
             silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
-            isSpeaking={speaker === 'left'}
-            prosodyRms={speaker === 'left' ? prosRms : 0}
-            gazeX={speaker === 'left' ? 0.65 : 0.8}
-            gazeY={camMode === 'worms_eye_looming' ? -0.35 : 0.05}
-            action={activeBeat.action_choreography || activeBeat.action}
+            isSpeaking={isSpeakingL}
+            prosodyRms={isSpeakingL ? prosRms : 0}
+            gazeX={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (speaker === 'left' ? 0.65 : 0.85)}
+            gazeY={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (poseL.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? -0.35 : 0.05))}
+            action={leftAction}
             frame={frame}
             fps={fps}
+            layerMode={showTable ? 'behind_table' : 'full'}
+            forceBlink={stareForceBlink && speaker === 'left'}
+            heldPropRenderer={!showTable && leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
           />
 
           {showRight ? (
             <RicoPuppet
               id="right_puppet"
               x={baseRightX}
-              y={floorY - 134}
+              y={charY}
               facing={-1}
               heightScale={rightScale}
               expression={exprR}
               bodyMorph={morphR}
-              accentColor={String(activeBeat.right_color || '#2563eb')}
-              accessories={activeBeat.right_accessories || ['ponytail_bow']}
+              accentColor={String(activeBeat.right_color || '#8E6B6B')}
+              accessories={activeBeat.right_accessories || ['glasses']}
               silhouette={false}
-              isSpeaking={speaker === 'right'}
-              prosodyRms={speaker === 'right' ? prosRms : 0}
-              gazeX={speaker === 'right' ? -0.65 : -0.8}
-              gazeY={camMode === 'worms_eye_looming' ? 0.35 : 0.05}
-              action={activeBeat.action_choreography || activeBeat.action}
+              isSpeaking={isSpeakingR}
+              prosodyRms={isSpeakingR ? prosRms : 0}
+              gazeX={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (speaker === 'right' ? -0.65 : -0.85)}
+              gazeY={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (poseR.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? 0.25 : 0.05))}
+              action={rightAction}
               frame={frame}
               fps={fps}
+              layerMode={showTable ? 'behind_table' : 'full'}
+              forceBlink={stareForceBlink && speaker === 'right'}
+              heldPropRenderer={!showTable && rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
             />
+          ) : null}
+
+          {/* SUB-LAYER 2B: Hand-inked 3D-perspective wooden table/counter occluding character legs! */}
+          {showTable ? (
+            <g>
+              {/* Table legs reaching down to floor */}
+              <rect x={tLeftFront + 32} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
+              <rect x={tRightFront - 54} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
+              {/* Under-table shadow band */}
+              <rect x={tLeftFront + 54} y={tFrontY} width={tRightFront - tLeftFront - 108} height={18} fill="rgba(26,26,24,0.22)" />
+              {/* Perspective tabletop surface */}
+              <polygon
+                points={`${tLeftBack},${tBackY} ${tRightBack},${tBackY} ${tRightFront},${tFrontY} ${tLeftFront},${tFrontY}`}
+                fill={pal.tableTop}
+                stroke={INK}
+                strokeWidth={4.0}
+                strokeLinejoin="round"
+              />
+              {/* Subtle perspective wood grain lines */}
+              <line x1={tLeftBack + 40} y1={tBackY + 14} x2={tRightBack - 55} y2={tBackY + 14} stroke={INK} strokeWidth={1.6} opacity={0.18} />
+              <line x1={tLeftFront + 60} y1={tFrontY - 12} x2={tRightFront - 65} y2={tFrontY - 12} stroke={INK} strokeWidth={1.6} opacity={0.18} />
+              {/* Thick front apron edge */}
+              <rect x={tLeftFront} y={tFrontY} width={tRightFront - tLeftFront} height={24} rx={3} fill={pal.tableFront} stroke={INK} strokeWidth={4.0} />
+            </g>
+          ) : null}
+
+          {/* SUB-LAYER 2C: Tabletop props anchored solidly to tableSurfaceY + reaching arms OVER table! */}
+          {allowedProps.map((pName, idx) => {
+            if (pName === 'front_stairs') return null;
+            const totalP = Math.max(1, allowedProps.length);
+            const spread = totalP === 1 ? 0 : (idx - (totalP - 1) / 2) * 116;
+            const px = showTable ? width * 0.5 + spread : width * 0.5 + spread * 0.7;
+            const py = showTable ? tableSurfaceY - 18 : floorY - 22;
+            return (
+              <React.Fragment key={`${pName}-${idx}`}>
+                {renderHandInkedProp(pName, px, py, 0.96, {
+                  fillLevel: pName === 'fries_tray' ? friesFill : 'full',
+                  onTable: showTable,
+                })}
+              </React.Fragment>
+            );
+          })}
+
+          {showTable ? (
+            <>
+              <RicoPuppet
+                id="left_puppet_reach"
+                x={baseLeftX}
+                y={charY}
+                facing={1}
+                heightScale={leftScale}
+                expression={exprL}
+                bodyMorph={morphL}
+                accentColor={String(activeBeat.left_color || '#58636D')}
+                accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
+                silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
+                isSpeaking={isSpeakingL}
+                prosodyRms={isSpeakingL ? prosRms : 0}
+                action={leftAction}
+                frame={frame}
+                fps={fps}
+                layerMode="reaching_arm_only"
+                heldPropRenderer={leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+              />
+              {showRight ? (
+                <RicoPuppet
+                  id="right_puppet_reach"
+                  x={baseRightX}
+                  y={charY}
+                  facing={-1}
+                  heightScale={rightScale}
+                  expression={exprR}
+                  bodyMorph={morphR}
+                  accentColor={String(activeBeat.right_color || '#8E6B6B')}
+                  accessories={activeBeat.right_accessories || ['glasses']}
+                  silhouette={false}
+                  isSpeaking={isSpeakingR}
+                  prosodyRms={isSpeakingR ? prosRms : 0}
+                  action={rightAction}
+                  frame={frame}
+                  fps={fps}
+                  layerMode="reaching_arm_only"
+                  heldPropRenderer={rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                />
+              ) : null}
+            </>
           ) : null}
 
           <RicoSlapstickOverlay
             vfx={vfx}
-            x={vfx === 'brawl_dust_cloud' ? width * 0.5 : (speaker === 'left' ? baseLeftX : baseRightX)}
-            y={floorY - 82}
+            x={overlayX}
+            y={overlayY}
             frame={frame}
+            triggerFrame={beatStartFrame}
             fps={fps}
             width={width}
             height={height}
@@ -422,21 +825,33 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
       <svg
         width={width}
         height={height}
-        style={{ position: 'absolute', inset: 0, pointerEvents: 'none', filter: fgBlur > 0 ? `blur(${fgBlur.toFixed(1)}px)` : undefined }}
+        style={{ position: 'absolute', inset: 0, pointerEvents: 'none', filter: cam.fgBlur > 0 ? `blur(${cam.fgBlur.toFixed(1)}px)` : undefined }}
       >
         {camMode === 'crowd_silhouette_ots' ? (
           <>
             <ellipse cx={width * 0.10} cy={height * 0.96} rx={78} ry={110} fill={pal.sil} />
             <ellipse cx={width * 0.90} cy={height * 0.98} rx={84} ry={118} fill={pal.sil} />
           </>
+        ) : camMode === 'worms_eye_looming' ? (
+          <>
+            {/* Victim's tiny shocked silhouette peeking at bottom corner during worm's-eye twist */}
+            <ellipse cx={width * 0.14} cy={height * 0.94} rx={74} ry={96} fill={pal.sil} />
+            <ellipse cx={width * 0.11} cy={height * 0.90} rx={10} ry={13} fill="#F5F3E8" />
+            <ellipse cx={width * 0.17} cy={height * 0.90} rx={10} ry={13} fill="#F5F3E8" />
+            <circle cx={width * 0.12} cy={height * 0.89} r={3} fill={INK} />
+            <circle cx={width * 0.16} cy={height * 0.89} r={3} fill={INK} />
+            <ellipse cx={width + 18} cy={height * 0.93} rx={74} ry={156} fill={pal.sil} opacity={0.9} />
+          </>
         ) : (
           <>
-            <ellipse cx={-12} cy={height * 0.92} rx={70} ry={150} fill={pal.sil} opacity={0.9} />
-            <ellipse cx={width + 12} cy={height * 0.93} rx={74} ry={156} fill={pal.sil} opacity={0.9} />
+            <ellipse cx={-12} cy={height * 0.92} rx={68} ry={146} fill={pal.sil} opacity={0.9} />
+            <ellipse cx={width + 12} cy={height * 0.93} rx={72} ry={152} fill={pal.sil} opacity={0.9} />
           </>
         )}
         {camMode === 'rack_focus_prop_to_face' && allowedProps[0] ? (
-          renderHandInkedProp(allowedProps[0], width * 0.22, height * 0.78, 1.85)
+          renderHandInkedProp(allowedProps[0], width * 0.24, height * 0.80, 1.85, {
+            fillLevel: allowedProps[0] === 'fries_tray' ? friesFill : 'full',
+          })
         ) : null}
       </svg>
 
@@ -479,7 +894,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
             top: '10%',
             left: '50%',
             transform: 'translateX(-50%)',
-            backgroundColor: '#DC2626',
+            backgroundColor: '#8E4B4B',
             color: '#FFFFFF',
             fontWeight: 900,
             fontSize: 20,

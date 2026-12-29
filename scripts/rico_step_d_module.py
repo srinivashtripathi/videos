@@ -214,10 +214,39 @@ def run_rico_visual_audio_qc(
     mean_volume_db = float(mean_vol_m.group(1)) if mean_vol_m else -99.0
     audio_audible = bool(probe["has_audio"] and mean_volume_db > -55.0)
 
-    # 4. Banned placeholder purity check
+    # 4. Banned placeholder purity check + no spoken subscribe CTA + camera zoom variety check
     shots_text = shots_json.read_text(encoding="utf-8").lower() if shots_json.is_file() else ""
     banned_found = [pat for pat in BANNED_PLACEHOLDER_PATTERNS if pat in shots_text]
     purity_ok = len(banned_found) == 0
+
+    shots_parsed = json.loads(shots_json.read_text(encoding="utf-8")) if shots_json.is_file() else {}
+    spoken_blobs: list[str] = []
+    cam_modes_used: list[str] = []
+    long_smears: list[dict[str, Any]] = []
+    for sh in shots_parsed.get("shots") or []:
+        cb = sh.get("comedy_blueprint") if isinstance(sh.get("comedy_blueprint"), dict) else {}
+        for b in cb.get("beats") or []:
+            spoken_blobs.append(str(b.get("line_text") or "").lower())
+            cam_m = str(b.get("rico_camera_mode") or b.get("camera_mode") or "").lower()
+            if cam_m:
+                cam_modes_used.append(cam_m)
+            smear_f = int(b.get("smear_duration_frames") or 0)
+            if smear_f > 4:
+                long_smears.append({"scene_id": sh.get("scene_id"), "beat_idx": b.get("beat_idx"), "smear_duration_frames": smear_f})
+
+    script_json_path = REPO_ROOT / "scripts" / f"{video_id}.json"
+    if script_json_path.is_file():
+        s_doc = json.loads(script_json_path.read_text(encoding="utf-8"))
+        for sc in s_doc.get("scenes") or []:
+            spoken_blobs.append(str(sc.get("spoken_text") or sc.get("narration") or "").lower())
+
+    cta_hits = [
+        txt for txt in spoken_blobs
+        if ("subscribe" in txt) or ("like and follow" in txt)
+    ]
+    no_spoken_subscribe_cta = len(cta_hits) == 0
+    has_closeup = any(c in ("staring_cu_hold", "snap_reaction_cu") for c in cam_modes_used)
+    camera_zoom_variety_ok = bool(has_closeup and len(long_smears) == 0)
 
     # 5. Hard gate evaluations
     backend_val = str(render_meta.get("renderer_backend") or render_meta.get("backend") or "")
@@ -227,7 +256,7 @@ def run_rico_visual_audio_qc(
     pix_ok = probe["pix_fmt"] == "yuv420p"
     dur_diff = abs(duration_s - expected_audio_duration_s) if expected_audio_duration_s > 0 else 0.0
     duration_sync_ok = dur_diff <= 0.60
-    white_void_ok = white_pixel_ratio < 0.35
+    white_void_ok = white_pixel_ratio < 0.25
     motion_ok = mean_frame_motion >= 1.5
 
     all_passed = bool(
@@ -241,6 +270,8 @@ def run_rico_visual_audio_qc(
         and white_void_ok
         and motion_ok
         and purity_ok
+        and no_spoken_subscribe_cta
+        and camera_zoom_variety_ok
     )
 
     qc_report: dict[str, Any] = {
@@ -257,6 +288,10 @@ def run_rico_visual_audio_qc(
         "duration_diff_s": round(dur_diff, 3),
         "duration_sync_ok": duration_sync_ok,
         "mean_volume_db": mean_volume_db,
+        "no_spoken_subscribe_cta": no_spoken_subscribe_cta,
+        "camera_zoom_variety_ok": camera_zoom_variety_ok,
+        "camera_modes_used": sorted(set(cam_modes_used)),
+        "long_smears_found": long_smears,
         "banned_placeholders_found": banned_found,
         "checks": {
             "rico_backend_check": backend_ok,
@@ -269,6 +304,8 @@ def run_rico_visual_audio_qc(
             "white_void_check": white_void_ok,
             "motion_freeze_check": motion_ok,
             "purity_no_banned_placeholders": purity_ok,
+            "no_spoken_subscribe_cta": no_spoken_subscribe_cta,
+            "camera_zoom_variety_ok": camera_zoom_variety_ok,
         },
         "final": {
             **probe,

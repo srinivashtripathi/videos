@@ -99,6 +99,10 @@ PROPS = [
 ]
 
 ACTIONS = [
+    "sneak_grab_across",
+    "stuff_cheeks_smug",
+    "look_down_shock",
+    "lean_into_lens",
     "carry_heavy_stack",
     "snap_and_launch",
     "sneak_tiptoe",
@@ -287,6 +291,19 @@ def _match_line(text: str, category: str, beat_i: int) -> tuple[str, str, str, s
     return d_room, d_light, d_prop, d_act, ml, mr, ("boing" if beat_i % 2 else "bonk"), (beat_i % 2 == 1), ("OOF." if beat_i == 2 else "WAIT...")
 
 
+_BANNED_CTA_RE = re.compile(
+    r"\b(?:don'?t\s+forget\s+to\s+|please\s+|hit\s+)?(?:like\s+(?:and|&)\s+)?(?:subscribe|follow\s+for\s+more|like\s+(?:and|&)\s+follow|follow\s+me|follow\s+us)(?:\s+if\s+[^.!?]*)?[.!?]?",
+    re.IGNORECASE,
+)
+
+
+def _strip_banned_cta(text: str) -> str:
+    if not text:
+        return ""
+    cleaned = _BANNED_CTA_RE.sub("", text)
+    return re.sub(r"\s{2,}", " ", cleaned).strip(" ,;-")
+
+
 def build_deterministic_comedy_blueprint(
     scene: dict[str, Any],
     category: str,
@@ -301,8 +318,15 @@ def build_deterministic_comedy_blueprint(
     pack_data: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     title = str(scene.get("title") or f"Scene {scene_idx + 1}").strip()
-    narration = str(scene.get("spoken_text") or scene.get("narration") or title).strip()
-    display_text = str(scene.get("display_text") or narration).strip()
+    raw_spoken = scene.get("spoken_text")
+    raw_narr = scene.get("narration")
+    is_explicit_silent = (
+        str(scene.get("beat_role") or "").strip().lower() == "staring_cu_punchline"
+        or (raw_spoken == "" and not str(raw_narr or "").strip())
+        or (raw_narr == "" and not str(raw_spoken or "").strip())
+    )
+    narration = "" if is_explicit_silent else _strip_banned_cta(str(raw_spoken if raw_spoken is not None else (raw_narr or title)).strip())
+    display_text = "" if is_explicit_silent else _strip_banned_cta(str(scene.get("display_text") or narration).strip())
     resolved_lang = str(lang or scene.get("lang") or "en").strip().lower()
     resolved_pack_id = str(niche_pack or (pack_data or {}).get("pack_id") or "daily_life_comedy").strip()
     lines = _split_lines(narration, words)
@@ -508,6 +532,7 @@ def build_deterministic_comedy_blueprint(
             "lighting": light,
             "prop": prop,
             "exact_props": list(prop_whitelist) if prop_whitelist else [prop],
+            "prop_state": scene.get("prop_state") if isinstance(scene.get("prop_state"), dict) else None,
             "props_in_scene": list(props_in_scene),
             "action": action,
             "action_choreography": action,
@@ -516,15 +541,19 @@ def build_deterministic_comedy_blueprint(
             "speaker_mood": ml if active_side == "left" else mr,
             "listener_mood": mr if active_side == "left" else ml,
             "camera_mode": cam,
+            "explicit_camera_mode": scene_camera if scene_camera else None,
             "silhouette": beat_silhouette,
             "pause_after_sec": pause_after_s,
+            "dead_silence_s": float(scene.get("dead_silence_s") or (1.8 if is_explicit_silent else 0.0)),
+            "is_silent_beat": is_explicit_silent or (not ln["text"].strip()),
+            "category": category,
             "sfx": sfx,
             "has_second_char": True if scene_beat_role != "silhouette_hook" or i > 0 else False,
             "speaker": active_side,
             "speaker_id": scene_speaker_id,
             "listener_id": scene_listener_id,
             "gaze_target": gaze_target,
-            "speech_text": _punchy_snippet(ln["text"], 3) if resolved_lang != "hi" else tag,
+            "speech_text": "" if is_explicit_silent else (_punchy_snippet(ln["text"], 3) if resolved_lang != "hi" else tag),
             "reaction_tag": tag,
             "left_accessories": left_acc,
             "right_accessories": right_acc,
@@ -710,9 +739,24 @@ RICO_CAMERA_MODES = [
     "rack_focus_prop_to_face",
     "crowd_silhouette_ots",
     "overhead_pov",
+    "snap_reaction_cu",
     "worms_eye_looming",
     "staring_cu_hold",
 ]
+
+_BUFF_MORPH_KEYWORDS = (
+    "gym_floor",
+    "flex",
+    "lift",
+    "muscle",
+    "buff",
+    "12 bags",
+    "twelve bags",
+    "workout",
+    "bicep",
+    "deadlift",
+    "heavy_stack",
+)
 
 RICO_EXPRESSIONS = [
     "neutral_deadpan",
@@ -839,42 +883,84 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
         room = str(b.pop("_room", "living_room_couch"))
         frac = gi / max(1, total_b - 1)
 
-        # 4-phase Rico arc camera choreography (never repeat consecutive camera modes!)
-        if gi == 0:
-            cam = "wide_tiny_stage"
+        # Sanitize any banned spoken subscribe/follow CTAs leaked from LLMs
+        clean_line = _strip_banned_cta(str(b.get("line_text") or ""))
+        b["line_text"] = clean_line
+        b["display_text"] = _strip_banned_cta(str(b.get("display_text") or clean_line))
+        if b.get("speech_text"):
+            b["speech_text"] = _strip_banned_cta(str(b.get("speech_text") or ""))
+        is_silent_final = (gi == total_b - 1) and (not clean_line or b.get("beat_role") == "staring_cu_punchline" or bool(b.get("is_silent_beat")))
+
+        # Check whether absurdly_buff_upper morph is strictly justified by gym/muscle/flex/12-bags context
+        ctx_blob = f"{room} {clean_line} {b.get('category', '')} {b.get('action', '')} {' '.join(str(x) for x in (b.get('exact_props') or []))}".lower()
+        buff_allowed = any(kw in ctx_blob for kw in _BUFF_MORPH_KEYWORDS)
+
+        explicit_cam = str(b.get("explicit_camera_mode") or "").strip()
+        beat_role = str(b.get("beat_role") or "").strip().lower()
+
+        # 4-phase Rico arc camera choreography (honor explicit cameras & never repeat consecutive!)
+        if is_silent_final or (gi == total_b - 1 and beat_role == "staring_cu_punchline"):
+            cam = "staring_cu_hold"
+            phase = "staring_cu_punchline"
+            vfx = "none"
+            morph_l, morph_r = "skinny_bean", "skinny_bean"
+            dead_sil = max(1.6, min(2.2, float(b.get("dead_silence_s") or 1.8)))
+        elif gi == 0:
+            cam = explicit_cam if explicit_cam in RICO_CAMERA_MODES else "wide_tiny_stage"
             phase = "calm_setup"
             vfx = "none"
-            morph_l, morph_r = "normal_bean", "normal_bean"
+            morph_l, morph_r = "skinny_bean", "skinny_bean"
             dead_sil = 0.0
         elif gi == total_b - 1:
             cam = "staring_cu_hold"
             phase = "staring_cu_punchline"
-            vfx = "sweat_drops"
-            morph_l, morph_r = "deflated_noodle", "normal_bean"
-            dead_sil = 0.35
-        elif gi == total_b - 2 or b.get("beat_role") == "worms_eye_payoff":
+            vfx = "none"
+            morph_l, morph_r = "skinny_bean", "skinny_bean"
+            dead_sil = max(1.6, min(2.2, float(b.get("dead_silence_s") or 1.8)))
+        elif beat_role == "snap_cut_twist" or explicit_cam == "snap_reaction_cu":
+            cam = "snap_reaction_cu"
+            phase = "snap_cut_twist"
+            vfx = "shock_speed_lines"
+            morph_l, morph_r = "skinny_bean", "skinny_bean"
+            dead_sil = max(0.25, float(b.get("dead_silence_s") or 0.0))
+        elif gi == total_b - 2 or beat_role in ("worms_eye_payoff", "abrupt_chaos_twist") or explicit_cam == "worms_eye_looming":
             cam = "worms_eye_looming"
             phase = "abrupt_chaos_twist"
-            vfx = "brawl_dust_cloud" if str(b.get("action") or "") in ("snap_and_launch", "slap_smash", "stagger_ragdoll", "carry_heavy_stack") else "morph_puff_rings"
-            morph_l, morph_r = "skinny_bean", "absurdly_buff_upper"
-            dead_sil = 0.25
+            act_s = str(b.get("action") or "")
+            if act_s in ("snap_and_launch", "slap_smash", "stagger_ragdoll", "carry_heavy_stack"):
+                vfx = "brawl_dust_cloud"
+            elif buff_allowed:
+                vfx = "morph_puff_rings"
+            elif act_s in ("sneak_grab_across", "dramatic_sprinkle", "point_roast"):
+                vfx = "crescent_smear"
+            else:
+                vfx = "none"
+            morph_l = "skinny_bean"
+            morph_r = "absurdly_buff_upper" if buff_allowed else "skinny_bean"
+            dead_sil = max(0.20, float(b.get("dead_silence_s") or 0.0))
         elif gi == 1:
-            cam = "rack_focus_prop_to_face"
+            cam = explicit_cam if explicit_cam in RICO_CAMERA_MODES else "rack_focus_prop_to_face"
             phase = "escalation_bait"
-            vfx = "none"
-            morph_l, morph_r = "normal_bean", "normal_bean"
+            vfx = "crescent_smear" if str(b.get("action") or "") == "sneak_grab_across" else "none"
+            morph_l, morph_r = "skinny_bean", "skinny_bean"
             dead_sil = 0.0
+        elif explicit_cam in RICO_CAMERA_MODES:
+            cam = explicit_cam
+            phase = "escalation_bait" if frac < 0.55 else "abrupt_chaos_twist"
+            vfx = "crescent_smear" if str(b.get("action") or "") in ("sneak_grab_across", "slap_smash") else "none"
+            morph_l, morph_r = "skinny_bean", ("absurdly_buff_upper" if (buff_allowed and frac > 0.6) else "skinny_bean")
+            dead_sil = float(b.get("dead_silence_s") or 0.0)
         elif gi % 3 == 0:
             cam = "overhead_pov"
             phase = "escalation_bait"
             vfx = "crescent_smear"
-            morph_l, morph_r = "normal_bean", "normal_bean"
+            morph_l, morph_r = "skinny_bean", "skinny_bean"
             dead_sil = 0.0
         else:
             cam = "crowd_silhouette_ots"
             phase = "abrupt_chaos_twist" if frac > 0.55 else "escalation_bait"
-            vfx = "impact_stars" if frac > 0.55 else "sweat_drops"
-            morph_l, morph_r = "normal_bean", "absurdly_buff_upper" if frac > 0.6 else "normal_bean"
+            vfx = "impact_stars" if frac > 0.55 else "none"
+            morph_l, morph_r = "skinny_bean", ("absurdly_buff_upper" if (buff_allowed and frac > 0.6) else "skinny_bean")
             dead_sil = 0.20 if frac > 0.55 else 0.0
 
         if cam == prev_cam:
@@ -888,6 +974,13 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
                 expr_l = "staring_soul"
             else:
                 expr_r = "staring_soul"
+        elif phase == "snap_cut_twist":
+            if b.get("speaker") == "left":
+                expr_l = "wide_eyed_shock"
+                expr_r = "smug_scheming"
+            else:
+                expr_r = "wide_eyed_shock"
+                expr_l = "smug_scheming"
         elif phase == "abrupt_chaos_twist":
             if b.get("speaker") == "left":
                 expr_l = "wide_eyed_shock"
@@ -902,30 +995,39 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
         b["palette"] = _ROOM_TO_RICO_PALETTE.get(room, "outdoor_parchment" if si == 0 else "interior_olive")
         b["expression_left"] = expr_l if expr_l in RICO_EXPRESSIONS else "neutral_deadpan"
         b["expression_right"] = expr_r if expr_r in RICO_EXPRESSIONS else "smug_scheming"
-        b["body_morph_left"] = morph_l if morph_l in RICO_BODY_MORPHS else "normal_bean"
-        b["body_morph_right"] = morph_r if morph_r in RICO_BODY_MORPHS else "normal_bean"
+        b["body_morph_left"] = morph_l if morph_l in RICO_BODY_MORPHS else "skinny_bean"
+        b["body_morph_right"] = morph_r if morph_r in RICO_BODY_MORPHS else "skinny_bean"
         b["morph_target"] = morph_r if b.get("speaker") == "right" else morph_l
         b["slapstick_vfx"] = vfx if vfx in RICO_SLAPSTICK_VFX else "none"
+        b["smear_duration_frames"] = 3 if vfx == "crescent_smear" else 0
+        b["morph_pop_frames"] = 6 if vfx == "morph_puff_rings" else 0
         b["dead_silence_s"] = max(float(b.get("pause_after_sec") or 0.0), dead_sil)
         # Hard guard: zero fullscreen corporate/explainer cutaway bleed in Rico 2.5D mode
         b["cutaway"] = {"enabled": False}
         # Rico SFX hint mapping for soundboard
-        if vfx == "brawl_dust_cloud":
+        if phase == "staring_cu_punchline":
+            b["sfx"] = "vine_boom"
+        elif vfx == "brawl_dust_cloud":
             b["sfx"] = "cartoon_brawl"
         elif vfx == "morph_puff_rings":
             b["sfx"] = "deflate_squeak" if "deflated" in (morph_l, morph_r) else "vine_boom"
-        elif cam == "staring_cu_hold":
-            b["sfx"] = "cricket_chirp"
+        elif cam == "snap_reaction_cu":
+            b["sfx"] = "record_scratch"
         elif cam == "worms_eye_looming":
             b["sfx"] = "dread_horn"
         elif vfx == "crescent_smear":
             b["sfx"] = "whoosh_smear"
         elif dead_sil >= 0.25:
             b["sfx"] = "record_scratch"
+        elif str(b.get("action") or "") == "sneak_grab_across":
+            b["sfx"] = "whoosh_smear"
+        elif phase == "calm_setup":
+            b["sfx"] = "none"
 
     first_room = str(all_beats[0].get("room") or "living_room_couch")
     shots_payload["palette"] = _ROOM_TO_RICO_PALETTE.get(first_room, "outdoor_parchment")
     shots_payload["ambience_type"] = _ROOM_TO_AMBIENCE.get(first_room, "morning_birds")
     shots_payload["cutaway_count"] = 0
     return shots_payload
+
 

@@ -5,32 +5,65 @@
   "default_room": "trading_desk",
   "default_prop": "chart_monitor",
   "categories": {
-    "budget_delusions": { "label": "Budget Delusions", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "crypto_hype_fails": { "label": "Crypto Hype Fails", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "emi_credit_traps": { "label": "EMI & Credit Traps", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "salary_day_vanish": { "label": "Salary Day Vanish", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "startup_bs_pitch": { "label": "Startup Pitch Satire", "youtubeCategoryId": "23", "neutralityRequired": false }
+    "budget_delusions": {
+      "label": "Budget Delusions",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "crypto_hype_fails": {
+      "label": "Crypto Hype Fails",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "emi_credit_traps": {
+      "label": "EMI & Credit Traps",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "salary_day_vanish": {
+      "label": "Salary Day Vanish",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "startup_bs_pitch": {
+      "label": "Startup Pitch Satire",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    }
   },
   "cast_overrides": {
     "dev_chaotic_friend": {
       "display_name": "CryptoDev",
       "role": "Guaranteed-10x Trading Bro",
       "comedy_tone": "hyper crypto hype optimism",
-      "accessories": ["vr_headset", "gold_chain"],
-      "colors": { "primary": "#f59e0b", "tie": "#facc15" }
+      "accessories": [
+        "vr_headset",
+        "gold_chain"
+      ],
+      "colors": {
+        "primary": "#f59e0b",
+        "tie": "#facc15"
+      }
     },
     "vik_petty_rival": {
       "display_name": "BankVik",
       "role": "Smug Bank Manager / VC Investor",
       "comedy_tone": "smooth fine-print villain",
-      "accessories": ["suit_jacket"],
-      "colors": { "primary": "#0f766e", "tie": "#dc2626" }
+      "accessories": [
+        "suit_jacket"
+      ],
+      "colors": {
+        "primary": "#0f766e",
+        "tie": "#dc2626"
+      }
     },
     "sam_sarcastic": {
       "display_name": "Sam",
       "role": "Broke Salaried Realist",
       "comedy_tone": "deadpan paycheck trauma",
-      "accessories": ["baseball_cap"]
+      "accessories": [
+        "baseball_cap"
+      ]
     },
     "pip_innocent": {
       "display_name": "Pip",
@@ -38,8 +71,20 @@
       "comedy_tone": "innocent naive excitement"
     }
   },
-  "rooms": ["trading_desk", "bank_counter", "startup_stage", "coffee_shop"],
-  "props": ["wallet", "credit_card", "chart_monitor", "briefcase", "coffee_mug", "phone"],
+  "rooms": [
+    "trading_desk",
+    "bank_counter",
+    "startup_stage",
+    "coffee_shop"
+  ],
+  "props": [
+    "wallet",
+    "credit_card",
+    "chart_monitor",
+    "briefcase",
+    "coffee_mug",
+    "phone"
+  ],
   "preferred_cutaway_archetypes": [
     "manim_chart_gag",
     "split_reality_vs_expectation",
@@ -47,10 +92,37 @@
   ],
   "seo_policy": {
     "channel_label": "Finance Satire Stickman",
-    "hashtags_en": ["#Shorts", "#FinanceComedy", "#MoneyHumor", "#Stickman3D", "#SalaryLife", "#Satire"],
-    "hashtags_hinglish": ["#Shorts", "#Hinglish", "#FinanceComedy", "#MoneyMemes", "#SalaryLife", "#Stickman3D"],
-    "hashtags_hi": ["#Shorts", "#HindiComedy", "#FinanceComedy", "#PaisaComedy", "#SalaryLife", "#Stickman3D"],
-    "tags": ["finance comedy", "salary day meme", "crypto fail", "emi trap satire", "money humor shorts"],
+    "hashtags_en": [
+      "#Shorts",
+      "#FinanceComedy",
+      "#MoneyHumor",
+      "#Stickman3D",
+      "#SalaryLife",
+      "#Satire"
+    ],
+    "hashtags_hinglish": [
+      "#Shorts",
+      "#Hinglish",
+      "#FinanceComedy",
+      "#MoneyMemes",
+      "#SalaryLife",
+      "#Stickman3D"
+    ],
+    "hashtags_hi": [
+      "#Shorts",
+      "#HindiComedy",
+      "#FinanceComedy",
+      "#PaisaComedy",
+      "#SalaryLife",
+      "#Stickman3D"
+    ],
+    "tags": [
+      "finance comedy",
+      "salary day meme",
+      "crypto fail",
+      "emi trap satire",
+      "money humor shorts"
+    ],
     "pinned_comment": {
       "en": "How fast does your salary disappear after hitting your account? Drop your time record! 💸👇",
       "hinglish": "Tumhari salary aane ke kitne minute baad zero ho jaati hai? Comment mein record batao! 💸👇",
@@ -67,22 +139,75 @@
       "hook_en": "At 10:00 AM you feel like a billionaire. By 10:04 AM you are Googling instant noodles.",
       "hook_hinglish": "10 baje crorepati wali feeling, 10:04 pe Maggi budget mode!",
       "beats": [
-        { "speaker": "lead", "room": "trading_desk", "prop": "phone", "action": "jump_shock", "mood_left": "love_hearts", "mood_right": "smug", "camera_mode": "wide",
+        {
+          "speaker": "lead",
+          "room": "trading_desk",
+          "prop": "phone",
+          "action": "jump_shock",
+          "mood_left": "love_hearts",
+          "mood_right": "smug",
+          "camera_mode": "wide",
           "en": "[CAM:wide] [MOOD:love_hearts] Ten AM ping hits! Salary credited and suddenly I am pricing luxury islands.",
           "hinglish": "[CAM:wide] [MOOD:love_hearts] Das baje ping aaya! Salary credit hui aur main seedha Maldives dekhne laga.",
-          "hi": "[CAM:wide] [MOOD:love_hearts] सुबह दस बजे सैलरी आई और मैं तुरंत बड़ा आदमी बन गया।" },
-        { "speaker": "rival", "room": "bank_counter", "prop": "credit_card", "action": "drop_bounce", "mood_left": "shock", "mood_right": "evil_scheme", "camera_mode": "ots_right",
+          "hi": "[CAM:wide] [MOOD:love_hearts] सुबह दस बजे सैलरी आई और मैं तुरंत बड़ा आदमी बन गया।"
+        },
+        {
+          "speaker": "rival",
+          "room": "bank_counter",
+          "prop": "credit_card",
+          "action": "drop_bounce",
+          "mood_left": "shock",
+          "mood_right": "evil_scheme",
+          "camera_mode": "ots_right",
           "en": "[CAM:ots_right] [MOOD:shock] Cute balance! Rent, EMI, gym you never visit, and cloud storage just claimed ninety percent.",
           "hinglish": "[CAM:ots_right] [MOOD:shock] Bada cute balance hai! Rent, EMI, aur unused gym ne nabbe percent uda diya!",
-          "hi": "[CAM:ots_right] [MOOD:shock] बढ़िया बैलेंस है! किराया, ईएमआई और सब्सक्रिप्शन सब पहले ही काट लिया।" },
-        { "speaker": "lead", "room": "bank_counter", "prop": "wallet", "action": "wave_panic", "mood_left": "panic", "mood_right": "laugh_tears", "camera_mode": "dutch_shock",
+          "hi": "[CAM:ots_right] [MOOD:shock] बढ़िया बैलेंस है! किराया, ईएमआई और सब्सक्रिप्शन सब पहले ही काट लिया।"
+        },
+        {
+          "speaker": "lead",
+          "room": "bank_counter",
+          "prop": "wallet",
+          "action": "wave_panic",
+          "mood_left": "panic",
+          "mood_right": "laugh_tears",
+          "camera_mode": "dutch_shock",
           "en": "[CAM:dutch_shock] [ACTION:wave_panic] [MOOD:panic] Four minutes passed! My wallet just echoed back a dramatic dust puff.",
           "hinglish": "[CAM:dutch_shock] [ACTION:wave_panic] [MOOD:panic] Chaar minute mein wallet khali aur zindagi phir se budget edition!",
-          "hi": "[CAM:dutch_shock] [ACTION:wave_panic] [MOOD:panic] चार मिनट में वॉलेट से सिर्फ हवा और धूल निकल रही है।" },
-        { "speaker": "lead", "room": "coffee_shop", "prop": "coffee_mug", "action": "facepalm_slump", "mood_left": "deadpan", "mood_right": "smug", "camera_mode": "close_left",
-          "en": "[CAM:close_left] [MOOD:deadpan] Twenty-six days left till payday. Subscribe to laugh through the broke era!",
-          "hinglish": "[CAM:close_left] [MOOD:deadpan] Ab chhabbis din sirf paani aur umeed pe. Subscribe karo relatable paisa comedy ke liye!",
-          "hi": "[CAM:close_left] [MOOD:deadpan] अगली सैलरी को अभी छब्बीस दिन बाकी हैं। सब्सक्राइब करें!" }
+          "hi": "[CAM:dutch_shock] [ACTION:wave_panic] [MOOD:panic] चार मिनट में वॉलेट से सिर्फ हवा और धूल निकल रही है।"
+        },
+        {
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "prop": "coffee_mug",
+          "action": "facepalm_slump",
+          "mood_left": "deadpan",
+          "mood_right": "smug",
+          "camera_mode": "close_left",
+          "en": "[CAM:close_left] [MOOD:deadpan] Twenty-six days left till payday!",
+          "hinglish": "[CAM:close_left] [MOOD:deadpan] Ab chhabbis din sirf paani aur umeed pe!",
+          "hi": "[CAM:close_left] [MOOD:deadpan] अगली सैलरी को अभी छब्बीस दिन बाकी हैं। सब्सक्राइब करें!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "exact_props": [
+            "coffee_mug"
+          ],
+          "prop": "coffee_mug",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -91,18 +216,71 @@
       "title_en": "Friend Pitching a Guaranteed 10x Coin",
       "title_hinglish": "Dost Ki Guaranteed 10x Coin Tip",
       "beats": [
-        { "speaker": "friend", "room": "trading_desk", "prop": "chart_monitor", "action": "point_laugh", "mood_left": "confused", "mood_right": "manic_grin", "camera_mode": "wide",
+        {
+          "speaker": "friend",
+          "room": "trading_desk",
+          "prop": "chart_monitor",
+          "action": "point_laugh",
+          "mood_left": "confused",
+          "mood_right": "manic_grin",
+          "camera_mode": "wide",
           "en": "Bro trust me! RocketMoonBanana coin literally cannot go down!",
-          "hinglish": "Bhai bharosa rakh! RocketMoonBanana coin seedha chaand pe jaayega, zero risk!" },
-        { "speaker": "lead", "room": "trading_desk", "prop": "chart_monitor", "action": "drop_bounce", "mood_left": "panic", "mood_right": "shock", "camera_mode": "dutch_shock",
+          "hinglish": "Bhai bharosa rakh! RocketMoonBanana coin seedha chaand pe jaayega, zero risk!"
+        },
+        {
+          "speaker": "lead",
+          "room": "trading_desk",
+          "prop": "chart_monitor",
+          "action": "drop_bounce",
+          "mood_left": "panic",
+          "mood_right": "shock",
+          "camera_mode": "dutch_shock",
           "en": "Two seconds after I bought it, the chart fell straight through the basement floor.",
-          "hinglish": "Maine kharida nahi ki chart seedha zameen phaad ke neeche gir gaya!" },
-        { "speaker": "friend", "room": "trading_desk", "prop": "phone", "action": "wave_panic", "mood_left": "angry_rage", "mood_right": "cool_shades", "camera_mode": "ots_right",
+          "hinglish": "Maine kharida nahi ki chart seedha zameen phaad ke neeche gir gaya!"
+        },
+        {
+          "speaker": "friend",
+          "room": "trading_desk",
+          "prop": "phone",
+          "action": "wave_panic",
+          "mood_left": "angry_rage",
+          "mood_right": "cool_shades",
+          "camera_mode": "ots_right",
           "en": "Relax! That giant red cliff is just a healthy community dip!",
-          "hinglish": "Relax bhai, yeh minus ninety-five percent bas healthy dip hai, hold kar!" },
-        { "speaker": "lead", "room": "coffee_shop", "prop": "wallet", "action": "facepalm_slump", "mood_left": "crying_sad", "mood_right": "smug", "camera_mode": "close_left",
-          "en": "Now we are long-term investors in regret. Subscribe!",
-          "hinglish": "Ab hum dono pakke long-term investors hain dukh ke. Subscribe!" }
+          "hinglish": "Relax bhai, yeh minus ninety-five percent bas healthy dip hai, hold kar!"
+        },
+        {
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "prop": "wallet",
+          "action": "facepalm_slump",
+          "mood_left": "crying_sad",
+          "mood_right": "smug",
+          "camera_mode": "close_left",
+          "en": "Now we are long-term investors in regret!",
+          "hinglish": "Ab hum dono pakke long-term investors hain dukh ke!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "exact_props": [
+            "wallet"
+          ],
+          "prop": "wallet",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -111,18 +289,71 @@
       "title_en": "The No-Cost EMI Fine Print Trap",
       "title_hinglish": "No-Cost EMI Ka Asli Fine Print",
       "beats": [
-        { "speaker": "lead", "room": "bank_counter", "prop": "credit_card", "action": "jump_shock", "mood_left": "love_hearts", "mood_right": "evil_scheme", "camera_mode": "wide",
+        {
+          "speaker": "lead",
+          "room": "bank_counter",
+          "prop": "credit_card",
+          "action": "jump_shock",
+          "mood_left": "love_hearts",
+          "mood_right": "evil_scheme",
+          "camera_mode": "wide",
           "en": "Zero interest! Basically the bank is paying me to buy this giant TV!",
-          "hinglish": "Zero interest! Matlab bank muft mein mera sapno ka TV dila raha hai!" },
-        { "speaker": "rival", "room": "bank_counter", "prop": "briefcase", "action": "drop_bounce", "mood_left": "confused", "mood_right": "smug", "camera_mode": "ots_right",
+          "hinglish": "Zero interest! Matlab bank muft mein mera sapno ka TV dila raha hai!"
+        },
+        {
+          "speaker": "rival",
+          "room": "bank_counter",
+          "prop": "briefcase",
+          "action": "drop_bounce",
+          "mood_left": "confused",
+          "mood_right": "smug",
+          "camera_mode": "ots_right",
           "en": "Just ignore the tiny processing fee, GST, convenience charge, and mystery tax.",
-          "hinglish": "Bas processing fee, GST, aur teen hidden charges pe aankh band kar lijiye!" },
-        { "speaker": "lead", "room": "trading_desk", "prop": "wallet", "action": "smash_desk", "mood_left": "angry_rage", "mood_right": "laugh_tears", "camera_mode": "dutch_shock",
+          "hinglish": "Bas processing fee, GST, aur teen hidden charges pe aankh band kar lijiye!"
+        },
+        {
+          "speaker": "lead",
+          "room": "trading_desk",
+          "prop": "wallet",
+          "action": "smash_desk",
+          "mood_left": "angry_rage",
+          "mood_right": "laugh_tears",
+          "camera_mode": "dutch_shock",
           "en": "My free financing just cost more than the actual remote control!",
-          "hinglish": "Free EMI ka bill asli product se zyada mehenga pad gaya!" },
-        { "speaker": "lead", "room": "coffee_shop", "prop": "credit_card", "action": "facepalm_slump", "mood_left": "deadpan", "mood_right": "smug", "camera_mode": "macro_prop",
-          "en": "Always read the tiny stars before swiping. Subscribe!",
-          "hinglish": "Card swipe se pehle chhota star zaroor padho. Subscribe!" }
+          "hinglish": "Free EMI ka bill asli product se zyada mehenga pad gaya!"
+        },
+        {
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "prop": "credit_card",
+          "action": "facepalm_slump",
+          "mood_left": "deadpan",
+          "mood_right": "smug",
+          "camera_mode": "macro_prop",
+          "en": "Always read the tiny stars before swiping!",
+          "hinglish": "Card swipe se pehle chhota star zaroor padho!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "exact_props": [
+            "credit_card"
+          ],
+          "prop": "credit_card",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -131,18 +362,71 @@
       "title_en": "Skipping Coffee to Become a Billionaire",
       "title_hinglish": "Coffee Chhod Ke Billionaire Banne Ka Sapna",
       "beats": [
-        { "speaker": "rival", "room": "startup_stage", "prop": "coffee_mug", "action": "point_laugh", "mood_left": "exhausted", "mood_right": "cool_shades", "camera_mode": "wide",
+        {
+          "speaker": "rival",
+          "room": "startup_stage",
+          "prop": "coffee_mug",
+          "action": "point_laugh",
+          "mood_left": "exhausted",
+          "mood_right": "cool_shades",
+          "camera_mode": "wide",
           "en": "Stop buying fancy coffee and you can afford a mansion in six weeks!",
-          "hinglish": "Bas 200 rupaye ki coffee chhod do, agle mahine mansion pakka!" },
-        { "speaker": "lead", "room": "coffee_shop", "prop": "coin", "action": "drop_bounce", "mood_left": "focused", "mood_right": "side_eye", "camera_mode": "macro_prop",
+          "hinglish": "Bas 200 rupaye ki coffee chhod do, agle mahine mansion pakka!"
+        },
+        {
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "prop": "coin",
+          "action": "drop_bounce",
+          "mood_left": "focused",
+          "mood_right": "side_eye",
+          "camera_mode": "macro_prop",
           "en": "I skipped coffee for thirty days and calculated my massive new fortune.",
-          "hinglish": "Maine tees din coffee chhodi aur calculator khola crorepati check karne." },
-        { "speaker": "lead", "room": "trading_desk", "prop": "chart_monitor", "action": "wave_panic", "mood_left": "shock", "mood_right": "laugh_tears", "camera_mode": "dutch_shock",
+          "hinglish": "Maine tees din coffee chhodi aur calculator khola crorepati check karne."
+        },
+        {
+          "speaker": "lead",
+          "room": "trading_desk",
+          "prop": "chart_monitor",
+          "action": "wave_panic",
+          "mood_left": "shock",
+          "mood_right": "laugh_tears",
+          "camera_mode": "dutch_shock",
           "en": "I saved sixty dollars. Only nine hundred and ninety-nine million left!",
-          "hinglish": "Chhe hazaar bache! Mansion ke liye sirf saat sau saal aur rukna hai!" },
-        { "speaker": "lead", "room": "coffee_shop", "prop": "coffee_mug", "action": "chug_coffee", "mood_left": "smug", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "Give me my latte back. Subscribe for real money jokes!",
-          "hinglish": "Wapas lao meri coffee! Subscribe karo aur thoda hans lo!" }
+          "hinglish": "Chhe hazaar bache! Mansion ke liye sirf saat sau saal aur rukna hai!"
+        },
+        {
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "prop": "coffee_mug",
+          "action": "chug_coffee",
+          "mood_left": "smug",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "Give me my latte back!",
+          "hinglish": "Wapas lao meri coffee!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "coffee_shop",
+          "exact_props": [
+            "coffee_mug"
+          ],
+          "prop": "coffee_mug",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -151,18 +435,71 @@
       "title_en": "Startup Pitching an App That Already Exists",
       "title_hinglish": "Founder Ne Wahi App Phir Se Invent Kar Diya",
       "beats": [
-        { "speaker": "friend", "room": "startup_stage", "prop": "briefcase", "action": "jump_shock", "mood_left": "side_eye", "mood_right": "manic_grin", "camera_mode": "wide",
+        {
+          "speaker": "friend",
+          "room": "startup_stage",
+          "prop": "briefcase",
+          "action": "jump_shock",
+          "mood_left": "side_eye",
+          "mood_right": "manic_grin",
+          "camera_mode": "wide",
           "en": "We are disrupting transportation with two wheels and pedal-based propulsion!",
-          "hinglish": "Hum travel disrupt kar rahe hain: do pahiye aur pair se chalne wali AI gaadi!" },
-        { "speaker": "lead", "room": "startup_stage", "prop": "phone", "action": "stare_silent", "mood_left": "deadpan", "mood_right": "shock", "camera_mode": "ots_left",
+          "hinglish": "Hum travel disrupt kar rahe hain: do pahiye aur pair se chalne wali AI gaadi!"
+        },
+        {
+          "speaker": "lead",
+          "room": "startup_stage",
+          "prop": "phone",
+          "action": "stare_silent",
+          "mood_left": "deadpan",
+          "mood_right": "shock",
+          "camera_mode": "ots_left",
           "en": "Bro... you literally just pitched a bicycle.",
-          "hinglish": "Bhai... tune abhi stage pe seedha cycle pitch kar di hai!" },
-        { "speaker": "rival", "room": "startup_stage", "prop": "credit_card", "action": "drop_bounce", "mood_left": "facepalm_cringe", "mood_right": "love_hearts", "camera_mode": "dutch_shock",
+          "hinglish": "Bhai... tune abhi stage pe seedha cycle pitch kar di hai!"
+        },
+        {
+          "speaker": "rival",
+          "room": "startup_stage",
+          "prop": "credit_card",
+          "action": "drop_bounce",
+          "mood_left": "facepalm_cringe",
+          "mood_right": "love_hearts",
+          "camera_mode": "dutch_shock",
           "en": "Incredible vision! Here is twenty million dollars in seed funding!",
-          "hinglish": "Gazab vision hai! Yeh lo bees crore funding aur chai pilao!" },
-        { "speaker": "lead", "room": "trading_desk", "prop": "chart_monitor", "action": "facepalm_slump", "mood_left": "exhausted", "mood_right": "smug", "camera_mode": "close_left",
-          "en": "I studied finance for nothing. Subscribe!",
-          "hinglish": "Maine itni padhai kis baat ki thi? Subscribe!" }
+          "hinglish": "Gazab vision hai! Yeh lo bees crore funding aur chai pilao!"
+        },
+        {
+          "speaker": "lead",
+          "room": "trading_desk",
+          "prop": "chart_monitor",
+          "action": "facepalm_slump",
+          "mood_left": "exhausted",
+          "mood_right": "smug",
+          "camera_mode": "close_left",
+          "en": "I studied finance for nothing!",
+          "hinglish": "Maine itni padhai kis baat ki thi?"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "trading_desk",
+          "exact_props": [
+            "chart_monitor"
+          ],
+          "prop": "chart_monitor",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     }
   ]

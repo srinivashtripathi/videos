@@ -221,15 +221,16 @@ def collect_events_from_pipeline(
             b_start = cum_t + sf_v * dur
             sfx_hint = str(b.get("sfx") or "").strip().lower()
             if sfx_hint and sfx_hint != "none":
+                sfx_off = 0.02 if str(b.get("rico_phase") or "") == "staring_cu_punchline" else (0.08 * max(0.2, (ef_v - sf_v) * dur))
                 sfx_events.append({
-                    "time_s": round(b_start + 0.08 * max(0.2, (ef_v - sf_v) * dur), 3),
+                    "time_s": round(b_start + sfx_off, 3),
                     "sfx": sfx_hint,
-                    "intensity": 0.78,
-                    "x_norm": 0.35 if b.get("speaker") == "left" else 0.65,
+                    "intensity": 0.92 if sfx_hint == "vine_boom" else 0.78,
+                    "x_norm": 0.5 if str(b.get("rico_phase") or "") == "staring_cu_punchline" else (0.35 if b.get("speaker") == "left" else 0.65),
                 })
             dead_sil = float(b.get("dead_silence_s") or 0.0)
             if dead_sil >= 0.15:
-                silence_windows.append((round(b_start, 3), round(b_start + min(0.65, dead_sil), 3)))
+                silence_windows.append((round(b_start, 3), round(b_start + min(2.5, dead_sil), 3)))
         cum_t += dur
 
     # Merge exact Rapier2D physics impact events (higher precision timing & stereo panning!)

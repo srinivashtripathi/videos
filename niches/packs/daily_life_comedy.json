@@ -5,36 +5,135 @@
   "default_room": "living_room_couch",
   "default_prop": "phone",
   "categories": {
-    "married_life": { "label": "Married Life Comedy", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "sarcastic_real_life": { "label": "Sarcastic Real Life", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "friends_chaos": { "label": "Friends Chaos", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "enemies_rivals": { "label": "Enemies & Petty Rivals", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "daily_struggles": { "label": "Daily Struggles", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "social_awkwardness": { "label": "Social Awkwardness", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "morning_chaos": { "label": "Morning & Alarm Chaos", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "kitchen_fails": { "label": "Kitchen & Cooking Fails", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "commute_struggles": { "label": "Commute & Traffic Comedy", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "home_chores": { "label": "Home Chores & Roommates", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "shopping_money": { "label": "Shopping & Wallet Comedy", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "work_school_life": { "label": "Work, School & Daily Life", "youtubeCategoryId": "23", "neutralityRequired": false }
+    "married_life": {
+      "label": "Married Life Comedy",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "sarcastic_real_life": {
+      "label": "Sarcastic Real Life",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "friends_chaos": {
+      "label": "Friends Chaos",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "enemies_rivals": {
+      "label": "Enemies & Petty Rivals",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "daily_struggles": {
+      "label": "Daily Struggles",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "social_awkwardness": {
+      "label": "Social Awkwardness",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "morning_chaos": {
+      "label": "Morning & Alarm Chaos",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "kitchen_fails": {
+      "label": "Kitchen & Cooking Fails",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "commute_struggles": {
+      "label": "Commute & Traffic Comedy",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "home_chores": {
+      "label": "Home Chores & Roommates",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "shopping_money": {
+      "label": "Shopping & Wallet Comedy",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "work_school_life": {
+      "label": "Work, School & Daily Life",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    }
   },
   "cast_overrides": {
-    "sam_sarcastic": { "role": "Sleep-Deprived Everyman", "comedy_tone": "relatable sarcastic panic", "accessories": ["baseball_cap"] },
-    "maya_spouse": { "role": "Zero-Patience Partner", "comedy_tone": "sharp witty realism", "accessories": ["glasses"] },
-    "dev_chaotic_friend": { "role": "Bad-Idea Best Friend", "comedy_tone": "hyper reckless confidence" },
-    "vik_petty_rival": { "role": "Smug Neighbor / Rival", "comedy_tone": "petty passive aggression", "accessories": ["suit_jacket"] }
+    "sam_sarcastic": {
+      "role": "Sleep-Deprived Everyman",
+      "comedy_tone": "relatable sarcastic panic",
+      "accessories": [
+        "baseball_cap"
+      ]
+    },
+    "maya_spouse": {
+      "role": "Zero-Patience Partner",
+      "comedy_tone": "sharp witty realism",
+      "accessories": [
+        "glasses"
+      ]
+    },
+    "dev_chaotic_friend": {
+      "role": "Bad-Idea Best Friend",
+      "comedy_tone": "hyper reckless confidence"
+    },
+    "vik_petty_rival": {
+      "role": "Smug Neighbor / Rival",
+      "comedy_tone": "petty passive aggression",
+      "accessories": [
+        "suit_jacket"
+      ]
+    }
   },
   "rooms": [
-    "bedroom_morning", "laundry_bedroom", "kitchen_chaos", "bathroom_mirror",
-    "bus_stop_rain", "street_sidewalk", "front_door_porch", "dining_table",
-    "living_room_couch", "grocery_store", "office_cubicle", "elevator_interior",
-    "staircase_hall", "coffee_shop"
+    "bedroom_morning",
+    "laundry_bedroom",
+    "kitchen_chaos",
+    "bathroom_mirror",
+    "bus_stop_rain",
+    "street_sidewalk",
+    "front_door_porch",
+    "dining_table",
+    "living_room_couch",
+    "grocery_store",
+    "office_cubicle",
+    "elevator_interior",
+    "staircase_hall",
+    "coffee_shop"
   ],
   "props": [
-    "grocery_bag_stack", "orange_fruit", "front_stairs", "fries_tray", "burger_box",
-    "alarm_clock", "coffee_mug", "phone", "wallet", "power_drill", "sofa",
-    "frying_pan", "salt_shaker", "sandwich", "hot_sauce", "toast", "umbrella",
-    "bowl", "laptop", "paper", "usb_cable", "coin", "chair", "sock"
+    "grocery_bag_stack",
+    "orange_fruit",
+    "front_stairs",
+    "fries_tray",
+    "burger_box",
+    "alarm_clock",
+    "coffee_mug",
+    "phone",
+    "wallet",
+    "power_drill",
+    "sofa",
+    "frying_pan",
+    "salt_shaker",
+    "sandwich",
+    "hot_sauce",
+    "toast",
+    "umbrella",
+    "bowl",
+    "laptop",
+    "paper",
+    "usb_cable",
+    "coin",
+    "chair",
+    "sock"
   ],
   "preferred_cutaway_archetypes": [
     "split_reality_vs_expectation",
@@ -43,10 +142,37 @@
   ],
   "seo_policy": {
     "channel_label": "Daily Stickman Comedy",
-    "hashtags_en": ["#Shorts", "#StickmanComedy", "#Relatable", "#FunnyShorts", "#DailyLife", "#Stickman3D"],
-    "hashtags_hinglish": ["#Shorts", "#Hinglish", "#StickmanComedy", "#Relatable", "#ComedyShorts", "#Stickman3D"],
-    "hashtags_hi": ["#Shorts", "#HindiComedy", "#StickmanComedy", "#Relatable", "#FunnyShorts", "#Stickman3D"],
-    "tags": ["stickman comedy", "daily life fails", "relatable shorts", "funny stick figure", "3d stickman animation"],
+    "hashtags_en": [
+      "#Shorts",
+      "#StickmanComedy",
+      "#Relatable",
+      "#FunnyShorts",
+      "#DailyLife",
+      "#Stickman3D"
+    ],
+    "hashtags_hinglish": [
+      "#Shorts",
+      "#Hinglish",
+      "#StickmanComedy",
+      "#Relatable",
+      "#ComedyShorts",
+      "#Stickman3D"
+    ],
+    "hashtags_hi": [
+      "#Shorts",
+      "#HindiComedy",
+      "#StickmanComedy",
+      "#Relatable",
+      "#FunnyShorts",
+      "#Stickman3D"
+    ],
+    "tags": [
+      "stickman comedy",
+      "daily life fails",
+      "relatable shorts",
+      "funny stick figure",
+      "3d stickman animation"
+    ],
     "pinned_comment": {
       "en": "Which daily disaster has personally victimized you this week? Comment below! 😂👇",
       "hinglish": "Sach batao, is week tumhare saath kaunsa daily fail hua? Comment karo! 😂👇",
@@ -63,44 +189,62 @@
       "hook_hinglish": "Usne kaha bhookh nahi hai. Phir fries ki khushboo aayi!",
       "beats": [
         {
-          "beat_role": "silhouette_hook",
+          "beat_role": "calm_setup",
           "speaker_id": "sam_sarcastic",
           "listener_id": "maya_spouse",
           "speaker": "sam_sarcastic",
           "room": "dining_table",
-          "exact_props": ["burger_box", "fries_tray"],
+          "exact_props": [
+            "fries_tray",
+            "burger_box"
+          ],
           "prop": "fries_tray",
-          "action_choreography": "sneak_tiptoe",
-          "action": "sneak_tiptoe",
+          "prop_state": {
+            "fries_tray": {
+              "fillLevel": "full",
+              "anchor": "table"
+            }
+          },
+          "action_choreography": "point_roast",
+          "action": "point_roast",
           "speaker_mood": "smug",
           "listener_mood": "side_eye",
-          "mood_left": "smug",
-          "mood_right": "side_eye",
-          "camera_mode": "silhouette_enter",
-          "silhouette": true,
-          "en": "[CAM:silhouette_enter] [SILHOUETTE:true] [MOOD:smug] Babe, you sure you don't want fries? I'm ordering right now.",
-          "hinglish": "[CAM:silhouette_enter] [SILHOUETTE:true] [MOOD:smug] Suno, pakka fries nahi chahiye? Abhi order kar raha hoon!",
-          "hi": "[CAM:silhouette_enter] [SILHOUETTE:true] [MOOD:smug] सुनो, पक्का फ्राइज़ नहीं चाहिए? अभी ऑर्डर कर रहा हूँ!"
+          "camera_mode": "wide_tiny_stage",
+          "silhouette": false,
+          "en": "Babe, you sure you don't want fries?",
+          "hinglish": "Suno, pakka fries nahi chahiye?",
+          "hi": "सुनो, पक्का फ्राइज़ नहीं चाहिए?"
         },
         {
-          "beat_role": "banter_escalation",
+          "beat_role": "escalation_bait",
           "speaker_id": "maya_spouse",
           "listener_id": "sam_sarcastic",
           "speaker": "maya_spouse",
           "room": "dining_table",
-          "exact_props": ["burger_box", "fries_tray", "hot_sauce"],
+          "exact_props": [
+            "fries_tray",
+            "burger_box",
+            "hot_sauce"
+          ],
           "prop": "fries_tray",
-          "action_choreography": "point_roast",
-          "action": "point_roast",
-          "speaker_mood": "deadpan",
+          "prop_state": {
+            "fries_tray": {
+              "fillLevel": "half",
+              "anchor": "table"
+            },
+            "hot_sauce": {
+              "anchor": "table"
+            }
+          },
+          "action_choreography": "sneak_grab_across",
+          "action": "sneak_grab_across",
+          "speaker_mood": "smug",
           "listener_mood": "focused",
-          "mood_left": "focused",
-          "mood_right": "deadpan",
-          "camera_mode": "ots_speaker_r",
+          "camera_mode": "rack_focus_prop_to_face",
           "silhouette": false,
-          "en": "[CAM:ots_speaker_r] [ACTION:point_roast] [MOOD:deadpan] I'm totally full! Just get your own tray and leave me out.",
-          "hinglish": "[CAM:ots_speaker_r] [ACTION:point_roast] [MOOD:deadpan] Bilkul bhookh nahi hai! Apni tray mangwao aur mujhe chhod do.",
-          "hi": "[CAM:ots_speaker_r] [ACTION:point_roast] [MOOD:deadpan] बिल्कुल भूख नहीं है! बस अपने लिए ऑर्डर करो।"
+          "en": "I'm totally full! Leave me out.",
+          "hinglish": "Bilkul bhookh nahi hai! Mujhe chhod do.",
+          "hi": "बिल्कुल भूख नहीं है! मुझे छोड़ दो।"
         },
         {
           "beat_role": "snap_cut_twist",
@@ -108,39 +252,80 @@
           "listener_id": "maya_spouse",
           "speaker": "sam_sarcastic",
           "room": "dining_table",
-          "exact_props": ["fries_tray", "burger_box", "hot_sauce"],
+          "exact_props": [
+            "fries_tray",
+            "burger_box"
+          ],
           "prop": "fries_tray",
-          "action_choreography": "jaw_drop_freeze",
-          "action": "jaw_drop_freeze",
+          "prop_state": {
+            "fries_tray": {
+              "fillLevel": "empty",
+              "anchor": "table"
+            }
+          },
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
           "speaker_mood": "shock",
-          "listener_mood": "evil_scheme",
-          "mood_left": "shock",
-          "mood_right": "evil_scheme",
+          "listener_mood": "smug",
           "camera_mode": "snap_reaction_cu",
           "silhouette": false,
-          "en": "[CAM:snap_reaction_cu] [PAUSE:0.30] [MOOD:shock] Wait—why is half my tray already missing?!",
-          "hinglish": "[CAM:snap_reaction_cu] [PAUSE:0.30] [MOOD:shock] Ruko—meri aadhi tray kahan gayab ho gayi?!",
-          "hi": "[CAM:snap_reaction_cu] [PAUSE:0.30] [MOOD:shock] रुको—मेरी आधी प्लेट कहाँ गायब हो गई?!"
+          "en": "Wait—why is my entire tray empty?!",
+          "hinglish": "Ruko—meri poori tray khaali kaise hui?!",
+          "hi": "रुको—मेरी पूरी प्लेट खाली कैसे हुई?!"
         },
         {
-          "beat_role": "worms_eye_payoff",
+          "beat_role": "abrupt_chaos_twist",
           "speaker_id": "maya_spouse",
           "listener_id": "sam_sarcastic",
           "speaker": "maya_spouse",
           "room": "dining_table",
-          "exact_props": ["fries_tray", "hot_sauce", "burger_box"],
-          "prop": "hot_sauce",
-          "action_choreography": "dramatic_sprinkle",
-          "action": "dramatic_sprinkle",
+          "exact_props": [
+            "fries_tray",
+            "burger_box"
+          ],
+          "prop": "fries_tray",
+          "prop_state": {
+            "fries_tray": {
+              "fillLevel": "empty",
+              "anchor": "table"
+            }
+          },
+          "action_choreography": "stuff_cheeks_smug",
+          "action": "stuff_cheeks_smug",
           "speaker_mood": "evil_scheme",
           "listener_mood": "panic",
-          "mood_left": "panic",
-          "mood_right": "evil_scheme",
-          "camera_mode": "worms_eye_twist",
+          "camera_mode": "worms_eye_looming",
           "silhouette": false,
-          "en": "[CAM:worms_eye_twist] [ACTION:dramatic_sprinkle] [MOOD:evil_scheme] Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
-          "hinglish": "[CAM:worms_eye_twist] [ACTION:dramatic_sprinkle] [MOOD:evil_scheme] Tumhari plate ke fries zyada tasty lagte hain! Subscribe karo warna burger bhi gaya!",
-          "hi": "[CAM:worms_eye_twist] [ACTION:dramatic_sprinkle] [MOOD:evil_scheme] तुम्हारे हिस्से के फ्राइज़ ज़्यादा टेस्टी होते हैं! वरना बर्गर भी गया, सब्सक्राइब करो!"
+          "en": "Our fries taste better when they're yours.",
+          "hinglish": "Tumhare fries zyada tasty lagte hain!",
+          "hi": "तुम्हारे फ्राइज़ ज़्यादा टेस्टी लगते हैं!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "sam_sarcastic",
+          "room": "dining_table",
+          "exact_props": [
+            "fries_tray"
+          ],
+          "prop": "fries_tray",
+          "prop_state": {
+            "fries_tray": {
+              "fillLevel": "empty",
+              "anchor": "table"
+            }
+          },
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
         }
       ]
     },
@@ -158,7 +343,10 @@
           "listener_id": "maya_spouse",
           "speaker": "sam_sarcastic",
           "room": "front_door_porch",
-          "exact_props": ["grocery_bag_stack", "front_stairs"],
+          "exact_props": [
+            "grocery_bag_stack",
+            "front_stairs"
+          ],
           "prop": "grocery_bag_stack",
           "action_choreography": "carry_heavy_stack",
           "action": "carry_heavy_stack",
@@ -178,7 +366,10 @@
           "listener_id": "sam_sarcastic",
           "speaker": "maya_spouse",
           "room": "front_door_porch",
-          "exact_props": ["grocery_bag_stack", "front_stairs"],
+          "exact_props": [
+            "grocery_bag_stack",
+            "front_stairs"
+          ],
           "prop": "grocery_bag_stack",
           "action_choreography": "point_roast",
           "action": "point_roast",
@@ -198,7 +389,11 @@
           "listener_id": "maya_spouse",
           "speaker": "sam_sarcastic",
           "room": "front_door_porch",
-          "exact_props": ["grocery_bag_stack", "orange_fruit", "front_stairs"],
+          "exact_props": [
+            "grocery_bag_stack",
+            "orange_fruit",
+            "front_stairs"
+          ],
           "prop": "orange_fruit",
           "action_choreography": "jaw_drop_freeze",
           "action": "jaw_drop_freeze",
@@ -218,7 +413,11 @@
           "listener_id": "sam_sarcastic",
           "speaker": "maya_spouse",
           "room": "front_door_porch",
-          "exact_props": ["grocery_bag_stack", "orange_fruit", "front_stairs"],
+          "exact_props": [
+            "grocery_bag_stack",
+            "orange_fruit",
+            "front_stairs"
+          ],
           "prop": "orange_fruit",
           "action_choreography": "snap_and_launch",
           "action": "snap_and_launch",
@@ -228,9 +427,32 @@
           "mood_right": "laugh_tears",
           "camera_mode": "worms_eye_twist",
           "silhouette": false,
-          "en": "[CAM:worms_eye_twist] [ACTION:snap_and_launch] [MOOD:laugh_tears] Six oranges just launched down the stairs! Still counts as one trip—subscribe!",
-          "hinglish": "[CAM:worms_eye_twist] [ACTION:snap_and_launch] [MOOD:laugh_tears] Cheh santre seedhiyon se launch ho gaye! Phir bhi one trip maana jayega, subscribe!",
+          "en": "[CAM:worms_eye_twist] [ACTION:snap_and_launch] [MOOD:laugh_tears] Six oranges just launched down the stairs! Still counts as one trip!",
+          "hinglish": "[CAM:worms_eye_twist] [ACTION:snap_and_launch] [MOOD:laugh_tears] Cheh santre seedhiyon se launch ho gaye! Phir bhi one trip maana jayega!",
           "hi": "[CAM:worms_eye_twist] [ACTION:snap_and_launch] [MOOD:laugh_tears] छह संतरे सीढ़ियों से नीचे लॉन्च हो गए! फिर भी वन ट्रिप माना जाएगा, सब्सक्राइब करो!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "maya_spouse",
+          "listener_id": "sam_sarcastic",
+          "speaker": "maya_spouse",
+          "room": "front_door_porch",
+          "exact_props": [
+            "grocery_bag_stack",
+            "orange_fruit",
+            "front_stairs"
+          ],
+          "prop": "orange_fruit",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
         }
       ]
     },
@@ -248,7 +470,10 @@
           "listener_id": "maya_spouse",
           "speaker": "sam_sarcastic",
           "room": "bedroom_morning",
-          "exact_props": ["alarm_clock", "phone"],
+          "exact_props": [
+            "alarm_clock",
+            "phone"
+          ],
           "prop": "alarm_clock",
           "action_choreography": "slap_smash",
           "action": "slap_smash",
@@ -268,7 +493,10 @@
           "listener_id": "sam_sarcastic",
           "speaker": "maya_spouse",
           "room": "bedroom_morning",
-          "exact_props": ["alarm_clock", "coffee_mug"],
+          "exact_props": [
+            "alarm_clock",
+            "coffee_mug"
+          ],
           "prop": "alarm_clock",
           "action_choreography": "point_roast",
           "action": "point_roast",
@@ -288,7 +516,10 @@
           "listener_id": "maya_spouse",
           "speaker": "sam_sarcastic",
           "room": "bedroom_morning",
-          "exact_props": ["alarm_clock", "coffee_mug"],
+          "exact_props": [
+            "alarm_clock",
+            "coffee_mug"
+          ],
           "prop": "alarm_clock",
           "action_choreography": "jaw_drop_freeze",
           "action": "jaw_drop_freeze",
@@ -308,7 +539,10 @@
           "listener_id": "maya_spouse",
           "speaker": "sam_sarcastic",
           "room": "front_door_porch",
-          "exact_props": ["coffee_mug", "front_stairs"],
+          "exact_props": [
+            "coffee_mug",
+            "front_stairs"
+          ],
           "prop": "coffee_mug",
           "action_choreography": "sprint_blur",
           "action": "sprint_blur",
@@ -318,9 +552,31 @@
           "mood_right": "laugh_tears",
           "camera_mode": "worms_eye_twist",
           "silhouette": false,
-          "en": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Five minutes just teleported me straight into panic mode! Subscribe!",
-          "hinglish": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Paanch minute ne seedha panic mode mein teleport kar diya! Subscribe!",
+          "en": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Five minutes just teleported me straight into panic mode!",
+          "hinglish": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Paanch minute ne seedha panic mode mein teleport kar diya!",
           "hi": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] पाँच मिनट ने सीधा पैनिक मोड में पहुंचा दिया! सब्सक्राइब!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "sam_sarcastic",
+          "room": "front_door_porch",
+          "exact_props": [
+            "coffee_mug",
+            "front_stairs"
+          ],
+          "prop": "coffee_mug",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
         }
       ]
     },
@@ -338,7 +594,10 @@
           "listener_id": "dev_chaotic_friend",
           "speaker": "sam_sarcastic",
           "room": "bedroom_morning",
-          "exact_props": ["phone", "alarm_clock"],
+          "exact_props": [
+            "phone",
+            "alarm_clock"
+          ],
           "prop": "phone",
           "action_choreography": "sneak_tiptoe",
           "action": "sneak_tiptoe",
@@ -358,7 +617,9 @@
           "listener_id": "sam_sarcastic",
           "speaker": "dev_chaotic_friend",
           "room": "bedroom_morning",
-          "exact_props": ["phone"],
+          "exact_props": [
+            "phone"
+          ],
           "prop": "phone",
           "action_choreography": "point_roast",
           "action": "point_roast",
@@ -378,7 +639,9 @@
           "listener_id": "dev_chaotic_friend",
           "speaker": "sam_sarcastic",
           "room": "bedroom_morning",
-          "exact_props": ["phone"],
+          "exact_props": [
+            "phone"
+          ],
           "prop": "phone",
           "action_choreography": "jaw_drop_freeze",
           "action": "jaw_drop_freeze",
@@ -398,7 +661,9 @@
           "listener_id": "dev_chaotic_friend",
           "speaker": "sam_sarcastic",
           "room": "bedroom_morning",
-          "exact_props": ["phone"],
+          "exact_props": [
+            "phone"
+          ],
           "prop": "phone",
           "action_choreography": "stagger_ragdoll",
           "action": "stagger_ragdoll",
@@ -408,9 +673,30 @@
           "mood_right": "laugh_tears",
           "camera_mode": "worms_eye_twist",
           "silhouette": false,
-          "en": "[CAM:worms_eye_twist] [ACTION:stagger_ragdoll] [MOOD:panic] Instant concrete brick to the forehead! Still unlocked it—subscribe!",
-          "hinglish": "[CAM:worms_eye_twist] [ACTION:stagger_ragdoll] [MOOD:panic] Seedha eent pad gayi naak pe! Phir bhi scroll chalu, subscribe!",
+          "en": "[CAM:worms_eye_twist] [ACTION:stagger_ragdoll] [MOOD:panic] Instant concrete brick to the forehead! Still unlocked it!",
+          "hinglish": "[CAM:worms_eye_twist] [ACTION:stagger_ragdoll] [MOOD:panic] Seedha eent pad gayi naak pe! Phir bhi scroll chalu!",
           "hi": "[CAM:worms_eye_twist] [ACTION:stagger_ragdoll] [MOOD:panic] सीधा ईंट जैसी टक्कर! फिर भी स्क्रॉल चालू, सब्सक्राइब!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "dev_chaotic_friend",
+          "speaker": "sam_sarcastic",
+          "room": "bedroom_morning",
+          "exact_props": [
+            "phone"
+          ],
+          "prop": "phone",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
         }
       ]
     },
@@ -428,7 +714,10 @@
           "listener_id": "vik_petty_rival",
           "speaker": "sam_sarcastic",
           "room": "office_cubicle",
-          "exact_props": ["laptop", "coffee_mug"],
+          "exact_props": [
+            "laptop",
+            "coffee_mug"
+          ],
           "prop": "laptop",
           "action_choreography": "point_roast",
           "action": "point_roast",
@@ -448,7 +737,10 @@
           "listener_id": "sam_sarcastic",
           "speaker": "vik_petty_rival",
           "room": "office_cubicle",
-          "exact_props": ["laptop", "phone"],
+          "exact_props": [
+            "laptop",
+            "phone"
+          ],
           "prop": "laptop",
           "action_choreography": "point_roast",
           "action": "point_roast",
@@ -468,7 +760,10 @@
           "listener_id": "vik_petty_rival",
           "speaker": "sam_sarcastic",
           "room": "office_cubicle",
-          "exact_props": ["laptop", "phone"],
+          "exact_props": [
+            "laptop",
+            "phone"
+          ],
           "prop": "laptop",
           "action_choreography": "jaw_drop_freeze",
           "action": "jaw_drop_freeze",
@@ -488,7 +783,10 @@
           "listener_id": "vik_petty_rival",
           "speaker": "sam_sarcastic",
           "room": "office_cubicle",
-          "exact_props": ["laptop", "wallet"],
+          "exact_props": [
+            "laptop",
+            "wallet"
+          ],
           "prop": "laptop",
           "action_choreography": "sprint_blur",
           "action": "sprint_blur",
@@ -498,9 +796,31 @@
           "mood_right": "laugh_tears",
           "camera_mode": "worms_eye_twist",
           "silhouette": false,
-          "en": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Packing my bags for Antarctica right now! Subscribe!",
-          "hinglish": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Abhi naam badal ke pahadon pe bhaag raha hoon! Subscribe!",
+          "en": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Packing my bags for Antarctica right now!",
+          "hinglish": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Abhi naam badal ke pahadon pe bhaag raha hoon!",
           "hi": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] अभी बैग पैक करके भाग रहा हूँ! सब्सक्राइब!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "vik_petty_rival",
+          "speaker": "sam_sarcastic",
+          "room": "office_cubicle",
+          "exact_props": [
+            "laptop",
+            "wallet"
+          ],
+          "prop": "laptop",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
         }
       ]
     }

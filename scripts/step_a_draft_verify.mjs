@@ -1156,13 +1156,14 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
       skillRulesBlock +
       'Produce ONLY valid JSON (no markdown code fences, no <think> blocks). ' +
       'BAN SPLITTING A SINGLE MONOLOGUE ACROSS VOICES. Write genuine rapid 2-character banter (each line 6-14 words max) strictly between speaker_id and listener_id from cast/characters.json (sam_sarcastic, maya_spouse, dev_chaotic_friend, vik_petty_rival). ' +
-      'STRICT 4-BEAT RICO COMEDY ARC: Beat 1 (beat_role="silhouette_hook") opens with [CAM:silhouette_enter] [SILHOUETTE:true] backlit silhouette reveal. Beat 2 (beat_role="banter_escalation") escalates dialogue with physical action. Beat 3 (beat_role="snap_cut_twist") does instant [CAM:snap_reaction_cu] [PAUSE:0.30] dead-air silence flipping mood to shock/dread. Beat 4 (beat_role="worms_eye_payoff") lands [CAM:worms_eye_twist] with exaggerated action and punchline + subscribe CTA. ' +
+      'HARD BAN: NEVER write "subscribe", "like and subscribe", "follow", or "like and follow" inside any spoken narration line! ' +
+      'PURE RICO ENDING: Beat N-1 delivers the comedic punchline/betrayal (worms_eye_looming or brawl_cloud). Beat N (final 1.6-2.2s) MUST be a SILENT staring_cu_hold beat (narration="") with dead silence + vine_boom. ' +
       'Use ONLY props directly tied to this topic inside exact_props (e.g., grocery_bag_stack, orange_fruit, front_stairs, fries_tray, burger_box, alarm_clock, coffee_mug, phone, wallet, power_drill, sofa, frying_pan, salt_shaker, sandwich, hot_sauce). NEVER drop unrelated props like bananas or laptops unless the story is about them. ' +
-      'Embed inline cues inside narration using: [ACTION:carry_heavy_stack|snap_and_launch|sneak_tiptoe|slap_smash|point_roast|dramatic_sprinkle|stagger_ragdoll|jaw_drop_freeze|sprint_blur], [MOOD:smug|shock|panic|laugh_tears|side_eye|evil_scheme|deadpan], [CAM:silhouette_enter|wide_stage|ots_speaker_l|ots_speaker_r|snap_reaction_cu|worms_eye_twist|dutch_chaos], [SILHOUETTE:true], [PAUSE:0.30]. ' +
+      'Embed inline cues inside narration using: [ACTION:sneak_grab_across|stuff_cheeks_smug|look_down_shock|lean_into_lens|carry_heavy_stack|snap_and_launch|point_roast|stagger_ragdoll|sprint_blur], [MOOD:smug|shock|panic|laugh_tears|side_eye|evil_scheme|deadpan|blank_stare], [CAM:wide_tiny_stage|rack_focus_prop_to_face|crowd_silhouette_ots|overhead_pov|worms_eye_looming|staring_cu_hold|snap_reaction_cu], [PAUSE:0.30]. ' +
       'JSON keys required: ' +
       `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance}), ` +
-      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, beat_role: "silhouette_hook|banter_escalation|snap_cut_twist|worms_eye_payoff", speaker_id, listener_id, speaker (same as speaker_id), speaker_mood, listener_mood, action_choreography, camera_mode, silhouette (bool), exact_props (string[]), title (3-5 words), narration (~${wordsPerScene} spoken words with inline tags), citations: [{claim: "comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short badge <=20 chars"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type, camera_movement, visual_focus}, lighting_mood: "warm cel-shaded 3-point lighting with dark foreground silhouette framing"}}), ` +
-      `seo ({title (<=68 chars), description (2-line hook, comment prompt, subscribe CTA), tags (8-12 search phrases), hashtags (6-8 tags including #Shorts, #StickmanComedy, #Relatable; NO spam), categoryId: "23"}).`
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, beat_role: "calm_setup|escalation_bait|snap_cut_twist|abrupt_chaos_twist|staring_cu_punchline", speaker_id, listener_id, speaker (same as speaker_id), speaker_mood, listener_mood, action_choreography, camera_mode, silhouette (bool), exact_props (string[]), title (3-5 words), narration (spoken line or "" for silent finale), citations: [{claim: "comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short badge <=20 chars"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type, camera_movement, visual_focus}, lighting_mood: "muted olive or warm parchment 2.5D lighting"}}), ` +
+      `seo ({title (<=68 chars), description (2-line hook, comment prompt), tags (8-12 search phrases), hashtags (6-8 tags including #Shorts, #StickmanComedy, #Relatable; NO spam), categoryId: "23"}).`
     )
     : isSarcasm
     ? (
@@ -1472,21 +1473,23 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
           en: `[CAM:dutch_shock] [ACTION:drop_bounce] [MOOD:shock] Plot twist: literally everything went sideways in four seconds!`,
           hinglish: `[CAM:dutch_shock] [ACTION:drop_bounce] [MOOD:shock] Plot twist: chaar second mein poora plan fail ho gaya!`,
           hi: `[CAM:dutch_shock] [ACTION:drop_bounce] [MOOD:shock] चार सेकंड में पूरा प्लान उल्टा पड़ गया!` },
-        { speaker: 'lead', room: pack.default_room, prop: pack.default_prop, action: 'facepalm_slump', mood_left: 'exhausted', mood_right: 'laugh_tears', camera_mode: 'close_left',
-          en: `[CAM:close_left] [MOOD:exhausted] Lesson learned: zero lessons learned. Subscribe for daily comedy!`,
-          hinglish: `[CAM:close_left] [MOOD:exhausted] Seekh yeh mili ki kuch nahi seekha. Subscribe karo!`,
-          hi: `[CAM:close_left] [MOOD:exhausted] सबक यही है कि हम फिर वही करेंगे। सब्सक्राइब करें!` },
+        { speaker: 'lead', room: pack.default_room, prop: pack.default_prop, action: 'facepalm_slump', mood_left: 'exhausted', mood_right: 'laugh_tears', camera_mode: 'worms_eye_looming',
+          en: `[CAM:worms_eye_looming] [MOOD:exhausted] Lesson learned: zero lessons learned.`,
+          hinglish: `[CAM:worms_eye_looming] [MOOD:exhausted] Seekh yeh mili ki kuch nahi seekha.`,
+          hi: `[CAM:worms_eye_looming] [MOOD:exhausted] सबक यही है कि हम फिर वही करेंगे।` },
+        { beat_role: 'staring_cu_punchline', speaker: 'lead', room: pack.default_room, prop: pack.default_prop, action: 'look_down_shock', mood_left: 'blank_stare', mood_right: 'smug', camera_mode: 'staring_cu_hold', dead_silence_s: 1.8,
+          en: '', hinglish: '', hi: '' },
       ];
 
   const picked = [];
-  const limit = Math.min(numScenes, baseBeats.length);
+  const limit = baseBeats.length;
   for (let i = 0; i < limit; i++) {
     const b = baseBeats[i];
     const textForLang = normLang === 'hi'
-      ? (b.hi || b.hinglish || b.en)
+      ? (b.hi ?? b.hinglish ?? b.en ?? '')
       : normLang === 'hinglish'
-        ? (b.hinglish || b.en)
-        : (b.en || b.hinglish);
+        ? (b.hinglish ?? b.en ?? '')
+        : (b.en ?? b.hinglish ?? '');
     const parsed = parseInlineCues(textForLang);
     const rawSpeaker = String(b.speaker_id || b.speaker || (i % 2 === 1 ? 'maya_spouse' : 'sam_sarcastic')).toLowerCase();
     const speakerAliases = { lead: 'sam_sarcastic', buddy: 'maya_spouse', friend: 'dev_chaotic_friend', rival: 'vik_petty_rival', boss: 'vik_petty_rival', intern: 'pip_innocent', narrator: 'narrator_roast' };
@@ -1495,12 +1498,14 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
     const exactProps = Array.isArray(b.exact_props) && b.exact_props.length > 0
       ? b.exact_props.map((p) => String(p))
       : (b.prop ? [String(b.prop)] : [String(pack.default_prop || 'phone')]);
-    const beatRole = String(b.beat_role || (i === 0 ? 'silhouette_hook' : i === limit - 1 ? 'worms_eye_payoff' : i === limit - 2 ? 'snap_cut_twist' : 'banter_escalation'));
-    const cameraMode = String(b.camera_mode || (beatRole === 'silhouette_hook' ? 'silhouette_enter' : beatRole === 'snap_cut_twist' ? 'snap_reaction_cu' : beatRole === 'worms_eye_payoff' ? 'worms_eye_twist' : (i % 2 === 1 ? 'ots_speaker_r' : 'wide_stage')));
-    const actionChoreo = String(b.action_choreography || b.action || (beatRole === 'snap_cut_twist' ? 'jaw_drop_freeze' : 'point_roast'));
-    const silhouette = typeof b.silhouette === 'boolean' ? b.silhouette : beatRole === 'silhouette_hook';
+    const beatRole = String(b.beat_role || (i === 0 ? 'calm_setup' : i === limit - 1 ? 'staring_cu_punchline' : i === limit - 2 ? 'abrupt_chaos_twist' : 'escalation_bait'));
+    const cameraMode = String(b.camera_mode || (beatRole === 'calm_setup' ? 'wide_tiny_stage' : beatRole === 'staring_cu_punchline' ? 'staring_cu_hold' : beatRole === 'abrupt_chaos_twist' ? 'worms_eye_looming' : 'rack_focus_prop_to_face'));
+    const actionChoreo = String(b.action_choreography || b.action || (beatRole === 'staring_cu_punchline' ? 'look_down_shock' : 'point_roast'));
+    const silhouette = Boolean(b.silhouette === true);
     const speakerMood = String(b.speaker_mood || (i % 2 === 0 ? b.mood_left : b.mood_right) || 'smug');
     const listenerMood = String(b.listener_mood || (i % 2 === 0 ? b.mood_right : b.mood_left) || 'side_eye');
+    const isSilent = !parsed.spoken_text;
+    const estDur = isSilent ? Number(b.dead_silence_s || 1.8) : Math.round(((durationSec - 1.8) / Math.max(1, limit - 1)) * 10) / 10;
     picked.push({
       scene_id: `scene_${i + 1}`,
       scene_number: i + 1,
@@ -1513,9 +1518,11 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
       action_choreography: actionChoreo,
       camera_mode: cameraMode,
       silhouette,
+      dead_silence_s: Number(b.dead_silence_s || (isSilent ? 1.8 : 0)),
       room: b.room || pack.default_room,
       prop: exactProps[0],
       exact_props: exactProps,
+      prop_state: b.prop_state || null,
       title: String(resolvedTitle).slice(0, 48),
       tagged_text: parsed.tagged_text,
       spoken_text: parsed.spoken_text,
@@ -1526,7 +1533,7 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
       verification_flag: 'verified',
       review_notes: 'Seeded pack comedy script (fiction/satire — no factual claims requiring hold).',
       neutrality_status: 'not_applicable',
-      estimated_duration_sec: Math.round((durationSec / Math.max(1, limit)) * 10) / 10,
+      estimated_duration_sec: Math.max(1.6, estDur),
       _isComedyPackSeed: true,
     });
   }

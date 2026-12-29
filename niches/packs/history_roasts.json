@@ -5,25 +5,51 @@
   "default_room": "royal_throne_room",
   "default_prop": "scroll",
   "categories": {
-    "ancient_blunders": { "label": "Ancient Blunders", "youtubeCategoryId": "27", "neutralityRequired": false },
-    "royal_drama": { "label": "Royal Drama Roasts", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "science_petty_feuds": { "label": "Science Petty Feuds", "youtubeCategoryId": "27", "neutralityRequired": false },
-    "war_tactics_gone_wrong": { "label": "War Tactics Gone Wrong", "youtubeCategoryId": "23", "neutralityRequired": false }
+    "ancient_blunders": {
+      "label": "Ancient Blunders",
+      "youtubeCategoryId": "27",
+      "neutralityRequired": false
+    },
+    "royal_drama": {
+      "label": "Royal Drama Roasts",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "science_petty_feuds": {
+      "label": "Science Petty Feuds",
+      "youtubeCategoryId": "27",
+      "neutralityRequired": false
+    },
+    "war_tactics_gone_wrong": {
+      "label": "War Tactics Gone Wrong",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    }
   },
   "cast_overrides": {
     "vik_petty_rival": {
       "display_name": "EmperorVik",
       "role": "Dramatic Emperor / King",
       "comedy_tone": "overdramatic royal ego",
-      "accessories": ["crown", "suit_jacket"],
-      "colors": { "primary": "#991b1b", "tie": "#facc15" }
+      "accessories": [
+        "crown",
+        "suit_jacket"
+      ],
+      "colors": {
+        "primary": "#991b1b",
+        "tie": "#facc15"
+      }
     },
     "sam_sarcastic": {
       "display_name": "AdvisorSam",
       "role": "Exhausted Royal Advisor",
       "comedy_tone": "deadpan exhausted historian",
-      "accessories": ["laurel_wreath"],
-      "colors": { "primary": "#065f46" }
+      "accessories": [
+        "laurel_wreath"
+      ],
+      "colors": {
+        "primary": "#065f46"
+      }
     },
     "pip_innocent": {
       "display_name": "PeasantPip",
@@ -34,11 +60,25 @@
       "display_name": "GeneralDev",
       "role": "Reckless General With Bad Ideas",
       "comedy_tone": "loud terrible strategy",
-      "accessories": ["laurel_wreath"]
+      "accessories": [
+        "laurel_wreath"
+      ]
     }
   },
-  "rooms": ["ancient_colosseum", "royal_throne_room", "medieval_gate", "observatory_hill"],
-  "props": ["scroll", "wooden_horse", "crown", "spear", "stick", "coin_pouch"],
+  "rooms": [
+    "ancient_colosseum",
+    "royal_throne_room",
+    "medieval_gate",
+    "observatory_hill"
+  ],
+  "props": [
+    "scroll",
+    "wooden_horse",
+    "crown",
+    "spear",
+    "stick",
+    "coin_pouch"
+  ],
   "preferred_cutaway_archetypes": [
     "papercut_diorama",
     "diagram_breakdown",
@@ -46,10 +86,37 @@
   ],
   "seo_policy": {
     "channel_label": "History Roasts Stickman",
-    "hashtags_en": ["#Shorts", "#HistoryMemes", "#HistoryRoast", "#AncientHistory", "#Stickman3D", "#Comedy"],
-    "hashtags_hinglish": ["#Shorts", "#Hinglish", "#HistoryMemes", "#HistoryComedy", "#Stickman3D", "#FunnyShorts"],
-    "hashtags_hi": ["#Shorts", "#HindiComedy", "#HistoryMemes", "#ItihasComedy", "#Stickman3D", "#FunnyShorts"],
-    "tags": ["history roast", "ancient blunders", "funny history shorts", "trojan horse meme", "stickman history"],
+    "hashtags_en": [
+      "#Shorts",
+      "#HistoryMemes",
+      "#HistoryRoast",
+      "#AncientHistory",
+      "#Stickman3D",
+      "#Comedy"
+    ],
+    "hashtags_hinglish": [
+      "#Shorts",
+      "#Hinglish",
+      "#HistoryMemes",
+      "#HistoryComedy",
+      "#Stickman3D",
+      "#FunnyShorts"
+    ],
+    "hashtags_hi": [
+      "#Shorts",
+      "#HindiComedy",
+      "#HistoryMemes",
+      "#ItihasComedy",
+      "#Stickman3D",
+      "#FunnyShorts"
+    ],
+    "tags": [
+      "history roast",
+      "ancient blunders",
+      "funny history shorts",
+      "trojan horse meme",
+      "stickman history"
+    ],
     "pinned_comment": {
       "en": "Which historical disaster still makes you laugh out loud? Nominate the next roast! 🏛️👇",
       "hinglish": "History ki kaunsi sabse ajeeb galti next roast karein? Comment mein likho! 🏛️👇",
@@ -64,18 +131,71 @@
       "title_hinglish": "Trojan Horse Ka Zero Security Check",
       "title_hi": "ट्रोजन हॉर्स की जीरो सिक्योरिटी जांच",
       "beats": [
-        { "speaker": "lead", "room": "medieval_gate", "prop": "wooden_horse", "action": "stare_silent", "mood_left": "side_eye", "mood_right": "smug", "camera_mode": "wide",
+        {
+          "speaker": "lead",
+          "room": "medieval_gate",
+          "prop": "wooden_horse",
+          "action": "stare_silent",
+          "mood_left": "side_eye",
+          "mood_right": "smug",
+          "camera_mode": "wide",
           "en": "A giant suspicious wooden horse shows up outside Troy with zero receipt.",
-          "hinglish": "Troy ke gate pe ek giant lakdi ka ghoda khada hai, koi bill nahi, koi sender nahi!" },
-        { "speaker": "rival", "room": "medieval_gate", "prop": "scroll", "action": "point_laugh", "mood_left": "panic", "mood_right": "love_hearts", "camera_mode": "ots_right",
+          "hinglish": "Troy ke gate pe ek giant lakdi ka ghoda khada hai, koi bill nahi, koi sender nahi!"
+        },
+        {
+          "speaker": "rival",
+          "room": "medieval_gate",
+          "prop": "scroll",
+          "action": "point_laugh",
+          "mood_left": "panic",
+          "mood_right": "love_hearts",
+          "camera_mode": "ots_right",
           "en": "It is obviously a friendly apology gift! Wheel it straight past the locked gate!",
-          "hinglish": "Yeh bilkul innocent gift hai! Gate kholo aur seedha beech bazaar rakh do!" },
-        { "speaker": "lead", "room": "medieval_gate", "prop": "spear", "action": "wave_panic", "mood_left": "shock", "mood_right": "evil_scheme", "camera_mode": "dutch_shock",
+          "hinglish": "Yeh bilkul innocent gift hai! Gate kholo aur seedha beech bazaar rakh do!"
+        },
+        {
+          "speaker": "lead",
+          "room": "medieval_gate",
+          "prop": "spear",
+          "action": "wave_panic",
+          "mood_left": "shock",
+          "mood_right": "evil_scheme",
+          "camera_mode": "dutch_shock",
           "en": "Did nobody hear fifty sweaty soldiers coughing inside the wooden stomach?",
-          "hinglish": "Kisi ko andar se aati chheenk aur khansi ki awaaz nahi sunayi di kya?!" },
-        { "speaker": "lead", "room": "royal_throne_room", "prop": "crown", "action": "facepalm_slump", "mood_left": "facepalm_cringe", "mood_right": "laugh_tears", "camera_mode": "low_heroic",
-          "en": "Fastest IT firewall failure in ancient history. Subscribe for more roasts!",
-          "hinglish": "Ancient history ka sabse bada security fail! Subscribe karo aise roasts ke liye!" }
+          "hinglish": "Kisi ko andar se aati chheenk aur khansi ki awaaz nahi sunayi di kya?!"
+        },
+        {
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "prop": "crown",
+          "action": "facepalm_slump",
+          "mood_left": "facepalm_cringe",
+          "mood_right": "laugh_tears",
+          "camera_mode": "low_heroic",
+          "en": "Fastest IT firewall failure in ancient history!",
+          "hinglish": "Ancient history ka sabse bada security fail!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "exact_props": [
+            "crown"
+          ],
+          "prop": "crown",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -84,18 +204,71 @@
       "title_en": "Julius Caesar Group Chat Betrayal",
       "title_hinglish": "Julius Caesar Ka Senate Group Chat Dhokha",
       "beats": [
-        { "speaker": "rival", "room": "ancient_colosseum", "prop": "crown", "action": "jump_shock", "mood_left": "deadpan", "mood_right": "smug", "camera_mode": "wide",
+        {
+          "speaker": "rival",
+          "room": "ancient_colosseum",
+          "prop": "crown",
+          "action": "jump_shock",
+          "mood_left": "deadpan",
+          "mood_right": "smug",
+          "camera_mode": "wide",
           "en": "Heading into the Senate meeting with sixty of my closest loyal friends!",
-          "hinglish": "Apne saath sabse loyal doston ki meeting mein ja raha hoon, full vibes!" },
-        { "speaker": "lead", "room": "ancient_colosseum", "prop": "scroll", "action": "wave_panic", "mood_left": "panic", "mood_right": "side_eye", "camera_mode": "ots_left",
+          "hinglish": "Apne saath sabse loyal doston ki meeting mein ja raha hoon, full vibes!"
+        },
+        {
+          "speaker": "lead",
+          "room": "ancient_colosseum",
+          "prop": "scroll",
+          "action": "wave_panic",
+          "mood_left": "panic",
+          "mood_right": "side_eye",
+          "camera_mode": "ots_left",
           "en": "Sir, somebody literally created a second group chat without you yesterday!",
-          "hinglish": "Sir kal aapke bina ek naya Senate WhatsApp group ban chuka tha!" },
-        { "speaker": "friend", "room": "ancient_colosseum", "prop": "spear", "action": "drop_bounce", "mood_left": "shock", "mood_right": "evil_scheme", "camera_mode": "dutch_shock",
+          "hinglish": "Sir kal aapke bina ek naya Senate WhatsApp group ban chuka tha!"
+        },
+        {
+          "speaker": "friend",
+          "room": "ancient_colosseum",
+          "prop": "spear",
+          "action": "drop_bounce",
+          "mood_left": "shock",
+          "mood_right": "evil_scheme",
+          "camera_mode": "dutch_shock",
           "en": "Relax Caesar, everyone just brought extra sharp letter openers for teamwork!",
-          "hinglish": "Tension mat lo, sab log bas teamwork ke liye tez chaku laaye hain!" },
-        { "speaker": "lead", "room": "royal_throne_room", "prop": "scroll", "action": "facepalm_slump", "mood_left": "facepalm_cringe", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "Lesson learned: always check the attendee list. Subscribe!",
-          "hinglish": "Moral of history: meeting invite zaroor check karo. Subscribe!" }
+          "hinglish": "Tension mat lo, sab log bas teamwork ke liye tez chaku laaye hain!"
+        },
+        {
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "prop": "scroll",
+          "action": "facepalm_slump",
+          "mood_left": "facepalm_cringe",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "Lesson learned: always check the attendee list!",
+          "hinglish": "Moral of history: meeting invite zaroor check karo!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "exact_props": [
+            "scroll"
+          ],
+          "prop": "scroll",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -104,18 +277,71 @@
       "title_en": "Eratosthenes Measuring Earth With Two Sticks",
       "title_hinglish": "Do Lakdi Se Poori Earth Naapne Wala Legend",
       "beats": [
-        { "speaker": "lead", "room": "observatory_hill", "prop": "stick", "action": "sit_scroll", "mood_left": "focused", "mood_right": "laugh_tears", "camera_mode": "wide",
+        {
+          "speaker": "lead",
+          "room": "observatory_hill",
+          "prop": "stick",
+          "action": "sit_scroll",
+          "mood_left": "focused",
+          "mood_right": "laugh_tears",
+          "camera_mode": "wide",
           "en": "Two thousand two hundred years ago, Eratosthenes grabbed two wooden sticks and measured Earth.",
-          "hinglish": "Do hazaar saal pehle Eratosthenes ne bas do lakdi uthayi aur Earth ka size naap diya!" },
-        { "speaker": "rival", "room": "observatory_hill", "prop": "coin_pouch", "action": "point_laugh", "mood_left": "deadpan", "mood_right": "smug", "camera_mode": "ots_right",
+          "hinglish": "Do hazaar saal pehle Eratosthenes ne bas do lakdi uthayi aur Earth ka size naap diya!"
+        },
+        {
+          "speaker": "rival",
+          "room": "observatory_hill",
+          "prop": "coin_pouch",
+          "action": "point_laugh",
+          "mood_left": "deadpan",
+          "mood_right": "smug",
+          "camera_mode": "ots_right",
           "en": "Haha bro is staring at shadows in the dirt instead of going to the colosseum!",
-          "hinglish": "Haha bhai zameen pe parchhai ginn raha hai bina WiFi aur calculator ke!" },
-        { "speaker": "lead", "room": "observatory_hill", "prop": "scroll", "action": "drop_bounce", "mood_left": "cool_shades", "mood_right": "mind_blown", "camera_mode": "macro_prop",
+          "hinglish": "Haha bhai zameen pe parchhai ginn raha hai bina WiFi aur calculator ke!"
+        },
+        {
+          "speaker": "lead",
+          "room": "observatory_hill",
+          "prop": "scroll",
+          "action": "drop_bounce",
+          "mood_left": "cool_shades",
+          "mood_right": "mind_blown",
+          "camera_mode": "macro_prop",
           "en": "He paid a walker to pace the desert and got Earth circumference within roughly two percent!",
-          "hinglish": "Simple geometry aur shadow angle se nearly exact result nikaal diya!" },
-        { "speaker": "lead", "room": "observatory_hill", "prop": "stick", "action": "jump_shock", "mood_left": "smug", "mood_right": "shock", "camera_mode": "low_heroic",
-          "en": "And today we struggle to fold a map. Subscribe!",
-          "hinglish": "Aur aaj hum Google Maps pe bhi ulta turn le lete hain. Subscribe!" }
+          "hinglish": "Simple geometry aur shadow angle se nearly exact result nikaal diya!"
+        },
+        {
+          "speaker": "lead",
+          "room": "observatory_hill",
+          "prop": "stick",
+          "action": "jump_shock",
+          "mood_left": "smug",
+          "mood_right": "shock",
+          "camera_mode": "low_heroic",
+          "en": "And today we struggle to fold a map!",
+          "hinglish": "Aur aaj hum Google Maps pe bhi ulta turn le lete hain!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "observatory_hill",
+          "exact_props": [
+            "stick"
+          ],
+          "prop": "stick",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -124,18 +350,71 @@
       "title_en": "Emperor Declaring War on the Ocean",
       "title_hinglish": "Samundar Se Jung Karne Wala Emperor",
       "beats": [
-        { "speaker": "rival", "room": "royal_throne_room", "prop": "crown", "action": "smash_desk", "mood_left": "confused", "mood_right": "angry_rage", "camera_mode": "wide",
+        {
+          "speaker": "rival",
+          "room": "royal_throne_room",
+          "prop": "crown",
+          "action": "smash_desk",
+          "mood_left": "confused",
+          "mood_right": "angry_rage",
+          "camera_mode": "wide",
           "en": "Army! March to the beach immediately! Today we fight the ocean!",
-          "hinglish": "Sena taiyar karo! Aaj hum seedha samundar ki lehron se ladenge!" },
-        { "speaker": "lead", "room": "ancient_colosseum", "prop": "spear", "action": "wave_panic", "mood_left": "exhausted", "mood_right": "evil_scheme", "camera_mode": "ots_left",
+          "hinglish": "Sena taiyar karo! Aaj hum seedha samundar ki lehron se ladenge!"
+        },
+        {
+          "speaker": "lead",
+          "room": "ancient_colosseum",
+          "prop": "spear",
+          "action": "wave_panic",
+          "mood_left": "exhausted",
+          "mood_right": "evil_scheme",
+          "camera_mode": "ots_left",
           "en": "Sire, respectfully, water does not have a surrender flag or a face.",
-          "hinglish": "Maharaj, paani ke paas surrender karne ke liye haath nahi hote!" },
-        { "speaker": "friend", "room": "ancient_colosseum", "prop": "coin_pouch", "action": "drop_bounce", "mood_left": "facepalm_cringe", "mood_right": "manic_grin", "camera_mode": "dutch_shock",
+          "hinglish": "Maharaj, paani ke paas surrender karne ke liye haath nahi hote!"
+        },
+        {
+          "speaker": "friend",
+          "room": "ancient_colosseum",
+          "prop": "coin_pouch",
+          "action": "drop_bounce",
+          "mood_left": "facepalm_cringe",
+          "mood_right": "manic_grin",
+          "camera_mode": "dutch_shock",
           "en": "Stab the waves twice and steal fifty buckets of shiny seashells as war loot!",
-          "hinglish": "Lehron ko chaar baar maaro aur sankh-seep jeet ka medal le lo!" },
-        { "speaker": "lead", "room": "royal_throne_room", "prop": "scroll", "action": "facepalm_slump", "mood_left": "deadpan", "mood_right": "smug", "camera_mode": "close_left",
-          "en": "Ocean remained undefeated. Subscribe for wild history!",
-          "hinglish": "Samundar abhi bhi unbeaten champion hai. Subscribe!" }
+          "hinglish": "Lehron ko chaar baar maaro aur sankh-seep jeet ka medal le lo!"
+        },
+        {
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "prop": "scroll",
+          "action": "facepalm_slump",
+          "mood_left": "deadpan",
+          "mood_right": "smug",
+          "camera_mode": "close_left",
+          "en": "Ocean remained undefeated!",
+          "hinglish": "Samundar abhi bhi unbeaten champion hai!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "exact_props": [
+            "scroll"
+          ],
+          "prop": "scroll",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -144,18 +423,71 @@
       "title_en": "Medieval Doctor Prescribing Leeches for Everything",
       "title_hinglish": "Purane Doctor Ka Har Bimari Pe Ek Hi Ilaaj",
       "beats": [
-        { "speaker": "lead", "room": "royal_throne_room", "prop": "scroll", "action": "stare_silent", "mood_left": "crying_sad", "mood_right": "smug", "camera_mode": "wide",
+        {
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "prop": "scroll",
+          "action": "stare_silent",
+          "mood_left": "crying_sad",
+          "mood_right": "smug",
+          "camera_mode": "wide",
           "en": "Doctor, I just stubbed my pinky toe on a wooden chest!",
-          "hinglish": "Doctor saab, bas mera pair ka angutha darwaze se takra gaya hai!" },
-        { "speaker": "rival", "room": "royal_throne_room", "prop": "coin_pouch", "action": "drop_bounce", "mood_left": "shock", "mood_right": "evil_scheme", "camera_mode": "ots_right",
+          "hinglish": "Doctor saab, bas mera pair ka angutha darwaze se takra gaya hai!"
+        },
+        {
+          "speaker": "rival",
+          "room": "royal_throne_room",
+          "prop": "coin_pouch",
+          "action": "drop_bounce",
+          "mood_left": "shock",
+          "mood_right": "evil_scheme",
+          "camera_mode": "ots_right",
           "en": "Terrible diagnosis! Clearly your vibes are haunted. Apply twelve leeches immediately.",
-          "hinglish": "Bahut gambhir bimari hai! Aapka mood unbalanced hai, turant baraa jonk lagao!" },
-        { "speaker": "lead", "room": "medieval_gate", "prop": "stick", "action": "jump_shock", "mood_left": "panic", "mood_right": "laugh_tears", "camera_mode": "dutch_shock",
+          "hinglish": "Bahut gambhir bimari hai! Aapka mood unbalanced hai, turant baraa jonk lagao!"
+        },
+        {
+          "speaker": "lead",
+          "room": "medieval_gate",
+          "prop": "stick",
+          "action": "jump_shock",
+          "mood_left": "panic",
+          "mood_right": "laugh_tears",
+          "camera_mode": "dutch_shock",
           "en": "That will be forty gold coins and zero actual medical help!",
-          "hinglish": "Fee chalis sone ke sikke, aur dard abhi bhi wahi ka wahi!" },
-        { "speaker": "lead", "room": "royal_throne_room", "prop": "scroll", "action": "facepalm_slump", "mood_left": "exhausted", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "Thank goodness for ice packs. Subscribe!",
-          "hinglish": "Shukr hai aaj band-aid aur barf mil jaati hai. Subscribe!" }
+          "hinglish": "Fee chalis sone ke sikke, aur dard abhi bhi wahi ka wahi!"
+        },
+        {
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "prop": "scroll",
+          "action": "facepalm_slump",
+          "mood_left": "exhausted",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "Thank goodness for ice packs!",
+          "hinglish": "Shukr hai aaj band-aid aur barf mil jaati hai!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "royal_throne_room",
+          "exact_props": [
+            "scroll"
+          ],
+          "prop": "scroll",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     }
   ]

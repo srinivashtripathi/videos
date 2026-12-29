@@ -5,31 +5,59 @@
   "default_room": "server_room",
   "default_prop": "laptop",
   "categories": {
-    "prod_deploy_chaos": { "label": "Production Deploy Chaos", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "ai_buzzword_ceo": { "label": "AI Buzzword CEO", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "helpdesk_pain": { "label": "Helpdesk Ticket Pain", "youtubeCategoryId": "23", "neutralityRequired": false },
-    "password_nightmares": { "label": "Password Nightmares", "youtubeCategoryId": "23", "neutralityRequired": false }
+    "prod_deploy_chaos": {
+      "label": "Production Deploy Chaos",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "ai_buzzword_ceo": {
+      "label": "AI Buzzword CEO",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "helpdesk_pain": {
+      "label": "Helpdesk Ticket Pain",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    },
+    "password_nightmares": {
+      "label": "Password Nightmares",
+      "youtubeCategoryId": "23",
+      "neutralityRequired": false
+    }
   },
   "cast_overrides": {
     "vik_petty_rival": {
       "display_name": "CEO_Vik",
       "role": "AI Buzzword CEO / PM",
       "comedy_tone": "turtleneck hype confidence",
-      "accessories": ["sunglasses", "suit_jacket"],
-      "colors": { "primary": "#0f172a", "tie": "#38bdf8" }
+      "accessories": [
+        "sunglasses",
+        "suit_jacket"
+      ],
+      "colors": {
+        "primary": "#0f172a",
+        "tie": "#38bdf8"
+      }
     },
     "dev_chaotic_friend": {
       "display_name": "DevPushMain",
       "role": "Reckless Friday-5PM Developer",
       "comedy_tone": "fearless zero-test energy",
-      "accessories": ["vr_headset"],
-      "colors": { "primary": "#f97316" }
+      "accessories": [
+        "vr_headset"
+      ],
+      "colors": {
+        "primary": "#f97316"
+      }
     },
     "sam_sarcastic": {
       "display_name": "Sam",
       "role": "Burnt-Out Senior Engineer",
       "comedy_tone": "deadpan exhausted on-call",
-      "accessories": ["glasses"]
+      "accessories": [
+        "glasses"
+      ]
     },
     "pip_innocent": {
       "display_name": "InternPip",
@@ -37,8 +65,20 @@
       "comedy_tone": "terrified politeness"
     }
   },
-  "rooms": ["server_room", "office_cubicle", "startup_stage", "bedroom_morning"],
-  "props": ["laptop", "server_rack", "coffee_mug", "usb_cable", "fire_extinguisher", "phone"],
+  "rooms": [
+    "server_room",
+    "office_cubicle",
+    "startup_stage",
+    "bedroom_morning"
+  ],
+  "props": [
+    "laptop",
+    "server_rack",
+    "coffee_mug",
+    "usb_cable",
+    "fire_extinguisher",
+    "phone"
+  ],
   "preferred_cutaway_archetypes": [
     "spotlight_hud_overlay",
     "diagram_breakdown",
@@ -46,10 +86,37 @@
   ],
   "seo_policy": {
     "channel_label": "Tech Comedy Stickman",
-    "hashtags_en": ["#Shorts", "#TechHumor", "#DeveloperComedy", "#OfficeSatire", "#Stickman3D", "#CodingMemes"],
-    "hashtags_hinglish": ["#Shorts", "#Hinglish", "#TechHumor", "#DeveloperLife", "#OfficeComedy", "#Stickman3D"],
-    "hashtags_hi": ["#Shorts", "#HindiComedy", "#TechHumor", "#OfficeComedy", "#Stickman3D", "#FunnyShorts"],
-    "tags": ["tech comedy", "developer humor", "friday deploy", "office satire", "coding memes shorts"],
+    "hashtags_en": [
+      "#Shorts",
+      "#TechHumor",
+      "#DeveloperComedy",
+      "#OfficeSatire",
+      "#Stickman3D",
+      "#CodingMemes"
+    ],
+    "hashtags_hinglish": [
+      "#Shorts",
+      "#Hinglish",
+      "#TechHumor",
+      "#DeveloperLife",
+      "#OfficeComedy",
+      "#Stickman3D"
+    ],
+    "hashtags_hi": [
+      "#Shorts",
+      "#HindiComedy",
+      "#TechHumor",
+      "#OfficeComedy",
+      "#Stickman3D",
+      "#FunnyShorts"
+    ],
+    "tags": [
+      "tech comedy",
+      "developer humor",
+      "friday deploy",
+      "office satire",
+      "coding memes shorts"
+    ],
     "pinned_comment": {
       "en": "Be honest — have you ever pushed to main on Friday at 5 PM? Confess below! 🔥👇",
       "hinglish": "Sach batao, Friday shaam 5 baje prod deploy kisne toda hai? Comment karo! 🔥👇",
@@ -64,22 +131,75 @@
       "title_hinglish": "Friday 5 PM Deploy: Mere Laptop Pe Chal Raha Hai!",
       "title_hi": "शुक्रवार 5 बजे डिप्लॉय का बवाल",
       "beats": [
-        { "speaker": "friend", "room": "office_cubicle", "prop": "laptop", "action": "sit_scroll", "mood_left": "focused", "mood_right": "smug", "camera_mode": "wide",
+        {
+          "speaker": "friend",
+          "room": "office_cubicle",
+          "prop": "laptop",
+          "action": "sit_scroll",
+          "mood_left": "focused",
+          "mood_right": "smug",
+          "camera_mode": "wide",
           "en": "[CAM:wide] [MOOD:smug] Tiny one-line CSS fix at 4:59 PM Friday! Zero tests needed, pushing straight to main!",
           "hinglish": "[CAM:wide] [MOOD:smug] Friday chaar baj ke unsath minute pe bas ek line ka fix! Seedha main pe push kar diya!",
-          "hi": "[CAM:wide] [MOOD:smug] शुक्रवार शाम पांच बजे एक छोटा सा बदलाव किया और सीधा लाइव डाल दिया!" },
-        { "speaker": "lead", "room": "server_room", "prop": "server_rack", "action": "jump_shock", "mood_left": "panic", "mood_right": "shock", "camera_mode": "dutch_shock",
+          "hi": "[CAM:wide] [MOOD:smug] शुक्रवार शाम पांच बजे एक छोटा सा बदलाव किया और सीधा लाइव डाल दिया!"
+        },
+        {
+          "speaker": "lead",
+          "room": "server_room",
+          "prop": "server_rack",
+          "action": "jump_shock",
+          "mood_left": "panic",
+          "mood_right": "shock",
+          "camera_mode": "dutch_shock",
           "en": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] Why is the production server rack blinking bright red and screaming like a kettle?",
           "hinglish": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] Bhai production server lal batti jala ke kyun cheekh raha hai?!",
-          "hi": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] पूरा प्रोडक्शन सर्वर लाल बत्ती जलाकर क्यों चिल्ला रहा है?" },
-        { "speaker": "friend", "room": "server_room", "prop": "fire_extinguisher", "action": "wave_panic", "mood_left": "angry_rage", "mood_right": "cool_shades", "camera_mode": "ots_right",
+          "hi": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] पूरा प्रोडक्शन सर्वर लाल बत्ती जलाकर क्यों चिल्ला रहा है?"
+        },
+        {
+          "speaker": "friend",
+          "room": "server_room",
+          "prop": "fire_extinguisher",
+          "action": "wave_panic",
+          "mood_left": "angry_rage",
+          "mood_right": "cool_shades",
+          "camera_mode": "ots_right",
           "en": "[CAM:ots_right] [MOOD:angry_rage] Weird! It worked completely fine on my laptop while muted in dark mode!",
           "hinglish": "[CAM:ots_right] [MOOD:angry_rage] Ajeeb hai yaar! Mere laptop pe toh bilkul makkhan chal raha tha!",
-          "hi": "[CAM:ots_right] [MOOD:angry_rage] अजीब बात है! मेरे लैपटॉप पर तो बिल्कुल सही चल रहा था।" },
-        { "speaker": "lead", "room": "bedroom_morning", "prop": "phone", "action": "facepalm_slump", "mood_left": "exhausted", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "[CAM:close_left] [MOOD:exhausted] Weekend canceled. Subscribe if you fear Friday deploys too!",
-          "hinglish": "[CAM:close_left] [MOOD:exhausted] Weekend khatam bhaiyon. Subscribe karo agar Friday deploy se dar lagta hai!",
-          "hi": "[CAM:close_left] [MOOD:exhausted] पूरा वीकेंड गया काम से। ऐसे ही कॉमेडी शॉर्ट्स के लिए सब्सक्राइब करें!" }
+          "hi": "[CAM:ots_right] [MOOD:angry_rage] अजीब बात है! मेरे लैपटॉप पर तो बिल्कुल सही चल रहा था।"
+        },
+        {
+          "speaker": "lead",
+          "room": "bedroom_morning",
+          "prop": "phone",
+          "action": "facepalm_slump",
+          "mood_left": "exhausted",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "[CAM:close_left] [MOOD:exhausted] Weekend canceled!",
+          "hinglish": "[CAM:close_left] [MOOD:exhausted] Weekend khatam bhaiyon!",
+          "hi": "[CAM:close_left] [MOOD:exhausted] पूरा वीकेंड गया काम से। ऐसे ही कॉमेडी शॉर्ट्स के लिए सब्सक्राइब करें!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "bedroom_morning",
+          "exact_props": [
+            "phone"
+          ],
+          "prop": "phone",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -88,18 +208,71 @@
       "title_en": "CEO Adding AI to a Toaster",
       "title_hinglish": "CEO Ne Toaster Mein Bhi AI Daal Diya",
       "beats": [
-        { "speaker": "rival", "room": "startup_stage", "prop": "coffee_mug", "action": "jump_shock", "mood_left": "deadpan", "mood_right": "cool_shades", "camera_mode": "wide",
+        {
+          "speaker": "rival",
+          "room": "startup_stage",
+          "prop": "coffee_mug",
+          "action": "jump_shock",
+          "mood_left": "deadpan",
+          "mood_right": "cool_shades",
+          "camera_mode": "wide",
           "en": "Forget bread! We are launching a neural-cloud quantum AI toaster!",
-          "hinglish": "Purana bread bhool jao! Hum laa rahe hain blockchain cloud AI toaster!" },
-        { "speaker": "lead", "room": "startup_stage", "prop": "laptop", "action": "stare_silent", "mood_left": "side_eye", "mood_right": "smug", "camera_mode": "ots_left",
+          "hinglish": "Purana bread bhool jao! Hum laa rahe hain blockchain cloud AI toaster!"
+        },
+        {
+          "speaker": "lead",
+          "room": "startup_stage",
+          "prop": "laptop",
+          "action": "stare_silent",
+          "mood_left": "side_eye",
+          "mood_right": "smug",
+          "camera_mode": "ots_left",
           "en": "Sir... it has one lever and it still burns toast at level two.",
-          "hinglish": "Sir isme ek hi button hai aur do pe hi bread jala deta hai!" },
-        { "speaker": "rival", "room": "startup_stage", "prop": "phone", "action": "drop_bounce", "mood_left": "facepalm_cringe", "mood_right": "manic_grin", "camera_mode": "dutch_shock",
+          "hinglish": "Sir isme ek hi button hai aur do pe hi bread jala deta hai!"
+        },
+        {
+          "speaker": "rival",
+          "room": "startup_stage",
+          "prop": "phone",
+          "action": "drop_bounce",
+          "mood_left": "facepalm_cringe",
+          "mood_right": "manic_grin",
+          "camera_mode": "dutch_shock",
           "en": "Great! Charge a monthly subscription before the bread pops up!",
-          "hinglish": "Badhiya! Toast bahar aane se pehle monthly subscription maang lo!" },
-        { "speaker": "lead", "room": "office_cubicle", "prop": "coffee_mug", "action": "facepalm_slump", "mood_left": "exhausted", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "I miss dumb appliances. Subscribe!",
-          "hinglish": "Purana simple toaster hi mast tha yaar. Subscribe!" }
+          "hinglish": "Badhiya! Toast bahar aane se pehle monthly subscription maang lo!"
+        },
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "coffee_mug",
+          "action": "facepalm_slump",
+          "mood_left": "exhausted",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "I miss dumb appliances!",
+          "hinglish": "Purana simple toaster hi mast tha yaar!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "exact_props": [
+            "coffee_mug"
+          ],
+          "prop": "coffee_mug",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -108,18 +281,71 @@
       "title_en": "Password Must Contain a Haiku and Roman Numeral",
       "title_hinglish": "Password Rules Ne Dimaag Hila Diya",
       "beats": [
-        { "speaker": "lead", "room": "office_cubicle", "prop": "laptop", "action": "sit_scroll", "mood_left": "focused", "mood_right": "smug", "camera_mode": "wide",
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "laptop",
+          "action": "sit_scroll",
+          "mood_left": "focused",
+          "mood_right": "smug",
+          "camera_mode": "wide",
           "en": "Just resetting one quick password so I can check my email.",
-          "hinglish": "Bas ek chhota sa password reset karna tha email dekhne ke liye." },
-        { "speaker": "rival", "room": "server_room", "prop": "server_rack", "action": "drop_bounce", "mood_left": "shock", "mood_right": "evil_scheme", "camera_mode": "ots_right",
+          "hinglish": "Bas ek chhota sa password reset karna tha email dekhne ke liye."
+        },
+        {
+          "speaker": "rival",
+          "room": "server_room",
+          "prop": "server_rack",
+          "action": "drop_bounce",
+          "mood_left": "shock",
+          "mood_right": "evil_scheme",
+          "camera_mode": "ots_right",
           "en": "Rejected! Needs a symbol, a Roman numeral, a haiku, and your neighbor dog blood type.",
-          "hinglish": "Error! Symbol, Roman numeral, ek sher, aur padosi ke kutte ka naam daalo!" },
-        { "speaker": "lead", "room": "office_cubicle", "prop": "usb_cable", "action": "smash_desk", "mood_left": "angry_rage", "mood_right": "laugh_tears", "camera_mode": "dutch_shock",
+          "hinglish": "Error! Symbol, Roman numeral, ek sher, aur padosi ke kutte ka naam daalo!"
+        },
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "usb_cable",
+          "action": "smash_desk",
+          "mood_left": "angry_rage",
+          "mood_right": "laugh_tears",
+          "camera_mode": "dutch_shock",
           "en": "Finally accepted! Then a popup says: cannot match your old password!",
-          "hinglish": "Pass hua toh popup aaya: naya password purane jaisa nahi ho sakta!" },
-        { "speaker": "lead", "room": "bedroom_morning", "prop": "phone", "action": "facepalm_slump", "mood_left": "crying_sad", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "I just locked myself out forever. Subscribe!",
-          "hinglish": "Ab khud hi account se bahar ho gaya. Subscribe!" }
+          "hinglish": "Pass hua toh popup aaya: naya password purane jaisa nahi ho sakta!"
+        },
+        {
+          "speaker": "lead",
+          "room": "bedroom_morning",
+          "prop": "phone",
+          "action": "facepalm_slump",
+          "mood_left": "crying_sad",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "I just locked myself out forever!",
+          "hinglish": "Ab khud hi account se bahar ho gaya!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "bedroom_morning",
+          "exact_props": [
+            "phone"
+          ],
+          "prop": "phone",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -128,18 +354,71 @@
       "title_en": "Helpdesk Ticket: My Laptop Wont Turn On",
       "title_hinglish": "IT Ticket: Sir Laptop Chalu Nahi Ho Raha (Unplugged)",
       "beats": [
-        { "speaker": "lead", "room": "office_cubicle", "prop": "phone", "action": "sit_scroll", "mood_left": "exhausted", "mood_right": "panic", "camera_mode": "wide",
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "phone",
+          "action": "sit_scroll",
+          "mood_left": "exhausted",
+          "mood_right": "panic",
+          "camera_mode": "wide",
           "en": "Urgent red-alert ticket! Executive laptop completely dead before the keynote!",
-          "hinglish": "Urgent ticket aaya! Sir ka laptop bilkul mar gaya hai, bacha lo!" },
-        { "speaker": "lead", "room": "office_cubicle", "prop": "usb_cable", "action": "drop_bounce", "mood_left": "deadpan", "mood_right": "confused", "camera_mode": "macro_prop",
+          "hinglish": "Urgent ticket aaya! Sir ka laptop bilkul mar gaya hai, bacha lo!"
+        },
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "usb_cable",
+          "action": "drop_bounce",
+          "mood_left": "deadpan",
+          "mood_right": "confused",
+          "camera_mode": "macro_prop",
           "en": "I walk down six flights of stairs and stare at the power cable lying on the carpet.",
-          "hinglish": "Cheh manzil bhaag ke aaya aur dekha charger zameen pe aaram kar raha tha!" },
-        { "speaker": "lead", "room": "server_room", "prop": "usb_cable", "action": "jump_shock", "mood_left": "cool_shades", "mood_right": "mind_blown", "camera_mode": "low_heroic",
+          "hinglish": "Cheh manzil bhaag ke aaya aur dekha charger zameen pe aaram kar raha tha!"
+        },
+        {
+          "speaker": "lead",
+          "room": "server_room",
+          "prop": "usb_cable",
+          "action": "jump_shock",
+          "mood_left": "cool_shades",
+          "mood_right": "mind_blown",
+          "camera_mode": "low_heroic",
           "en": "One heroic plug-in later, the screen lights up and they call me a wizard.",
-          "hinglish": "Ek second mein plug lagaya aur poori company ne mujhe jaadugar maan liya!" },
-        { "speaker": "lead", "room": "office_cubicle", "prop": "coffee_mug", "action": "chug_coffee", "mood_left": "smug", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "Did you try turning it on? Subscribe for IT pain!",
-          "hinglish": "Restart karke dekha kya? Subscribe karo IT comedy ke liye!" }
+          "hinglish": "Ek second mein plug lagaya aur poori company ne mujhe jaadugar maan liya!"
+        },
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "coffee_mug",
+          "action": "chug_coffee",
+          "mood_left": "smug",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "Did you try turning it on?",
+          "hinglish": "Restart karke dekha kya?"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "exact_props": [
+            "coffee_mug"
+          ],
+          "prop": "coffee_mug",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     },
     {
@@ -148,18 +427,71 @@
       "title_en": "3-Hour Standup Meeting About Saving Time",
       "title_hinglish": "Time Bachane Ke Liye Teen Ghante Ki Meeting",
       "beats": [
-        { "speaker": "rival", "room": "office_cubicle", "prop": "phone", "action": "point_laugh", "mood_left": "sleepy_yawn", "mood_right": "smug", "camera_mode": "wide",
+        {
+          "speaker": "rival",
+          "room": "office_cubicle",
+          "prop": "phone",
+          "action": "point_laugh",
+          "mood_left": "sleepy_yawn",
+          "mood_right": "smug",
+          "camera_mode": "wide",
           "en": "Quick five-minute standup to boost productivity and eliminate wasted hours!",
-          "hinglish": "Sirf paanch minute ka quick sync taaki sabka time bache!" },
-        { "speaker": "lead", "room": "office_cubicle", "prop": "coffee_mug", "action": "stare_silent", "mood_left": "deadpan", "mood_right": "confused", "camera_mode": "ots_left",
+          "hinglish": "Sirf paanch minute ka quick sync taaki sabka time bache!"
+        },
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "coffee_mug",
+          "action": "stare_silent",
+          "mood_left": "deadpan",
+          "mood_right": "confused",
+          "camera_mode": "ots_left",
           "en": "Two hours later we are debating whether the task label should be blue or teal.",
-          "hinglish": "Do ghante baad hum behas kar rahe hain ki button blue ho ya light blue!" },
-        { "speaker": "friend", "room": "office_cubicle", "prop": "laptop", "action": "wave_panic", "mood_left": "angry_rage", "mood_right": "panic", "camera_mode": "dutch_shock",
+          "hinglish": "Do ghante baad hum behas kar rahe hain ki button blue ho ya light blue!"
+        },
+        {
+          "speaker": "friend",
+          "room": "office_cubicle",
+          "prop": "laptop",
+          "action": "wave_panic",
+          "mood_left": "angry_rage",
+          "mood_right": "panic",
+          "camera_mode": "dutch_shock",
           "en": "Good catch! Let us schedule a follow-up meeting to plan the follow-up meeting!",
-          "hinglish": "Badiya point hai! Iske liye ek aur meeting book karte hain kal subah!" },
-        { "speaker": "lead", "room": "office_cubicle", "prop": "fire_extinguisher", "action": "facepalm_slump", "mood_left": "facepalm_cringe", "mood_right": "deadpan", "camera_mode": "close_left",
-          "en": "This could have been a single emoji. Subscribe!",
-          "hinglish": "Yeh poora kaam ek message mein ho sakta tha. Subscribe!" }
+          "hinglish": "Badiya point hai! Iske liye ek aur meeting book karte hain kal subah!"
+        },
+        {
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "prop": "fire_extinguisher",
+          "action": "facepalm_slump",
+          "mood_left": "facepalm_cringe",
+          "mood_right": "deadpan",
+          "camera_mode": "close_left",
+          "en": "This could have been a single emoji!",
+          "hinglish": "Yeh poora kaam ek message mein ho sakta tha!"
+        },
+        {
+          "beat_role": "staring_cu_punchline",
+          "speaker_id": "sam_sarcastic",
+          "listener_id": "maya_spouse",
+          "speaker": "lead",
+          "room": "office_cubicle",
+          "exact_props": [
+            "fire_extinguisher"
+          ],
+          "prop": "fire_extinguisher",
+          "action_choreography": "look_down_shock",
+          "action": "look_down_shock",
+          "speaker_mood": "blank_stare",
+          "listener_mood": "smug",
+          "camera_mode": "staring_cu_hold",
+          "silhouette": false,
+          "dead_silence_s": 1.8,
+          "en": "",
+          "hinglish": "",
+          "hi": ""
+        }
       ]
     }
   ]
