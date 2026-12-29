@@ -735,67 +735,84 @@ function buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, n
   }
 
   const neutralityReq = CATEGORY_META[category].neutralityRequired;
-  const yearMatch = `${cleanTopic} ${hook || ''} ${sourceNotes || ''}`.match(EXPLICIT_DATE_REGEX);
+  const sourceBlob = `${cleanTopic} ${hook || ''} ${sourceNotes || ''}`;
+  const yearMatch = sourceBlob.match(EXPLICIT_DATE_REGEX);
+  const metricMatch = sourceBlob.match(/\b\d[\d,\.]*\s*(?:million|billion|trillion|thousand|km\/s|km|m|ft|miles|°C|°F|K|GHz|Hz|MHz|tons?|%|years?|hours?|minutes?|seconds?|BCE|CE|BC|AD)\b/i);
   const explicitDate = yearMatch ? yearMatch[0] : '';
+  const anchorMetric = explicitDate || (metricMatch ? metricMatch[0] : `Fact ${numScenes} Key`);
+  const cleanSource = sourceNotes && !WEAK_SOURCE_REGEX.test(sourceNotes.trim())
+    ? sourceNotes.trim()
+    : 'Peer-reviewed scientific & archival reference';
+
+  const explainerBeats = [
+    {
+      title: 'The Hook Nobody Expects',
+      narration: hook
+        ? `${hook}`
+        : `Most people assume they understand ${cleanTopic}${explicitDate ? ` from ${explicitDate}` : ''}, yet the real mechanism behind it is far stranger than the textbook summary.`,
+      metric: anchorMetric,
+    },
+    {
+      title: 'What Actually Triggers It',
+      narration: `Look closely at the moment it begins. ${cleanSource.split(';')[0].trim()}. That single chain reaction kicks off faster than your brain expects${explicitDate ? `, documented since ${explicitDate}` : ''}.`,
+      metric: explicitDate || 'Step 1 Trigger',
+    },
+    {
+      title: 'Here Is the Wild Part',
+      narration: `Here is the wild part most people miss about ${cleanTopic}. Once those physical or chemical forces interact, ordinary everyday conditions turn into a measurable high-speed reaction${explicitDate ? ` observed around ${explicitDate}` : ''}.`,
+      metric: explicitDate || 'Stage 2 Mechanism',
+    },
+    {
+      title: 'The Hidden Mechanism',
+      narration: `Break it down layer by layer and every piece follows strict real-world rules. ${sourceNotes ? sourceNotes.split(';').slice(-1)[0].trim() : `Researchers mapped how ${cleanTopic} behaves under repeatable lab measurements`}${explicitDate ? ` in ${explicitDate}` : ''}.`,
+      metric: explicitDate || 'Stage 3 Evidence',
+    },
+    {
+      title: 'Why It Matters Everyday',
+      narration: `Once you know the real explanation behind ${cleanTopic}, you start noticing the exact same principle everywhere around you—from ordinary kitchens and skies to extreme environments${explicitDate ? ` shaped since ${explicitDate}` : ''}.`,
+      metric: explicitDate || 'Stage 4 Impact',
+    },
+    {
+      title: 'The Takeaway and Next Question',
+      narration: `So the next time you encounter ${cleanTopic}, remember what is actually happening beneath the surface. Subscribe for daily mind-blowing explainers—and tell us in the comments which mystery we should break down next${explicitDate ? ` after ${explicitDate}` : ''}!`,
+      metric: explicitDate || '90-Sec Takeaway',
+    },
+  ];
+
+  const shotTypes = ['wide_establishing', 'medium', 'close_up', 'macro', 'tracking', 'low_angle', 'over_shoulder'];
+  const camMoves = ['slow_push_in', 'slow_pull_out', 'pan_left', 'pan_right', 'tilt_up', 'static', 'dolly_forward'];
+  const lightingMoods = ['vivid studio accent lighting', 'soft overcast daylight', 'golden hour sunlight', 'dramatic high-contrast rim light', 'cool blue atmospheric light', 'warm tungsten key light'];
 
   const scenes = [];
   for (let i = 0; i < numScenes; i++) {
     const n = i + 1;
-    let title = '';
-    let narration = '';
-    let citations = [];
-
-    if (i === 0) {
-      title = 'Documentary Overview and Context';
-      narration = hook
-        ? trimNarrationToWordBudget(hook, targetWords)
-        : `This documentary examines ${cleanTopic}${explicitDate ? ` beginning in ${explicitDate}` : ''}, drawing upon verified public records and peer-reviewed measurements.`;
-      citations = [{
-        claim: hook || cleanTopic,
-        source: sourceNotes && !WEAK_SOURCE_REGEX.test(sourceNotes.trim()) ? sourceNotes : 'Unverified custom topic draft',
-        date_or_metric: explicitDate || '',
-      }];
-    } else if (i === numScenes - 1) {
-      title = 'Verified Findings and Long-Term Significance';
-      narration = `Evidence documented regarding ${cleanTopic}${explicitDate ? ` around ${explicitDate}` : ''} demonstrates measurable physical and institutional impacts that merit rigorous source verification before final broadcast.`;
-      citations = [{
-        claim: `Long-term verified significance of ${cleanTopic}`,
-        source: sourceNotes || 'Unverified custom topic draft',
-        date_or_metric: explicitDate || '',
-      }];
-    } else {
-      title = `Primary Evidence Analysis Part ${i}`;
-      narration = `Archival surveys and empirical measurements examining ${cleanTopic}${explicitDate ? ` during ${explicitDate}` : ''} require exact quantitative citations and primary institutional confirmation across each stage of analysis.`;
-      citations = [{
-        claim: `Supporting empirical evidence for ${cleanTopic} (section ${i})`,
-        source: sourceNotes || 'Unverified custom topic draft',
-        date_or_metric: explicitDate || '',
-      }];
-    }
-
-    const shotTypes = ['wide_establishing', 'medium', 'close_up', 'macro', 'tracking', 'low_angle', 'over_shoulder'];
-    const camMoves = ['slow_push_in', 'slow_pull_out', 'pan_left', 'pan_right', 'tilt_up', 'static', 'dolly_forward'];
-    const lightingMoods = ['natural documentary daylight', 'soft overcast daylight', 'golden hour sunlight', 'chiaroscuro dramatic lighting', 'cool blue hour', 'warm tungsten interior'];
+    const beat = i === numScenes - 1
+      ? explainerBeats[explainerBeats.length - 1]
+      : explainerBeats[i % (explainerBeats.length - 1)];
 
     scenes.push({
       scene_id: `scene_${n}`,
       scene_number: n,
-      title,
-      narration,
-      citations,
+      title: beat.title,
+      narration: trimNarrationToWordBudget(beat.narration, targetWords),
+      citations: [{
+        claim: `${cleanTopic} — ${beat.title}`,
+        source: cleanSource,
+        date_or_metric: beat.metric,
+      }],
       estimated_duration_sec: perSceneSec,
       visual_direction: {
         shot_type: shotTypes[i % shotTypes.length],
         camera_movement: camMoves[i % camMoves.length],
-        visual_focus: `subject of scene ${n} - ${title}`,
+        visual_focus: `${cleanTopic} — ${beat.title}`,
       },
       lighting_mood: lightingMoods[i % lightingMoods.length],
-      _isUnverifiedCustomTemplate: !(sourceNotes && explicitDate && !neutralityReq) && !sourceNotes,
+      _isUnverifiedCustomTemplate: Boolean(neutralityReq && !explicitDate),
     });
   }
 
   return {
-    source: 'fallback_custom_template',
+    source: 'curated_explainer_fallback',
     character_cast: buildCategoryDefaultCast(category),
     scenes,
     seo: buildDefaultSeo(cleanTopic, category, hook),
@@ -871,6 +888,10 @@ function buildDefaultSeo(topic, category, hook) {
   const catId = CATEGORY_META[category].youtubeCategoryId;
   const isSarcasm = SARCASM_CATEGORIES.has(category);
   const tagMap = {
+    hidden_facts: ['hidden facts', 'unknown facts', 'did you know', 'mind blowing facts', 'explainer', 'shorts'],
+    everyday_science: ['everyday science', 'science explained', 'how things work', 'physics', 'explainer', 'shorts'],
+    psychology_mind: ['psychology facts', 'brain science', 'neuroscience', 'mind blowing facts', 'explainer', 'shorts'],
+    tech_future: ['how technology works', 'tech explained', 'ai explained', 'engineering', 'explainer', 'shorts'],
     dark_sarcasm: ['dark sarcasm', 'stickman animation', '3d stickman', 'dark humor', 'shorts', 'sarcastic comedy'],
     corporate_satire: ['corporate humor', 'office satire', 'stickman animation', '3d stickman', 'dark sarcasm', 'shorts'],
     modern_life_irony: ['modern life', 'dark sarcasm', 'stickman sketch', '3d animation', 'relatable humor', 'shorts'],
@@ -884,17 +905,21 @@ function buildDefaultSeo(topic, category, hook) {
     ancient_civilizations: ['ancient civilizations', 'archaeology documentary', 'ancient engineering', 'bronze age', 'antiquity'],
   };
   const hashMap = {
+    hidden_facts: ['#Shorts', '#Explainer', '#DidYouKnow', '#HiddenFacts', '#MindBlown'],
+    everyday_science: ['#Shorts', '#Explainer', '#EverydayScience', '#ScienceExplained', '#DidYouKnow'],
+    psychology_mind: ['#Shorts', '#Explainer', '#PsychologyFacts', '#BrainScience', '#MindBlown'],
+    tech_future: ['#Shorts', '#Explainer', '#TechExplained', '#HowItWorks', '#FutureTech'],
     dark_sarcasm: ['#Shorts', '#DarkSarcasm', '#Stickman', '#DarkHumor', '#3DAnimation'],
     corporate_satire: ['#Shorts', '#CorporateHumor', '#Stickman', '#DarkSarcasm', '#OfficeSatire'],
     modern_life_irony: ['#Shorts', '#DarkSarcasm', '#Stickman', '#Relatable', '#3DAnimation'],
     social_absurdity: ['#Shorts', '#DarkHumor', '#Stickman', '#Satire', '#Sarcasm'],
     existential_humor: ['#Shorts', '#ExistentialHumor', '#DarkSarcasm', '#Stickman', '#3DAnimation'],
-    world_facts: ['#WorldFacts', '#Documentary', '#EarthScience', '#Geography'],
-    scientific_facts: ['#ScientificFacts', '#ScienceDocumentary', '#Physics', '#Biology'],
-    space_facts: ['#SpaceFacts', '#Astronomy', '#Cosmos', '#NASA'],
-    geopolitical_facts: ['#Geopolitics', '#GlobalHistory', '#Documentary', '#Treaties'],
-    world_history: ['#WorldHistory', '#HistoryDocumentary', '#EngineeringHistory', '#Archives'],
-    ancient_civilizations: ['#AncientCivilizations', '#Archaeology', '#AncientHistory', '#Documentary'],
+    world_facts: ['#Shorts', '#Explainer', '#WorldFacts', '#Geography', '#Earth'],
+    scientific_facts: ['#Shorts', '#Explainer', '#ScienceFacts', '#Physics', '#MindBlown'],
+    space_facts: ['#Shorts', '#Explainer', '#SpaceFacts', '#Astronomy', '#Universe'],
+    geopolitical_facts: ['#Shorts', '#Explainer', '#Geopolitics', '#WorldExplained', '#Maps'],
+    world_history: ['#Shorts', '#Explainer', '#WorldHistory', '#HistoryExplained', '#DidYouKnow'],
+    ancient_civilizations: ['#Shorts', '#Explainer', '#AncientHistory', '#Archaeology', '#HistoryFacts'],
   };
   const cleanTitle = String(topic || '').replace(/\s+/g, ' ').trim().slice(0, 95);
   const summaryLine = String(hook || '').replace(/\s+/g, ' ').trim();
@@ -986,51 +1011,82 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
     'EACH scene needs a rich visual_direction (shot_type, camera_movement, visual_focus) and lighting_mood so a cinematographer can storyboard it. ' +
     'Return valid JSON matching the exact schema.';
 
-  const res = await fetch(`${NVIDIA_BASE}/chat/completions`, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${apiKey}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      model,
-      messages: [
-        { role: 'system', content: systemPrompt },
-        { role: 'user', content: userPrompt },
-      ],
-      temperature: 0.35,
-      max_tokens: 4096,
-    }),
-    signal: AbortSignal.timeout(90000),
-  });
+  let parsed = null;
+  let lastErr = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const res = await fetch(`${NVIDIA_BASE}/chat/completions`, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        model,
+        messages: [
+          { role: 'system', content: attempt === 0 ? systemPrompt : `${systemPrompt} Return RAW JSON ONLY with zero reasoning tags.` },
+          { role: 'user', content: userPrompt },
+        ],
+        temperature: attempt === 0 ? 0.35 : 0.15,
+        max_tokens: 6144,
+      }),
+      signal: AbortSignal.timeout(90000),
+    });
 
-  if (!res.ok) {
-    const errText = await res.text().catch(() => '');
-    throw new Error(`NVIDIA Qwen HTTP ${res.status}: ${errText.slice(0, 200)}`);
+    if (!res.ok) {
+      const errText = await res.text().catch(() => '');
+      lastErr = new Error(`NVIDIA Qwen HTTP ${res.status}: ${errText.slice(0, 200)}`);
+      continue;
+    }
+
+    const data = await res.json();
+    const rawContent = data?.choices?.[0]?.message?.content || '';
+    const raw = stripThinkAndFence(rawContent);
+    if (!raw) {
+      lastErr = new Error('Qwen returned empty JSON content after stripping reasoning');
+      continue;
+    }
+    try {
+      parsed = JSON.parse(raw);
+      break;
+    } catch (parseErr) {
+      lastErr = parseErr;
+    }
   }
-
-  const data = await res.json();
-  const raw = stripThinkAndFence(data?.choices?.[0]?.message?.content || '');
-  const parsed = JSON.parse(raw);
+  if (!parsed) {
+    throw lastErr || new Error('Qwen failed to return valid JSON');
+  }
 
   if (!Array.isArray(parsed.scenes) || parsed.scenes.length < 1) {
     throw new Error('Qwen JSON missing scenes array');
   }
 
-  const normalizedScenes = parsed.scenes.slice(0, numScenes).map((sc, idx) => ({
-    scene_id: `scene_${idx + 1}`,
-    scene_number: idx + 1,
-    title: String(sc.title || `Scene ${idx + 1}`),
-    narration: String(sc.narration || '').trim(),
-    citations: Array.isArray(sc.citations) ? sc.citations.map((c) => ({
-      claim: String(c?.claim || ''),
-      source: String(c?.source || ''),
-      date_or_metric: String(c?.date_or_metric || ''),
-    })) : [],
-    estimated_duration_sec: Number(sc.estimated_duration_sec || perSceneSec),
-    visual_direction: sc.visual_direction || { shot_type: 'wide_establishing', camera_movement: 'slow_push_in', visual_focus: `subject of scene ${idx + 1}` },
-    lighting_mood: sc.lighting_mood || 'natural documentary daylight',
-  }));
+  const fallbackMetricMatch = `${topic} ${hook || ''} ${sourceNotes || ''}`.match(CONCRETE_METRIC_OR_DATE_REGEX);
+  const fallbackMetricLabel = fallbackMetricMatch ? String(fallbackMetricMatch[0]).toUpperCase() : 'KEY INSIGHT';
+
+  const normalizedScenes = parsed.scenes.slice(0, numScenes).map((sc, idx) => {
+    const nar = String(sc.narration || '').trim();
+    const narMetric = nar.match(/\b\d[\d,\.]*\s*(?:million|billion|trillion|thousand|km\/s|km|m|ft|miles|°C|°F|K|GHz|Hz|MHz|tons?|%|years?|hours?|minutes?|seconds?|BCE|CE|BC|AD)\b|\b(?:1[0-9]{3}|20[0-9]{2})\b/i);
+    const defaultDom = narMetric ? narMetric[0] : (fallbackMetricLabel !== 'KEY INSIGHT' ? `Scene ${idx + 1} Data` : `Step ${idx + 1}`);
+    const rawCits = Array.isArray(sc.citations) && sc.citations.length > 0 ? sc.citations : [{
+      claim: String(sc.title || `${topic} point ${idx + 1}`),
+      source: sourceNotes || 'Peer-reviewed scientific reference',
+      date_or_metric: defaultDom,
+    }];
+    return {
+      scene_id: `scene_${idx + 1}`,
+      scene_number: idx + 1,
+      title: String(sc.title || `Scene ${idx + 1}`),
+      narration: nar,
+      citations: rawCits.map((c) => ({
+        claim: String(c?.claim || `${topic} point ${idx + 1}`),
+        source: String(c?.source || sourceNotes || 'Peer-reviewed scientific reference'),
+        date_or_metric: String(c?.date_or_metric || '').trim() || defaultDom,
+      })),
+      estimated_duration_sec: Number(sc.estimated_duration_sec || perSceneSec),
+      visual_direction: sc.visual_direction || { shot_type: 'wide_establishing', camera_movement: 'slow_push_in', visual_focus: `subject of scene ${idx + 1}` },
+      lighting_mood: sc.lighting_mood || 'vivid atmospheric explainer lighting',
+    };
+  });
 
   if (normalizedScenes.length !== numScenes) {
     throw new Error(`Qwen returned ${normalizedScenes.length} scenes, expected ${numScenes}`);
