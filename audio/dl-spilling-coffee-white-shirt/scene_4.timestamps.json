@@ -1,0 +1,382 @@
+{
+  "video_id": "dl-spilling-coffee-white-shirt",
+  "scene_id": "scene_4",
+  "scene_number": 4,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "maya_spouse",
+  "voice": "af_bella",
+  "speed": 1.04,
+  "pitch_shift_semitones": 0.5,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-spilling-coffee-white-shirt/scene_4.wav",
+  "start_sec": 9.89,
+  "end_sec": 15.134,
+  "duration_sec": 5.244,
+  "narration": "Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+  "tagged_text": "[CAM:worms_eye_twist] [ACTION:dramatic_sprinkle] [MOOD:evil_scheme] Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "worms_eye_twist",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 9.89,
+      "global_frame": 237
+    },
+    {
+      "cue_type": "ACTION",
+      "value": "dramatic_sprinkle",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 9.89,
+      "global_frame": 237
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "evil_scheme",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 9.89,
+      "global_frame": 237
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "MBP",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "AI",
+      "start": 0.005,
+      "end": 0.06
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.06,
+      "end": 0.115
+    },
+    {
+      "viseme": "E",
+      "start": 0.115,
+      "end": 0.17
+    },
+    {
+      "viseme": "AI",
+      "start": 0.49,
+      "end": 0.65
+    },
+    {
+      "viseme": "FV",
+      "start": 0.65,
+      "end": 0.717
+    },
+    {
+      "viseme": "L",
+      "start": 0.717,
+      "end": 0.783
+    },
+    {
+      "viseme": "E",
+      "start": 0.783,
+      "end": 0.85
+    },
+    {
+      "viseme": "L",
+      "start": 0.85,
+      "end": 0.945
+    },
+    {
+      "viseme": "AI",
+      "start": 0.945,
+      "end": 1.04
+    },
+    {
+      "viseme": "L",
+      "start": 1.04,
+      "end": 1.135
+    },
+    {
+      "viseme": "E",
+      "start": 1.135,
+      "end": 1.23
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.23,
+      "end": 1.31
+    },
+    {
+      "viseme": "E",
+      "start": 1.31,
+      "end": 1.39
+    },
+    {
+      "viseme": "L",
+      "start": 1.39,
+      "end": 1.47
+    },
+    {
+      "viseme": "E",
+      "start": 1.47,
+      "end": 1.55
+    },
+    {
+      "viseme": "L",
+      "start": 1.55,
+      "end": 1.63
+    },
+    {
+      "viseme": "WQ",
+      "start": 1.63,
+      "end": 1.69
+    },
+    {
+      "viseme": "E",
+      "start": 1.69,
+      "end": 1.75
+    },
+    {
+      "viseme": "L",
+      "start": 1.75,
+      "end": 1.81
+    },
+    {
+      "viseme": "L",
+      "start": 1.81,
+      "end": 1.85
+    },
+    {
+      "viseme": "E",
+      "start": 1.85,
+      "end": 1.89
+    },
+    {
+      "viseme": "L",
+      "start": 1.89,
+      "end": 1.93
+    },
+    {
+      "viseme": "E",
+      "start": 1.93,
+      "end": 1.97
+    },
+    {
+      "viseme": "E",
+      "start": 1.97,
+      "end": 2.043
+    },
+    {
+      "viseme": "U",
+      "start": 2.043,
+      "end": 2.117
+    },
+    {
+      "viseme": "L",
+      "start": 2.117,
+      "end": 2.19
+    },
+    {
+      "viseme": "U",
+      "start": 3.13,
+      "end": 3.15
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.138,
+      "end": 3.158
+    },
+    {
+      "viseme": "L",
+      "start": 3.146,
+      "end": 3.166
+    },
+    {
+      "viseme": "E",
+      "start": 3.154,
+      "end": 3.174
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.162,
+      "end": 3.182
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.13,
+      "end": 3.25
+    },
+    {
+      "viseme": "E",
+      "start": 3.25,
+      "end": 3.37
+    },
+    {
+      "viseme": "FV",
+      "start": 3.37,
+      "end": 3.49
+    },
+    {
+      "viseme": "O",
+      "start": 3.49,
+      "end": 3.61
+    },
+    {
+      "viseme": "L",
+      "start": 3.61,
+      "end": 3.73
+    },
+    {
+      "viseme": "L",
+      "start": 3.73,
+      "end": 3.87
+    },
+    {
+      "viseme": "E",
+      "start": 3.87,
+      "end": 4.01
+    },
+    {
+      "viseme": "L",
+      "start": 4.01,
+      "end": 4.077
+    },
+    {
+      "viseme": "AI",
+      "start": 4.077,
+      "end": 4.143
+    },
+    {
+      "viseme": "E",
+      "start": 4.143,
+      "end": 4.21
+    },
+    {
+      "viseme": "L",
+      "start": 4.21,
+      "end": 4.31
+    },
+    {
+      "viseme": "E",
+      "start": 4.31,
+      "end": 4.41
+    },
+    {
+      "viseme": "MBP",
+      "start": 4.41,
+      "end": 4.45
+    },
+    {
+      "viseme": "U",
+      "start": 4.45,
+      "end": 4.49
+    },
+    {
+      "viseme": "L",
+      "start": 4.49,
+      "end": 4.53
+    },
+    {
+      "viseme": "E",
+      "start": 4.53,
+      "end": 4.57
+    },
+    {
+      "viseme": "L",
+      "start": 4.57,
+      "end": 4.61
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Babe, a fries taste better when they're yours.",
+      "start": 0.0,
+      "end": 2.24
+    },
+    {
+      "text": "Subscribe before she takes the burger.",
+      "start": 3.18,
+      "end": 4.66
+    }
+  ],
+  "words": [
+    {
+      "word": "Babe,",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "a",
+      "start": 0.54,
+      "end": 0.7
+    },
+    {
+      "word": "fries",
+      "start": 0.7,
+      "end": 0.9
+    },
+    {
+      "word": "taste",
+      "start": 0.9,
+      "end": 1.28
+    },
+    {
+      "word": "better",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "word": "when",
+      "start": 1.68,
+      "end": 1.86
+    },
+    {
+      "word": "they're",
+      "start": 1.86,
+      "end": 2.02
+    },
+    {
+      "word": "yours.",
+      "start": 2.02,
+      "end": 2.24
+    },
+    {
+      "word": "Subscribe",
+      "start": 3.18,
+      "end": 3.19
+    },
+    {
+      "word": "before",
+      "start": 3.18,
+      "end": 3.78
+    },
+    {
+      "word": "she",
+      "start": 3.78,
+      "end": 4.06
+    },
+    {
+      "word": "takes",
+      "start": 4.06,
+      "end": 4.26
+    },
+    {
+      "word": "the",
+      "start": 4.26,
+      "end": 4.46
+    },
+    {
+      "word": "burger.",
+      "start": 4.46,
+      "end": 4.66
+    }
+  ]
+}

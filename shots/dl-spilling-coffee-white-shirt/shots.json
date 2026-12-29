@@ -1,0 +1,1876 @@
+{
+  "video_id": "dl-spilling-coffee-white-shirt",
+  "niche_pack": "daily_life_comedy",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/dl-spilling-coffee-white-shirt/skill_plan.json",
+  "prosody_path": "audio/dl-spilling-coffee-white-shirt/prosody.json",
+  "cutaway_count": 0,
+  "continuity_validated": true,
+  "continuity_fixes": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "Soft north-facing window light through streaked diner glass, bounced fill off white formica counters, gentle falloff into the back booths, faint warm practical from a ceiling dome fixture, natural shadow direction from camera left",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Weathered 1980s American diner interior: chipped white tile with grey grout, oxidized chrome stool rails, scratched formica counter with ring stains from mugs, stainless fry basket beaded with oil, wax-paper liner curling at the corners, salt dispenser with caked crystals, laminated menu with sun-faded print, faint dust motes in the window shaft",
+      "motion_prompt": "Slow 24mm push-in along the counter line, camera drifting right at walking pace as Sam gestures toward Maya's fry boat; handheld micro-shake, focus held deep so both figures and the tray stay sharp",
+      "duration_sec": 3.824,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "STEALING ONE FRY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.0,
+          "end": 0.05
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.05,
+          "end": 0.1
+        },
+        {
+          "viseme": "E",
+          "start": 0.1,
+          "end": 0.15
+        },
+        {
+          "viseme": "E",
+          "start": 0.39,
+          "end": 0.43
+        },
+        {
+          "viseme": "U",
+          "start": 0.43,
+          "end": 0.47
+        },
+        {
+          "viseme": "U",
+          "start": 0.47,
+          "end": 0.517
+        },
+        {
+          "viseme": "L",
+          "start": 0.517,
+          "end": 0.563
+        },
+        {
+          "viseme": "E",
+          "start": 0.563,
+          "end": 0.61
+        },
+        {
+          "viseme": "E",
+          "start": 0.61,
+          "end": 0.68
+        },
+        {
+          "viseme": "U",
+          "start": 0.68,
+          "end": 0.75
+        },
+        {
+          "viseme": "L",
+          "start": 0.75,
+          "end": 0.817
+        },
+        {
+          "viseme": "O",
+          "start": 0.817,
+          "end": 0.883
+        },
+        {
+          "viseme": "L",
+          "start": 0.883,
+          "end": 0.95
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.95,
+          "end": 1.003
+        },
+        {
+          "viseme": "AI",
+          "start": 1.003,
+          "end": 1.057
+        },
+        {
+          "viseme": "L",
+          "start": 1.057,
+          "end": 1.11
+        },
+        {
+          "viseme": "FV",
+          "start": 1.11,
+          "end": 1.19
+        },
+        {
+          "viseme": "L",
+          "start": 1.19,
+          "end": 1.27
+        },
+        {
+          "viseme": "E",
+          "start": 1.27,
+          "end": 1.35
+        },
+        {
+          "viseme": "E",
+          "start": 2.15,
+          "end": 2.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.21,
+          "end": 2.27
+        },
+        {
+          "viseme": "O",
+          "start": 2.27,
+          "end": 2.318
+        },
+        {
+          "viseme": "L",
+          "start": 2.318,
+          "end": 2.366
+        },
+        {
+          "viseme": "E",
+          "start": 2.366,
+          "end": 2.414
+        },
+        {
+          "viseme": "L",
+          "start": 2.414,
+          "end": 2.462
+        },
+        {
+          "viseme": "E",
+          "start": 2.462,
+          "end": 2.51
+        },
+        {
+          "viseme": "L",
+          "start": 2.51,
+          "end": 2.63
+        },
+        {
+          "viseme": "E",
+          "start": 2.63,
+          "end": 2.75
+        },
+        {
+          "viseme": "L",
+          "start": 2.75,
+          "end": 2.87
+        },
+        {
+          "viseme": "L",
+          "start": 2.87,
+          "end": 3.05
+        },
+        {
+          "viseme": "U",
+          "start": 3.05,
+          "end": 3.23
+        }
+      ],
+      "prosody_ref": "audio/dl-spilling-coffee-white-shirt/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "dining_table",
+        "primary_prop": "burger_box",
+        "props_in_scene": [
+          "burger_box",
+          "fries_tray"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "silhouette_hook",
+            "line_text": "Babe, you sure you",
+            "display_text": "Babe, you sure you don't want fries? I'm ordering right now.",
+            "start_frac": 0.0,
+            "end_frac": 0.244,
+            "duration_sec": 0.933,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "burger_box",
+            "exact_props": [
+              "burger_box",
+              "fries_tray"
+            ],
+            "props_in_scene": [
+              "burger_box",
+              "fries_tray"
+            ],
+            "action": "sneak_tiptoe",
+            "action_choreography": "sneak_tiptoe",
+            "mood_left": "smug",
+            "mood_right": "side_eye",
+            "speaker_mood": "smug",
+            "listener_mood": "side_eye",
+            "camera_mode": "wide_tiny_stage",
+            "silhouette": true,
+            "pause_after_sec": 0.0,
+            "sfx": "bonk",
+            "has_second_char": false,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "BABE SURE",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "calm_setup",
+            "rico_camera_mode": "wide_tiny_stage",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "none",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "silhouette_hook",
+            "line_text": "don't want fries? I'm",
+            "display_text": "don't want fries? I'm",
+            "start_frac": 0.244,
+            "end_frac": 0.707,
+            "duration_sec": 1.771,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "fries_tray",
+            "exact_props": [
+              "burger_box",
+              "fries_tray"
+            ],
+            "props_in_scene": [
+              "burger_box",
+              "fries_tray"
+            ],
+            "action": "sneak_tiptoe",
+            "action_choreography": "sneak_tiptoe",
+            "mood_left": "smug",
+            "mood_right": "side_eye",
+            "speaker_mood": "smug",
+            "listener_mood": "side_eye",
+            "camera_mode": "rack_focus_prop_to_face",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "DON'T WANT FRIES?",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "rack_focus_prop_to_face",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "none",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "silhouette_hook",
+            "line_text": "ordering right now.",
+            "display_text": "ordering right now.",
+            "start_frac": 0.707,
+            "end_frac": 1.0,
+            "duration_sec": 1.12,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "burger_box",
+            "exact_props": [
+              "burger_box",
+              "fries_tray"
+            ],
+            "props_in_scene": [
+              "burger_box",
+              "fries_tray"
+            ],
+            "action": "sneak_tiptoe",
+            "action_choreography": "sneak_tiptoe",
+            "mood_left": "confused",
+            "mood_right": "side_eye",
+            "speaker_mood": "confused",
+            "listener_mood": "side_eye",
+            "camera_mode": "crowd_silhouette_ots",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "ORDERING RIGHT NOW",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "palette": "interior_olive",
+            "expression_left": "confused_squint",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photoreal 9:16 vertical documentary frame, 24mm lens, f/4, ISO 800, natural window key with soft bounce, real grease sheen on fry skins, individual salt grains, charcoal-ink drawn characters composited into the real diner with matching grain and shadow direction, natural skin pores, fabric weave, physically accurate contact shadows under trays and stools, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "maya_spouse",
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 35,
+      "lighting": "Same window key now raking across Maya's cheekbone from camera left, Sam's shoulder blocking part of the light to create a soft shadow wedge on the counter, warm bounce from the kraft paper tray filling the shadow side",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Counter edge in the near plane: kraft paper tray with oil bleed spots, scattered fries with crisp salted crusts, stainless napkin holder with fine scratches, ketchup squeeze bottle with a dried crust at the tip, tiled backsplash with grey grout lines, dust on the windowsill",
+      "motion_prompt": "Static over-the-shoulder frame with a slow 10 percent drift, Maya's head snapping into side-eye on the beat, shallow rack of attention from Sam's shoulder to her eyes",
+      "duration_sec": 3.33,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "STEALING ONE FRY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 3.824,
+          "global_frame": 92
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 3.824,
+          "global_frame": 92
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "deadpan",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 3.824,
+          "global_frame": 92
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.04
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.04,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.13,
+          "end": 0.186
+        },
+        {
+          "viseme": "O",
+          "start": 0.186,
+          "end": 0.242
+        },
+        {
+          "viseme": "L",
+          "start": 0.242,
+          "end": 0.298
+        },
+        {
+          "viseme": "AI",
+          "start": 0.298,
+          "end": 0.354
+        },
+        {
+          "viseme": "L",
+          "start": 0.354,
+          "end": 0.41
+        },
+        {
+          "viseme": "FV",
+          "start": 0.41,
+          "end": 0.517
+        },
+        {
+          "viseme": "U",
+          "start": 0.517,
+          "end": 0.623
+        },
+        {
+          "viseme": "L",
+          "start": 0.623,
+          "end": 0.73
+        },
+        {
+          "viseme": "U",
+          "start": 1.37,
+          "end": 1.39
+        },
+        {
+          "viseme": "L",
+          "start": 1.39,
+          "end": 1.41
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "viseme": "L",
+          "start": 1.45,
+          "end": 1.53
+        },
+        {
+          "viseme": "E",
+          "start": 1.53,
+          "end": 1.57
+        },
+        {
+          "viseme": "U",
+          "start": 1.57,
+          "end": 1.61
+        },
+        {
+          "viseme": "L",
+          "start": 1.61,
+          "end": 1.65
+        },
+        {
+          "viseme": "U",
+          "start": 1.65,
+          "end": 1.72
+        },
+        {
+          "viseme": "L",
+          "start": 1.72,
+          "end": 1.79
+        },
+        {
+          "viseme": "L",
+          "start": 1.79,
+          "end": 1.87
+        },
+        {
+          "viseme": "AI",
+          "start": 1.87,
+          "end": 1.95
+        },
+        {
+          "viseme": "E",
+          "start": 1.95,
+          "end": 2.03
+        },
+        {
+          "viseme": "AI",
+          "start": 2.03,
+          "end": 2.14
+        },
+        {
+          "viseme": "L",
+          "start": 2.14,
+          "end": 2.25
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.295
+        },
+        {
+          "viseme": "E",
+          "start": 2.295,
+          "end": 2.34
+        },
+        {
+          "viseme": "FV",
+          "start": 2.34,
+          "end": 2.385
+        },
+        {
+          "viseme": "E",
+          "start": 2.385,
+          "end": 2.43
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.43,
+          "end": 2.52
+        },
+        {
+          "viseme": "E",
+          "start": 2.52,
+          "end": 2.61
+        },
+        {
+          "viseme": "U",
+          "start": 2.61,
+          "end": 2.7
+        },
+        {
+          "viseme": "L",
+          "start": 2.7,
+          "end": 2.79
+        }
+      ],
+      "prosody_ref": "audio/dl-spilling-coffee-white-shirt/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "dining_table",
+        "primary_prop": "burger_box",
+        "props_in_scene": [
+          "burger_box",
+          "fries_tray",
+          "hot_sauce"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "I'm totally full! Just",
+            "display_text": "I'm totally full! Just get your own tray and leave me out.",
+            "start_frac": 0.0,
+            "end_frac": 0.504,
+            "duration_sec": 1.678,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "burger_box",
+            "exact_props": [
+              "burger_box",
+              "fries_tray",
+              "hot_sauce"
+            ],
+            "props_in_scene": [
+              "burger_box",
+              "fries_tray",
+              "hot_sauce"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "focused",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "focused",
+            "camera_mode": "overhead_pov",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "whoosh_smear",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "I'M TOTALLY FULL!",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "palette": "interior_olive",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "neutral_deadpan",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "crescent_smear",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "get your own tray",
+            "display_text": "get your own tray",
+            "start_frac": 0.5,
+            "end_frac": 0.732,
+            "duration_sec": 0.773,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "fries_tray",
+            "exact_props": [
+              "burger_box",
+              "fries_tray",
+              "hot_sauce"
+            ],
+            "props_in_scene": [
+              "burger_box",
+              "fries_tray",
+              "hot_sauce"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "focused",
+            "mood_right": "confused",
+            "speaker_mood": "confused",
+            "listener_mood": "focused",
+            "camera_mode": "crowd_silhouette_ots",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "GET OWN TRAY",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "palette": "interior_olive",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "confused_squint",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "and leave me out.",
+            "display_text": "and leave me out.",
+            "start_frac": 0.732,
+            "end_frac": 1.0,
+            "duration_sec": 0.892,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "hot_sauce",
+            "exact_props": [
+              "burger_box",
+              "fries_tray",
+              "hot_sauce"
+            ],
+            "props_in_scene": [
+              "burger_box",
+              "fries_tray",
+              "hot_sauce"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "focused",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "focused",
+            "camera_mode": "overhead_pov",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "LEAVE ME OUT",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "overhead_pov",
+            "palette": "interior_olive",
+            "expression_left": "dread_horror",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "impact_stars",
+            "dead_silence_s": 0.2
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photoreal 9:16 vertical documentary frame, 35mm lens, f/2.8, ISO 1250, near-plane shoulder defocused with natural bokeh, real oil bleed in the paper tray, visible cotton weave and starched collar edge, charcoal-ink characters with natural skin pores and candid expression, physically accurate shadow falloff, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "Tight directional window light grazing the tray surface at a low angle to reveal texture, small warm bounce card effect from the white formica, deep micro-shadows inside each fry basket ridge",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "Half-empty wax-paper lined tray: six fries remaining out of a full portion, oil soak-through darkening the paper in radial blooms, individual salt crystals lodged in the paper fiber, crumbs and a single dropped fry near the grout line, micro-scratches in the oxidized stainless rim, airborne flour dust catching the light",
+      "motion_prompt": "Slow macro slide across the tray surface left to right, focus racking from the last surviving fries to the empty gap where the missing portion sat, subtle handheld breathing",
+      "duration_sec": 2.736,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "STEALING ONE FRY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.154,
+          "global_frame": 172
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.154,
+          "global_frame": 172
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.154,
+          "global_frame": 172
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.02,
+          "end": 0.09
+        },
+        {
+          "viseme": "E",
+          "start": 0.09,
+          "end": 0.16
+        },
+        {
+          "viseme": "L",
+          "start": 0.16,
+          "end": 0.23
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.51,
+          "end": 0.56
+        },
+        {
+          "viseme": "E",
+          "start": 0.56,
+          "end": 0.61
+        },
+        {
+          "viseme": "E",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "viseme": "AI",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "viseme": "L",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "viseme": "FV",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.95,
+          "end": 1.06
+        },
+        {
+          "viseme": "E",
+          "start": 1.06,
+          "end": 1.17
+        },
+        {
+          "viseme": "L",
+          "start": 1.17,
+          "end": 1.257
+        },
+        {
+          "viseme": "AI",
+          "start": 1.257,
+          "end": 1.343
+        },
+        {
+          "viseme": "E",
+          "start": 1.343,
+          "end": 1.43
+        },
+        {
+          "viseme": "AI",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "viseme": "L",
+          "start": 1.49,
+          "end": 1.55
+        },
+        {
+          "viseme": "E",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "viseme": "L",
+          "start": 1.61,
+          "end": 1.67
+        },
+        {
+          "viseme": "E",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.73,
+          "end": 1.823
+        },
+        {
+          "viseme": "E",
+          "start": 1.823,
+          "end": 1.917
+        },
+        {
+          "viseme": "L",
+          "start": 1.917,
+          "end": 2.01
+        }
+      ],
+      "prosody_ref": "audio/dl-spilling-coffee-white-shirt/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "dining_table",
+        "primary_prop": "fries_tray",
+        "props_in_scene": [
+          "fries_tray",
+          "burger_box",
+          "hot_sauce"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "snap_cut_twist",
+            "line_text": "Wait\u2014why is half my tray already missing?!",
+            "display_text": "Wait\u2014why is half my tray already missing?!",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 2.736,
+            "room": "dining_table",
+            "lighting": "harsh_office",
+            "prop": "fries_tray",
+            "exact_props": [
+              "fries_tray",
+              "burger_box",
+              "hot_sauce"
+            ],
+            "props_in_scene": [
+              "fries_tray",
+              "burger_box",
+              "hot_sauce"
+            ],
+            "action": "jaw_drop_freeze",
+            "action_choreography": "jaw_drop_freeze",
+            "mood_left": "shock",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "shock",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "worms_eye_looming",
+            "silhouette": false,
+            "pause_after_sec": 0.3,
+            "sfx": "dread_horn",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "WAIT WHY IS",
+            "reaction_tag": "10X!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "worms_eye_looming",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "crescent_smear",
+            "dead_silence_s": 0.3
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photoreal 9:16 vertical documentary macro frame, 85mm lens, f/5.6, ISO 640, raking light revealing paper fiber and salt crystal geometry, real grease absorption patterns, oxidized metal micro-pitting, charcoal-ink fingertip with natural skin pores and fine hair, physically accurate micro-shadows, authentic fabric weave, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "maya_spouse",
+      "camera_angle": "tracking dolly",
+      "lens_mm": 50,
+      "lighting": "Late-morning window light now angled lower, long soft shadows stretching across the tile floor, warm bounce off the counter underside lifting the shadow side of both figures, faint practical dome overhead as a soft top accent",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Diner aisle between stools and booths: scuffed vinyl booth seats with cracked seams, checkerboard floor with worn grout and gum spots, condensation rings on a nearby table, paper napkin dispenser, dust in the low light shaft, reflections in the oxidized chrome stool rails",
+      "motion_prompt": "Smooth dolly pull-back at chest height matching Sam's retreat down the aisle, Maya drifting into the background bokeh, slight arc to the right so the window light rakes across the floor",
+      "duration_sec": 5.244,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "STEALING ONE FRY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 9.89,
+          "global_frame": 237
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "dramatic_sprinkle",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 9.89,
+          "global_frame": 237
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "evil_scheme",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 9.89,
+          "global_frame": 237
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.005,
+          "end": 0.06
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.06,
+          "end": 0.115
+        },
+        {
+          "viseme": "E",
+          "start": 0.115,
+          "end": 0.17
+        },
+        {
+          "viseme": "AI",
+          "start": 0.49,
+          "end": 0.65
+        },
+        {
+          "viseme": "FV",
+          "start": 0.65,
+          "end": 0.717
+        },
+        {
+          "viseme": "L",
+          "start": 0.717,
+          "end": 0.783
+        },
+        {
+          "viseme": "E",
+          "start": 0.783,
+          "end": 0.85
+        },
+        {
+          "viseme": "L",
+          "start": 0.85,
+          "end": 0.945
+        },
+        {
+          "viseme": "AI",
+          "start": 0.945,
+          "end": 1.04
+        },
+        {
+          "viseme": "L",
+          "start": 1.04,
+          "end": 1.135
+        },
+        {
+          "viseme": "E",
+          "start": 1.135,
+          "end": 1.23
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "viseme": "E",
+          "start": 1.31,
+          "end": 1.39
+        },
+        {
+          "viseme": "L",
+          "start": 1.39,
+          "end": 1.47
+        },
+        {
+          "viseme": "E",
+          "start": 1.47,
+          "end": 1.55
+        },
+        {
+          "viseme": "L",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.63,
+          "end": 1.69
+        },
+        {
+          "viseme": "E",
+          "start": 1.69,
+          "end": 1.75
+        },
+        {
+          "viseme": "L",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "viseme": "L",
+          "start": 1.81,
+          "end": 1.85
+        },
+        {
+          "viseme": "E",
+          "start": 1.85,
+          "end": 1.89
+        },
+        {
+          "viseme": "L",
+          "start": 1.89,
+          "end": 1.93
+        },
+        {
+          "viseme": "E",
+          "start": 1.93,
+          "end": 1.97
+        },
+        {
+          "viseme": "E",
+          "start": 1.97,
+          "end": 2.043
+        },
+        {
+          "viseme": "U",
+          "start": 2.043,
+          "end": 2.117
+        },
+        {
+          "viseme": "L",
+          "start": 2.117,
+          "end": 2.19
+        },
+        {
+          "viseme": "U",
+          "start": 3.13,
+          "end": 3.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.138,
+          "end": 3.158
+        },
+        {
+          "viseme": "L",
+          "start": 3.146,
+          "end": 3.166
+        },
+        {
+          "viseme": "E",
+          "start": 3.154,
+          "end": 3.174
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.162,
+          "end": 3.182
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.13,
+          "end": 3.25
+        },
+        {
+          "viseme": "E",
+          "start": 3.25,
+          "end": 3.37
+        },
+        {
+          "viseme": "FV",
+          "start": 3.37,
+          "end": 3.49
+        },
+        {
+          "viseme": "O",
+          "start": 3.49,
+          "end": 3.61
+        },
+        {
+          "viseme": "L",
+          "start": 3.61,
+          "end": 3.73
+        },
+        {
+          "viseme": "L",
+          "start": 3.73,
+          "end": 3.87
+        },
+        {
+          "viseme": "E",
+          "start": 3.87,
+          "end": 4.01
+        },
+        {
+          "viseme": "L",
+          "start": 4.01,
+          "end": 4.077
+        },
+        {
+          "viseme": "AI",
+          "start": 4.077,
+          "end": 4.143
+        },
+        {
+          "viseme": "E",
+          "start": 4.143,
+          "end": 4.21
+        },
+        {
+          "viseme": "L",
+          "start": 4.21,
+          "end": 4.31
+        },
+        {
+          "viseme": "E",
+          "start": 4.31,
+          "end": 4.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.41,
+          "end": 4.45
+        },
+        {
+          "viseme": "U",
+          "start": 4.45,
+          "end": 4.49
+        },
+        {
+          "viseme": "L",
+          "start": 4.49,
+          "end": 4.53
+        },
+        {
+          "viseme": "E",
+          "start": 4.53,
+          "end": 4.57
+        },
+        {
+          "viseme": "L",
+          "start": 4.57,
+          "end": 4.61
+        }
+      ],
+      "prosody_ref": "audio/dl-spilling-coffee-white-shirt/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "dining_table",
+        "primary_prop": "fries_tray",
+        "props_in_scene": [
+          "fries_tray",
+          "hot_sauce",
+          "burger_box"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 3,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "Babe, our fries taste better",
+            "display_text": "Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+            "start_frac": 0.0,
+            "end_frac": 0.361,
+            "duration_sec": 1.893,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "fries_tray",
+            "exact_props": [
+              "fries_tray",
+              "hot_sauce",
+              "burger_box"
+            ],
+            "props_in_scene": [
+              "fries_tray",
+              "hot_sauce",
+              "burger_box"
+            ],
+            "action": "dramatic_sprinkle",
+            "action_choreography": "dramatic_sprinkle",
+            "mood_left": "panic",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "panic",
+            "camera_mode": "staring_cu_hold",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "BABE OUR FRIES",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "staring_cu_hold",
+            "palette": "interior_olive",
+            "expression_left": "dread_horror",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "absurdly_buff_upper",
+            "morph_target": "absurdly_buff_upper",
+            "slapstick_vfx": "morph_puff_rings",
+            "dead_silence_s": 0.25
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "when they're yours. Subscribe before",
+            "display_text": "when they're yours. Subscribe before",
+            "start_frac": 0.361,
+            "end_frac": 0.811,
+            "duration_sec": 2.36,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "hot_sauce",
+            "exact_props": [
+              "fries_tray",
+              "hot_sauce",
+              "burger_box"
+            ],
+            "props_in_scene": [
+              "fries_tray",
+              "hot_sauce",
+              "burger_box"
+            ],
+            "action": "dramatic_sprinkle",
+            "action_choreography": "dramatic_sprinkle",
+            "mood_left": "panic",
+            "mood_right": "shock",
+            "speaker_mood": "shock",
+            "listener_mood": "panic",
+            "camera_mode": "worms_eye_looming",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "THEY'RE YOURS",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "worms_eye_looming",
+            "palette": "interior_olive",
+            "expression_left": "dread_horror",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "absurdly_buff_upper",
+            "morph_target": "absurdly_buff_upper",
+            "slapstick_vfx": "morph_puff_rings",
+            "dead_silence_s": 0.25
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "she takes the burger!",
+            "display_text": "she takes the burger!",
+            "start_frac": 0.811,
+            "end_frac": 1.0,
+            "duration_sec": 0.991,
+            "room": "dining_table",
+            "lighting": "kitchen_warm",
+            "prop": "burger_box",
+            "exact_props": [
+              "fries_tray",
+              "hot_sauce",
+              "burger_box"
+            ],
+            "props_in_scene": [
+              "fries_tray",
+              "hot_sauce",
+              "burger_box"
+            ],
+            "action": "dramatic_sprinkle",
+            "action_choreography": "dramatic_sprinkle",
+            "mood_left": "panic",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "panic",
+            "camera_mode": "staring_cu_hold",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "cricket_chirp",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "SHE TAKES BURGER!",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "staring_cu_punchline",
+            "rico_camera_mode": "staring_cu_hold",
+            "palette": "interior_olive",
+            "expression_left": "flustered_panic",
+            "expression_right": "staring_soul",
+            "body_morph_left": "deflated_noodle",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.35
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photoreal 9:16 vertical documentary frame, 50mm lens, f/2.0, ISO 1000, natural window key with warm bounce, real vinyl crack texture and worn floor grout, charcoal-ink characters with natural skin pores, fabric weave and candid expressions, physically accurate long shadows and contact shadows under stools, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ],
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "allow_fullscreen_explainer_cutaways": false,
+  "palette": "interior_olive",
+  "ambience_type": "morning_birds"
+}

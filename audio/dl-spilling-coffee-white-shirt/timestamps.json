@@ -1,0 +1,1263 @@
+{
+  "video_id": "dl-spilling-coffee-white-shirt",
+  "lang": "en",
+  "tts_backends_used": [
+    "kokoro"
+  ],
+  "whisper_model": "base.en",
+  "voice": "am_michael",
+  "voices_used": [
+    "af_bella",
+    "am_michael"
+  ],
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "prosody_path": "audio/dl-spilling-coffee-white-shirt/prosody.json",
+  "pause_windows": [
+    {
+      "scene_id": "scene_3",
+      "start_s": 7.154,
+      "end_s": 7.454,
+      "dur_s": 0.3
+    }
+  ],
+  "total_duration_sec": 15.134,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "sam_sarcastic",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-spilling-coffee-white-shirt/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 3.824,
+      "duration_sec": 3.824,
+      "narration": "Babe, you sure you don't want fries? I'm ordering right now.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.0,
+          "end": 0.05
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.05,
+          "end": 0.1
+        },
+        {
+          "viseme": "E",
+          "start": 0.1,
+          "end": 0.15
+        },
+        {
+          "viseme": "E",
+          "start": 0.39,
+          "end": 0.43
+        },
+        {
+          "viseme": "U",
+          "start": 0.43,
+          "end": 0.47
+        },
+        {
+          "viseme": "U",
+          "start": 0.47,
+          "end": 0.517
+        },
+        {
+          "viseme": "L",
+          "start": 0.517,
+          "end": 0.563
+        },
+        {
+          "viseme": "E",
+          "start": 0.563,
+          "end": 0.61
+        },
+        {
+          "viseme": "E",
+          "start": 0.61,
+          "end": 0.68
+        },
+        {
+          "viseme": "U",
+          "start": 0.68,
+          "end": 0.75
+        },
+        {
+          "viseme": "L",
+          "start": 0.75,
+          "end": 0.817
+        },
+        {
+          "viseme": "O",
+          "start": 0.817,
+          "end": 0.883
+        },
+        {
+          "viseme": "L",
+          "start": 0.883,
+          "end": 0.95
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.95,
+          "end": 1.003
+        },
+        {
+          "viseme": "AI",
+          "start": 1.003,
+          "end": 1.057
+        },
+        {
+          "viseme": "L",
+          "start": 1.057,
+          "end": 1.11
+        },
+        {
+          "viseme": "FV",
+          "start": 1.11,
+          "end": 1.19
+        },
+        {
+          "viseme": "L",
+          "start": 1.19,
+          "end": 1.27
+        },
+        {
+          "viseme": "E",
+          "start": 1.27,
+          "end": 1.35
+        },
+        {
+          "viseme": "E",
+          "start": 2.15,
+          "end": 2.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.21,
+          "end": 2.27
+        },
+        {
+          "viseme": "O",
+          "start": 2.27,
+          "end": 2.318
+        },
+        {
+          "viseme": "L",
+          "start": 2.318,
+          "end": 2.366
+        },
+        {
+          "viseme": "E",
+          "start": 2.366,
+          "end": 2.414
+        },
+        {
+          "viseme": "L",
+          "start": 2.414,
+          "end": 2.462
+        },
+        {
+          "viseme": "E",
+          "start": 2.462,
+          "end": 2.51
+        },
+        {
+          "viseme": "L",
+          "start": 2.51,
+          "end": 2.63
+        },
+        {
+          "viseme": "E",
+          "start": 2.63,
+          "end": 2.75
+        },
+        {
+          "viseme": "L",
+          "start": 2.75,
+          "end": 2.87
+        },
+        {
+          "viseme": "L",
+          "start": 2.87,
+          "end": 3.05
+        },
+        {
+          "viseme": "U",
+          "start": 3.05,
+          "end": 3.23
+        }
+      ],
+      "segments": [
+        {
+          "text": "Babe, you sure you don't want fries. I'm ordering right now.",
+          "start": 0.0,
+          "end": 3.28,
+          "global_start": 0.0,
+          "global_end": 3.28
+        }
+      ],
+      "words": [
+        {
+          "word": "Babe,",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 0.0,
+          "global_end": 0.2
+        },
+        {
+          "word": "you",
+          "start": 0.44,
+          "end": 0.52,
+          "global_start": 0.44,
+          "global_end": 0.52
+        },
+        {
+          "word": "sure",
+          "start": 0.52,
+          "end": 0.66,
+          "global_start": 0.52,
+          "global_end": 0.66
+        },
+        {
+          "word": "you",
+          "start": 0.66,
+          "end": 0.8,
+          "global_start": 0.66,
+          "global_end": 0.8
+        },
+        {
+          "word": "don't",
+          "start": 0.8,
+          "end": 1.0,
+          "global_start": 0.8,
+          "global_end": 1.0
+        },
+        {
+          "word": "want",
+          "start": 1.0,
+          "end": 1.16,
+          "global_start": 1.0,
+          "global_end": 1.16
+        },
+        {
+          "word": "fries.",
+          "start": 1.16,
+          "end": 1.4,
+          "global_start": 1.16,
+          "global_end": 1.4
+        },
+        {
+          "word": "I'm",
+          "start": 2.2,
+          "end": 2.32,
+          "global_start": 2.2,
+          "global_end": 2.32
+        },
+        {
+          "word": "ordering",
+          "start": 2.32,
+          "end": 2.56,
+          "global_start": 2.32,
+          "global_end": 2.56
+        },
+        {
+          "word": "right",
+          "start": 2.56,
+          "end": 2.92,
+          "global_start": 2.56,
+          "global_end": 2.92
+        },
+        {
+          "word": "now.",
+          "start": 2.92,
+          "end": 3.28,
+          "global_start": 2.92,
+          "global_end": 3.28
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "maya_spouse",
+      "voice": "af_bella",
+      "wav_path": "audio/dl-spilling-coffee-white-shirt/scene_2.wav",
+      "start_sec": 3.824,
+      "end_sec": 7.154,
+      "duration_sec": 3.33,
+      "narration": "I'm totally full! Just get your own tray and leave me out.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 3.824,
+          "global_frame": 92
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 3.824,
+          "global_frame": 92
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "deadpan",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 3.824,
+          "global_frame": 92
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.04
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.04,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.13,
+          "end": 0.186
+        },
+        {
+          "viseme": "O",
+          "start": 0.186,
+          "end": 0.242
+        },
+        {
+          "viseme": "L",
+          "start": 0.242,
+          "end": 0.298
+        },
+        {
+          "viseme": "AI",
+          "start": 0.298,
+          "end": 0.354
+        },
+        {
+          "viseme": "L",
+          "start": 0.354,
+          "end": 0.41
+        },
+        {
+          "viseme": "FV",
+          "start": 0.41,
+          "end": 0.517
+        },
+        {
+          "viseme": "U",
+          "start": 0.517,
+          "end": 0.623
+        },
+        {
+          "viseme": "L",
+          "start": 0.623,
+          "end": 0.73
+        },
+        {
+          "viseme": "U",
+          "start": 1.37,
+          "end": 1.39
+        },
+        {
+          "viseme": "L",
+          "start": 1.39,
+          "end": 1.41
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.45
+        },
+        {
+          "viseme": "L",
+          "start": 1.45,
+          "end": 1.53
+        },
+        {
+          "viseme": "E",
+          "start": 1.53,
+          "end": 1.57
+        },
+        {
+          "viseme": "U",
+          "start": 1.57,
+          "end": 1.61
+        },
+        {
+          "viseme": "L",
+          "start": 1.61,
+          "end": 1.65
+        },
+        {
+          "viseme": "U",
+          "start": 1.65,
+          "end": 1.72
+        },
+        {
+          "viseme": "L",
+          "start": 1.72,
+          "end": 1.79
+        },
+        {
+          "viseme": "L",
+          "start": 1.79,
+          "end": 1.87
+        },
+        {
+          "viseme": "AI",
+          "start": 1.87,
+          "end": 1.95
+        },
+        {
+          "viseme": "E",
+          "start": 1.95,
+          "end": 2.03
+        },
+        {
+          "viseme": "AI",
+          "start": 2.03,
+          "end": 2.14
+        },
+        {
+          "viseme": "L",
+          "start": 2.14,
+          "end": 2.25
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.295
+        },
+        {
+          "viseme": "E",
+          "start": 2.295,
+          "end": 2.34
+        },
+        {
+          "viseme": "FV",
+          "start": 2.34,
+          "end": 2.385
+        },
+        {
+          "viseme": "E",
+          "start": 2.385,
+          "end": 2.43
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.43,
+          "end": 2.52
+        },
+        {
+          "viseme": "E",
+          "start": 2.52,
+          "end": 2.61
+        },
+        {
+          "viseme": "U",
+          "start": 2.61,
+          "end": 2.7
+        },
+        {
+          "viseme": "L",
+          "start": 2.7,
+          "end": 2.79
+        }
+      ],
+      "segments": [
+        {
+          "text": "I'm totally full. Just get your own tray and leave me out.",
+          "start": 0.0,
+          "end": 2.84,
+          "global_start": 3.824,
+          "global_end": 6.664
+        }
+      ],
+      "words": [
+        {
+          "word": "I'm",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 3.824,
+          "global_end": 4.004
+        },
+        {
+          "word": "totally",
+          "start": 0.18,
+          "end": 0.46,
+          "global_start": 4.004,
+          "global_end": 4.284
+        },
+        {
+          "word": "full.",
+          "start": 0.46,
+          "end": 0.78,
+          "global_start": 4.284,
+          "global_end": 4.604
+        },
+        {
+          "word": "Just",
+          "start": 1.42,
+          "end": 1.43,
+          "global_start": 5.244,
+          "global_end": 5.254
+        },
+        {
+          "word": "get",
+          "start": 1.42,
+          "end": 1.58,
+          "global_start": 5.244,
+          "global_end": 5.404
+        },
+        {
+          "word": "your",
+          "start": 1.58,
+          "end": 1.7,
+          "global_start": 5.404,
+          "global_end": 5.524
+        },
+        {
+          "word": "own",
+          "start": 1.7,
+          "end": 1.84,
+          "global_start": 5.524,
+          "global_end": 5.664
+        },
+        {
+          "word": "tray",
+          "start": 1.84,
+          "end": 2.08,
+          "global_start": 5.664,
+          "global_end": 5.904
+        },
+        {
+          "word": "and",
+          "start": 2.08,
+          "end": 2.3,
+          "global_start": 5.904,
+          "global_end": 6.124
+        },
+        {
+          "word": "leave",
+          "start": 2.3,
+          "end": 2.48,
+          "global_start": 6.124,
+          "global_end": 6.304
+        },
+        {
+          "word": "me",
+          "start": 2.48,
+          "end": 2.66,
+          "global_start": 6.304,
+          "global_end": 6.484
+        },
+        {
+          "word": "out.",
+          "start": 2.66,
+          "end": 2.84,
+          "global_start": 6.484,
+          "global_end": 6.664
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "sam_sarcastic",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-spilling-coffee-white-shirt/scene_3.wav",
+      "start_sec": 7.154,
+      "end_sec": 9.89,
+      "duration_sec": 2.736,
+      "narration": "Wait\u2014why is half my tray already missing?!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.154,
+          "global_frame": 172
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.154,
+          "global_frame": 172
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.154,
+          "global_frame": 172
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.02,
+          "end": 0.09
+        },
+        {
+          "viseme": "E",
+          "start": 0.09,
+          "end": 0.16
+        },
+        {
+          "viseme": "L",
+          "start": 0.16,
+          "end": 0.23
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.51,
+          "end": 0.56
+        },
+        {
+          "viseme": "E",
+          "start": 0.56,
+          "end": 0.61
+        },
+        {
+          "viseme": "E",
+          "start": 0.61,
+          "end": 0.77
+        },
+        {
+          "viseme": "AI",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "viseme": "L",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "viseme": "FV",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.95,
+          "end": 1.06
+        },
+        {
+          "viseme": "E",
+          "start": 1.06,
+          "end": 1.17
+        },
+        {
+          "viseme": "L",
+          "start": 1.17,
+          "end": 1.257
+        },
+        {
+          "viseme": "AI",
+          "start": 1.257,
+          "end": 1.343
+        },
+        {
+          "viseme": "E",
+          "start": 1.343,
+          "end": 1.43
+        },
+        {
+          "viseme": "AI",
+          "start": 1.43,
+          "end": 1.49
+        },
+        {
+          "viseme": "L",
+          "start": 1.49,
+          "end": 1.55
+        },
+        {
+          "viseme": "E",
+          "start": 1.55,
+          "end": 1.61
+        },
+        {
+          "viseme": "L",
+          "start": 1.61,
+          "end": 1.67
+        },
+        {
+          "viseme": "E",
+          "start": 1.67,
+          "end": 1.73
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.73,
+          "end": 1.823
+        },
+        {
+          "viseme": "E",
+          "start": 1.823,
+          "end": 1.917
+        },
+        {
+          "viseme": "L",
+          "start": 1.917,
+          "end": 2.01
+        }
+      ],
+      "segments": [
+        {
+          "text": "Wait, why is half my tray already missing?",
+          "start": 0.0,
+          "end": 2.06,
+          "global_start": 7.154,
+          "global_end": 9.214
+        }
+      ],
+      "words": [
+        {
+          "word": "Wait,",
+          "start": 0.0,
+          "end": 0.28,
+          "global_start": 7.154,
+          "global_end": 7.434
+        },
+        {
+          "word": "why",
+          "start": 0.56,
+          "end": 0.66,
+          "global_start": 7.714,
+          "global_end": 7.814
+        },
+        {
+          "word": "is",
+          "start": 0.66,
+          "end": 0.82,
+          "global_start": 7.814,
+          "global_end": 7.974
+        },
+        {
+          "word": "half",
+          "start": 0.82,
+          "end": 1.0,
+          "global_start": 7.974,
+          "global_end": 8.154
+        },
+        {
+          "word": "my",
+          "start": 1.0,
+          "end": 1.22,
+          "global_start": 8.154,
+          "global_end": 8.374
+        },
+        {
+          "word": "tray",
+          "start": 1.22,
+          "end": 1.48,
+          "global_start": 8.374,
+          "global_end": 8.634
+        },
+        {
+          "word": "already",
+          "start": 1.48,
+          "end": 1.78,
+          "global_start": 8.634,
+          "global_end": 8.934
+        },
+        {
+          "word": "missing?",
+          "start": 1.78,
+          "end": 2.06,
+          "global_start": 8.934,
+          "global_end": 9.214
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "maya_spouse",
+      "voice": "af_bella",
+      "wav_path": "audio/dl-spilling-coffee-white-shirt/scene_4.wav",
+      "start_sec": 9.89,
+      "end_sec": 15.134,
+      "duration_sec": 5.244,
+      "narration": "Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 9.89,
+          "global_frame": 237
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "dramatic_sprinkle",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 9.89,
+          "global_frame": 237
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "evil_scheme",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 9.89,
+          "global_frame": 237
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.005,
+          "end": 0.06
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.06,
+          "end": 0.115
+        },
+        {
+          "viseme": "E",
+          "start": 0.115,
+          "end": 0.17
+        },
+        {
+          "viseme": "AI",
+          "start": 0.49,
+          "end": 0.65
+        },
+        {
+          "viseme": "FV",
+          "start": 0.65,
+          "end": 0.717
+        },
+        {
+          "viseme": "L",
+          "start": 0.717,
+          "end": 0.783
+        },
+        {
+          "viseme": "E",
+          "start": 0.783,
+          "end": 0.85
+        },
+        {
+          "viseme": "L",
+          "start": 0.85,
+          "end": 0.945
+        },
+        {
+          "viseme": "AI",
+          "start": 0.945,
+          "end": 1.04
+        },
+        {
+          "viseme": "L",
+          "start": 1.04,
+          "end": 1.135
+        },
+        {
+          "viseme": "E",
+          "start": 1.135,
+          "end": 1.23
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.23,
+          "end": 1.31
+        },
+        {
+          "viseme": "E",
+          "start": 1.31,
+          "end": 1.39
+        },
+        {
+          "viseme": "L",
+          "start": 1.39,
+          "end": 1.47
+        },
+        {
+          "viseme": "E",
+          "start": 1.47,
+          "end": 1.55
+        },
+        {
+          "viseme": "L",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.63,
+          "end": 1.69
+        },
+        {
+          "viseme": "E",
+          "start": 1.69,
+          "end": 1.75
+        },
+        {
+          "viseme": "L",
+          "start": 1.75,
+          "end": 1.81
+        },
+        {
+          "viseme": "L",
+          "start": 1.81,
+          "end": 1.85
+        },
+        {
+          "viseme": "E",
+          "start": 1.85,
+          "end": 1.89
+        },
+        {
+          "viseme": "L",
+          "start": 1.89,
+          "end": 1.93
+        },
+        {
+          "viseme": "E",
+          "start": 1.93,
+          "end": 1.97
+        },
+        {
+          "viseme": "E",
+          "start": 1.97,
+          "end": 2.043
+        },
+        {
+          "viseme": "U",
+          "start": 2.043,
+          "end": 2.117
+        },
+        {
+          "viseme": "L",
+          "start": 2.117,
+          "end": 2.19
+        },
+        {
+          "viseme": "U",
+          "start": 3.13,
+          "end": 3.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.138,
+          "end": 3.158
+        },
+        {
+          "viseme": "L",
+          "start": 3.146,
+          "end": 3.166
+        },
+        {
+          "viseme": "E",
+          "start": 3.154,
+          "end": 3.174
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.162,
+          "end": 3.182
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.13,
+          "end": 3.25
+        },
+        {
+          "viseme": "E",
+          "start": 3.25,
+          "end": 3.37
+        },
+        {
+          "viseme": "FV",
+          "start": 3.37,
+          "end": 3.49
+        },
+        {
+          "viseme": "O",
+          "start": 3.49,
+          "end": 3.61
+        },
+        {
+          "viseme": "L",
+          "start": 3.61,
+          "end": 3.73
+        },
+        {
+          "viseme": "L",
+          "start": 3.73,
+          "end": 3.87
+        },
+        {
+          "viseme": "E",
+          "start": 3.87,
+          "end": 4.01
+        },
+        {
+          "viseme": "L",
+          "start": 4.01,
+          "end": 4.077
+        },
+        {
+          "viseme": "AI",
+          "start": 4.077,
+          "end": 4.143
+        },
+        {
+          "viseme": "E",
+          "start": 4.143,
+          "end": 4.21
+        },
+        {
+          "viseme": "L",
+          "start": 4.21,
+          "end": 4.31
+        },
+        {
+          "viseme": "E",
+          "start": 4.31,
+          "end": 4.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.41,
+          "end": 4.45
+        },
+        {
+          "viseme": "U",
+          "start": 4.45,
+          "end": 4.49
+        },
+        {
+          "viseme": "L",
+          "start": 4.49,
+          "end": 4.53
+        },
+        {
+          "viseme": "E",
+          "start": 4.53,
+          "end": 4.57
+        },
+        {
+          "viseme": "L",
+          "start": 4.57,
+          "end": 4.61
+        }
+      ],
+      "segments": [
+        {
+          "text": "Babe, a fries taste better when they're yours.",
+          "start": 0.0,
+          "end": 2.24,
+          "global_start": 9.89,
+          "global_end": 12.13
+        },
+        {
+          "text": "Subscribe before she takes the burger.",
+          "start": 3.18,
+          "end": 4.66,
+          "global_start": 13.07,
+          "global_end": 14.55
+        }
+      ],
+      "words": [
+        {
+          "word": "Babe,",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 9.89,
+          "global_end": 10.11
+        },
+        {
+          "word": "a",
+          "start": 0.54,
+          "end": 0.7,
+          "global_start": 10.43,
+          "global_end": 10.59
+        },
+        {
+          "word": "fries",
+          "start": 0.7,
+          "end": 0.9,
+          "global_start": 10.59,
+          "global_end": 10.79
+        },
+        {
+          "word": "taste",
+          "start": 0.9,
+          "end": 1.28,
+          "global_start": 10.79,
+          "global_end": 11.17
+        },
+        {
+          "word": "better",
+          "start": 1.28,
+          "end": 1.68,
+          "global_start": 11.17,
+          "global_end": 11.57
+        },
+        {
+          "word": "when",
+          "start": 1.68,
+          "end": 1.86,
+          "global_start": 11.57,
+          "global_end": 11.75
+        },
+        {
+          "word": "they're",
+          "start": 1.86,
+          "end": 2.02,
+          "global_start": 11.75,
+          "global_end": 11.91
+        },
+        {
+          "word": "yours.",
+          "start": 2.02,
+          "end": 2.24,
+          "global_start": 11.91,
+          "global_end": 12.13
+        },
+        {
+          "word": "Subscribe",
+          "start": 3.18,
+          "end": 3.19,
+          "global_start": 13.07,
+          "global_end": 13.08
+        },
+        {
+          "word": "before",
+          "start": 3.18,
+          "end": 3.78,
+          "global_start": 13.07,
+          "global_end": 13.67
+        },
+        {
+          "word": "she",
+          "start": 3.78,
+          "end": 4.06,
+          "global_start": 13.67,
+          "global_end": 13.95
+        },
+        {
+          "word": "takes",
+          "start": 4.06,
+          "end": 4.26,
+          "global_start": 13.95,
+          "global_end": 14.15
+        },
+        {
+          "word": "the",
+          "start": 4.26,
+          "end": 4.46,
+          "global_start": 14.15,
+          "global_end": 14.35
+        },
+        {
+          "word": "burger.",
+          "start": 4.46,
+          "end": 4.66,
+          "global_start": 14.35,
+          "global_end": 14.55
+        }
+      ]
+    }
+  ]
+}

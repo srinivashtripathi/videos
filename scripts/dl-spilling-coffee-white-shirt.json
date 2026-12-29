@@ -1,0 +1,265 @@
+{
+  "video_id": "dl-spilling-coffee-white-shirt",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "lang": "en",
+  "topic": "Why Hot Coffee Only Targets Clean White Shirts",
+  "category": "kitchen_fails",
+  "target_duration_sec": 22,
+  "created_at": "2026-12-29T21:27:14.497Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 4,
+    "verified_count": 4,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "sam_sarcastic",
+      "role": "Sleep-Deprived Everyman",
+      "wardrobe": "Backward cap and subtle hoodie collar",
+      "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink"
+    },
+    {
+      "cast_id": "maya_spouse",
+      "role": "Zero-Patience Partner",
+      "wardrobe": "Ponytail bow and crisp collar",
+      "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "beat_role": "silhouette_hook",
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "maya_spouse",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "smug",
+      "listener_mood": "side_eye",
+      "action_choreography": "sneak_tiptoe",
+      "camera_mode": "silhouette_enter",
+      "silhouette": true,
+      "room": "dining_table",
+      "prop": "burger_box",
+      "exact_props": [
+        "burger_box",
+        "fries_tray"
+      ],
+      "title": "Stealing One Fry Turns Into War",
+      "tagged_text": "[CAM:silhouette_enter] [SILHOUETTE:true] [MOOD:smug] Babe, you sure you don't want fries? I'm ordering right now.",
+      "spoken_text": "Babe, you sure you don't want fries? I'm ordering right now.",
+      "display_text": "Babe, you sure you don't want fries? I'm ordering right now.",
+      "narration": "Babe, you sure you don't want fries? I'm ordering right now.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.5,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "beat_role": "banter_escalation",
+      "speaker_id": "maya_spouse",
+      "listener_id": "sam_sarcastic",
+      "speaker": "maya_spouse",
+      "speaker_mood": "deadpan",
+      "listener_mood": "focused",
+      "action_choreography": "point_roast",
+      "camera_mode": "ots_speaker_r",
+      "silhouette": false,
+      "room": "dining_table",
+      "prop": "burger_box",
+      "exact_props": [
+        "burger_box",
+        "fries_tray",
+        "hot_sauce"
+      ],
+      "title": "Stealing One Fry Turns Into War",
+      "tagged_text": "[CAM:ots_speaker_r] [ACTION:point_roast] [MOOD:deadpan] I'm totally full! Just get your own tray and leave me out.",
+      "spoken_text": "I'm totally full! Just get your own tray and leave me out.",
+      "display_text": "I'm totally full! Just get your own tray and leave me out.",
+      "narration": "I'm totally full! Just get your own tray and leave me out.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "deadpan",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.5,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "beat_role": "snap_cut_twist",
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "maya_spouse",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "shock",
+      "listener_mood": "evil_scheme",
+      "action_choreography": "jaw_drop_freeze",
+      "camera_mode": "snap_reaction_cu",
+      "silhouette": false,
+      "room": "dining_table",
+      "prop": "fries_tray",
+      "exact_props": [
+        "fries_tray",
+        "burger_box",
+        "hot_sauce"
+      ],
+      "title": "Stealing One Fry Turns Into War",
+      "tagged_text": "[CAM:snap_reaction_cu] [PAUSE:0.30] [MOOD:shock] Wait—why is half my tray already missing?!",
+      "spoken_text": "Wait—why is half my tray already missing?!",
+      "display_text": "Wait—why is half my tray already missing?!",
+      "narration": "Wait—why is half my tray already missing?!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.5,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "beat_role": "worms_eye_payoff",
+      "speaker_id": "maya_spouse",
+      "listener_id": "sam_sarcastic",
+      "speaker": "maya_spouse",
+      "speaker_mood": "evil_scheme",
+      "listener_mood": "panic",
+      "action_choreography": "dramatic_sprinkle",
+      "camera_mode": "worms_eye_twist",
+      "silhouette": false,
+      "room": "dining_table",
+      "prop": "fries_tray",
+      "exact_props": [
+        "fries_tray",
+        "hot_sauce",
+        "burger_box"
+      ],
+      "title": "Stealing One Fry Turns Into War",
+      "tagged_text": "[CAM:worms_eye_twist] [ACTION:dramatic_sprinkle] [MOOD:evil_scheme] Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+      "spoken_text": "Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+      "display_text": "Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+      "narration": "Babe, our fries taste better when they're yours. Subscribe before she takes the burger!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "dramatic_sprinkle",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "evil_scheme",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.5,
+      "lang": "en",
+      "voice_id": "am_michael"
+    }
+  ]
+}
