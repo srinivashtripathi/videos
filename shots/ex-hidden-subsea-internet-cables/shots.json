@@ -1,0 +1,843 @@
+{
+  "video_id": "ex-hidden-subsea-internet-cables",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Hook Nobody Expects \u2014 1.4 million \u2014 Your satellite dream is a myth\u2014almost every text, video, and bank transfer shoots as laser pulses through garden-hose cables past sharks",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 9.947,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "THE HOOK NOBODY",
+        "1.4 MILLION"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "bright_curiosity",
+        "primary_setting": "solar_system",
+        "palette": {
+          "bgTop": "#080d24",
+          "bgBottom": "#162447",
+          "accent": "#fbbf24",
+          "secondary": "#38bdf8",
+          "highlight": "#fef08a",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 6,
+        "hook_banner": "THE HOOK NOBODY EXPECTS",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Your satellite dream is a myth\u2014almost every",
+            "start_frac": 0.0,
+            "end_frac": 0.279,
+            "setting": "solar_system",
+            "palette": {
+              "bgTop": "#080d24",
+              "bgBottom": "#162447",
+              "accent": "#fbbf24",
+              "secondary": "#38bdf8",
+              "highlight": "#fef08a",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "satellite",
+            "vfx": "energy_pulse",
+            "camera_mode": "wide",
+            "transition": "whip_pan",
+            "headline_tag": "SATELLITE DREAM MYTH",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "text, video, and bank transfer shoots as",
+            "start_frac": 0.278,
+            "end_frac": 0.603,
+            "setting": "world_map_geo",
+            "palette": {
+              "bgTop": "#0b1e33",
+              "bgBottom": "#163b5c",
+              "accent": "#38bdf8",
+              "secondary": "#fbbf24",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "earth_globe",
+            "vfx": "data_stream",
+            "camera_mode": "pan_rl",
+            "transition": "zoom_through",
+            "headline_tag": "TEXT VIDEO BANK",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "laser pulses through garden-hose cables past sharks.",
+            "start_frac": 0.644,
+            "end_frac": 1.0,
+            "setting": "subsea_cable_floor",
+            "palette": {
+              "bgTop": "#031020",
+              "bgBottom": "#062b47",
+              "accent": "#38bdf8",
+              "secondary": "#22d3ee",
+              "highlight": "#fde047",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "data_stream",
+            "camera_mode": "high_overview",
+            "transition": "flash_cut",
+            "headline_tag": "LASER PULSES THROUGH",
+            "stat_callout": "1.4 MILLION",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "comedy_blueprint": {},
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The Hook Nobody Expects \u2014 1.4 million \u2014 Your satellite dream is a myth\u2014almost every text, video, and bank transfer shoots as laser pulses through garden-hose cables past sharks. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of The Hook Nobody Expects \u2014 1.4 million \u2014 Your satellite dream is a myth\u2014almost every text, video, and bank transfer shoots as laser pulses through garden-hose cables past sharks. Subjects: Exhausted 3D Stickman wearing Minimalist charcoal-ink 3D stick figure with oversized tired eyes (3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of What Actually Triggers It \u2014 Step 1 Trigger \u2014 Look closely at the moment it begins",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 10.075,
+      "rig_type": "subsea_cable",
+      "key_labels": [
+        "WHAT ACTUALLY TRIGGERS",
+        "STEP 1 TRIGGER"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "bright_curiosity",
+        "primary_setting": "quantum_lab",
+        "palette": {
+          "bgTop": "#0a1628",
+          "bgBottom": "#0f2e42",
+          "accent": "#2dd4bf",
+          "secondary": "#38bdf8",
+          "highlight": "#fde047",
+          "ink": "#f0fdfa"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Look closely at the moment it begins.",
+            "start_frac": 0.0,
+            "end_frac": 0.182,
+            "setting": "quantum_lab",
+            "palette": {
+              "bgTop": "#0a1628",
+              "bgBottom": "#0f2e42",
+              "accent": "#2dd4bf",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#f0fdfa"
+            },
+            "hero_icon": "wave_spectrum",
+            "vfx": "glow_rays",
+            "camera_mode": "pan_lr",
+            "transition": "zoom_through",
+            "headline_tag": "LOOK CLOSELY MOMENT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "TeleGeography Submarine Cable Map.",
+            "start_frac": 0.29,
+            "end_frac": 0.43,
+            "setting": "subsea_cable_floor",
+            "palette": {
+              "bgTop": "#031020",
+              "bgBottom": "#062b47",
+              "accent": "#38bdf8",
+              "secondary": "#22d3ee",
+              "highlight": "#fde047",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "data_stream",
+            "camera_mode": "low_heroic",
+            "transition": "flash_cut",
+            "headline_tag": "TELEGEOGRAPHY",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "That single chain reaction kicks off faster than your brain expects.",
+            "start_frac": 0.43,
+            "end_frac": 1.0,
+            "setting": "human_brain_neural",
+            "palette": {
+              "bgTop": "#140a29",
+              "bgBottom": "#2e1065",
+              "accent": "#e879f9",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#faf5ff"
+            },
+            "hero_icon": "brain",
+            "vfx": "energy_pulse",
+            "camera_mode": "wide",
+            "transition": "iris_pop",
+            "headline_tag": "SINGLE CHAIN REACTION",
+            "stat_callout": "STEP 1 TRIGGER",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "comedy_blueprint": {},
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: What Actually Triggers It \u2014 Step 1 Trigger \u2014 Look closely at the moment it begins. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of What Actually Triggers It \u2014 Step 1 Trigger \u2014 Look closely at the moment it begins. Subjects: Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Here Is the Wild Part \u2014 Stage 2 Mechanism \u2014 Here is the wild part most people miss about How 99% of the Internet Travels Under the Ocean Floor",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 15.963,
+      "rig_type": "deep_sea_trench",
+      "key_labels": [
+        "HERE IS THE",
+        "STAGE 2 MECHANISM"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "bright_curiosity",
+        "primary_setting": "cosmos_nebula",
+        "palette": {
+          "bgTop": "#070b22",
+          "bgBottom": "#1e1240",
+          "accent": "#38bdf8",
+          "secondary": "#c084fc",
+          "highlight": "#fde047",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Here is the wild part most people miss about",
+            "start_frac": 0.0,
+            "end_frac": 0.178,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "earth_globe",
+            "vfx": "energy_pulse",
+            "camera_mode": "dutch_shock",
+            "transition": "flash_cut",
+            "headline_tag": "WILD PART PEOPLE",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "How 99% of the Internet Travels Under the Ocean",
+            "start_frac": 0.178,
+            "end_frac": 0.395,
+            "setting": "subsea_cable_floor",
+            "palette": {
+              "bgTop": "#031020",
+              "bgBottom": "#062b47",
+              "accent": "#38bdf8",
+              "secondary": "#22d3ee",
+              "highlight": "#fde047",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "data_stream",
+            "camera_mode": "macro_insert",
+            "transition": "iris_pop",
+            "headline_tag": "99% INTERNET TRAVELS",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "Floor. Once those physical or chemical forces interact, ordinary",
+            "start_frac": 0.395,
+            "end_frac": 0.687,
+            "setting": "quantum_lab",
+            "palette": {
+              "bgTop": "#0a1628",
+              "bgBottom": "#0f2e42",
+              "accent": "#2dd4bf",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#f0fdfa"
+            },
+            "hero_icon": "scale_balance",
+            "vfx": "energy_pulse",
+            "camera_mode": "pan_lr",
+            "transition": "slide_wipe",
+            "headline_tag": "FLOOR ONCE PHYSICAL",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "everyday conditions turn into a measurable high-speed reaction.",
+            "start_frac": 0.753,
+            "end_frac": 1.0,
+            "setting": "tech_datacenter",
+            "palette": {
+              "bgTop": "#060d1f",
+              "bgBottom": "#0c2340",
+              "accent": "#22d3ee",
+              "secondary": "#6366f1",
+              "highlight": "#fde047",
+              "ink": "#ecfeff"
+            },
+            "hero_icon": "chip_cpu",
+            "vfx": "data_stream",
+            "camera_mode": "low_heroic",
+            "transition": "whip_pan",
+            "headline_tag": "EVERYDAY CONDITIONS",
+            "stat_callout": "STAGE 2 MECHANISM",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "comedy_blueprint": {},
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Here Is the Wild Part \u2014 Stage 2 Mechanism \u2014 Here is the wild part most people miss about How 99% of the Internet Travels Under the Ocean Floor. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Here Is the Wild Part \u2014 Stage 2 Mechanism \u2014 Here is the wild part most people miss about How 99% of the Internet Travels Under the Ocean Floor. Subjects: Exhausted 3D Stickman wearing Minimalist charcoal-ink 3D stick figure with oversized tired eyes (3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The Hidden Mechanism \u2014 Stage 3 Evidence \u2014 Break it down layer by layer and every piece follows strict real-world rules",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 16.539,
+      "rig_type": "mechanical_gears",
+      "key_labels": [
+        "THE HIDDEN MECHANISM",
+        "STAGE 3 EVIDENCE"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "bright_curiosity",
+        "primary_setting": "historical_archive",
+        "palette": {
+          "bgTop": "#1f1812",
+          "bgBottom": "#4a3728",
+          "accent": "#e6b86a",
+          "secondary": "#c9a675",
+          "highlight": "#fef3c7",
+          "ink": "#faf6ef"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Break it down layer by layer and",
+            "start_frac": 0.0,
+            "end_frac": 0.131,
+            "setting": "historical_archive",
+            "palette": {
+              "bgTop": "#1f1812",
+              "bgBottom": "#4a3728",
+              "accent": "#e6b86a",
+              "secondary": "#c9a675",
+              "highlight": "#fef3c7",
+              "ink": "#faf6ef"
+            },
+            "hero_icon": "gears",
+            "vfx": "sparks",
+            "camera_mode": "high_overview",
+            "transition": "iris_pop",
+            "headline_tag": "BREAK DOWN LAYER",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "every piece follows strict real-world rules. ~550+",
+            "start_frac": 0.131,
+            "end_frac": 0.32,
+            "setting": "historical_archive",
+            "palette": {
+              "bgTop": "#1f1812",
+              "bgBottom": "#4a3728",
+              "accent": "#e6b86a",
+              "secondary": "#c9a675",
+              "highlight": "#fef3c7",
+              "ink": "#faf6ef"
+            },
+            "hero_icon": "airplane_wing",
+            "vfx": "sparks",
+            "camera_mode": "push_zoom",
+            "transition": "slide_wipe",
+            "headline_tag": "PIECE FOLLOWS STRICT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "active cables spanning 1.4 million km carrying",
+            "start_frac": 0.353,
+            "end_frac": 0.548,
+            "setting": "subsea_cable_floor",
+            "palette": {
+              "bgTop": "#031020",
+              "bgBottom": "#062b47",
+              "accent": "#38bdf8",
+              "secondary": "#22d3ee",
+              "highlight": "#fde047",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "data_stream",
+            "camera_mode": "dutch_shock",
+            "transition": "whip_pan",
+            "headline_tag": "ACTIVE CABLES SPANNING",
+            "stat_callout": "1.4 MILLION",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "~98-99% of intercontinental data..",
+            "start_frac": 0.548,
+            "end_frac": 1.0,
+            "setting": "subsea_cable_floor",
+            "palette": {
+              "bgTop": "#031020",
+              "bgBottom": "#062b47",
+              "accent": "#38bdf8",
+              "secondary": "#22d3ee",
+              "highlight": "#fde047",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "sound_wave",
+            "vfx": "data_stream",
+            "camera_mode": "macro_insert",
+            "transition": "zoom_through",
+            "headline_tag": "99% INTERCONTINENTAL",
+            "stat_callout": "STAGE 3 EVIDENCE",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "comedy_blueprint": {},
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: The Hidden Mechanism \u2014 Stage 3 Evidence \u2014 Break it down layer by layer and every piece follows strict real-world rules. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of The Hidden Mechanism \u2014 Stage 3 Evidence \u2014 Break it down layer by layer and every piece follows strict real-world rules. Subjects: Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "deadpan_stickman",
+          "role": "Exhausted 3D Stickman",
+          "wardrobe": "Minimalist charcoal-ink 3D stick figure with oversized tired eyes",
+          "appearance": "3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why It Matters Everyday \u2014 Stage 4 Impact \u2014 Once you know the real explanation behind How 99% of the Internet Travels Under the Ocean Floor, you start noticing the exact same principle",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 15.664,
+      "rig_type": "deep_sea_trench",
+      "key_labels": [
+        "WHY IT MATTERS",
+        "STAGE 4 IMPACT"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "bright_curiosity",
+        "primary_setting": "atmosphere_sky",
+        "palette": {
+          "bgTop": "#0c4a8a",
+          "bgBottom": "#38bdf8",
+          "accent": "#fde047",
+          "secondary": "#ffffff",
+          "highlight": "#fef9c3",
+          "ink": "#ffffff"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 4,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Once you know the real explanation behind How 99%",
+            "start_frac": 0.0,
+            "end_frac": 0.205,
+            "setting": "atmosphere_sky",
+            "palette": {
+              "bgTop": "#0c4a8a",
+              "bgBottom": "#38bdf8",
+              "accent": "#fde047",
+              "secondary": "#ffffff",
+              "highlight": "#fef9c3",
+              "ink": "#ffffff"
+            },
+            "hero_icon": "scale_balance",
+            "vfx": "star_twinkle",
+            "camera_mode": "wide",
+            "transition": "slide_wipe",
+            "headline_tag": "ONCE KNOW REAL",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "of the Internet Travels Under the Ocean Floor, you",
+            "start_frac": 0.205,
+            "end_frac": 0.408,
+            "setting": "subsea_cable_floor",
+            "palette": {
+              "bgTop": "#031020",
+              "bgBottom": "#062b47",
+              "accent": "#38bdf8",
+              "secondary": "#22d3ee",
+              "highlight": "#fde047",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "data_stream",
+            "camera_mode": "pan_rl",
+            "transition": "whip_pan",
+            "headline_tag": "INTERNET TRAVELS UNDER",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "start noticing the exact same principle everywhere around you\u2014from",
+            "start_frac": 0.453,
+            "end_frac": 0.689,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "telescope",
+            "vfx": "star_twinkle",
+            "camera_mode": "high_overview",
+            "transition": "zoom_through",
+            "headline_tag": "START NOTICING EXACT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "ordinary kitchens and skies to extreme environments.",
+            "start_frac": 0.689,
+            "end_frac": 1.0,
+            "setting": "kitchen_everyday",
+            "palette": {
+              "bgTop": "#3b2314",
+              "bgBottom": "#7c4724",
+              "accent": "#fb923c",
+              "secondary": "#fde047",
+              "highlight": "#fef3c7",
+              "ink": "#fffbeb"
+            },
+            "hero_icon": "onion_tears",
+            "vfx": "bubbles",
+            "camera_mode": "push_zoom",
+            "transition": "flash_cut",
+            "headline_tag": "ORDINARY KITCHENS",
+            "stat_callout": "STAGE 4 IMPACT",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "comedy_blueprint": {},
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Why It Matters Everyday \u2014 Stage 4 Impact \u2014 Once you know the real explanation behind How 99% of the Internet Travels Under the Ocean Floor, you start noticing the exact same principle. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why It Matters Everyday \u2014 Stage 4 Impact \u2014 Once you know the real explanation behind How 99% of the Internet Travels Under the Ocean Floor, you start noticing the exact same principle. Subjects: Exhausted 3D Stickman wearing Minimalist charcoal-ink 3D stick figure with oversized tired eyes (3D articulated stickman sketch character holding an iced coffee and staring blankly, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "smug_stickman",
+          "role": "Optimistic Overlord Stickman",
+          "wardrobe": "3D stick figure with tiny crooked tie and relentless smile",
+          "appearance": "3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of The Takeaway and Next Question \u2014 90-Sec Takeaway \u2014 So the next time you encounter How 99% of the Internet Travels Under the Ocean Floor, remember what is actually happening beneath the surfac",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 17.008,
+      "rig_type": "deep_sea_trench",
+      "key_labels": [
+        "THE TAKEAWAY AND",
+        "90-SEC TAKEAWAY"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "bright_curiosity",
+        "primary_setting": "subsea_cable_floor",
+        "palette": {
+          "bgTop": "#031020",
+          "bgBottom": "#062b47",
+          "accent": "#38bdf8",
+          "secondary": "#22d3ee",
+          "highlight": "#fde047",
+          "ink": "#f0f9ff"
+        },
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 5,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "So the next time you encounter How 99% of the Internet",
+            "start_frac": 0.0,
+            "end_frac": 0.205,
+            "setting": "subsea_cable_floor",
+            "palette": {
+              "bgTop": "#031020",
+              "bgBottom": "#062b47",
+              "accent": "#38bdf8",
+              "secondary": "#22d3ee",
+              "highlight": "#fde047",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "data_stream",
+            "camera_mode": "pan_lr",
+            "transition": "whip_pan",
+            "headline_tag": "NEXT TIME ENCOUNTER",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "Travels Under the Ocean Floor, remember what is actually happening beneath",
+            "start_frac": 0.205,
+            "end_frac": 0.468,
+            "setting": "deep_ocean_abyss",
+            "palette": {
+              "bgTop": "#031326",
+              "bgBottom": "#073452",
+              "accent": "#22d3ee",
+              "secondary": "#f97316",
+              "highlight": "#fde047",
+              "ink": "#ecfeff"
+            },
+            "hero_icon": "shield",
+            "vfx": "bubbles",
+            "camera_mode": "low_heroic",
+            "transition": "zoom_through",
+            "headline_tag": "TRAVELS UNDER OCEAN",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "the surface. Subscribe for daily mind-blowing explainers\u2014and tell us in the",
+            "start_frac": 0.468,
+            "end_frac": 0.807,
+            "setting": "aerospace_runway",
+            "palette": {
+              "bgTop": "#0f2042",
+              "bgBottom": "#3b82b6",
+              "accent": "#f97316",
+              "secondary": "#7dd3fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "airplane_wing",
+            "vfx": "speed_lines",
+            "camera_mode": "wide",
+            "transition": "flash_cut",
+            "headline_tag": "SURFACE SUBSCRIBE",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "comments which mystery we should break down next!",
+            "start_frac": 0.807,
+            "end_frac": 1.0,
+            "setting": "world_map_geo",
+            "palette": {
+              "bgTop": "#0b1e33",
+              "bgBottom": "#163b5c",
+              "accent": "#38bdf8",
+              "secondary": "#fbbf24",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "clock_time",
+            "vfx": "floating_formulas",
+            "camera_mode": "pan_rl",
+            "transition": "iris_pop",
+            "headline_tag": "COMMENTS WHICH MYSTERY",
+            "stat_callout": "90-SEC TAKEAWAY",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "comedy_blueprint": {},
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: The Takeaway and Next Question \u2014 90-Sec Takeaway \u2014 So the next time you encounter How 99% of the Internet Travels Under the Ocean Floor, remember what is actually happening beneath the surfac. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of The Takeaway and Next Question \u2014 90-Sec Takeaway \u2014 So the next time you encounter How 99% of the Internet Travels Under the Ocean Floor, remember what is actually happening beneath the surfac. Subjects: Optimistic Overlord Stickman wearing 3D stick figure with tiny crooked tie and relentless smile (3D stickman sketch character pointing at pointless pie charts, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "video_id": "ex-hidden-subsea-internet-cables",
+  "checked_at": "2026-12-29T19:46:21Z",
+  "aspect_ratio": "9:16",
+  "target_resolution": "1080x1920",
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/graded/scene_1.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.9583,
+      "expected_duration_sec": 9.947,
+      "duration_diff_sec": 0.0113,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/graded/scene_2.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.083,
+      "expected_duration_sec": 10.075,
+      "duration_diff_sec": 0.008,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/graded/scene_3.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 15.9583,
+      "expected_duration_sec": 15.963,
+      "duration_diff_sec": 0.0047,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/graded/scene_4.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 16.5417,
+      "expected_duration_sec": 16.539,
+      "duration_diff_sec": 0.0027,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/graded/scene_5.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 15.6667,
+      "expected_duration_sec": 15.664,
+      "duration_diff_sec": 0.0027,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/graded/scene_6.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 17.0,
+      "expected_duration_sec": 17.008,
+      "duration_diff_sec": 0.008,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/final.mp4",
+    "duration_sec": 85.208,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": "9:16",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 85.196,
+    "duration_diff_sec": 0.012,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -19.2,
+      "max_volume_db": -3.8,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [],
+    "shots_audited": 6
+  },
+  "render_backends": {
+    "scene_1": "remotion_dynamic_explainer_dynamic:solar_system",
+    "scene_2": "remotion_dynamic_explainer_dynamic:quantum_lab",
+    "scene_3": "remotion_dynamic_explainer_dynamic:cosmos_nebula",
+    "scene_4": "remotion_dynamic_explainer_dynamic:historical_archive",
+    "scene_5": "remotion_dynamic_explainer_dynamic:atmosphere_sky",
+    "scene_6": "remotion_dynamic_explainer_dynamic:subsea_cable_floor"
+  },
+  "captions": {
+    "cue_count": 32,
+    "path": "/home/runner/work/videos/videos/renders/ex-hidden-subsea-internet-cables/captions.srt"
+  }
+}
