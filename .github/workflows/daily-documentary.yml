@@ -1,4 +1,4 @@
-name: Twice-Daily Viral Explainer Shorts Pipeline
+name: Twice-Daily Stickman Comedy (Bloodshot Physics) Shorts Pipeline
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       category:
-        description: "Niche category (hidden_facts, everyday_science, scientific_facts, space_facts, psychology_mind, world_facts, ancient_civilizations, world_history, tech_future, geopolitical_facts)"
+        description: "Niche category (morning_chaos, kitchen_fails, commute_struggles, home_chores, shopping_money, work_school_life)"
         required: false
         default: ""
       topic:

@@ -13,6 +13,12 @@ import re
 from typing import Any
 
 NICHE_HASHTAGS: dict[str, list[str]] = {
+    "morning_chaos": ["#Stickman", "#Relatable", "#MorningHumor", "#ComedyShorts"],
+    "kitchen_fails": ["#Stickman", "#CookingFails", "#Relatable", "#ComedyShorts"],
+    "commute_struggles": ["#Stickman", "#CommuteLife", "#Relatable", "#FunnyShorts"],
+    "home_chores": ["#Stickman", "#Adulting", "#Relatable", "#ComedyShorts"],
+    "shopping_money": ["#Stickman", "#ShoppingHumor", "#Relatable", "#FunnyShorts"],
+    "work_school_life": ["#Stickman", "#WorkHumor", "#Relatable", "#ComedyShorts"],
     "hidden_facts": ["#DidYouKnow", "#HiddenFacts", "#MindBlown"],
     "everyday_science": ["#EverydayScience", "#ScienceExplained", "#DidYouKnow"],
     "scientific_facts": ["#ScienceFacts", "#Physics", "#MindBlown"],
@@ -31,6 +37,12 @@ NICHE_HASHTAGS: dict[str, list[str]] = {
 }
 
 NICHE_TAGS: dict[str, list[str]] = {
+    "morning_chaos": ["stickman comedy", "morning fails", "relatable shorts", "funny stick figure"],
+    "kitchen_fails": ["stickman comedy", "kitchen fails", "cooking humor", "funny animation"],
+    "commute_struggles": ["stickman comedy", "commute struggles", "relatable comedy", "funny shorts"],
+    "home_chores": ["stickman comedy", "daily life fails", "relatable humor", "stick figure animation"],
+    "shopping_money": ["stickman comedy", "shopping humor", "relatable shorts", "funny animation"],
+    "work_school_life": ["stickman comedy", "office humor", "school humor", "relatable shorts"],
     "hidden_facts": ["unknown facts", "hidden facts", "things you didnt know", "mind blowing facts"],
     "everyday_science": ["everyday science", "science explained", "how things work", "physics in real life"],
     "scientific_facts": ["science facts", "physics explained", "scientific discoveries", "stem explainer"],
@@ -54,6 +66,12 @@ STOP_WORDS = {
 }
 
 PINNED_COMMENT_TEMPLATES: dict[str, str] = {
+    "morning_chaos": "Be honest—how many times have you hit snooze this week? Comment your record! 😂👇",
+    "kitchen_fails": "Which kitchen fail has personally victimized you the hardest? Tell us below! 😭👇",
+    "commute_struggles": "Have you ever missed a bus by 2 seconds while the driver watched? Drop your story! 👇",
+    "home_chores": "One-trip grocery rule: brave hero or future chiropractor visit? Vote below! 👇",
+    "shopping_money": "What's the dumbest thing you bought just to unlock 'free shipping'? Confess below! 😂👇",
+    "work_school_life": "Rate your worst accidental unmute / printer jam disaster from 1 to 10! 👇",
     "hidden_facts": "Which of these facts shocked you the most? Drop your guess for tomorrow's explainer below! 👇",
     "everyday_science": "Be honest—did school teach you the myth or the real answer? Comment below! 👇",
     "scientific_facts": "What everyday science mystery should we break down next? Top comment gets made into a video! 👇",

@@ -23,6 +23,12 @@ const EPISODES_DIR = path.join(ROOT, 'episodes');
 const HISTORY_PATH = path.join(EPISODES_DIR, 'history.json');
 
 const ALLOWED_CATEGORIES = [
+  'morning_chaos',
+  'kitchen_fails',
+  'commute_struggles',
+  'home_chores',
+  'shopping_money',
+  'work_school_life',
   'hidden_facts',
   'everyday_science',
   'scientific_facts',
@@ -41,6 +47,36 @@ const ALLOWED_CATEGORIES = [
 ];
 
 const CATEGORY_SEARCH_MAP = {
+  morning_chaos: {
+    label: 'Morning & Alarm Chaos',
+    queries: ['stickman comedy morning routine shorts', 'relatable alarm clock animation funny'],
+    keywords: ['alarm', 'snooze', 'bed', 'phone', 'shower', 'morning', 'wake up'],
+  },
+  kitchen_fails: {
+    label: 'Kitchen & Cooking Fails',
+    queries: ['stickman cooking fail animation shorts', 'dropped toast funny stick figure'],
+    keywords: ['toast', 'butter', 'microwave', 'soup', 'coffee', 'spill', 'kitchen', 'spoon'],
+  },
+  commute_struggles: {
+    label: 'Commute & Traffic Comedy',
+    queries: ['stickman commute funny animation shorts', 'missing the bus funny stick figure'],
+    keywords: ['bus', 'umbrella', 'rain', 'elevator', 'door', 'jog', 'commute'],
+  },
+  home_chores: {
+    label: 'Home Chores & Roommates',
+    queries: ['stickman funny chores animation shorts', 'one trip grocery bags stick figure'],
+    keywords: ['grocery', 'pinky toe', 'bedsheet', 'sock', 'cables', 'laundry', 'chores'],
+  },
+  shopping_money: {
+    label: 'Shopping & Wallet Comedy',
+    queries: ['stickman shopping funny animation shorts', 'self checkout funny animation'],
+    keywords: ['checkout', 'banana', 'store', 'milk', 'shipping', 'wallet', 'shopping'],
+  },
+  work_school_life: {
+    label: 'Work, School & Daily Life',
+    queries: ['stickman office school funny shorts', 'mute button fail animation funny'],
+    keywords: ['mute', 'mic', 'printer', 'usb', 'chair', 'squeak', 'office', 'meeting'],
+  },
   hidden_facts: {
     label: 'Unknown & Hidden Facts',
     queries: [

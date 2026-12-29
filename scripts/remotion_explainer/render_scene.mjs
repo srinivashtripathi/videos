@@ -47,6 +47,7 @@ async function main() {
     words: Array.isArray(shot.words) ? shot.words : [],
     customSvg: shot.custom_svg || '',
     visualBlueprint: shot.visual_blueprint || null,
+    comedyBlueprint: shot.comedy_blueprint || null,
     width,
     height,
   };

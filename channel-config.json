@@ -1,7 +1,7 @@
 {
-  "channelName": "Curious Mind Explainers",
-  "mode": "dynamic-explainer-shorts",
-  "visualStyle": "dynamic-llm-explainer-motion-graphics",
+  "channelName": "Daily Stickman Comedy",
+  "mode": "daily-life-stickman-comedy",
+  "visualStyle": "bloodshot-physics-stickman-daily-comedy",
   "defaultLanguage": "en",
   "defaultAspectRatio": "9:16",
   "supportedAspectRatios": [
@@ -9,67 +9,43 @@
     "16:9"
   ],
   "allowedCategories": [
-    "hidden_facts",
-    "everyday_science",
-    "scientific_facts",
-    "space_facts",
-    "psychology_mind",
-    "world_facts",
-    "ancient_civilizations",
-    "world_history",
-    "tech_future",
-    "geopolitical_facts"
+    "morning_chaos",
+    "kitchen_fails",
+    "commute_struggles",
+    "home_chores",
+    "shopping_money",
+    "work_school_life"
   ],
   "categories": {
-    "hidden_facts": {
-      "label": "Unknown & Hidden Facts",
+    "morning_chaos": {
+      "label": "Morning & Alarm Chaos",
       "neutralityRequired": false,
-      "youtubeCategoryId": "27"
+      "youtubeCategoryId": "23"
     },
-    "everyday_science": {
-      "label": "Everyday Science",
+    "kitchen_fails": {
+      "label": "Kitchen & Cooking Fails",
       "neutralityRequired": false,
-      "youtubeCategoryId": "28"
+      "youtubeCategoryId": "23"
     },
-    "scientific_facts": {
-      "label": "Science & Physics",
+    "commute_struggles": {
+      "label": "Commute & Traffic Comedy",
       "neutralityRequired": false,
-      "youtubeCategoryId": "28"
+      "youtubeCategoryId": "23"
     },
-    "space_facts": {
-      "label": "Space & Cosmos",
+    "home_chores": {
+      "label": "Home Chores & Roommates",
       "neutralityRequired": false,
-      "youtubeCategoryId": "28"
+      "youtubeCategoryId": "23"
     },
-    "psychology_mind": {
-      "label": "Brain & Psychology",
+    "shopping_money": {
+      "label": "Shopping & Wallet Comedy",
       "neutralityRequired": false,
-      "youtubeCategoryId": "27"
+      "youtubeCategoryId": "23"
     },
-    "world_facts": {
-      "label": "World & Nature Facts",
+    "work_school_life": {
+      "label": "Work, School & Daily Life",
       "neutralityRequired": false,
-      "youtubeCategoryId": "27"
-    },
-    "ancient_civilizations": {
-      "label": "Ancient Civilizations",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "27"
-    },
-    "world_history": {
-      "label": "World History",
-      "neutralityRequired": true,
-      "youtubeCategoryId": "27"
-    },
-    "tech_future": {
-      "label": "Tech & How It Works",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "28"
-    },
-    "geopolitical_facts": {
-      "label": "Geopolitics & Systems",
-      "neutralityRequired": true,
-      "youtubeCategoryId": "25"
+      "youtubeCategoryId": "23"
     }
   },
   "formats": {
@@ -96,7 +72,7 @@
     "rotateCategories": true
   },
   "photorealism": {
-    "mode": "dynamic-explainer-shorts",
+    "mode": "daily-life-stickman-comedy",
     "requireMultiAngle": true,
     "noConsecutiveDuplicateCameraAngle": true,
     "requirePhotorealismAudit": false,
@@ -118,13 +94,22 @@
     ]
   },
   "videoGeneration": {
-    "mode": "dynamic-explainer-shorts",
+    "mode": "daily-life-stickman-comedy",
     "providers": [
-      "remotion-dynamic-line-by-line",
-      "qwen-nim-visual-director",
+      "remotion-bloodshot-physics-stickman",
+      "qwen-nim-comedy-director",
       "media-tool-cmd"
     ],
-    "note": "90-second 9:16 explainer Shorts with LLM-directed line-by-line environments, 24 procedural illustrated worlds, 36+ animated vector hero visuals, custom Qwen SVG artwork, Kokoro TTS, faster-whisper word alignment, -14 LUFS broadcast audio mastering, and viral SEO growth packaging."
+    "skillsApplied": [
+      "bloodshot (acting, simulation, lighting, camera, grade)",
+      "animated-drawings (two-bone IK & FK hierarchy)",
+      "animejs (springs, anticipation, overshoot)",
+      "cartoon-stickman-sketch (22 expressions, bold ink)",
+      "krita (warm/cool depth separation)",
+      "libresprite (anticipation & smear timing)",
+      "waifu2x (crisp Lanczos/unsharp line-art upscale)"
+    ],
+    "note": "90-second 9:16 real-physics daily-life stickman comedy Shorts with line-by-line room/character/prop matching, Bloodshot acting & two-bone IK, parabolic gravity/bounce props, contact dust puffs, 3-point lighting, grounded shadows, 12-viseme lip-sync, comedy Foley SFX, -14 LUFS mastering, and viral Shorts SEO."
   },
   "growthSeo": {
     "maxTitleChars": 68,
@@ -142,6 +127,6 @@
     "defaultVoice": "am_michael",
     "masterLufs": -14,
     "moodAdaptiveUnderscore": true,
-    "beatTransitionSfx": true
+    "comedyFoleySfx": true
   }
 }

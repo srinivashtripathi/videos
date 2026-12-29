@@ -24,6 +24,12 @@ const RENDERS_DIR = path.join(ROOT, 'renders');
 const NVIDIA_BASE = 'https://integrate.api.nvidia.com/v1';
 
 const ALLOWED_CATEGORIES = [
+  'morning_chaos',
+  'kitchen_fails',
+  'commute_struggles',
+  'home_chores',
+  'shopping_money',
+  'work_school_life',
   'hidden_facts',
   'everyday_science',
   'scientific_facts',
@@ -42,6 +48,12 @@ const ALLOWED_CATEGORIES = [
 ];
 
 const SARCASM_CATEGORIES = new Set([
+  'morning_chaos',
+  'kitchen_fails',
+  'commute_struggles',
+  'home_chores',
+  'shopping_money',
+  'work_school_life',
   'dark_sarcasm',
   'corporate_satire',
   'modern_life_irony',
@@ -49,7 +61,22 @@ const SARCASM_CATEGORIES = new Set([
   'existential_humor',
 ]);
 
+const DAILY_COMEDY_CATEGORIES = new Set([
+  'morning_chaos',
+  'kitchen_fails',
+  'commute_struggles',
+  'home_chores',
+  'shopping_money',
+  'work_school_life',
+]);
+
 const CATEGORY_META = {
+  morning_chaos: { label: 'Morning & Alarm Chaos', neutralityRequired: false, youtubeCategoryId: '23' },
+  kitchen_fails: { label: 'Kitchen & Cooking Fails', neutralityRequired: false, youtubeCategoryId: '23' },
+  commute_struggles: { label: 'Commute & Traffic Comedy', neutralityRequired: false, youtubeCategoryId: '23' },
+  home_chores: { label: 'Home Chores & Roommates', neutralityRequired: false, youtubeCategoryId: '23' },
+  shopping_money: { label: 'Shopping & Wallet Comedy', neutralityRequired: false, youtubeCategoryId: '23' },
+  work_school_life: { label: 'Work, School & Daily Life', neutralityRequired: false, youtubeCategoryId: '23' },
   hidden_facts: { label: 'Unknown & Hidden Facts', neutralityRequired: false, youtubeCategoryId: '27' },
   everyday_science: { label: 'Everyday Science', neutralityRequired: false, youtubeCategoryId: '28' },
   scientific_facts: { label: 'Science & Physics', neutralityRequired: false, youtubeCategoryId: '28' },
@@ -673,6 +700,67 @@ function buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, n
   const perSceneSec = Math.round((durationSec / numScenes) * 10) / 10;
   const targetWords = Math.max(18, Math.round(perSceneSec * 2.35));
 
+  if (DAILY_COMEDY_CATEGORIES.has(category)) {
+    const dailyBeats = [
+      {
+        title: 'The Completely Normal Start',
+        narration: hook
+          ? trimNarrationToWordBudget(hook, targetWords)
+          : `You think today is finally going to be easy. ${cleanTopic} starts simple—just one tiny move, right before gravity decides to get personally involved.`,
+        metric: 'CONFIDENCE: 100%',
+      },
+      {
+        title: 'Physics Enters The Chat',
+        narration: `You reach out calmly like a movie hero, slip half an inch, and suddenly your arm waves like a windmill while the prop launches straight into low Earth orbit.`,
+        metric: 'GRAVITY: 9.81 m/s²',
+      },
+      {
+        title: 'The Slow-Motion Mistake',
+        narration: `Time slows down. Your eyes track it falling in full 4K, your brain screams catch it, and your hand somehow slaps it twice as hard right toward your own face.`,
+        metric: 'REACTION: 0.9s LATE',
+      },
+      {
+        title: 'The Public Recovery Attempt',
+        narration: `Of course somebody walks in right then. You freeze with a forced smile, pretend that catastrophic mess was intentional, and whisper a tiny prayer to the floor tile.`,
+        metric: 'AURA: -999',
+      },
+      {
+        title: 'Tomorrow We Run It Back',
+        narration: `You clean it up, swear you learned your lesson, and immediately set the exact same trap for tomorrow morning. Subscribe if this has literally happened to you.`,
+        metric: 'AGAIN TOMORROW',
+      },
+    ];
+    const scenes = [];
+    for (let i = 0; i < numScenes; i++) {
+      const beat = dailyBeats[i % dailyBeats.length];
+      scenes.push({
+        scene_id: `scene_${i + 1}`,
+        scene_number: i + 1,
+        title: beat.title,
+        narration: beat.narration,
+        citations: [{
+          claim: `${cleanTopic} — ${beat.title}`,
+          source: 'Daily Stickman Comedy Lab',
+          date_or_metric: beat.metric,
+        }],
+        estimated_duration_sec: perSceneSec,
+        visual_direction: {
+          shot_type: i % 2 === 0 ? 'wide_establishing' : 'close_up',
+          camera_movement: i % 2 === 0 ? 'slow_push_in' : 'pan_right',
+          visual_focus: `Stickman acting out ${beat.title} with real gravity physics and matching daily-life room props`,
+        },
+        lighting_mood: 'bright warm daylight room with 3-point key light and crisp grounded shadows',
+        _isUnverifiedCustomTemplate: false,
+      });
+    }
+    return {
+      source: 'daily_stickman_comedy_writer',
+      character_cast: buildCategoryDefaultCast(category),
+      scenes,
+      seo: buildDefaultSeo(cleanTopic, category, hook),
+    };
+  }
+
   if (isSarcasm) {
     const sarcasmBeats = [
       {
@@ -887,7 +975,14 @@ function buildDefaultSeo(topic, category, hook) {
   const label = CATEGORY_META[category].label;
   const catId = CATEGORY_META[category].youtubeCategoryId;
   const isSarcasm = SARCASM_CATEGORIES.has(category);
+  const isDailyComedy = DAILY_COMEDY_CATEGORIES.has(category);
   const tagMap = {
+    morning_chaos: ['stickman comedy', 'funny animation', 'morning routine', 'relatable comedy', '2d animation', 'shorts'],
+    kitchen_fails: ['stickman comedy', 'cooking fail', 'funny animation', 'kitchen comedy', 'relatable shorts', 'shorts'],
+    commute_struggles: ['stickman comedy', 'commute fail', 'funny animation', 'relatable comedy', 'daily life humor', 'shorts'],
+    home_chores: ['stickman comedy', 'chores fail', 'roommate comedy', 'funny animation', 'relatable humor', 'shorts'],
+    shopping_money: ['stickman comedy', 'grocery fail', 'relatable humor', 'funny animation', 'daily life comedy', 'shorts'],
+    work_school_life: ['stickman comedy', 'work comedy', 'school humor', 'funny animation', 'relatable shorts', 'shorts'],
     hidden_facts: ['hidden facts', 'unknown facts', 'did you know', 'mind blowing facts', 'explainer', 'shorts'],
     everyday_science: ['everyday science', 'science explained', 'how things work', 'physics', 'explainer', 'shorts'],
     psychology_mind: ['psychology facts', 'brain science', 'neuroscience', 'mind blowing facts', 'explainer', 'shorts'],
@@ -905,6 +1000,12 @@ function buildDefaultSeo(topic, category, hook) {
     ancient_civilizations: ['ancient civilizations', 'archaeology documentary', 'ancient engineering', 'bronze age', 'antiquity'],
   };
   const hashMap = {
+    morning_chaos: ['#Shorts', '#StickmanComedy', '#FunnyAnimation', '#MorningFail', '#Relatable'],
+    kitchen_fails: ['#Shorts', '#StickmanComedy', '#FunnyAnimation', '#CookingFail', '#Relatable'],
+    commute_struggles: ['#Shorts', '#StickmanComedy', '#FunnyAnimation', '#CommuteLife', '#Relatable'],
+    home_chores: ['#Shorts', '#StickmanComedy', '#FunnyAnimation', '#DailyLife', '#Relatable'],
+    shopping_money: ['#Shorts', '#StickmanComedy', '#FunnyAnimation', '#ShoppingFail', '#Relatable'],
+    work_school_life: ['#Shorts', '#StickmanComedy', '#FunnyAnimation', '#WorkLife', '#Relatable'],
     hidden_facts: ['#Shorts', '#Explainer', '#DidYouKnow', '#HiddenFacts', '#MindBlown'],
     everyday_science: ['#Shorts', '#Explainer', '#EverydayScience', '#ScienceExplained', '#DidYouKnow'],
     psychology_mind: ['#Shorts', '#Explainer', '#PsychologyFacts', '#BrainScience', '#MindBlown'],
@@ -923,13 +1024,15 @@ function buildDefaultSeo(topic, category, hook) {
   };
   const cleanTitle = String(topic || '').replace(/\s+/g, ' ').trim().slice(0, 95);
   const summaryLine = String(hook || '').replace(/\s+/g, ' ').trim();
-  const hashtags = hashMap[category] || ['#Shorts', '#DarkSarcasm', '#Stickman'];
+  const hashtags = hashMap[category] || ['#Shorts', '#StickmanComedy', '#FunnyAnimation'];
   return {
     title: cleanTitle,
-    description: isSarcasm
-      ? `${summaryLine}\n\n3D Animated Stickman Sketch | ${label}\n\n${hashtags.join(' ')}`.trim()
-      : `${summaryLine}\n\nCategory: ${label}\n\n${hashtags.join(' ')}`.trim(),
-    tags: [...new Set([...(tagMap[category] || ['dark sarcasm', 'stickman']), label.toLowerCase()])],
+    description: isDailyComedy
+      ? `${summaryLine}\n\nDaily Stickman Comedy | ${label}\nComment if this literally happened to you!\n\n${hashtags.join(' ')}`.trim()
+      : isSarcasm
+        ? `${summaryLine}\n\n3D Animated Stickman Sketch | ${label}\n\n${hashtags.join(' ')}`.trim()
+        : `${summaryLine}\n\nCategory: ${label}\n\n${hashtags.join(' ')}`.trim(),
+    tags: [...new Set([...(tagMap[category] || ['stickman comedy', 'funny animation']), label.toLowerCase()])],
     hashtags,
     categoryId: catId,
   };
@@ -979,7 +1082,20 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
   const wordsPerScene = Math.max(20, Math.round(perSceneSec * 2.4));
 
   const isSarcasm = SARCASM_CATEGORIES.has(category);
-  const systemPrompt = isSarcasm
+  const isDailyComedy = DAILY_COMEDY_CATEGORIES.has(category);
+  const systemPrompt = isDailyComedy
+    ? (
+      'You are an elite viral stickman comedy writer creating 90-second 9:16 YouTube Shorts about hilariously relatable daily-life moments (morning chaos, kitchen fails, commute struggles, chores, grocery shopping, work/school life). ' +
+      'Produce ONLY valid JSON (no markdown code fences, no <think> blocks). ' +
+      'Write bright, punchy, physical slapstick narration inspired by animated stickman Shorts with real gravity, bouncing props, awkward timing, and expressive facial reactions. Every single line must describe a concrete room, physical object, and clear bodily action so our physics engine animates it line by line! ' +
+      'Keep it clean, universally relatable, and safe for YouTube (no hate speech, slurs, or self-harm). ' +
+      'RETENTION: Scene 1 opens immediately mid-disaster or mid-confidence ("You hit snooze once..."). Middle scenes escalate with physical chain reactions and a public witness. Final scene lands the punchline + natural 1-line subscribe CTA ("Subscribe if this literally happened to you."). ' +
+      'JSON keys required: ' +
+      `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance} describing expressive stickman characters with round cel-shaded white heads, brown shoes, and daily-life accessories), ` +
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title (punchy 3-6 word comedic beat), narration (~${wordsPerScene} energetic spoken words mentioning exact room/prop/action), citations: [{claim: "relatable comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short punchy HUD badge <=22 chars like '9.81 m/s² DROP' or 'AURA: -999'"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|dolly_forward", visual_focus: "exact daily-life room, falling/bouncing prop, and stickman physical pose"}, lighting_mood: "bright warm daylight room with 3-point key light and crisp grounded shadows"}}), ` +
+      `seo ({title (relatable curiosity hook <=68 chars), description (punchy 2-line setup, comment prompt, subscribe CTA), tags (8-12 search phrases), hashtags (6-8 tiered tags including #Shorts, #StickmanComedy, #FunnyAnimation, #Relatable; NO spam), categoryId: "23"}).`
+    )
+    : isSarcasm
     ? (
       'You are a razor-sharp, deadpan comedy writer creating 90-second 9:16 YouTube Shorts for a 3D animated stickman sketch channel on dark sarcasm. ' +
       'Produce ONLY valid JSON (no markdown code fences, no <think> blocks). ' +

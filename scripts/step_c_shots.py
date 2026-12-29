@@ -776,19 +776,36 @@ def finalize_shots(
         rig_type, key_labels = infer_3d_rig_and_labels(sc, category)
 
         visual_blueprint: dict[str, Any] = {}
+        comedy_blueprint: dict[str, Any] = {}
+        comedy_cats = {
+            "morning_chaos", "kitchen_fails", "commute_struggles",
+            "home_chores", "shopping_money", "work_school_life",
+            "dark_sarcasm", "corporate_satire", "modern_life_irony",
+            "social_absurdity", "existential_humor",
+        }
         try:
             sys.path.insert(0, str(REPO_ROOT / "scripts"))
-            from visual_director import build_scene_blueprint_with_llm
             ts_words = ts_entry.get("words") if isinstance(ts_entry, dict) else []
-            visual_blueprint = build_scene_blueprint_with_llm(
-                scene=sc,
-                category=category,
-                words=ts_words or [],
-                scene_idx=idx,
-                total_scenes=len(scenes),
-            )
+            if category in comedy_cats:
+                from comedy_director import build_comedy_blueprint_with_llm
+                comedy_blueprint = build_comedy_blueprint_with_llm(
+                    scene=sc,
+                    category=category,
+                    words=ts_words or [],
+                    scene_idx=idx,
+                    total_scenes=len(scenes),
+                )
+            else:
+                from visual_director import build_scene_blueprint_with_llm
+                visual_blueprint = build_scene_blueprint_with_llm(
+                    scene=sc,
+                    category=category,
+                    words=ts_words or [],
+                    scene_idx=idx,
+                    total_scenes=len(scenes),
+                )
         except Exception as bp_exc:
-            print(f"[Step C] visual_blueprint warning for {scene_id}: {bp_exc}", file=sys.stderr)
+            print(f"[Step C] blueprint warning for {scene_id}: {bp_exc}", file=sys.stderr)
 
         shot_obj = sanitize_obj({
             "scene_id": scene_id,
@@ -803,6 +820,7 @@ def finalize_shots(
             "rig_type": rig_type,
             "key_labels": key_labels,
             "visual_blueprint": visual_blueprint,
+            "comedy_blueprint": comedy_blueprint,
             "visual_prompt": visual_prompt,
             "negative_constraints": negative_constraints,
         })

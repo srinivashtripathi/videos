@@ -1540,12 +1540,19 @@ def build_documentary_underscore(
     sr: int = 48000,
     mood: str = "bright_curiosity",
     cut_times: list[float] | None = None,
+    sfx_events: list[tuple[float, str]] | None = None,
 ) -> None:
-    """Synthesize a mood-adaptive ambient score + subtle transition whoosh/chime SFX synced to scene cuts."""
+    """Synthesize a mood-adaptive ambient/comedy score + transition & Foley SFX synced to scene cuts/beats."""
     n = max(sr, int(round(total_dur * sr)))
     t = np.linspace(0.0, total_dur, n, endpoint=False, dtype=np.float32)
 
     mood_chords: dict[str, list[tuple[float, float, float, float]]] = {
+        "bright_comedy": [
+            (130.81, 164.81, 196.00, 261.63),  # C major upbeat
+            (98.00, 123.47, 146.83, 196.00),   # G major bounce
+            (110.00, 130.81, 164.81, 220.00),  # A minor playful
+            (87.31, 110.00, 130.81, 174.61),   # F major lift
+        ],
         "cosmos_wonder": [
             (65.41, 98.00, 146.83, 196.00),   # Csus2
             (55.00, 82.41, 130.81, 196.00),   # Am7
@@ -1573,33 +1580,42 @@ def build_documentary_underscore(
     }
     chords = mood_chords.get(mood, mood_chords["bright_curiosity"])
     buf = np.zeros(n, dtype=np.float32)
-    bar_sec = 4.5
+    is_comedy = mood == "bright_comedy"
+    bar_sec = 2.4 if is_comedy else 4.5
     for idx, freqs in enumerate(chords):
         mask = ((t // bar_sec) % len(chords)) == idx
         local_t = t % bar_sec
-        env = np.sin(math.pi * local_t / bar_sec) ** 0.7
+        env = np.sin(math.pi * local_t / bar_sec) ** (0.45 if is_comedy else 0.7)
         chord_sig = (
             0.38 * np.sin(2.0 * math.pi * freqs[0] * t)
             + 0.28 * np.sin(2.0 * math.pi * freqs[1] * t)
             + 0.20 * np.sin(2.0 * math.pi * freqs[2] * t)
             + 0.14 * np.sin(2.0 * math.pi * freqs[3] * t)
         )
-        # Subtle rhythmic shimmer pulse for modern Shorts pacing
-        pulse = 0.82 + 0.18 * np.sin(2.0 * math.pi * (1.85 if mood == "bright_curiosity" else 1.1) * t)
+        pulse_hz = 3.33 if is_comedy else (1.85 if mood == "bright_curiosity" else 1.1)
+        pulse = (0.70 + 0.30 * np.sin(2.0 * math.pi * pulse_hz * t)) if is_comedy else (0.82 + 0.18 * np.sin(2.0 * math.pi * pulse_hz * t))
         buf += np.where(mask, chord_sig * env * pulse, 0.0)
 
-    # Subtle gentle melodic arp ping (keeps Shorts engaging without fighting voiceover)
-    arp_notes = [freqs[2] * 2.0 for freqs in chords]
-    step_sec = 0.75
+    # Playful pizzicato / marimba-like bounce arp for comedy, gentle ping for explainers
+    arp_notes = [freqs[2] * (2.0 if not is_comedy else 3.0) for freqs in chords]
+    step_sec = 0.30 if is_comedy else 0.75
     step_idx = (t // step_sec).astype(np.int32)
     local_step = t % step_sec
-    arp_env = np.exp(-local_step * 5.2) * 0.22
+    arp_env = np.exp(-local_step * (11.5 if is_comedy else 5.2)) * (0.26 if is_comedy else 0.22)
     arp_freq = np.choose(step_idx % len(arp_notes), arp_notes)
     buf += np.sin(2.0 * math.pi * arp_freq * t) * arp_env
+    if is_comedy:
+        # Subtle walking bass pluck on every 0.6s beat
+        bass_notes = [freqs[0] * 0.5 for freqs in chords]
+        bass_idx = (t // 0.6).astype(np.int32)
+        bass_local = t % 0.6
+        bass_env = np.exp(-bass_local * 9.0) * 0.30
+        bass_freq = np.choose(bass_idx % len(bass_notes), bass_notes)
+        buf += np.sin(2.0 * math.pi * bass_freq * t) * bass_env
 
     # Add soft transition chime + airy whoosh on each scene cut
+    rng = np.random.default_rng(42)
     if cut_times:
-        rng = np.random.default_rng(42)
         for ct in cut_times:
             if ct <= 0.1 or ct >= total_dur - 0.1:
                 continue
@@ -1614,8 +1630,63 @@ def build_documentary_underscore(
             noise = rng.normal(0.0, 0.06, seg_len).astype(np.float32) * whoosh_env
             buf[i0:i1] += chime + noise
 
-    fade_in = min(n // 2, int(sr * 0.8))
-    fade_out = min(n // 2, int(sr * 1.8))
+    # Synthesize crisp cartoon comedy Foley SFX synced to Bloodshot physics beat events
+    if sfx_events:
+        for evt_t, sfx_name in sfx_events:
+            if evt_t < 0.05 or evt_t >= total_dur - 0.08:
+                continue
+            sfx_key = str(sfx_name or "").strip().lower()
+            dur_s = 0.34 if sfx_key in {"alarm", "clang", "splash"} else 0.22
+            i0 = max(0, int(evt_t * sr))
+            i1 = min(n, int((evt_t + dur_s) * sr))
+            seg_len = i1 - i0
+            if seg_len <= 16:
+                continue
+            lt = np.linspace(0.0, seg_len / sr, seg_len, endpoint=False, dtype=np.float32)
+            if sfx_key == "bonk":
+                # Pitch-dropping hollow wood/head bonk
+                f = 340.0 * np.exp(-lt * 14.0) + 95.0
+                phase = 2.0 * math.pi * np.cumsum(f) / sr
+                sig = 0.65 * np.sin(phase) * np.exp(-lt * 18.0)
+            elif sfx_key == "boing":
+                # Classic spring bounce wobble
+                f = 190.0 + 170.0 * np.sin(2.0 * math.pi * 13.0 * lt) * np.exp(-lt * 5.0)
+                phase = 2.0 * math.pi * np.cumsum(f) / sr
+                sig = 0.45 * np.sin(phase) * np.exp(-lt * 7.5)
+            elif sfx_key == "splash":
+                # Filtered burst noise + droplet chirp
+                noise = rng.normal(0.0, 0.42, seg_len).astype(np.float32)
+                drop = 0.25 * np.sin(2.0 * math.pi * (520.0 + 380.0 * lt) * lt)
+                sig = (noise + drop) * np.exp(-lt * 9.5)
+            elif sfx_key == "clang":
+                # Metallic pot/pan ringing harmonics
+                sig = (
+                    0.35 * np.sin(2.0 * math.pi * 620.0 * lt)
+                    + 0.28 * np.sin(2.0 * math.pi * 942.0 * lt)
+                    + 0.22 * np.sin(2.0 * math.pi * 1410.0 * lt)
+                ) * np.exp(-lt * 7.0)
+            elif sfx_key == "alarm":
+                # Urgent double-beep alarm clock
+                beep = ((lt % 0.14) < 0.08).astype(np.float32)
+                sig = 0.34 * np.sin(2.0 * math.pi * 1046.5 * lt) * beep
+            elif sfx_key == "squeak":
+                # Rising-falling rubber/shoe squeak
+                f = 1200.0 + 550.0 * np.sin(2.0 * math.pi * 9.0 * lt)
+                phase = 2.0 * math.pi * np.cumsum(f) / sr
+                sig = 0.30 * np.sin(phase) * np.exp(-lt * 12.0)
+            elif sfx_key == "pop":
+                # Crisp bubble/idea pop
+                f = 280.0 + 680.0 * (lt / max(dur_s, 0.05))
+                phase = 2.0 * math.pi * np.cumsum(f) / sr
+                sig = 0.42 * np.sin(phase) * np.exp(-lt * 22.0)
+            else:
+                # Default crisp whoosh
+                env_w = np.sin(math.pi * np.clip(lt / dur_s, 0.0, 1.0)) ** 1.3
+                sig = rng.normal(0.0, 0.28, seg_len).astype(np.float32) * env_w
+            buf[i0:i1] += sig
+
+    fade_in = min(n // 2, int(sr * 0.6))
+    fade_out = min(n // 2, int(sr * 1.4))
     buf[:fade_in] *= np.linspace(0.0, 1.0, fade_in, dtype=np.float32)
     buf[-fade_out:] *= np.linspace(1.0, 0.0, fade_out, dtype=np.float32)
 
@@ -1727,8 +1798,9 @@ def assemble_final_mp4(
     burn_captions: bool,
     aspect: str,
     music_mood: str = "bright_curiosity",
+    sfx_events: list[tuple[float, str]] | None = None,
 ) -> Path:
-    """Concatenate graded clips + frame-locked scene WAVs + mood-adaptive score + -14 LUFS mastering."""
+    """Concatenate graded clips + frame-locked scene WAVs + mood-adaptive score + Foley SFX + -14 LUFS mastering."""
     tmp_dir = renders_dir / "_assembly_tmp"
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
@@ -1764,7 +1836,14 @@ def assemble_final_mp4(
 
     total_dur = sum(clip_durations)
     underscore_wav = tmp_dir / "documentary_underscore.wav"
-    build_documentary_underscore(total_dur, underscore_wav, sr=48000, mood=music_mood, cut_times=cut_times[:-1])
+    build_documentary_underscore(
+        total_dur,
+        underscore_wav,
+        sr=48000,
+        mood=music_mood,
+        cut_times=cut_times[:-1],
+        sfx_events=sfx_events,
+    )
 
     # Broadcast -14 LUFS mastering + vocal presence EQ + clean music bed under voiceover
     mixed_wav = tmp_dir / "mixed_master.wav"
@@ -2050,9 +2129,36 @@ def main() -> int:
                 rig_type = str(qwen_meta.get("rig_type") or shot.get("rig_type") or _classify_archetype(shot, category))
                 rig_type = arch_map.get(rig_type, rig_type)
 
-                # Line-by-line visual blueprint (use Step C blueprint, or generate/enrich dynamically)
+                # Line-by-line daily-life Bloodshot comedy blueprint (priority for comedy categories)
+                daily_comedy_cats = {
+                    "morning_chaos",
+                    "kitchen_fails",
+                    "commute_struggles",
+                    "home_chores",
+                    "shopping_money",
+                    "work_school_life",
+                }
+                comedy_bp = shot.get("comedy_blueprint") if isinstance(shot.get("comedy_blueprint"), dict) and shot["comedy_blueprint"].get("beats") else None
+                if comedy_bp is None and (category in daily_comedy_cats or str(rig_type).startswith("stickman_")):
+                    try:
+                        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+                        from comedy_director import build_comedy_blueprint_with_llm
+                        bp_key = "" if args.skip_media_api else None
+                        comedy_bp = build_comedy_blueprint_with_llm(
+                            scene=sc_meta or {"scene_id": scene_id, "title": str(metadata.get("title") or scene_id), "narration": ""},
+                            category=category,
+                            words=sc_ts.get("words") or [],
+                            scene_idx=idx,
+                            total_scenes=len(shots),
+                            api_key=bp_key,
+                        )
+                        shot["comedy_blueprint"] = comedy_bp
+                    except Exception as cb_exc:
+                        print(f"[Step D] comedy_blueprint warning for {scene_id}: {cb_exc}", file=sys.stderr)
+
+                # Line-by-line explainer visual blueprint (fallback for non-comedy categories)
                 visual_bp = shot.get("visual_blueprint") if isinstance(shot.get("visual_blueprint"), dict) and shot["visual_blueprint"].get("beats") else None
-                if visual_bp is None and not str(rig_type).startswith("stickman_"):
+                if comedy_bp is None and visual_bp is None and not str(rig_type).startswith("stickman_"):
                     try:
                         sys.path.insert(0, str(REPO_ROOT / "scripts"))
                         from visual_director import build_scene_blueprint_with_llm
@@ -2088,6 +2194,7 @@ def main() -> int:
                     "words": sc_ts.get("words") or [],
                     "custom_svg": qwen_meta.get("custom_svg") or "",
                     "visual_blueprint": visual_bp,
+                    "comedy_blueprint": comedy_bp,
                 }
                 remotion_spec_path.write_text(json.dumps(remotion_spec, indent=2), encoding="utf-8")
                 proc = subprocess.run(
@@ -2095,7 +2202,10 @@ def main() -> int:
                     capture_output=True, text=True, timeout=300,
                 )
                 if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
-                    if visual_bp and visual_bp.get("beats"):
+                    if comedy_bp and comedy_bp.get("beats"):
+                        bp_tag = "qwen" if "qwen" in str(comedy_bp.get("source", "")) else "physics"
+                        backend = f"remotion_bloodshot_comedy_{bp_tag}:{comedy_bp.get('primary_room', rig_type)}"
+                    elif visual_bp and visual_bp.get("beats"):
                         bp_tag = "qwen" if "qwen" in str(visual_bp.get("source", "")) else "dynamic"
                         backend = f"remotion_dynamic_explainer_{bp_tag}:{visual_bp.get('primary_setting', rig_type)}"
                     else:
@@ -2145,7 +2255,7 @@ def main() -> int:
             backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
 
         b_str = str(backend or "")
-        is_crisp_graphics = ("stickman_" in b_str) or ("dynamic_explainer" in b_str)
+        is_crisp_graphics = ("stickman_" in b_str) or ("dynamic_explainer" in b_str) or ("bloodshot_comedy" in b_str)
         grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h, is_cartoon=is_crisp_graphics)
         graded_probe = ffprobe_inspect(graded_mp4)
 
@@ -2162,9 +2272,31 @@ def main() -> int:
     captions_srt = renders_dir / "captions.srt"
     srt_info = build_captions_srt(timestamps_data, script_data, captions_srt)
 
-    # Pick mood-adaptive music bed from the opening scene blueprint
+    # Pick mood-adaptive music bed & collect Foley SFX events from Bloodshot comedy blueprints
+    first_cb = shots[0].get("comedy_blueprint") if isinstance(shots[0].get("comedy_blueprint"), dict) else {}
     first_bp = shots[0].get("visual_blueprint") if isinstance(shots[0].get("visual_blueprint"), dict) else {}
-    music_mood = str(first_bp.get("music_mood") or "bright_curiosity")
+    comedy_cats = {
+        "morning_chaos", "kitchen_fails", "commute_struggles",
+        "home_chores", "shopping_money", "work_school_life",
+        "dark_sarcasm", "corporate_satire", "modern_life_irony",
+        "social_absurdity", "existential_humor",
+    }
+    default_mood = "bright_comedy" if (first_cb or category in comedy_cats) else "bright_curiosity"
+    music_mood = str(first_cb.get("music_mood") or first_bp.get("music_mood") or default_mood)
+
+    sfx_events: list[tuple[float, str]] = []
+    cum_t = 0.0
+    for shot, clip_dur in zip(shots, actual_clip_durs):
+        cb = shot.get("comedy_blueprint") if isinstance(shot.get("comedy_blueprint"), dict) else {}
+        for b in (cb.get("beats") or []):
+            sfx_name = str(b.get("sfx") or "").strip().lower()
+            if sfx_name and sfx_name != "none":
+                sf = float(b.get("start_frac") or 0.0)
+                ef = float(b.get("end_frac") or min(1.0, sf + 0.25))
+                # Trigger impact Foley slightly into the beat (matching physics drop impact)
+                offset_frac = sf + 0.22 * max(0.0, ef - sf)
+                sfx_events.append((cum_t + offset_frac * clip_dur, sfx_name))
+        cum_t += clip_dur
 
     final_mp4 = assemble_final_mp4(
         scene_ids=scene_ids,
@@ -2176,6 +2308,7 @@ def main() -> int:
         burn_captions=args.burn_captions,
         aspect=aspect,
         music_mood=music_mood,
+        sfx_events=sfx_events,
     )
 
     # Build viral SEO growth package (high-CTR title, tiered hashtags, pinned comment, retention audit)

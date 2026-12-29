@@ -1,212 +1,135 @@
 {
   "niches": [
     {
-      "id": "hidden_facts",
-      "name": "Unknown & Hidden Facts",
-      "rpmTier": "High (Curiosity-Gap Viral Shorts)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "id": "morning_chaos",
+      "name": "Morning & Alarm Chaos",
+      "rpmTier": "High (Viral Relatable Comedy Shorts)",
+      "visualMode": "daily-life-stickman-comedy",
+      "defaultStyle": "bloodshot-physics-stickman-daily-comedy",
       "defaultRatio": "9:16",
       "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
-      "youtubeCategoryId": "27",
-      "hookFormula": "Almost nobody knows that [specific overlooked real-world thing] actually [surprising verified fact].",
+      "youtubeCategoryId": "23",
+      "hookFormula": "You try one peaceful morning habit—until gravity and bad timing ruin everything in two seconds.",
       "searchQueries": [
-        "unknown facts science explained shorts",
-        "mind blowing hidden facts explainer",
-        "things nobody knows about earth shorts"
+        "stickman comedy morning routine shorts",
+        "relatable alarm clock animation funny",
+        "daily life stick figure comedy shorts"
       ],
       "topicSeeds": [
-        "Point Nemo: The Loneliest Place on Earth Full of Dead Spacecraft",
-        "The Tiny Ocean Creature That Can Reset Its Age Forever"
+        "Gravity Always Wins When You Scroll Your Phone in Bed",
+        "How a 5-Minute Snooze Button Teleports You Two Hours Forward",
+        "Trying to Adjust a Shower Knob by One Millimeter"
       ]
     },
     {
-      "id": "everyday_science",
-      "name": "Everyday Science",
-      "rpmTier": "High (Mass Evergreen Search + Shorts)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "id": "kitchen_fails",
+      "name": "Kitchen & Cooking Fails",
+      "rpmTier": "High (Mass Shareable Slapstick Shorts)",
+      "visualMode": "daily-life-stickman-comedy",
+      "defaultStyle": "bloodshot-physics-stickman-daily-comedy",
       "defaultRatio": "9:16",
       "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
-      "youtubeCategoryId": "28",
-      "hookFormula": "Most people get taught the wrong reason [common everyday phenomenon] happens—here's the real physics.",
+      "youtubeCategoryId": "23",
+      "hookFormula": "You touch one kitchen prop for half a second and real-world physics immediately chooses chaos.",
       "searchQueries": [
-        "everyday science explained shorts",
-        "why does this happen physics explainer",
-        "common science myths debunked shorts"
+        "stickman cooking fail animation shorts",
+        "relatable kitchen comedy animation",
+        "dropped toast funny stick figure"
       ],
       "topicSeeds": [
-        "How a 400-Ton Airplane Actually Stays in the Sky",
-        "The Chemical Weapon Inside Every Onion That Makes You Cry",
-        "Why the Sky Is Blue at Noon and Blood Red at Sunset",
-        "How Your Microwave Heats Food Without Heating the Air",
-        "Why Music and Fear Both Give You Tiny Goosebumps"
+        "Why Dropped Toast Always Lands Butter-Side Down",
+        "How One Microwave Turns Soup Into Lava Inside a Frozen Core",
+        "Why Hot Coffee Only Targets Clean White Shirts"
       ]
     },
     {
-      "id": "scientific_facts",
-      "name": "Science & Physics",
-      "rpmTier": "High (STEM CPM + High Retention)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "id": "commute_struggles",
+      "name": "Commute & Traffic Comedy",
+      "rpmTier": "High (Broad Daily Relatability)",
+      "visualMode": "daily-life-stickman-comedy",
+      "defaultStyle": "bloodshot-physics-stickman-daily-comedy",
       "defaultRatio": "9:16",
       "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
-      "youtubeCategoryId": "28",
-      "hookFormula": "By classical logic, [phenomenon] shouldn't work—until [exact principle] steps in.",
+      "youtubeCategoryId": "23",
+      "hookFormula": "Every commuter knows the exact heartbreak of [tiny timing fail] right in front of witnesses.",
       "searchQueries": [
-        "physics quantum relativity explained shorts",
-        "scientific discoveries animation explainer",
-        "mind bending science facts shorts"
+        "stickman commute funny animation shorts",
+        "missing the bus funny stick figure",
+        "elevator awkward silence animation"
       ],
       "topicSeeds": [
-        "The Impossible Quantum Trick That Makes the Sun Shine",
-        "How Einstein's Relativity Keeps Your GPS From Missing by 10 km",
-        "Why Mirrors Flip Left and Right—But Never Up and Down"
+        "The Pain of Running for a Bus That Leaves Two Seconds Early",
+        "The Moment Your Umbrella Betrays You in Heavy Rain",
+        "Surviving Twenty Seconds of Dead Silence in a Tiny Elevator"
       ]
     },
     {
-      "id": "space_facts",
-      "name": "Space & Cosmos",
-      "rpmTier": "High (Top Watch-Time & Shares)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "id": "home_chores",
+      "name": "Home Chores & Roommates",
+      "rpmTier": "High (High Comment Velocity)",
+      "visualMode": "daily-life-stickman-comedy",
+      "defaultStyle": "bloodshot-physics-stickman-daily-comedy",
       "defaultRatio": "9:16",
       "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
-      "youtubeCategoryId": "28",
-      "hookFormula": "Out at [cosmic scale or distance], [astrophysical object] bends reality in a way that sounds impossible.",
+      "youtubeCategoryId": "23",
+      "hookFormula": "Simple chore, impossible ego, guaranteed physics disaster inside your own living room.",
       "searchQueries": [
-        "space facts black hole explained shorts",
-        "cosmos astrophysics animation explainer",
-        "mind blowing universe facts shorts"
+        "stickman funny chores animation shorts",
+        "one trip grocery bags stick figure",
+        "pinky toe table leg animation funny"
       ],
       "topicSeeds": [
-        "Why Time Literally Slows Down Near a Black Hole",
-        "The Boötes Void: A 330-Million-Light-Year Hole in Space",
-        "One Teaspoon of a Neutron Star Weighs as Much as a Mountain"
+        "Why Every Human Risks Their Arms for the One-Trip Grocery Rule",
+        "Why Your Pinky Toe Has a Magnetic Attraction to Table Legs",
+        "Nothing Ruins a Good Day Faster Than One Wet Sock"
       ]
     },
     {
-      "id": "psychology_mind",
-      "name": "Brain & Psychology",
-      "rpmTier": "High (Viral Relatability & Comments)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "id": "shopping_money",
+      "name": "Shopping & Wallet Comedy",
+      "rpmTier": "High (High-Engagement Satire)",
+      "visualMode": "daily-life-stickman-comedy",
+      "defaultStyle": "bloodshot-physics-stickman-daily-comedy",
       "defaultRatio": "9:16",
       "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
-      "youtubeCategoryId": "27",
-      "hookFormula": "That strange feeling of [relatable brain quirk] isn't random—it's [real neurological mechanism].",
+      "youtubeCategoryId": "23",
+      "hookFormula": "You swear you'll spend $5—then one store trap empties your wallet in record time.",
       "searchQueries": [
-        "psychology brain facts explained shorts",
-        "neuroscience mind tricks explainer",
-        "why humans do this psychology shorts"
+        "stickman shopping funny animation shorts",
+        "self checkout funny animation",
+        "free shipping math meme animation"
       ],
       "topicSeeds": [
-        "What Actually Happens Inside Your Brain During Déjà Vu",
-        "How a Fake Sugar Pill Can Trigger Real Brain Chemistry"
+        "Fighting the Self-Checkout Robot Over One Packet of Gum",
+        "Walking Into the Store for Milk and Leaving With $140 of Nonsense",
+        "Paying $28 Extra Just to Avoid a $5 Shipping Fee"
       ]
     },
     {
-      "id": "world_facts",
-      "name": "World & Nature Facts",
-      "rpmTier": "High (Broad Global Audience)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "id": "work_school_life",
+      "name": "Work, School & Daily Life",
+      "rpmTier": "High (Viral Office/School Relatability)",
+      "visualMode": "daily-life-stickman-comedy",
+      "defaultStyle": "bloodshot-physics-stickman-daily-comedy",
       "defaultRatio": "9:16",
       "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
-      "youtubeCategoryId": "27",
-      "hookFormula": "At [specific extreme place on Earth], life and engineering obey totally different rules.",
+      "youtubeCategoryId": "23",
+      "hookFormula": "Silence hits the whole room right before your daily life prop betrays you at max volume.",
       "searchQueries": [
-        "extreme earth facts nature explained shorts",
-        "deep ocean geography explainer shorts"
+        "stickman office school funny shorts",
+        "mute button fail animation funny",
+        "printer jam rage stick figure"
       ],
       "topicSeeds": [
-        "How Entire Alien Ecosystems Survive Without Sunlight",
-        "Inside Earth's Frozen Backup Drive Built Inside an Arctic Mountain"
-      ]
-    },
-    {
-      "id": "ancient_civilizations",
-      "name": "Ancient Civilizations",
-      "rpmTier": "High (Evergreen Archaeology & Mysteries)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
-      "defaultRatio": "9:16",
-      "bestRatios": ["9:16", "16:9"],
-      "neutralityRequired": false,
-      "youtubeCategoryId": "27",
-      "hookFormula": "Built over [age] ago, this ancient discovery still outperforms modern engineering in one surprising way.",
-      "searchQueries": [
-        "ancient civilizations mysteries explained shorts",
-        "ancient engineering discoveries explainer"
-      ],
-      "topicSeeds": [
-        "Why 2,000-Year-Old Roman Concrete Heals Its Own Cracks",
-        "The 2,000-Year-Old Bronze Computer Nobody Could Explain"
-      ]
-    },
-    {
-      "id": "world_history",
-      "name": "World History",
-      "rpmTier": "High (High Watch-Time Storytelling)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
-      "defaultRatio": "9:16",
-      "bestRatios": ["9:16", "16:9"],
-      "neutralityRequired": true,
-      "youtubeCategoryId": "27",
-      "hookFormula": "In [explicit year], one bizarre historical crisis accidentally invented [modern system we use today].",
-      "searchQueries": [
-        "world history turning points explained shorts",
-        "forgotten history facts animation shorts"
-      ],
-      "topicSeeds": [
-        "The Hot Summer Crisis of 1858 That Invented Modern Cities"
-      ]
-    },
-    {
-      "id": "tech_future",
-      "name": "Tech & How It Works",
-      "rpmTier": "Premium (Tech & AI Advertiser CPM)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
-      "defaultRatio": "9:16",
-      "bestRatios": ["9:16", "16:9"],
-      "neutralityRequired": false,
-      "youtubeCategoryId": "28",
-      "hookFormula": "Most people think [everyday tech] works by [myth]—here is what actually moves behind the screen.",
-      "searchQueries": [
-        "how technology works explained shorts",
-        "how internet and ai work animation explainer"
-      ],
-      "topicSeeds": [
-        "How 99% of the Internet Travels Under the Ocean Floor",
-        "How AI Actually Understands Nothing Yet Writes Like a Human"
-      ]
-    },
-    {
-      "id": "geopolitical_facts",
-      "name": "Geopolitics & Systems",
-      "rpmTier": "Premium (Global Policy & Finance Audience)",
-      "visualMode": "dynamic-explainer-shorts",
-      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
-      "defaultRatio": "9:16",
-      "bestRatios": ["9:16", "16:9"],
-      "neutralityRequired": true,
-      "youtubeCategoryId": "25",
-      "hookFormula": "Since [explicit year], one tiny stretch of land or treaty has quietly governed [huge global stake].",
-      "searchQueries": [
-        "geopolitics geography explained shorts",
-        "how global trade treaties work explainer"
-      ],
-      "topicSeeds": [
-        "The Tiny 2.8-Kilometer Water Strip That Powers Global Trade",
-        "How 12 Rival Nations Agreed to Freeze an Entire Continent for Peace"
+        "The Terror of Not Knowing If Your Mic Was Actually Muted",
+        "The Office Printer Can Smell Your Deadline Fear",
+        "Why Every Plug Always Takes Exactly Three Flips to Fit"
       ]
     }
   ]
