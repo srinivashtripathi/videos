@@ -1,0 +1,282 @@
+{
+  "video_id": "dl-elevator-awkward-silence",
+  "scene_id": "scene_2",
+  "scene_number": 2,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "maya_spouse",
+  "voice": "af_bella",
+  "speed": 1.04,
+  "pitch_shift_semitones": 0.5,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-elevator-awkward-silence/scene_2.wav",
+  "start_sec": 3.824,
+  "end_sec": 7.154,
+  "duration_sec": 3.33,
+  "narration": "I'm totally full! Just get your own tray and leave me out.",
+  "tagged_text": "[CAM:ots_speaker_r] [ACTION:point_roast] [MOOD:deadpan] I'm totally full! Just get your own tray and leave me out.",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "ots_speaker_r",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 3.824,
+      "global_frame": 92
+    },
+    {
+      "cue_type": "ACTION",
+      "value": "point_roast",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 3.824,
+      "global_frame": 92
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "deadpan",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 3.824,
+      "global_frame": 92
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.04
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.04,
+      "end": 0.13
+    },
+    {
+      "viseme": "L",
+      "start": 0.13,
+      "end": 0.182
+    },
+    {
+      "viseme": "O",
+      "start": 0.182,
+      "end": 0.234
+    },
+    {
+      "viseme": "L",
+      "start": 0.234,
+      "end": 0.286
+    },
+    {
+      "viseme": "AI",
+      "start": 0.286,
+      "end": 0.338
+    },
+    {
+      "viseme": "L",
+      "start": 0.338,
+      "end": 0.39
+    },
+    {
+      "viseme": "FV",
+      "start": 0.39,
+      "end": 0.503
+    },
+    {
+      "viseme": "U",
+      "start": 0.503,
+      "end": 0.617
+    },
+    {
+      "viseme": "L",
+      "start": 0.617,
+      "end": 0.73
+    },
+    {
+      "viseme": "U",
+      "start": 1.37,
+      "end": 1.39
+    },
+    {
+      "viseme": "L",
+      "start": 1.39,
+      "end": 1.41
+    },
+    {
+      "viseme": "E",
+      "start": 1.37,
+      "end": 1.45
+    },
+    {
+      "viseme": "L",
+      "start": 1.45,
+      "end": 1.53
+    },
+    {
+      "viseme": "E",
+      "start": 1.53,
+      "end": 1.57
+    },
+    {
+      "viseme": "U",
+      "start": 1.57,
+      "end": 1.61
+    },
+    {
+      "viseme": "L",
+      "start": 1.61,
+      "end": 1.65
+    },
+    {
+      "viseme": "U",
+      "start": 1.65,
+      "end": 1.72
+    },
+    {
+      "viseme": "L",
+      "start": 1.72,
+      "end": 1.79
+    },
+    {
+      "viseme": "L",
+      "start": 1.79,
+      "end": 1.87
+    },
+    {
+      "viseme": "AI",
+      "start": 1.87,
+      "end": 1.95
+    },
+    {
+      "viseme": "E",
+      "start": 1.95,
+      "end": 2.03
+    },
+    {
+      "viseme": "AI",
+      "start": 2.03,
+      "end": 2.14
+    },
+    {
+      "viseme": "L",
+      "start": 2.14,
+      "end": 2.25
+    },
+    {
+      "viseme": "L",
+      "start": 2.25,
+      "end": 2.295
+    },
+    {
+      "viseme": "E",
+      "start": 2.295,
+      "end": 2.34
+    },
+    {
+      "viseme": "FV",
+      "start": 2.34,
+      "end": 2.385
+    },
+    {
+      "viseme": "E",
+      "start": 2.385,
+      "end": 2.43
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.43,
+      "end": 2.52
+    },
+    {
+      "viseme": "E",
+      "start": 2.52,
+      "end": 2.61
+    },
+    {
+      "viseme": "U",
+      "start": 2.61,
+      "end": 2.71
+    },
+    {
+      "viseme": "L",
+      "start": 2.71,
+      "end": 2.81
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "I'm totally full. Just get your own tray and leave me out.",
+      "start": 0.0,
+      "end": 2.86
+    }
+  ],
+  "words": [
+    {
+      "word": "I'm",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "word": "totally",
+      "start": 0.18,
+      "end": 0.44
+    },
+    {
+      "word": "full.",
+      "start": 0.44,
+      "end": 0.78
+    },
+    {
+      "word": "Just",
+      "start": 1.42,
+      "end": 1.43
+    },
+    {
+      "word": "get",
+      "start": 1.42,
+      "end": 1.58
+    },
+    {
+      "word": "your",
+      "start": 1.58,
+      "end": 1.7
+    },
+    {
+      "word": "own",
+      "start": 1.7,
+      "end": 1.84
+    },
+    {
+      "word": "tray",
+      "start": 1.84,
+      "end": 2.08
+    },
+    {
+      "word": "and",
+      "start": 2.08,
+      "end": 2.3
+    },
+    {
+      "word": "leave",
+      "start": 2.3,
+      "end": 2.48
+    },
+    {
+      "word": "me",
+      "start": 2.48,
+      "end": 2.66
+    },
+    {
+      "word": "out.",
+      "start": 2.66,
+      "end": 2.86
+    }
+  ]
+}
