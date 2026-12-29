@@ -1,0 +1,1719 @@
+{
+  "video_id": "dl-office-printer-jam-rage",
+  "lang": "en",
+  "tts_backends_used": [
+    "kokoro"
+  ],
+  "whisper_model": "base.en",
+  "voice": "am_michael",
+  "voices_used": [
+    "am_michael"
+  ],
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "prosody_path": "audio/dl-office-printer-jam-rage/prosody.json",
+  "pause_windows": [],
+  "total_duration_sec": 29.383,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "lead",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-office-printer-jam-rage/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 6.043,
+      "duration_sec": 6.043,
+      "narration": "\"Blank test page flies perfect. Two minutes to deadline? It eats paper like confetti.\"",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.05
+        },
+        {
+          "viseme": "AI",
+          "start": 0.05,
+          "end": 0.1
+        },
+        {
+          "viseme": "L",
+          "start": 0.1,
+          "end": 0.15
+        },
+        {
+          "viseme": "L",
+          "start": 0.15,
+          "end": 0.237
+        },
+        {
+          "viseme": "E",
+          "start": 0.237,
+          "end": 0.323
+        },
+        {
+          "viseme": "L",
+          "start": 0.323,
+          "end": 0.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.41,
+          "end": 0.557
+        },
+        {
+          "viseme": "AI",
+          "start": 0.557,
+          "end": 0.703
+        },
+        {
+          "viseme": "E",
+          "start": 0.703,
+          "end": 0.85
+        },
+        {
+          "viseme": "FV",
+          "start": 0.85,
+          "end": 0.983
+        },
+        {
+          "viseme": "L",
+          "start": 0.983,
+          "end": 1.117
+        },
+        {
+          "viseme": "E",
+          "start": 1.117,
+          "end": 1.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.25,
+          "end": 1.366
+        },
+        {
+          "viseme": "E",
+          "start": 1.366,
+          "end": 1.482
+        },
+        {
+          "viseme": "L",
+          "start": 1.482,
+          "end": 1.598
+        },
+        {
+          "viseme": "FV",
+          "start": 1.598,
+          "end": 1.714
+        },
+        {
+          "viseme": "E",
+          "start": 1.714,
+          "end": 1.83
+        },
+        {
+          "viseme": "L",
+          "start": 2.29,
+          "end": 2.37
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.37,
+          "end": 2.45
+        },
+        {
+          "viseme": "O",
+          "start": 2.45,
+          "end": 2.53
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.53,
+          "end": 2.574
+        },
+        {
+          "viseme": "E",
+          "start": 2.574,
+          "end": 2.618
+        },
+        {
+          "viseme": "L",
+          "start": 2.618,
+          "end": 2.662
+        },
+        {
+          "viseme": "U",
+          "start": 2.662,
+          "end": 2.706
+        },
+        {
+          "viseme": "L",
+          "start": 2.706,
+          "end": 2.75
+        },
+        {
+          "viseme": "L",
+          "start": 2.75,
+          "end": 2.87
+        },
+        {
+          "viseme": "O",
+          "start": 2.87,
+          "end": 2.99
+        },
+        {
+          "viseme": "L",
+          "start": 2.99,
+          "end": 3.046
+        },
+        {
+          "viseme": "E",
+          "start": 3.046,
+          "end": 3.102
+        },
+        {
+          "viseme": "L",
+          "start": 3.102,
+          "end": 3.158
+        },
+        {
+          "viseme": "E",
+          "start": 3.158,
+          "end": 3.214
+        },
+        {
+          "viseme": "L",
+          "start": 3.214,
+          "end": 3.27
+        },
+        {
+          "viseme": "E",
+          "start": 3.95,
+          "end": 3.99
+        },
+        {
+          "viseme": "L",
+          "start": 3.99,
+          "end": 4.03
+        },
+        {
+          "viseme": "E",
+          "start": 4.03,
+          "end": 4.12
+        },
+        {
+          "viseme": "L",
+          "start": 4.12,
+          "end": 4.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.21,
+          "end": 4.282
+        },
+        {
+          "viseme": "AI",
+          "start": 4.282,
+          "end": 4.354
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.354,
+          "end": 4.426
+        },
+        {
+          "viseme": "E",
+          "start": 4.426,
+          "end": 4.498
+        },
+        {
+          "viseme": "L",
+          "start": 4.498,
+          "end": 4.57
+        },
+        {
+          "viseme": "L",
+          "start": 4.57,
+          "end": 4.73
+        },
+        {
+          "viseme": "E",
+          "start": 4.73,
+          "end": 4.89
+        },
+        {
+          "viseme": "O",
+          "start": 4.89,
+          "end": 5.002
+        },
+        {
+          "viseme": "L",
+          "start": 5.002,
+          "end": 5.114
+        },
+        {
+          "viseme": "FV",
+          "start": 5.114,
+          "end": 5.226
+        },
+        {
+          "viseme": "E",
+          "start": 5.226,
+          "end": 5.338
+        },
+        {
+          "viseme": "L",
+          "start": 5.338,
+          "end": 5.45
+        }
+      ],
+      "segments": [
+        {
+          "text": "Blank test page flies perfect, two minutes to deadline, it eats paper like confetti.",
+          "start": 0.0,
+          "end": 5.5,
+          "global_start": 0.0,
+          "global_end": 5.5
+        }
+      ],
+      "words": [
+        {
+          "word": "Blank",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 0.0,
+          "global_end": 0.2
+        },
+        {
+          "word": "test",
+          "start": 0.2,
+          "end": 0.46,
+          "global_start": 0.2,
+          "global_end": 0.46
+        },
+        {
+          "word": "page",
+          "start": 0.46,
+          "end": 0.9,
+          "global_start": 0.46,
+          "global_end": 0.9
+        },
+        {
+          "word": "flies",
+          "start": 0.9,
+          "end": 1.3,
+          "global_start": 0.9,
+          "global_end": 1.3
+        },
+        {
+          "word": "perfect,",
+          "start": 1.3,
+          "end": 1.88,
+          "global_start": 1.3,
+          "global_end": 1.88
+        },
+        {
+          "word": "two",
+          "start": 2.34,
+          "end": 2.58,
+          "global_start": 2.34,
+          "global_end": 2.58
+        },
+        {
+          "word": "minutes",
+          "start": 2.58,
+          "end": 2.8,
+          "global_start": 2.58,
+          "global_end": 2.8
+        },
+        {
+          "word": "to",
+          "start": 2.8,
+          "end": 3.04,
+          "global_start": 2.8,
+          "global_end": 3.04
+        },
+        {
+          "word": "deadline,",
+          "start": 3.04,
+          "end": 3.32,
+          "global_start": 3.04,
+          "global_end": 3.32
+        },
+        {
+          "word": "it",
+          "start": 4.0,
+          "end": 4.08,
+          "global_start": 4.0,
+          "global_end": 4.08
+        },
+        {
+          "word": "eats",
+          "start": 4.08,
+          "end": 4.26,
+          "global_start": 4.08,
+          "global_end": 4.26
+        },
+        {
+          "word": "paper",
+          "start": 4.26,
+          "end": 4.62,
+          "global_start": 4.26,
+          "global_end": 4.62
+        },
+        {
+          "word": "like",
+          "start": 4.62,
+          "end": 4.94,
+          "global_start": 4.62,
+          "global_end": 4.94
+        },
+        {
+          "word": "confetti.",
+          "start": 4.94,
+          "end": 5.5,
+          "global_start": 4.94,
+          "global_end": 5.5
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "lead",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-office-printer-jam-rage/scene_2.wav",
+      "start_sec": 6.043,
+      "end_sec": 11.489,
+      "duration_sec": 5.446,
+      "narration": "\"Dev, stop mashing buttons. That printer smells deadline fear through the wall, man.\"",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.023
+        },
+        {
+          "viseme": "E",
+          "start": 0.023,
+          "end": 0.097
+        },
+        {
+          "viseme": "FV",
+          "start": 0.097,
+          "end": 0.17
+        },
+        {
+          "viseme": "L",
+          "start": 0.17,
+          "end": 0.297
+        },
+        {
+          "viseme": "O",
+          "start": 0.297,
+          "end": 0.423
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.423,
+          "end": 0.55
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.55,
+          "end": 0.67
+        },
+        {
+          "viseme": "AI",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "viseme": "L",
+          "start": 0.79,
+          "end": 0.91
+        },
+        {
+          "viseme": "E",
+          "start": 0.91,
+          "end": 1.03
+        },
+        {
+          "viseme": "L",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.15,
+          "end": 1.202
+        },
+        {
+          "viseme": "U",
+          "start": 1.202,
+          "end": 1.254
+        },
+        {
+          "viseme": "L",
+          "start": 1.254,
+          "end": 1.306
+        },
+        {
+          "viseme": "O",
+          "start": 1.306,
+          "end": 1.358
+        },
+        {
+          "viseme": "L",
+          "start": 1.358,
+          "end": 1.41
+        },
+        {
+          "viseme": "L",
+          "start": 1.41,
+          "end": 1.677
+        },
+        {
+          "viseme": "AI",
+          "start": 1.677,
+          "end": 1.943
+        },
+        {
+          "viseme": "L",
+          "start": 1.943,
+          "end": 2.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.21,
+          "end": 2.25
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.29
+        },
+        {
+          "viseme": "E",
+          "start": 2.29,
+          "end": 2.33
+        },
+        {
+          "viseme": "L",
+          "start": 2.33,
+          "end": 2.37
+        },
+        {
+          "viseme": "E",
+          "start": 2.37,
+          "end": 2.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.41,
+          "end": 2.557
+        },
+        {
+          "viseme": "E",
+          "start": 2.557,
+          "end": 2.703
+        },
+        {
+          "viseme": "L",
+          "start": 2.703,
+          "end": 2.85
+        },
+        {
+          "viseme": "L",
+          "start": 2.85,
+          "end": 2.934
+        },
+        {
+          "viseme": "E",
+          "start": 2.934,
+          "end": 3.018
+        },
+        {
+          "viseme": "L",
+          "start": 3.018,
+          "end": 3.102
+        },
+        {
+          "viseme": "E",
+          "start": 3.102,
+          "end": 3.186
+        },
+        {
+          "viseme": "L",
+          "start": 3.186,
+          "end": 3.27
+        },
+        {
+          "viseme": "FV",
+          "start": 3.27,
+          "end": 3.457
+        },
+        {
+          "viseme": "E",
+          "start": 3.457,
+          "end": 3.643
+        },
+        {
+          "viseme": "L",
+          "start": 3.643,
+          "end": 3.83
+        },
+        {
+          "viseme": "L",
+          "start": 3.83,
+          "end": 3.98
+        },
+        {
+          "viseme": "U",
+          "start": 3.98,
+          "end": 4.13
+        },
+        {
+          "viseme": "L",
+          "start": 4.13,
+          "end": 4.19
+        },
+        {
+          "viseme": "E",
+          "start": 4.19,
+          "end": 4.25
+        },
+        {
+          "viseme": "WQ",
+          "start": 4.25,
+          "end": 4.323
+        },
+        {
+          "viseme": "AI",
+          "start": 4.323,
+          "end": 4.397
+        },
+        {
+          "viseme": "L",
+          "start": 4.397,
+          "end": 4.47
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.77,
+          "end": 4.81
+        },
+        {
+          "viseme": "AI",
+          "start": 4.81,
+          "end": 4.85
+        },
+        {
+          "viseme": "L",
+          "start": 4.85,
+          "end": 4.89
+        }
+      ],
+      "segments": [
+        {
+          "text": "Dev stop mashing buttons that printer smells deadline fear through the wall, man.",
+          "start": 0.0,
+          "end": 4.94,
+          "global_start": 6.043,
+          "global_end": 10.983
+        }
+      ],
+      "words": [
+        {
+          "word": "Dev",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 6.043,
+          "global_end": 6.263
+        },
+        {
+          "word": "stop",
+          "start": 0.22,
+          "end": 0.6,
+          "global_start": 6.263,
+          "global_end": 6.643
+        },
+        {
+          "word": "mashing",
+          "start": 0.6,
+          "end": 1.2,
+          "global_start": 6.643,
+          "global_end": 7.243
+        },
+        {
+          "word": "buttons",
+          "start": 1.2,
+          "end": 1.46,
+          "global_start": 7.243,
+          "global_end": 7.503
+        },
+        {
+          "word": "that",
+          "start": 1.46,
+          "end": 2.26,
+          "global_start": 7.503,
+          "global_end": 8.303
+        },
+        {
+          "word": "printer",
+          "start": 2.26,
+          "end": 2.46,
+          "global_start": 8.303,
+          "global_end": 8.503
+        },
+        {
+          "word": "smells",
+          "start": 2.46,
+          "end": 2.9,
+          "global_start": 8.503,
+          "global_end": 8.943
+        },
+        {
+          "word": "deadline",
+          "start": 2.9,
+          "end": 3.32,
+          "global_start": 8.943,
+          "global_end": 9.363
+        },
+        {
+          "word": "fear",
+          "start": 3.32,
+          "end": 3.88,
+          "global_start": 9.363,
+          "global_end": 9.923
+        },
+        {
+          "word": "through",
+          "start": 3.88,
+          "end": 4.18,
+          "global_start": 9.923,
+          "global_end": 10.223
+        },
+        {
+          "word": "the",
+          "start": 4.18,
+          "end": 4.3,
+          "global_start": 10.223,
+          "global_end": 10.343
+        },
+        {
+          "word": "wall,",
+          "start": 4.3,
+          "end": 4.52,
+          "global_start": 10.343,
+          "global_end": 10.563
+        },
+        {
+          "word": "man.",
+          "start": 4.82,
+          "end": 4.94,
+          "global_start": 10.863,
+          "global_end": 10.983
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "lead",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-office-printer-jam-rage/scene_3.wav",
+      "start_sec": 11.489,
+      "end_sec": 17.98,
+      "duration_sec": 6.491,
+      "narration": "\"I'm not mashing, I'm negotiating. This machine respects confidence and fresh toner, Sam.\"",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "viseme": "L",
+          "start": 0.19,
+          "end": 0.237
+        },
+        {
+          "viseme": "O",
+          "start": 0.237,
+          "end": 0.283
+        },
+        {
+          "viseme": "L",
+          "start": 0.283,
+          "end": 0.33
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.33,
+          "end": 0.434
+        },
+        {
+          "viseme": "AI",
+          "start": 0.434,
+          "end": 0.538
+        },
+        {
+          "viseme": "L",
+          "start": 0.538,
+          "end": 0.642
+        },
+        {
+          "viseme": "E",
+          "start": 0.642,
+          "end": 0.746
+        },
+        {
+          "viseme": "L",
+          "start": 0.746,
+          "end": 0.85
+        },
+        {
+          "viseme": "E",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "viseme": "L",
+          "start": 1.45,
+          "end": 1.478
+        },
+        {
+          "viseme": "E",
+          "start": 1.478,
+          "end": 1.506
+        },
+        {
+          "viseme": "O",
+          "start": 1.506,
+          "end": 1.534
+        },
+        {
+          "viseme": "L",
+          "start": 1.534,
+          "end": 1.562
+        },
+        {
+          "viseme": "E",
+          "start": 1.562,
+          "end": 1.59
+        },
+        {
+          "viseme": "L",
+          "start": 2.81,
+          "end": 2.87
+        },
+        {
+          "viseme": "E",
+          "start": 2.87,
+          "end": 2.93
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.93,
+          "end": 3.006
+        },
+        {
+          "viseme": "AI",
+          "start": 3.006,
+          "end": 3.082
+        },
+        {
+          "viseme": "L",
+          "start": 3.082,
+          "end": 3.158
+        },
+        {
+          "viseme": "E",
+          "start": 3.158,
+          "end": 3.234
+        },
+        {
+          "viseme": "L",
+          "start": 3.234,
+          "end": 3.31
+        },
+        {
+          "viseme": "L",
+          "start": 3.31,
+          "end": 3.426
+        },
+        {
+          "viseme": "E",
+          "start": 3.426,
+          "end": 3.542
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.542,
+          "end": 3.658
+        },
+        {
+          "viseme": "E",
+          "start": 3.658,
+          "end": 3.774
+        },
+        {
+          "viseme": "L",
+          "start": 3.774,
+          "end": 3.89
+        },
+        {
+          "viseme": "O",
+          "start": 3.89,
+          "end": 4.002
+        },
+        {
+          "viseme": "L",
+          "start": 4.002,
+          "end": 4.114
+        },
+        {
+          "viseme": "FV",
+          "start": 4.114,
+          "end": 4.226
+        },
+        {
+          "viseme": "E",
+          "start": 4.226,
+          "end": 4.338
+        },
+        {
+          "viseme": "L",
+          "start": 4.338,
+          "end": 4.45
+        },
+        {
+          "viseme": "E",
+          "start": 4.45,
+          "end": 4.63
+        },
+        {
+          "viseme": "L",
+          "start": 4.63,
+          "end": 4.81
+        },
+        {
+          "viseme": "FV",
+          "start": 4.81,
+          "end": 4.87
+        },
+        {
+          "viseme": "L",
+          "start": 4.87,
+          "end": 4.93
+        },
+        {
+          "viseme": "E",
+          "start": 4.93,
+          "end": 4.99
+        },
+        {
+          "viseme": "L",
+          "start": 4.99,
+          "end": 5.05
+        },
+        {
+          "viseme": "L",
+          "start": 5.05,
+          "end": 5.158
+        },
+        {
+          "viseme": "O",
+          "start": 5.158,
+          "end": 5.266
+        },
+        {
+          "viseme": "L",
+          "start": 5.266,
+          "end": 5.374
+        },
+        {
+          "viseme": "E",
+          "start": 5.374,
+          "end": 5.482
+        },
+        {
+          "viseme": "L",
+          "start": 5.482,
+          "end": 5.59
+        },
+        {
+          "viseme": "AI",
+          "start": 5.59,
+          "end": 5.71
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.71,
+          "end": 5.83
+        }
+      ],
+      "segments": [
+        {
+          "text": "I'm not mashing, I'm negotiating.",
+          "start": 0.0,
+          "end": 1.64,
+          "global_start": 11.489,
+          "global_end": 13.129
+        },
+        {
+          "text": "This machine respects confidence in fresh toner Sam.",
+          "start": 2.86,
+          "end": 5.88,
+          "global_start": 14.349,
+          "global_end": 17.369
+        }
+      ],
+      "words": [
+        {
+          "word": "I'm",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 11.489,
+          "global_end": 11.729
+        },
+        {
+          "word": "not",
+          "start": 0.24,
+          "end": 0.38,
+          "global_start": 11.729,
+          "global_end": 11.869
+        },
+        {
+          "word": "mashing,",
+          "start": 0.38,
+          "end": 0.9,
+          "global_start": 11.869,
+          "global_end": 12.389
+        },
+        {
+          "word": "I'm",
+          "start": 1.3,
+          "end": 1.5,
+          "global_start": 12.789,
+          "global_end": 12.989
+        },
+        {
+          "word": "negotiating.",
+          "start": 1.5,
+          "end": 1.64,
+          "global_start": 12.989,
+          "global_end": 13.129
+        },
+        {
+          "word": "This",
+          "start": 2.86,
+          "end": 2.98,
+          "global_start": 14.349,
+          "global_end": 14.469
+        },
+        {
+          "word": "machine",
+          "start": 2.98,
+          "end": 3.36,
+          "global_start": 14.469,
+          "global_end": 14.849
+        },
+        {
+          "word": "respects",
+          "start": 3.36,
+          "end": 3.94,
+          "global_start": 14.849,
+          "global_end": 15.429
+        },
+        {
+          "word": "confidence",
+          "start": 3.94,
+          "end": 4.5,
+          "global_start": 15.429,
+          "global_end": 15.989
+        },
+        {
+          "word": "in",
+          "start": 4.5,
+          "end": 4.86,
+          "global_start": 15.989,
+          "global_end": 16.349
+        },
+        {
+          "word": "fresh",
+          "start": 4.86,
+          "end": 5.1,
+          "global_start": 16.349,
+          "global_end": 16.589
+        },
+        {
+          "word": "toner",
+          "start": 5.1,
+          "end": 5.64,
+          "global_start": 16.589,
+          "global_end": 17.129
+        },
+        {
+          "word": "Sam.",
+          "start": 5.64,
+          "end": 5.88,
+          "global_start": 17.129,
+          "global_end": 17.369
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "lead",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-office-printer-jam-rage/scene_4.wav",
+      "start_sec": 17.98,
+      "end_sec": 23.895,
+      "duration_sec": 5.915,
+      "narration": "\"Sam... it printed your resignation letter. Eleven copies. Completely unprompted.\"",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "AI",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "viseme": "E",
+          "start": 0.65,
+          "end": 0.71
+        },
+        {
+          "viseme": "L",
+          "start": 0.71,
+          "end": 0.77
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.77,
+          "end": 0.81
+        },
+        {
+          "viseme": "L",
+          "start": 0.81,
+          "end": 0.85
+        },
+        {
+          "viseme": "E",
+          "start": 0.85,
+          "end": 0.89
+        },
+        {
+          "viseme": "L",
+          "start": 0.89,
+          "end": 0.93
+        },
+        {
+          "viseme": "E",
+          "start": 0.93,
+          "end": 0.97
+        },
+        {
+          "viseme": "E",
+          "start": 0.97,
+          "end": 1.063
+        },
+        {
+          "viseme": "U",
+          "start": 1.063,
+          "end": 1.157
+        },
+        {
+          "viseme": "L",
+          "start": 1.157,
+          "end": 1.25
+        },
+        {
+          "viseme": "L",
+          "start": 1.25,
+          "end": 1.306
+        },
+        {
+          "viseme": "E",
+          "start": 1.306,
+          "end": 1.362
+        },
+        {
+          "viseme": "L",
+          "start": 1.362,
+          "end": 1.418
+        },
+        {
+          "viseme": "AI",
+          "start": 1.418,
+          "end": 1.474
+        },
+        {
+          "viseme": "L",
+          "start": 1.474,
+          "end": 1.53
+        },
+        {
+          "viseme": "L",
+          "start": 1.53,
+          "end": 1.662
+        },
+        {
+          "viseme": "E",
+          "start": 1.662,
+          "end": 1.794
+        },
+        {
+          "viseme": "L",
+          "start": 1.794,
+          "end": 1.926
+        },
+        {
+          "viseme": "E",
+          "start": 1.926,
+          "end": 2.058
+        },
+        {
+          "viseme": "L",
+          "start": 2.058,
+          "end": 2.19
+        },
+        {
+          "viseme": "E",
+          "start": 3.01,
+          "end": 3.03
+        },
+        {
+          "viseme": "L",
+          "start": 3.018,
+          "end": 3.038
+        },
+        {
+          "viseme": "E",
+          "start": 3.026,
+          "end": 3.046
+        },
+        {
+          "viseme": "FV",
+          "start": 3.034,
+          "end": 3.054
+        },
+        {
+          "viseme": "E",
+          "start": 3.042,
+          "end": 3.062
+        },
+        {
+          "viseme": "O",
+          "start": 3.01,
+          "end": 3.123
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.123,
+          "end": 3.237
+        },
+        {
+          "viseme": "E",
+          "start": 3.237,
+          "end": 3.35
+        },
+        {
+          "viseme": "O",
+          "start": 4.09,
+          "end": 4.162
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.162,
+          "end": 4.234
+        },
+        {
+          "viseme": "L",
+          "start": 4.234,
+          "end": 4.306
+        },
+        {
+          "viseme": "E",
+          "start": 4.306,
+          "end": 4.378
+        },
+        {
+          "viseme": "L",
+          "start": 4.378,
+          "end": 4.45
+        },
+        {
+          "viseme": "U",
+          "start": 4.45,
+          "end": 4.65
+        },
+        {
+          "viseme": "L",
+          "start": 4.65,
+          "end": 4.85
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.85,
+          "end": 5.05
+        },
+        {
+          "viseme": "L",
+          "start": 5.05,
+          "end": 5.25
+        },
+        {
+          "viseme": "O",
+          "start": 5.25,
+          "end": 5.45
+        }
+      ],
+      "segments": [
+        {
+          "text": "Sam, it printed your resignation letter.",
+          "start": 0.0,
+          "end": 2.24,
+          "global_start": 17.98,
+          "global_end": 20.22
+        },
+        {
+          "text": "Eleven copies, completely unprompted.",
+          "start": 3.06,
+          "end": 5.5,
+          "global_start": 21.04,
+          "global_end": 23.48
+        }
+      ],
+      "words": [
+        {
+          "word": "Sam,",
+          "start": 0.0,
+          "end": 0.32,
+          "global_start": 17.98,
+          "global_end": 18.3
+        },
+        {
+          "word": "it",
+          "start": 0.7,
+          "end": 0.82,
+          "global_start": 18.68,
+          "global_end": 18.8
+        },
+        {
+          "word": "printed",
+          "start": 0.82,
+          "end": 1.02,
+          "global_start": 18.8,
+          "global_end": 19.0
+        },
+        {
+          "word": "your",
+          "start": 1.02,
+          "end": 1.3,
+          "global_start": 19.0,
+          "global_end": 19.28
+        },
+        {
+          "word": "resignation",
+          "start": 1.3,
+          "end": 1.58,
+          "global_start": 19.28,
+          "global_end": 19.56
+        },
+        {
+          "word": "letter.",
+          "start": 1.58,
+          "end": 2.24,
+          "global_start": 19.56,
+          "global_end": 20.22
+        },
+        {
+          "word": "Eleven",
+          "start": 3.06,
+          "end": 3.07,
+          "global_start": 21.04,
+          "global_end": 21.05
+        },
+        {
+          "word": "copies,",
+          "start": 3.06,
+          "end": 3.4,
+          "global_start": 21.04,
+          "global_end": 21.38
+        },
+        {
+          "word": "completely",
+          "start": 4.14,
+          "end": 4.5,
+          "global_start": 22.12,
+          "global_end": 22.48
+        },
+        {
+          "word": "unprompted.",
+          "start": 4.5,
+          "end": 5.5,
+          "global_start": 22.48,
+          "global_end": 23.48
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "lead",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-office-printer-jam-rage/scene_5.wav",
+      "start_sec": 23.895,
+      "end_sec": 29.383,
+      "duration_sec": 5.488,
+      "narration": "\"It smells fear, not deadlines! Subscribe before your printer reads this, man.\"",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "L",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.11,
+          "end": 0.197
+        },
+        {
+          "viseme": "E",
+          "start": 0.197,
+          "end": 0.283
+        },
+        {
+          "viseme": "L",
+          "start": 0.283,
+          "end": 0.37
+        },
+        {
+          "viseme": "FV",
+          "start": 0.37,
+          "end": 0.55
+        },
+        {
+          "viseme": "E",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "viseme": "L",
+          "start": 0.73,
+          "end": 0.91
+        },
+        {
+          "viseme": "L",
+          "start": 1.21,
+          "end": 1.297
+        },
+        {
+          "viseme": "O",
+          "start": 1.297,
+          "end": 1.383
+        },
+        {
+          "viseme": "L",
+          "start": 1.383,
+          "end": 1.47
+        },
+        {
+          "viseme": "L",
+          "start": 1.47,
+          "end": 1.546
+        },
+        {
+          "viseme": "E",
+          "start": 1.546,
+          "end": 1.622
+        },
+        {
+          "viseme": "L",
+          "start": 1.622,
+          "end": 1.698
+        },
+        {
+          "viseme": "E",
+          "start": 1.698,
+          "end": 1.774
+        },
+        {
+          "viseme": "L",
+          "start": 1.774,
+          "end": 1.85
+        },
+        {
+          "viseme": "U",
+          "start": 2.89,
+          "end": 2.91
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.898,
+          "end": 2.918
+        },
+        {
+          "viseme": "L",
+          "start": 2.906,
+          "end": 2.926
+        },
+        {
+          "viseme": "E",
+          "start": 2.914,
+          "end": 2.934
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.922,
+          "end": 2.942
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.89,
+          "end": 3.002
+        },
+        {
+          "viseme": "E",
+          "start": 3.002,
+          "end": 3.114
+        },
+        {
+          "viseme": "FV",
+          "start": 3.114,
+          "end": 3.226
+        },
+        {
+          "viseme": "O",
+          "start": 3.226,
+          "end": 3.338
+        },
+        {
+          "viseme": "L",
+          "start": 3.338,
+          "end": 3.45
+        },
+        {
+          "viseme": "E",
+          "start": 3.45,
+          "end": 3.523
+        },
+        {
+          "viseme": "U",
+          "start": 3.523,
+          "end": 3.597
+        },
+        {
+          "viseme": "L",
+          "start": 3.597,
+          "end": 3.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.67,
+          "end": 3.722
+        },
+        {
+          "viseme": "L",
+          "start": 3.722,
+          "end": 3.774
+        },
+        {
+          "viseme": "E",
+          "start": 3.774,
+          "end": 3.826
+        },
+        {
+          "viseme": "L",
+          "start": 3.826,
+          "end": 3.878
+        },
+        {
+          "viseme": "E",
+          "start": 3.878,
+          "end": 3.93
+        },
+        {
+          "viseme": "L",
+          "start": 3.93,
+          "end": 4.063
+        },
+        {
+          "viseme": "E",
+          "start": 4.063,
+          "end": 4.197
+        },
+        {
+          "viseme": "L",
+          "start": 4.197,
+          "end": 4.33
+        },
+        {
+          "viseme": "L",
+          "start": 4.33,
+          "end": 4.46
+        },
+        {
+          "viseme": "E",
+          "start": 4.46,
+          "end": 4.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.59,
+          "end": 4.71
+        },
+        {
+          "viseme": "AI",
+          "start": 4.71,
+          "end": 4.83
+        },
+        {
+          "viseme": "L",
+          "start": 4.83,
+          "end": 4.95
+        }
+      ],
+      "segments": [
+        {
+          "text": "It smells fear, not deadlines. Subscribe before your printer reads this man.",
+          "start": 0.0,
+          "end": 5.0,
+          "global_start": 23.895,
+          "global_end": 28.895
+        }
+      ],
+      "words": [
+        {
+          "word": "It",
+          "start": 0.0,
+          "end": 0.16,
+          "global_start": 23.895,
+          "global_end": 24.055
+        },
+        {
+          "word": "smells",
+          "start": 0.16,
+          "end": 0.42,
+          "global_start": 24.055,
+          "global_end": 24.315
+        },
+        {
+          "word": "fear,",
+          "start": 0.42,
+          "end": 0.96,
+          "global_start": 24.315,
+          "global_end": 24.855
+        },
+        {
+          "word": "not",
+          "start": 1.26,
+          "end": 1.52,
+          "global_start": 25.155,
+          "global_end": 25.415
+        },
+        {
+          "word": "deadlines.",
+          "start": 1.52,
+          "end": 1.9,
+          "global_start": 25.415,
+          "global_end": 25.795
+        },
+        {
+          "word": "Subscribe",
+          "start": 2.94,
+          "end": 2.95,
+          "global_start": 26.835,
+          "global_end": 26.845
+        },
+        {
+          "word": "before",
+          "start": 2.94,
+          "end": 3.5,
+          "global_start": 26.835,
+          "global_end": 27.395
+        },
+        {
+          "word": "your",
+          "start": 3.5,
+          "end": 3.72,
+          "global_start": 27.395,
+          "global_end": 27.615
+        },
+        {
+          "word": "printer",
+          "start": 3.72,
+          "end": 3.98,
+          "global_start": 27.615,
+          "global_end": 27.875
+        },
+        {
+          "word": "reads",
+          "start": 3.98,
+          "end": 4.38,
+          "global_start": 27.875,
+          "global_end": 28.275
+        },
+        {
+          "word": "this",
+          "start": 4.38,
+          "end": 4.64,
+          "global_start": 28.275,
+          "global_end": 28.535
+        },
+        {
+          "word": "man.",
+          "start": 4.64,
+          "end": 5.0,
+          "global_start": 28.535,
+          "global_end": 28.895
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "video_id": "dl-office-printer-jam-rage",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "target_resolution": "1080x1920",
+  "passed": true,
+  "qc_passed": true,
+  "white_pixel_ratio": 0.0019,
+  "mean_frame_motion": 30.485,
+  "duration_s": 29.458,
+  "expected_audio_duration_s": 29.383,
+  "duration_diff_s": 0.075,
+  "duration_sync_ok": true,
+  "mean_volume_db": -17.8,
+  "banned_placeholders_found": [],
+  "checks": {
+    "rico_backend_check": true,
+    "resolution_and_aspect": true,
+    "fps_24": true,
+    "pix_fmt_yuv420p": true,
+    "no_black_frames": true,
+    "audio_audible": true,
+    "duration_sync_check": true,
+    "white_void_check": true,
+    "motion_freeze_check": true,
+    "purity_no_banned_placeholders": true
+  },
+  "final": {
+    "duration_s": 29.458,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24.0,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "has_audio": true,
+    "duration_sec": 29.458,
+    "duration_diff_sec": 0.075
+  },
+  "skills_coverage": {
+    "total_discovered_skills": 149,
+    "quarantined_skills_count": 9,
+    "claude_stripped_count": 34,
+    "skills_applied_this_episode": [
+      "ams-captions-and-subtitles",
+      "ams-voice-and-audio",
+      "animated-drawings",
+      "animejs",
+      "bloodshot",
+      "cartoon-stickman-sketch",
+      "krita",
+      "libresprite",
+      "manimvox-voice",
+      "papercut-hook",
+      "papercut-script",
+      "papercut-strategy",
+      "waifu2x"
+    ],
+    "skills_applied_count": 13,
+    "cutaway_skills_rendered": [],
+    "video_model_used": false,
+    "claude_used": false,
+    "coverage_passed": true
+  },
+  "preview_frames": [
+    "/home/runner/work/videos/videos/renders/dl-office-printer-jam-rage/preview_frame_1.png",
+    "/home/runner/work/videos/videos/renders/dl-office-printer-jam-rage/preview_frame_2.png",
+    "/home/runner/work/videos/videos/renders/dl-office-printer-jam-rage/preview_frame_3.png",
+    "/home/runner/work/videos/videos/renders/dl-office-printer-jam-rage/preview_frame_4.png"
+  ]
+}

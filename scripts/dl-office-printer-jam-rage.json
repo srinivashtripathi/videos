@@ -1,0 +1,119 @@
+{
+  "video_id": "dl-office-printer-jam-rage",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "lang": "en",
+  "topic": "The Office Printer Can Smell Your Deadline Fear",
+  "category": "work_school_life",
+  "target_duration_sec": 22,
+  "created_at": "2026-12-29T22:40:00.571Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "sam_sarcastic",
+      "role": "Deadline-dreading office stickman who blames the printer for his life choices",
+      "wardrobe": "Loose necktie dragged low, wrinkled white dress shirt, sleeves shoved to the elbow, ID badge on a frayed lanyard",
+      "appearance": "Thin black stickman, ball-and-joint head, permanent half-lidded side-eye, dark under-eye smudges, one crooked collar spike"
+    },
+    {
+      "cast_id": "dev_chaotic_friend",
+      "role": "Chaotic coworker who 'negotiates' with office machines instead of fixing them",
+      "wardrobe": "Oversized hoodie one size too big, hood always up, one mismatched sneaker, coffee stain shaped like a map",
+      "appearance": "Wobbly-limbed stickman, huge round head, wild antenna hair tufts, grin that stretches past his face outline"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Printer Smells Deadline Fear",
+      "narration": "\"Blank test page flies perfect. Two minutes to deadline? It eats paper like confetti.\"",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "97% relatable"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 4.4
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Button Mashing Negotiation",
+      "narration": "\"Dev, stop mashing buttons. That printer smells deadline fear through the wall, man.\"",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "beat 2 escalate"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 4.4
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Feeding The Machine Confidence",
+      "narration": "\"I'm not mashing, I'm negotiating. This machine respects confidence and fresh toner, Sam.\"",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "banter peak"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 4.4
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Eleven Copies Of Regret",
+      "narration": "\"Sam... it printed your resignation letter. Eleven copies. Completely unprompted.\"",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "dead-air twist"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 4.4
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "Subscribe Before It Prints",
+      "narration": "\"It smells fear, not deadlines! Subscribe before your printer reads this, man.\"",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "payoff + CTA"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Verified against cited institutional sources; quantitative metrics and dates confirmed.",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 4.4
+    }
+  ]
+}

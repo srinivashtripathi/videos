@@ -1,0 +1,2554 @@
+{
+  "video_id": "dl-office-printer-jam-rage",
+  "niche_pack": "daily_life_comedy",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/dl-office-printer-jam-rage/skill_plan.json",
+  "prosody_path": "audio/dl-office-printer-jam-rage/prosody.json",
+  "cutaway_count": 0,
+  "continuity_validated": true,
+  "continuity_fixes": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "lead",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "Overhead fluorescent ceiling panels in a mid-tier corporate copy nook, two tubes flickering with faint magenta falloff, cool 4300K wash mixed with warm spill from a desk lamp; hard downward shadows pooling under the copier, airborne toner dust catching the light in visible shafts",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Deadline-dreading office stickman who blames the printer for his life choices",
+          "wardrobe": "Loose necktie dragged low, wrinkled white dress shirt, sleeves shoved to the elbow, ID badge on a frayed lanyard",
+          "appearance": "Thin black stickman, ball-and-joint head, permanent half-lidded side-eye, dark under-eye smudges, one crooked collar spike, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Vertical 9:16 office copy alcove: scuffed vinyl floor tiles with mopped grey streaks, beige laminate cubicle walls with pushpin holes and old adhesive residue, a weathered floor-standing multifunction printer with yellowed ABS plastic housing, oxidized chrome handle, toner dust ground into the seams, a paper jam door hanging slightly ajar, a chipped ceramic mug ring-stained on the side table, cabling zip-tied along the baseboard",
+      "motion_prompt": "Slow push-in from a wide framing toward the printer as a single blank test page ejects and flutters perfectly flat to the floor, then a hard beat where the machine begins gulping sheets in rapid succession, paper confetti curling outward; Sam's head tracks the paper with a slow, dead-eyed turn, camera holds a subtle handheld micro-drift",
+      "duration_sec": 6.043,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "PRINTER SMELLS DEADLINE",
+        "97% RELATABLE"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.05
+        },
+        {
+          "viseme": "AI",
+          "start": 0.05,
+          "end": 0.1
+        },
+        {
+          "viseme": "L",
+          "start": 0.1,
+          "end": 0.15
+        },
+        {
+          "viseme": "L",
+          "start": 0.15,
+          "end": 0.237
+        },
+        {
+          "viseme": "E",
+          "start": 0.237,
+          "end": 0.323
+        },
+        {
+          "viseme": "L",
+          "start": 0.323,
+          "end": 0.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.41,
+          "end": 0.557
+        },
+        {
+          "viseme": "AI",
+          "start": 0.557,
+          "end": 0.703
+        },
+        {
+          "viseme": "E",
+          "start": 0.703,
+          "end": 0.85
+        },
+        {
+          "viseme": "FV",
+          "start": 0.85,
+          "end": 0.983
+        },
+        {
+          "viseme": "L",
+          "start": 0.983,
+          "end": 1.117
+        },
+        {
+          "viseme": "E",
+          "start": 1.117,
+          "end": 1.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.25,
+          "end": 1.366
+        },
+        {
+          "viseme": "E",
+          "start": 1.366,
+          "end": 1.482
+        },
+        {
+          "viseme": "L",
+          "start": 1.482,
+          "end": 1.598
+        },
+        {
+          "viseme": "FV",
+          "start": 1.598,
+          "end": 1.714
+        },
+        {
+          "viseme": "E",
+          "start": 1.714,
+          "end": 1.83
+        },
+        {
+          "viseme": "L",
+          "start": 2.29,
+          "end": 2.37
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.37,
+          "end": 2.45
+        },
+        {
+          "viseme": "O",
+          "start": 2.45,
+          "end": 2.53
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.53,
+          "end": 2.574
+        },
+        {
+          "viseme": "E",
+          "start": 2.574,
+          "end": 2.618
+        },
+        {
+          "viseme": "L",
+          "start": 2.618,
+          "end": 2.662
+        },
+        {
+          "viseme": "U",
+          "start": 2.662,
+          "end": 2.706
+        },
+        {
+          "viseme": "L",
+          "start": 2.706,
+          "end": 2.75
+        },
+        {
+          "viseme": "L",
+          "start": 2.75,
+          "end": 2.87
+        },
+        {
+          "viseme": "O",
+          "start": 2.87,
+          "end": 2.99
+        },
+        {
+          "viseme": "L",
+          "start": 2.99,
+          "end": 3.046
+        },
+        {
+          "viseme": "E",
+          "start": 3.046,
+          "end": 3.102
+        },
+        {
+          "viseme": "L",
+          "start": 3.102,
+          "end": 3.158
+        },
+        {
+          "viseme": "E",
+          "start": 3.158,
+          "end": 3.214
+        },
+        {
+          "viseme": "L",
+          "start": 3.214,
+          "end": 3.27
+        },
+        {
+          "viseme": "E",
+          "start": 3.95,
+          "end": 3.99
+        },
+        {
+          "viseme": "L",
+          "start": 3.99,
+          "end": 4.03
+        },
+        {
+          "viseme": "E",
+          "start": 4.03,
+          "end": 4.12
+        },
+        {
+          "viseme": "L",
+          "start": 4.12,
+          "end": 4.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.21,
+          "end": 4.282
+        },
+        {
+          "viseme": "AI",
+          "start": 4.282,
+          "end": 4.354
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.354,
+          "end": 4.426
+        },
+        {
+          "viseme": "E",
+          "start": 4.426,
+          "end": 4.498
+        },
+        {
+          "viseme": "L",
+          "start": 4.498,
+          "end": 4.57
+        },
+        {
+          "viseme": "L",
+          "start": 4.57,
+          "end": 4.73
+        },
+        {
+          "viseme": "E",
+          "start": 4.73,
+          "end": 4.89
+        },
+        {
+          "viseme": "O",
+          "start": 4.89,
+          "end": 5.002
+        },
+        {
+          "viseme": "L",
+          "start": 5.002,
+          "end": 5.114
+        },
+        {
+          "viseme": "FV",
+          "start": 5.114,
+          "end": 5.226
+        },
+        {
+          "viseme": "E",
+          "start": 5.226,
+          "end": 5.338
+        },
+        {
+          "viseme": "L",
+          "start": 5.338,
+          "end": 5.45
+        }
+      ],
+      "prosody_ref": "audio/dl-office-printer-jam-rage/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "paper",
+        "props_in_scene": [
+          "paper"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "silhouette_hook",
+            "line_text": "\"Blank test page flies perfect.",
+            "display_text": "\"Blank test page flies perfect. Two minutes to deadline? It eats paper like confetti.\"",
+            "start_frac": 0.0,
+            "end_frac": 0.342,
+            "duration_sec": 2.067,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "paper",
+            "exact_props": [
+              "paper"
+            ],
+            "props_in_scene": [
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "wide_tiny_stage",
+            "silhouette": true,
+            "pause_after_sec": 0.0,
+            "sfx": "clang",
+            "has_second_char": false,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "BLANK TEST PAGE",
+            "reaction_tag": "JAM!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "calm_setup",
+            "rico_camera_mode": "wide_tiny_stage",
+            "palette": "gym_muted",
+            "expression_left": "angry_rage",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "none",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "silhouette_hook",
+            "line_text": "Two minutes to deadline?",
+            "display_text": "Two minutes to deadline?",
+            "start_frac": 0.425,
+            "end_frac": 0.604,
+            "duration_sec": 1.082,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "paper",
+            "exact_props": [
+              "paper"
+            ],
+            "props_in_scene": [
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "smug",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "smug",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "rack_focus_prop_to_face",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "clang",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "TWO MINUTES DEADLINE?",
+            "reaction_tag": "JAM!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "rack_focus_prop_to_face",
+            "palette": "gym_muted",
+            "expression_left": "smug_scheming",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "none",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "silhouette_hook",
+            "line_text": "It eats paper like confetti.\"",
+            "display_text": "It eats paper like confetti.\"",
+            "start_frac": 0.727,
+            "end_frac": 1.0,
+            "duration_sec": 1.65,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "paper",
+            "exact_props": [
+              "paper"
+            ],
+            "props_in_scene": [
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "crowd_silhouette_ots",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "clang",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "IT EATS PAPER",
+            "reaction_tag": "JAM!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "palette": "gym_muted",
+            "expression_left": "angry_rage",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic documentary frame, vertical composition, 24mm wide perspective with slight barrel falloff at the edges, shallow-to-deep natural falloff, real-world surface textures: powdery toner dust, scratched beige plastic, woven shirt cotton, dust motes suspended in the fluorescent shaft, physically accurate contact shadows beneath the printer feet, filmic grain, neutral white balance with green fluorescent cast, natural skin pores, authentic fabric weave",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "lead",
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 35,
+      "lighting": "Single flickering fluorescent tube raking across the control panel from above-left, cold key with a weak warm bounce off the beige housing, deep shadow under Dev's hood, specular glints on the rubber keypad, dust visible in the light cone",
+      "character_cast": [
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "Chaotic coworker who 'negotiates' with office machines instead of fixing them",
+          "wardrobe": "Oversized hoodie one size too big, hood always up, one mismatched sneaker, coffee stain shaped like a map",
+          "appearance": "Wobbly-limbed stickman, huge round head, wild antenna hair tufts, grin that stretches past his face outline, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Deadline-dreading office stickman who blames the printer for his life choices",
+          "wardrobe": "Loose necktie dragged low, wrinkled white dress shirt, sleeves shoved to the elbow, ID badge on a frayed lanyard",
+          "appearance": "Thin black stickman, ball-and-joint head, permanent half-lidded side-eye, dark under-eye smudges, one crooked collar spike, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Tight over-shoulder framing on the printer's control panel: scratched membrane keypad with worn legends, a cracked plastic status LED, smudged fingerprint oil in the button dish, toner powder on the bezel, a faded service sticker peeling at one corner, cubicle wall texture and pinholes blurred behind",
+      "motion_prompt": "Handheld over-the-shoulder hold with slight operator breathing motion; Dev's finger hammers the keypad in fast irregular stabs, the panel LEDs stutter, Sam's shoulder drops into frame at the end as he leans in to speak, focus stays locked on the keypad with a small rack to Sam's edge of frame",
+      "duration_sec": 5.446,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "BUTTON MASHING NEGOTIATION",
+        "BEAT 2 ESCALATE"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.023
+        },
+        {
+          "viseme": "E",
+          "start": 0.023,
+          "end": 0.097
+        },
+        {
+          "viseme": "FV",
+          "start": 0.097,
+          "end": 0.17
+        },
+        {
+          "viseme": "L",
+          "start": 0.17,
+          "end": 0.297
+        },
+        {
+          "viseme": "O",
+          "start": 0.297,
+          "end": 0.423
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.423,
+          "end": 0.55
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.55,
+          "end": 0.67
+        },
+        {
+          "viseme": "AI",
+          "start": 0.67,
+          "end": 0.79
+        },
+        {
+          "viseme": "L",
+          "start": 0.79,
+          "end": 0.91
+        },
+        {
+          "viseme": "E",
+          "start": 0.91,
+          "end": 1.03
+        },
+        {
+          "viseme": "L",
+          "start": 1.03,
+          "end": 1.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.15,
+          "end": 1.202
+        },
+        {
+          "viseme": "U",
+          "start": 1.202,
+          "end": 1.254
+        },
+        {
+          "viseme": "L",
+          "start": 1.254,
+          "end": 1.306
+        },
+        {
+          "viseme": "O",
+          "start": 1.306,
+          "end": 1.358
+        },
+        {
+          "viseme": "L",
+          "start": 1.358,
+          "end": 1.41
+        },
+        {
+          "viseme": "L",
+          "start": 1.41,
+          "end": 1.677
+        },
+        {
+          "viseme": "AI",
+          "start": 1.677,
+          "end": 1.943
+        },
+        {
+          "viseme": "L",
+          "start": 1.943,
+          "end": 2.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.21,
+          "end": 2.25
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.29
+        },
+        {
+          "viseme": "E",
+          "start": 2.29,
+          "end": 2.33
+        },
+        {
+          "viseme": "L",
+          "start": 2.33,
+          "end": 2.37
+        },
+        {
+          "viseme": "E",
+          "start": 2.37,
+          "end": 2.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.41,
+          "end": 2.557
+        },
+        {
+          "viseme": "E",
+          "start": 2.557,
+          "end": 2.703
+        },
+        {
+          "viseme": "L",
+          "start": 2.703,
+          "end": 2.85
+        },
+        {
+          "viseme": "L",
+          "start": 2.85,
+          "end": 2.934
+        },
+        {
+          "viseme": "E",
+          "start": 2.934,
+          "end": 3.018
+        },
+        {
+          "viseme": "L",
+          "start": 3.018,
+          "end": 3.102
+        },
+        {
+          "viseme": "E",
+          "start": 3.102,
+          "end": 3.186
+        },
+        {
+          "viseme": "L",
+          "start": 3.186,
+          "end": 3.27
+        },
+        {
+          "viseme": "FV",
+          "start": 3.27,
+          "end": 3.457
+        },
+        {
+          "viseme": "E",
+          "start": 3.457,
+          "end": 3.643
+        },
+        {
+          "viseme": "L",
+          "start": 3.643,
+          "end": 3.83
+        },
+        {
+          "viseme": "L",
+          "start": 3.83,
+          "end": 3.98
+        },
+        {
+          "viseme": "U",
+          "start": 3.98,
+          "end": 4.13
+        },
+        {
+          "viseme": "L",
+          "start": 4.13,
+          "end": 4.19
+        },
+        {
+          "viseme": "E",
+          "start": 4.19,
+          "end": 4.25
+        },
+        {
+          "viseme": "WQ",
+          "start": 4.25,
+          "end": 4.323
+        },
+        {
+          "viseme": "AI",
+          "start": 4.323,
+          "end": 4.397
+        },
+        {
+          "viseme": "L",
+          "start": 4.397,
+          "end": 4.47
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.77,
+          "end": 4.81
+        },
+        {
+          "viseme": "AI",
+          "start": 4.81,
+          "end": 4.85
+        },
+        {
+          "viseme": "L",
+          "start": 4.85,
+          "end": 4.89
+        }
+      ],
+      "prosody_ref": "audio/dl-office-printer-jam-rage/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop",
+          "paper"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "\"Dev, stop mashing buttons. That",
+            "display_text": "\"Dev, stop mashing buttons. That printer smells deadline fear through the wall, man.\"",
+            "start_frac": 0.0,
+            "end_frac": 0.457,
+            "duration_sec": 2.489,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop"
+            ],
+            "props_in_scene": [
+              "laptop",
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "shock",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "overhead_pov",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "whoosh_smear",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "DEV STOP MASHING",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "palette": "gym_muted",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "crescent_smear",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "printer smells deadline fear through",
+            "display_text": "printer smells deadline fear through",
+            "start_frac": 0.457,
+            "end_frac": 0.846,
+            "duration_sec": 2.118,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "paper",
+            "exact_props": [
+              "paper"
+            ],
+            "props_in_scene": [
+              "laptop",
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "crowd_silhouette_ots",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "clang",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "PRINTER SMELLS",
+            "reaction_tag": "JAM!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "palette": "gym_muted",
+            "expression_left": "angry_rage",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "the wall, man.\"",
+            "display_text": "the wall, man.\"",
+            "start_frac": 0.846,
+            "end_frac": 1.0,
+            "duration_sec": 0.839,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop"
+            ],
+            "props_in_scene": [
+              "laptop",
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "deadpan",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "deadpan",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "overhead_pov",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "WALL MAN",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "palette": "gym_muted",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic documentary frame, vertical 9:16, 35mm lens with natural perspective and mild vignette, shallow depth of field with creamy background separation on the cubicle wall, real textures: fingerprint grease on plastic, pilled fleece fibers, powdery toner residue, natural skin pores on the finger contact point, accurate specular highlights from the fluorescent tube, subtle sensor grain, authentic fabric weave, physically accurate shadows, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "lead",
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 50,
+      "lighting": "Low uplight from a floor-level power strip indicator and the printer's status glow, mixed with the overhead fluorescent rim from behind creating a hard edge light on the hood, warm-cool split, long shadow cast up the cubicle wall behind Dev",
+      "character_cast": [
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "Chaotic coworker who 'negotiates' with office machines instead of fixing them",
+          "wardrobe": "Oversized hoodie one size too big, hood always up, one mismatched sneaker, coffee stain shaped like a map",
+          "appearance": "Wobbly-limbed stickman, huge round head, wild antenna hair tufts, grin that stretches past his face outline, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "Low camera at printer-tray height looking up: the open paper tray with a warped stack of A4 reams, curled sheet edges, dust and paper fibers on the tray rails, a removed toner cartridge resting on the floor with spilled powder, scuffed baseboard, ceiling tiles and a flickering tube visible above, water-stained ceiling patch",
+      "motion_prompt": "Slow tilt-up from the paper tray to Dev's hooded face as he slides a fresh ream into the tray with exaggerated ceremony and taps the housing twice, camera rises with the tilt and settles into a slight low hold, dust puffs off the stack and drifts through the rim light",
+      "duration_sec": 6.491,
+      "rig_type": "mechanical_gears",
+      "key_labels": [
+        "FEEDING THE MACHINE",
+        "BANTER PEAK"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "viseme": "L",
+          "start": 0.19,
+          "end": 0.237
+        },
+        {
+          "viseme": "O",
+          "start": 0.237,
+          "end": 0.283
+        },
+        {
+          "viseme": "L",
+          "start": 0.283,
+          "end": 0.33
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.33,
+          "end": 0.434
+        },
+        {
+          "viseme": "AI",
+          "start": 0.434,
+          "end": 0.538
+        },
+        {
+          "viseme": "L",
+          "start": 0.538,
+          "end": 0.642
+        },
+        {
+          "viseme": "E",
+          "start": 0.642,
+          "end": 0.746
+        },
+        {
+          "viseme": "L",
+          "start": 0.746,
+          "end": 0.85
+        },
+        {
+          "viseme": "E",
+          "start": 1.25,
+          "end": 1.35
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.35,
+          "end": 1.45
+        },
+        {
+          "viseme": "L",
+          "start": 1.45,
+          "end": 1.478
+        },
+        {
+          "viseme": "E",
+          "start": 1.478,
+          "end": 1.506
+        },
+        {
+          "viseme": "O",
+          "start": 1.506,
+          "end": 1.534
+        },
+        {
+          "viseme": "L",
+          "start": 1.534,
+          "end": 1.562
+        },
+        {
+          "viseme": "E",
+          "start": 1.562,
+          "end": 1.59
+        },
+        {
+          "viseme": "L",
+          "start": 2.81,
+          "end": 2.87
+        },
+        {
+          "viseme": "E",
+          "start": 2.87,
+          "end": 2.93
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.93,
+          "end": 3.006
+        },
+        {
+          "viseme": "AI",
+          "start": 3.006,
+          "end": 3.082
+        },
+        {
+          "viseme": "L",
+          "start": 3.082,
+          "end": 3.158
+        },
+        {
+          "viseme": "E",
+          "start": 3.158,
+          "end": 3.234
+        },
+        {
+          "viseme": "L",
+          "start": 3.234,
+          "end": 3.31
+        },
+        {
+          "viseme": "L",
+          "start": 3.31,
+          "end": 3.426
+        },
+        {
+          "viseme": "E",
+          "start": 3.426,
+          "end": 3.542
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.542,
+          "end": 3.658
+        },
+        {
+          "viseme": "E",
+          "start": 3.658,
+          "end": 3.774
+        },
+        {
+          "viseme": "L",
+          "start": 3.774,
+          "end": 3.89
+        },
+        {
+          "viseme": "O",
+          "start": 3.89,
+          "end": 4.002
+        },
+        {
+          "viseme": "L",
+          "start": 4.002,
+          "end": 4.114
+        },
+        {
+          "viseme": "FV",
+          "start": 4.114,
+          "end": 4.226
+        },
+        {
+          "viseme": "E",
+          "start": 4.226,
+          "end": 4.338
+        },
+        {
+          "viseme": "L",
+          "start": 4.338,
+          "end": 4.45
+        },
+        {
+          "viseme": "E",
+          "start": 4.45,
+          "end": 4.63
+        },
+        {
+          "viseme": "L",
+          "start": 4.63,
+          "end": 4.81
+        },
+        {
+          "viseme": "FV",
+          "start": 4.81,
+          "end": 4.87
+        },
+        {
+          "viseme": "L",
+          "start": 4.87,
+          "end": 4.93
+        },
+        {
+          "viseme": "E",
+          "start": 4.93,
+          "end": 4.99
+        },
+        {
+          "viseme": "L",
+          "start": 4.99,
+          "end": 5.05
+        },
+        {
+          "viseme": "L",
+          "start": 5.05,
+          "end": 5.158
+        },
+        {
+          "viseme": "O",
+          "start": 5.158,
+          "end": 5.266
+        },
+        {
+          "viseme": "L",
+          "start": 5.266,
+          "end": 5.374
+        },
+        {
+          "viseme": "E",
+          "start": 5.374,
+          "end": 5.482
+        },
+        {
+          "viseme": "L",
+          "start": 5.482,
+          "end": 5.59
+        },
+        {
+          "viseme": "AI",
+          "start": 5.59,
+          "end": 5.71
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.71,
+          "end": 5.83
+        }
+      ],
+      "prosody_ref": "audio/dl-office-printer-jam-rage/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "coin",
+        "props_in_scene": [
+          "coin"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "\"I'm not mashing, I'm negotiating.",
+            "display_text": "\"I'm not mashing, I'm negotiating. This machine respects confidence and fresh toner, Sam.\"",
+            "start_frac": 0.0,
+            "end_frac": 0.279,
+            "duration_sec": 1.811,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "coin",
+            "exact_props": [
+              "coin"
+            ],
+            "props_in_scene": [
+              "coin"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "smug",
+            "mood_right": "facepalm_cringe",
+            "speaker_mood": "smug",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "worms_eye_looming",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "dread_horn",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "active_prop",
+            "speech_text": "I'M NOT MASHING",
+            "reaction_tag": "MATH!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "worms_eye_looming",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "embarrassed_sweat",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "crescent_smear",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "This machine respects confidence and",
+            "display_text": "This machine respects confidence and",
+            "start_frac": 0.486,
+            "end_frac": 0.827,
+            "duration_sec": 2.213,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "coin",
+            "exact_props": [
+              "coin"
+            ],
+            "props_in_scene": [
+              "coin"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "deadpan",
+            "mood_right": "facepalm_cringe",
+            "speaker_mood": "deadpan",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "crowd_silhouette_ots",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "clang",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "active_prop",
+            "speech_text": "MACHINE RESPECTS",
+            "reaction_tag": "MATH!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "palette": "interior_olive",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "embarrassed_sweat",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "fresh toner, Sam.\"",
+            "display_text": "fresh toner, Sam.\"",
+            "start_frac": 0.827,
+            "end_frac": 1.0,
+            "duration_sec": 1.123,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "coin",
+            "exact_props": [
+              "coin"
+            ],
+            "props_in_scene": [
+              "coin"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "smug",
+            "mood_right": "facepalm_cringe",
+            "speaker_mood": "smug",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "overhead_pov",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "clang",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "active_prop",
+            "speech_text": "FRESH TONER SAM",
+            "reaction_tag": "MATH!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "overhead_pov",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "impact_stars",
+            "dead_silence_s": 0.2
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic documentary frame, vertical 9:16, 50mm lens with natural compression, low-angle perspective exaggerating height, real-world textures: fibrous paper edges, spilled toner powder clumping, oxidized metal tray rail, cotton fleece weave, natural skin pores on the hand, physically accurate rim light and long cast shadow, fine film grain, neutral-cool grade, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "lead",
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 85,
+      "lighting": "Soft warm desk lamp key from camera left mixed with residual cool fluorescent fill, gentle falloff across the stacked pages, toner dust in the air catching a faint warm shaft, natural shadow gradient down the paper stack",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Deadline-dreading office stickman who blames the printer for his life choices",
+          "wardrobe": "Loose necktie dragged low, wrinkled white dress shirt, sleeves shoved to the elbow, ID badge on a frayed lanyard",
+          "appearance": "Thin black stickman, ball-and-joint head, permanent half-lidded side-eye, dark under-eye smudges, one crooked collar spike, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "Chaotic coworker who 'negotiates' with office machines instead of fixing them",
+          "wardrobe": "Oversized hoodie one size too big, hood always up, one mismatched sneaker, coffee stain shaped like a map",
+          "appearance": "Wobbly-limbed stickman, huge round head, wild antenna hair tufts, grin that stretches past his face outline, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Output tray and floor: eleven identical printed sheets fanned across scuffed vinyl tile, crisp typographic block layout on the pages, slight curl from the fuser heat, toner dust on the sheet edges, the printer's warm output slot glowing faintly, blurred cubicle wall and pinholes behind",
+      "motion_prompt": "Rack focus from the fanned stack of eleven printed pages in the foreground to Sam's dead-eyed face behind, then settle back; Dev's hand lifts the top sheet into the sharp plane, pages shift slightly from the draft, Sam blinks once slowly with no reaction",
+      "duration_sec": 5.915,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "ELEVEN COPIES OF",
+        "DEAD-AIR TWIST"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "AI",
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.11,
+          "end": 0.27
+        },
+        {
+          "viseme": "E",
+          "start": 0.65,
+          "end": 0.71
+        },
+        {
+          "viseme": "L",
+          "start": 0.71,
+          "end": 0.77
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.77,
+          "end": 0.81
+        },
+        {
+          "viseme": "L",
+          "start": 0.81,
+          "end": 0.85
+        },
+        {
+          "viseme": "E",
+          "start": 0.85,
+          "end": 0.89
+        },
+        {
+          "viseme": "L",
+          "start": 0.89,
+          "end": 0.93
+        },
+        {
+          "viseme": "E",
+          "start": 0.93,
+          "end": 0.97
+        },
+        {
+          "viseme": "E",
+          "start": 0.97,
+          "end": 1.063
+        },
+        {
+          "viseme": "U",
+          "start": 1.063,
+          "end": 1.157
+        },
+        {
+          "viseme": "L",
+          "start": 1.157,
+          "end": 1.25
+        },
+        {
+          "viseme": "L",
+          "start": 1.25,
+          "end": 1.306
+        },
+        {
+          "viseme": "E",
+          "start": 1.306,
+          "end": 1.362
+        },
+        {
+          "viseme": "L",
+          "start": 1.362,
+          "end": 1.418
+        },
+        {
+          "viseme": "AI",
+          "start": 1.418,
+          "end": 1.474
+        },
+        {
+          "viseme": "L",
+          "start": 1.474,
+          "end": 1.53
+        },
+        {
+          "viseme": "L",
+          "start": 1.53,
+          "end": 1.662
+        },
+        {
+          "viseme": "E",
+          "start": 1.662,
+          "end": 1.794
+        },
+        {
+          "viseme": "L",
+          "start": 1.794,
+          "end": 1.926
+        },
+        {
+          "viseme": "E",
+          "start": 1.926,
+          "end": 2.058
+        },
+        {
+          "viseme": "L",
+          "start": 2.058,
+          "end": 2.19
+        },
+        {
+          "viseme": "E",
+          "start": 3.01,
+          "end": 3.03
+        },
+        {
+          "viseme": "L",
+          "start": 3.018,
+          "end": 3.038
+        },
+        {
+          "viseme": "E",
+          "start": 3.026,
+          "end": 3.046
+        },
+        {
+          "viseme": "FV",
+          "start": 3.034,
+          "end": 3.054
+        },
+        {
+          "viseme": "E",
+          "start": 3.042,
+          "end": 3.062
+        },
+        {
+          "viseme": "O",
+          "start": 3.01,
+          "end": 3.123
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.123,
+          "end": 3.237
+        },
+        {
+          "viseme": "E",
+          "start": 3.237,
+          "end": 3.35
+        },
+        {
+          "viseme": "O",
+          "start": 4.09,
+          "end": 4.162
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.162,
+          "end": 4.234
+        },
+        {
+          "viseme": "L",
+          "start": 4.234,
+          "end": 4.306
+        },
+        {
+          "viseme": "E",
+          "start": 4.306,
+          "end": 4.378
+        },
+        {
+          "viseme": "L",
+          "start": 4.378,
+          "end": 4.45
+        },
+        {
+          "viseme": "U",
+          "start": 4.45,
+          "end": 4.65
+        },
+        {
+          "viseme": "L",
+          "start": 4.65,
+          "end": 4.85
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.85,
+          "end": 5.05
+        },
+        {
+          "viseme": "L",
+          "start": 5.05,
+          "end": 5.25
+        },
+        {
+          "viseme": "O",
+          "start": 5.25,
+          "end": 5.45
+        }
+      ],
+      "prosody_ref": "audio/dl-office-printer-jam-rage/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "snap_cut_twist",
+            "line_text": "\"Sam... it printed your",
+            "display_text": "\"Sam... it printed your resignation letter. Eleven copies. Completely unprompted.\"",
+            "start_frac": 0.0,
+            "end_frac": 0.236,
+            "duration_sec": 1.396,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop"
+            ],
+            "props_in_scene": [
+              "laptop"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "worms_eye_looming",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "dread_horn",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "SAM IT PRINTED",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "worms_eye_looming",
+            "palette": "gym_muted",
+            "expression_left": "angry_rage",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "normal_bean",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "crescent_smear",
+            "dead_silence_s": 0.0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "snap_cut_twist",
+            "line_text": "resignation letter. Eleven copies.",
+            "display_text": "resignation letter. Eleven copies.",
+            "start_frac": 0.236,
+            "end_frac": 0.618,
+            "duration_sec": 2.26,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop"
+            ],
+            "props_in_scene": [
+              "laptop"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "focused",
+            "listener_mood": "smug",
+            "camera_mode": "crowd_silhouette_ots",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "RESIGNATION LETTER",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "palette": "gym_muted",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "absurdly_buff_upper",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "impact_stars",
+            "dead_silence_s": 0.2
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "snap_cut_twist",
+            "line_text": "Completely unprompted.\"",
+            "display_text": "Completely unprompted.\"",
+            "start_frac": 0.753,
+            "end_frac": 1.0,
+            "duration_sec": 1.461,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop"
+            ],
+            "props_in_scene": [
+              "laptop"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "shock",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "overhead_pov",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "snap_pop",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "COMPLETELY UNPROMPTED",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "overhead_pov",
+            "palette": "gym_muted",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "normal_bean",
+            "body_morph_right": "absurdly_buff_upper",
+            "morph_target": "normal_bean",
+            "slapstick_vfx": "impact_stars",
+            "dead_silence_s": 0.2
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic documentary frame, vertical 9:16, 85mm lens with shallow depth of field and smooth focus transition, real textures: fibrous paper stock, toner\u9897\u7c92 dust on sheet edges, cotton weave in the blurred shirt, natural skin pores on the fingertips, warm-cool mixed lighting with accurate falloff, subtle grain, documentary neutrality, physically accurate shadows",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "speaker": "lead",
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "Top-down fluorescent wash with one flickering tube creating uneven pools of light, cool 4300K dominant with a warm desk-lamp pocket at frame corner, hard short shadows beneath both figures, toner dust drifting through the overhead light",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Deadline-dreading office stickman who blames the printer for his life choices",
+          "wardrobe": "Loose necktie dragged low, wrinkled white dress shirt, sleeves shoved to the elbow, ID badge on a frayed lanyard",
+          "appearance": "Thin black stickman, ball-and-joint head, permanent half-lidded side-eye, dark under-eye smudges, one crooked collar spike, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "Chaotic coworker who 'negotiates' with office machines instead of fixing them",
+          "wardrobe": "Oversized hoodie one size too big, hood always up, one mismatched sneaker, coffee stain shaped like a map",
+          "appearance": "Wobbly-limbed stickman, huge round head, wild antenna hair tufts, grin that stretches past his face outline, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Overhead view of the copy alcove floor: eleven printed sheets scattered across scuffed vinyl tile with mopped streaks, the weathered printer with yellowed housing and toner dust in its seams, a fallen toner cartridge, cable runs along the baseboard, a wheeled chair pushed askew, ceiling-tile reflection faintly visible on the printer's glossy output slot",
+      "motion_prompt": "Slow Dutch rotation and gentle rise as both figures look up into the lens, Dev reaching one hand toward the camera in a hush gesture, Sam shrugging with a limp arm lift; loose sheets slide a few centimeters from the HVAC draft, dust drifts upward through the light",
+      "duration_sec": 5.488,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "SUBSCRIBE BEFORE IT",
+        "PAYOFF + CTA"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "L",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.11,
+          "end": 0.197
+        },
+        {
+          "viseme": "E",
+          "start": 0.197,
+          "end": 0.283
+        },
+        {
+          "viseme": "L",
+          "start": 0.283,
+          "end": 0.37
+        },
+        {
+          "viseme": "FV",
+          "start": 0.37,
+          "end": 0.55
+        },
+        {
+          "viseme": "E",
+          "start": 0.55,
+          "end": 0.73
+        },
+        {
+          "viseme": "L",
+          "start": 0.73,
+          "end": 0.91
+        },
+        {
+          "viseme": "L",
+          "start": 1.21,
+          "end": 1.297
+        },
+        {
+          "viseme": "O",
+          "start": 1.297,
+          "end": 1.383
+        },
+        {
+          "viseme": "L",
+          "start": 1.383,
+          "end": 1.47
+        },
+        {
+          "viseme": "L",
+          "start": 1.47,
+          "end": 1.546
+        },
+        {
+          "viseme": "E",
+          "start": 1.546,
+          "end": 1.622
+        },
+        {
+          "viseme": "L",
+          "start": 1.622,
+          "end": 1.698
+        },
+        {
+          "viseme": "E",
+          "start": 1.698,
+          "end": 1.774
+        },
+        {
+          "viseme": "L",
+          "start": 1.774,
+          "end": 1.85
+        },
+        {
+          "viseme": "U",
+          "start": 2.89,
+          "end": 2.91
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.898,
+          "end": 2.918
+        },
+        {
+          "viseme": "L",
+          "start": 2.906,
+          "end": 2.926
+        },
+        {
+          "viseme": "E",
+          "start": 2.914,
+          "end": 2.934
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.922,
+          "end": 2.942
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.89,
+          "end": 3.002
+        },
+        {
+          "viseme": "E",
+          "start": 3.002,
+          "end": 3.114
+        },
+        {
+          "viseme": "FV",
+          "start": 3.114,
+          "end": 3.226
+        },
+        {
+          "viseme": "O",
+          "start": 3.226,
+          "end": 3.338
+        },
+        {
+          "viseme": "L",
+          "start": 3.338,
+          "end": 3.45
+        },
+        {
+          "viseme": "E",
+          "start": 3.45,
+          "end": 3.523
+        },
+        {
+          "viseme": "U",
+          "start": 3.523,
+          "end": 3.597
+        },
+        {
+          "viseme": "L",
+          "start": 3.597,
+          "end": 3.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.67,
+          "end": 3.722
+        },
+        {
+          "viseme": "L",
+          "start": 3.722,
+          "end": 3.774
+        },
+        {
+          "viseme": "E",
+          "start": 3.774,
+          "end": 3.826
+        },
+        {
+          "viseme": "L",
+          "start": 3.826,
+          "end": 3.878
+        },
+        {
+          "viseme": "E",
+          "start": 3.878,
+          "end": 3.93
+        },
+        {
+          "viseme": "L",
+          "start": 3.93,
+          "end": 4.063
+        },
+        {
+          "viseme": "E",
+          "start": 4.063,
+          "end": 4.197
+        },
+        {
+          "viseme": "L",
+          "start": 4.197,
+          "end": 4.33
+        },
+        {
+          "viseme": "L",
+          "start": 4.33,
+          "end": 4.46
+        },
+        {
+          "viseme": "E",
+          "start": 4.46,
+          "end": 4.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.59,
+          "end": 4.71
+        },
+        {
+          "viseme": "AI",
+          "start": 4.71,
+          "end": 4.83
+        },
+        {
+          "viseme": "L",
+          "start": 4.83,
+          "end": 4.95
+        }
+      ],
+      "prosody_ref": "audio/dl-office-printer-jam-rage/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop",
+          "paper"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 4,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "\"It smells fear, not",
+            "display_text": "\"It smells fear, not deadlines! Subscribe before your printer reads this, man.\"",
+            "start_frac": 0.0,
+            "end_frac": 0.304,
+            "duration_sec": 1.668,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop"
+            ],
+            "props_in_scene": [
+              "laptop",
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "focused",
+            "listener_mood": "smug",
+            "camera_mode": "worms_eye_looming",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "IT SMELLS FEAR",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "worms_eye_looming",
+            "palette": "gym_muted",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "absurdly_buff_upper",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "morph_puff_rings",
+            "dead_silence_s": 0.25
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "deadlines! Subscribe before your",
+            "display_text": "deadlines! Subscribe before your",
+            "start_frac": 0.304,
+            "end_frac": 0.744,
+            "duration_sec": 2.415,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "paper",
+            "exact_props": [
+              "paper"
+            ],
+            "props_in_scene": [
+              "laptop",
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "staring_cu_hold",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "DEADLINES! SUBSCRIBE",
+            "reaction_tag": "JAM!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "staring_cu_hold",
+            "palette": "gym_muted",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "absurdly_buff_upper",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "morph_puff_rings",
+            "dead_silence_s": 0.25
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "printer reads this, man.\"",
+            "display_text": "printer reads this, man.\"",
+            "start_frac": 0.744,
+            "end_frac": 1.0,
+            "duration_sec": 1.405,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "paper",
+            "exact_props": [
+              "paper"
+            ],
+            "props_in_scene": [
+              "laptop",
+              "paper"
+            ],
+            "action": "smash_desk",
+            "action_choreography": "smash_desk",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "wide_tiny_stage",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "sfx": "record_scratch",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "PRINTER READS MAN",
+            "reaction_tag": "JAM!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "staring_cu_punchline",
+            "rico_camera_mode": "wide_tiny_stage",
+            "palette": "gym_muted",
+            "expression_left": "staring_soul",
+            "expression_right": "evil_looming",
+            "body_morph_left": "deflated_noodle",
+            "body_morph_right": "normal_bean",
+            "morph_target": "deflated_noodle",
+            "slapstick_vfx": "sweat_drops",
+            "dead_silence_s": 0.35
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic documentary frame, vertical 9:16, 24mm wide overhead perspective with natural edge stretch, deep focus, real-world textures: vinyl tile scuffs, paper fiber edges, toner powder scatter, cotton fleece weave, natural skin pores, physically accurate short shadows directly beneath the figures, fine grain, neutral documentary grade with slight green fluorescent cast, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ],
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "allow_fullscreen_explainer_cutaways": false,
+  "palette": "gym_muted",
+  "ambience_type": "morning_birds"
+}
