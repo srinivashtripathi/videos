@@ -1,0 +1,689 @@
+{
+  "video_id": "dl-missed-bus-by-two-seconds",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "STICK_01",
+          "role": "The Sprinter",
+          "wardrobe": "wrinkled light-blue office shirt, crooked red tie, one untied brown dress shoe, canvas messenger bag slapping the hip",
+          "appearance": "round cel-shaded white head, giant dot eyes, thin stick limbs, brown shoes, sweat droplets flying off the forehead, tie permanently whipping behind, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "STICK_02",
+          "role": "The Bus Driver",
+          "wardrobe": "navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor",
+          "appearance": "round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Snooze Costs Everything \u2014 AURA: -999 \u2014 You hit snooze once",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 12.87,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "SNOOZE COSTS EVERYTHING",
+        "AURA: -999"
+      ],
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "alarm_clock",
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 6,
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "You hit snooze once.",
+            "start_frac": 0.0,
+            "end_frac": 0.083,
+            "room": "bedroom_morning",
+            "lighting": "morning_gold",
+            "prop": "alarm_clock",
+            "action": "jump_shock",
+            "mood_left": "panic",
+            "mood_right": "evil_scheme",
+            "camera_mode": "wide",
+            "sfx": "alarm",
+            "has_second_char": false,
+            "speaker": "left",
+            "speech_text": "HIT SNOOZE ONCE",
+            "reaction_tag": "WAKE UP!"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "One. Now it's 7:51, the bus leaves at 7:53,",
+            "start_frac": 0.166,
+            "end_frac": 0.505,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "close_left",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "right",
+            "speech_text": "NOW IT'S 751",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "and you're hopping on one foot jamming a dress shoe into the floor while toast hangs out of your mouth.",
+            "start_frac": 0.565,
+            "end_frac": 1.0,
+            "room": "kitchen_chaos",
+            "lighting": "kitchen_warm",
+            "prop": "toast",
+            "action": "drop_bounce",
+            "mood_left": "shock",
+            "mood_right": "deadpan",
+            "camera_mode": "dutch_shock",
+            "sfx": "bonk",
+            "has_second_char": false,
+            "speaker": "left",
+            "speech_text": "YOU'RE HOPPING FOOT",
+            "reaction_tag": "FLIP!"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Snooze Costs Everything \u2014 AURA: -999 \u2014 You hit snooze once. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Snooze Costs Everything \u2014 AURA: -999 \u2014 You hit snooze once. Subjects: The Sprinter wearing wrinkled light-blue office shirt, crooked red tie, one untied brown dress shoe, canvas messenger bag slapping the hip (round cel-shaded white head, giant dot eyes, thin stick limbs, brown shoes, sweat droplets flying off the forehead, tie permanently whipping behind, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); The Bus Driver wearing navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor (round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "STICK_02",
+          "role": "The Bus Driver",
+          "wardrobe": "navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor",
+          "appearance": "round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Puddle Ambush On Foot \u2014 GRIP: 0% FRICTION \u2014 You explode out the apartment door and sprint two blocks in dress shoes, one shoe already lost",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 12.187,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "PUDDLE AMBUSH ON",
+        "GRIP: 0% FRICTION"
+      ],
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "primary_room": "bus_stop_rain",
+        "primary_prop": "umbrella",
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 6,
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "You explode out the apartment door and sprint two blocks in",
+            "start_frac": 0.0,
+            "end_frac": 0.266,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "ots_right",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "EXPLODE OUT APARTMENT",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "dress shoes, one shoe already lost. A rain puddle launches a",
+            "start_frac": 0.266,
+            "end_frac": 0.671,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "angry_rage",
+            "mood_right": "smug",
+            "camera_mode": "low_heroic",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "right",
+            "speech_text": "DRESS SHOES SHOE",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "wave straight into your shins and the sidewalk betrayally tilts.",
+            "start_frac": 0.671,
+            "end_frac": 1.0,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "pan_lr",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "WAVE STRAIGHT SHINS",
+            "reaction_tag": "NOOO!"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Puddle Ambush On Foot \u2014 GRIP: 0% FRICTION \u2014 You explode out the apartment door and sprint two blocks in dress shoes, one shoe already lost. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Puddle Ambush On Foot \u2014 GRIP: 0% FRICTION \u2014 You explode out the apartment door and sprint two blocks in dress shoes, one shoe already lost. Subjects: The Bus Driver wearing navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor (round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "STICK_01",
+          "role": "The Sprinter",
+          "wardrobe": "wrinkled light-blue office shirt, crooked red tie, one untied brown dress shoe, canvas messenger bag slapping the hip",
+          "appearance": "round cel-shaded white head, giant dot eyes, thin stick limbs, brown shoes, sweat droplets flying off the forehead, tie permanently whipping behind, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "STICK_02",
+          "role": "The Bus Driver",
+          "wardrobe": "navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor",
+          "appearance": "round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Lighthouse Arms Activated \u2014 WAVE SPEED: 12Hz \u2014 You spot the bus two hundred meters away and start waving like a lighthouse in a hurricane",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 11.931,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "LIGHTHOUSE ARMS ACTIVATED",
+        "WAVE SPEED: 12HZ"
+      ],
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "primary_room": "bus_stop_rain",
+        "primary_prop": "umbrella",
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 6,
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "You spot the bus two hundred meters away and start waving like a lighthouse in a hurricane.",
+            "start_frac": 0.0,
+            "end_frac": 0.517,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "close_right",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "SPOT BUS TWO",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "Your tie cracks overhead, your bag flies off the shoulder,",
+            "start_frac": 0.517,
+            "end_frac": 0.896,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "camera_mode": "macro_prop",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speech_text": "TIE CRACKS OVERHEAD",
+            "reaction_tag": "WAIT..."
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "and the bus does not slow.",
+            "start_frac": 0.896,
+            "end_frac": 1.0,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "ots_left",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "BUS DOES NOT",
+            "reaction_tag": "NOOO!"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Lighthouse Arms Activated \u2014 WAVE SPEED: 12Hz \u2014 You spot the bus two hundred meters away and start waving like a lighthouse in a hurricane. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Lighthouse Arms Activated \u2014 WAVE SPEED: 12Hz \u2014 You spot the bus two hundred meters away and start waving like a lighthouse in a hurricane. Subjects: The Sprinter wearing wrinkled light-blue office shirt, crooked red tie, one untied brown dress shoe, canvas messenger bag slapping the hip (round cel-shaded white head, giant dot eyes, thin stick limbs, brown shoes, sweat droplets flying off the forehead, tie permanently whipping behind, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); The Bus Driver wearing navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor (round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "STICK_02",
+          "role": "The Bus Driver",
+          "wardrobe": "navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor",
+          "appearance": "round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Eye Contact, Doors Shut \u2014 EYE LOCK: 4.0s \u2014 The driver's mirror catches your eye",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 11.867,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "EYE CONTACT DOORS",
+        "EYE LOCK: 4.0S"
+      ],
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "primary_room": "bus_stop_rain",
+        "primary_prop": "umbrella",
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 6,
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "The driver's mirror catches your eye.",
+            "start_frac": 0.0,
+            "end_frac": 0.171,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "dutch_shock",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "DRIVER'S MIRROR",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "He sees you. You see him.",
+            "start_frac": 0.222,
+            "end_frac": 0.38,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "camera_mode": "wide",
+            "sfx": "bonk",
+            "has_second_char": false,
+            "speaker": "left",
+            "speech_text": "HE SEES SEE",
+            "reaction_tag": "WAIT..."
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "He holds a polite four-second stare,",
+            "start_frac": 0.432,
+            "end_frac": 0.583,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "camera_mode": "close_left",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "HE HOLDS POLITE",
+            "reaction_tag": "WAIT..."
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "then hisses the doors shut and rolls away exactly two seconds early.",
+            "start_frac": 0.583,
+            "end_frac": 1.0,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "camera_mode": "dutch_shock",
+            "sfx": "bonk",
+            "has_second_char": false,
+            "speaker": "left",
+            "speech_text": "HISSES DOORS SHUT",
+            "reaction_tag": "WAIT..."
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Eye Contact, Doors Shut \u2014 EYE LOCK: 4.0s \u2014 The driver's mirror catches your eye. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Eye Contact, Doors Shut \u2014 EYE LOCK: 4.0s \u2014 The driver's mirror catches your eye. Subjects: The Bus Driver wearing navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor (round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "STICK_01",
+          "role": "The Sprinter",
+          "wardrobe": "wrinkled light-blue office shirt, crooked red tie, one untied brown dress shoe, canvas messenger bag slapping the hip",
+          "appearance": "round cel-shaded white head, giant dot eyes, thin stick limbs, brown shoes, sweat droplets flying off the forehead, tie permanently whipping behind, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "STICK_02",
+          "role": "The Bus Driver",
+          "wardrobe": "navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor",
+          "appearance": "round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Public Witness Judges \u2014 DIGNITY: 0/100 \u2014 A cyclist with a coffee stops",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 11.995,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "PUBLIC WITNESS JUDGES",
+        "DIGNITY: 0/100"
+      ],
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "primary_room": "coffee_shop",
+        "primary_prop": "coffee_mug",
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 4,
+        "total_scenes": 6,
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "A cyclist with a coffee stops.",
+            "start_frac": 0.0,
+            "end_frac": 0.146,
+            "room": "coffee_shop",
+            "lighting": "morning_gold",
+            "prop": "coffee_mug",
+            "action": "chug_coffee",
+            "mood_left": "crying_sad",
+            "mood_right": "smug",
+            "camera_mode": "pan_lr",
+            "sfx": "splash",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "CYCLIST COFFEE STOPS",
+            "reaction_tag": "SPILL!"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "A guy in a suit slow-claps.",
+            "start_frac": 0.22,
+            "end_frac": 0.325,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "camera_mode": "ots_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speech_text": "GUY SUIT SLOW",
+            "reaction_tag": "WAIT..."
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "You drop to your knees, one arm still reaching toward the tail lights,",
+            "start_frac": 0.325,
+            "end_frac": 0.724,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "camera_mode": "low_heroic",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "DROP KNEES ARM",
+            "reaction_tag": "WAIT..."
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "while your lost shoe sits alone on the curb.",
+            "start_frac": 0.724,
+            "end_frac": 1.0,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "camera_mode": "pan_lr",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speech_text": "WHILE LOST SHOE",
+            "reaction_tag": "WAIT..."
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Public Witness Judges \u2014 DIGNITY: 0/100 \u2014 A cyclist with a coffee stops. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Public Witness Judges \u2014 DIGNITY: 0/100 \u2014 A cyclist with a coffee stops. Subjects: The Sprinter wearing wrinkled light-blue office shirt, crooked red tie, one untied brown dress shoe, canvas messenger bag slapping the hip (round cel-shaded white head, giant dot eyes, thin stick limbs, brown shoes, sweat droplets flying off the forehead, tie permanently whipping behind, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); The Bus Driver wearing navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor (round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "STICK_02",
+          "role": "The Bus Driver",
+          "wardrobe": "navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor",
+          "appearance": "round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Next Bus: 18 Minutes \u2014 NEXT BUS: 18:00 \u2014 The digital sign says next bus in eighteen minutes",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 11.782,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "NEXT BUS 18",
+        "NEXT BUS: 18:00"
+      ],
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "primary_room": "bus_stop_rain",
+        "primary_prop": "umbrella",
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 5,
+        "total_scenes": 6,
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "The digital sign says next bus in eighteen minutes.",
+            "start_frac": 0.0,
+            "end_frac": 0.246,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "ots_left",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "DIGITAL SIGN SAYS",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "You sit down, unwrap the crushed pastry from your bag,",
+            "start_frac": 0.314,
+            "end_frac": 0.599,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "shock",
+            "mood_right": "smug",
+            "camera_mode": "close_right",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "right",
+            "speech_text": "SIT DOWN UNWRAP",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "and eat it like a king.",
+            "start_frac": 0.599,
+            "end_frac": 0.717,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "panic",
+            "mood_right": "smug",
+            "camera_mode": "macro_prop",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "left",
+            "speech_text": "EAT IT LIKE",
+            "reaction_tag": "NOOO!"
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "Subscribe if this literally happened to you.",
+            "start_frac": 0.793,
+            "end_frac": 1.0,
+            "room": "bus_stop_rain",
+            "lighting": "rainy_overcast",
+            "prop": "umbrella",
+            "action": "sprint_miss",
+            "mood_left": "angry_rage",
+            "mood_right": "smug",
+            "camera_mode": "ots_left",
+            "sfx": "whoosh",
+            "has_second_char": true,
+            "speaker": "right",
+            "speech_text": "SUBSCRIBE IF LITERALLY",
+            "reaction_tag": "NOOO!"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Next Bus: 18 Minutes \u2014 NEXT BUS: 18:00 \u2014 The digital sign says next bus in eighteen minutes. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Next Bus: 18 Minutes \u2014 NEXT BUS: 18:00 \u2014 The digital sign says next bus in eighteen minutes. Subjects: The Bus Driver wearing navy uniform cap, epaulettes, white gloves, tiny rectangular mirror clipped to the sun visor (round cel-shaded white head, flat unimpressed line mouth, thick stick eyebrows, brown shoes, deadpan blink timing, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}

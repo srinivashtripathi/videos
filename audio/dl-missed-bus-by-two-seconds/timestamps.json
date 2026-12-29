@@ -1,0 +1,1601 @@
+{
+  "video_id": "dl-missed-bus-by-two-seconds",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 72.632,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/dl-missed-bus-by-two-seconds/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 12.87,
+      "duration_sec": 12.87,
+      "narration": "You hit snooze once. One. Now it's 7:51, the bus leaves at 7:53, and you're hopping on one foot jamming a dress shoe into the floor while toast hangs out of your mouth.",
+      "segments": [
+        {
+          "text": "You hit snooze once, one.",
+          "start": 0.0,
+          "end": 2.04,
+          "global_start": 0.0,
+          "global_end": 2.04
+        },
+        {
+          "text": "Now it's 751, the bus leaves at 753,",
+          "start": 2.88,
+          "end": 6.22,
+          "global_start": 2.88,
+          "global_end": 6.22
+        },
+        {
+          "text": "and you're hopping on one foot jamming a dress shoe",
+          "start": 6.96,
+          "end": 9.74,
+          "global_start": 6.96,
+          "global_end": 9.74
+        },
+        {
+          "text": "into the floor while toast hangs out of your mouth.",
+          "start": 9.74,
+          "end": 12.32,
+          "global_start": 9.74,
+          "global_end": 12.32
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 0.0,
+          "global_end": 0.1
+        },
+        {
+          "word": "hit",
+          "start": 0.1,
+          "end": 0.28,
+          "global_start": 0.1,
+          "global_end": 0.28
+        },
+        {
+          "word": "snooze",
+          "start": 0.28,
+          "end": 0.82,
+          "global_start": 0.28,
+          "global_end": 0.82
+        },
+        {
+          "word": "once,",
+          "start": 0.82,
+          "end": 1.02,
+          "global_start": 0.82,
+          "global_end": 1.02
+        },
+        {
+          "word": "one.",
+          "start": 2.04,
+          "end": 2.05,
+          "global_start": 2.04,
+          "global_end": 2.05
+        },
+        {
+          "word": "Now",
+          "start": 2.88,
+          "end": 2.89,
+          "global_start": 2.88,
+          "global_end": 2.89
+        },
+        {
+          "word": "it's",
+          "start": 2.88,
+          "end": 3.14,
+          "global_start": 2.88,
+          "global_end": 3.14
+        },
+        {
+          "word": "751,",
+          "start": 3.14,
+          "end": 3.82,
+          "global_start": 3.14,
+          "global_end": 3.82
+        },
+        {
+          "word": "the",
+          "start": 4.36,
+          "end": 4.54,
+          "global_start": 4.36,
+          "global_end": 4.54
+        },
+        {
+          "word": "bus",
+          "start": 4.54,
+          "end": 4.76,
+          "global_start": 4.54,
+          "global_end": 4.76
+        },
+        {
+          "word": "leaves",
+          "start": 4.76,
+          "end": 5.08,
+          "global_start": 4.76,
+          "global_end": 5.08
+        },
+        {
+          "word": "at",
+          "start": 5.08,
+          "end": 5.38,
+          "global_start": 5.08,
+          "global_end": 5.38
+        },
+        {
+          "word": "753,",
+          "start": 5.38,
+          "end": 6.22,
+          "global_start": 5.38,
+          "global_end": 6.22
+        },
+        {
+          "word": "and",
+          "start": 6.96,
+          "end": 7.12,
+          "global_start": 6.96,
+          "global_end": 7.12
+        },
+        {
+          "word": "you're",
+          "start": 7.12,
+          "end": 7.26,
+          "global_start": 7.12,
+          "global_end": 7.26
+        },
+        {
+          "word": "hopping",
+          "start": 7.26,
+          "end": 7.58,
+          "global_start": 7.26,
+          "global_end": 7.58
+        },
+        {
+          "word": "on",
+          "start": 7.58,
+          "end": 7.88,
+          "global_start": 7.58,
+          "global_end": 7.88
+        },
+        {
+          "word": "one",
+          "start": 7.88,
+          "end": 8.08,
+          "global_start": 7.88,
+          "global_end": 8.08
+        },
+        {
+          "word": "foot",
+          "start": 8.08,
+          "end": 8.46,
+          "global_start": 8.08,
+          "global_end": 8.46
+        },
+        {
+          "word": "jamming",
+          "start": 8.46,
+          "end": 9.02,
+          "global_start": 8.46,
+          "global_end": 9.02
+        },
+        {
+          "word": "a",
+          "start": 9.02,
+          "end": 9.12,
+          "global_start": 9.02,
+          "global_end": 9.12
+        },
+        {
+          "word": "dress",
+          "start": 9.12,
+          "end": 9.34,
+          "global_start": 9.12,
+          "global_end": 9.34
+        },
+        {
+          "word": "shoe",
+          "start": 9.34,
+          "end": 9.74,
+          "global_start": 9.34,
+          "global_end": 9.74
+        },
+        {
+          "word": "into",
+          "start": 9.74,
+          "end": 9.96,
+          "global_start": 9.74,
+          "global_end": 9.96
+        },
+        {
+          "word": "the",
+          "start": 9.96,
+          "end": 10.1,
+          "global_start": 9.96,
+          "global_end": 10.1
+        },
+        {
+          "word": "floor",
+          "start": 10.1,
+          "end": 10.36,
+          "global_start": 10.1,
+          "global_end": 10.36
+        },
+        {
+          "word": "while",
+          "start": 10.36,
+          "end": 10.74,
+          "global_start": 10.36,
+          "global_end": 10.74
+        },
+        {
+          "word": "toast",
+          "start": 10.74,
+          "end": 10.98,
+          "global_start": 10.74,
+          "global_end": 10.98
+        },
+        {
+          "word": "hangs",
+          "start": 10.98,
+          "end": 11.48,
+          "global_start": 10.98,
+          "global_end": 11.48
+        },
+        {
+          "word": "out",
+          "start": 11.48,
+          "end": 11.86,
+          "global_start": 11.48,
+          "global_end": 11.86
+        },
+        {
+          "word": "of",
+          "start": 11.86,
+          "end": 11.98,
+          "global_start": 11.86,
+          "global_end": 11.98
+        },
+        {
+          "word": "your",
+          "start": 11.98,
+          "end": 12.06,
+          "global_start": 11.98,
+          "global_end": 12.06
+        },
+        {
+          "word": "mouth.",
+          "start": 12.06,
+          "end": 12.32,
+          "global_start": 12.06,
+          "global_end": 12.32
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/dl-missed-bus-by-two-seconds/scene_2.wav",
+      "start_sec": 12.87,
+      "end_sec": 25.057,
+      "duration_sec": 12.187,
+      "narration": "You explode out the apartment door and sprint two blocks in dress shoes, one shoe already lost. A rain puddle launches a wave straight into your shins and the sidewalk betrayally tilts.",
+      "segments": [
+        {
+          "text": "You explode out the apartment door and sprint two blocks in dress shoes.",
+          "start": 0.0,
+          "end": 3.72,
+          "global_start": 12.87,
+          "global_end": 16.59
+        },
+        {
+          "text": "One shoe already lost.",
+          "start": 4.44,
+          "end": 5.6,
+          "global_start": 17.31,
+          "global_end": 18.47
+        },
+        {
+          "text": "A rain puddle launches a wave straight into your shins and the sidewalk betrayily tilts.",
+          "start": 6.5,
+          "end": 11.8,
+          "global_start": 19.37,
+          "global_end": 24.67
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 12.87,
+          "global_end": 12.99
+        },
+        {
+          "word": "explode",
+          "start": 0.12,
+          "end": 0.44,
+          "global_start": 12.99,
+          "global_end": 13.31
+        },
+        {
+          "word": "out",
+          "start": 0.44,
+          "end": 0.74,
+          "global_start": 13.31,
+          "global_end": 13.61
+        },
+        {
+          "word": "the",
+          "start": 0.74,
+          "end": 0.9,
+          "global_start": 13.61,
+          "global_end": 13.77
+        },
+        {
+          "word": "apartment",
+          "start": 0.9,
+          "end": 1.24,
+          "global_start": 13.77,
+          "global_end": 14.11
+        },
+        {
+          "word": "door",
+          "start": 1.24,
+          "end": 1.62,
+          "global_start": 14.11,
+          "global_end": 14.49
+        },
+        {
+          "word": "and",
+          "start": 1.62,
+          "end": 1.92,
+          "global_start": 14.49,
+          "global_end": 14.79
+        },
+        {
+          "word": "sprint",
+          "start": 1.92,
+          "end": 2.18,
+          "global_start": 14.79,
+          "global_end": 15.05
+        },
+        {
+          "word": "two",
+          "start": 2.18,
+          "end": 2.52,
+          "global_start": 15.05,
+          "global_end": 15.39
+        },
+        {
+          "word": "blocks",
+          "start": 2.52,
+          "end": 2.84,
+          "global_start": 15.39,
+          "global_end": 15.71
+        },
+        {
+          "word": "in",
+          "start": 2.84,
+          "end": 3.14,
+          "global_start": 15.71,
+          "global_end": 16.01
+        },
+        {
+          "word": "dress",
+          "start": 3.14,
+          "end": 3.32,
+          "global_start": 16.01,
+          "global_end": 16.19
+        },
+        {
+          "word": "shoes.",
+          "start": 3.32,
+          "end": 3.72,
+          "global_start": 16.19,
+          "global_end": 16.59
+        },
+        {
+          "word": "One",
+          "start": 4.44,
+          "end": 4.5,
+          "global_start": 17.31,
+          "global_end": 17.37
+        },
+        {
+          "word": "shoe",
+          "start": 4.5,
+          "end": 4.78,
+          "global_start": 17.37,
+          "global_end": 17.65
+        },
+        {
+          "word": "already",
+          "start": 4.78,
+          "end": 5.26,
+          "global_start": 17.65,
+          "global_end": 18.13
+        },
+        {
+          "word": "lost.",
+          "start": 5.26,
+          "end": 5.6,
+          "global_start": 18.13,
+          "global_end": 18.47
+        },
+        {
+          "word": "A",
+          "start": 6.5,
+          "end": 6.54,
+          "global_start": 19.37,
+          "global_end": 19.41
+        },
+        {
+          "word": "rain",
+          "start": 6.54,
+          "end": 6.76,
+          "global_start": 19.41,
+          "global_end": 19.63
+        },
+        {
+          "word": "puddle",
+          "start": 6.76,
+          "end": 7.26,
+          "global_start": 19.63,
+          "global_end": 20.13
+        },
+        {
+          "word": "launches",
+          "start": 7.26,
+          "end": 7.6,
+          "global_start": 20.13,
+          "global_end": 20.47
+        },
+        {
+          "word": "a",
+          "start": 7.6,
+          "end": 7.92,
+          "global_start": 20.47,
+          "global_end": 20.79
+        },
+        {
+          "word": "wave",
+          "start": 7.92,
+          "end": 8.18,
+          "global_start": 20.79,
+          "global_end": 21.05
+        },
+        {
+          "word": "straight",
+          "start": 8.18,
+          "end": 8.66,
+          "global_start": 21.05,
+          "global_end": 21.53
+        },
+        {
+          "word": "into",
+          "start": 8.66,
+          "end": 8.94,
+          "global_start": 21.53,
+          "global_end": 21.81
+        },
+        {
+          "word": "your",
+          "start": 8.94,
+          "end": 9.12,
+          "global_start": 21.81,
+          "global_end": 21.99
+        },
+        {
+          "word": "shins",
+          "start": 9.12,
+          "end": 9.52,
+          "global_start": 21.99,
+          "global_end": 22.39
+        },
+        {
+          "word": "and",
+          "start": 9.52,
+          "end": 9.96,
+          "global_start": 22.39,
+          "global_end": 22.83
+        },
+        {
+          "word": "the",
+          "start": 9.96,
+          "end": 10.06,
+          "global_start": 22.83,
+          "global_end": 22.93
+        },
+        {
+          "word": "sidewalk",
+          "start": 10.06,
+          "end": 10.36,
+          "global_start": 22.93,
+          "global_end": 23.23
+        },
+        {
+          "word": "betrayily",
+          "start": 10.36,
+          "end": 11.28,
+          "global_start": 23.23,
+          "global_end": 24.15
+        },
+        {
+          "word": "tilts.",
+          "start": 11.28,
+          "end": 11.8,
+          "global_start": 24.15,
+          "global_end": 24.67
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/dl-missed-bus-by-two-seconds/scene_3.wav",
+      "start_sec": 25.057,
+      "end_sec": 36.988,
+      "duration_sec": 11.931,
+      "narration": "You spot the bus two hundred meters away and start waving like a lighthouse in a hurricane. Your tie cracks overhead, your bag flies off the shoulder, and the bus does not slow.",
+      "segments": [
+        {
+          "text": "You spot the bus 200 meters away and start waving like a lighthouse in a hurricane.",
+          "start": 0.0,
+          "end": 4.66,
+          "global_start": 25.057,
+          "global_end": 29.717
+        },
+        {
+          "text": "Your tie cracks overhead, your bag flies off the shoulder, and the bus does not slow.",
+          "start": 5.8,
+          "end": 11.3,
+          "global_start": 30.857,
+          "global_end": 36.357
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 25.057,
+          "global_end": 25.157
+        },
+        {
+          "word": "spot",
+          "start": 0.1,
+          "end": 0.32,
+          "global_start": 25.157,
+          "global_end": 25.377
+        },
+        {
+          "word": "the",
+          "start": 0.32,
+          "end": 0.54,
+          "global_start": 25.377,
+          "global_end": 25.597
+        },
+        {
+          "word": "bus",
+          "start": 0.54,
+          "end": 0.74,
+          "global_start": 25.597,
+          "global_end": 25.797
+        },
+        {
+          "word": "200",
+          "start": 0.74,
+          "end": 1.12,
+          "global_start": 25.797,
+          "global_end": 26.177
+        },
+        {
+          "word": "meters",
+          "start": 1.12,
+          "end": 1.68,
+          "global_start": 26.177,
+          "global_end": 26.737
+        },
+        {
+          "word": "away",
+          "start": 1.68,
+          "end": 2.04,
+          "global_start": 26.737,
+          "global_end": 27.097
+        },
+        {
+          "word": "and",
+          "start": 2.04,
+          "end": 2.48,
+          "global_start": 27.097,
+          "global_end": 27.537
+        },
+        {
+          "word": "start",
+          "start": 2.48,
+          "end": 2.74,
+          "global_start": 27.537,
+          "global_end": 27.797
+        },
+        {
+          "word": "waving",
+          "start": 2.74,
+          "end": 3.02,
+          "global_start": 27.797,
+          "global_end": 28.077
+        },
+        {
+          "word": "like",
+          "start": 3.02,
+          "end": 3.46,
+          "global_start": 28.077,
+          "global_end": 28.517
+        },
+        {
+          "word": "a",
+          "start": 3.46,
+          "end": 3.58,
+          "global_start": 28.517,
+          "global_end": 28.637
+        },
+        {
+          "word": "lighthouse",
+          "start": 3.58,
+          "end": 3.94,
+          "global_start": 28.637,
+          "global_end": 28.997
+        },
+        {
+          "word": "in",
+          "start": 3.94,
+          "end": 4.36,
+          "global_start": 28.997,
+          "global_end": 29.417
+        },
+        {
+          "word": "a",
+          "start": 4.36,
+          "end": 4.42,
+          "global_start": 29.417,
+          "global_end": 29.477
+        },
+        {
+          "word": "hurricane.",
+          "start": 4.42,
+          "end": 4.66,
+          "global_start": 29.477,
+          "global_end": 29.717
+        },
+        {
+          "word": "Your",
+          "start": 5.8,
+          "end": 5.84,
+          "global_start": 30.857,
+          "global_end": 30.897
+        },
+        {
+          "word": "tie",
+          "start": 5.84,
+          "end": 6.14,
+          "global_start": 30.897,
+          "global_end": 31.197
+        },
+        {
+          "word": "cracks",
+          "start": 6.14,
+          "end": 6.5,
+          "global_start": 31.197,
+          "global_end": 31.557
+        },
+        {
+          "word": "overhead,",
+          "start": 6.5,
+          "end": 7.1,
+          "global_start": 31.557,
+          "global_end": 32.157
+        },
+        {
+          "word": "your",
+          "start": 7.86,
+          "end": 7.92,
+          "global_start": 32.917,
+          "global_end": 32.977
+        },
+        {
+          "word": "bag",
+          "start": 7.92,
+          "end": 8.2,
+          "global_start": 32.977,
+          "global_end": 33.257
+        },
+        {
+          "word": "flies",
+          "start": 8.2,
+          "end": 8.64,
+          "global_start": 33.257,
+          "global_end": 33.697
+        },
+        {
+          "word": "off",
+          "start": 8.64,
+          "end": 9.04,
+          "global_start": 33.697,
+          "global_end": 34.097
+        },
+        {
+          "word": "the",
+          "start": 9.04,
+          "end": 9.2,
+          "global_start": 34.097,
+          "global_end": 34.257
+        },
+        {
+          "word": "shoulder,",
+          "start": 9.2,
+          "end": 9.52,
+          "global_start": 34.257,
+          "global_end": 34.577
+        },
+        {
+          "word": "and",
+          "start": 10.06,
+          "end": 10.12,
+          "global_start": 35.117,
+          "global_end": 35.177
+        },
+        {
+          "word": "the",
+          "start": 10.12,
+          "end": 10.2,
+          "global_start": 35.177,
+          "global_end": 35.257
+        },
+        {
+          "word": "bus",
+          "start": 10.2,
+          "end": 10.44,
+          "global_start": 35.257,
+          "global_end": 35.497
+        },
+        {
+          "word": "does",
+          "start": 10.44,
+          "end": 10.68,
+          "global_start": 35.497,
+          "global_end": 35.737
+        },
+        {
+          "word": "not",
+          "start": 10.68,
+          "end": 10.96,
+          "global_start": 35.737,
+          "global_end": 36.017
+        },
+        {
+          "word": "slow.",
+          "start": 10.96,
+          "end": 11.3,
+          "global_start": 36.017,
+          "global_end": 36.357
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/dl-missed-bus-by-two-seconds/scene_4.wav",
+      "start_sec": 36.988,
+      "end_sec": 48.855,
+      "duration_sec": 11.867,
+      "narration": "The driver's mirror catches your eye. He sees you. You see him. He holds a polite four-second stare, then hisses the doors shut and rolls away exactly two seconds early.",
+      "segments": [
+        {
+          "text": "The driver's mirror catches your eye.",
+          "start": 0.0,
+          "end": 1.92,
+          "global_start": 36.988,
+          "global_end": 38.908
+        },
+        {
+          "text": "He sees you.",
+          "start": 2.5,
+          "end": 3.16,
+          "global_start": 39.488,
+          "global_end": 40.148
+        },
+        {
+          "text": "You see him.",
+          "start": 3.66,
+          "end": 4.28,
+          "global_start": 40.648,
+          "global_end": 41.268
+        },
+        {
+          "text": "He holds a polite four-second stare,",
+          "start": 4.86,
+          "end": 7.0,
+          "global_start": 41.848,
+          "global_end": 43.988
+        },
+        {
+          "text": "then hisses the doors shut and rolls away",
+          "start": 7.48,
+          "end": 9.68,
+          "global_start": 44.468,
+          "global_end": 46.668
+        },
+        {
+          "text": "exactly two seconds early.",
+          "start": 9.68,
+          "end": 11.26,
+          "global_start": 46.668,
+          "global_end": 48.248
+        }
+      ],
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 36.988,
+          "global_end": 37.088
+        },
+        {
+          "word": "driver's",
+          "start": 0.1,
+          "end": 0.6,
+          "global_start": 37.088,
+          "global_end": 37.588
+        },
+        {
+          "word": "mirror",
+          "start": 0.6,
+          "end": 0.82,
+          "global_start": 37.588,
+          "global_end": 37.808
+        },
+        {
+          "word": "catches",
+          "start": 0.82,
+          "end": 1.24,
+          "global_start": 37.808,
+          "global_end": 38.228
+        },
+        {
+          "word": "your",
+          "start": 1.24,
+          "end": 1.58,
+          "global_start": 38.228,
+          "global_end": 38.568
+        },
+        {
+          "word": "eye.",
+          "start": 1.58,
+          "end": 1.92,
+          "global_start": 38.568,
+          "global_end": 38.908
+        },
+        {
+          "word": "He",
+          "start": 2.5,
+          "end": 2.52,
+          "global_start": 39.488,
+          "global_end": 39.508
+        },
+        {
+          "word": "sees",
+          "start": 2.52,
+          "end": 2.72,
+          "global_start": 39.508,
+          "global_end": 39.708
+        },
+        {
+          "word": "you.",
+          "start": 2.72,
+          "end": 3.16,
+          "global_start": 39.708,
+          "global_end": 40.148
+        },
+        {
+          "word": "You",
+          "start": 3.66,
+          "end": 3.76,
+          "global_start": 40.648,
+          "global_end": 40.748
+        },
+        {
+          "word": "see",
+          "start": 3.76,
+          "end": 3.98,
+          "global_start": 40.748,
+          "global_end": 40.968
+        },
+        {
+          "word": "him.",
+          "start": 3.98,
+          "end": 4.28,
+          "global_start": 40.968,
+          "global_end": 41.268
+        },
+        {
+          "word": "He",
+          "start": 4.86,
+          "end": 4.96,
+          "global_start": 41.848,
+          "global_end": 41.948
+        },
+        {
+          "word": "holds",
+          "start": 4.96,
+          "end": 5.22,
+          "global_start": 41.948,
+          "global_end": 42.208
+        },
+        {
+          "word": "a",
+          "start": 5.22,
+          "end": 5.42,
+          "global_start": 42.208,
+          "global_end": 42.408
+        },
+        {
+          "word": "polite",
+          "start": 5.42,
+          "end": 5.7,
+          "global_start": 42.408,
+          "global_end": 42.688
+        },
+        {
+          "word": "four",
+          "start": 5.7,
+          "end": 6.12,
+          "global_start": 42.688,
+          "global_end": 43.108
+        },
+        {
+          "word": "-second",
+          "start": 6.12,
+          "end": 6.56,
+          "global_start": 43.108,
+          "global_end": 43.548
+        },
+        {
+          "word": "stare,",
+          "start": 6.56,
+          "end": 7.0,
+          "global_start": 43.548,
+          "global_end": 43.988
+        },
+        {
+          "word": "then",
+          "start": 7.48,
+          "end": 7.54,
+          "global_start": 44.468,
+          "global_end": 44.528
+        },
+        {
+          "word": "hisses",
+          "start": 7.54,
+          "end": 7.94,
+          "global_start": 44.528,
+          "global_end": 44.928
+        },
+        {
+          "word": "the",
+          "start": 7.94,
+          "end": 8.12,
+          "global_start": 44.928,
+          "global_end": 45.108
+        },
+        {
+          "word": "doors",
+          "start": 8.12,
+          "end": 8.4,
+          "global_start": 45.108,
+          "global_end": 45.388
+        },
+        {
+          "word": "shut",
+          "start": 8.4,
+          "end": 8.76,
+          "global_start": 45.388,
+          "global_end": 45.748
+        },
+        {
+          "word": "and",
+          "start": 8.76,
+          "end": 9.02,
+          "global_start": 45.748,
+          "global_end": 46.008
+        },
+        {
+          "word": "rolls",
+          "start": 9.02,
+          "end": 9.22,
+          "global_start": 46.008,
+          "global_end": 46.208
+        },
+        {
+          "word": "away",
+          "start": 9.22,
+          "end": 9.68,
+          "global_start": 46.208,
+          "global_end": 46.668
+        },
+        {
+          "word": "exactly",
+          "start": 9.68,
+          "end": 10.14,
+          "global_start": 46.668,
+          "global_end": 47.128
+        },
+        {
+          "word": "two",
+          "start": 10.14,
+          "end": 10.54,
+          "global_start": 47.128,
+          "global_end": 47.528
+        },
+        {
+          "word": "seconds",
+          "start": 10.54,
+          "end": 10.92,
+          "global_start": 47.528,
+          "global_end": 47.908
+        },
+        {
+          "word": "early.",
+          "start": 10.92,
+          "end": 11.26,
+          "global_start": 47.908,
+          "global_end": 48.248
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/dl-missed-bus-by-two-seconds/scene_5.wav",
+      "start_sec": 48.855,
+      "end_sec": 60.85,
+      "duration_sec": 11.995,
+      "narration": "A cyclist with a coffee stops. A guy in a suit slow-claps. You drop to your knees, one arm still reaching toward the tail lights, while your lost shoe sits alone on the curb.",
+      "segments": [
+        {
+          "text": "A cyclist with a coffee stops, a guy in a suit's slow claps.",
+          "start": 0.0,
+          "end": 4.12,
+          "global_start": 48.855,
+          "global_end": 52.975
+        },
+        {
+          "text": "You drop to your knees, one arm still reaching toward the tail lights, while your lost shoe",
+          "start": 4.82,
+          "end": 10.0,
+          "global_start": 53.675,
+          "global_end": 58.855
+        },
+        {
+          "text": "sits alone on the curb.",
+          "start": 10.0,
+          "end": 11.38,
+          "global_start": 58.855,
+          "global_end": 60.235
+        }
+      ],
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.12,
+          "global_start": 48.855,
+          "global_end": 48.975
+        },
+        {
+          "word": "cyclist",
+          "start": 0.12,
+          "end": 0.52,
+          "global_start": 48.975,
+          "global_end": 49.375
+        },
+        {
+          "word": "with",
+          "start": 0.52,
+          "end": 0.86,
+          "global_start": 49.375,
+          "global_end": 49.715
+        },
+        {
+          "word": "a",
+          "start": 0.86,
+          "end": 0.94,
+          "global_start": 49.715,
+          "global_end": 49.795
+        },
+        {
+          "word": "coffee",
+          "start": 0.94,
+          "end": 1.22,
+          "global_start": 49.795,
+          "global_end": 50.075
+        },
+        {
+          "word": "stops,",
+          "start": 1.22,
+          "end": 1.66,
+          "global_start": 50.075,
+          "global_end": 50.515
+        },
+        {
+          "word": "a",
+          "start": 2.5,
+          "end": 2.52,
+          "global_start": 51.355,
+          "global_end": 51.375
+        },
+        {
+          "word": "guy",
+          "start": 2.52,
+          "end": 2.78,
+          "global_start": 51.375,
+          "global_end": 51.635
+        },
+        {
+          "word": "in",
+          "start": 2.78,
+          "end": 3.04,
+          "global_start": 51.635,
+          "global_end": 51.895
+        },
+        {
+          "word": "a",
+          "start": 3.04,
+          "end": 3.12,
+          "global_start": 51.895,
+          "global_end": 51.975
+        },
+        {
+          "word": "suit's",
+          "start": 3.12,
+          "end": 3.52,
+          "global_start": 51.975,
+          "global_end": 52.375
+        },
+        {
+          "word": "slow",
+          "start": 3.52,
+          "end": 3.7,
+          "global_start": 52.375,
+          "global_end": 52.555
+        },
+        {
+          "word": "claps.",
+          "start": 3.7,
+          "end": 4.12,
+          "global_start": 52.555,
+          "global_end": 52.975
+        },
+        {
+          "word": "You",
+          "start": 4.82,
+          "end": 4.84,
+          "global_start": 53.675,
+          "global_end": 53.695
+        },
+        {
+          "word": "drop",
+          "start": 4.84,
+          "end": 5.04,
+          "global_start": 53.695,
+          "global_end": 53.895
+        },
+        {
+          "word": "to",
+          "start": 5.04,
+          "end": 5.3,
+          "global_start": 53.895,
+          "global_end": 54.155
+        },
+        {
+          "word": "your",
+          "start": 5.3,
+          "end": 5.42,
+          "global_start": 54.155,
+          "global_end": 54.275
+        },
+        {
+          "word": "knees,",
+          "start": 5.42,
+          "end": 5.76,
+          "global_start": 54.275,
+          "global_end": 54.615
+        },
+        {
+          "word": "one",
+          "start": 6.24,
+          "end": 6.44,
+          "global_start": 55.095,
+          "global_end": 55.295
+        },
+        {
+          "word": "arm",
+          "start": 6.44,
+          "end": 6.78,
+          "global_start": 55.295,
+          "global_end": 55.635
+        },
+        {
+          "word": "still",
+          "start": 6.78,
+          "end": 7.12,
+          "global_start": 55.635,
+          "global_end": 55.975
+        },
+        {
+          "word": "reaching",
+          "start": 7.12,
+          "end": 7.42,
+          "global_start": 55.975,
+          "global_end": 56.275
+        },
+        {
+          "word": "toward",
+          "start": 7.42,
+          "end": 7.8,
+          "global_start": 56.275,
+          "global_end": 56.655
+        },
+        {
+          "word": "the",
+          "start": 7.8,
+          "end": 8.0,
+          "global_start": 56.655,
+          "global_end": 56.855
+        },
+        {
+          "word": "tail",
+          "start": 8.0,
+          "end": 8.24,
+          "global_start": 56.855,
+          "global_end": 57.095
+        },
+        {
+          "word": "lights,",
+          "start": 8.24,
+          "end": 8.52,
+          "global_start": 57.095,
+          "global_end": 57.375
+        },
+        {
+          "word": "while",
+          "start": 9.04,
+          "end": 9.2,
+          "global_start": 57.895,
+          "global_end": 58.055
+        },
+        {
+          "word": "your",
+          "start": 9.2,
+          "end": 9.34,
+          "global_start": 58.055,
+          "global_end": 58.195
+        },
+        {
+          "word": "lost",
+          "start": 9.34,
+          "end": 9.64,
+          "global_start": 58.195,
+          "global_end": 58.495
+        },
+        {
+          "word": "shoe",
+          "start": 9.64,
+          "end": 10.0,
+          "global_start": 58.495,
+          "global_end": 58.855
+        },
+        {
+          "word": "sits",
+          "start": 10.0,
+          "end": 10.36,
+          "global_start": 58.855,
+          "global_end": 59.215
+        },
+        {
+          "word": "alone",
+          "start": 10.36,
+          "end": 10.66,
+          "global_start": 59.215,
+          "global_end": 59.515
+        },
+        {
+          "word": "on",
+          "start": 10.66,
+          "end": 11.02,
+          "global_start": 59.515,
+          "global_end": 59.875
+        },
+        {
+          "word": "the",
+          "start": 11.02,
+          "end": 11.14,
+          "global_start": 59.875,
+          "global_end": 59.995
+        },
+        {
+          "word": "curb.",
+          "start": 11.14,
+          "end": 11.38,
+          "global_start": 59.995,
+          "global_end": 60.235
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/dl-missed-bus-by-two-seconds/scene_6.wav",
+      "start_sec": 60.85,
+      "end_sec": 72.632,
+      "duration_sec": 11.782,
+      "narration": "The digital sign says next bus in eighteen minutes. You sit down, unwrap the crushed pastry from your bag, and eat it like a king. Subscribe if this literally happened to you.",
+      "segments": [
+        {
+          "text": "The digital sign says next bus in 18 minutes.",
+          "start": 0.0,
+          "end": 2.78,
+          "global_start": 60.85,
+          "global_end": 63.63
+        },
+        {
+          "text": "You sit down, unwrap the crushed pastry from your bag and eat it like a king.",
+          "start": 3.56,
+          "end": 8.12,
+          "global_start": 64.41,
+          "global_end": 68.97
+        },
+        {
+          "text": "Subscribe if this literally happened to you.",
+          "start": 8.98,
+          "end": 11.32,
+          "global_start": 69.83,
+          "global_end": 72.17
+        }
+      ],
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 60.85,
+          "global_end": 60.93
+        },
+        {
+          "word": "digital",
+          "start": 0.08,
+          "end": 0.38,
+          "global_start": 60.93,
+          "global_end": 61.23
+        },
+        {
+          "word": "sign",
+          "start": 0.38,
+          "end": 0.8,
+          "global_start": 61.23,
+          "global_end": 61.65
+        },
+        {
+          "word": "says",
+          "start": 0.8,
+          "end": 1.2,
+          "global_start": 61.65,
+          "global_end": 62.05
+        },
+        {
+          "word": "next",
+          "start": 1.2,
+          "end": 1.42,
+          "global_start": 62.05,
+          "global_end": 62.27
+        },
+        {
+          "word": "bus",
+          "start": 1.42,
+          "end": 1.8,
+          "global_start": 62.27,
+          "global_end": 62.65
+        },
+        {
+          "word": "in",
+          "start": 1.8,
+          "end": 2.06,
+          "global_start": 62.65,
+          "global_end": 62.91
+        },
+        {
+          "word": "18",
+          "start": 2.06,
+          "end": 2.38,
+          "global_start": 62.91,
+          "global_end": 63.23
+        },
+        {
+          "word": "minutes.",
+          "start": 2.38,
+          "end": 2.78,
+          "global_start": 63.23,
+          "global_end": 63.63
+        },
+        {
+          "word": "You",
+          "start": 3.56,
+          "end": 3.58,
+          "global_start": 64.41,
+          "global_end": 64.43
+        },
+        {
+          "word": "sit",
+          "start": 3.58,
+          "end": 3.78,
+          "global_start": 64.43,
+          "global_end": 64.63
+        },
+        {
+          "word": "down,",
+          "start": 3.78,
+          "end": 4.14,
+          "global_start": 64.63,
+          "global_end": 64.99
+        },
+        {
+          "word": "unwrap",
+          "start": 4.82,
+          "end": 5.16,
+          "global_start": 65.67,
+          "global_end": 66.01
+        },
+        {
+          "word": "the",
+          "start": 5.16,
+          "end": 5.34,
+          "global_start": 66.01,
+          "global_end": 66.19
+        },
+        {
+          "word": "crushed",
+          "start": 5.34,
+          "end": 5.54,
+          "global_start": 66.19,
+          "global_end": 66.39
+        },
+        {
+          "word": "pastry",
+          "start": 5.54,
+          "end": 6.04,
+          "global_start": 66.39,
+          "global_end": 66.89
+        },
+        {
+          "word": "from",
+          "start": 6.04,
+          "end": 6.36,
+          "global_start": 66.89,
+          "global_end": 67.21
+        },
+        {
+          "word": "your",
+          "start": 6.36,
+          "end": 6.5,
+          "global_start": 67.21,
+          "global_end": 67.35
+        },
+        {
+          "word": "bag",
+          "start": 6.5,
+          "end": 6.78,
+          "global_start": 67.35,
+          "global_end": 67.63
+        },
+        {
+          "word": "and",
+          "start": 6.78,
+          "end": 7.14,
+          "global_start": 67.63,
+          "global_end": 67.99
+        },
+        {
+          "word": "eat",
+          "start": 7.14,
+          "end": 7.4,
+          "global_start": 67.99,
+          "global_end": 68.25
+        },
+        {
+          "word": "it",
+          "start": 7.4,
+          "end": 7.54,
+          "global_start": 68.25,
+          "global_end": 68.39
+        },
+        {
+          "word": "like",
+          "start": 7.54,
+          "end": 7.72,
+          "global_start": 68.39,
+          "global_end": 68.57
+        },
+        {
+          "word": "a",
+          "start": 7.72,
+          "end": 7.86,
+          "global_start": 68.57,
+          "global_end": 68.71
+        },
+        {
+          "word": "king.",
+          "start": 7.86,
+          "end": 8.12,
+          "global_start": 68.71,
+          "global_end": 68.97
+        },
+        {
+          "word": "Subscribe",
+          "start": 8.98,
+          "end": 9.12,
+          "global_start": 69.83,
+          "global_end": 69.97
+        },
+        {
+          "word": "if",
+          "start": 9.12,
+          "end": 9.74,
+          "global_start": 69.97,
+          "global_end": 70.59
+        },
+        {
+          "word": "this",
+          "start": 9.74,
+          "end": 9.96,
+          "global_start": 70.59,
+          "global_end": 70.81
+        },
+        {
+          "word": "literally",
+          "start": 9.96,
+          "end": 10.36,
+          "global_start": 70.81,
+          "global_end": 71.21
+        },
+        {
+          "word": "happened",
+          "start": 10.36,
+          "end": 10.86,
+          "global_start": 71.21,
+          "global_end": 71.71
+        },
+        {
+          "word": "to",
+          "start": 10.86,
+          "end": 11.1,
+          "global_start": 71.71,
+          "global_end": 71.95
+        },
+        {
+          "word": "you.",
+          "start": 11.1,
+          "end": 11.32,
+          "global_start": 71.95,
+          "global_end": 72.17
+        }
+      ]
+    }
+  ]
+}
