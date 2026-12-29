@@ -780,12 +780,24 @@ def finalize_shots(
         comedy_cats = {
             "morning_chaos", "kitchen_fails", "commute_struggles",
             "home_chores", "shopping_money", "work_school_life",
+            "married_life", "sarcastic_real_life", "friends_chaos",
+            "enemies_rivals", "daily_struggles", "social_awkwardness",
             "dark_sarcasm", "corporate_satire", "modern_life_irony",
             "social_absurdity", "existential_humor",
+            "budget_delusions", "crypto_hype_fails", "emi_credit_traps",
+            "salary_day_vanish", "startup_bs_pitch",
+            "ancient_blunders", "royal_drama", "science_petty_feuds",
+            "war_tactics_gone_wrong",
+            "prod_deploy_chaos", "ai_buzzword_ceo", "helpdesk_pain",
+            "password_nightmares",
         }
+        active_pack = globals().get("_ACTIVE_NICHE_PACK_DATA")
+        if isinstance(active_pack, dict):
+            comedy_cats.update(active_pack.get("categories_list") or [])
         try:
             sys.path.insert(0, str(REPO_ROOT / "scripts"))
             ts_words = ts_entry.get("words") if isinstance(ts_entry, dict) else []
+            ts_cues = ts_entry.get("inline_cues") if isinstance(ts_entry, dict) else (sc.get("inline_cues") or [])
             if category in comedy_cats:
                 from comedy_director import build_comedy_blueprint_with_llm
                 comedy_blueprint = build_comedy_blueprint_with_llm(
@@ -794,6 +806,13 @@ def finalize_shots(
                     words=ts_words or [],
                     scene_idx=idx,
                     total_scenes=len(scenes),
+                    api_key=globals().get("_ACTIVE_API_KEY", None),
+                    inline_cues=ts_cues,
+                    skill_plan=globals().get("_ACTIVE_SKILL_PLAN", None),
+                    scene_duration_sec=duration_sec,
+                    niche_pack=globals().get("_ACTIVE_NICHE_PACK", "daily_life_comedy"),
+                    lang=globals().get("_ACTIVE_LANG", "en"),
+                    pack_data=active_pack,
                 )
             else:
                 from visual_director import build_scene_blueprint_with_llm
@@ -810,6 +829,7 @@ def finalize_shots(
         shot_obj = sanitize_obj({
             "scene_id": scene_id,
             "scene_number": scene_number,
+            "speaker": str(sc.get("speaker") or ts_entry.get("speaker") or "lead"),
             "camera_angle": camera_angle,
             "lens_mm": lens_mm,
             "lighting": lighting,
@@ -819,6 +839,10 @@ def finalize_shots(
             "duration_sec": duration_sec,
             "rig_type": rig_type,
             "key_labels": key_labels,
+            "inline_cues": (ts_entry.get("inline_cues") if isinstance(ts_entry, dict) else None) or sc.get("inline_cues") or [],
+            "visemes": (ts_entry.get("visemes") if isinstance(ts_entry, dict) else None) or [],
+            "prosody_ref": globals().get("_ACTIVE_PROSODY_REF", ""),
+            "skill_tokens": dict((globals().get("_ACTIVE_SKILL_PLAN") or {}).get("skill_tokens") or {}),
             "visual_blueprint": visual_blueprint,
             "comedy_blueprint": comedy_blueprint,
             "visual_prompt": visual_prompt,
@@ -836,6 +860,8 @@ def main() -> int:
     parser.add_argument("--video-id", required=True, help="Video ID matching scripts/{video_id}.json and audio/{video_id}/timestamps.json")
     parser.add_argument("--aspect", default="9:16", choices=["16:9", "9:16"], help="Target aspect ratio (default: 9:16)")
     parser.add_argument("--style", default="craft_paper", help="Visual style hint (default: craft_paper)")
+    parser.add_argument("--niche-pack", default=None, help="Niche pack ID (default: channel-config active_niche_pack)")
+    parser.add_argument("--lang", default=None, help="Language override (en|hi|hinglish)")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline director without NVIDIA NIM call")
     parser.add_argument("--root", default=str(REPO_ROOT), help="Workspace root directory (default: repository root)")
     args = parser.parse_args()
@@ -869,6 +895,30 @@ def main() -> int:
     script_cast = normalize_script_cast(script_data, category)
 
     api_key = "" if args.offline else (os.environ.get("QWEN35B_API_KEY") or os.environ.get("NVIDIA_API_KEY") or "").strip()
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    from niche_loader import load_niche_pack
+    from skill_registry import build_episode_skill_plan, route_cutaways_for_beats
+    from comedy_director import CAMERAS as COMEDY_CAMERAS, enrich_cutaways_with_llm
+
+    resolved_pack_id = args.niche_pack or script_data.get("niche_pack") or None
+    pack_data = load_niche_pack(resolved_pack_id, root=root)
+    resolved_lang = str(args.lang or script_data.get("lang") or ts_data.get("lang") or "en").strip().lower()
+
+    skill_plan = build_episode_skill_plan(
+        video_id=args.video_id,
+        category=category,
+        topic_text=str(script_data.get("topic") or ""),
+        root=root,
+        preferred_archetypes=pack_data.get("preferred_cutaway_archetypes"),
+        niche_pack=pack_data.get("pack_id"),
+    )
+    globals()["_ACTIVE_API_KEY"] = api_key
+    globals()["_ACTIVE_SKILL_PLAN"] = skill_plan
+    globals()["_ACTIVE_PROSODY_REF"] = str(ts_data.get("prosody_path") or f"audio/{args.video_id}/prosody.json")
+    globals()["_ACTIVE_NICHE_PACK"] = pack_data.get("pack_id")
+    globals()["_ACTIVE_NICHE_PACK_DATA"] = pack_data
+    globals()["_ACTIVE_LANG"] = resolved_lang
+
     generator_source = "deterministic_photographic_director"
     raw_shots: list[dict[str, Any]]
 
@@ -898,11 +948,54 @@ def main() -> int:
         aspect_ratio=args.aspect,
     )
 
+    # Route 1-4 non-adjacent parametric cutaways across all comedy beats + Spatial Continuity Validator
+    all_comedy_beats: list[dict[str, Any]] = []
+    for shot in final_shots:
+        cb = shot.get("comedy_blueprint")
+        if isinstance(cb, dict) and cb.get("beats"):
+            all_comedy_beats.extend(cb["beats"])
+
+    if all_comedy_beats:
+        route_cutaways_for_beats(all_comedy_beats, skill_plan, str(script_data.get("topic") or ""), fps=24)
+        if api_key:
+            enrich_cutaways_with_llm(all_comedy_beats, api_key=api_key)
+
+    continuity_fixes = 0
+    prev_cam_mode = ""
+    for shot in final_shots:
+        cb = shot.get("comedy_blueprint")
+        if not (isinstance(cb, dict) and cb.get("beats")):
+            continue
+        scene_props = list(cb.get("props_in_scene") or [])
+        for b in cb["beats"]:
+            p = b.get("prop")
+            if p and p not in scene_props:
+                scene_props.append(p)
+                continuity_fixes += 1
+            b["props_in_scene"] = list(scene_props)
+            if b.get("camera_mode") == prev_cam_mode and prev_cam_mode:
+                idx_c = COMEDY_CAMERAS.index(prev_cam_mode) if prev_cam_mode in COMEDY_CAMERAS else 0
+                b["camera_mode"] = COMEDY_CAMERAS[(idx_c + 1) % len(COMEDY_CAMERAS)]
+                continuity_fixes += 1
+            prev_cam_mode = str(b.get("camera_mode") or "")
+            if not b.get("gaze_target"):
+                b["gaze_target"] = "other_speaker" if b.get("has_second_char") else "active_prop"
+                continuity_fixes += 1
+        cb["props_in_scene"] = scene_props
+
+    cutaway_count = sum(1 for b in all_comedy_beats if isinstance(b.get("cutaway"), dict) and b["cutaway"].get("enabled"))
     shots_payload = {
         "video_id": args.video_id,
+        "niche_pack": pack_data.get("pack_id"),
+        "lang": resolved_lang,
         "aspect_ratio": args.aspect,
         "generator": generator_source,
         "photorealism_validated": True,
+        "skill_plan_path": f"shots/{args.video_id}/skill_plan.json",
+        "prosody_path": globals()["_ACTIVE_PROSODY_REF"],
+        "cutaway_count": cutaway_count,
+        "continuity_validated": True,
+        "continuity_fixes": continuity_fixes,
         "shots": final_shots,
     }
 
@@ -920,6 +1013,9 @@ def main() -> int:
                 "aspect_ratio": args.aspect,
                 "generator": generator_source,
                 "shot_count": len(final_shots),
+                "cutaway_count": cutaway_count,
+                "continuity_fixes": continuity_fixes,
+                "skill_plan_path": shots_payload["skill_plan_path"],
                 "camera_angles": [s["camera_angle"] for s in final_shots],
                 "total_duration_sec": round(sum(s["duration_sec"] for s in final_shots), 3),
                 "shots_path": str(shots_path),

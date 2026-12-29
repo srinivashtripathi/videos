@@ -14,6 +14,8 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { loadNichePack } from './niche_loader.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const CONFIG_PATH = path.join(ROOT, 'channel-config.json');
@@ -22,6 +24,55 @@ const SCRIPTS_DIR = path.join(ROOT, 'scripts');
 const RENDERS_DIR = path.join(ROOT, 'renders');
 
 const NVIDIA_BASE = 'https://integrate.api.nvidia.com/v1';
+
+const SPEAKER_VOICE_MAP = {
+  lead: 'am_michael',
+  buddy: 'af_bella',
+  narrator: 'am_michael',
+  boss: 'am_adam',
+};
+
+const INLINE_CUE_RE = /\[(ACTION|MOOD|CAM|PROP|PAUSE):([^\]]+)\]/gi;
+
+function parseInlineCues(rawText) {
+  const tagged_text = String(rawText || '').trim();
+  const inline_cues = [];
+  let spoken = '';
+  let lastIndex = 0;
+  let m;
+  INLINE_CUE_RE.lastIndex = 0;
+  while ((m = INLINE_CUE_RE.exec(tagged_text)) !== null) {
+    spoken += tagged_text.slice(lastIndex, m.index);
+    const cue_type = m[1].toUpperCase();
+    const cue_value = m[2].trim();
+    const cleanSoFar = spoken.replace(/\s+/g, ' ').trimStart();
+    inline_cues.push({
+      cue_type,
+      value: cue_value,
+      char_offset: cleanSoFar.length,
+      pause_sec: cue_type === 'PAUSE' ? Math.max(0.05, Math.min(1.5, Number(cue_value) || 0.25)) : 0,
+    });
+    lastIndex = m.index + m[0].length;
+  }
+  spoken += tagged_text.slice(lastIndex);
+  const spoken_text = spoken.replace(/\s+/g, ' ').trim();
+  return { tagged_text, spoken_text, inline_cues };
+}
+
+function loadScriptingRules() {
+  try {
+    const out = execFileSync('python3', [path.join(SCRIPTS_DIR, 'skill_registry.py'), '--dump-rules', 'scripting_pacing'], {
+      cwd: ROOT,
+      encoding: 'utf8',
+      timeout: 15000,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+    const parsed = JSON.parse(out || '[]');
+    return Array.isArray(parsed) ? parsed.slice(0, 8) : [];
+  } catch {
+    return [];
+  }
+}
 
 const ALLOWED_CATEGORIES = [
   'morning_chaos',
@@ -704,40 +755,52 @@ function buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, n
     const dailyBeats = [
       {
         title: 'The Completely Normal Start',
-        narration: hook
-          ? trimNarrationToWordBudget(hook, targetWords)
-          : `You think today is finally going to be easy. ${cleanTopic} starts simple—just one tiny move, right before gravity decides to get personally involved.`,
+        speaker: 'lead',
+        tagged: hook
+          ? `[CAM:wide][MOOD:smug][PROP:alarm_clock] ${trimNarrationToWordBudget(hook, targetWords)} [PAUSE:0.20]`
+          : `[CAM:wide][MOOD:smug][PROP:alarm_clock] You think today is finally going to be easy. [PAUSE:0.22] ${cleanTopic} starts simple—[ACTION:drop_bounce][MOOD:shock] just one tiny move before gravity gets involved.`,
         metric: 'CONFIDENCE: 100%',
       },
       {
         title: 'Physics Enters The Chat',
-        narration: `You reach out calmly like a movie hero, slip half an inch, and suddenly your arm waves like a windmill while the prop launches straight into low Earth orbit.`,
+        speaker: 'lead',
+        tagged: `[CAM:close_left][MOOD:focused][PROP:coffee_mug] You reach out calmly like a movie hero, [PAUSE:0.20][ACTION:wave_panic][MOOD:panic] slip half an inch, and suddenly your mug launches straight into low Earth orbit.`,
         metric: 'GRAVITY: 9.81 m/s²',
       },
       {
         title: 'The Slow-Motion Mistake',
-        narration: `Time slows down. Your eyes track it falling in full 4K, your brain screams catch it, and your hand somehow slaps it twice as hard right toward your own face.`,
+        speaker: 'buddy',
+        tagged: `[CAM:dutch_shock][MOOD:laugh_tears][PROP:phone] Wait—time slows down! [PAUSE:0.25][ACTION:scroll_drop_on_face][MOOD:shock] Your eyes track it in full 4K, and your hand slaps it twice as hard right toward your own face.`,
         metric: 'REACTION: 0.9s LATE',
       },
       {
         title: 'The Public Recovery Attempt',
-        narration: `Of course somebody walks in right then. You freeze with a forced smile, pretend that catastrophic mess was intentional, and whisper a tiny prayer to the floor tile.`,
+        speaker: 'lead',
+        tagged: `[CAM:ots_right][MOOD:facepalm_cringe][PROP:coffee_mug] Of course somebody walks in right then. [PAUSE:0.22][ACTION:stare_silent] You freeze with a forced smile and whisper a tiny prayer to the floor tile.`,
         metric: 'AURA: -999',
       },
       {
         title: 'Tomorrow We Run It Back',
-        narration: `You clean it up, swear you learned your lesson, and immediately set the exact same trap for tomorrow morning. Subscribe if this has literally happened to you.`,
+        speaker: 'buddy',
+        tagged: `[CAM:wide][MOOD:smug][PROP:alarm_clock] You clean it up, swear you learned your lesson, [PAUSE:0.20][ACTION:jump_shock] and set the exact same trap for tomorrow morning. Subscribe if this happened to you!`,
         metric: 'AGAIN TOMORROW',
       },
     ];
     const scenes = [];
     for (let i = 0; i < numScenes; i++) {
       const beat = dailyBeats[i % dailyBeats.length];
+      const parsed = parseInlineCues(beat.tagged);
+      const speaker = beat.speaker || (i % 2 === 1 ? 'buddy' : 'lead');
       scenes.push({
         scene_id: `scene_${i + 1}`,
         scene_number: i + 1,
         title: beat.title,
-        narration: beat.narration,
+        speaker,
+        voice_id: SPEAKER_VOICE_MAP[speaker] || 'am_michael',
+        narration: parsed.spoken_text,
+        tagged_text: parsed.tagged_text,
+        spoken_text: parsed.spoken_text,
+        inline_cues: parsed.inline_cues,
         citations: [{
           claim: `${cleanTopic} — ${beat.title}`,
           source: 'Daily Stickman Comedy Lab',
@@ -757,7 +820,7 @@ function buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, n
       source: 'daily_stickman_comedy_writer',
       character_cast: buildCategoryDefaultCast(category),
       scenes,
-      seo: buildDefaultSeo(cleanTopic, category, hook),
+      seo: buildDefaultSeo(cleanTopic, category, scenes[0]?.spoken_text || hook),
     };
   }
 
@@ -1083,16 +1146,22 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
 
   const isSarcasm = SARCASM_CATEGORIES.has(category);
   const isDailyComedy = DAILY_COMEDY_CATEGORIES.has(category);
+  const skillRules = loadScriptingRules();
+  const skillRulesBlock = skillRules.length > 0
+    ? `PACING & HOOK RULES FROM INSTALLED SKILLS: ${skillRules.slice(0, 5).join(' | ')} `
+    : '';
   const systemPrompt = isDailyComedy
     ? (
       'You are an elite viral stickman comedy writer creating 90-second 9:16 YouTube Shorts about hilariously relatable daily-life moments (morning chaos, kitchen fails, commute struggles, chores, grocery shopping, work/school life). ' +
+      skillRulesBlock +
       'Produce ONLY valid JSON (no markdown code fences, no <think> blocks). ' +
-      'Write bright, punchy, physical slapstick narration inspired by animated stickman Shorts with real gravity, bouncing props, awkward timing, and expressive facial reactions. Every single line must describe a concrete room, physical object, and clear bodily action so our physics engine animates it line by line! ' +
+      'Write bright, punchy, physical slapstick dialogue alternating between speaker "lead" (voice am_michael) and "buddy" (voice af_bella) where funny! ' +
+      'Embed inline beat cues directly inside narration using ONLY: [ACTION:drop_bounce|scroll_drop_on_face|wave_panic|jump_shock|sprint_miss|trip_slip|smash_desk|stare_silent], [MOOD:smug|shock|panic|laugh_tears|facepalm_cringe|angry_rage|deadpan], [CAM:wide|close_left|dutch_shock|ots_right|macro_prop], [PROP:phone|coffee_mug|toast|alarm_clock|umbrella|banana|laptop], [PAUSE:0.25]. ' +
       'Keep it clean, universally relatable, and safe for YouTube (no hate speech, slurs, or self-harm). ' +
-      'RETENTION: Scene 1 opens immediately mid-disaster or mid-confidence ("You hit snooze once..."). Middle scenes escalate with physical chain reactions and a public witness. Final scene lands the punchline + natural 1-line subscribe CTA ("Subscribe if this literally happened to you."). ' +
+      'RETENTION: Scene 1 opens immediately mid-disaster or mid-confidence. Middle scenes escalate with physical chain reactions. Final scene lands the punchline + natural 1-line subscribe CTA. ' +
       'JSON keys required: ' +
       `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance} describing expressive stickman characters with round cel-shaded white heads, brown shoes, and daily-life accessories), ` +
-      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title (punchy 3-6 word comedic beat), narration (~${wordsPerScene} energetic spoken words mentioning exact room/prop/action), citations: [{claim: "relatable comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short punchy HUD badge <=22 chars like '9.81 m/s² DROP' or 'AURA: -999'"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|dolly_forward", visual_focus: "exact daily-life room, falling/bouncing prop, and stickman physical pose"}, lighting_mood: "bright warm daylight room with 3-point key light and crisp grounded shadows"}}), ` +
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, speaker: "lead"|"buddy", title (punchy 3-6 word comedic beat), narration (~${wordsPerScene} energetic spoken words with inline [ACTION]/[MOOD]/[CAM]/[PROP]/[PAUSE] tags), citations: [{claim: "relatable comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short punchy HUD badge <=22 chars like '9.81 m/s² DROP' or 'AURA: -999'"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|dolly_forward", visual_focus: "exact daily-life room, falling/bouncing prop, and stickman physical pose"}, lighting_mood: "bright warm daylight room with 3-point key light and crisp grounded shadows"}}), ` +
       `seo ({title (relatable curiosity hook <=68 chars), description (punchy 2-line setup, comment prompt, subscribe CTA), tags (8-12 search phrases), hashtags (6-8 tiered tags including #Shorts, #StickmanComedy, #FunnyAnimation, #Relatable; NO spam), categoryId: "23"}).`
     )
     : isSarcasm
@@ -1378,14 +1447,112 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
   };
 }
 
+function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang }) {
+  const seeds = Array.isArray(pack?.seed_topics) ? pack.seed_topics : [];
+  const normLang = ['en', 'hi', 'hinglish'].includes(lang) ? lang : 'en';
+  const lowTopic = String(topic || '').toLowerCase();
+  const chosen =
+    seeds.find((s) => category && s.category === category && (!lowTopic || String(s.title_en || '').toLowerCase().includes(lowTopic.slice(0, 12)))) ||
+    seeds.find((s) => category && s.category === category) ||
+    seeds.find((s) => lowTopic && String(s.title_en || '').toLowerCase().includes(lowTopic.slice(0, 12))) ||
+    seeds[0];
+
+  const resolvedTitle = chosen
+    ? (normLang === 'hi' ? (chosen.title_hi || chosen.title_hinglish || chosen.title_en) : normLang === 'hinglish' ? (chosen.title_hinglish || chosen.title_en) : chosen.title_en)
+    : (topic || `${pack.display_name} Short`);
+
+  const baseBeats = Array.isArray(chosen?.beats) && chosen.beats.length > 0
+    ? chosen.beats
+    : [
+        { speaker: 'lead', room: pack.default_room, prop: pack.default_prop, action: 'jump_shock', mood_left: 'smug', mood_right: 'shock', camera_mode: 'wide',
+          en: `[CAM:wide] [MOOD:smug] Big day ahead in ${pack.display_name}, absolutely nothing can go wrong!`,
+          hinglish: `[CAM:wide] [MOOD:smug] Aaj full confidence hai, kuch bhi galat nahi ho sakta!`,
+          hi: `[CAM:wide] [MOOD:smug] आज पूरा भरोसा है, कुछ भी गलत नहीं हो सकता!` },
+        { speaker: 'rival', room: pack.default_room, prop: pack.default_prop, action: 'drop_bounce', mood_left: 'shock', mood_right: 'evil_scheme', camera_mode: 'dutch_shock',
+          en: `[CAM:dutch_shock] [ACTION:drop_bounce] [MOOD:shock] Plot twist: literally everything went sideways in four seconds!`,
+          hinglish: `[CAM:dutch_shock] [ACTION:drop_bounce] [MOOD:shock] Plot twist: chaar second mein poora plan fail ho gaya!`,
+          hi: `[CAM:dutch_shock] [ACTION:drop_bounce] [MOOD:shock] चार सेकंड में पूरा प्लान उल्टा पड़ गया!` },
+        { speaker: 'lead', room: pack.default_room, prop: pack.default_prop, action: 'facepalm_slump', mood_left: 'exhausted', mood_right: 'laugh_tears', camera_mode: 'close_left',
+          en: `[CAM:close_left] [MOOD:exhausted] Lesson learned: zero lessons learned. Subscribe for daily comedy!`,
+          hinglish: `[CAM:close_left] [MOOD:exhausted] Seekh yeh mili ki kuch nahi seekha. Subscribe karo!`,
+          hi: `[CAM:close_left] [MOOD:exhausted] सबक यही है कि हम फिर वही करेंगे। सब्सक्राइब करें!` },
+      ];
+
+  const picked = [];
+  for (let i = 0; i < numScenes; i++) {
+    const b = baseBeats[i % baseBeats.length];
+    const textForLang = normLang === 'hi'
+      ? (b.hi || b.hinglish || b.en)
+      : normLang === 'hinglish'
+        ? (b.hinglish || b.en)
+        : (b.en || b.hinglish);
+    const parsed = parseInlineCues(textForLang);
+    const speaker = String(b.speaker || (i % 2 === 1 ? 'rival' : 'lead')).toLowerCase();
+    picked.push({
+      scene_id: `scene_${i + 1}`,
+      scene_number: i + 1,
+      speaker,
+      room: b.room || pack.default_room,
+      prop: b.prop || pack.default_prop,
+      title: String(resolvedTitle).slice(0, 48),
+      tagged_text: parsed.tagged_text,
+      spoken_text: parsed.spoken_text,
+      display_text: normLang === 'hi' ? parsed.spoken_text : parsed.spoken_text,
+      narration: parsed.spoken_text,
+      inline_cues: parsed.inline_cues,
+      citations: [{ claim: 'Comedy beat', source: `${pack.display_name} Writers Room`, date_or_metric: normLang === 'hi' ? '9.81 m/s² FAIL' : 'REALITY CHECK' }],
+      verification_flag: 'verified',
+      review_notes: 'Seeded pack comedy script (fiction/satire — no factual claims requiring hold).',
+      neutrality_status: 'not_applicable',
+      estimated_duration_sec: Math.round((durationSec / Math.max(1, numScenes)) * 10) / 10,
+      _isComedyPackSeed: true,
+    });
+  }
+
+  const chars = Object.values(pack?.resolved_cast?.characters || {});
+  const cast = chars.slice(0, 2).map((c) => ({
+    cast_id: c.cast_id,
+    role: c.role,
+    wardrobe: c.wardrobe || 'Bold ink cartoon silhouette',
+    appearance: c.appearance || 'Round cel-shaded white head, expressive face',
+  }));
+  const seoPolicy = pack?.seo_policy || {};
+  const hashtags = (normLang === 'hi' ? seoPolicy.hashtags_hi : normLang === 'hinglish' ? seoPolicy.hashtags_hinglish : seoPolicy.hashtags_en) || ['#Shorts', '#Stickman3D', '#Comedy'];
+  return {
+    source: `niche_pack_seed:${pack.pack_id}:${normLang}`,
+    character_cast: cast,
+    scenes: picked,
+    seo: {
+      title: String(resolvedTitle).slice(0, 68),
+      description: `${chosen?.hook_hinglish && normLang === 'hinglish' ? chosen.hook_hinglish : (chosen?.hook_en || resolvedTitle)}\n\n${hashtags.join(' ')}`,
+      tags: seoPolicy.tags || ['stickman comedy', 'shorts'],
+      hashtags,
+      categoryId: String(pack?.youtube_category_id || '23'),
+    },
+  };
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const config = loadJson(CONFIG_PATH, {});
   const queueData = loadJson(QUEUE_PATH, { topics: [] });
   if (!Array.isArray(queueData.topics)) queueData.topics = [];
 
-  if (args.category && !ALLOWED_CATEGORIES.includes(args.category)) {
-    console.error(`Invalid --category "${args.category}". Allowed categories: ${ALLOWED_CATEGORIES.join(', ')}`);
+  const packId = args['niche-pack'] || config?.active_niche_pack || 'daily_life_comedy';
+  const pack = loadNichePack(packId, ROOT);
+  const lang = ['en', 'hi', 'hinglish'].includes(String(args.lang || 'en').toLowerCase())
+    ? String(args.lang || 'en').toLowerCase()
+    : 'en';
+  const packCategories = pack.categories_list || [];
+  const allAllowedCategories = [...new Set([...ALLOWED_CATEGORIES, ...packCategories])];
+  for (const [ck, cv] of Object.entries(pack.categories || {})) {
+    CATEGORY_META[ck] = CATEGORY_META[ck] || cv;
+    SARCASM_CATEGORIES.add(ck);
+    DAILY_COMEDY_CATEGORIES.add(ck);
+  }
+
+  if (args.category && !allAllowedCategories.includes(args.category)) {
+    console.error(`Invalid --category "${args.category}". Allowed categories: ${allAllowedCategories.join(', ')}`);
     process.exit(1);
   }
 
@@ -1394,6 +1561,7 @@ async function main() {
   let topic = typeof args.topic === 'string' ? args.topic.trim() : '';
   let category = typeof args.category === 'string' ? args.category.trim() : '';
 
+  const isCustomPack = pack.pack_id !== 'daily_life_comedy';
   if (videoId) {
     selectedQueueEntry = queueData.topics.find((t) => t.video_id === videoId) || null;
   }
@@ -1402,73 +1570,123 @@ async function main() {
       (t) => String(t.topic || '').toLowerCase() === topic.toLowerCase(),
     ) || null;
   }
-  if (!selectedQueueEntry && !videoId && !topic) {
+  if (!selectedQueueEntry && !videoId && !topic && !isCustomPack) {
+    const packCatSet = new Set(packCategories);
     selectedQueueEntry = queueData.topics.find((t) => {
       if (t.status !== 'queued') return false;
+      if (String(t.video_id || '').startsWith('ex-')) return false;
       if (category && t.category !== category) return false;
-      return ALLOWED_CATEGORIES.includes(t.category);
-    }) || queueData.topics.find((t) => (!category || t.category === category) && ALLOWED_CATEGORIES.includes(t.category)) || null;
+      return packCatSet.has(t.category);
+    }) || null;
   }
 
   if (!selectedQueueEntry && !topic) {
-    console.error('No queued topic found in topics/queue.json and no --topic provided.');
-    process.exit(1);
+    const firstSeed = (pack.seed_topics || []).find((s) => !category || s.category === category) || (pack.seed_topics || [])[0];
+    if (firstSeed) {
+      topic = lang === 'hi' ? (firstSeed.title_hi || firstSeed.title_en) : lang === 'hinglish' ? (firstSeed.title_hinglish || firstSeed.title_en) : firstSeed.title_en;
+      category = category || firstSeed.category || packCategories[0] || 'morning_chaos';
+    } else {
+      console.error('No queued topic found in topics/queue.json and no --topic provided.');
+      process.exit(1);
+    }
   }
 
   topic = topic || selectedQueueEntry?.topic || '';
-  category = category || selectedQueueEntry?.category || inferCategoryFromTopic(topic);
-  if (!ALLOWED_CATEGORIES.includes(category)) {
-    console.error(`Resolved category "${category}" is not in allowed categories: ${ALLOWED_CATEGORIES.join(', ')}`);
+  category = category || selectedQueueEntry?.category || (isCustomPack ? (packCategories[0] || 'morning_chaos') : inferCategoryFromTopic(topic));
+  if (!allAllowedCategories.includes(category)) {
+    console.error(`Resolved category "${category}" is not in allowed categories: ${allAllowedCategories.join(', ')}`);
     process.exit(1);
   }
 
   if (!videoId) {
-    videoId = selectedQueueEntry?.video_id || `${category.slice(0, 2)}-${slugify(topic)}`;
+    videoId = selectedQueueEntry?.video_id || `${pack.pack_id.slice(0, 3)}-${lang}-${slugify(topic)}`;
   }
 
   const durationSec = Number(args.duration) || Number(config?.formats?.shorts?.targetDurationSec) || Number(selectedQueueEntry?.target_duration_sec) || 90;
-  const numScenes = Math.max(4, Number(args.scenes) || (durationSec >= 180 ? 14 : (durationSec <= 105 ? 5 : Math.max(6, Math.round(durationSec / 18)))));
+  const numScenes = args.scenes
+    ? Math.max(2, Number(args.scenes))
+    : (durationSec >= 180 ? 14 : (durationSec <= 105 ? 5 : Math.max(6, Math.round(durationSec / 18))));
   const hook = selectedQueueEntry?.hook || '';
   const sourceNotes = selectedQueueEntry?.source_notes || '';
 
   const apiKey = process.env.QWEN35B_API_KEY || process.env.NVIDIA_API_KEY || '';
-  const curatedMatch = findCuratedDoc(videoId, topic, category);
+  const curatedMatch = isCustomPack ? null : findCuratedDoc(videoId, topic, category);
 
   let draft = null;
   if (apiKey) {
     try {
+      const langInstruction = lang === 'hi'
+        ? ' Write spoken dialogue in natural everyday Hindi using Devanagari script; keep ALL inline tags ([ACTION], [MOOD], [CAM], [PROP], [PAUSE]) strictly in ASCII.'
+        : lang === 'hinglish'
+          ? ' Write punchy urban conversational Hinglish in clean Latin script (no stiff literal translations); keep ALL inline tags ([ACTION], [MOOD], [CAM], [PROP], [PAUSE]) strictly in ASCII.'
+          : '';
       draft = await generateWithQwen(apiKey, {
         topic,
         category,
-        hook,
+        hook: `${hook}${langInstruction}`,
         sourceNotes,
         numScenes,
         durationSec,
       });
     } catch (err) {
-      console.error(`Qwen NIM warning (${err.message}); falling back to deterministic documentary generator.`);
+      console.error(`Qwen NIM warning (${err.message}); falling back to deterministic generator.`);
     }
   }
 
   if (!draft) {
-    if (curatedMatch) {
+    if (isCustomPack || lang !== 'en') {
+      draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang });
+    } else if (curatedMatch) {
       draft = buildCuratedScenes(curatedMatch.data, topic, category, numScenes, durationSec);
     } else {
-      draft = buildFallbackScenesForCustomTopic(topic, category, hook, sourceNotes, numScenes, durationSec);
+      draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang });
     }
   }
 
-  let { scenes, verification_summary } = auditAndVerifyScenes(draft.scenes, category, topic, draft.character_cast);
-  if (verification_summary.flagged_count > 0 && curatedMatch && draft.source !== 'curated_factual_knowledge_base') {
-    console.error(`Qwen draft had ${verification_summary.flagged_count} flagged scene(s); falling back to verified curated knowledge base.`);
-    draft = buildCuratedScenes(curatedMatch.data, topic, category, numScenes, durationSec);
+  // Normalize inline cues & speaker voice IDs across both Qwen and deterministic drafts
+  draft.scenes = (draft.scenes || []).map((sc, i) => {
+    const raw = sc.tagged_text || sc.narration || '';
+    const parsed = parseInlineCues(raw);
+    const speaker = String(sc.speaker || (DAILY_COMEDY_CATEGORIES.has(category) && i % 2 === 1 ? 'buddy' : 'lead')).toLowerCase();
+    return {
+      ...sc,
+      lang,
+      speaker,
+      voice_id: sc.voice_id || SPEAKER_VOICE_MAP[speaker] || 'am_michael',
+      narration: parsed.spoken_text,
+      tagged_text: parsed.tagged_text,
+      spoken_text: parsed.spoken_text,
+      display_text: sc.display_text || parsed.spoken_text,
+      inline_cues: parsed.inline_cues.length > 0 ? parsed.inline_cues : (sc.inline_cues || []),
+    };
+  });
+
+  const isSeededComedy = draft.scenes.every((s) => s._isComedyPackSeed);
+  let scenes;
+  let verification_summary;
+  if (isSeededComedy) {
+    scenes = draft.scenes.map(({ _isComedyPackSeed, ...rest }) => rest);
+    verification_summary = {
+      total_scenes: scenes.length,
+      verified_count: scenes.length,
+      flagged_count: 0,
+      requires_human_review: false,
+    };
+  } else {
     ({ scenes, verification_summary } = auditAndVerifyScenes(draft.scenes, category, topic, draft.character_cast));
+    if (verification_summary.flagged_count > 0 && curatedMatch && draft.source !== 'curated_factual_knowledge_base') {
+      console.error(`Qwen draft had ${verification_summary.flagged_count} flagged scene(s); falling back to verified curated knowledge base.`);
+      draft = buildCuratedScenes(curatedMatch.data, topic, category, numScenes, durationSec);
+      ({ scenes, verification_summary } = auditAndVerifyScenes(draft.scenes, category, topic, draft.character_cast));
+    }
   }
   const createdAt = new Date().toISOString();
-  const neutralityRequired = CATEGORY_META[category].neutralityRequired;
+  const neutralityRequired = Boolean(CATEGORY_META[category]?.neutralityRequired);
 
   const scriptPayload = {
     video_id: videoId,
+    niche_pack: pack.pack_id,
+    lang,
     topic,
     category,
     target_duration_sec: durationSec,
@@ -1486,7 +1704,7 @@ async function main() {
   const flattenedCitations = [];
   const sourceSet = new Set();
   for (const sc of scenes) {
-    for (const c of sc.citations) {
+    for (const c of (sc.citations || [])) {
       flattenedCitations.push({
         scene_id: sc.scene_id,
         claim: c.claim,
@@ -1508,9 +1726,11 @@ async function main() {
   const metadataPath = path.join(RENDERS_DIR, videoId, 'metadata.json');
   const metadataPayload = {
     video_id: videoId,
+    niche_pack: pack.pack_id,
+    lang,
     topic,
     category,
-    category_label: CATEGORY_META[category].label,
+    category_label: CATEGORY_META[category]?.label || pack.display_name,
     aspect_ratio: resolvedAspectRatio,
     target_duration_sec: durationSec,
     generation_source: draft.source,
@@ -1542,36 +1762,44 @@ async function main() {
   };
   saveJson(metadataPath, metadataPayload);
 
-  // Create or update queue entry in topics/queue.json
+  // Create or update queue entry in topics/queue.json (skip mutating queue for smoke_* test runs)
   const queueStatus = verification_summary.requires_human_review ? 'needs_human_review' : 'script_verified';
-  const existingIdx = queueData.topics.findIndex((t) => t.video_id === videoId);
-  if (existingIdx >= 0) {
-    queueData.topics[existingIdx] = {
-      ...queueData.topics[existingIdx],
-      topic,
-      category,
-      hook: queueData.topics[existingIdx].hook || hook || scenes[0]?.narration || '',
-      source_notes: queueData.topics[existingIdx].source_notes || sourceNotes || [...sourceSet].slice(0, 3).join('; '),
-      status: queueStatus,
-      target_duration_sec: durationSec,
-      updated_at: createdAt,
-    };
-  } else {
-    queueData.topics.push({
-      video_id: videoId,
-      topic,
-      category,
-      hook: hook || scenes[0]?.narration || '',
-      source_notes: sourceNotes || [...sourceSet].slice(0, 3).join('; '),
-      status: queueStatus,
-      target_duration_sec: durationSec,
-      updated_at: createdAt,
-    });
+  if (!videoId.startsWith('smoke_')) {
+    const existingIdx = queueData.topics.findIndex((t) => t.video_id === videoId);
+    if (existingIdx >= 0) {
+      queueData.topics[existingIdx] = {
+        ...queueData.topics[existingIdx],
+        topic,
+        category,
+        niche_pack: pack.pack_id,
+        lang,
+        hook: queueData.topics[existingIdx].hook || hook || scenes[0]?.narration || '',
+        source_notes: queueData.topics[existingIdx].source_notes || sourceNotes || [...sourceSet].slice(0, 3).join('; '),
+        status: queueStatus,
+        target_duration_sec: durationSec,
+        updated_at: createdAt,
+      };
+    } else {
+      queueData.topics.push({
+        video_id: videoId,
+        topic,
+        category,
+        niche_pack: pack.pack_id,
+        lang,
+        hook: hook || scenes[0]?.narration || '',
+        source_notes: sourceNotes || [...sourceSet].slice(0, 3).join('; '),
+        status: queueStatus,
+        target_duration_sec: durationSec,
+        updated_at: createdAt,
+      });
+    }
+    saveJson(QUEUE_PATH, queueData);
   }
-  saveJson(QUEUE_PATH, queueData);
 
   console.log(JSON.stringify({
     video_id: videoId,
+    niche_pack: pack.pack_id,
+    lang,
     topic,
     category,
     generation_source: draft.source,

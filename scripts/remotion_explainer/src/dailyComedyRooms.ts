@@ -1,11 +1,15 @@
+import type { CutawaySpec } from './CutawayStage';
+
 export interface ComedyBeat {
   beat_idx: number;
   line_text: string;
   start_frac: number;
   end_frac: number;
+  duration_sec?: number;
   room: string;
   lighting: string;
   prop: string;
+  props_in_scene?: string[];
   action: string;
   mood_left: string;
   mood_right: string;
@@ -13,21 +17,44 @@ export interface ComedyBeat {
   sfx: string;
   has_second_char: boolean;
   speaker: 'left' | 'right';
+  gaze_target?: string;
   speech_text: string;
   reaction_tag: string;
+  left_accessories?: string[];
+  right_accessories?: string[];
+  left_color?: string;
+  right_color?: string;
+  left_tie?: string | null;
+  right_tie?: string | null;
+  display_text?: string;
+  cutaway?: CutawaySpec | null;
+}
+
+export interface SkillTokens {
+  enable_smear_frames?: boolean;
+  enable_speed_lines?: boolean;
+  enable_cel_shading?: boolean;
+  line_boil_fps?: number;
+  quarantined_token_sources?: string[];
 }
 
 export interface ComedyBlueprint {
   source: string;
   music_mood: string;
+  niche_pack?: string;
+  lang?: string;
   primary_room: string;
   primary_prop: string;
+  props_in_scene?: string[];
   is_first_scene?: boolean;
   is_last_scene?: boolean;
   scene_index?: number;
   total_scenes?: number;
+  skill_tokens?: SkillTokens;
   beats: ComedyBeat[];
 }
+
+const INK = '#111111';
 
 function rrect(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
   ctx.beginPath();
@@ -44,8 +71,9 @@ function rrect(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h
 }
 
 /**
- * Draws 12 richly illustrated, sunlit/lit daily-life rooms with Bloodshot 3-point
- * key-light shafts and Krita warm-vs-cool depth separation (zero dark wireframe void!).
+ * Clean, bright minimalist 2D FlipaClip backgrounds inspired by @ricoanimations0:
+ * pure white / soft cream / clean pastel paper walls with bold, simple black-ink
+ * architectural outlines — zero dark neon clutter, zero floating dust motes, zero HUD noise.
  */
 export function drawDailyRoom(
   ctx: CanvasRenderingContext2D,
@@ -55,577 +83,528 @@ export function drawDailyRoom(
   h: number,
   floorY: number,
   t: number,
-  px: number,
+  _px: number,
 ) {
   const ox = -120;
   const oy = -120;
   const fw = w + 240;
   const fh = h + 240;
 
-  // Room palettes with strong warm-vs-cool foreground/background separation
-  const roomColors: Record<string, { wall1: string; wall2: string; floor: string; trim: string }> = {
-    bedroom_morning: { wall1: '#fef3c7', wall2: '#fde68a', floor: '#b08968', trim: '#7f5539' },
-    laundry_bedroom: { wall1: '#ede9fe', wall2: '#ddd6fe', floor: '#c4a484', trim: '#6d28d9' },
-    kitchen_chaos: { wall1: '#ffedd5', wall2: '#fed7aa', floor: '#cbd5e1', trim: '#94a3b8' },
-    bathroom_mirror: { wall1: '#e0f2fe', wall2: '#bae6fd', floor: '#94a3b8', trim: '#0284c7' },
-    bus_stop_rain: { wall1: '#52657c', wall2: '#8ea4bd', floor: '#94a3b8', trim: '#334155' },
-    street_sidewalk: { wall1: '#58b1e6', wall2: '#cce8f8', floor: '#cbd5e1', trim: '#64748b' },
-    living_room_couch: { wall1: '#f5f0e6', wall2: '#e6dcc8', floor: '#a87c4f', trim: '#6e4e30' },
-    grocery_store: { wall1: '#ecfeff', wall2: '#cffafe', floor: '#e2e8f0', trim: '#0e7490' },
-    office_cubicle: { wall1: '#e5eef5', wall2: '#dbe4ee', floor: '#b09572', trim: '#64748b' },
-    elevator_interior: { wall1: '#cbd5e1', wall2: '#94a3b8', floor: '#475569', trim: '#1e293b' },
-    staircase_hall: { wall1: '#fef9c3', wall2: '#e2e8f0', floor: '#b59268', trim: '#64748b' },
-    coffee_shop: { wall1: '#f3e2c7', wall2: '#e0c097', floor: '#7f5539', trim: '#4a2e1a' },
+  // Bright, airy FlipaClip paper palettes (always high-contrast against bold black ink)
+  const palettes: Record<string, { wall: string; floor: string; accent: string }> = {
+    bedroom_morning: { wall: '#FFFDF7', floor: '#F3ECE0', accent: '#E2E8F0' },
+    laundry_bedroom: { wall: '#FAF8FF', floor: '#EFEAF6', accent: '#DDD6FE' },
+    kitchen_chaos: { wall: '#FFFFFF', floor: '#F1F5F9', accent: '#E2E8F0' },
+    bathroom_mirror: { wall: '#F5FBFF', floor: '#E6F2FA', accent: '#BAE6FD' },
+    bus_stop_rain: { wall: '#F0F4F8', floor: '#DCE3EA', accent: '#CBD5E1' },
+    street_sidewalk: { wall: '#F8FCFF', floor: '#EBEFF3', accent: '#E0F2FE' },
+    living_room_couch: { wall: '#FFFEFA', floor: '#F4EDE2', accent: '#E5DFD3' },
+    grocery_store: { wall: '#FFFFFF', floor: '#F1F5F9', accent: '#E2E8F0' },
+    office_cubicle: { wall: '#F9FBFD', floor: '#EAEEF3', accent: '#CBD5E1' },
+    elevator_interior: { wall: '#F4F6F8', floor: '#E2E6EB', accent: '#CBD5E1' },
+    staircase_hall: { wall: '#FFFDF8', floor: '#F1ECE4', accent: '#E2E8F0' },
+    coffee_shop: { wall: '#FFF9F0', floor: '#EFE6DA', accent: '#E7D8C5' },
+    trading_desk: { wall: '#F8FAFC', floor: '#EAEEF3', accent: '#E2E8F0' },
+    bank_counter: { wall: '#F7FCFB', floor: '#E6F0EE', accent: '#CCFBF1' },
+    startup_stage: { wall: '#FAFBFF', floor: '#ECEEF8', accent: '#E0E7FF' },
+    ancient_colosseum: { wall: '#FFFBF0', floor: '#F3E9D2', accent: '#E7D7B4' },
+    royal_throne_room: { wall: '#FFF7F5', floor: '#F3E6E2', accent: '#FDE68A' },
+    medieval_gate: { wall: '#F7F9FB', floor: '#E4E9EE', accent: '#CBD5E1' },
+    observatory_hill: { wall: '#F5FBFF', floor: '#ECF5E1', accent: '#D9F99D' },
+    server_room: { wall: '#F5F7FB', floor: '#E5E9F0', accent: '#DBEAFE' },
   };
-  const rc = roomColors[room] || roomColors.living_room_couch;
+  const pal = palettes[room] || palettes.living_room_couch;
 
-  // Apply night/cozy lighting tint
-  const isNight = lighting === 'night_blue';
-  const wallGrad = ctx.createLinearGradient(0, oy, 0, floorY);
-  wallGrad.addColorStop(0, isNight ? '#1e293b' : rc.wall1);
-  wallGrad.addColorStop(1, isNight ? '#334155' : rc.wall2);
-  ctx.fillStyle = wallGrad;
+  // Clean paper background + subtle warm edge floor
+  ctx.fillStyle = pal.wall;
   ctx.fillRect(ox, oy, fw, fh);
+  ctx.fillStyle = pal.floor;
+  ctx.fillRect(ox, floorY, fw, h + 160 - floorY);
 
-  // Floor plane + crisp baseboard trim + subtle perspective lines
-  ctx.fillStyle = isNight ? '#3f342a' : rc.floor;
-  ctx.fillRect(ox, floorY, fw, h + 140 - floorY);
-  ctx.fillStyle = isNight ? '#1e293b' : rc.trim;
-  ctx.fillRect(ox, floorY - 12, fw, 14);
-  ctx.strokeStyle = 'rgba(15, 23, 42, 0.14)';
-  ctx.lineWidth = 1.6;
-  for (let i = -6; i <= 6; i++) {
-    ctx.beginPath();
-    ctx.moveTo(w * 0.5 + i * 52, floorY);
-    ctx.lineTo(w * 0.5 + i * 115 - px * 0.15, h + 120);
-    ctx.stroke();
-  }
+  // Subtle vertical paper-corner line for minimalist room depth
+  ctx.strokeStyle = 'rgba(17, 17, 17, 0.14)';
+  ctx.lineWidth = 2.5;
+  ctx.beginPath();
+  ctx.moveTo(w * 0.1, oy);
+  ctx.lineTo(w * 0.1, floorY);
+  ctx.moveTo(w * 0.9, oy);
+  ctx.lineTo(w * 0.9, floorY);
+  ctx.stroke();
 
-  // Room-specific hero furniture & details (behind actors)
-  ctx.lineWidth = 3;
-  ctx.strokeStyle = '#1e293b';
+  // Crisp hand-drawn floor horizon line
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 5;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(ox, floorY);
+  ctx.lineTo(w + 120, floorY);
+  ctx.stroke();
+
+  // Minimalist, bold-ink scene cues (easy to read in 0.2s, NEVER competing with character faces!)
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 4;
 
   if (room === 'bedroom_morning' || room === 'laundry_bedroom') {
-    // Hanging ceiling pendant lamp (fills upper space cleanly)
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 3;
+    // Simple window outline
+    ctx.fillStyle = '#E0F2FE';
+    rrect(ctx, w * 0.14, h * 0.22, 118, 128, 6);
+    ctx.fill();
+    ctx.stroke();
     ctx.beginPath();
-    ctx.moveTo(w * 0.78, oy);
-    ctx.lineTo(w * 0.78, h * 0.14);
+    ctx.moveTo(w * 0.14 + 59, h * 0.22);
+    ctx.lineTo(w * 0.14 + 59, h * 0.22 + 128);
+    ctx.moveTo(w * 0.14, h * 0.22 + 64);
+    ctx.lineTo(w * 0.14 + 118, h * 0.22 + 64);
     ctx.stroke();
-    ctx.fillStyle = '#fef08a';
-    ctx.beginPath();
-    ctx.moveTo(w * 0.7, h * 0.19);
-    ctx.lineTo(w * 0.86, h * 0.19);
-    ctx.lineTo(w * 0.82, h * 0.14);
-    ctx.lineTo(w * 0.74, h * 0.14);
-    ctx.closePath();
+    // Minimalist bed outline behind actors
+    ctx.fillStyle = '#FFFFFF';
+    rrect(ctx, w * 0.54, floorY - 70, 190, 70, 8);
     ctx.fill();
     ctx.stroke();
-    // Framed poster on right wall
-    ctx.fillStyle = '#fef9c3';
-    rrect(ctx, w * 0.64, h * 0.25, 118, 92, 6);
+    ctx.fillStyle = pal.accent;
+    rrect(ctx, w * 0.62, floorY - 64, 152, 54, 8);
     ctx.fill();
     ctx.stroke();
-    ctx.fillStyle = '#fb7185';
-    ctx.beginPath();
-    ctx.arc(w * 0.64 + 59, h * 0.25 + 46, 24, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 3;
-    // Window with mullions, curtains & sunlight/moon (lowered slightly below speech bubble)
-    ctx.fillStyle = isNight ? '#0f172a' : '#7dd3fc';
-    rrect(ctx, w * 0.08 - px * 0.18, h * 0.26, 132, 132, 8);
+    ctx.fillStyle = '#FFFFFF';
+    rrect(ctx, w * 0.55, floorY - 78, 56, 22, 10);
     ctx.fill();
     ctx.stroke();
-    ctx.fillStyle = '#fef08a';
-    ctx.beginPath();
-    ctx.arc(w * 0.16 - px * 0.18, h * 0.305, isNight ? 17 : 21, 0, Math.PI * 2);
-    ctx.fill();
-    // Window crossbars
-    ctx.strokeStyle = '#f8fafc';
-    ctx.lineWidth = 4;
-    ctx.beginPath();
-    ctx.moveTo(w * 0.08 - px * 0.18 + 66, h * 0.26);
-    ctx.lineTo(w * 0.08 - px * 0.18 + 66, h * 0.26 + 132);
-    ctx.moveTo(w * 0.08 - px * 0.18, h * 0.26 + 66);
-    ctx.lineTo(w * 0.08 - px * 0.18 + 132, h * 0.26 + 66);
-    ctx.stroke();
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 3;
-    // Cozy bed frame + tall headboard + pillow + folded blanket
-    ctx.fillStyle = '#7f5539';
-    rrect(ctx, w * 0.56, floorY - 126, 22, 126, 5);
-    ctx.fill();
-    ctx.stroke();
-    rrect(ctx, w * 0.56, floorY - 82, 228, 84, 8);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = '#ffffff';
-    rrect(ctx, w * 0.6, floorY - 84, 68, 28, 12);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = room === 'laundry_bedroom' ? '#8b5cf6' : '#3b82f6';
-    rrect(ctx, w * 0.65, floorY - 72, 174, 58, 12);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = 'rgba(255,255,255,0.28)';
-    ctx.fillRect(w * 0.66, floorY - 70, 160, 10);
-    // Nightstand + digital clock positioned cleanly to the FAR LEFT (zero leg overlap!)
-    ctx.fillStyle = '#9c6644';
-    rrect(ctx, w * 0.09, floorY - 72, 74, 72, 6);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = '#7f5539';
-    ctx.fillRect(w * 0.11, floorY - 46, 54, 4);
-    ctx.fillStyle = '#0f172a';
-    rrect(ctx, w * 0.105, floorY - 98, 56, 26, 5);
-    ctx.fill();
-    ctx.fillStyle = '#ef4444';
-    ctx.font = '900 13px monospace';
-    ctx.textAlign = 'center';
-    ctx.fillText(Math.sin(t * 4) > 0 ? '07:00' : '08:52', w * 0.105 + 28, floorY - 80);
   } else if (room === 'kitchen_chaos') {
-    // Upper wall cabinets + brass knobs (fills upper wall richly)
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 3;
-    for (let c = 0; c < 3; c++) {
-      const cx = w * 0.04 + c * 118;
-      ctx.fillStyle = '#fef3c7';
-      rrect(ctx, cx, h * 0.23, 106, 118, 6);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillStyle = '#b45309';
-      ctx.beginPath();
-      ctx.arc(cx + 86, h * 0.23 + 88, 5, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    // Round kitchen wall clock on upper right
-    ctx.fillStyle = '#ffffff';
+    // Simple counter + toaster
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(w * 0.08, floorY - 82, w * 0.84, 82);
+    ctx.strokeRect(w * 0.08, floorY - 82, w * 0.84, 82);
+    ctx.fillStyle = '#E2E8F0';
+    rrect(ctx, w * 0.44, floorY - 118, 60, 36, 6);
+    ctx.fill();
+    ctx.stroke();
+    // Simple round wall clock
+    ctx.fillStyle = '#FFFFFF';
     ctx.beginPath();
-    ctx.arc(w * 0.82, h * 0.28, 34, 0, Math.PI * 2);
+    ctx.arc(w * 0.8, h * 0.23, 30, 0, Math.PI * 2);
     ctx.fill();
     ctx.stroke();
     ctx.beginPath();
-    ctx.moveTo(w * 0.82, h * 0.28);
-    ctx.lineTo(w * 0.82 + Math.cos(t * 2) * 22, h * 0.28 + Math.sin(t * 2) * 22);
-    ctx.moveTo(w * 0.82, h * 0.28);
-    ctx.lineTo(w * 0.82, h * 0.28 - 16);
+    ctx.moveTo(w * 0.8, h * 0.23);
+    ctx.lineTo(w * 0.8, h * 0.23 - 18);
+    ctx.moveTo(w * 0.8, h * 0.23);
+    ctx.lineTo(w * 0.8 + 14, h * 0.23 + 4);
     ctx.stroke();
-    // Hanging utensils bar under cabinets
-    ctx.strokeStyle = '#475569';
-    ctx.lineWidth = 4;
+  } else if (room === 'bus_stop_rain') {
+    // Minimalist bus stop pole + shelter bar
     ctx.beginPath();
-    ctx.moveTo(w * 0.08, h * 0.4);
-    ctx.lineTo(w * 0.48, h * 0.4);
+    ctx.moveTo(w * 0.8, floorY - 220);
+    ctx.lineTo(w * 0.8, floorY);
     ctx.stroke();
-    for (let u = 0; u < 3; u++) {
-      const ux = w * 0.14 + u * 54;
-      ctx.fillStyle = '#64748b';
-      ctx.fillRect(ux - 3, h * 0.4, 6, 36);
-      ctx.beginPath();
-      ctx.arc(ux, h * 0.4 + 42, u === 0 ? 13 : 8, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    // Backsplash tiles
-    ctx.strokeStyle = 'rgba(154, 52, 18, 0.16)';
-    ctx.lineWidth = 1.5;
-    for (let y = h * 0.37; y < floorY - 75; y += 30) {
-      ctx.beginPath();
-      ctx.moveTo(ox, y);
-      ctx.lineTo(w + 140, y);
-      ctx.stroke();
-    }
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 3;
-    // Fridge with handles
-    ctx.fillStyle = '#e2e8f0';
-    rrect(ctx, w * 0.72, floorY - 256, 128, 256, 10);
+    ctx.fillStyle = '#FFE135';
+    rrect(ctx, w * 0.74, floorY - 245, 62, 36, 6);
     ctx.fill();
     ctx.stroke();
-    ctx.beginPath();
-    ctx.moveTo(w * 0.72, floorY - 156);
-    ctx.lineTo(w * 0.72 + 128, floorY - 156);
-    ctx.stroke();
-    ctx.fillStyle = '#94a3b8';
-    ctx.fillRect(w * 0.74, floorY - 210, 8, 38);
-    ctx.fillRect(w * 0.74, floorY - 134, 8, 52);
-    // Counter + toaster + microwave
-    ctx.fillStyle = '#b08968';
-    ctx.fillRect(w * 0.04, floorY - 88, w * 0.65, 88);
-    ctx.strokeRect(w * 0.04, floorY - 88, w * 0.65, 88);
-    ctx.fillStyle = '#475569';
-    rrect(ctx, w * 0.08, floorY - 138, 96, 50, 6);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = '#38bdf8';
-    ctx.fillRect(w * 0.095, floorY - 128, 54, 30);
-    // Toaster
-    ctx.fillStyle = '#cbd5e1';
-    rrect(ctx, w * 0.44, floorY - 122, 58, 34, 6);
-    ctx.fill();
-    ctx.stroke();
-  } else if (room === 'bathroom_mirror') {
-    // Mirror + sink + shower curtain
-    ctx.fillStyle = '#e0f2fe';
-    rrect(ctx, w * 0.14, h * 0.25, 132, 118, 12);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = 'rgba(255,255,255,0.55)';
-    ctx.fillRect(w * 0.17, h * 0.27, 22, 92);
-    // Shower stall
-    ctx.fillStyle = '#bae6fd';
-    ctx.fillRect(w * 0.64, h * 0.24, 150, floorY - h * 0.24);
-    ctx.strokeRect(w * 0.64, h * 0.24, 150, floorY - h * 0.24);
-    // Steam puff
-    ctx.fillStyle = 'rgba(255,255,255,0.45)';
-    for (let i = 0; i < 4; i++) {
-      ctx.beginPath();
-      ctx.arc(w * 0.72 + Math.sin(t * 2 + i) * 18, floorY - 140 - ((t * 32 + i * 45) % 120), 22, 0, Math.PI * 2);
-      ctx.fill();
-    }
-  } else if (room === 'bus_stop_rain' || room === 'street_sidewalk') {
-    // Clouds drifting across upper sky
-    ctx.fillStyle = room === 'bus_stop_rain' ? '#475569' : 'rgba(255,255,255,0.88)';
-    for (let c = 0; c < 3; c++) {
-      const cx = ((c * 210 + t * (room === 'bus_stop_rain' ? 18 : 12)) % (w + 180)) - 90;
-      const cy = h * 0.22 + (c % 2) * 38;
-      ctx.beginPath();
-      ctx.arc(cx, cy, 34, 0, Math.PI * 2);
-      ctx.arc(cx + 30, cy - 10, 40, 0, Math.PI * 2);
-      ctx.arc(cx + 66, cy, 32, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    // Taller city skyline parallax + lit windows
-    ctx.fillStyle = room === 'bus_stop_rain' ? '#475569' : '#93c5fd';
-    for (let i = 0; i < 6; i++) {
-      const bx = i * 102 - 20 - px * 0.25;
-      const bh = 190 + (i % 3) * 62;
-      ctx.fillRect(bx, floorY - bh, 86, bh);
-      ctx.fillStyle = room === 'bus_stop_rain' ? 'rgba(254,240,138,0.32)' : 'rgba(255,255,255,0.45)';
-      for (let wy = floorY - bh + 20; wy < floorY - 40; wy += 32) {
-        ctx.fillRect(bx + 14, wy, 14, 18);
-        ctx.fillRect(bx + 48, wy, 14, 18);
-      }
-      ctx.fillStyle = room === 'bus_stop_rain' ? '#475569' : '#93c5fd';
-    }
-    if (room === 'street_sidewalk') {
-      ctx.fillStyle = '#fde047';
-      ctx.beginPath();
-      ctx.arc(w * 0.82 - px * 0.2, h * 0.22, 34, 0, Math.PI * 2);
-      ctx.fill();
-    } else {
-      // Glowing streetlamp
-      ctx.fillStyle = '#1e293b';
-      ctx.fillRect(w * 0.84, floorY - 320, 10, 320);
-      ctx.fillRect(w * 0.72, floorY - 324, 74, 10);
-      const lampG = ctx.createRadialGradient(w * 0.73, floorY - 310, 8, w * 0.73, floorY - 310, 110);
-      lampG.addColorStop(0, 'rgba(254,240,138,0.55)');
-      lampG.addColorStop(1, 'rgba(254,240,138,0)');
-      ctx.fillStyle = lampG;
-      ctx.beginPath();
-      ctx.arc(w * 0.73, floorY - 310, 110, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = '#fef08a';
-      ctx.beginPath();
-      ctx.arc(w * 0.73, floorY - 310, 11, 0, Math.PI * 2);
-      ctx.fill();
-      // Bus shelter canopy + glass + bench
-      ctx.fillStyle = '#334155';
-      ctx.fillRect(w * 0.08, floorY - 220, 10, 220);
-      ctx.fillRect(w * 0.64, floorY - 220, 10, 220);
-      ctx.fillStyle = 'rgba(226,232,240,0.3)';
-      ctx.fillRect(w * 0.09, floorY - 206, w * 0.55, 152);
-      ctx.fillStyle = '#475569';
-      ctx.fillRect(w * 0.04, floorY - 236, w * 0.66, 18);
-      // BUS sign badge
-      ctx.fillStyle = '#facc15';
-      rrect(ctx, w * 0.56, floorY - 278, 52, 34, 6);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillStyle = '#0f172a';
-      ctx.font = '900 13px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText('BUS', w * 0.56 + 26, floorY - 256);
-      // Legged bench
-      ctx.fillStyle = '#9c6644';
-      ctx.fillRect(w * 0.14, floorY - 62, w * 0.44, 16);
-      ctx.strokeRect(w * 0.14, floorY - 62, w * 0.44, 16);
-      ctx.fillStyle = '#334155';
-      ctx.fillRect(w * 0.17, floorY - 46, 8, 46);
-      ctx.fillRect(w * 0.52, floorY - 46, 8, 46);
-      // Animated speeding bus driving away across background
-      const busX = w * 0.72 + ((t * 155) % (w + 260)) - 130;
-      ctx.fillStyle = '#eab308';
-      rrect(ctx, busX, floorY - 122, 160, 82, 10);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillStyle = '#bae6fd';
-      for (let bw = 0; bw < 3; bw++) {
-        ctx.fillRect(busX + 16 + bw * 44, floorY - 108, 34, 28);
-      }
-      ctx.fillStyle = '#0f172a';
-      ctx.beginPath();
-      ctx.arc(busX + 34, floorY - 40, 14, 0, Math.PI * 2);
-      ctx.arc(busX + 126, floorY - 40, 14, 0, Math.PI * 2);
-      ctx.fill();
-      // Puddle + expanding raindrop ripple rings
-      ctx.fillStyle = 'rgba(125,211,252,0.58)';
-      ctx.beginPath();
-      ctx.ellipse(w * 0.46, floorY + 14, 78, 13, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.strokeStyle = 'rgba(224,242,254,0.85)';
-      ctx.lineWidth = 2;
-      const rip = (t * 2.2) % 1;
-      ctx.beginPath();
-      ctx.ellipse(w * 0.46, floorY + 14, 10 + rip * 44, 2 + rip * 8, 0, 0, Math.PI * 2);
-      ctx.stroke();
-    }
-  } else if (room === 'grocery_store') {
-    // Hanging ceiling aisle sign + red SALE banner (fills upper space!)
-    ctx.strokeStyle = '#64748b';
-    ctx.lineWidth = 3;
-    ctx.beginPath();
-    ctx.moveTo(w * 0.28, oy); ctx.lineTo(w * 0.28, h * 0.24);
-    ctx.moveTo(w * 0.72, oy); ctx.lineTo(w * 0.72, h * 0.24);
-    ctx.stroke();
-    ctx.fillStyle = '#0f766e';
-    ctx.strokeStyle = '#0f172a';
-    ctx.lineWidth = 3;
-    rrect(ctx, w * 0.14, h * 0.24, w * 0.72, 62, 10);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = '#fef08a';
-    ctx.font = '900 22px sans-serif';
+    ctx.fillStyle = INK;
+    ctx.font = '900 14px "Inter", sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('AISLE 3 · SELF-CHECKOUT', w * 0.5, h * 0.24 + 39);
-    // Stocked supermarket shelves + glowing self-checkout screen
-    for (let s = 0; s < 3; s++) {
-      const sx = w * 0.04 + s * 116;
-      ctx.fillStyle = '#e2e8f0';
-      ctx.fillRect(sx, floorY - 246, 96, 246);
-      ctx.strokeRect(sx, floorY - 246, 96, 246);
-      const colors = ['#ef4444', '#facc15', '#22c55e', '#38bdf8', '#fb923c'];
-      for (let r = 0; r < 5; r++) {
-        ctx.fillStyle = colors[(s + r) % colors.length];
-        ctx.fillRect(sx + 10, floorY - 226 + r * 44, 22, 30);
-        ctx.fillStyle = colors[(s + r + 2) % colors.length];
-        ctx.fillRect(sx + 38, floorY - 226 + r * 44, 22, 30);
-        ctx.fillStyle = colors[(s + r + 4) % colors.length];
-        ctx.fillRect(sx + 66, floorY - 226 + r * 44, 20, 30);
+    ctx.fillText('BUS', w * 0.74 + 31, floorY - 222);
+    // Clean diagonal rain lines
+    ctx.strokeStyle = 'rgba(30, 41, 59, 0.22)';
+    ctx.lineWidth = 2.4;
+    for (let i = 0; i < 24; i++) {
+      const rx = ((i * 67 - t * 90) % (w + 100) + (w + 100)) % (w + 100) - 50;
+      const ry = ((i * 113 + t * 520) % (heightOr(h) + 80)) - 40;
+      ctx.beginPath();
+      ctx.moveTo(rx, ry);
+      ctx.lineTo(rx - 8, ry + 26);
+      ctx.stroke();
+    }
+  } else if (room === 'trading_desk') {
+    // Clean whiteboard-style stock chart behind actors (crisp line crash!)
+    ctx.fillStyle = '#FFFFFF';
+    rrect(ctx, w * 0.14, h * 0.2, w * 0.72, 148, 10);
+    ctx.fill();
+    ctx.stroke();
+    ctx.strokeStyle = '#E2E8F0';
+    ctx.lineWidth = 2;
+    for (let g = 1; g <= 3; g++) {
+      ctx.beginPath();
+      ctx.moveTo(w * 0.18, h * 0.2 + g * 36);
+      ctx.lineTo(w * 0.82, h * 0.2 + g * 36);
+      ctx.stroke();
+    }
+    // Bold crashing red arrow chart
+    ctx.strokeStyle = '#EF4444';
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(w * 0.2, h * 0.2 + 44);
+    ctx.lineTo(w * 0.36, h * 0.2 + 30);
+    ctx.lineTo(w * 0.48, h * 0.2 + 64);
+    ctx.lineTo(w * 0.62, h * 0.2 + 48);
+    ctx.lineTo(w * 0.79, h * 0.2 + 124);
+    ctx.stroke();
+    // Minimal desk line
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 4;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(w * 0.1, floorY - 62, w * 0.8, 14);
+    ctx.strokeRect(w * 0.1, floorY - 62, w * 0.8, 14);
+  } else if (room === 'bank_counter') {
+    // Clean teller desk + simple "BANK" sign
+    ctx.fillStyle = '#FFFFFF';
+    rrect(ctx, w * 0.32, h * 0.21, w * 0.36, 48, 8);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = INK;
+    ctx.font = '900 22px "Inter", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('BANK', w * 0.5, h * 0.21 + 32);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(w * 0.08, floorY - 92, w * 0.84, 92);
+    ctx.strokeRect(w * 0.08, floorY - 92, w * 0.84, 92);
+  } else if (room === 'startup_stage') {
+    // Clean keynote whiteboard screen (no dark neon box!)
+    ctx.fillStyle = '#FFFFFF';
+    rrect(ctx, w * 0.12, h * 0.2, w * 0.76, 142, 10);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = INK;
+    ctx.font = '900 26px "Inter", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('10X AI IDEA', w * 0.5, h * 0.2 + 80);
+    // Clean podium
+    ctx.fillStyle = pal.accent;
+    ctx.fillRect(w * 0.12, floorY - 78, 68, 78);
+    ctx.strokeRect(w * 0.12, floorY - 78, 68, 78);
+  } else if (room === 'server_room') {
+    // Clean minimalist server towers with blinking red/green dots
+    for (const rx of [w * 0.08, w * 0.76]) {
+      ctx.fillStyle = '#F8FAFC';
+      rrect(ctx, rx, floorY - 230, 76, 230, 6);
+      ctx.fill();
+      ctx.stroke();
+      for (let b = 0; b < 5; b++) {
+        ctx.fillStyle = Math.sin(t * 9 + b * 2) > 0.15 ? '#EF4444' : '#22C55E';
+        ctx.beginPath();
+        ctx.arc(rx + 20, floorY - 200 + b * 40, 6, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(rx + 36, floorY - 200 + b * 40);
+        ctx.lineTo(rx + 64, floorY - 200 + b * 40);
+        ctx.stroke();
       }
     }
-    // Red blinking self-checkout kiosk
-    ctx.fillStyle = '#334155';
-    rrect(ctx, w * 0.72, floorY - 146, 100, 146, 8);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = Math.sin(t * 7) > 0 ? '#ef4444' : '#38bdf8';
-    ctx.fillRect(w * 0.74, floorY - 132, 72, 46);
-    ctx.fillStyle = '#ffffff';
-    ctx.font = '900 11px monospace';
-    ctx.fillText(Math.sin(t * 7) > 0 ? 'BEEP!' : 'SCAN', w * 0.74 + 36, floorY - 104);
-  } else if (room === 'office_cubicle' || room === 'elevator_interior') {
-    if (room === 'elevator_interior') {
-      // Metallic sliding elevator doors + glowing floor counter
-      ctx.fillStyle = '#64748b';
-      ctx.fillRect(w * 0.14, floorY - 290, w * 0.72, 290);
-      ctx.strokeRect(w * 0.14, floorY - 290, w * 0.72, 290);
-      ctx.beginPath();
-      ctx.moveTo(w * 0.5, floorY - 290);
-      ctx.lineTo(w * 0.5, floorY);
-      ctx.stroke();
-      ctx.fillStyle = '#0f172a';
-      rrect(ctx, w * 0.38, floorY - 340, w * 0.24, 34, 6);
+  } else if (room === 'ancient_colosseum' || room === 'royal_throne_room' || room === 'medieval_gate') {
+    // Minimalist stone arches / simple throne silhouette
+    if (room === 'royal_throne_room') {
+      ctx.fillStyle = '#FFE135';
+      rrect(ctx, w * 0.66, floorY - 160, 102, 160, 14);
       ctx.fill();
-      ctx.fillStyle = '#fde047';
-      ctx.font = '900 18px monospace';
-      ctx.textAlign = 'center';
-      ctx.fillText(`F${1 + (Math.floor(t * 0.8) % 9)}`, w * 0.5, floorY - 317);
+      ctx.stroke();
+    } else if (room === 'medieval_gate') {
+      ctx.fillStyle = '#E2E8F0';
+      ctx.beginPath();
+      ctx.arc(w * 0.5, floorY - 120, 118, Math.PI, 0);
+      ctx.lineTo(w * 0.5 + 118, floorY);
+      ctx.lineTo(w * 0.5 - 118, floorY);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
     } else {
-      // Window + spinning clock + desk + printer
-      ctx.fillStyle = '#7dd3fc';
-      rrect(ctx, w * 0.08, h * 0.21, 128, 100, 8);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillStyle = '#ffffff';
-      ctx.beginPath();
-      ctx.arc(w * 0.82, h * 0.24, 30, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
-      ctx.beginPath();
-      ctx.moveTo(w * 0.82, h * 0.24);
-      ctx.lineTo(w * 0.82 + Math.cos(t * 4) * 20, h * 0.24 + Math.sin(t * 4) * 20);
-      ctx.stroke();
-      // Wooden desk
-      ctx.fillStyle = '#b58d61';
-      ctx.fillRect(w * 0.08, floorY - 82, w * 0.84, 24);
-      ctx.strokeRect(w * 0.08, floorY - 82, w * 0.84, 24);
-      ctx.fillRect(w * 0.12, floorY - 58, 14, 58);
-      ctx.fillRect(w * 0.84, floorY - 58, 14, 58);
+      for (let a = 0; a < 3; a++) {
+        const ax = w * 0.12 + a * (w * 0.27);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.beginPath();
+        ctx.arc(ax + 40, floorY - 120, 36, Math.PI, 0);
+        ctx.lineTo(ax + 76, floorY);
+        ctx.lineTo(ax + 4, floorY);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      }
     }
-  } else {
-    // Cozy living room / coffee shop / staircase hall
-    ctx.fillStyle = room === 'coffee_shop' ? '#9c6644' : '#3b82f6';
-    rrect(ctx, w * 0.18, floorY - 94, 260, 64, 18);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = room === 'coffee_shop' ? '#7f5539' : '#2563eb';
-    rrect(ctx, w * 0.16, floorY - 46, 280, 46, 12);
-    ctx.fill();
-    ctx.stroke();
-    // Floor lamp glow
-    ctx.fillStyle = '#1e293b';
-    ctx.fillRect(w * 0.82, floorY - 190, 8, 190);
-    ctx.fillStyle = '#fef08a';
+  } else if (room === 'observatory_hill') {
+    ctx.fillStyle = '#FFE135';
     ctx.beginPath();
-    ctx.moveTo(w * 0.76, floorY - 184);
-    ctx.lineTo(w * 0.89, floorY - 184);
-    ctx.lineTo(w * 0.86, floorY - 220);
-    ctx.lineTo(w * 0.79, floorY - 220);
-    ctx.closePath();
+    ctx.arc(w * 0.8, h * 0.2, 34, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#DCFCE7';
+    ctx.beginPath();
+    ctx.ellipse(w * 0.5, floorY + 28, w * 0.78, 92, 0, Math.PI, 0);
+    ctx.fill();
+    ctx.stroke();
+  } else if (room === 'office_cubicle') {
+    // Simple office desk + computer monitor outline
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(w * 0.09, floorY - 68, w * 0.82, 16);
+    ctx.strokeRect(w * 0.09, floorY - 68, w * 0.82, 16);
+    ctx.fillRect(w * 0.13, floorY - 52, 12, 52);
+    ctx.fillRect(w * 0.83, floorY - 52, 12, 52);
+    ctx.fillStyle = '#FFFFFF';
+    rrect(ctx, w * 0.43, floorY - 122, 74, 48, 5);
+    ctx.fill();
+    ctx.stroke();
+  } else {
+    // Clean minimalist couch/wall frame for living room / coffee shop / misc
+    ctx.fillStyle = '#FFFFFF';
+    rrect(ctx, w * 0.24, floorY - 78, w * 0.52, 56, 14);
+    ctx.fill();
+    ctx.stroke();
+    rrect(ctx, w * 0.22, floorY - 36, w * 0.56, 36, 10);
     ctx.fill();
     ctx.stroke();
   }
 
-  // Bloodshot-style 3-point diagonal key-light shaft across room
-  if (!isNight && room !== 'bus_stop_rain') {
-    const shaft = ctx.createLinearGradient(0, 0, w * 0.65, floorY);
-    shaft.addColorStop(0, 'rgba(255, 251, 235, 0.28)');
-    shaft.addColorStop(1, 'rgba(255, 251, 235, 0)');
-    ctx.fillStyle = shaft;
-    ctx.beginPath();
-    ctx.moveTo(0, oy);
-    ctx.lineTo(w * 0.42, oy);
-    ctx.lineTo(w * 0.78, floorY);
-    ctx.lineTo(w * 0.1, floorY);
-    ctx.closePath();
-    ctx.fill();
+  // Silence hint only if mood is awkward night_blue (keep crisp light look)
+  if (lighting === 'night_blue') {
+    ctx.fillStyle = 'rgba(15, 23, 42, 0.06)';
+    ctx.fillRect(ox, oy, fw, fh);
   }
 }
 
-/** Draws 14 crisp daily-life physics props centered at (0,0) so gravity/spin rotates them cleanly. */
+function heightOr(h: number) {
+  return Math.max(100, h);
+}
+
+/** Intentionally minimal for Rico-style clean FlipaClip clarity — no cluttered foreground occluders or dust motes. */
+export function drawDailyRoomForeground(
+  _ctx: CanvasRenderingContext2D,
+  _room: string,
+  _lighting: string,
+  _w: number,
+  _h: number,
+  _floorY: number,
+  _t: number,
+  _px: number,
+  _propPos?: { x: number; y: number },
+  _propName?: string,
+) {
+  // Clean open frame like @ricoanimations0!
+}
+
+/** Draws bold black-ink minimalist FlipaClip props centered at (0,0). */
 export function drawPhysicsProp(ctx: CanvasRenderingContext2D, prop: string) {
   ctx.save();
-  ctx.strokeStyle = '#0f172a';
-  ctx.lineWidth = 3;
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 4;
   ctx.lineJoin = 'round';
   ctx.lineCap = 'round';
 
   switch (prop) {
     case 'phone': {
-      ctx.fillStyle = '#1e293b';
-      rrect(ctx, -14, -24, 28, 48, 6);
+      ctx.fillStyle = '#1E293B';
+      rrect(ctx, -16, -26, 32, 52, 6);
       ctx.fill();
       ctx.stroke();
-      ctx.fillStyle = '#7dd3fc';
-      rrect(ctx, -10, -19, 20, 34, 3);
+      ctx.fillStyle = '#E0F2FE';
+      rrect(ctx, -11, -20, 22, 36, 3);
       ctx.fill();
       break;
     }
     case 'toast': {
-      ctx.fillStyle = '#d97706';
-      rrect(ctx, -20, -16, 40, 32, 8);
+      ctx.fillStyle = '#F59E0B';
+      rrect(ctx, -22, -18, 44, 34, 8);
       ctx.fill();
       ctx.stroke();
-      ctx.fillStyle = '#fde68a';
-      rrect(ctx, -14, -10, 28, 20, 5);
+      ctx.fillStyle = '#FEF3C7';
+      rrect(ctx, -16, -12, 32, 22, 5);
       ctx.fill();
-      // Melted butter pat on top
-      ctx.fillStyle = '#facc15';
-      ctx.fillRect(-7, -14, 14, 6);
       break;
     }
     case 'coffee_mug': {
-      ctx.fillStyle = '#f97316';
-      rrect(ctx, -15, -16, 30, 32, 5);
+      ctx.fillStyle = '#FFFFFF';
+      rrect(ctx, -16, -18, 32, 34, 6);
       ctx.fill();
       ctx.stroke();
       ctx.beginPath();
-      ctx.arc(16, 0, 8, -Math.PI / 2, Math.PI / 2);
-      ctx.stroke();
-      break;
-    }
-    case 'grocery_bag': {
-      ctx.fillStyle = '#fef3c7';
-      ctx.beginPath();
-      ctx.moveTo(-22, -16);
-      ctx.lineTo(22, -16);
-      ctx.lineTo(26, 22);
-      ctx.lineTo(-26, 22);
-      ctx.closePath();
-      ctx.fill();
-      ctx.stroke();
-      ctx.beginPath();
-      ctx.arc(0, -16, 12, Math.PI, 0);
-      ctx.stroke();
-      ctx.fillStyle = '#4ade80';
-      ctx.beginPath();
-      ctx.arc(-8, -18, 7, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = '#fb923c';
-      ctx.beginPath();
-      ctx.arc(8, -18, 7, 0, Math.PI * 2);
-      ctx.fill();
-      break;
-    }
-    case 'umbrella': {
-      // Classic curved umbrella with scalloped canopy, ribs, tip & J-handle
-      ctx.strokeStyle = '#0f172a';
-      ctx.lineWidth = 3;
-      // Shaft + curved J-handle
-      ctx.beginPath();
-      ctx.moveTo(0, -34);
-      ctx.lineTo(0, 22);
-      ctx.arc(-6, 22, 6, 0, Math.PI);
-      ctx.stroke();
-      // Scalloped red dome canopy
-      ctx.fillStyle = '#ef4444';
-      ctx.beginPath();
-      ctx.arc(0, -6, 28, Math.PI, 0);
-      ctx.quadraticCurveTo(18, -12, 9, -6);
-      ctx.quadraticCurveTo(0, -12, -9, -6);
-      ctx.quadraticCurveTo(-18, -12, -28, -6);
-      ctx.closePath();
-      ctx.fill();
-      ctx.stroke();
-      // Rib highlight seams
-      ctx.strokeStyle = '#7f1d1d';
-      ctx.lineWidth = 1.8;
-      ctx.beginPath();
-      ctx.moveTo(0, -34); ctx.quadraticCurveTo(-11, -22, -9, -6);
-      ctx.moveTo(0, -34); ctx.quadraticCurveTo(11, -22, 9, -6);
+      ctx.arc(17, 0, 8, -Math.PI / 2, Math.PI / 2);
       ctx.stroke();
       break;
     }
     case 'alarm_clock': {
-      ctx.fillStyle = '#ef4444';
+      ctx.fillStyle = '#EF4444';
       ctx.beginPath();
-      ctx.arc(0, 0, 22, 0, Math.PI * 2);
+      ctx.arc(0, 0, 23, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = '#FFFFFF';
       ctx.beginPath();
       ctx.arc(0, 0, 16, 0, Math.PI * 2);
       ctx.fill();
       ctx.beginPath();
-      ctx.moveTo(0, 0);
-      ctx.lineTo(0, -11);
-      ctx.moveTo(0, 0);
-      ctx.lineTo(8, 3);
+      ctx.moveTo(0, 0); ctx.lineTo(0, -11);
+      ctx.moveTo(0, 0); ctx.lineTo(8, 3);
       ctx.stroke();
-      ctx.fillStyle = '#facc15';
+      break;
+    }
+    case 'wallet': {
+      ctx.fillStyle = '#92400E';
+      rrect(ctx, -22, -14, 44, 28, 5);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#22C55E';
+      ctx.fillRect(-10, -20, 20, 9);
+      ctx.strokeRect(-10, -20, 20, 9);
+      break;
+    }
+    case 'credit_card': {
+      ctx.fillStyle = '#0D9488';
+      rrect(ctx, -24, -15, 48, 30, 5);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#FFE135';
+      ctx.fillRect(-16, -4, 11, 8);
+      break;
+    }
+    case 'chart_monitor': {
+      ctx.fillStyle = '#FFFFFF';
+      rrect(ctx, -30, -22, 60, 40, 6);
+      ctx.fill();
+      ctx.stroke();
+      ctx.strokeStyle = '#EF4444';
+      ctx.lineWidth = 4.5;
       ctx.beginPath();
-      ctx.arc(-16, -18, 7, 0, Math.PI * 2);
-      ctx.arc(16, -18, 7, 0, Math.PI * 2);
+      ctx.moveTo(-20, -12);
+      ctx.lineTo(-4, -2);
+      ctx.lineTo(8, -8);
+      ctx.lineTo(20, 12);
+      ctx.stroke();
+      break;
+    }
+    case 'briefcase': {
+      ctx.fillStyle = '#78350F';
+      rrect(ctx, -25, -16, 50, 34, 6);
+      ctx.fill();
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(0, -16, 9, Math.PI, 0);
+      ctx.stroke();
+      ctx.fillStyle = '#FFE135';
+      ctx.fillRect(-5, -2, 10, 7);
+      break;
+    }
+    case 'laptop': {
+      ctx.fillStyle = '#FFFFFF';
+      rrect(ctx, -28, -19, 56, 34, 5);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#DBEAFE';
+      ctx.fillRect(-22, -13, 44, 22);
+      break;
+    }
+    case 'server_rack': {
+      ctx.fillStyle = '#F8FAFC';
+      rrect(ctx, -21, -28, 42, 56, 5);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#EF4444';
+      ctx.beginPath();
+      ctx.arc(-8, -14, 4, 0, Math.PI * 2);
+      ctx.arc(-8, 0, 4, 0, Math.PI * 2);
+      ctx.fill();
+      break;
+    }
+    case 'fire_extinguisher': {
+      ctx.fillStyle = '#EF4444';
+      rrect(ctx, -12, -19, 24, 42, 8);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = INK;
+      ctx.fillRect(-6, -27, 12, 8);
+      break;
+    }
+    case 'crown': {
+      ctx.fillStyle = '#FFE135';
+      ctx.beginPath();
+      ctx.moveTo(-22, 12); ctx.lineTo(-22, -10); ctx.lineTo(-8, 2);
+      ctx.lineTo(0, -16); ctx.lineTo(8, 2); ctx.lineTo(22, -10); ctx.lineTo(22, 12);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      break;
+    }
+    case 'scroll': {
+      ctx.fillStyle = '#FEF3C7';
+      rrect(ctx, -24, -10, 48, 20, 6);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#EF4444';
+      ctx.beginPath();
+      ctx.arc(0, 0, 4.5, 0, Math.PI * 2);
+      ctx.fill();
+      break;
+    }
+    case 'wooden_horse': {
+      ctx.fillStyle = '#B45309';
+      rrect(ctx, -22, -10, 44, 24, 6);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillRect(-18, 14, 8, 14);
+      ctx.fillRect(10, 14, 8, 14);
+      break;
+    }
+    case 'spear': {
+      ctx.strokeStyle = '#78350F';
+      ctx.lineWidth = 6;
+      ctx.beginPath();
+      ctx.moveTo(-30, 0); ctx.lineTo(18, 0);
+      ctx.stroke();
+      ctx.fillStyle = '#CBD5E1';
+      ctx.strokeStyle = INK;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(16, -8); ctx.lineTo(34, 0); ctx.lineTo(16, 8);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      break;
+    }
+    case 'stick': {
+      ctx.strokeStyle = '#92400E';
+      ctx.lineWidth = 8;
+      ctx.beginPath();
+      ctx.moveTo(-30, 4); ctx.lineTo(30, -4);
+      ctx.stroke();
+      break;
+    }
+    case 'coin_pouch':
+    case 'coin': {
+      ctx.fillStyle = '#FFE135';
+      ctx.beginPath();
+      ctx.arc(0, 0, 18, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = INK;
+      ctx.font = '900 18px "Inter", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('$', 0, 1);
+      break;
+    }
+    case 'umbrella': {
+      ctx.beginPath();
+      ctx.moveTo(0, -32); ctx.lineTo(0, 22);
+      ctx.arc(-6, 22, 6, 0, Math.PI);
+      ctx.stroke();
+      ctx.fillStyle = '#EF4444';
+      ctx.beginPath();
+      ctx.arc(0, -6, 28, Math.PI, 0);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      break;
+    }
+    case 'grocery_bag': {
+      ctx.fillStyle = '#FEF3C7';
+      ctx.beginPath();
+      ctx.moveTo(-22, -16); ctx.lineTo(22, -16);
+      ctx.lineTo(26, 22); ctx.lineTo(-26, 22);
+      ctx.closePath();
       ctx.fill();
       ctx.stroke();
       break;
     }
     case 'banana': {
-      ctx.fillStyle = '#fde047';
-      ctx.strokeStyle = '#0f172a';
-      ctx.lineWidth = 3;
+      ctx.fillStyle = '#FFE135';
       ctx.beginPath();
       ctx.moveTo(-26, -12);
       ctx.quadraticCurveTo(-2, 30, 28, -4);
@@ -633,40 +612,23 @@ export function drawPhysicsProp(ctx: CanvasRenderingContext2D, prop: string) {
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
-      ctx.fillStyle = '#78350f';
-      ctx.beginPath();
-      ctx.arc(-26, -12, 3.5, 0, Math.PI * 2);
-      ctx.fill();
       break;
     }
     case 'bowl': {
-      ctx.fillStyle = '#f8fafc';
+      ctx.fillStyle = '#FFFFFF';
       ctx.beginPath();
       ctx.arc(0, -4, 24, 0, Math.PI);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
-      ctx.fillStyle = '#fb923c';
-      ctx.beginPath();
-      ctx.ellipse(0, -4, 20, 6, 0, 0, Math.PI * 2);
-      ctx.fill();
-      break;
-    }
-    case 'laptop': {
-      ctx.fillStyle = '#334155';
-      rrect(ctx, -26, -18, 52, 32, 4);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillStyle = '#7dd3fc';
-      ctx.fillRect(-21, -13, 42, 22);
       break;
     }
     case 'paper': {
-      ctx.fillStyle = '#ffffff';
-      ctx.fillRect(-16, -20, 32, 40);
-      ctx.strokeRect(-16, -20, 32, 40);
-      ctx.strokeStyle = '#94a3b8';
-      ctx.lineWidth = 2;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(-17, -21, 34, 42);
+      ctx.strokeRect(-17, -21, 34, 42);
+      ctx.strokeStyle = '#64748B';
+      ctx.lineWidth = 2.5;
       ctx.beginPath();
       ctx.moveTo(-10, -10); ctx.lineTo(10, -10);
       ctx.moveTo(-10, 0); ctx.lineTo(10, 0);
@@ -675,46 +637,25 @@ export function drawPhysicsProp(ctx: CanvasRenderingContext2D, prop: string) {
       break;
     }
     case 'usb_cable': {
-      ctx.strokeStyle = '#0f172a';
-      ctx.lineWidth = 5;
+      ctx.lineWidth = 6;
       ctx.beginPath();
       ctx.moveTo(-22, 10);
       ctx.bezierCurveTo(-6, -22, 8, 22, 22, -8);
       ctx.stroke();
-      ctx.fillStyle = '#94a3b8';
-      ctx.fillRect(16, -14, 12, 10);
-      ctx.strokeRect(16, -14, 12, 10);
-      break;
-    }
-    case 'coin': {
-      ctx.fillStyle = '#facc15';
-      ctx.beginPath();
-      ctx.arc(0, 0, 16, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
-      ctx.fillStyle = '#854d0e';
-      ctx.font = '900 18px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText('$', 0, 1);
       break;
     }
     case 'sock': {
-      ctx.fillStyle = '#e2e8f0';
+      ctx.fillStyle = '#E2E8F0';
       ctx.beginPath();
-      ctx.moveTo(-8, -20);
-      ctx.lineTo(8, -20);
-      ctx.lineTo(8, 6);
-      ctx.lineTo(24, 14);
-      ctx.lineTo(16, 24);
-      ctx.lineTo(-8, 12);
+      ctx.moveTo(-8, -20); ctx.lineTo(8, -20); ctx.lineTo(8, 6);
+      ctx.lineTo(24, 14); ctx.lineTo(16, 24); ctx.lineTo(-8, 12);
       ctx.closePath();
       ctx.fill();
       ctx.stroke();
       break;
     }
     default: {
-      ctx.fillStyle = '#9c6644';
+      ctx.fillStyle = '#FDE68A';
       ctx.fillRect(-18, -14, 36, 28);
       ctx.strokeRect(-18, -14, 36, 28);
     }

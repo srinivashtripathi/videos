@@ -4,13 +4,23 @@
   "private": true,
   "type": "module",
   "dependencies": {
+    "@dimforge/rapier2d-compat": "^0.21.0",
     "@remotion/bundler": "^4.0.0",
+    "@remotion/noise": "^4.0.552",
     "@remotion/renderer": "^4.0.0",
+    "@remotion/transitions": "^4.0.552",
     "animejs": "^5.1.0",
     "motion": "^15.0.3",
+    "perfect-freehand": "^1.2.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "remotion": "^4.0.0",
+    "roughjs": "^4.6.6",
     "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
   }
 }

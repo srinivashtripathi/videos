@@ -99,8 +99,8 @@ function clamp01(v: number): number {
 }
 
 // Anime.js v5 easing wrappers
-export const easeOutBack = (x: number): number => eases.outBack(clamp01(x));
-export const easeOutElastic = (x: number): number => eases.outElastic(clamp01(x));
+export const easeOutBack = (x: number): number => eases.outBack()(clamp01(x));
+export const easeOutElastic = (x: number): number => eases.outElastic()(clamp01(x));
 export const easeInOutCubic = (x: number): number => eases.inOutCubic(clamp01(x));
 export const easeOutExpo = (x: number): number => eases.outExpo(clamp01(x));
 export const easeOutBounce = (x: number): number => eases.outBounce(clamp01(x));

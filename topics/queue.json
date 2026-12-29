@@ -136,7 +136,7 @@
       "category": "ancient_civilizations",
       "hook": "Modern concrete cracks in decades—yet ancient Roman sea walls are still standing stronger after two thousand years.",
       "source_notes": "MIT 2023 Science Advances study on hot-mixed lime clasts in Roman concrete enabling calcium carbonate self-healing.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -145,7 +145,7 @@
       "category": "scientific_facts",
       "hook": "The Sun isn't actually hot enough to fuse protons by classical physics—it only burns because particles cheat through solid barriers.",
       "source_notes": "Quantum tunneling (Gamow factor) in solar core at ~15 million Kelvin overcoming Coulomb barrier.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -154,7 +154,7 @@
       "category": "everyday_science",
       "hook": "Your microwave doesn't cook from the inside out—it blasts invisible 2.45 GHz waves that flip water molecules billions of times a second.",
       "source_notes": "Dielectric heating via cavity magnetron at 2.45 GHz; dipole rotation friction in polar water molecules.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -163,7 +163,7 @@
       "category": "world_facts",
       "hook": "Two miles beneath the Pacific, boiling 380°C vents feed giant worms that have never seen the Sun—or eaten a single plant.",
       "source_notes": "NOAA hydrothermal vent discovery (1977 Galapagos Rift); chemosynthesis turning hydrogen sulfide into energy.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -173,7 +173,9 @@
       "hook": "Every corner looks ready to fold neatly—until the elastic snaps back like a slingshot and wraps you into a burrito.",
       "source_notes": "Relatable daily-life stickman comedy on laundry day, spring-loaded elastic corners, and rolling it into a messy ball.",
       "status": "queued",
-      "target_duration_sec": 90
+      "target_duration_sec": 90,
+      "niche_pack": "daily_life_comedy",
+      "lang": "en"
     },
     {
       "video_id": "dl-spilling-coffee-white-shirt",
@@ -182,7 +184,9 @@
       "hook": "Wear dark black for a month and nothing spills; put on one crisp white shirt and gravity curves a coffee mug right onto your chest.",
       "source_notes": "Relatable daily-life stickman comedy on morning coffee spills, splash arcs, and frantic napkin dabbing.",
       "status": "queued",
-      "target_duration_sec": 90
+      "target_duration_sec": 90,
+      "niche_pack": "daily_life_comedy",
+      "lang": "en"
     },
     {
       "video_id": "dl-elevator-awkward-silence",
@@ -191,7 +195,9 @@
       "hook": "Two strangers enter an elevator and instantly pretend the illuminated floor numbers are the greatest movie ever directed.",
       "source_notes": "Relatable daily-life stickman comedy on elevator etiquette, fake phone checking, and frantic door-close button mashing.",
       "status": "queued",
-      "target_duration_sec": 90
+      "target_duration_sec": 90,
+      "niche_pack": "daily_life_comedy",
+      "lang": "en"
     },
     {
       "video_id": "dl-office-printer-jam-rage",
@@ -200,7 +206,9 @@
       "hook": "Print a blank test page and it flies like magic; hit print two minutes before a meeting and it eats your paper like confetti.",
       "source_notes": "Relatable daily-life stickman comedy on PC LOAD LETTER jams, flying crumpled sheets, and button-mashing rage.",
       "status": "queued",
-      "target_duration_sec": 90
+      "target_duration_sec": 90,
+      "niche_pack": "daily_life_comedy",
+      "lang": "en"
     },
     {
       "video_id": "ex-why-goosebumps-exist",
@@ -208,7 +216,7 @@
       "category": "everyday_science",
       "hook": "Goosebumps are a useless leftover from when humans had thick fur—yet your amygdala still fires them when a song drops.",
       "source_notes": "Arrector pili muscle reflex (piloerection) triggered by sympathetic nervous system norepinephrine release during cold, fear, or awe.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -218,7 +226,9 @@
       "hook": "A classic cable only has two sides—yet somehow fails on side one, fails on side two, and miraculously slides in on side one again.",
       "source_notes": "Relatable daily-life stickman comedy on USB flipping frustration, desk fumbling, and triumphant glare.",
       "status": "queued",
-      "target_duration_sec": 90
+      "target_duration_sec": 90,
+      "niche_pack": "daily_life_comedy",
+      "lang": "en"
     },
     {
       "video_id": "ex-svalbard-arctic-seed-vault",
@@ -226,7 +236,7 @@
       "category": "world_facts",
       "hook": "Buried 120 meters inside Arctic permafrost, this steel bunker holds over one million crop seeds to reboot human food after disaster.",
       "source_notes": "Svalbard Global Seed Vault (opened 2008, Spitsbergen); -18°C storage holding 1.2M+ seed samples from nearly every nation.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -235,7 +245,7 @@
       "category": "geopolitical_facts",
       "hook": "Nearly one-third of all ships on Earth squeeze through a single narrow lane in Southeast Asia—and history shaped every rule around it.",
       "source_notes": "US EIA & UNCTAD maritime transit data (2024) and UNCLOS (1982); ~80,000-90,000 vessels/year, ~2.8 km narrowest navigable Phillips Channel.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -244,7 +254,7 @@
       "category": "hidden_facts",
       "hook": "When injured or starving, one jellyfish the size of your pinky nail reverses its cells back into a baby—and starts life over.",
       "source_notes": "Turritopsis dohrnii transdifferentiation (documented since 1988, University of Lecce / Marine Biological Laboratory).",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -253,7 +263,7 @@
       "category": "world_history",
       "hook": "In 1858, London smelled so unbearable that Parliament nearly fled—and within months approved sewers that saved millions of lives.",
       "source_notes": "Great Stink of London (June-August 1858); Joseph Bazalgette's 1,300+ miles of intercepting sewers transforming public sanitation.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -262,7 +272,7 @@
       "category": "tech_future",
       "hook": "An AI doesn't store paragraphs or read feelings—it converts every word into floating coordinates and guesses the next token with math.",
       "source_notes": "Vaswani et al. (2017) Transformer architecture; tokenization, vector embeddings, and multi-head self-attention.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -271,7 +281,7 @@
       "category": "scientific_facts",
       "hook": "Stop and test this: a mirror doesn't actually flip left to right at all. It flips you front to back in 3D space.",
       "source_notes": "Optical reflection reverses the z-axis (normal vector perpendicular to mirror plane), creating enantiomorphic inversion.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
     },
     {
@@ -280,8 +290,230 @@
       "category": "geopolitical_facts",
       "hook": "At the height of the Cold War in 1959, twelve competing countries signed one rare treaty banning weapons across all of Antarctica.",
       "source_notes": "Antarctic Treaty signed December 1, 1959 (effective 1961); now 50+ signatory nations protecting science and peaceful use.",
-      "status": "queued",
+      "status": "archived_legacy_explainer",
       "target_duration_sec": 90
+    },
+    {
+      "video_id": "dl-snooze-teleport",
+      "topic": "Snoozing Your Alarm for 5 Minutes",
+      "category": "morning_chaos",
+      "hook": "You blink once at 7:00 AM and somehow teleport straight to 8:52 AM.",
+      "source_notes": "Daily Life Stickman Comedy comedy seed",
+      "status": "queued",
+      "niche_pack": "daily_life_comedy",
+      "lang": "en",
+      "topic_hinglish": "Sirf 5 Minute Snooze Ka Dhokha",
+      "hook_hinglish": "7 baje bas ek second aankh band ki aur seedha 8:52 baj gaye!"
+    },
+    {
+      "video_id": "dl-phone-face-drop",
+      "topic": "Dropping Your Phone on Your Face at Night",
+      "category": "daily_struggles",
+      "hook": "",
+      "source_notes": "Daily Life Stickman Comedy comedy seed",
+      "status": "queued",
+      "niche_pack": "daily_life_comedy",
+      "lang": "en",
+      "topic_hinglish": "Raat Ko Phone Seedha Naak Pe Girna"
+    },
+    {
+      "video_id": "dl-what-for-dinner",
+      "topic": "Picking Dinner With Your Partner",
+      "category": "married_life",
+      "hook": "",
+      "source_notes": "Daily Life Stickman Comedy comedy seed",
+      "status": "queued",
+      "niche_pack": "daily_life_comedy",
+      "lang": "en",
+      "topic_hinglish": "Biwi Se Poochna: Aaj Dinner Mein Kya Khaein?"
+    },
+    {
+      "video_id": "dl-grocery-one-trip",
+      "topic": "Carrying 12 Grocery Bags in One Trip",
+      "category": "home_chores",
+      "hook": "",
+      "source_notes": "Daily Life Stickman Comedy comedy seed",
+      "status": "queued",
+      "niche_pack": "daily_life_comedy",
+      "lang": "en",
+      "topic_hinglish": "12 Grocery Bags Ek Hi Trip Mein Uthana"
+    },
+    {
+      "video_id": "dl-unmuted-mic",
+      "topic": "Talking While Thinking Your Mic Was Muted",
+      "category": "social_awkwardness",
+      "hook": "",
+      "source_notes": "Daily Life Stickman Comedy comedy seed",
+      "status": "queued",
+      "niche_pack": "daily_life_comedy",
+      "lang": "en",
+      "topic_hinglish": "Meeting Mein Mic Mute Samajh Ke Roast Karna"
+    },
+    {
+      "video_id": "fin-salary-vanish",
+      "topic": "Salary Credited at 10 AM vs 10:04 AM",
+      "category": "salary_day_vanish",
+      "hook": "At 10:00 AM you feel like a billionaire. By 10:04 AM you are Googling instant noodles.",
+      "source_notes": "Finance & Money Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "finance_satire",
+      "lang": "en",
+      "topic_hinglish": "Salary 10 Baje Aayi Aur 10:04 Pe Gayab!",
+      "hook_hinglish": "10 baje crorepati wali feeling, 10:04 pe Maggi budget mode!"
+    },
+    {
+      "video_id": "fin-crypto-bro-10x",
+      "topic": "Friend Pitching a Guaranteed 10x Coin",
+      "category": "crypto_hype_fails",
+      "hook": "",
+      "source_notes": "Finance & Money Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "finance_satire",
+      "lang": "en",
+      "topic_hinglish": "Dost Ki Guaranteed 10x Coin Tip"
+    },
+    {
+      "video_id": "fin-no-cost-emi",
+      "topic": "The No-Cost EMI Fine Print Trap",
+      "category": "emi_credit_traps",
+      "hook": "",
+      "source_notes": "Finance & Money Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "finance_satire",
+      "lang": "en",
+      "topic_hinglish": "No-Cost EMI Ka Asli Fine Print"
+    },
+    {
+      "video_id": "fin-skip-coffee-billionaire",
+      "topic": "Skipping Coffee to Become a Billionaire",
+      "category": "budget_delusions",
+      "hook": "",
+      "source_notes": "Finance & Money Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "finance_satire",
+      "lang": "en",
+      "topic_hinglish": "Coffee Chhod Ke Billionaire Banne Ka Sapna"
+    },
+    {
+      "video_id": "fin-startup-pitch-existing",
+      "topic": "Startup Pitching an App That Already Exists",
+      "category": "startup_bs_pitch",
+      "hook": "",
+      "source_notes": "Finance & Money Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "finance_satire",
+      "lang": "en",
+      "topic_hinglish": "Founder Ne Wahi App Phir Se Invent Kar Diya"
+    },
+    {
+      "video_id": "tech-friday-deploy",
+      "topic": "It Works on My Machine Friday 5 PM Deploy",
+      "category": "prod_deploy_chaos",
+      "hook": "",
+      "source_notes": "Tech & Office Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "tech_comedy",
+      "lang": "en",
+      "topic_hinglish": "Friday 5 PM Deploy: Mere Laptop Pe Chal Raha Hai!"
+    },
+    {
+      "video_id": "tech-ai-toaster",
+      "topic": "CEO Adding AI to a Toaster",
+      "category": "ai_buzzword_ceo",
+      "hook": "",
+      "source_notes": "Tech & Office Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "tech_comedy",
+      "lang": "en",
+      "topic_hinglish": "CEO Ne Toaster Mein Bhi AI Daal Diya"
+    },
+    {
+      "video_id": "tech-password-haiku",
+      "topic": "Password Must Contain a Haiku and Roman Numeral",
+      "category": "password_nightmares",
+      "hook": "",
+      "source_notes": "Tech & Office Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "tech_comedy",
+      "lang": "en",
+      "topic_hinglish": "Password Rules Ne Dimaag Hila Diya"
+    },
+    {
+      "video_id": "tech-helpdesk-unplugged",
+      "topic": "Helpdesk Ticket: My Laptop Wont Turn On",
+      "category": "helpdesk_pain",
+      "hook": "",
+      "source_notes": "Tech & Office Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "tech_comedy",
+      "lang": "en",
+      "topic_hinglish": "IT Ticket: Sir Laptop Chalu Nahi Ho Raha (Unplugged)"
+    },
+    {
+      "video_id": "tech-3hour-standup",
+      "topic": "3-Hour Standup Meeting About Saving Time",
+      "category": "prod_deploy_chaos",
+      "hook": "",
+      "source_notes": "Tech & Office Satire comedy seed",
+      "status": "queued",
+      "niche_pack": "tech_comedy",
+      "lang": "en",
+      "topic_hinglish": "Time Bachane Ke Liye Teen Ghante Ki Meeting"
+    },
+    {
+      "video_id": "his-trojan-audit",
+      "topic": "Trojan Horse Security Audit",
+      "category": "ancient_blunders",
+      "hook": "",
+      "source_notes": "History Roasts Stickman comedy seed",
+      "status": "queued",
+      "niche_pack": "history_roasts",
+      "lang": "en",
+      "topic_hinglish": "Trojan Horse Ka Zero Security Check"
+    },
+    {
+      "video_id": "his-caesar-group-chat",
+      "topic": "Julius Caesar Group Chat Betrayal",
+      "category": "royal_drama",
+      "hook": "",
+      "source_notes": "History Roasts Stickman comedy seed",
+      "status": "queued",
+      "niche_pack": "history_roasts",
+      "lang": "en",
+      "topic_hinglish": "Julius Caesar Ka Senate Group Chat Dhokha"
+    },
+    {
+      "video_id": "his-eratosthenes-sticks",
+      "topic": "Eratosthenes Measuring Earth With Two Sticks",
+      "category": "science_petty_feuds",
+      "hook": "",
+      "source_notes": "History Roasts Stickman comedy seed",
+      "status": "queued",
+      "niche_pack": "history_roasts",
+      "lang": "en",
+      "topic_hinglish": "Do Lakdi Se Poori Earth Naapne Wala Legend"
+    },
+    {
+      "video_id": "his-war-on-ocean",
+      "topic": "Emperor Declaring War on the Ocean",
+      "category": "war_tactics_gone_wrong",
+      "hook": "",
+      "source_notes": "History Roasts Stickman comedy seed",
+      "status": "queued",
+      "niche_pack": "history_roasts",
+      "lang": "en",
+      "topic_hinglish": "Samundar Se Jung Karne Wala Emperor"
+    },
+    {
+      "video_id": "his-medieval-doctor",
+      "topic": "Medieval Doctor Prescribing Leeches for Everything",
+      "category": "ancient_blunders",
+      "hook": "",
+      "source_notes": "History Roasts Stickman comedy seed",
+      "status": "queued",
+      "niche_pack": "history_roasts",
+      "lang": "en",
+      "topic_hinglish": "Purane Doctor Ka Har Bimari Pe Ek Hi Ilaaj"
     }
   ]
 }

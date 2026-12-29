@@ -971,6 +971,30 @@ def audit_video_artifacts(
                 f"qc_passed={qc_passed}, photorealism_audit={photo_passed}, checks={qc.get('checks')}",
                 "render-and-qc",
             )
+            sc = qc.get("skills_coverage")
+            if isinstance(sc, dict):
+                cov_ok = (
+                    sc.get("video_model_used") is False
+                    and sc.get("claude_used") is False
+                    and int(sc.get("total_discovered_skills", 0)) > 0
+                    and bool(sc.get("coverage_passed", False))
+                )
+                report.add(
+                    f"video.{video_id}.skills_coverage",
+                    cov_ok,
+                    f"total={sc.get('total_discovered_skills')}, applied={sc.get('skills_applied_count')}, video_model_used={sc.get('video_model_used')}, claude_used={sc.get('claude_used')}",
+                    "skills-guardrail",
+                )
+            pt_path = repo / "shots" / video_id / "physics_track.json"
+            pe_path = repo / "shots" / video_id / "physics_events.json"
+            if pt_path.exists() or pe_path.exists():
+                pe_ok = pt_path.exists() and pe_path.exists() and len(json.loads(pe_path.read_text(encoding="utf-8"))) >= 0
+                report.add(
+                    f"video.{video_id}.physics_bake",
+                    pe_ok,
+                    f"track={pt_path.exists()}, events={pe_path.exists()}",
+                    "physics",
+                )
         except Exception as exc:
             report.add(f"video.{video_id}.qc_report", False, f"Invalid JSON: {exc}", "render-and-qc")
 

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """
-Step B: Documentary Voiceover & Word-Level Alignment (Kokoro ONNX + faster-whisper).
+Step B: Multi-Voice Kokoro ONNX Voiceover, Word/Viseme Alignment & 24fps Prosody Track.
 
 Reads /scripts/{video_id}.json, enforces the human-review guardrail on
 verification_summary.requires_human_review (halting unless --allow-flagged is passed),
-synthesizes per-scene studio narration into /audio/{video_id}/{scene_id}.wav using
-Kokoro ONNX, measures exact WAV duration via soundfile + ffprobe, aligns word/segment
-timestamps with faster-whisper (16kHz PCM via ffmpeg), and writes:
+synthesizes per-speaker/per-scene studio narration into /audio/{video_id}/{scene_id}.wav
+using Kokoro ONNX (stitching exact silences for inline [PAUSE:x] cues), aligns word
+timestamps with faster-whisper, maps inline [ACTION]/[MOOD]/[CAM]/[PROP]/[PAUSE] cues
+to exact trigger_time_s / trigger_frame (24fps), emits Preston Blair viseme frames with
+a 50 ms visual lead, and computes a 24fps acoustic prosody envelope in:
+  - /audio/{video_id}/prosody.json
   - /audio/{video_id}/timestamps.json
   - /audio/{video_id}/{scene_id}.timestamps.json
 """
@@ -26,27 +29,38 @@ import numpy as np
 import soundfile as sf
 from kokoro_onnx import Kokoro
 
+try:
+    from scipy.signal import find_peaks  # type: ignore
+    HAS_SCIPY = True
+except Exception:
+    HAS_SCIPY = False
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL_DIR = Path.home() / ".cache" / "kokoro-onnx"
 MODEL_PATH = Path(os.environ.get("KOKORO_MODEL_PATH", DEFAULT_MODEL_DIR / "kokoro-v1.0.onnx"))
 VOICES_PATH = Path(os.environ.get("KOKORO_VOICES_PATH", DEFAULT_MODEL_DIR / "voices-v1.0.bin"))
 
 SCENE_TAIL_PAUSE_SEC = 0.24
+VIDEO_FPS = 24
+VISEME_LEAD_SEC = 0.050
+
+SPEAKER_VOICE_PREFS: dict[str, list[str]] = {
+    "lead": ["am_michael", "am_adam", "am_eric"],
+    "buddy": ["af_bella", "am_adam", "af_sarah", "af_nicole"],
+    "boss": ["am_adam", "bm_george", "am_michael"],
+    "narrator": ["am_michael", "af_bella"],
+}
+
+INLINE_CUE_RE = re.compile(r"\[(ACTION|MOOD|CAM|PROP|PAUSE):([^\]]+)\]", re.IGNORECASE)
 
 
 def load_audio_16k(audio_path: Path) -> np.ndarray:
-    """Decode any audio file to 16kHz mono float32 PCM via ffmpeg (matches tts-voiceover.py)."""
+    """Decode any audio file to 16kHz mono float32 PCM via ffmpeg."""
     proc = subprocess.run(
         [
-            "ffmpeg",
-            "-nostdin",
-            "-threads", "0",
+            "ffmpeg", "-nostdin", "-threads", "0",
             "-i", str(audio_path),
-            "-f", "f32le",
-            "-ac", "1",
-            "-acodec", "pcm_f32le",
-            "-ar", "16000",
-            "-",
+            "-f", "f32le", "-ac", "1", "-acodec", "pcm_f32le", "-ar", "16000", "-",
         ],
         check=True,
         capture_output=True,
@@ -55,14 +69,12 @@ def load_audio_16k(audio_path: Path) -> np.ndarray:
 
 
 def measure_wav_duration(wav_path: Path) -> float:
-    """Measure exact WAV duration using soundfile and ffprobe."""
     info = sf.info(str(wav_path))
     sf_dur = info.frames / float(info.samplerate)
     try:
         proc = subprocess.run(
             [
-                "ffprobe",
-                "-v", "error",
+                "ffprobe", "-v", "error",
                 "-show_entries", "format=duration",
                 "-of", "default=noprint_wrappers=1:nokey=1",
                 str(wav_path),
@@ -72,10 +84,8 @@ def measure_wav_duration(wav_path: Path) -> float:
             text=True,
         )
         raw = proc.stdout.strip()
-        if raw:
-            ff_dur = float(raw)
-            if ff_dur > 0:
-                return round(ff_dur, 3)
+        if raw and float(raw) > 0:
+            return round(float(raw), 3)
     except Exception:
         pass
     return round(sf_dur, 3)
@@ -89,9 +99,7 @@ def parse_scene_number(scene: dict[str, Any], fallback_idx: int) -> int:
             pass
     sid = str(scene.get("scene_id", ""))
     m = re.search(r"(\d+)$", sid)
-    if m:
-        return int(m.group(1))
-    return fallback_idx
+    return int(m.group(1)) if m else fallback_idx
 
 
 def collect_flagged_scenes(script_data: dict[str, Any]) -> tuple[bool, list[dict[str, Any]]]:
@@ -138,14 +146,79 @@ def print_flagged_report(script_data: dict[str, Any], flagged: list[dict[str, An
             f"[flag={item['verification_flag']}, neutrality={item['neutrality_status']}]"
         )
         lines.append(f"    Review note: {item['review_notes']}")
-        for cit in item.get("citations") or []:
-            if isinstance(cit, dict):
-                lines.append(
-                    f"    Claim: {cit.get('claim', '')} | Source: {cit.get('source', '')} "
-                    f"| Date/Metric: {cit.get('date_or_metric', '')}"
-                )
     lines.append("=" * 72)
     print("\n".join(lines), file=sys.stderr)
+
+
+def resolve_voice_for_scene(scene: dict[str, Any], default_voice: str, available: set[str]) -> str:
+    explicit = str(scene.get("voice_id") or "").strip()
+    if explicit and explicit in available:
+        return explicit
+    speaker = str(scene.get("speaker") or "lead").strip().lower()
+    if speaker == "lead" and default_voice in available:
+        return default_voice
+    for cand in SPEAKER_VOICE_PREFS.get(speaker, []):
+        if cand in available:
+            return cand
+    return default_voice
+
+
+def parse_scene_text_and_cues(scene: dict[str, Any]) -> tuple[str, str, list[dict[str, Any]]]:
+    tagged = str(scene.get("tagged_text") or scene.get("narration") or scene.get("text") or "").strip()
+    existing_cues = scene.get("inline_cues")
+    cues: list[dict[str, Any]] = []
+    spoken_parts: list[str] = []
+    last_idx = 0
+    for m in INLINE_CUE_RE.finditer(tagged):
+        spoken_parts.append(tagged[last_idx : m.start()])
+        ctype = m.group(1).upper()
+        cval = m.group(2).strip()
+        so_far = re.sub(r"\s+", " ", "".join(spoken_parts)).lstrip()
+        pause_s = 0.0
+        if ctype == "PAUSE":
+            try:
+                pause_s = max(0.05, min(1.5, float(cval)))
+            except ValueError:
+                pause_s = 0.25
+        cues.append({
+            "cue_type": ctype,
+            "value": cval,
+            "char_offset": len(so_far),
+            "pause_sec": pause_s,
+        })
+        last_idx = m.end()
+    spoken_parts.append(tagged[last_idx:])
+    spoken = re.sub(r"\s+", " ", "".join(spoken_parts)).strip()
+    if not spoken and scene.get("spoken_text"):
+        spoken = str(scene["spoken_text"]).strip()
+    if not cues and isinstance(existing_cues, list) and existing_cues:
+        cues = [dict(c) for c in existing_cues if isinstance(c, dict)]
+    return tagged, spoken, cues
+
+
+def split_by_pause_segments(tagged_text: str) -> list[tuple[str, float]]:
+    """Split tagged text into (clean_spoken_chunk, pause_after_sec) pairs."""
+    chunks: list[tuple[str, float]] = []
+    cur = ""
+    last = 0
+    for m in INLINE_CUE_RE.finditer(tagged_text):
+        cur += tagged_text[last : m.start()]
+        ctype = m.group(1).upper()
+        if ctype == "PAUSE":
+            try:
+                p_sec = max(0.05, min(1.5, float(m.group(2).strip())))
+            except ValueError:
+                p_sec = 0.25
+            cleaned = re.sub(r"\s+", " ", cur).strip()
+            if cleaned:
+                chunks.append((cleaned, p_sec))
+                cur = ""
+        last = m.end()
+    cur += tagged_text[last:]
+    cleaned = re.sub(r"\s+", " ", cur).strip()
+    if cleaned:
+        chunks.append((cleaned, 0.0))
+    return chunks
 
 
 def proportional_word_fallback(narration: str, duration_sec: float) -> list[dict[str, Any]]:
@@ -162,15 +235,163 @@ def proportional_word_fallback(narration: str, duration_sec: float) -> list[dict
     return words
 
 
+def apply_character_dsp(
+    wav_path: Path,
+    pitch_shift_semitones: float,
+    dsp_eq: dict[str, Any],
+    sample_rate: int = 24000,
+) -> tuple[np.ndarray, int]:
+    """Apply subtle per-character pitch shift & EQ via FFmpeg so shared neural voices stay distinct."""
+    has_pitch = abs(float(pitch_shift_semitones)) >= 0.08
+    highpass = int(dsp_eq.get("highpass_hz") or 80)
+    presence = float(dsp_eq.get("presence_db") or 0.0)
+    warmth = float(dsp_eq.get("warmth_db") or 0.0)
+    if not has_pitch and abs(presence) < 0.2 and abs(warmth) < 0.2:
+        data, sr = sf.read(str(wav_path), dtype="float32")
+        return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
+
+    filters: list[str] = []
+    if has_pitch:
+        factor = 2.0 ** (float(pitch_shift_semitones) / 12.0)
+        # Keep tempo constant via chained atempo (0.5..2.0 safe range)
+        inv = max(0.5, min(2.0, 1.0 / factor))
+        filters.append(f"asetrate={int(round(sample_rate * factor))}")
+        filters.append(f"aresample={sample_rate}")
+        filters.append(f"atempo={inv:.4f}")
+    if highpass > 20:
+        filters.append(f"highpass=f={highpass}")
+    if abs(warmth) >= 0.2:
+        filters.append(f"equalizer=f=220:t=q:w=1.0:g={warmth:.2f}")
+    if abs(presence) >= 0.2:
+        filters.append(f"equalizer=f=3200:t=q:w=1.2:g={presence:.2f}")
+
+    tmp_out = wav_path.with_suffix(".dsp.wav")
+    try:
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-nostdin", "-loglevel", "error",
+                "-i", str(wav_path),
+                "-af", ",".join(filters),
+                "-ar", str(sample_rate), "-ac", "1",
+                str(tmp_out),
+            ],
+            check=True,
+            capture_output=True,
+        )
+        data, sr = sf.read(str(tmp_out), dtype="float32")
+        tmp_out.unlink(missing_ok=True)
+        return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
+    except Exception:
+        tmp_out.unlink(missing_ok=True)
+        data, sr = sf.read(str(wav_path), dtype="float32")
+        return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
+
+
+def synthesize_edge_tts_chunk(text: str, edge_voice: str, speed: float, out_wav: Path) -> bool:
+    """Synthesize a line chunk via edge-tts (zero API key, online). Returns False on failure/offline."""
+    try:
+        import asyncio
+        import edge_tts  # type: ignore
+    except Exception:
+        return False
+
+    tmp_mp3 = out_wav.with_suffix(".edge.mp3")
+    rate_pct = int(round((float(speed) - 1.0) * 100))
+    rate_str = f"{rate_pct:+d}%"
+
+    async def _run() -> None:
+        comm = edge_tts.Communicate(text=text, voice=edge_voice, rate=rate_str)
+        await comm.save(str(tmp_mp3))
+
+    try:
+        asyncio.run(_run())
+        if not tmp_mp3.exists() or tmp_mp3.stat().st_size < 100:
+            return False
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-nostdin", "-loglevel", "error",
+                "-i", str(tmp_mp3),
+                "-ar", "24000", "-ac", "1",
+                str(out_wav),
+            ],
+            check=True,
+            capture_output=True,
+        )
+        tmp_mp3.unlink(missing_ok=True)
+        return out_wav.exists() and out_wav.stat().st_size > 100
+    except Exception:
+        tmp_mp3.unlink(missing_ok=True)
+        return False
+
+
+def _token_similarity(expected_text: str, transcribed_words: list[dict[str, Any]]) -> float:
+    """Compute Jaccard/prefix similarity between expected spoken tokens and Whisper tokens (Hinglish drift guard)."""
+    exp_toks = [re.sub(r"[^a-z0-9]", "", t.lower()) for t in expected_text.split()]
+    exp_toks = [t for t in exp_toks if len(t) >= 2]
+    got_toks = [re.sub(r"[^a-z0-9]", "", str(w.get("word") or "").lower()) for w in transcribed_words]
+    got_toks = [t for t in got_toks if len(t) >= 2]
+    if not exp_toks:
+        return 1.0
+    if not got_toks:
+        return 0.0
+    # Devanagari output for Latin Hinglish text naturally produces low ASCII token overlap
+    matches = 0
+    got_set = set(got_toks)
+    for et in exp_toks:
+        if et in got_set or any(gt.startswith(et[:3]) or et.startswith(gt[:3]) for gt in got_set if len(gt) >= 3 and len(et) >= 3):
+            matches += 1
+    return matches / float(len(exp_toks))
+
+
+def rms_energy_word_fallback(narration: str, wav_path: Path, duration_sec: float) -> list[dict[str, Any]]:
+    """Map spoken_text words proportionally by syllable/char weight across active speech RMS energy window."""
+    tokens = [t.strip() for t in narration.split() if t.strip()]
+    if not tokens:
+        return []
+    start_s = 0.04
+    end_s = max(start_s + 0.2, duration_sec - 0.12)
+    try:
+        samples, sr = sf.read(str(wav_path), dtype="float32")
+        arr = np.asarray(samples, dtype=np.float32).reshape(-1)
+        hop = max(1, int(sr * 0.02))
+        n_win = max(1, len(arr) // hop)
+        rms = np.array([float(np.sqrt(np.mean(arr[i * hop : (i + 1) * hop] ** 2) + 1e-12)) for i in range(n_win)])
+        thresh = max(0.01, float(np.percentile(rms, 90)) * 0.12)
+        active = np.where(rms >= thresh)[0]
+        if active.size >= 2:
+            start_s = round(max(0.0, active[0] * 0.02), 3)
+            end_s = round(min(duration_sec, max(start_s + 0.2, (active[-1] + 1) * 0.02)), 3)
+    except Exception:
+        pass
+
+    weights = [max(1.0, float(len(re.sub(r"[^\w\u0900-\u097F]", "", tok)))) for tok in tokens]
+    total_w = sum(weights) or 1.0
+    span = max(0.2, end_s - start_s)
+    cursor = start_s
+    words: list[dict[str, Any]] = []
+    for tok, wt in zip(tokens, weights):
+        dur_w = span * (wt / total_w)
+        st = round(cursor, 3)
+        en = round(min(duration_sec, max(st + 0.02, cursor + dur_w)), 3)
+        words.append({"word": tok, "start": st, "end": en})
+        cursor += dur_w
+    return words
+
+
 def align_scene_audio(
     whisper_model: Any,
     wav_path: Path,
     narration: str,
     duration_sec: float,
+    lang: str = "en",
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     audio_16k = load_audio_16k(wav_path)
-    segments_iter, _ = whisper_model.transcribe(audio_16k, word_timestamps=True)
-
+    kw: dict[str, Any] = {"word_timestamps": True}
+    if lang == "hi":
+        kw["language"] = "hi"
+    elif lang == "en":
+        kw["language"] = "en"
+    segments_iter, _ = whisper_model.transcribe(audio_16k, **kw)
     segments: list[dict[str, Any]] = []
     words: list[dict[str, Any]] = []
 
@@ -179,11 +400,7 @@ def align_scene_audio(
         seg_start = round(max(0.0, min(float(seg.start), duration_sec)), 3)
         seg_end = round(max(seg_start, min(float(seg.end), duration_sec)), 3)
         if seg_text:
-            segments.append({
-                "text": seg_text,
-                "start": seg_start,
-                "end": seg_end,
-            })
+            segments.append({"text": seg_text, "start": seg_start, "end": seg_end})
         if seg.words:
             for w in seg.words:
                 token = (w.word or "").strip()
@@ -193,22 +410,235 @@ def align_scene_audio(
                 w_end = round(max(w_start, min(float(w.end), duration_sec)), 3)
                 if w_end <= w_start and w_start + 0.01 <= duration_sec:
                     w_end = round(w_start + 0.01, 3)
-                words.append({
-                    "word": token,
-                    "start": w_start,
-                    "end": w_end,
-                })
+                words.append({"word": token, "start": w_start, "end": w_end})
+
+    # Hinglish drift protection: if Whisper outputs Devanagari or diverges from spoken_text,
+    # fall back to exact RMS-energy syllable-weighted alignment preserving original spoken_text.
+    if lang == "hinglish":
+        sim = _token_similarity(narration, words)
+        if sim < 0.5:
+            words = rms_energy_word_fallback(narration, wav_path, duration_sec)
+            segments = [{"text": narration.strip(), "start": words[0]["start"] if words else 0.0, "end": words[-1]["end"] if words else duration_sec}]
+    elif lang == "hi" and not words:
+        words = rms_energy_word_fallback(narration, wav_path, duration_sec)
 
     if not words and narration.strip():
-        words = proportional_word_fallback(narration, duration_sec)
+        words = rms_energy_word_fallback(narration, wav_path, duration_sec)
     if not segments and narration.strip():
         segments = [{
             "text": narration.strip(),
             "start": words[0]["start"] if words else 0.0,
             "end": words[-1]["end"] if words else duration_sec,
         }]
-
     return words, segments
+
+
+def map_inline_cues_to_time(
+    cues: list[dict[str, Any]],
+    spoken_text: str,
+    words: list[dict[str, Any]],
+    duration_sec: float,
+    global_offset_sec: float,
+    fps: int = VIDEO_FPS,
+) -> list[dict[str, Any]]:
+    total_chars = max(1, len(spoken_text))
+    # Build cumulative char positions per aligned word
+    word_spans: list[tuple[int, int, float]] = []
+    cursor = 0
+    for w in words:
+        tok = str(w.get("word") or "")
+        wlen = max(1, len(tok))
+        word_spans.append((cursor, cursor + wlen, float(w.get("start", 0.0))))
+        cursor += wlen + 1
+
+    mapped: list[dict[str, Any]] = []
+    for cue in cues:
+        coff = int(cue.get("char_offset", 0))
+        local_t: float
+        if word_spans:
+            scaled = int(round((coff / total_chars) * max(1, cursor)))
+            best = min(word_spans, key=lambda ws: abs(ws[0] - scaled))
+            local_t = max(0.0, min(duration_sec, best[2]))
+        else:
+            local_t = round((coff / total_chars) * duration_sec, 3)
+        global_t = round(global_offset_sec + local_t, 3)
+        mapped.append({
+            "cue_type": str(cue.get("cue_type", "ACTION")).upper(),
+            "value": str(cue.get("value", "")),
+            "char_offset": coff,
+            "pause_sec": float(cue.get("pause_sec", 0.0)),
+            "trigger_time_s": round(local_t, 3),
+            "trigger_frame": int(round(local_t * fps)),
+            "global_time_s": global_t,
+            "global_frame": int(round(global_t * fps)),
+        })
+    return mapped
+
+
+def word_to_preston_blair_visemes(word: str, start_s: float, end_s: float) -> list[dict[str, Any]]:
+    """Map Latin (EN/Hinglish) AND Devanagari (Hindi) graphemes to Preston Blair visemes with 50 ms lead."""
+    raw = str(word or "").strip()
+    if not raw:
+        return []
+    seq: list[str] = []
+
+    # Check Devanagari Unicode range (\u0900-\u097F)
+    if any("\u0900" <= ch <= "\u097F" for ch in raw):
+        for ch in raw:
+            if ch in ("अ", "आ", "ा"):
+                seq.append("AI")
+            elif ch in ("इ", "ई", "ि", "ी", "ए", "े", "ऐ", "ै"):
+                seq.append("E")
+            elif ch in ("ओ", "औ", "ो", "ौ"):
+                seq.append("O")
+            elif ch in ("उ", "ऊ", "ु", "ू"):
+                seq.append("U")
+            elif ch in ("प", "ब", "भ", "म"):
+                seq.append("MBP")
+            elif ch in ("व", "फ"):
+                seq.append("FV")
+            elif ch in ("ल", "र", "न", "त", "द", "ट", "ड"):
+                seq.append("L")
+    else:
+        clean = re.sub(r"[^a-z]", "", raw.lower())
+        i = 0
+        while i < len(clean):
+            dig = clean[i : i + 2]
+            ch = clean[i]
+            if dig in ("oo", "ou", "ow"):
+                seq.append("U")
+                i += 2
+                continue
+            if dig in ("ee", "ea", "ie", "ey"):
+                seq.append("E")
+                i += 2
+                continue
+            if dig in ("ph",):
+                seq.append("FV")
+                i += 2
+                continue
+            if dig in ("th", "sh", "ch"):
+                seq.append("L")
+                i += 2
+                continue
+            if ch in ("m", "b", "p"):
+                seq.append("MBP")
+            elif ch in ("f", "v"):
+                seq.append("FV")
+            elif ch in ("w", "q"):
+                seq.append("WQ")
+            elif ch in ("o",):
+                seq.append("O")
+            elif ch in ("u",):
+                seq.append("U")
+            elif ch in ("e", "i", "y"):
+                seq.append("E")
+            elif ch in ("a",):
+                seq.append("AI")
+            elif ch in ("l", "r", "n", "d", "t"):
+                seq.append("L")
+            i += 1
+    if not seq:
+        seq = ["Rest"]
+    dedup = [seq[0]]
+    for v in seq[1:]:
+        if v != dedup[-1]:
+            dedup.append(v)
+    dedup = dedup[:5]
+
+    dur = max(0.04, end_s - start_s)
+    step = dur / len(dedup)
+    out: list[dict[str, Any]] = []
+    for k, v in enumerate(dedup):
+        st = max(0.0, start_s - VISEME_LEAD_SEC + k * step)
+        en = max(st + 0.02, start_s - VISEME_LEAD_SEC + (k + 1) * step)
+        out.append({"viseme": v, "start": round(st, 3), "end": round(en, 3)})
+    return out
+
+
+def extract_prosody_frames(
+    samples: np.ndarray,
+    sample_rate: int,
+    fps: int = VIDEO_FPS,
+    global_frame_offset: int = 0,
+) -> list[dict[str, Any]]:
+    """Compute 24fps acoustic prosody track: rms (0..1), pitch_norm (0..1), is_emphasis, is_pause."""
+    arr = np.asarray(samples, dtype=np.float32).reshape(-1)
+    hop = max(1, int(round(sample_rate / fps)))
+    n_frames = max(1, int(np.ceil(len(arr) / hop)))
+
+    rms_raw = np.zeros(n_frames, dtype=np.float32)
+    pitch_raw = np.zeros(n_frames, dtype=np.float32)
+
+    min_lag = max(1, int(sample_rate / 360.0))  # 360 Hz max
+    max_lag = max(min_lag + 2, int(sample_rate / 75.0))  # 75 Hz min
+
+    for f_idx in range(n_frames):
+        s0 = f_idx * hop
+        s1 = min(len(arr), s0 + max(hop * 2, int(sample_rate * 0.04)))
+        win = arr[s0:s1]
+        if len(win) < 16:
+            continue
+        rms_raw[f_idx] = float(np.sqrt(np.mean(win * win) + 1e-12))
+        if rms_raw[f_idx] > 0.015 and len(win) > max_lag + 4:
+            # Fast autocorrelation F0 estimate on CPU
+            w_zm = win - np.mean(win)
+            corr = np.correlate(w_zm, w_zm, mode="full")[len(w_zm) - 1 :]
+            seg = corr[min_lag:max_lag]
+            if seg.size > 0 and corr[0] > 1e-8:
+                peak_idx = int(np.argmax(seg))
+                if seg[peak_idx] > 0.28 * corr[0]:
+                    f0 = sample_rate / float(min_lag + peak_idx)
+                    pitch_raw[f_idx] = f0
+
+    rms_max = float(np.percentile(rms_raw, 98)) if rms_raw.size > 0 else 1.0
+    rms_max = max(rms_max, 1e-4)
+    rms_norm = np.clip(rms_raw / rms_max, 0.0, 1.0)
+
+    voiced = pitch_raw[pitch_raw > 0]
+    if voiced.size >= 4:
+        p_lo, p_hi = float(np.percentile(voiced, 10)), float(np.percentile(voiced, 95))
+        p_span = max(20.0, p_hi - p_lo)
+        pitch_norm = np.where(pitch_raw > 0, np.clip((pitch_raw - p_lo) / p_span, 0.0, 1.0), 0.0)
+    else:
+        pitch_norm = np.zeros(n_frames, dtype=np.float32)
+
+    # Emphasis peak detection (uses scipy when installed)
+    emphasis = np.zeros(n_frames, dtype=bool)
+    if HAS_SCIPY and n_frames >= 6:
+        peaks, _ = find_peaks(rms_norm, height=0.62, distance=max(3, int(fps * 0.22)))
+        emphasis[peaks] = True
+    else:
+        for i in range(1, n_frames - 1):
+            if rms_norm[i] >= 0.65 and rms_norm[i] >= rms_norm[i - 1] and rms_norm[i] >= rms_norm[i + 1]:
+                emphasis[i] = True
+
+    # Pause detection: silence > 220ms (~6 frames at 24fps)
+    silent = rms_norm < 0.08
+    min_pause_frames = max(3, int(round(0.22 * fps)))
+    is_pause = np.zeros(n_frames, dtype=bool)
+    run = 0
+    for i in range(n_frames):
+        if silent[i]:
+            run += 1
+        else:
+            if run >= min_pause_frames:
+                is_pause[i - run : i] = True
+            run = 0
+    if run >= min_pause_frames:
+        is_pause[n_frames - run : n_frames] = True
+
+    return [
+        {
+            "frame": global_frame_offset + i,
+            "local_frame": i,
+            "rms": round(float(rms_norm[i]), 3),
+            "pitch_norm": round(float(pitch_norm[i]), 3),
+            "is_emphasis": bool(emphasis[i]),
+            "is_pause": bool(is_pause[i]),
+        }
+        for i in range(n_frames)
+    ]
 
 
 def pad_to_exact_ms_with_tail(samples: np.ndarray, sample_rate: int, tail_sec: float = SCENE_TAIL_PAUSE_SEC) -> np.ndarray:
@@ -226,13 +656,15 @@ def pad_to_exact_ms_with_tail(samples: np.ndarray, sample_rate: int, tail_sec: f
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Step B: Generate Kokoro ONNX voiceover WAVs and faster-whisper timestamps."
+        description="Step B: Generate multi-voice Kokoro ONNX voiceover WAVs, visemes, cues & 24fps prosody."
     )
     parser.add_argument("--video-id", required=True, help="Video ID matching scripts/{video_id}.json")
-    parser.add_argument("--voice", default="am_michael", help="Kokoro voice ID (default: am_michael)")
+    parser.add_argument("--voice", default="am_michael", help="Kokoro lead voice ID (default: am_michael)")
     parser.add_argument("--speed", type=float, default=1.0, help="Speech speed multiplier (default: 1.0)")
-    parser.add_argument("--lang", default="en-us", help="Kokoro language code (default: en-us)")
-    parser.add_argument("--whisper-model", default="base.en", help="faster-whisper model size (default: base.en)")
+    parser.add_argument("--lang", default=None, help="Language code: en, hi, hinglish (or legacy en-us/en-gb)")
+    parser.add_argument("--tts-backend", default="auto", choices=["auto", "kokoro", "edge"], help="TTS backend: auto, kokoro, edge (default: auto)")
+    parser.add_argument("--niche-pack", default=None, help="Niche pack ID for cast voice overrides")
+    parser.add_argument("--whisper-model", default=None, help="faster-whisper model size (auto: base.en for en, base for hi/hinglish)")
     parser.add_argument("--allow-flagged", action="store_true", help="Proceed even if claims are flagged for human review")
     parser.add_argument("--skip-align", action="store_true", help="Skip faster-whisper word alignment")
     parser.add_argument("--root", default=str(REPO_ROOT), help="Workspace root directory (default: repository root)")
@@ -264,21 +696,30 @@ def main() -> int:
                 "Re-run with --allow-flagged after human verification to proceed.",
                 file=sys.stderr,
             )
-            print(
-                json.dumps(
-                    {
-                        "status": "halted_requires_human_review",
-                        "video_id": args.video_id,
-                        "flagged_scenes": flagged,
-                    },
-                    indent=2,
-                )
-            )
+            print(json.dumps({"status": "halted_requires_human_review", "video_id": args.video_id, "flagged_scenes": flagged}, indent=2))
             return 2
-        print(
-            "[WARNING] --allow-flagged passed: overriding human-review halt and synthesizing voiceover.",
-            file=sys.stderr,
-        )
+
+    raw_lang = str(args.lang or script_data.get("lang") or "en").strip().lower()
+    if raw_lang in ("en-us", "en-gb", "en"):
+        norm_lang = "en"
+        kokoro_lang = raw_lang if raw_lang in ("en-us", "en-gb") else "en-us"
+    elif raw_lang == "hi":
+        norm_lang = "hi"
+        kokoro_lang = "hi"
+    elif raw_lang == "hinglish":
+        norm_lang = "hinglish"
+        kokoro_lang = "en-us"
+    else:
+        norm_lang = "en"
+        kokoro_lang = "en-us"
+
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    pack_data = None
+    try:
+        from niche_loader import get_character_voice_profile, load_niche_pack
+        pack_data = load_niche_pack(args.niche_pack or script_data.get("niche_pack"), root=root)
+    except Exception:
+        get_character_voice_profile = None  # type: ignore
 
     if not MODEL_PATH.exists() or not VOICES_PATH.exists():
         print(f"Missing Kokoro model files at {MODEL_PATH} / {VOICES_PATH}", file=sys.stderr)
@@ -287,41 +728,101 @@ def main() -> int:
     kokoro = Kokoro(str(MODEL_PATH), str(VOICES_PATH))
     available_voices = set(kokoro.get_voices())
     if args.voice not in available_voices:
-        print(
-            f"Unknown Kokoro voice '{args.voice}'. Available voices: {sorted(available_voices)}",
-            file=sys.stderr,
-        )
+        print(f"Unknown Kokoro voice '{args.voice}'. Available voices: {sorted(available_voices)}", file=sys.stderr)
         return 1
 
+    whisper_model_name = args.whisper_model or ("base.en" if norm_lang == "en" else "base")
     whisper_model = None
     if not args.skip_align:
         from faster_whisper import WhisperModel
-
-        whisper_model = WhisperModel(args.whisper_model, device="cpu", compute_type="int8")
+        whisper_model = WhisperModel(whisper_model_name, device="cpu", compute_type="int8")
 
     audio_dir = root / "audio" / args.video_id
     audio_dir.mkdir(parents=True, exist_ok=True)
 
     timeline_offset = 0.0
+    global_frame_cursor = 0
     sample_rate_seen = 24000
     scene_records: list[dict[str, Any]] = []
+    prosody_scenes: dict[str, list[dict[str, Any]]] = {}
+    prosody_all_frames: list[dict[str, Any]] = []
+    voices_used: set[str] = set()
+    backends_used: set[str] = set()
 
     for idx, scene in enumerate(scenes, start=1):
         scene_id = str(scene.get("scene_id") or f"scene_{idx}").strip()
         scene_number = parse_scene_number(scene, idx)
-        narration = str(scene.get("narration") or scene.get("text") or "").strip()
-        if not narration:
+        tagged_text, spoken_text, raw_cues = parse_scene_text_and_cues(scene)
+        if not spoken_text:
             print(f"Scene {scene_id} has empty narration.", file=sys.stderr)
             return 1
 
-        samples, sample_rate = kokoro.create(
-            narration,
-            voice=args.voice,
-            speed=args.speed,
-            lang=args.lang,
+        speaker = str(scene.get("speaker") or "lead").strip().lower()
+        char_prof = (
+            get_character_voice_profile(speaker, norm_lang, pack_data, root=root)
+            if get_character_voice_profile
+            else {"kokoro_voice": args.voice, "edge_voice": "en-IN-PrabhatNeural", "speed": args.speed, "pitch_shift_semitones": 0.0, "dsp_eq_presets": {}}
         )
-        sample_rate_seen = int(sample_rate)
-        padded_samples = pad_to_exact_ms_with_tail(samples, sample_rate_seen)
+        scene_kokoro_voice = str(char_prof.get("kokoro_voice") or args.voice)
+        if scene_kokoro_voice not in available_voices:
+            scene_kokoro_voice = resolve_voice_for_scene(scene, args.voice, available_voices)
+        edge_voice = str(char_prof.get("edge_voice") or ("hi-IN-MadhurNeural" if norm_lang == "hi" else "en-IN-PrabhatNeural"))
+        char_speed = float(char_prof.get("speed") or args.speed) * float(args.speed)
+        pitch_shift = float(char_prof.get("pitch_shift_semitones") or 0.0)
+        dsp_eq = char_prof.get("dsp_eq_presets") or {}
+
+        use_edge = (args.tts_backend == "edge") or (args.tts_backend == "auto" and norm_lang == "hinglish")
+        chunks = split_by_pause_segments(tagged_text) or [(spoken_text, 0.0)]
+        wave_parts: list[np.ndarray] = []
+        used_voice_label = scene_kokoro_voice
+        used_backend = "kokoro"
+
+        for ci, (chunk_text, pause_after) in enumerate(chunks):
+            chunk_samples: np.ndarray | None = None
+            chunk_sr = 24000
+            if use_edge:
+                tmp_ewav = audio_dir / f"{scene_id}.chunk_{ci}.wav"
+                if synthesize_edge_tts_chunk(chunk_text, edge_voice, char_speed, tmp_ewav):
+                    data_e, sr_e = sf.read(str(tmp_ewav), dtype="float32")
+                    chunk_samples = np.asarray(data_e, dtype=np.float32).reshape(-1)
+                    chunk_sr = int(sr_e)
+                    used_voice_label = edge_voice
+                    used_backend = "edge-tts"
+                    tmp_ewav.unlink(missing_ok=True)
+                else:
+                    tmp_ewav.unlink(missing_ok=True)
+            if chunk_samples is None:
+                k_lang = "hi" if (norm_lang == "hi" and scene_kokoro_voice.startswith("h")) else ("en-gb" if scene_kokoro_voice.startswith("b") else kokoro_lang)
+                # Guard: if Devanagari passed into English Kokoro voice, fall back cleanly to Hindi Kokoro voice
+                if any("\u0900" <= ch <= "\u097F" for ch in chunk_text) and not scene_kokoro_voice.startswith("h"):
+                    for hv in ("hm_omega", "hm_psi", "hf_alpha", "hf_beta"):
+                        if hv in available_voices:
+                            scene_kokoro_voice = hv
+                            k_lang = "hi"
+                            break
+                try:
+                    samples, sample_rate = kokoro.create(chunk_text, voice=scene_kokoro_voice, speed=char_speed, lang=k_lang)
+                except Exception:
+                    samples, sample_rate = kokoro.create(chunk_text, voice=args.voice, speed=args.speed, lang="en-us")
+                chunk_samples = np.asarray(samples, dtype=np.float32).reshape(-1)
+                chunk_sr = int(sample_rate)
+                used_voice_label = scene_kokoro_voice
+                used_backend = "kokoro"
+
+            sample_rate_seen = chunk_sr
+            wave_parts.append(chunk_samples)
+            if pause_after > 0.0:
+                wave_parts.append(np.zeros(int(round(pause_after * sample_rate_seen)), dtype=np.float32))
+
+        voices_used.add(used_voice_label)
+        backends_used.add(used_backend)
+        merged = np.concatenate(wave_parts) if wave_parts else np.zeros(sample_rate_seen // 2, dtype=np.float32)
+
+        raw_wav_path = audio_dir / f"{scene_id}.raw.wav"
+        sf.write(str(raw_wav_path), np.clip(merged, -1.0, 1.0), sample_rate_seen, subtype="PCM_16")
+        dsp_samples, sample_rate_seen = apply_character_dsp(raw_wav_path, pitch_shift, dsp_eq, sample_rate_seen)
+        raw_wav_path.unlink(missing_ok=True)
+        padded_samples = pad_to_exact_ms_with_tail(dsp_samples, sample_rate_seen)
 
         wav_path = audio_dir / f"{scene_id}.wav"
         sf.write(str(wav_path), padded_samples, sample_rate_seen, subtype="PCM_16")
@@ -332,30 +833,46 @@ def main() -> int:
         timeline_offset = end_sec
 
         if whisper_model is not None:
-            local_words, local_segments = align_scene_audio(whisper_model, wav_path, narration, duration_sec)
+            local_words, local_segments = align_scene_audio(whisper_model, wav_path, spoken_text, duration_sec, lang=norm_lang)
         else:
-            local_words, local_segments = [], []
+            local_words = rms_energy_word_fallback(spoken_text, wav_path, duration_sec)
+            local_segments = [{"text": spoken_text, "start": 0.0, "end": duration_sec}]
+
+        mapped_cues = map_inline_cues_to_time(raw_cues, spoken_text, local_words, duration_sec, start_sec, VIDEO_FPS)
+        visemes: list[dict[str, Any]] = []
+        for w in local_words:
+            visemes.extend(word_to_preston_blair_visemes(w["word"], w["start"], w["end"]))
+
+        scene_prosody = extract_prosody_frames(padded_samples, sample_rate_seen, VIDEO_FPS, global_frame_cursor)
+        global_frame_cursor += len(scene_prosody)
+        prosody_scenes[scene_id] = scene_prosody
+        prosody_all_frames.extend(scene_prosody)
 
         rel_wav_path = f"audio/{args.video_id}/{scene_id}.wav"
-
         per_scene_payload = {
             "video_id": args.video_id,
             "scene_id": scene_id,
             "scene_number": scene_number,
-            "voice": args.voice,
-            "speed": args.speed,
+            "lang": norm_lang,
+            "tts_backend": used_backend,
+            "speaker": speaker,
+            "voice": used_voice_label,
+            "speed": round(char_speed, 3),
+            "pitch_shift_semitones": pitch_shift,
             "sample_rate": sample_rate_seen,
             "wav_path": rel_wav_path,
             "start_sec": start_sec,
             "end_sec": end_sec,
             "duration_sec": duration_sec,
-            "narration": narration,
+            "narration": spoken_text,
+            "tagged_text": tagged_text,
+            "inline_cues": mapped_cues,
+            "visemes": visemes,
             "alignment_skipped": bool(args.skip_align),
             "segments": local_segments,
             "words": local_words,
         }
-        scene_ts_path = audio_dir / f"{scene_id}.timestamps.json"
-        scene_ts_path.write_text(json.dumps(per_scene_payload, indent=2) + "\n", encoding="utf-8")
+        (audio_dir / f"{scene_id}.timestamps.json").write_text(json.dumps(per_scene_payload, indent=2) + "\n", encoding="utf-8")
 
         aggregate_words = [
             {
@@ -381,26 +898,48 @@ def main() -> int:
         scene_records.append({
             "scene_id": scene_id,
             "scene_number": scene_number,
+            "lang": norm_lang,
+            "tts_backend": used_backend,
+            "speaker": speaker,
+            "voice": used_voice_label,
             "wav_path": rel_wav_path,
             "start_sec": start_sec,
             "end_sec": end_sec,
             "duration_sec": duration_sec,
-            "narration": narration,
+            "narration": spoken_text,
+            "inline_cues": mapped_cues,
+            "visemes": visemes,
             "segments": aggregate_segments,
             "words": aggregate_words,
         })
 
+    prosody_path = audio_dir / "prosody.json"
+    prosody_payload = {
+        "video_id": args.video_id,
+        "lang": norm_lang,
+        "fps": VIDEO_FPS,
+        "extractor": "scipy_numpy_cpu" if HAS_SCIPY else "numpy_cpu",
+        "total_frames": len(prosody_all_frames),
+        "total_duration_sec": round(timeline_offset, 3),
+        "scenes": prosody_scenes,
+    }
+    prosody_path.write_text(json.dumps(prosody_payload) + "\n", encoding="utf-8")
+
     timestamps_payload = {
         "video_id": args.video_id,
+        "lang": norm_lang,
+        "tts_backends_used": sorted(backends_used),
+        "whisper_model": whisper_model_name,
         "voice": args.voice,
+        "voices_used": sorted(voices_used),
         "speed": args.speed,
         "sample_rate": sample_rate_seen,
         "word_time_base": "scene_relative",
         "alignment_skipped": bool(args.skip_align),
+        "prosody_path": f"audio/{args.video_id}/prosody.json",
         "total_duration_sec": round(timeline_offset, 3),
         "scenes": scene_records,
     }
-
     timestamps_path = audio_dir / "timestamps.json"
     timestamps_path.write_text(json.dumps(timestamps_payload, indent=2) + "\n", encoding="utf-8")
 
@@ -408,9 +947,14 @@ def main() -> int:
         json.dumps(
             {
                 "video_id": args.video_id,
-                "voice": args.voice,
+                "lang": norm_lang,
+                "tts_backends_used": sorted(backends_used),
+                "voices_used": sorted(voices_used),
+                "whisper_model": whisper_model_name,
                 "scenes": len(scene_records),
                 "total_duration_sec": timestamps_payload["total_duration_sec"],
+                "prosody_frames": len(prosody_all_frames),
+                "prosody_path": str(prosody_path),
                 "timestamps_path": str(timestamps_path),
                 "alignment_skipped": bool(args.skip_align),
             },

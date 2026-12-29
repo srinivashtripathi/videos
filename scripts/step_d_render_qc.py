@@ -1699,6 +1699,144 @@ def build_documentary_underscore(
         wf.writeframes(pcm.tobytes())
 
 
+def _synth_foley_mono(sfx_key: str, sr: int, pitch_mul: float, rng: np.random.Generator) -> np.ndarray:
+    dur_s = 0.34 if sfx_key in {"alarm", "clang", "splash"} else 0.22
+    seg_len = max(64, int(round(dur_s * sr)))
+    lt = np.linspace(0.0, seg_len / sr, seg_len, endpoint=False, dtype=np.float32)
+    if sfx_key == "bonk":
+        f = (340.0 * np.exp(-lt * 14.0) + 95.0) * pitch_mul
+        return 0.72 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-lt * 18.0)
+    if sfx_key == "boing":
+        f = (190.0 + 170.0 * np.sin(2.0 * math.pi * 13.0 * lt) * np.exp(-lt * 5.0)) * pitch_mul
+        return 0.50 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-lt * 7.5)
+    if sfx_key == "splash":
+        noise = rng.normal(0.0, 0.44, seg_len).astype(np.float32)
+        drop = 0.26 * np.sin(2.0 * math.pi * (520.0 + 380.0 * lt) * pitch_mul * lt)
+        return (noise + drop) * np.exp(-lt * 9.5)
+    if sfx_key == "clang":
+        return (
+            0.36 * np.sin(2.0 * math.pi * 620.0 * pitch_mul * lt)
+            + 0.28 * np.sin(2.0 * math.pi * 942.0 * pitch_mul * lt)
+            + 0.22 * np.sin(2.0 * math.pi * 1410.0 * pitch_mul * lt)
+        ) * np.exp(-lt * 7.0)
+    if sfx_key == "alarm":
+        beep = ((lt % 0.14) < 0.08).astype(np.float32)
+        return 0.36 * np.sin(2.0 * math.pi * 1046.5 * pitch_mul * lt) * beep
+    if sfx_key == "squeak":
+        f = (1200.0 + 550.0 * np.sin(2.0 * math.pi * 9.0 * lt)) * pitch_mul
+        return 0.34 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-lt * 12.0)
+    if sfx_key == "pop":
+        f = (280.0 + 680.0 * (lt / max(dur_s, 0.05))) * pitch_mul
+        return 0.46 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-lt * 22.0)
+    env_w = np.sin(math.pi * np.clip(lt / dur_s, 0.0, 1.0)) ** 1.3
+    return rng.normal(0.0, 0.30, seg_len).astype(np.float32) * env_w
+
+
+def apply_room_reverb_stereo(left: np.ndarray, right: np.ndarray, sr: int, room: str) -> tuple[np.ndarray, np.ndarray]:
+    """Apply room-accurate short reverb via pedalboard (fast C++) or scipy FFT convolution fallback."""
+    params = {
+        "bathroom_mirror": (0.45, 0.28),
+        "elevator_interior": (0.28, 0.24),
+        "staircase_hall": (0.50, 0.24),
+        "kitchen_chaos": (0.22, 0.16),
+        "grocery_store": (0.38, 0.18),
+        "bus_stop_rain": (0.18, 0.12),
+    }
+    decay_s, wet = params.get(room, (0.16, 0.10))
+    try:
+        from pedalboard import Pedalboard, Reverb  # type: ignore
+        board = Pedalboard([Reverb(room_size=min(0.85, decay_s * 1.4), wet_level=wet, dry_level=1.0 - wet * 0.4)])
+        stereo = np.stack([left, right], axis=0).astype(np.float32)
+        out = board(stereo, sr)
+        return out[0], out[1]
+    except Exception:
+        pass
+    try:
+        from scipy.signal import fftconvolve  # type: ignore
+        ir_len = max(128, int(round(sr * decay_s)))
+        rng = np.random.default_rng(1337)
+        t_ir = np.linspace(0.0, decay_s, ir_len, endpoint=False, dtype=np.float32)
+        ir = rng.normal(0.0, 1.0, ir_len).astype(np.float32) * np.exp(-t_ir * (6.0 / max(0.08, decay_s)))
+        ir[0] = 1.0
+        ir /= (np.linalg.norm(ir) + 1e-6)
+        wl = fftconvolve(left, ir, mode="full")[: len(left)].astype(np.float32)
+        wr = fftconvolve(right, ir, mode="full")[: len(right)].astype(np.float32)
+        return left * (1.0 - wet * 0.35) + wl * wet, right * (1.0 - wet * 0.35) + wr * wet
+    except Exception:
+        return left, right
+
+
+def build_stereo_foley_stem(
+    total_dur: float,
+    out_wav: Path,
+    physics_events: list[dict[str, Any]] | None = None,
+    fallback_sfx: list[tuple[float, str]] | None = None,
+    primary_room: str = "bedroom_morning",
+    sr: int = 48000,
+) -> dict[str, Any]:
+    """Synthesize stereo physics-synced Foley stem with +/-8% pitch jitter, x_norm panning & room ambience."""
+    n = max(sr, int(round(total_dur * sr)))
+    left = np.zeros(n, dtype=np.float32)
+    right = np.zeros(n, dtype=np.float32)
+    rng = np.random.default_rng(2026)
+
+    # Subtle room ambience bed
+    if primary_room == "bus_stop_rain":
+        amb = rng.normal(0.0, 0.012, n).astype(np.float32)
+        left += amb
+        right += np.roll(amb, 37)
+    elif primary_room in ("office_cubicle", "elevator_interior", "grocery_store"):
+        t_amb = np.linspace(0.0, total_dur, n, endpoint=False, dtype=np.float32)
+        hum = 0.008 * np.sin(2.0 * math.pi * 60.0 * t_amb) + 0.004 * np.sin(2.0 * math.pi * 120.0 * t_amb)
+        left += hum
+        right += hum
+
+    placed = 0
+    if physics_events:
+        for ev in physics_events:
+            ev_t = float(ev.get("time_s", -1.0))
+            if ev_t < 0.0 or ev_t >= total_dur - 0.05:
+                continue
+            sfx_key = str(ev.get("sfx_hint") or "bonk").strip().lower()
+            intensity = max(0.25, min(1.0, float(ev.get("intensity", 0.7))))
+            x_norm = max(0.0, min(1.0, float(ev.get("x_norm", 0.5))))
+            pitch_mul = 1.0 + float(rng.uniform(-0.08, 0.08))
+            sig = _synth_foley_mono(sfx_key, sr, pitch_mul, rng) * intensity
+            i0 = max(0, int(round(ev_t * sr)))
+            i1 = min(n, i0 + len(sig))
+            seg = sig[: i1 - i0]
+            if len(seg) > 0:
+                gl = math.cos(x_norm * math.pi * 0.5)
+                gr = math.sin(x_norm * math.pi * 0.5)
+                left[i0:i1] += seg * gl
+                right[i0:i1] += seg * gr
+                placed += 1
+    elif fallback_sfx:
+        for ev_t, sfx_name in fallback_sfx:
+            if ev_t < 0.05 or ev_t >= total_dur - 0.08:
+                continue
+            pitch_mul = 1.0 + float(rng.uniform(-0.08, 0.08))
+            sig = _synth_foley_mono(str(sfx_name or "bonk").lower(), sr, pitch_mul, rng) * 0.65
+            i0 = max(0, int(round(ev_t * sr)))
+            i1 = min(n, i0 + len(sig))
+            seg = sig[: i1 - i0]
+            if len(seg) > 0:
+                left[i0:i1] += seg * 0.707
+                right[i0:i1] += seg * 0.707
+                placed += 1
+
+    left, right = apply_room_reverb_stereo(left, right, sr, primary_room)
+    stereo = np.stack([left, right], axis=1)
+    pcm = np.clip(stereo * 0.42 * 32767.0, -32768, 32767).astype(np.int16)
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(out_wav), "wb") as wf:
+        wf.setnchannels(2)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes(pcm.tobytes())
+    return {"events_placed": placed, "room": primary_room, "path": str(out_wav)}
+
+
 def generate_documentary_thumbnail(
     video_id: str,
     title: str,
@@ -1764,7 +1902,7 @@ def generate_documentary_thumbnail(
     canvas = Image.fromarray(arr, mode="RGB")
 
     d = ImageDraw.Draw(canvas, "RGBA")
-    cat_label = re.sub(r"_+", " ", category or "EXPLAINER").upper()
+    cat_label = re.sub(r"_+", " ", category or "COMEDY").upper()
     badge_font = find_font(FONT_BOLD_CANDIDATES, 26)
     title_font = find_font(FONT_BOLD_CANDIDATES, 82)
 
@@ -1799,8 +1937,10 @@ def assemble_final_mp4(
     aspect: str,
     music_mood: str = "bright_curiosity",
     sfx_events: list[tuple[float, str]] | None = None,
+    physics_events: list[dict[str, Any]] | None = None,
+    primary_room: str = "bedroom_morning",
 ) -> Path:
-    """Concatenate graded clips + frame-locked scene WAVs + mood-adaptive score + Foley SFX + -14 LUFS mastering."""
+    """Concatenate graded clips + frame-locked scene WAVs + mood-adaptive score + stereo physics Foley + -14 LUFS mastering."""
     tmp_dir = renders_dir / "_assembly_tmp"
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
@@ -1842,20 +1982,31 @@ def assemble_final_mp4(
         sr=48000,
         mood=music_mood,
         cut_times=cut_times[:-1],
-        sfx_events=sfx_events,
+        sfx_events=None,  # Foley moved into dedicated stereo physics-synced stem with room reverb
+    )
+    foley_wav = tmp_dir / "stereo_foley.wav"
+    build_stereo_foley_stem(
+        total_dur=total_dur,
+        out_wav=foley_wav,
+        physics_events=physics_events,
+        fallback_sfx=sfx_events,
+        primary_room=primary_room,
+        sr=48000,
     )
 
-    # Broadcast -14 LUFS mastering + vocal presence EQ + clean music bed under voiceover
+    # Broadcast -14 LUFS mastering + vocal presence EQ + clean music bed + stereo Foley stem
     mixed_wav = tmp_dir / "mixed_master.wav"
     subprocess.run(
         [
             "ffmpeg", "-y",
             "-i", str(voice_wav),
             "-i", str(underscore_wav),
+            "-i", str(foley_wav),
             "-filter_complex",
             "[0:a]highpass=f=85,equalizer=f=3200:t=q:w=1.2:g=2.5,volume=1.15[v];"
-            "[1:a]volume=0.34[m];"
-            "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=11[a]",
+            "[1:a]volume=0.30[m];"
+            "[2:a]volume=0.58[f];"
+            "[v][m][f]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=11[a]",
             "-map", "[a]", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le",
             str(mixed_wav),
         ],
@@ -2035,6 +2186,8 @@ def main() -> int:
     parser.add_argument("--video-id", required=True, help="Video ID matching scripts/<video_id>.json")
     parser.add_argument("--aspect", choices=["16:9", "9:16"], default=None, help="Target aspect ratio (default: from shots.json or 16:9)")
     parser.add_argument("--burn-captions", action="store_true", help="Burn captions.srt directly into final.mp4 video frames")
+    parser.add_argument("--niche-pack", default=None, help="Niche pack ID (default: script niche_pack or channel-config)")
+    parser.add_argument("--lang", default=None, help="Language code: en, hi, hinglish")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
     args = parser.parse_args()
 
@@ -2195,6 +2348,11 @@ def main() -> int:
                     "custom_svg": qwen_meta.get("custom_svg") or "",
                     "visual_blueprint": visual_bp,
                     "comedy_blueprint": comedy_bp,
+                    "physics_track_path": str(REPO_ROOT / "shots" / video_id / "physics_track.json"),
+                    "physics_events_path": str(REPO_ROOT / "shots" / video_id / "physics_events.json"),
+                    "prosody_path": str(REPO_ROOT / "audio" / video_id / "prosody.json"),
+                    "skill_plan_path": str(REPO_ROOT / "shots" / video_id / "skill_plan.json"),
+                    "skill_tokens": shot.get("skill_tokens") or (comedy_bp or {}).get("skill_tokens") or {},
                 }
                 remotion_spec_path.write_text(json.dumps(remotion_spec, indent=2), encoding="utf-8")
                 proc = subprocess.run(
@@ -2278,8 +2436,16 @@ def main() -> int:
     comedy_cats = {
         "morning_chaos", "kitchen_fails", "commute_struggles",
         "home_chores", "shopping_money", "work_school_life",
+        "married_life", "sarcastic_real_life", "friends_chaos",
+        "enemies_rivals", "daily_struggles", "social_awkwardness",
         "dark_sarcasm", "corporate_satire", "modern_life_irony",
         "social_absurdity", "existential_humor",
+        "budget_delusions", "crypto_hype_fails", "emi_credit_traps",
+        "salary_day_vanish", "startup_bs_pitch",
+        "ancient_blunders", "royal_drama", "science_petty_feuds",
+        "war_tactics_gone_wrong",
+        "prod_deploy_chaos", "ai_buzzword_ceo", "helpdesk_pain",
+        "password_nightmares",
     }
     default_mood = "bright_comedy" if (first_cb or category in comedy_cats) else "bright_curiosity"
     music_mood = str(first_cb.get("music_mood") or first_bp.get("music_mood") or default_mood)
@@ -2298,6 +2464,17 @@ def main() -> int:
                 sfx_events.append((cum_t + offset_frac * clip_dur, sfx_name))
         cum_t += clip_dur
 
+    physics_events_path = REPO_ROOT / "shots" / video_id / "physics_events.json"
+    physics_events_list: list[dict[str, Any]] = []
+    if physics_events_path.exists():
+        try:
+            loaded_pe = json.loads(physics_events_path.read_text(encoding="utf-8"))
+            if isinstance(loaded_pe, list):
+                physics_events_list = loaded_pe
+        except Exception:
+            physics_events_list = []
+    primary_room = str(first_cb.get("primary_room") or "bedroom_morning")
+
     final_mp4 = assemble_final_mp4(
         scene_ids=scene_ids,
         graded_clips=graded_clips,
@@ -2309,15 +2486,25 @@ def main() -> int:
         aspect=aspect,
         music_mood=music_mood,
         sfx_events=sfx_events,
+        physics_events=physics_events_list,
+        primary_room=primary_room,
     )
 
-    # Build viral SEO growth package (high-CTR title, tiered hashtags, pinned comment, retention audit)
+    # Build viral SEO growth package (pack- & language-aware title, tiered hashtags, pinned comment, retention audit)
+    resolved_pack = args.niche_pack or script_data.get("niche_pack") or metadata.get("niche_pack") or "daily_life_comedy"
+    resolved_lang = args.lang or script_data.get("lang") or metadata.get("lang") or "en"
     seo_block = metadata.get("seo") if isinstance(metadata.get("seo"), dict) else {}
     growth_pkg: dict[str, Any] = {}
     try:
         sys.path.insert(0, str(REPO_ROOT / "scripts"))
         from growth_seo import build_growth_package
-        growth_pkg = build_growth_package(script_data, existing_seo=seo_block, aspect=aspect)
+        growth_pkg = build_growth_package(
+            script_data,
+            existing_seo=seo_block,
+            aspect=aspect,
+            niche_pack=resolved_pack,
+            lang=resolved_lang,
+        )
     except Exception as g_exc:
         print(f"[Step D] growth_seo warning: {g_exc}", file=sys.stderr)
 
@@ -2355,13 +2542,26 @@ def main() -> int:
         shots_data=shots_data,
         metadata=metadata,
     )
+    qc_report["qc_passed"] = bool(qc_report.get("passed"))
     qc_report["render_backends"] = render_backends
     qc_report["captions"] = srt_info
+    qc_report["physics_events_count"] = len(physics_events_list)
     qc_report_path = renders_dir / "qc_report.json"
     save_json(qc_report_path, qc_report)
 
+    # Audit skill coverage, enforce zero video-model / zero Claude flags, & update usage rotation history
+    try:
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        from skill_registry import audit_and_record_qc
+        skills_cov = audit_and_record_qc(video_id, root=REPO_ROOT)
+        qc_report["skills_coverage"] = skills_cov
+    except Exception as cov_exc:
+        print(f"[Step D] skills_coverage audit warning: {cov_exc}", file=sys.stderr)
+
     # Update metadata.json while strictly enforcing human approval gate
     metadata["video_id"] = video_id
+    metadata["niche_pack"] = resolved_pack
+    metadata["lang"] = resolved_lang
     metadata["topic"] = script_data.get("topic", metadata.get("topic", video_id))
     metadata["category"] = category
     metadata["aspect_ratio"] = aspect

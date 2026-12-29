@@ -1,0 +1,50 @@
+{
+  "style_id": "rico_2d_flipaclip_minimal",
+  "renderer_engine": "shared_remotion_canvas2d_rapier2d",
+  "note": "Clean minimalist 2D FlipaClip stickman comedy style inspired by @ricoanimations0 (zero HUD clutter, no cutaway chart cards, no duplicate speech bubbles, huge exaggerated faces, snap close-up cuts, 1-2 word pop captions).",
+  "cel_shading": {
+    "background_hex": "#FFFDF7",
+    "ink_outline_hex": "#111111",
+    "head_highlight_hex": "#FFFFFF",
+    "head_mid_hex": "#FFFFFF",
+    "head_shadow_hex": "#FFFFFF",
+    "shoe_hex": "#111111",
+    "line_boil_fps": 12,
+    "pose_quantize_fps": 12
+  },
+  "overlays": {
+    "cutaway_cards": false,
+    "top_progress_bar": false,
+    "corner_reaction_badges": false,
+    "duplicate_speech_bubbles": false
+  },
+  "typography": {
+    "font_family": "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif",
+    "caption_chunk_words": 2,
+    "caption_active_hex": "#FFE135",
+    "caption_idle_hex": "#FFFFFF",
+    "caption_stroke_hex": "#111111",
+    "cta_labels": {
+      "en": "▶ SUBSCRIBE · DAILY COMEDY",
+      "hinglish": "▶ SUBSCRIBE · DAILY COMEDY",
+      "hi": "▶ SUBSCRIBE · डेली कॉमेडी"
+    }
+  },
+  "physics": {
+    "engine": "@dimforge/rapier2d-compat",
+    "sim_hz": 120,
+    "render_fps": 24,
+    "gravity_mps2": 9.81,
+    "px_per_meter": 195
+  },
+  "supported_accessories": [
+    "baseball_cap",
+    "glasses",
+    "sunglasses",
+    "crown",
+    "laurel_wreath",
+    "suit_jacket",
+    "vr_headset",
+    "gold_chain"
+  ]
+}

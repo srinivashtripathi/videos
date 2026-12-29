@@ -94,7 +94,7 @@ def _clean_hashtag_token(word: str) -> str:
 
 def optimize_title(raw_title: str, topic: str, is_short: bool = True) -> str:
     """Keep title high-CTR, front-loaded, <=68 chars (plus optional #Shorts)."""
-    base = re.sub(r"\s*#shorts\b", "", str(raw_title or topic or "Mind-Blowing Explainer"), flags=re.IGNORECASE).strip()
+    base = re.sub(r"\s*#shorts\b", "", str(raw_title or topic or "Relatable Stickman Comedy"), flags=re.IGNORECASE).strip()
     base = re.sub(r"\s+", " ", base)
     if len(base) > 68:
         cut = base[:68].rsplit(" ", 1)[0].rstrip(" ,;:-—")
@@ -107,7 +107,7 @@ def optimize_title(raw_title: str, topic: str, is_short: bool = True) -> str:
 def build_tiered_hashtags(topic: str, category: str, scenes: list[dict[str, Any]], max_count: int = 7) -> list[str]:
     """
     Build a high-signal, non-spammy tiered hashtag list (strictly 6-8 tags):
-      - Tier 1 (Broad Discovery): #Shorts, #Explainer
+      - Tier 1 (Broad Discovery): #Shorts, #StickmanComedy
       - Tier 2 (Niche Category): 2-3 curated niche tags
       - Tier 3 (Topic Long-Tail): 2-3 exact subject hashtags from title/narration
     """
@@ -122,10 +122,10 @@ def build_tiered_hashtags(topic: str, category: str, scenes: list[dict[str, Any]
 
     # Tier 1: broad
     add_tag("#Shorts")
-    add_tag("#Explainer")
+    add_tag("#StickmanComedy")
 
     # Tier 2: niche
-    for nh in NICHE_HASHTAGS.get(category, ["#ScienceFacts", "#DidYouKnow"])[:3]:
+    for nh in NICHE_HASHTAGS.get(category, ["#FunnyShorts", "#Relatable"])[:3]:
         add_tag(nh)
 
     # Tier 3: topic-specific
@@ -137,7 +137,7 @@ def build_tiered_hashtags(topic: str, category: str, scenes: list[dict[str, Any]
         add_tag(_clean_hashtag_token(w))
 
     # Ensure at least 6 if topic words were short
-    for fallback in ("#Facts", "#LearnSomethingNew", "#Curiosity"):
+    for fallback in ("#Comedy", "#Animation", "#Relatable"):
         if len(tags) >= 6:
             break
         add_tag(fallback)
@@ -149,12 +149,12 @@ def build_search_tags(topic: str, category: str, scenes: list[dict[str, Any]]) -
     raw: list[str] = []
     raw.extend([
         "shorts",
-        "explainer",
-        "did you know",
-        "facts explained",
-        "mind blowing facts",
+        "stickman comedy",
+        "stick figure animation",
+        "funny shorts",
+        "relatable comedy",
     ])
-    raw.extend(NICHE_TAGS.get(category, ["science facts", "world facts"]))
+    raw.extend(NICHE_TAGS.get(category, ["stickman animation", "comedy shorts"]))
     # Add short topic phrase
     clean_topic = re.sub(r"[^A-Za-z0-9\s]", "", topic).strip().lower()
     if clean_topic:
@@ -162,7 +162,7 @@ def build_search_tags(topic: str, category: str, scenes: list[dict[str, Any]]) -
         topic_words = [w for w in clean_topic.split() if len(w) > 3 and w not in STOP_WORDS]
         if len(topic_words) >= 2:
             raw.append(" ".join(topic_words[:3]))
-            raw.append(" ".join(topic_words[:2]) + " explained")
+            raw.append(" ".join(topic_words[:2]) + " comedy")
 
     # Deduplicate and cap total character budget <=460 (YouTube limit 500)
     out: list[str] = []
@@ -182,7 +182,7 @@ def build_search_tags(topic: str, category: str, scenes: list[dict[str, Any]]) -
 
 def build_thumbnail_hook(topic: str, scenes: list[dict[str, Any]]) -> str:
     """Create a punchy 2-4 word giant thumbnail hook with high curiosity contrast."""
-    text = str(topic or (scenes[0].get("title") if scenes else "HOW IT WORKS"))
+    text = str(topic or (scenes[0].get("title") if scenes else "WAIT WHAT?!"))
     text = re.sub(r"^(how|why|what|the|inside)\s+(a|an|the|your|to)?\s*", "", text, flags=re.IGNORECASE).strip()
     skip = {"that", "this", "with", "from", "into", "actually", "literally", "about", "when", "where"}
     trailing_skip = {"how", "why", "what", "the", "a", "an", "of", "on", "in", "to", "for", "and", "or", "by", "at"}
@@ -229,24 +229,75 @@ def build_growth_package(
     script_data: dict[str, Any],
     existing_seo: dict[str, Any] | None = None,
     aspect: str = "9:16",
+    niche_pack: str | None = None,
+    lang: str | None = None,
 ) -> dict[str, Any]:
-    """Return a complete, upload-ready viral SEO & growth package."""
-    topic = str(script_data.get("topic") or "Amazing Fact Explained").strip()
-    category = str(script_data.get("category") or "scientific_facts").strip()
+    """Return a complete, upload-ready viral SEO & growth package (pack- and language-aware)."""
+    topic = str(script_data.get("topic") or "Relatable Daily Life Fail").strip()
+    category = str(script_data.get("category") or "daily_struggles").strip()
     scenes = script_data.get("scenes") or []
     seo_in = existing_seo if isinstance(existing_seo, dict) else {}
+    resolved_pack_id = str(niche_pack or script_data.get("niche_pack") or "").strip()
+    resolved_lang = str(lang or script_data.get("lang") or "en").strip().lower()
+    if resolved_lang not in ("en", "hi", "hinglish"):
+        resolved_lang = "en"
+
+    pack_seo: dict[str, Any] = {}
+    if resolved_pack_id:
+        try:
+            from niche_loader import load_niche_pack
+            p = load_niche_pack(resolved_pack_id)
+            pack_seo = dict(p.get("seo_policy") or {})
+        except Exception:
+            pack_seo = {}
 
     title = optimize_title(str(seo_in.get("title") or topic), topic, is_short=(aspect == "9:16"))
-    hashtags = build_tiered_hashtags(topic, category, scenes, max_count=7)
-    tags = build_search_tags(topic, category, scenes)
+
+    # Merge pack/language hashtags with topic-specific long-tail tags (strictly 6-8 tags)
+    lang_key = f"hashtags_{resolved_lang}"
+    pack_htags = list(pack_seo.get(lang_key) or pack_seo.get("hashtags_en") or [])
+    if pack_htags:
+        hashtags = []
+        seen_h: set[str] = set()
+        for h in pack_htags + build_tiered_hashtags(topic, category, scenes, max_count=7):
+            hk = h.lower()
+            if h.startswith("#") and hk not in seen_h and len(hashtags) < 7:
+                seen_h.add(hk)
+                hashtags.append(h)
+    else:
+        hashtags = build_tiered_hashtags(topic, category, scenes, max_count=7)
+        if resolved_lang == "hi" and "#hindicomedy" not in {h.lower() for h in hashtags} and len(hashtags) < 8:
+            hashtags.append("#hindicomedy")
+        elif resolved_lang == "hinglish" and "#hinglish" not in {h.lower() for h in hashtags} and len(hashtags) < 8:
+            hashtags.append("#hinglish")
+
+    base_tags = list(pack_seo.get("tags") or []) + build_search_tags(topic, category, scenes)
+    tags: list[str] = []
+    seen_t: set[str] = set()
+    budget = 0
+    for item in base_tags:
+        t = str(item).strip()
+        if not t or t.lower() in seen_t:
+            continue
+        if budget + len(t) + 2 > 460:
+            break
+        seen_t.add(t.lower())
+        tags.append(t)
+        budget += len(t) + 2
+
     thumbnail_hook = build_thumbnail_hook(topic, scenes)
-    pinned_comment = PINNED_COMMENT_TEMPLATES.get(
-        category,
-        "What surprising fact or mystery should we explain next? Comment below! 👇",
-    )
+    pack_pinned = pack_seo.get("pinned_comment")
+    if isinstance(pack_pinned, dict) and pack_pinned.get(resolved_lang):
+        pinned_comment = str(pack_pinned[resolved_lang])
+    elif isinstance(pack_pinned, str) and pack_pinned.strip():
+        pinned_comment = pack_pinned.strip()
+    else:
+        pinned_comment = PINNED_COMMENT_TEMPLATES.get(
+            category,
+            "What surprising moment should we cover next? Comment below! 👇",
+        )
     retention = score_retention(script_data)
 
-    # Strong first-2-line description hook + bullet takeaways + sources + subscribe CTA + tiered hashtags
     hook_line = str(script_data.get("hook") or (scenes[0].get("narration") if scenes else topic)).strip()
     if len(hook_line) > 165:
         hook_line = hook_line[:162].rsplit(" ", 1)[0] + "..."
@@ -265,23 +316,28 @@ def build_growth_package(
                     seen_src.add(s_name.lower())
                     sources.append(s_name)
 
+    cta_line = (
+        "रोज़ाना मज़ेदार स्टिकमैन कॉमेडी के लिए सब्सक्राइब करें!"
+        if resolved_lang == "hi"
+        else "Daily relatable Hinglish/English stickman comedy ke liye SUBSCRIBE karo!"
+        if resolved_lang == "hinglish"
+        else f"Subscribe to {pack_seo.get('channel_label') or 'Daily Stickman Comedy'} for daily comedy Shorts!"
+    )
     desc_parts = [
         hook_line,
         "",
-        "What you'll learn in 90 seconds:",
-        *bullets[:4],
-    ]
-    if sources:
-        desc_parts += ["", f"Sources & References: {', '.join(sources[:4])}"]
-    desc_parts += [
+        *bullets[:3],
         "",
-        "Subscribe for daily mind-blowing science, space, history & hidden-fact explainers!",
+        cta_line,
         "",
         " ".join(hashtags),
     ]
     description = "\n".join(desc_parts).strip()
 
-    category_id = str(seo_in.get("categoryId") or ("28" if category in {"everyday_science", "scientific_facts", "space_facts", "tech_future"} else "25" if category == "geopolitical_facts" else "27"))
+    category_id = str(
+        seo_in.get("categoryId")
+        or ("23" if resolved_pack_id else ("28" if category in {"everyday_science", "scientific_facts", "space_facts", "tech_future"} else "25" if category == "geopolitical_facts" else "27"))
+    )
 
     return {
         "title": title,
@@ -292,4 +348,6 @@ def build_growth_package(
         "pinned_comment": pinned_comment,
         "thumbnail_hook": thumbnail_hook,
         "retention_audit": retention,
+        "niche_pack": resolved_pack_id or "daily_life_comedy",
+        "lang": resolved_lang,
     }

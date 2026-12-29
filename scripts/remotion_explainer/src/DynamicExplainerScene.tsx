@@ -25,7 +25,7 @@ const DEFAULT_PAL: WorldPalette = {
 };
 
 function easeOutBack(x: number): number {
-  return eases.outBack(Math.max(0, Math.min(1, x)));
+  return eases.outBack()(Math.max(0, Math.min(1, x)));
 }
 function easeOutExpo(x: number): number {
   return eases.outExpo(Math.max(0, Math.min(1, x)));

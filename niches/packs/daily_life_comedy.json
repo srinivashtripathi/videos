@@ -1,0 +1,162 @@
+{
+  "pack_id": "daily_life_comedy",
+  "display_name": "Daily Life Stickman Comedy",
+  "youtube_category_id": "23",
+  "default_room": "bedroom_morning",
+  "default_prop": "phone",
+  "categories": {
+    "married_life": { "label": "Married Life Comedy", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "sarcastic_real_life": { "label": "Sarcastic Real Life", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "friends_chaos": { "label": "Friends Chaos", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "enemies_rivals": { "label": "Enemies & Petty Rivals", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "daily_struggles": { "label": "Daily Struggles", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "social_awkwardness": { "label": "Social Awkwardness", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "morning_chaos": { "label": "Morning & Alarm Chaos", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "kitchen_fails": { "label": "Kitchen & Cooking Fails", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "commute_struggles": { "label": "Commute & Traffic Comedy", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "home_chores": { "label": "Home Chores & Roommates", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "shopping_money": { "label": "Shopping & Wallet Comedy", "youtubeCategoryId": "23", "neutralityRequired": false },
+    "work_school_life": { "label": "Work, School & Daily Life", "youtubeCategoryId": "23", "neutralityRequired": false }
+  },
+  "cast_overrides": {
+    "sam_sarcastic": { "role": "Sleep-Deprived Everyman", "comedy_tone": "relatable sarcastic panic", "accessories": ["baseball_cap"] },
+    "maya_spouse": { "role": "Zero-Patience Partner", "comedy_tone": "sharp witty realism", "accessories": ["glasses"] },
+    "dev_chaotic_friend": { "role": "Bad-Idea Best Friend", "comedy_tone": "hyper reckless confidence" },
+    "vik_petty_rival": { "role": "Smug Neighbor / Rival", "comedy_tone": "petty passive aggression", "accessories": ["suit_jacket"] }
+  },
+  "rooms": [
+    "bedroom_morning", "laundry_bedroom", "kitchen_chaos", "bathroom_mirror",
+    "bus_stop_rain", "street_sidewalk", "living_room_couch", "grocery_store",
+    "office_cubicle", "elevator_interior", "staircase_hall", "coffee_shop"
+  ],
+  "props": [
+    "phone", "toast", "coffee_mug", "grocery_bag", "umbrella", "alarm_clock",
+    "banana", "bowl", "laptop", "paper", "usb_cable", "coin", "chair", "sock"
+  ],
+  "preferred_cutaway_archetypes": [
+    "split_reality_vs_expectation",
+    "manim_chart_gag",
+    "papercut_diorama"
+  ],
+  "seo_policy": {
+    "channel_label": "Daily Stickman Comedy",
+    "hashtags_en": ["#Shorts", "#StickmanComedy", "#Relatable", "#FunnyShorts", "#DailyLife", "#Stickman3D"],
+    "hashtags_hinglish": ["#Shorts", "#Hinglish", "#StickmanComedy", "#Relatable", "#ComedyShorts", "#Stickman3D"],
+    "hashtags_hi": ["#Shorts", "#HindiComedy", "#StickmanComedy", "#Relatable", "#FunnyShorts", "#Stickman3D"],
+    "tags": ["stickman comedy", "daily life fails", "relatable shorts", "funny stick figure", "comedy animation"],
+    "pinned_comment": {
+      "en": "Which daily disaster has personally victimized you this week? Comment below! 😂👇",
+      "hinglish": "Sach batao, is week tumhare saath kaunsa daily fail hua? Comment karo! 😂👇",
+      "hi": "सच बताइए, इस हफ्ते आपके साथ सबसे बड़ा मजेदार हादसा कौन सा हुआ? कमेंट करें! 😂👇"
+    }
+  },
+  "seed_topics": [
+    {
+      "id": "dl-snooze-teleport",
+      "category": "morning_chaos",
+      "title_en": "Snoozing Your Alarm for 5 Minutes",
+      "title_hinglish": "Sirf 5 Minute Snooze Ka Dhokha",
+      "title_hi": "सिर्फ 5 मिनट स्नूज़ का धोखा",
+      "hook_en": "You blink once at 7:00 AM and somehow teleport straight to 8:52 AM.",
+      "hook_hinglish": "7 baje bas ek second aankh band ki aur seedha 8:52 baj gaye!",
+      "beats": [
+        { "speaker": "lead", "room": "bedroom_morning", "prop": "alarm_clock", "action": "sit_scroll", "mood_left": "sleepy_yawn", "mood_right": "smug", "camera_mode": "wide",
+          "en": "[CAM:wide] [MOOD:sleepy_yawn] Seven AM alarm rings and I politely negotiate five more tiny minutes of peace.",
+          "hinglish": "[CAM:wide] [MOOD:sleepy_yawn] Subah saat baje alarm baja aur maine bade pyar se sirf paanch minute extra maange.",
+          "hi": "[CAM:wide] [MOOD:sleepy_yawn] सुबह सात बजे अलार्म बजा और मैंने सिर्फ पांच मिनट और सोने की डील की।" },
+        { "speaker": "buddy", "room": "bedroom_morning", "prop": "alarm_clock", "action": "point_laugh", "mood_left": "shock", "mood_right": "laugh_tears", "camera_mode": "ots_right",
+          "en": "[CAM:ots_right] [MOOD:shock] Five minutes? Bro, that clock just skipped an entire season of your life.",
+          "hinglish": "[CAM:ots_right] [MOOD:shock] Paanch minute? Bhai ghadi ne teri zindagi ka poora season skip kar diya!",
+          "hi": "[CAM:ots_right] [MOOD:shock] पांच मिनट? भाई घड़ी ने तो पूरी सुबह गायब कर दी।" },
+        { "speaker": "lead", "room": "kitchen_chaos", "prop": "coffee_mug", "action": "jump_shock", "mood_left": "panic", "mood_right": "deadpan", "camera_mode": "dutch_shock",
+          "en": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] I put toast in the microwave, coffee in my shoe, and sprint out with zero dignity.",
+          "hinglish": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] Toast haath mein, coffee gir gayi shirt pe, aur bhaago office bina izzat ke!",
+          "hi": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] कॉफी शर्ट पर गिर गई और मैं बिना चप्पल बदले भाग निकला।" },
+        { "speaker": "lead", "room": "bus_stop_rain", "prop": "umbrella", "action": "sprint_miss", "mood_left": "facepalm_cringe", "mood_right": "smug", "camera_mode": "low_heroic",
+          "en": "[CAM:low_heroic] [MOOD:facepalm_cringe] And the bus driver locked eyes and kept rolling. Subscribe if you snooze too!",
+          "hinglish": "[CAM:low_heroic] [MOOD:facepalm_cringe] Aur bus driver ne aankh mila kar bye bol diya. Subscribe karo agar tum bhi snooze king ho!",
+          "hi": "[CAM:low_heroic] [MOOD:facepalm_cringe] और बस ड्राइवर ने देखकर भी बस आगे बढ़ा दी। ऐसे ही वीडियो के लिए सब्सक्राइब करें!" }
+      ]
+    },
+    {
+      "id": "dl-phone-face-drop",
+      "category": "daily_struggles",
+      "title_en": "Dropping Your Phone on Your Face at Night",
+      "title_hinglish": "Raat Ko Phone Seedha Naak Pe Girna",
+      "beats": [
+        { "speaker": "lead", "room": "bedroom_morning", "prop": "phone", "action": "sit_scroll", "mood_left": "focused", "mood_right": "smug", "camera_mode": "wide",
+          "en": "I just scroll horizontally in bed like a relaxed genius.",
+          "hinglish": "Raat ko bed pe let kar aaram se phone scroll karna mera passion hai." },
+        { "speaker": "lead", "room": "bedroom_morning", "prop": "phone", "action": "scroll_drop_on_face", "mood_left": "panic", "mood_right": "laugh_tears", "camera_mode": "dutch_shock",
+          "en": "Until gravity turns a tiny phone into a falling concrete brick on my nose.",
+          "hinglish": "Jab tak gravity mera chhota sa phone seedha naak pe eent bana ke na phenk de." },
+        { "speaker": "buddy", "room": "bedroom_morning", "prop": "phone", "action": "point_laugh", "mood_left": "crying_sad", "mood_right": "laugh_tears", "camera_mode": "close_right",
+          "en": "Pinky finger filed for immediate resignation after zero support.",
+          "hinglish": "Chhoti ungli ne turant resign kar diya aur phone ne nasal damage de diya!" },
+        { "speaker": "lead", "room": "living_room_couch", "prop": "phone", "action": "facepalm_slump", "mood_left": "deadpan", "mood_right": "smug", "camera_mode": "macro_prop",
+          "en": "I rub my forehead, unlock it again, and learn nothing. Subscribe!",
+          "hinglish": "Naak sehla kar phir wahi reel chala di. Subscribe karo yaar!" }
+      ]
+    },
+    {
+      "id": "dl-what-for-dinner",
+      "category": "married_life",
+      "title_en": "Picking Dinner With Your Partner",
+      "title_hinglish": "Biwi Se Poochna: Aaj Dinner Mein Kya Khaein?",
+      "beats": [
+        { "speaker": "lead", "room": "living_room_couch", "prop": "phone", "action": "sit_scroll", "mood_left": "focused", "mood_right": "side_eye", "camera_mode": "wide",
+          "en": "I ask one simple question: what should we eat tonight?",
+          "hinglish": "Maine ek simple sawal poocha: aaj dinner mein kya order karein?" },
+        { "speaker": "buddy", "room": "living_room_couch", "prop": "phone", "action": "stare_silent", "mood_left": "confused", "mood_right": "deadpan", "camera_mode": "ots_right",
+          "en": "She replies: anything is fine, you pick!",
+          "hinglish": "Reply aaya: kuch bhi chalega, tum decide kar lo!" },
+        { "speaker": "lead", "room": "kitchen_chaos", "prop": "toast", "action": "drop_bounce", "mood_left": "panic", "mood_right": "angry_rage", "camera_mode": "dutch_shock",
+          "en": "I suggest pizza, tacos, pasta, and sushi. Rejected four times in six seconds.",
+          "hinglish": "Pizza, noodles, paneer, dosa — chaaro options chaar second mein reject!" },
+        { "speaker": "lead", "room": "kitchen_chaos", "prop": "bowl", "action": "facepalm_slump", "mood_left": "exhausted", "mood_right": "cool_shades", "camera_mode": "close_left",
+          "en": "Now we are staring at leftover cereal in total silence. Subscribe!",
+          "hinglish": "Aakhir mein Maggi hi bani. Subscribe karo relatable shaadi chaos ke liye!" }
+      ]
+    },
+    {
+      "id": "dl-grocery-one-trip",
+      "category": "home_chores",
+      "title_en": "Carrying 12 Grocery Bags in One Trip",
+      "title_hinglish": "12 Grocery Bags Ek Hi Trip Mein Uthana",
+      "beats": [
+        { "speaker": "lead", "room": "street_sidewalk", "prop": "grocery_bag", "action": "carry_heavy_snap", "mood_left": "focused", "mood_right": "smug", "camera_mode": "wide",
+          "en": "Two easy trips? Never. Real legends carry twelve bags at once.",
+          "hinglish": "Do trip kaun maare? Asli hero saare barah bags ek saath uthata hai!" },
+        { "speaker": "buddy", "room": "street_sidewalk", "prop": "grocery_bag", "action": "point_laugh", "mood_left": "angry_rage", "mood_right": "laugh_tears", "camera_mode": "ots_right",
+          "en": "My fingers turned purple before I reached the front stairs.",
+          "hinglish": "Seedhiyon tak pahunchte hi ungliyan neeli pad gayin!" },
+        { "speaker": "lead", "room": "staircase_hall", "prop": "grocery_bag", "action": "drop_bounce", "mood_left": "panic", "mood_right": "shock", "camera_mode": "dutch_shock",
+          "en": "One plastic handle snapped and launched six oranges into orbit.",
+          "hinglish": "Ek handle toot gaya aur cheh santre seedha staircase pe dance karne lage!" },
+        { "speaker": "lead", "room": "kitchen_chaos", "prop": "banana", "action": "facepalm_slump", "mood_left": "deadpan", "mood_right": "smug", "camera_mode": "low_heroic",
+          "en": "Still counts as one trip in my heart. Subscribe!",
+          "hinglish": "Dil se abhi bhi one-trip jeet meri hai. Subscribe!" }
+      ]
+    },
+    {
+      "id": "dl-unmuted-mic",
+      "category": "social_awkwardness",
+      "title_en": "Talking While Thinking Your Mic Was Muted",
+      "title_hinglish": "Meeting Mein Mic Mute Samajh Ke Roast Karna",
+      "beats": [
+        { "speaker": "lead", "room": "office_cubicle", "prop": "laptop", "action": "sit_scroll", "mood_left": "smug", "mood_right": "side_eye", "camera_mode": "wide",
+          "en": "I whispered a brutally honest review of the forty-slide meeting deck.",
+          "hinglish": "Maine chaalis slide wali meeting ka ekdum honest review bola." },
+        { "speaker": "buddy", "room": "office_cubicle", "prop": "laptop", "action": "stare_silent", "mood_left": "panic", "mood_right": "shock", "camera_mode": "close_right",
+          "en": "Then I saw the tiny microphone icon glowing bright green.",
+          "hinglish": "Phir dekha mute icon lal nahi, bright green chamak raha tha!" },
+        { "speaker": "lead", "room": "office_cubicle", "prop": "paper", "action": "smash_desk", "mood_left": "facepalm_cringe", "mood_right": "deadpan", "camera_mode": "dutch_shock",
+          "en": "Forty adults froze on webcam like statues in a museum.",
+          "hinglish": "Chaalis log webcam pe statue ban gaye aur main wifi todne chala!" },
+        { "speaker": "lead", "room": "elevator_interior", "prop": "phone", "action": "facepalm_slump", "mood_left": "exhausted", "mood_right": "smug", "camera_mode": "pan_lr",
+          "en": "Time to change my legal name and move to Antarctica. Subscribe!",
+          "hinglish": "Ab naam badal ke pahadon pe jana padega. Subscribe!" }
+      ]
+    }
+  ]
+}

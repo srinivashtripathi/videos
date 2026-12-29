@@ -6,7 +6,7 @@ export const RemotionRoot: React.FC = () => {
   return (
     <Composition
       id="ExplainerScene"
-      component={ExplainerComposition}
+      component={ExplainerComposition as unknown as React.FC<Record<string, unknown>>}
       durationInFrames={144}
       fps={24}
       width={540}
@@ -25,7 +25,7 @@ export const RemotionRoot: React.FC = () => {
         aspectRatio: '9:16',
       } satisfies ExplainerProps}
       calculateMetadata={({ props }) => {
-        const p = props as ExplainerProps & { durationSec?: number; width?: number; height?: number };
+        const p = props as unknown as ExplainerProps & { durationSec?: number; width?: number; height?: number };
         const dur = Number(p.durationSec || 6);
         return {
           durationInFrames: Math.max(24, Math.round(dur * 24)),

@@ -32,6 +32,33 @@ async function main() {
   const width = aspect === '9:16' ? 540 : 960;
   const height = aspect === '9:16' ? 960 : 540;
 
+  const loadOptionalJson = (inlineVal, pathVal) => {
+    if (inlineVal) return inlineVal;
+    if (pathVal && fs.existsSync(pathVal)) {
+      try {
+        return JSON.parse(fs.readFileSync(pathVal, 'utf8'));
+      } catch {
+        return null;
+      }
+    }
+    return null;
+  };
+
+  const physicsTrackDoc = loadOptionalJson(shot.physics_track, shot.physics_track_path);
+  const physicsEventsDoc = loadOptionalJson(shot.physics_events, shot.physics_events_path);
+  const prosodyDoc = loadOptionalJson(shot.prosody, shot.prosody_path);
+  const skillPlanDoc = loadOptionalJson(shot.skill_plan, shot.skill_plan_path);
+
+  const scenePhysicsFrames = Array.isArray(shot.physics_frames)
+    ? shot.physics_frames
+    : physicsTrackDoc?.scenes?.[shot.scene_id]?.frames || null;
+  const scenePhysicsEvents = Array.isArray(physicsEventsDoc)
+    ? physicsEventsDoc.filter((e) => !e.scene_id || e.scene_id === shot.scene_id)
+    : [];
+  const sceneProsodyFrames = Array.isArray(shot.prosody_frames)
+    ? shot.prosody_frames
+    : prosodyDoc?.scenes?.[shot.scene_id] || null;
+
   const inputProps = {
     sceneId: shot.scene_id || 'scene_1',
     title: shot.title || 'Documentary Scene',
@@ -48,6 +75,10 @@ async function main() {
     customSvg: shot.custom_svg || '',
     visualBlueprint: shot.visual_blueprint || null,
     comedyBlueprint: shot.comedy_blueprint || null,
+    physicsFrames: scenePhysicsFrames,
+    physicsEvents: scenePhysicsEvents,
+    prosodyFrames: sceneProsodyFrames,
+    skillTokens: shot.skill_tokens || skillPlanDoc?.skill_tokens || null,
     width,
     height,
   };

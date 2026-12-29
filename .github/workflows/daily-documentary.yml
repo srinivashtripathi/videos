@@ -6,12 +6,40 @@ on:
     - cron: "0 5,17 * * *"
   workflow_dispatch:
     inputs:
+      niche_pack:
+        description: "Pluggable niche pack (daily_life_comedy, finance_satire, history_roasts, tech_comedy)"
+        required: false
+        default: "daily_life_comedy"
+        type: choice
+        options:
+          - "daily_life_comedy"
+          - "finance_satire"
+          - "history_roasts"
+          - "tech_comedy"
+      lang:
+        description: "Language / voiceover mode (en, hinglish, hi)"
+        required: false
+        default: "en"
+        type: choice
+        options:
+          - "en"
+          - "hinglish"
+          - "hi"
+      tts_backend:
+        description: "TTS backend (auto, kokoro, edge)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - "auto"
+          - "kokoro"
+          - "edge"
       category:
-        description: "Niche category (morning_chaos, kitchen_fails, commute_struggles, home_chores, shopping_money, work_school_life)"
+        description: "Niche category (optional override within selected pack)"
         required: false
         default: ""
       topic:
-        description: "Optional custom documentary topic (overrides queue/viral scan)"
+        description: "Optional custom topic (overrides queue/viral scan)"
         required: false
         default: ""
       video_id:
@@ -93,12 +121,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install FFmpeg and documentary pipeline dependencies
+      - name: Install FFmpeg, Devanagari fonts, and pipeline dependencies
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg blender
-          python3 -m pip install -q kokoro-onnx soundfile faster-whisper numpy pillow huggingface_hub pyyaml google-api-python-client google-auth
+          sudo apt-get update && sudo apt-get install -y ffmpeg blender fonts-noto-core
+          python3 -m pip install -q kokoro-onnx edge-tts soundfile faster-whisper numpy scipy pillow huggingface_hub pyyaml google-api-python-client google-auth
+          python3 -m pip install -q pedalboard || echo "pedalboard skipped; scipy reverb fallback active"
           npm install --prefix scripts/remotion_explainer --no-audit --no-fund
           npm rebuild --prefix scripts/remotion_explainer esbuild || true
+
+      - name: "Step 0: Auto-discover all installed skills (scripts/skill_registry.py)"
+        run: python3 scripts/skill_registry.py --scan
 
       - name: Download Kokoro v1.0 TTS models
         run: |
@@ -120,12 +152,14 @@ jobs:
           REPORT=$(echo "$SCAN_OUT" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8')); console.log(d.reportPath || '')")
           echo "report_path=$REPORT" >> "$GITHUB_OUTPUT"
 
-      - name: "Step A: Draft & verify documentary script (scripts/step_a_draft_verify.mjs)"
+      - name: "Step A: Draft & verify script (scripts/step_a_draft_verify.mjs)"
         id: step_a
         env:
           QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
         run: |
-          ARGS=()
+          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          LANG="${{ github.event.inputs.lang || 'en' }}"
+          ARGS=(--niche-pack "$PACK" --lang "$LANG")
           if [ -n "${{ github.event.inputs.video_id }}" ]; then
             ARGS+=(--video-id "${{ github.event.inputs.video_id }}")
           fi
@@ -150,27 +184,40 @@ jobs:
           fi
           echo "video_id=$VID" >> "$GITHUB_OUTPUT"
 
-      - name: "Step B: Kokoro voiceover & faster-whisper alignment (scripts/step_b_voiceover.py)"
+      - name: "Step B: Multi-voice TTS & multilingual alignment (scripts/step_b_voiceover.py)"
         id: step_b
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           VOICE="${{ github.event.inputs.voice || 'am_michael' }}"
-          ARGS=(--video-id "$VID" --voice "$VOICE")
+          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          LANG="${{ github.event.inputs.lang || 'en' }}"
+          TTS_BACKEND="${{ github.event.inputs.tts_backend || 'auto' }}"
+          ARGS=(--video-id "$VID" --voice "$VOICE" --niche-pack "$PACK" --lang "$LANG" --tts-backend "$TTS_BACKEND")
           if [ "${{ github.event.inputs.allow_flagged }}" = "true" ]; then
             ARGS+=(--allow-flagged)
           fi
           python3 scripts/step_b_voiceover.py "${ARGS[@]}"
 
-      - name: "Step C: Multi-angle photorealistic shot plan (scripts/step_c_shots.py)"
+      - name: "Step C: Multi-angle shot plan & skill cutaway routing (scripts/step_c_shots.py)"
         id: step_c
         env:
           QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          python3 scripts/step_c_shots.py --video-id "$VID" --aspect "$ASPECT"
+          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          LANG="${{ github.event.inputs.lang || 'en' }}"
+          python3 scripts/step_c_shots.py --video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT"
 
-      - name: "Step D: Photorealistic render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
+      - name: "Step C.5: 120 Hz Rapier2D deterministic physics bake (scripts/physics_bake.mjs)"
+        id: step_c5
+        run: |
+          VID="${{ steps.step_a.outputs.video_id }}"
+          ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          node scripts/physics_bake.mjs --video-id "$VID" --niche-pack "$PACK" --aspect "$ASPECT" --fps 24
+
+      - name: "Step D: Render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
         id: step_d
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -178,7 +225,9 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          ARGS=(--video-id "$VID" --aspect "$ASPECT")
+          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          LANG="${{ github.event.inputs.lang || 'en' }}"
+          ARGS=(--video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT")
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
             ARGS+=(--burn-captions)
           fi
@@ -236,21 +285,26 @@ jobs:
             renders/${{ steps.step_a.outputs.video_id }}/metadata.json
             scripts/${{ steps.step_a.outputs.video_id }}.json
             shots/${{ steps.step_a.outputs.video_id }}/shots.json
+            shots/${{ steps.step_a.outputs.video_id }}/skill_plan.json
+            shots/${{ steps.step_a.outputs.video_id }}/physics_track.json
+            shots/${{ steps.step_a.outputs.video_id }}/physics_events.json
             audio/${{ steps.step_a.outputs.video_id }}/timestamps.json
+            audio/${{ steps.step_a.outputs.video_id }}/prosody.json
             ${{ steps.viral.outputs.report_path }}
           if-no-files-found: warn
 
-      - name: Commit queue, scripts, shots, audio timestamps, and render metadata (no heavy media binaries)
+      - name: Commit queue, scripts, shots, skill usage history, and render metadata (no heavy media binaries)
         if: always() && steps.step_a.outputs.video_id != ''
         run: |
           git config user.name "Documentary Pipeline Bot"
           git config user.email "actions@users.noreply.github.com"
           VID="${{ steps.step_a.outputs.video_id }}"
           git add -f topics/queue.json || true
-          git add "scripts/${VID}.json" "shots/${VID}/shots.json" "audio/${VID}/timestamps.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
+          git add -f .cache/skills_usage_history.json || true
+          git add "scripts/${VID}.json" "shots/${VID}/shots.json" "shots/${VID}/skill_plan.json" "shots/${VID}/physics_events.json" "audio/${VID}/timestamps.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
           git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
           git add episodes/viral-radar-*.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "chore: dynamic explainer pipeline run (${VID})"
+          git diff --cached --quiet || git commit -m "chore: rico 2d stickman comedy run (${VID})"
           git pull --rebase --autostash -X ours origin main || true
           git push
 
@@ -263,7 +317,7 @@ jobs:
           import json, os, pathlib
           vid = os.environ["VID"]
           meta_path = pathlib.Path(f"renders/{vid}/metadata.json")
-          print("## Viral Explainer Pipeline Summary\n")
+          print("## Rico 2D Stickman Comedy Shorts Summary\n")
           print(f"- **Video ID:** `{vid}`")
           print(f"- **Run ID:** `${{ github.run_id }}`")
           if meta_path.exists():

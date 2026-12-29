@@ -165,10 +165,21 @@ def main() -> int:
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline mode in Step C")
     parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
     parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D) (default: blender)")
+    parser.add_argument("--niche-pack", default=None, help="Niche pack ID (daily_life_comedy, finance_satire, history_roasts, tech_comedy)")
+    parser.add_argument("--lang", default="en", choices=["en", "hi", "hinglish"], help="Language code: en, hi, hinglish (default: en)")
+    parser.add_argument("--tts-backend", default="auto", choices=["auto", "kokoro", "edge"], help="TTS backend (default: auto)")
     parser.add_argument("--skip-trend-swarm", action="store_true", help="Skip YouTube trend swarm scan and use queue topic directly")
     args = parser.parse_args()
 
-    # Step 0: YouTube Trend Scanning Swarm — learn dynamic styles from viral docs
+    # Step 0a: Auto-discover all installed & newly added skills (.agents/skills -> .cache/skills_manifest.json)
+    try:
+        run_step("Step 0 (scripts/skill_registry.py --scan)", [
+            sys.executable, str(REPO_ROOT / "scripts" / "skill_registry.py"), "--scan",
+        ])
+    except subprocess.CalledProcessError as exc:
+        print(f"Skill registry scan warning (exit {exc.returncode}); continuing.", file=sys.stderr)
+
+    # Step 0b: YouTube Trend Scanning Swarm — learn dynamic styles from viral docs
     if not args.skip_trend_swarm:
         swarm_cmd = [
             sys.executable,
@@ -177,7 +188,7 @@ def main() -> int:
         if args.category:
             swarm_cmd.extend(["--category", args.category])
         try:
-            swarm_out = run_step("Step 0 (scripts/youtube_trend_swarm.py)", swarm_cmd)
+            swarm_out = run_step("Step 0b (scripts/youtube_trend_swarm.py)", swarm_cmd)
         except subprocess.CalledProcessError as exc:
             print(f"Trend swarm scan failed (exit {exc.returncode}); continuing with queue topic.", file=sys.stderr)
     else:
@@ -188,6 +199,10 @@ def main() -> int:
     step_a_cmd = ["node", str(REPO_ROOT / "scripts" / "step_a_draft_verify.mjs")]
     if args.video_id:
         step_a_cmd.extend(["--video-id", args.video_id])
+    if args.niche_pack:
+        step_a_cmd.extend(["--niche-pack", args.niche_pack])
+    if args.lang:
+        step_a_cmd.extend(["--lang", args.lang])
     if args.category:
         step_a_cmd.extend(["--category", args.category])
     if args.topic:
@@ -222,7 +237,11 @@ def main() -> int:
         "--video-id", video_id,
         "--voice", args.voice,
         "--speed", str(args.speed),
+        "--lang", args.lang,
+        "--tts-backend", args.tts_backend,
     ]
+    if args.niche_pack:
+        step_b_cmd.extend(["--niche-pack", args.niche_pack])
     if args.allow_flagged:
         step_b_cmd.append("--allow-flagged")
     if args.skip_align:
@@ -235,14 +254,17 @@ def main() -> int:
         print(f"Step B exited with code {exc.returncode}", file=sys.stderr)
         return exc.returncode
 
-    # Step C: Multi-Angle Shot Planning (craft_paper or photorealistic)
+    # Step C: Multi-Angle Shot Planning + Skill Plan + Cutaway Routing
     step_c_cmd = [
         sys.executable,
         str(REPO_ROOT / "scripts" / "step_c_shots.py"),
         "--video-id", video_id,
         "--aspect", args.aspect,
         "--style", args.style,
+        "--lang", args.lang,
     ]
+    if args.niche_pack:
+        step_c_cmd.extend(["--niche-pack", args.niche_pack])
     if args.offline:
         step_c_cmd.append("--offline")
 
@@ -252,13 +274,31 @@ def main() -> int:
         print(f"Step C failed with exit code {exc.returncode}", file=sys.stderr)
         return exc.returncode
 
+    # Step C.5: Deterministic 120 Hz Rapier2D Physics Bake
+    physics_cmd = [
+        "node",
+        str(REPO_ROOT / "scripts" / "physics_bake.mjs"),
+        "--video-id", video_id,
+        "--aspect", args.aspect,
+        "--fps", "24",
+    ]
+    if args.niche_pack:
+        physics_cmd.extend(["--niche-pack", args.niche_pack])
+    try:
+        run_step("Step C.5 (scripts/physics_bake.mjs)", physics_cmd)
+    except subprocess.CalledProcessError as exc:
+        print(f"Step C.5 physics bake warning (exit {exc.returncode}); continuing with analytical fallback.", file=sys.stderr)
+
     # Step D: Render, Grade, Captions, Thumbnail & Automated QC
     step_d_cmd = [
         sys.executable,
         str(REPO_ROOT / "scripts" / "step_d_render_qc.py"),
         "--video-id", video_id,
         "--aspect", args.aspect,
+        "--lang", args.lang,
     ]
+    if args.niche_pack:
+        step_d_cmd.extend(["--niche-pack", args.niche_pack])
     if args.burn_captions:
         step_d_cmd.append("--burn-captions")
     if args.skip_media_api:

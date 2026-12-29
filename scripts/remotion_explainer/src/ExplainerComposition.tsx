@@ -35,6 +35,10 @@ export interface ExplainerProps {
   customSvg?: string;
   visualBlueprint?: VisualBlueprint | null;
   comedyBlueprint?: ComedyBlueprint | null;
+  physicsFrames?: any[] | null;
+  physicsEvents?: any[] | null;
+  prosodyFrames?: any[] | null;
+  skillTokens?: Record<string, any> | null;
 }
 
 function buildActiveWordWindow(
@@ -42,6 +46,7 @@ function buildActiveWordWindow(
   narration: string,
   currentTimeSec: number,
   totalDurSec: number,
+  chunkSize = 4,
 ): { items: Array<{ text: string; active: boolean }> } {
   let list: WordTiming[] = Array.isArray(words) ? words.filter((w) => w && w.word) : [];
   if (list.length === 0 && narration.trim()) {
@@ -69,7 +74,6 @@ function buildActiveWordWindow(
     if (activeIdx === -1) activeIdx = 0;
   }
 
-  const chunkSize = 4;
   const chunkStart = Math.floor(activeIdx / chunkSize) * chunkSize;
   const slice = list.slice(chunkStart, chunkStart + chunkSize);
   return {
@@ -93,6 +97,10 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   customSvg = '',
   visualBlueprint = null,
   comedyBlueprint = null,
+  physicsFrames = null,
+  physicsEvents = null,
+  prosodyFrames = null,
+  skillTokens = null,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames, width, height } = useVideoConfig();
@@ -113,10 +121,11 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   const titleFont = isPortrait ? 23 : 28;
   const captionFont = isPortrait ? 24 : 26;
 
-  // Primary path for daily-life stickman comedy (Bloodshot physics + two-bone IK)
+  // Primary path for Rico-style 2D FlipaClip stickman comedy (clean 1-2 word pop captions, zero clutter)
   if (comedyBlueprint && Array.isArray(comedyBlueprint.beats) && comedyBlueprint.beats.length > 0) {
+    const ricoWindow = buildActiveWordWindow(words, narration, currentTimeSec, totalDurSec, 2);
     return (
-      <AbsoluteFill style={{ backgroundColor: '#fef3c7', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
+      <AbsoluteFill style={{ backgroundColor: '#FFFDF7', fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif" }}>
         <DailyComedyScene
           title={title}
           blueprint={comedyBlueprint}
@@ -126,33 +135,39 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
           durationInFrames={durationInFrames}
           width={width}
           height={height}
+          physicsFrames={physicsFrames || undefined}
+          physicsEvents={physicsEvents || undefined}
+          prosodyFrames={prosodyFrames || undefined}
+          skillTokens={skillTokens || comedyBlueprint.skill_tokens || undefined}
         />
 
-        {captionWindow.items.length > 0 ? (
+        {ricoWindow.items.length > 0 ? (
           <div
             style={{
               position: 'absolute',
-              bottom: isPortrait ? Math.round(height * 0.13) : Math.round(height * 0.1),
+              bottom: isPortrait ? Math.round(height * 0.145) : Math.round(height * 0.09),
               left: Math.round(width * 0.05),
               right: Math.round(width * 0.05),
               display: 'flex',
-              flexWrap: 'wrap',
+              flexWrap: 'nowrap',
               justifyContent: 'center',
-              gap: '4px 14px',
+              alignItems: 'center',
+              gap: '0 14px',
             }}
           >
-            {captionWindow.items.map((item, idx) => (
+            {ricoWindow.items.map((item, idx) => (
               <span
                 key={idx}
                 style={{
-                  fontSize: isPortrait ? 28 : 30,
+                  fontSize: isPortrait ? 38 : 42,
                   fontWeight: 900,
-                  lineHeight: 1.15,
-                  color: item.active ? '#fde047' : '#ffffff',
-                  WebkitTextStroke: '2px #0f172a',
+                  lineHeight: 1.08,
+                  letterSpacing: 0.4,
+                  color: item.active ? '#FFE135' : '#FFFFFF',
+                  WebkitTextStroke: '3px #111111',
                   paintOrder: 'stroke fill',
-                  textShadow: '0 3px 0 #0f172a, 0 6px 14px rgba(0,0,0,0.45)',
-                  transform: item.active ? 'scale(1.07)' : 'scale(1)',
+                  textShadow: '0 4px 0 #111111',
+                  transform: item.active ? 'scale(1.12)' : 'scale(1)',
                   display: 'inline-block',
                 }}
               >
@@ -168,7 +183,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   // Primary path: LLM / deterministic line-by-line dynamic explainer worlds
   if (visualBlueprint && Array.isArray(visualBlueprint.beats) && visualBlueprint.beats.length > 0) {
     return (
-      <AbsoluteFill style={{ backgroundColor: visualBlueprint.palette?.bgTop || '#080d24', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
+      <AbsoluteFill style={{ backgroundColor: visualBlueprint.palette?.bgTop || '#080d24', fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif" }}>
         <DynamicExplainerScene
           title={title}
           categoryLabel={categoryLabel}
@@ -222,7 +237,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   const isStickmanCartoon = String(rigType || '').startsWith('stickman_');
   if (isStickmanCartoon) {
     return (
-      <AbsoluteFill style={{ backgroundColor: '#cbe7f7', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
+      <AbsoluteFill style={{ backgroundColor: '#cbe7f7', fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif" }}>
         <CartoonStickmanScene
           rigType={rigType}
           title={title}
@@ -277,7 +292,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   }
 
   return (
-    <AbsoluteFill style={{ backgroundColor: '#0b101b', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
+    <AbsoluteFill style={{ backgroundColor: '#0b101b', fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif" }}>
       <ThreeScene
         rigType={rigType}
         cameraAngle={cameraAngle}

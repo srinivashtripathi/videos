@@ -2,106 +2,48 @@ import React, { useEffect, useRef } from 'react';
 import { eases } from 'animejs/easings/eases';
 import {
   drawContactDustPuffs,
-  drawGroundedShadow,
   getVisemeFromWords,
   isBlinkingAtFrame,
   simulateGravityProp,
   solveTwoBoneIK,
-  springDamper,
   volumePreservingSquash,
   WordTimingLite,
 } from './stickmanPhysics';
-import { ComedyBeat, ComedyBlueprint, drawDailyRoom, drawPhysicsProp } from './dailyComedyRooms';
-import { drawImpactStarburst, drawReactionBadge, drawSpeedLines } from './cartoonVfx';
+import { ComedyBeat, ComedyBlueprint, drawDailyRoom, drawPhysicsProp, SkillTokens } from './dailyComedyRooms';
+import { drawImpactStarburst, drawSpeedLines } from './cartoonVfx';
 
-/** Seamless single-outline comic speech bubble (no gap between tail and bottom stroke). */
-function drawCleanSpeechBubble(
-  ctx: CanvasRenderingContext2D,
-  cx: number,
-  cy: number,
-  text: string,
-  side: 'left' | 'right',
-  beatProgress: number,
-) {
-  const pop = eases.outBack(Math.min(1, beatProgress / 0.16));
-  const label = String(text || '').trim().toUpperCase();
-  if (!label) return;
-  ctx.save();
-  ctx.translate(cx, cy);
-  ctx.scale(Math.max(0.01, pop), Math.max(0.01, pop));
-  ctx.font = '900 18px "DejaVu Sans", sans-serif';
-  const maxW = 250;
-  const words = label.split(/\s+/);
-  const lines: string[] = [];
-  let cur = '';
-  for (const w of words) {
-    const next = cur ? `${cur} ${w}` : w;
-    if (ctx.measureText(next).width > maxW && cur) {
-      lines.push(cur);
-      cur = w;
-    } else {
-      cur = next;
-    }
-  }
-  if (cur) lines.push(cur);
+const INK = '#111111';
 
-  let widest = 0;
-  for (const l of lines) widest = Math.max(widest, ctx.measureText(l).width);
-  const bw = Math.max(126, widest + 38);
-  const lineH = 23;
-  const bh = Math.max(46, lines.length * lineH + 22);
-  const x0 = -bw / 2;
-  const y0 = -bh / 2;
-  const r = 14;
-  const tx = side === 'right' ? bw * 0.18 : -bw * 0.18;
-  const tDir = side === 'right' ? 12 : -12;
+export interface BakedPhysicsFrame {
+  f: number;
+  hitstop?: boolean;
+  prop?: { name: string; x: number; y: number; vx: number; vy: number; angle: number; squashK: number; shattered?: boolean };
+  left?: { hipX: number; hipY: number; torsoAngle: number; headAngle: number; staggered?: boolean } | null;
+  right?: { hipX: number; hipY: number; torsoAngle: number; headAngle: number; staggered?: boolean } | null;
+  verlet?: Array<[number, number]>;
+  shards?: Array<[number, number, number, number]>;
+  droplets?: Array<[number, number, number]>;
+}
 
-  // Hard comic drop shadow
-  ctx.fillStyle = '#0f172a';
-  ctx.beginPath();
-  ctx.moveTo(x0 + r + 3, y0 + 4);
-  ctx.lineTo(x0 + bw - r + 3, y0 + 4);
-  ctx.quadraticCurveTo(x0 + bw + 3, y0 + 4, x0 + bw + 3, y0 + r + 4);
-  ctx.lineTo(x0 + bw + 3, y0 + bh - r + 4);
-  ctx.quadraticCurveTo(x0 + bw + 3, y0 + bh + 4, x0 + bw - r + 3, y0 + bh + 4);
-  ctx.lineTo(tx + 12 + 3, y0 + bh + 4);
-  ctx.lineTo(tx + tDir + 3, y0 + bh + 21);
-  ctx.lineTo(tx - 6 + 3, y0 + bh + 4);
-  ctx.lineTo(x0 + r + 3, y0 + bh + 4);
-  ctx.quadraticCurveTo(x0 + 3, y0 + bh + 4, x0 + 3, y0 + bh - r + 4);
-  ctx.lineTo(x0 + 3, y0 + r + 4);
-  ctx.quadraticCurveTo(x0 + 3, y0 + 4, x0 + r + 3, y0 + 4);
-  ctx.closePath();
-  ctx.fill();
+export interface BakedPhysicsEvent {
+  frame?: number;
+  local_frame?: number;
+  time_s?: number;
+  local_time_s?: number;
+  intensity?: number;
+  x_norm?: number;
+  y_norm?: number;
+  sfx_hint?: string;
+  trigger_hitstop_frames?: number;
+  trigger_shatter?: boolean;
+}
 
-  // Single unified closed bubble + tail outline
-  ctx.fillStyle = '#ffffff';
-  ctx.strokeStyle = '#0f172a';
-  ctx.lineWidth = 3.2;
-  ctx.lineJoin = 'round';
-  ctx.beginPath();
-  ctx.moveTo(x0 + r, y0);
-  ctx.lineTo(x0 + bw - r, y0);
-  ctx.quadraticCurveTo(x0 + bw, y0, x0 + bw, y0 + r);
-  ctx.lineTo(x0 + bw, y0 + bh - r);
-  ctx.quadraticCurveTo(x0 + bw, y0 + bh, x0 + bw - r, y0 + bh);
-  ctx.lineTo(tx + 12, y0 + bh);
-  ctx.lineTo(tx + tDir, y0 + bh + 17);
-  ctx.lineTo(tx - 6, y0 + bh);
-  ctx.lineTo(x0 + r, y0 + bh);
-  ctx.quadraticCurveTo(x0, y0 + bh, x0, y0 + bh - r);
-  ctx.lineTo(x0, y0 + r);
-  ctx.quadraticCurveTo(x0, y0, x0 + r, y0);
-  ctx.closePath();
-  ctx.fill();
-  ctx.stroke();
-
-  ctx.fillStyle = '#0f172a';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  const startY = -((lines.length - 1) * lineH) / 2;
-  lines.forEach((l, i) => ctx.fillText(l, 0, startY + i * lineH));
-  ctx.restore();
+export interface ProsodyFrame {
+  local_frame?: number;
+  rms?: number;
+  pitch_norm?: number;
+  is_emphasis?: boolean;
+  is_pause?: boolean;
 }
 
 interface DailyComedySceneProps {
@@ -113,9 +55,17 @@ interface DailyComedySceneProps {
   durationInFrames: number;
   width: number;
   height: number;
+  physicsFrames?: BakedPhysicsFrame[];
+  physicsEvents?: BakedPhysicsEvent[];
+  prosodyFrames?: ProsodyFrame[];
+  skillTokens?: SkillTokens;
 }
 
-function drawFace(
+/**
+ * Huge, hilarious, full-head FlipaClip reaction expressions inspired by @ricoanimations0.
+ * Fills the entire white head sphere cleanly so reactions read IMMEDIATELY in close-ups!
+ */
+function drawRicoFace(
   ctx: CanvasRenderingContext2D,
   mood: string,
   gazeX: number,
@@ -123,163 +73,307 @@ function drawFace(
   blinking: boolean,
   viseme: string,
   t: number,
+  headR: number,
 ) {
   ctx.save();
-  ctx.strokeStyle = '#0f172a';
-  ctx.fillStyle = '#0f172a';
-  ctx.lineWidth = 2.8;
+  ctx.strokeStyle = INK;
+  ctx.fillStyle = INK;
+  ctx.lineWidth = 3.8;
   ctx.lineCap = 'round';
   ctx.lineJoin = 'round';
 
-  const lx = -11 + gazeX * 3.5;
-  const rx = 11 + gazeX * 3.5;
-  const ey = -5 + gazeY * 3.0;
+  const lx = -headR * 0.36 + gazeX * 5;
+  const rx = headR * 0.36 + gazeX * 5;
+  const ey = -headR * 0.14 + gazeY * 4;
+  const my = headR * 0.38;
 
-  // Eyes (gaze-first tracking + Bloodshot blink close/reopen)
+  // --- EYES ---
   if (blinking) {
+    ctx.lineWidth = 4.2;
     ctx.beginPath();
-    ctx.moveTo(lx - 6, ey);
-    ctx.lineTo(lx + 6, ey);
-    ctx.moveTo(rx - 6, ey);
-    ctx.lineTo(rx + 6, ey);
+    ctx.moveTo(lx - 10, ey); ctx.lineTo(lx + 10, ey);
+    ctx.moveTo(rx - 10, ey); ctx.lineTo(rx + 10, ey);
+    ctx.stroke();
+  } else if (mood === 'panic' || mood === 'shock' || mood === 'mind_blown') {
+    // Giant bulging saucer eyes with tiny shaking pupils!
+    const jigX = Math.sin(t * 48) * 2.2;
+    const jigY = Math.cos(t * 41) * 1.8;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.ellipse(lx, ey - 2, 13.5, 16, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.ellipse(rx, ey - 2, 13.5, 16, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    if (mood === 'mind_blown') {
+      // Spiral eyes
+      ctx.lineWidth = 2.6;
+      for (const cx of [lx, rx]) {
+        ctx.beginPath();
+        for (let a = 0; a < Math.PI * 4; a += 0.35) {
+          const rad = a * 0.72;
+          const sx = cx + Math.cos(a + t * 8) * rad;
+          const sy = ey - 2 + Math.sin(a + t * 8) * rad;
+          if (a === 0) ctx.moveTo(sx, sy); else ctx.lineTo(sx, sy);
+        }
+        ctx.stroke();
+      }
+    } else {
+      ctx.fillStyle = INK;
+      ctx.beginPath();
+      ctx.arc(lx + gazeX * 3 + jigX, ey - 2 + gazeY * 3 + jigY, 3.6, 0, Math.PI * 2);
+      ctx.arc(rx + gazeX * 3 + jigX, ey - 2 + gazeY * 3 + jigY, 3.6, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // High panicked brows
+    ctx.lineWidth = 4.2;
+    ctx.beginPath();
+    ctx.moveTo(lx - 13, ey - 22); ctx.quadraticCurveTo(lx, ey - 28, lx + 10, ey - 20);
+    ctx.moveTo(rx - 10, ey - 20); ctx.quadraticCurveTo(rx, ey - 28, rx + 13, ey - 22);
     ctx.stroke();
   } else if (mood === 'laugh_tears') {
+    // Scrunched > < laugh eyes + twin blue waterfall tear jets!
+    ctx.lineWidth = 4.8;
     ctx.beginPath();
-    ctx.arc(lx, ey + 2, 6, Math.PI, 0);
+    ctx.moveTo(lx - 10, ey - 7); ctx.lineTo(lx + 7, ey + 1); ctx.lineTo(lx - 10, ey + 8);
+    ctx.moveTo(rx + 10, ey - 7); ctx.lineTo(rx - 7, ey + 1); ctx.lineTo(rx + 10, ey + 8);
     ctx.stroke();
+    ctx.fillStyle = '#38BDF8';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.6;
     ctx.beginPath();
-    ctx.arc(rx, ey + 2, 6, Math.PI, 0);
-    ctx.stroke();
-    // Tears bursting out
-    ctx.fillStyle = '#38bdf8';
-    ctx.beginPath();
-    ctx.ellipse(lx - 11, ey + 6, 7, 4, -0.4, 0, Math.PI * 2);
-    ctx.ellipse(rx + 11, ey + 6, 7, 4, 0.4, 0, Math.PI * 2);
-    ctx.fill();
-  } else if (mood === 'cool_shades') {
-    ctx.fillStyle = '#0f172a';
-    ctx.fillRect(lx - 10, ey - 5, 19, 11);
-    ctx.fillRect(rx - 9, ey - 5, 19, 11);
-    ctx.beginPath();
-    ctx.moveTo(lx + 9, ey);
-    ctx.lineTo(rx - 9, ey);
-    ctx.stroke();
-  } else if (mood === 'shock' || mood === 'panic' || mood === 'mind_blown') {
-    ctx.fillStyle = '#ffffff';
-    ctx.beginPath();
-    ctx.arc(lx, ey, 7.5, 0, Math.PI * 2);
-    ctx.arc(rx, ey, 7.5, 0, Math.PI * 2);
+    ctx.ellipse(lx - 19, ey + 6 + Math.sin(t * 24) * 2, 12, 6, -0.35, 0, Math.PI * 2);
+    ctx.ellipse(rx + 19, ey + 6 + Math.cos(t * 24) * 2, 12, 6, 0.35, 0, Math.PI * 2);
     ctx.fill();
     ctx.stroke();
-    ctx.fillStyle = '#0f172a';
-    ctx.beginPath();
-    ctx.arc(lx + gazeX * 2, ey + gazeY * 2, 2.8, 0, Math.PI * 2);
-    ctx.arc(rx + gazeX * 2, ey + gazeY * 2, 2.8, 0, Math.PI * 2);
-    ctx.fill();
-  } else if (mood === 'angry_rage' || mood === 'evil_scheme') {
-    ctx.beginPath();
-    ctx.arc(lx, ey + 2, 4, 0, Math.PI * 2);
-    ctx.arc(rx, ey + 2, 4, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.lineWidth = 3.2;
-    ctx.beginPath();
-    ctx.moveTo(lx - 8, ey - 8);
-    ctx.lineTo(lx + 6, ey - 2);
-    ctx.moveTo(rx + 8, ey - 8);
-    ctx.lineTo(rx - 6, ey - 2);
-    ctx.stroke();
-  } else if (mood === 'sleepy_yawn' || mood === 'exhausted') {
-    ctx.beginPath();
-    ctx.moveTo(lx - 6, ey);
-    ctx.lineTo(lx + 6, ey + 2);
-    ctx.moveTo(rx - 6, ey + 2);
-    ctx.lineTo(rx + 6, ey);
-    ctx.stroke();
-    ctx.strokeStyle = 'rgba(100,116,139,0.55)';
-    ctx.lineWidth = 1.6;
-    ctx.beginPath();
-    ctx.arc(lx, ey + 5, 5, 0.2, Math.PI - 0.2);
-    ctx.arc(rx, ey + 5, 5, 0.2, Math.PI - 0.2);
-    ctx.stroke();
-  } else if (mood === 'love_hearts') {
-    ctx.fillStyle = '#f43f5e';
-    ctx.beginPath();
-    ctx.arc(lx, ey, 6, 0, Math.PI * 2);
-    ctx.arc(rx, ey, 6, 0, Math.PI * 2);
-    ctx.fill();
-  } else {
-    ctx.beginPath();
-    ctx.ellipse(lx, ey, 3.6, 5.2, 0, 0, Math.PI * 2);
-    ctx.ellipse(rx, ey, 3.6, 5.2, 0, 0, Math.PI * 2);
-    ctx.fill();
-    if (mood === 'side_eye' || mood === 'eyeroll') {
-      ctx.strokeStyle = '#0f172a';
+  } else if (mood === 'crying_sad') {
+    // Pouring vertical waterfall cartoon tears!
+    ctx.fillStyle = '#38BDF8';
+    ctx.fillRect(lx - 7, ey + 2, 14, headR * 0.92);
+    ctx.fillRect(rx - 7, ey + 2, 14, headR * 0.92);
+    ctx.strokeStyle = '#0284C7';
+    ctx.lineWidth = 2.5;
+    for (let d = 0; d < 2; d++) {
+      const yy = ey + 8 + ((t * 50 + d * 18) % 28);
       ctx.beginPath();
-      ctx.moveTo(lx - 6, ey - 7);
-      ctx.lineTo(lx + 6, ey - 6);
-      ctx.moveTo(rx - 6, ey - 6);
-      ctx.lineTo(rx + 6, ey - 7);
+      ctx.moveTo(lx - 2 + d * 4, yy); ctx.lineTo(lx - 2 + d * 4, yy + 9);
+      ctx.moveTo(rx - 2 + d * 4, yy); ctx.lineTo(rx - 2 + d * 4, yy + 9);
+      ctx.stroke();
+    }
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 4.6;
+    ctx.beginPath();
+    ctx.moveTo(lx - 10, ey); ctx.lineTo(lx + 10, ey + 3);
+    ctx.moveTo(rx - 10, ey + 3); ctx.lineTo(rx + 10, ey);
+    ctx.stroke();
+  } else if (mood === 'angry_rage') {
+    // Furious tiny pinpoint pupils + slanted thick brows + anime red anger vein!
+    ctx.fillStyle = INK;
+    ctx.beginPath();
+    ctx.arc(lx, ey + 3, 4.2, 0, Math.PI * 2);
+    ctx.arc(rx, ey + 3, 4.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.lineWidth = 5.4;
+    ctx.beginPath();
+    ctx.moveTo(lx - 14, ey - 14); ctx.lineTo(lx + 11, ey - 1);
+    ctx.moveTo(rx + 14, ey - 14); ctx.lineTo(rx - 11, ey - 1);
+    ctx.stroke();
+    // Red anger cross-mark on forehead
+    const vx = headR * 0.44;
+    const vy = -headR * 0.54;
+    ctx.strokeStyle = '#EF4444';
+    ctx.lineWidth = 4.2;
+    const p = 1 + Math.sin(t * 22) * 0.14;
+    ctx.beginPath();
+    ctx.moveTo(vx - 8 * p, vy - 2); ctx.quadraticCurveTo(vx - 2, vy - 2, vx - 2, vy - 8 * p);
+    ctx.moveTo(vx + 8 * p, vy - 2); ctx.quadraticCurveTo(vx + 2, vy - 2, vx + 2, vy - 8 * p);
+    ctx.moveTo(vx - 8 * p, vy + 2); ctx.quadraticCurveTo(vx - 2, vy + 2, vx - 2, vy + 8 * p);
+    ctx.moveTo(vx + 8 * p, vy + 2); ctx.quadraticCurveTo(vx + 2, vy + 2, vx + 2, vy + 8 * p);
+    ctx.stroke();
+    ctx.strokeStyle = INK;
+  } else if (mood === 'smug' || mood === 'evil_scheme' || mood === 'manic_grin') {
+    // Heavy-lidded mischievous eyes + slanted raised brow
+    ctx.fillStyle = INK;
+    ctx.beginPath();
+    ctx.arc(lx, ey + 2, 5.2, 0, Math.PI * 2);
+    ctx.arc(rx, ey + 2, 5.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(lx - 12, ey - 12, 24, 11);
+    ctx.fillRect(rx - 12, ey - 12, 24, 11);
+    ctx.lineWidth = 4.2;
+    ctx.beginPath();
+    ctx.moveTo(lx - 12, ey - 2); ctx.lineTo(lx + 11, ey - 5);
+    ctx.moveTo(rx - 11, ey - 5); ctx.lineTo(rx + 12, ey - 2);
+    ctx.stroke();
+  } else if (mood === 'cool_shades') {
+    // Bold black deal-with-it sunglasses + white shine glint
+    ctx.fillStyle = INK;
+    ctx.fillRect(lx - 15, ey - 8, 28, 16);
+    ctx.fillRect(rx - 13, ey - 8, 28, 16);
+    ctx.fillRect(lx + 11, ey - 6, rx - lx - 22, 6);
+    ctx.strokeStyle = '#FFFFFF';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(lx - 7, ey + 4); ctx.lineTo(lx - 1, ey - 4);
+    ctx.moveTo(rx - 5, ey + 4); ctx.lineTo(rx + 1, ey - 4);
+    ctx.stroke();
+    ctx.strokeStyle = INK;
+  } else if (mood === 'love_hearts') {
+    ctx.fillStyle = '#EF4444';
+    for (const cx of [lx, rx]) {
+      const hs = 1 + Math.sin(t * 14) * 0.12;
+      ctx.save();
+      ctx.translate(cx, ey);
+      ctx.scale(hs, hs);
+      ctx.beginPath();
+      ctx.moveTo(0, 8);
+      ctx.bezierCurveTo(-15, -2, -12, -15, 0, -5);
+      ctx.bezierCurveTo(12, -15, 15, -2, 0, 8);
+      ctx.fill();
+      ctx.restore();
+    }
+  } else if (mood === 'deadpan' || mood === 'blank_stare' || mood === 'side_eye' || mood === 'eyeroll') {
+    // Classic flat Rico unbothered stare!
+    ctx.lineWidth = 4.4;
+    ctx.beginPath();
+    ctx.moveTo(lx - 11, ey); ctx.lineTo(lx + 11, ey);
+    ctx.moveTo(rx - 11, ey); ctx.lineTo(rx + 11, ey);
+    ctx.stroke();
+    const ox = mood === 'side_eye' ? 5 : 0;
+    ctx.fillStyle = INK;
+    ctx.beginPath();
+    ctx.arc(lx + ox, ey + 4, 3.6, 0, Math.PI * 2);
+    ctx.arc(rx + ox, ey + 4, 3.6, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (mood === 'exhausted' || mood === 'sleepy_yawn') {
+    // Heavy eye bags + drooping half-moons
+    ctx.lineWidth = 4.2;
+    ctx.beginPath();
+    ctx.arc(lx, ey, 9, 0, Math.PI);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(rx, ey, 9, 0, Math.PI);
+    ctx.stroke();
+    ctx.strokeStyle = 'rgba(71, 85, 105, 0.55)';
+    ctx.lineWidth = 2.6;
+    ctx.beginPath();
+    ctx.arc(lx, ey + 8, 9, 0.25, Math.PI - 0.25);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(rx, ey + 8, 9, 0.25, Math.PI - 0.25);
+    ctx.stroke();
+    ctx.strokeStyle = INK;
+  } else {
+    // Bold clean expressive black ovals + brows
+    ctx.fillStyle = INK;
+    ctx.beginPath();
+    ctx.ellipse(lx, ey, 5.4, 8.2, 0, 0, Math.PI * 2);
+    ctx.ellipse(rx, ey, 5.4, 8.2, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.lineWidth = 4;
+    if (mood === 'confused') {
+      ctx.beginPath();
+      ctx.moveTo(lx - 10, ey - 14); ctx.lineTo(lx + 10, ey - 18);
+      ctx.moveTo(rx - 10, ey - 11); ctx.lineTo(rx + 10, ey - 11);
       ctx.stroke();
     }
   }
 
-  // Mouth (mood shape OR Bloodshot viseme lip-sync during talking neutral moods)
-  const my = 14;
-  ctx.strokeStyle = '#0f172a';
-  ctx.lineWidth = 2.6;
-  if (mood === 'laugh_tears') {
-    ctx.fillStyle = '#7f1d1d';
+  // --- MOUTH (Huge meme reactions OR crisp lip-sync!) ---
+  ctx.lineWidth = 4;
+  ctx.strokeStyle = INK;
+  if (mood === 'panic' || mood === 'shock' || mood === 'mind_blown') {
+    // Giant open screaming mouth with pink tongue!
+    const mh = 18 + Math.sin(t * 28) * 2.5;
+    ctx.fillStyle = '#5C1111';
     ctx.beginPath();
-    ctx.arc(0, my - 3, 12, 0, Math.PI);
+    ctx.ellipse(0, my, 17, mh, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    // White top teeth strip
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(-11, my - mh + 3, 22, 6);
+    // Pink tongue
+    ctx.fillStyle = '#FB7185';
+    ctx.beginPath();
+    ctx.ellipse(0, my + mh * 0.45, 10, 6, 0, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (mood === 'laugh_tears') {
+    ctx.fillStyle = '#5C1111';
+    ctx.beginPath();
+    ctx.arc(0, my - 6, 20, 0, Math.PI);
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
-  } else if (mood === 'panic' || mood === 'shock' || mood === 'angry_rage' || mood === 'mind_blown') {
-    ctx.fillStyle = '#7f1d1d';
+    ctx.fillStyle = '#FB7185';
     ctx.beginPath();
-    ctx.ellipse(0, my, 9, 10 + Math.sin(t * 20) * 1.5, 0, 0, Math.PI * 2);
+    ctx.ellipse(0, my + 7, 11, 6, 0, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (mood === 'angry_rage') {
+    // Gritted toothy rage box!
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath();
+    ctx.rect(-19, my - 9, 38, 18);
     ctx.fill();
     ctx.stroke();
-  } else if (mood === 'smug' || mood === 'evil_scheme' || mood === 'cool_shades' || mood === 'manic_grin') {
+    ctx.lineWidth = 2.6;
     ctx.beginPath();
-    ctx.moveTo(-10, my);
-    ctx.quadraticCurveTo(2, my + 8, 12, my - 2);
+    ctx.moveTo(-19, my); ctx.lineTo(19, my);
+    for (let tx = -10; tx <= 10; tx += 10) {
+      ctx.moveTo(tx, my - 9); ctx.lineTo(tx, my + 9);
+    }
+    ctx.stroke();
+  } else if (mood === 'smug' || mood === 'evil_scheme' || mood === 'manic_grin' || mood === 'cool_shades') {
+    // Wide cocky troll grin stretching across the face!
+    ctx.beginPath();
+    ctx.moveTo(-18, my - 2);
+    ctx.quadraticCurveTo(3, my + 16, 20, my - 6);
     ctx.stroke();
   } else if (mood === 'crying_sad' || mood === 'disgusted' || mood === 'facepalm_cringe') {
+    const wob = Math.sin(t * 22) * 2;
     ctx.beginPath();
-    ctx.moveTo(-10, my + 5);
-    ctx.quadraticCurveTo(0, my - 5, 10, my + 5);
+    ctx.moveTo(-16, my + 8 + wob);
+    ctx.quadraticCurveTo(0, my - 10, 16, my + 8 - wob);
     ctx.stroke();
   } else if (viseme !== 'rest') {
-    // Bloodshot viseme lip-sync (closed M/B/P, teeth F/V, round O/U, open A, wide E/I)
     if (viseme === 'closed') {
-      ctx.beginPath();
-      ctx.moveTo(-8, my);
-      ctx.lineTo(8, my);
-      ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(-12, my); ctx.lineTo(12, my); ctx.stroke();
     } else if (viseme === 'teeth') {
-      ctx.fillStyle = '#ffffff';
-      ctx.fillRect(-7, my - 3, 14, 6);
-      ctx.strokeRect(-7, my - 3, 14, 6);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(-11, my - 5, 22, 10);
+      ctx.strokeRect(-11, my - 5, 22, 10);
     } else if (viseme === 'round') {
-      ctx.fillStyle = '#5c1414';
-      ctx.beginPath();
-      ctx.ellipse(0, my, 5.5, 6.5, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
+      ctx.fillStyle = '#5C1111';
+      ctx.beginPath(); ctx.ellipse(0, my, 9, 10.5, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     } else {
-      ctx.fillStyle = '#5c1414';
-      ctx.beginPath();
-      ctx.ellipse(0, my, 8.5, viseme === 'open' ? 7 : 4.5, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
+      ctx.fillStyle = '#5C1111';
+      ctx.beginPath(); ctx.ellipse(0, my, 13, viseme === 'open' ? 11 : 6.5, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     }
   } else {
     ctx.beginPath();
-    ctx.moveTo(-8, my);
-    ctx.lineTo(8, my - (mood === 'confused' ? 3 : 0));
+    ctx.moveTo(-11, my);
+    ctx.lineTo(11, my - (mood === 'confused' ? 4 : 0));
     ctx.stroke();
   }
+
+  // Sweat drop for stressed moods
+  if (['panic', 'shock', 'exhausted', 'facepalm_cringe', 'angry_rage'].includes(mood)) {
+    const sy = Math.sin(t * 12) * 3;
+    ctx.fillStyle = '#38BDF8';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.6;
+    ctx.beginPath();
+    ctx.moveTo(headR * 0.78, -headR * 0.65 + sy);
+    ctx.quadraticCurveTo(headR * 1.05, -headR * 0.25 + sy, headR * 0.78, -headR * 0.14 + sy);
+    ctx.quadraticCurveTo(headR * 0.52, -headR * 0.25 + sy, headR * 0.78, -headR * 0.65 + sy);
+    ctx.fill();
+    ctx.stroke();
+  }
+
   ctx.restore();
 }
 
@@ -293,264 +387,281 @@ interface StickmanActorOpts {
   capColor?: string;
   tieColor?: string;
   glasses?: boolean;
+  accessories?: string[];
   blinking: boolean;
   viseme: string;
   t: number;
   beatProgress: number;
-  framesSinceCut: number;
   isSecond?: boolean;
+  isSpeaking?: boolean;
 }
 
-/**
- * Fully articulated Bloodshot two-bone IK stickman actor with:
- * - Center-of-mass lean & balance shift
- * - Volume-preserving squash & stretch at jumps/slams/impacts
- * - Two-bone IK arms reaching props / reacting with elbow lag
- * - Grounded soles planted cleanly on floorY during stance
- * - Spring-damper secondary tie/cap wobble
- */
-function drawPhysicsStickman(ctx: CanvasRenderingContext2D, o: StickmanActorOpts) {
-  const { baseX, floorY, facing, mood, action, propPos, t, beatProgress, framesSinceCut } = o;
+/** Smooth chunky FlipaClip rounded stickman limb stroke. */
+function drawChunkyLimb(ctx: CanvasRenderingContext2D, pts: Array<[number, number]>, width = 12) {
+  ctx.save();
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = width;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
+  ctx.stroke();
+  ctx.restore();
+}
 
-  let hipY = floorY - 76;
+interface HeadAnchor {
+  headX: number;
+  headY: number;
+  headR: number;
+}
+
+function drawRicoStickman(ctx: CanvasRenderingContext2D, o: StickmanActorOpts): HeadAnchor {
+  const { baseX, floorY, facing, mood, action, propPos, t, beatProgress, isSpeaking } = o;
+
+  let hipY = floorY - 82;
   let torsoTilt = 0;
   let jumpH = 0;
   let squashK = 1.0;
   let walkPhase = 0;
 
+  // Talking bounce makes speakers feel alive like FlipaClip keyframe acting!
+  const talkBounce = isSpeaking ? Math.abs(Math.sin(t * 16)) * 5 : 0;
+
   if (action === 'sprint_miss' || action === 'awkward_jog') {
-    walkPhase = t * (action === 'sprint_miss' ? 14 : 9);
-    jumpH = Math.abs(Math.sin(walkPhase)) * (action === 'sprint_miss' ? 18 : 9);
-    torsoTilt = facing * (action === 'sprint_miss' ? 0.26 : 0.12);
-    squashK = 1 + Math.sin(walkPhase * 2) * 0.06;
+    walkPhase = t * (action === 'sprint_miss' ? 15 : 9);
+    jumpH = Math.abs(Math.sin(walkPhase)) * (action === 'sprint_miss' ? 22 : 11);
+    torsoTilt = facing * (action === 'sprint_miss' ? 0.28 : 0.14);
+    squashK = 1 + Math.sin(walkPhase * 2) * 0.07;
   } else if (action === 'jump_shock') {
-    const jp = Math.min(1, beatProgress * 2.1);
-    jumpH = Math.sin(jp * Math.PI) * 58;
-    squashK = jp < 0.18 ? 0.84 : jp > 0.82 ? 0.86 : 1.12;
+    const jp = Math.min(1, beatProgress * 2.2);
+    jumpH = Math.sin(jp * Math.PI) * 62;
+    squashK = jp < 0.18 ? 0.82 : jp > 0.82 ? 0.85 : 1.14;
   } else if (action === 'trip_slip') {
-    const slip = Math.min(1, beatProgress * 1.8);
-    torsoTilt = -facing * slip * 0.55;
-    hipY = floorY - 76 + slip * 22;
-    squashK = slip > 0.7 ? 0.82 : 1.04;
+    const slip = Math.min(1, beatProgress * 1.9);
+    torsoTilt = -facing * slip * 0.58;
+    hipY = floorY - 82 + slip * 26;
+    squashK = 0.88;
   } else if (action === 'facepalm_slump' || action === 'sit_scroll') {
-    hipY = floorY - 64;
-    torsoTilt = facing * 0.16;
+    hipY = floorY - 72;
+    torsoTilt = facing * 0.15;
     squashK = 0.94;
   } else if (action === 'smash_desk' || action === 'carry_heavy_snap') {
-    torsoTilt = facing * Math.sin(t * 10) * 0.14;
-    squashK = 1 - Math.abs(Math.sin(t * 8)) * 0.08;
+    torsoTilt = facing * Math.sin(t * 11) * 0.16;
+    squashK = 1 - Math.abs(Math.sin(t * 9)) * 0.09;
   } else {
-    // Living breathing idle + spring recoil on beat cut
-    const settle = springDamper(framesSinceCut / 24, 16, 0.35);
-    hipY = floorY - 76 - Math.sin(t * 3.2) * 2.5 + (1 - settle) * 14;
-    squashK = 0.96 + settle * 0.04;
+    hipY = floorY - 82 - Math.sin(t * 3.8) * 3 - talkBounce;
   }
 
   const sq = volumePreservingSquash(squashK);
   const hipX = baseX;
   const actualHipY = hipY - jumpH;
 
-  // Grounded contact shadow shrinking accurately with jump height
-  drawGroundedShadow(ctx, baseX, floorY, 38, jumpH);
-
-  // Scale actor up ~1.18x from grounded floor contact so characters own the 9:16 frame
+  // Simple flat grounded oval shadow directly on white paper
   ctx.save();
-  ctx.translate(baseX, floorY);
-  ctx.scale(1.18, 1.18);
-  ctx.translate(-baseX, -floorY);
+  const sScale = Math.max(0.45, 1 - jumpH / 180);
+  ctx.fillStyle = 'rgba(17, 17, 17, 0.14)';
+  ctx.beginPath();
+  ctx.ellipse(baseX, floorY + 3, 38 * sScale, 9 * sScale, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
 
-  // Compute shoulder & head from COM torso tilt
-  const torsoLen = 68 * sq.sy;
+  const torsoLen = 78 * sq.sy;
   const shoulderX = hipX + Math.sin(torsoTilt) * torsoLen;
   const shoulderY = actualHipY - Math.cos(torsoTilt) * torsoLen;
-  const headR = 31;
+  const headR = 44; // BIG expressive Rico head!
   const headX = shoulderX + Math.sin(torsoTilt) * (headR + 4);
   const headY = shoulderY - Math.cos(torsoTilt) * (headR + 4);
 
-  // Gaze-first vector pointing toward the active physics prop!
   const gdx = propPos.x - headX;
   const gdy = propPos.y - headY;
   const gdist = Math.hypot(gdx, gdy) || 1;
   const gazeX = Math.max(-1, Math.min(1, gdx / gdist));
   const gazeY = Math.max(-1, Math.min(1, gdy / gdist));
 
-  // Two-bone IK legs (planted soles when standing! -facing bends knees naturally FORWARD)
-  const footLX = walkPhase ? hipX + Math.sin(walkPhase) * 26 : hipX - 18;
-  const footLY = walkPhase ? floorY - Math.max(0, Math.cos(walkPhase)) * 16 : floorY;
-  const footRX = walkPhase ? hipX - Math.sin(walkPhase) * 26 : hipX + 18;
-  const footRY = walkPhase ? floorY - Math.max(0, -Math.cos(walkPhase)) * 16 : floorY;
-
+  // Two-bone IK chunky legs
+  const footLX = walkPhase ? hipX + Math.sin(walkPhase) * 28 : hipX - 20;
+  const footLY = walkPhase ? floorY - Math.max(0, Math.cos(walkPhase)) * 18 : floorY;
+  const footRX = walkPhase ? hipX - Math.sin(walkPhase) * 28 : hipX + 20;
+  const footRY = walkPhase ? floorY - Math.max(0, -Math.cos(walkPhase)) * 18 : floorY;
   const legBend = (-facing) as 1 | -1;
-  const legL = solveTwoBoneIK(hipX, actualHipY, footLX, footLY, 42, 42, legBend);
-  const legR = solveTwoBoneIK(hipX, actualHipY, footRX, footRY, 42, 42, legBend);
+  const legL = solveTwoBoneIK(hipX, actualHipY, footLX, footLY, 46, 46, legBend);
+  const legR = solveTwoBoneIK(hipX, actualHipY, footRX, footRY, 46, 46, legBend);
 
-  // Natural asymmetric resting & expressive two-bone IK arms (no stiff cowboy elbows)
-  let handLX = shoulderX - facing * 14;
-  let handLY = shoulderY + 46;
-  let handRX = shoulderX + facing * 24;
-  let handRY = shoulderY + 40;
-  if (action === 'wave_panic' || action === 'jump_shock') {
-    handLX = shoulderX - 36 + Math.sin(t * 18) * 10;
-    handLY = shoulderY - 36;
-    handRX = shoulderX + 36 + Math.cos(t * 18) * 10;
-    handRY = shoulderY - 36;
-  } else if (action === 'facepalm_slump') {
-    handRX = headX + facing * 8;
-    handRY = headY + 4;
-    handLX = shoulderX - facing * 14;
-    handLY = shoulderY + 46;
-  } else if (action === 'chug_coffee' || action === 'sit_scroll' || action === 'scroll_drop_on_face') {
-    handRX = headX + facing * 28;
-    handRY = headY + 18;
-    handLX = headX + facing * 16;
-    handLY = headY + 26;
-  } else if (action === 'point_laugh' || action === 'carry_heavy_snap' || action === 'drop_bounce') {
-    handRX = shoulderX + facing * 46;
-    handRY = shoulderY + 2 + Math.sin(t * 6) * 8;
-    handLX = shoulderX - facing * 16;
-    handLY = shoulderY + 42;
-  } else if (action === 'smash_desk') {
-    const slam = Math.abs(Math.sin(t * 10));
-    handRX = shoulderX + facing * 38;
-    handRY = shoulderY - 22 + slam * 56;
+  // Expressive two-bone IK arms
+  let handLX = shoulderX - facing * 18;
+  let handLY = shoulderY + 52;
+  let handRX = shoulderX + facing * 30;
+  let handRY = shoulderY + 42;
+  if (action === 'wave_panic' || action === 'jump_shock' || mood === 'panic') {
+    handLX = shoulderX - 44 + Math.sin(t * 20) * 14;
+    handLY = shoulderY - 46;
+    handRX = shoulderX + 44 + Math.cos(t * 20) * 14;
+    handRY = shoulderY - 46;
+  } else if (action === 'facepalm_slump' || mood === 'facepalm_cringe') {
+    handRX = headX + facing * 6;
+    handRY = headY + 2;
     handLX = shoulderX - facing * 18;
-    handLY = shoulderY - 18 + slam * 52;
-  } else if (action === 'sprint_miss' || action === 'awkward_jog') {
-    handLX = shoulderX - Math.sin(walkPhase) * 32;
-    handLY = shoulderY + 22;
-    handRX = shoulderX + Math.sin(walkPhase) * 32;
-    handRY = shoulderY + 22;
+    handLY = shoulderY + 52;
+  } else if (action === 'point_laugh' || mood === 'laugh_tears') {
+    handRX = shoulderX + facing * 58;
+    handRY = shoulderY - 6 + Math.sin(t * 14) * 10;
+    handLX = shoulderX - facing * 22;
+    handLY = shoulderY + 28;
+  } else if (action === 'smash_desk') {
+    const slam = Math.abs(Math.sin(t * 12));
+    handRX = shoulderX + facing * 46;
+    handRY = shoulderY - 30 + slam * 68;
+    handLX = shoulderX - facing * 20;
+    handLY = shoulderY - 24 + slam * 62;
+  } else if (isSpeaking) {
+    handRX = shoulderX + facing * (34 + Math.sin(t * 14) * 14);
+    handRY = shoulderY + 8 + Math.cos(t * 14) * 14;
   }
 
-  const armL = solveTwoBoneIK(shoulderX, shoulderY + 6, handLX, handLY, 30, 28, facing);
-  const armR = solveTwoBoneIK(shoulderX, shoulderY + 6, handRX, handRY, 30, 28, facing);
+  const armL = solveTwoBoneIK(shoulderX, shoulderY + 8, handLX, handLY, 34, 32, facing);
+  const armR = solveTwoBoneIK(shoulderX, shoulderY + 8, handRX, handRY, 34, 32, facing);
 
-  ctx.save();
-  ctx.strokeStyle = '#0f172a';
-  ctx.lineWidth = 6.2;
-  ctx.lineCap = 'round';
-  ctx.lineJoin = 'round';
-
-  // Legs
+  // Legs + simple rounded black cartoon feet (NO brown boots!)
   for (const leg of [legL, legR]) {
+    drawChunkyLimb(ctx, [[hipX, actualHipY], [leg.joint.x, leg.joint.y], [leg.end.x, leg.end.y]], 12.5);
+    ctx.fillStyle = INK;
     ctx.beginPath();
-    ctx.moveTo(hipX, actualHipY);
-    ctx.lineTo(leg.joint.x, leg.joint.y);
-    ctx.lineTo(leg.end.x, leg.end.y);
-    ctx.stroke();
-    // Classic brown cartoon shoes planted flat
-    ctx.fillStyle = '#7c4724';
-    ctx.strokeStyle = '#0f172a';
-    ctx.lineWidth = 2.6;
+    ctx.ellipse(leg.end.x + facing * 6, leg.end.y - 3, 13, 6.5, 0, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // Thick spine
+  drawChunkyLimb(ctx, [[hipX, actualHipY], [shoulderX, shoulderY]], 13.5);
+
+  const acc = new Set(o.accessories || []);
+
+  // Minimalist flat torso accessories
+  if (acc.has('suit_jacket')) {
+    ctx.save();
+    ctx.fillStyle = '#1E293B';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 3.5;
     ctx.beginPath();
-    ctx.ellipse(leg.end.x + facing * 5, leg.end.y - 2, 12, 6, 0, Math.PI, 0);
+    ctx.moveTo(shoulderX - 20, shoulderY + 4);
+    ctx.lineTo(shoulderX + 20, shoulderY + 4);
+    ctx.lineTo(hipX + 16, actualHipY - 6);
+    ctx.lineTo(hipX - 16, actualHipY - 6);
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
-    ctx.lineWidth = 6.2;
-  }
-
-  // Spine/torso
-  ctx.beginPath();
-  ctx.moveTo(hipX, actualHipY);
-  ctx.lineTo(shoulderX, shoulderY);
-  ctx.stroke();
-
-  // Secondary spring-damper tie swinging realistically with motion
-  if (o.tieColor) {
-    const tieSwing = Math.sin(t * 7 + (o.isSecond ? 1.5 : 0)) * 0.22 - torsoTilt * 0.6;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath();
+    ctx.moveTo(shoulderX - 7, shoulderY + 4);
+    ctx.lineTo(shoulderX + 7, shoulderY + 4);
+    ctx.lineTo(shoulderX, shoulderY + 28);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+  } else if (o.tieColor) {
     ctx.save();
     ctx.translate(shoulderX, shoulderY + 8);
-    ctx.rotate(tieSwing);
+    ctx.rotate(Math.sin(t * 7 + (o.isSecond ? 1.5 : 0)) * 0.16);
     ctx.fillStyle = o.tieColor;
-    ctx.strokeStyle = '#0f172a';
-    ctx.lineWidth = 2;
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 2.6;
     ctx.beginPath();
-    ctx.moveTo(0, 0);
-    ctx.lineTo(-5, 16);
-    ctx.lineTo(0, 26);
-    ctx.lineTo(5, 16);
+    ctx.moveTo(0, 0); ctx.lineTo(-7, 18); ctx.lineTo(0, 30); ctx.lineTo(7, 18);
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
     ctx.restore();
   }
 
-  // Arms + mitten hands
-  for (const arm of [armL, armR]) {
-    ctx.strokeStyle = '#0f172a';
-    ctx.lineWidth = 5.4;
+  if (acc.has('gold_chain')) {
+    ctx.save();
+    ctx.strokeStyle = '#FFE135';
+    ctx.lineWidth = 5;
     ctx.beginPath();
-    ctx.moveTo(shoulderX, shoulderY + 6);
-    ctx.lineTo(arm.joint.x, arm.joint.y);
-    ctx.lineTo(arm.end.x, arm.end.y);
+    ctx.arc(shoulderX, shoulderY + 14, 15, 0.15 * Math.PI, 0.85 * Math.PI);
     ctx.stroke();
-    ctx.fillStyle = '#0f172a';
+    ctx.restore();
+  }
+
+  // Arms + round black hands
+  for (const arm of [armL, armR]) {
+    drawChunkyLimb(ctx, [[shoulderX, shoulderY + 8], [arm.joint.x, arm.joint.y], [arm.end.x, arm.end.y]], 11.5);
+    ctx.fillStyle = INK;
     ctx.beginPath();
-    ctx.arc(arm.end.x, arm.end.y, 5.5, 0, Math.PI * 2);
+    ctx.arc(arm.end.x, arm.end.y, 7.5, 0, Math.PI * 2);
     ctx.fill();
   }
 
-  // Cel-shaded round cartoon head with Bloodshot volume-preserving squash!
+  // BIG pure-white round FlipaClip head with crisp thick black outline!
   ctx.save();
   ctx.translate(headX, headY);
   ctx.scale(sq.sx, sq.sy);
-  const hg = ctx.createRadialGradient(-9, -11, 5, 0, 0, headR);
-  hg.addColorStop(0, '#ffffff');
-  hg.addColorStop(0.75, '#f8fafc');
-  hg.addColorStop(1, '#cbd5e1');
-  ctx.fillStyle = hg;
-  ctx.strokeStyle = '#0f172a';
-  ctx.lineWidth = 4;
+  ctx.fillStyle = '#FFFFFF';
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 6;
   ctx.beginPath();
   ctx.arc(0, 0, headR, 0, Math.PI * 2);
   ctx.fill();
   ctx.stroke();
 
-  drawFace(ctx, mood, gazeX, gazeY, o.blinking, o.viseme, t);
+  drawRicoFace(ctx, mood, gazeX, gazeY, o.blinking, o.viseme, t, headR);
 
-  if (o.glasses) {
-    ctx.strokeStyle = '#0f172a';
-    ctx.lineWidth = 2.6;
-    ctx.strokeRect(-20, -13, 16, 13);
-    ctx.strokeRect(4, -13, 16, 13);
+  // Clean minimalist character accessories (never hide huge reaction eyes!)
+  const isExtremeEyes = ['panic', 'shock', 'mind_blown', 'angry_rage', 'crying_sad', 'laugh_tears', 'cool_shades'].includes(mood);
+  if ((acc.has('glasses') || (o.glasses && acc.size === 0)) && !isExtremeEyes) {
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 3.2;
+    ctx.strokeRect(-26, -13, 20, 14);
+    ctx.strokeRect(6, -13, 20, 14);
+    ctx.beginPath(); ctx.moveTo(-6, -7); ctx.lineTo(6, -7); ctx.stroke();
+  }
+  if (acc.has('vr_headset')) {
+    // Sit visor cleanly up on forehead when eyes are reacting wildly so meme expression shines!
+    const vy = isExtremeEyes ? -42 : -18;
+    ctx.fillStyle = '#1E293B';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 3.5;
+    ctx.fillRect(-33, vy, 66, 20);
+    ctx.strokeRect(-33, vy, 66, 20);
+    ctx.fillStyle = '#38BDF8';
+    ctx.fillRect(-23, vy + 5, 16, 10);
+    ctx.fillRect(7, vy + 5, 16, 10);
+  }
+  if (acc.has('laurel_wreath')) {
+    ctx.strokeStyle = '#16A34A';
+    ctx.lineWidth = 5;
     ctx.beginPath();
-    ctx.moveTo(-4, -7);
-    ctx.lineTo(4, -7);
+    ctx.arc(0, -18, headR - 4, Math.PI * 1.12, Math.PI * 1.88);
     ctx.stroke();
   }
-
-  if (o.capColor) {
-    ctx.fillStyle = o.capColor;
-    ctx.strokeStyle = '#0f172a';
-    ctx.lineWidth = 3;
+  if (acc.has('crown')) {
+    ctx.fillStyle = '#FFE135';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 3.5;
     ctx.beginPath();
-    ctx.arc(0, -11, headR - 1, Math.PI, 0);
+    ctx.moveTo(-26, -34); ctx.lineTo(-28, -60); ctx.lineTo(-11, -46);
+    ctx.lineTo(0, -68); ctx.lineTo(11, -46); ctx.lineTo(28, -60); ctx.lineTo(26, -34);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  } else if (o.capColor && (acc.size === 0 || acc.has('baseball_cap'))) {
+    // Raise cap cleanly above brow line so giant bulging eyes are 100% visible!
+    ctx.fillStyle = o.capColor;
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.arc(0, -24, headR * 0.92, Math.PI, 0);
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
     ctx.beginPath();
-    ctx.ellipse(facing * 20, -10, 18, 5, 0, 0, Math.PI * 2);
+    ctx.ellipse(facing * 26, -24, 22, 6, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.stroke();
   }
   ctx.restore();
 
-  // Sweat drop on stressed/panic/embarrassed moods
-  if (['panic', 'shock', 'exhausted', 'angry_rage', 'facepalm_cringe'].includes(mood)) {
-    const sy = Math.sin(t * 9) * 3;
-    ctx.fillStyle = '#38bdf8';
-    ctx.strokeStyle = '#0284c7';
-    ctx.lineWidth = 1.6;
-    ctx.beginPath();
-    ctx.moveTo(headX - headR + 2, headY - 22 + sy);
-    ctx.quadraticCurveTo(headX - headR - 8, headY - 8 + sy, headX - headR + 2, headY - 4 + sy);
-    ctx.quadraticCurveTo(headX - headR + 10, headY - 8 + sy, headX - headR + 2, headY - 22 + sy);
-    ctx.fill();
-    ctx.stroke();
-  }
-  ctx.restore();
-  ctx.restore();
+  return { headX, headY, headR };
 }
 
 export const DailyComedyScene: React.FC<DailyComedySceneProps> = ({
@@ -562,6 +673,10 @@ export const DailyComedyScene: React.FC<DailyComedySceneProps> = ({
   durationInFrames,
   width,
   height,
+  physicsFrames,
+  physicsEvents,
+  prosodyFrames,
+  skillTokens,
 }) => {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const beats: ComedyBeat[] =
@@ -583,13 +698,15 @@ export const DailyComedyScene: React.FC<DailyComedySceneProps> = ({
             sfx: 'bonk',
             has_second_char: false,
             speaker: 'left',
-            speech_text: 'UH OH!',
-            reaction_tag: 'BONK!',
+            speech_text: '',
+            reaction_tag: '',
           },
         ];
 
   const u = Math.min(1, frame / Math.max(1, durationInFrames - 1));
   const t = frame / fps;
+  // Classic FlipaClip on-2s (12fps) snappy acting timing!
+  const tPose = (Math.floor(frame / 2) * 2) / fps;
 
   let activeIdx = 0;
   for (let i = 0; i < beats.length; i++) {
@@ -602,13 +719,17 @@ export const DailyComedyScene: React.FC<DailyComedySceneProps> = ({
   const framesSinceCut = Math.max(0, frame - beatStartFrame);
   const tBeat = framesSinceCut / fps;
 
-  const sceneIdx = Number(blueprint?.scene_index ?? 0);
-  const totalScenes = Math.max(1, Number(blueprint?.total_scenes ?? 1));
-  const globalProg = Math.max(0.02, Math.min(1, (sceneIdx + u) / totalScenes));
-
   const remainingSec = (durationInFrames - frame) / fps;
-  const showSubPill = Boolean(blueprint?.is_last_scene) && remainingSec < 3.0;
-  const subPop = showSubPill ? eases.outBack(Math.min(1, (3.0 - remainingSec) / 0.35)) : 0;
+  const showSubPill = Boolean(blueprint?.is_last_scene) && remainingSec < 2.6;
+  const subPop = showSubPill ? eases.outBack()(Math.max(0, Math.min(1, (2.6 - remainingSec) / 0.3))) : 0;
+
+  const bakedFrame = Array.isArray(physicsFrames) && physicsFrames.length > 0
+    ? physicsFrames[Math.min(physicsFrames.length - 1, Math.max(0, frame))]
+    : null;
+  const prosodyNow = Array.isArray(prosodyFrames) && prosodyFrames.length > 0
+    ? prosodyFrames[Math.min(prosodyFrames.length - 1, Math.max(0, frame))]
+    : null;
+  const tokens = skillTokens || blueprint?.skill_tokens || {};
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -618,162 +739,202 @@ export const DailyComedyScene: React.FC<DailyComedySceneProps> = ({
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    const floorY = height * 0.68;
-    const cutEase = eases.outExpo(Math.min(1, framesSinceCut / 7));
+    const floorY = height * 0.72;
+    const cutEase = eases.outExpo(Math.min(1, framesSinceCut / 6));
 
-    // Camera choreography rotating per line
-    let zoom = 1.0 + beatProgress * 0.04;
-    let panX = 0;
-    let panY = 0;
+    // Strict horizontal spacing so actors NEVER overlap!
+    const leftX = activeBeat.has_second_char ? width * 0.25 : width * 0.48;
+    const rightX = width * 0.75;
+
+    // Physics impact shake & starburst
+    const recentEvt = (Array.isArray(physicsEvents) ? physicsEvents : []).find((ev) => {
+      const ef = Number(ev.local_frame ?? -999);
+      return frame >= ef && frame - ef <= 5;
+    });
+    const isHitstop = Boolean(bakedFrame?.hitstop) || (recentEvt ? frame - Number(recentEvt.local_frame ?? -999) < Number(recentEvt.trigger_hitstop_frames || 0) : false);
+    const shakeAmp = recentEvt ? (Number(recentEvt.intensity || 0.7) * 12) * (1 - (frame - Number(recentEvt.local_frame ?? frame)) / 6) : 0;
+    const shakeX = shakeAmp > 0 ? Math.sin(frame * 41.3) * shakeAmp : 0;
+    const shakeY = shakeAmp > 0 ? Math.cos(frame * 37.7) * shakeAmp : 0;
+
+    // Prop physics (baked Rapier2D when available, fallback analytical)
+    const propStartX = activeBeat.has_second_char ? width * 0.5 : width * 0.62;
+    const propStartY = floorY - 245;
+    const fallbackBody = simulateGravityProp(tBeat, propStartX, propStartY, 34, -120, floorY - 14, 0.52, 0.65, 6.2);
+    const propX = bakedFrame?.prop ? bakedFrame.prop.x : fallbackBody.x;
+    const propY = bakedFrame?.prop ? bakedFrame.prop.y : fallbackBody.y;
+    const propAngle = bakedFrame?.prop ? bakedFrame.prop.angle : fallbackBody.angle;
+    const propSquash = bakedFrame?.prop ? bakedFrame.prop.squashK : 1.0;
+    const propShattered = Boolean(bakedFrame?.prop?.shattered);
+
+    // Keep baked horizontal recoil tightly bounded around separated home positions (prevents crowding!)
+    const rawLX = bakedFrame?.left ? bakedFrame.left.hipX : leftX;
+    const actorLeftX = leftX + Math.max(-28, Math.min(28, rawLX - leftX));
+    const rawRX = bakedFrame?.right ? bakedFrame.right.hipX : rightX;
+    const actorRightX = rightX + Math.max(-28, Math.min(28, rawRX - rightX));
+
+    // Estimate face centers for SNAP CLOSE-UP Rico reaction cuts!
+    const leftHeadEst = { x: actorLeftX, y: floorY - 208 };
+    const rightHeadEst = { x: activeBeat.has_second_char ? actorRightX : actorLeftX, y: floorY - 208 };
+
+    // Fast Rico-style snap camera cuts (wide <-> massive 2.25x face close-up <-> tilted extreme reaction!)
+    let zoom = 1.0 + beatProgress * 0.03;
+    let focusX = width * 0.5;
+    let focusY = height * 0.52;
     let rot = 0;
-    switch (activeBeat.camera_mode) {
-      case 'close_left': zoom = 1.15 + beatProgress * 0.04; panX = 0.06; break;
-      case 'close_right': zoom = 1.15 + beatProgress * 0.04; panX = -0.06; break;
-      case 'dutch_shock': zoom = 1.14 + beatProgress * 0.05; rot = -0.04; break;
-      case 'low_heroic': zoom = 1.1 + beatProgress * 0.05; panY = 0.02; break;
-      case 'macro_prop': zoom = 1.16 + beatProgress * 0.04; panY = -0.01; break;
-      case 'pan_lr': zoom = 1.08; panX = 0.05 - beatProgress * 0.1; break;
-      case 'ots_left': zoom = 1.12; panX = -0.04; break;
-      case 'ots_right': zoom = 1.12; panX = 0.04; break;
-      default: zoom = 1.0 + beatProgress * 0.03;
-    }
-    const punch = framesSinceCut < 6 ? (1 - cutEase) * 0.09 : 0;
-    const flash = framesSinceCut < 2 ? 0.28 * (1 - framesSinceCut / 2) : 0;
+    const cam = activeBeat.camera_mode || 'wide';
+    const isReactionCloseup = ['close_left', 'close_right', 'closeup_left', 'closeup_right', 'dutch_shock', 'extreme_reaction'].includes(cam);
 
-    // Simulate real-gravity bouncing prop synced to the spoken line!
-    const leftX = activeBeat.has_second_char ? width * 0.28 : width * 0.42;
-    const propStartX = activeBeat.has_second_char
-      ? width * 0.46
-      : activeBeat.action === 'scroll_drop_on_face'
-        ? leftX + 26
-        : width * 0.56;
-    const propStartY = activeBeat.action === 'scroll_drop_on_face' ? floorY - 300 : floorY - 245;
-    const vx0 = activeBeat.action === 'drop_bounce' ? 58 : activeBeat.action === 'carry_heavy_snap' ? -45 : 14;
-    const vy0 = activeBeat.action === 'wave_panic' ? -240 : -95;
-    const body = simulateGravityProp(tBeat, propStartX, propStartY, vx0, vy0, floorY - 14, 0.52, 0.65, 6.2);
+    switch (cam) {
+      case 'close_left':
+      case 'closeup_left':
+        zoom = 2.15 + beatProgress * 0.14;
+        focusX = leftHeadEst.x;
+        focusY = leftHeadEst.y + 34;
+        break;
+      case 'close_right':
+      case 'closeup_right':
+        zoom = 2.15 + beatProgress * 0.14;
+        focusX = rightHeadEst.x;
+        focusY = rightHeadEst.y + 34;
+        break;
+      case 'dutch_shock':
+      case 'extreme_reaction': {
+        const tgt = activeBeat.speaker === 'right' && activeBeat.has_second_char ? rightHeadEst : leftHeadEst;
+        zoom = 2.3 + beatProgress * 0.16;
+        focusX = tgt.x;
+        focusY = tgt.y + 36;
+        rot = (activeIdx % 2 === 0 ? -1 : 1) * 0.055;
+        break;
+      }
+      case 'ots_left':
+        zoom = 1.48;
+        focusX = width * 0.36;
+        focusY = height * 0.54;
+        break;
+      case 'ots_right':
+        zoom = 1.48;
+        focusX = width * 0.64;
+        focusY = height * 0.54;
+        break;
+      case 'macro_prop':
+        zoom = 1.75;
+        focusX = propX;
+        focusY = Math.min(floorY - 40, propY + 20);
+        break;
+      case 'low_heroic':
+        zoom = 1.24 + beatProgress * 0.08;
+        focusX = width * 0.5;
+        focusY = floorY - 120;
+        break;
+      default:
+        zoom = 1.0 + beatProgress * 0.04;
+        focusX = width * 0.5;
+        focusY = height * 0.52;
+    }
+
+    const cutPop = framesSinceCut < 4 ? (1 - cutEase) * 0.08 : 0;
 
     ctx.clearRect(0, 0, width, height);
     ctx.save();
-    ctx.translate(width / 2 + panX * width, height / 2 + panY * height);
+    ctx.translate(width / 2 + shakeX, height / 2 + shakeY);
     ctx.rotate(rot);
-    ctx.scale(zoom + punch, zoom + punch);
-    ctx.translate(-width / 2, -height / 2);
+    ctx.scale(zoom + cutPop, zoom + cutPop);
+    ctx.translate(-focusX, -focusY);
 
-    // 1. Line-matched daily-life room with 3-point lighting shaft
-    drawDailyRoom(ctx, activeBeat.room, activeBeat.lighting, width, height, floorY, t, panX);
+    // 1. Clean bright minimalist FlipaClip room
+    drawDailyRoom(ctx, activeBeat.room, activeBeat.lighting, width, height, floorY, t, 0);
 
-    // 2. Full-frame diagonal rain streaks on rainy bus stop scenes
-    if (activeBeat.room === 'bus_stop_rain') {
-      ctx.strokeStyle = 'rgba(186,230,253,0.48)';
-      ctx.lineWidth = 2;
-      for (let i = 0; i < 64; i++) {
-        const seed = (i * 197.3) % 1;
-        const rx = (((i * 89.7 + seed * 140) - t * (105 + (i % 3) * 18)) % (width + 160) + (width + 160)) % (width + 160) - 80;
-        const ry = (((i * 131.1 + t * (540 + (i % 4) * 55)) % (height + 120))) - 60;
-        ctx.beginPath();
-        ctx.moveTo(rx, ry);
-        ctx.lineTo(rx - 9, ry + 26);
-        ctx.stroke();
-      }
-    }
-
-    // 3. Grounded contact shadow + Bloodshot two-bone IK actors
+    // 2. Chunky bold-ink stickmen with huge exaggerated faces (clean solo focus on tight close-ups!)
     const viseme = getVisemeFromWords(words, t);
-    const rightX = width * 0.72;
+    const isPauseHold = Boolean(prosodyNow?.is_pause);
+    const isSoloLeft = cam === 'close_left' || cam === 'closeup_left' || ((cam === 'dutch_shock' || cam === 'extreme_reaction') && activeBeat.speaker !== 'right');
+    const isSoloRight = cam === 'close_right' || cam === 'closeup_right' || ((cam === 'dutch_shock' || cam === 'extreme_reaction') && activeBeat.speaker === 'right' && activeBeat.has_second_char);
 
-    drawPhysicsStickman(ctx, {
-      baseX: leftX,
-      floorY,
-      facing: 1,
-      mood: activeBeat.mood_left,
-      action: activeBeat.action,
-      propPos: { x: body.x, y: body.y },
-      capColor: '#ef4444',
-      glasses: activeBeat.room === 'office_cubicle',
-      blinking: isBlinkingAtFrame(frame, 1),
-      viseme: activeBeat.speaker === 'left' ? viseme : 'rest',
-      t,
-      beatProgress,
-      framesSinceCut,
-    });
-
-    if (activeBeat.has_second_char) {
-      drawPhysicsStickman(ctx, {
-        baseX: rightX,
+    if (!isSoloRight) {
+      drawRicoStickman(ctx, {
+        baseX: actorLeftX,
         floorY,
-        facing: -1,
-        mood: activeBeat.mood_right,
-        action: activeBeat.mood_right === 'laugh_tears' ? 'point_laugh' : 'stare_silent',
-        propPos: { x: body.x, y: body.y },
-        tieColor: '#dc2626',
-        blinking: isBlinkingAtFrame(frame, 2),
-        viseme: activeBeat.speaker === 'right' ? viseme : 'rest',
-        t,
+        facing: 1,
+        mood: bakedFrame?.left?.staggered ? 'panic' : activeBeat.mood_left,
+        action: isHitstop ? 'jump_shock' : activeBeat.action,
+        propPos: { x: propX, y: propY },
+        capColor: activeBeat.left_color || '#EF4444',
+        tieColor: activeBeat.left_tie || undefined,
+        glasses: activeBeat.room === 'office_cubicle' && !(activeBeat.left_accessories && activeBeat.left_accessories.length > 0),
+        accessories: activeBeat.left_accessories,
+        blinking: isPauseHold || isBlinkingAtFrame(frame, 1),
+        viseme: activeBeat.speaker === 'left' ? viseme : 'rest',
+        t: tPose,
         beatProgress,
-        framesSinceCut,
-        isSecond: true,
+        isSpeaking: activeBeat.speaker === 'left' && !isPauseHold,
       });
     }
 
-    // 4. Real-physics prop shadow + spinning/bouncing prop + Bloodshot contact dust puffs!
-    drawGroundedShadow(ctx, body.x, floorY, 24, body.heightAboveFloor);
-    drawContactDustPuffs(ctx, body.impactX, floorY, body.impactAge, body.impactStrength);
+    if (activeBeat.has_second_char && !isSoloLeft) {
+      drawRicoStickman(ctx, {
+        baseX: actorRightX,
+        floorY,
+        facing: -1,
+        mood: bakedFrame?.right?.staggered ? 'shock' : activeBeat.mood_right,
+        action: activeBeat.mood_right === 'laugh_tears' ? 'point_laugh' : 'stare_silent',
+        propPos: { x: propX, y: propY },
+        capColor: activeBeat.right_color || undefined,
+        tieColor: activeBeat.right_tie === null ? undefined : (activeBeat.right_tie || '#EF4444'),
+        accessories: activeBeat.right_accessories,
+        blinking: isPauseHold || isBlinkingAtFrame(frame, 2),
+        viseme: activeBeat.speaker === 'right' ? viseme : 'rest',
+        t: tPose,
+        beatProgress,
+        isSecond: true,
+        isSpeaking: activeBeat.speaker === 'right' && !isPauseHold,
+      });
+    }
 
-    ctx.save();
-    ctx.translate(body.x, body.y);
-    ctx.rotate(body.angle);
-    drawPhysicsProp(ctx, activeBeat.prop);
-    ctx.restore();
+    // 3. Bouncing bold-ink prop + dust + starburst on impact
+    if (recentEvt) {
+      const impactAge = Math.max(0, (frame - Number(recentEvt.local_frame ?? frame)) / fps);
+      drawContactDustPuffs(ctx, Number(recentEvt.x_norm ?? 0.5) * width, floorY, impactAge, Number(recentEvt.intensity ?? 0.7));
+    }
+    if (!propShattered) {
+      const sq = volumePreservingSquash(propSquash);
+      ctx.save();
+      ctx.translate(propX, propY);
+      ctx.rotate(propAngle);
+      ctx.scale(sq.sx, sq.sy);
+      drawPhysicsProp(ctx, activeBeat.prop);
+      ctx.restore();
+    }
 
-    // Comic impact starburst right on the exact frame the prop bounces!
-    if (body.justImpacted && body.impactAge < 0.2) {
-      const fade = 1 - body.impactAge / 0.2;
+    if (recentEvt) {
+      const age = (frame - Number(recentEvt.local_frame ?? frame)) / 5;
+      const fade = Math.max(0, 1 - age);
       ctx.save();
       ctx.globalAlpha = fade;
-      drawImpactStarburst(ctx, body.impactX, floorY - 18, 16 * fade, 46 * fade, 8, '#fde047', '#f97316', t * 6);
+      drawImpactStarburst(ctx, Number(recentEvt.x_norm ?? 0.5) * width, floorY - 18, 18 * fade, 54 * fade, 9, '#FFE135', '#EF4444', t * 8);
       ctx.restore();
     }
 
     ctx.restore();
 
-    // Screen-space whip speed lines + upper-band comic badges & seamless speech bubbles
-    if (framesSinceCut < 5) {
-      drawSpeedLines(ctx, width, height, (1 - cutEase) * 0.45, t);
+    // 4. Crisp comic radial speed lines ONLY on shock/extreme close-up reaction cuts!
+    if (
+      (isReactionCloseup && ['panic', 'shock', 'angry_rage', 'mind_blown'].includes(activeBeat.speaker === 'right' ? activeBeat.mood_right : activeBeat.mood_left)) ||
+      (framesSinceCut < 4 && Boolean(tokens.enable_speed_lines))
+    ) {
+      drawSpeedLines(ctx, width, height, isReactionCloseup ? 0.36 : 0.25, t);
     }
-
-    const isR = activeBeat.speaker === 'right';
-    drawReactionBadge(ctx, isR ? width * 0.78 : width * 0.22, height * 0.056, activeBeat.reaction_tag, beatProgress, t);
-    if (activeBeat.speech_text) {
-      drawCleanSpeechBubble(ctx, isR ? width * 0.62 : width * 0.40, height * 0.132, activeBeat.speech_text, isR ? 'right' : 'left', beatProgress);
-    }
-
-    if (flash > 0.01) {
-      ctx.fillStyle = `rgba(255,255,255,${flash.toFixed(3)})`;
-      ctx.fillRect(0, 0, width, height);
-    }
-  }, [activeBeat, words, frame, fps, beatProgress, framesSinceCut, t, tBeat, width, height]);
+  }, [activeBeat, words, frame, fps, beatProgress, framesSinceCut, t, tBeat, tPose, width, height, bakedFrame, physicsEvents, prosodyNow, tokens, activeIdx]);
 
   return (
-    <div style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden' }}>
+    <div style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden', backgroundColor: '#FFFDF7' }}>
       <canvas ref={canvasRef} style={{ width: '100%', height: '100%', display: 'block' }} />
 
-      {/* Top retention progress bar */}
-      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 6, backgroundColor: 'rgba(15,23,42,0.2)' }}>
-        <div
-          style={{
-            height: '100%',
-            width: `${(globalProg * 100).toFixed(2)}%`,
-            background: 'linear-gradient(90deg, #ef4444, #fde047)',
-          }}
-        />
-      </div>
-
-      {/* Subtle Subscribe CTA End Pill in final 3s */}
+      {/* Minimalist Subscribe CTA Pill only in final 2.6s */}
       {showSubPill ? (
         <div
           style={{
             position: 'absolute',
-            top: Math.round(height * 0.73),
+            top: Math.round(height * 0.72),
             left: Math.round(width * 0.1),
             right: Math.round(width * 0.1),
             display: 'flex',
@@ -784,18 +945,19 @@ export const DailyComedyScene: React.FC<DailyComedySceneProps> = ({
         >
           <div
             style={{
-              backgroundColor: '#ef4444',
-              color: '#ffffff',
-              border: '3px solid #ffffff',
-              fontSize: 14,
+              backgroundColor: '#EF4444',
+              color: '#FFFFFF',
+              border: '4px solid #111111',
+              fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif",
+              fontSize: 15,
               fontWeight: 900,
-              padding: '7px 18px',
+              padding: '8px 20px',
               borderRadius: 999,
-              boxShadow: '0 6px 18px rgba(0,0,0,0.4)',
-              textTransform: 'uppercase',
+              boxShadow: '0 4px 0 #111111',
+              textTransform: blueprint?.lang === 'hi' ? 'none' : 'uppercase',
             }}
           >
-            ▶ SUBSCRIBE · DAILY COMEDY
+            {blueprint?.lang === 'hi' ? '▶ SUBSCRIBE · डेली कॉमेडी' : '▶ SUBSCRIBE · DAILY COMEDY'}
           </div>
         </div>
       ) : null}
