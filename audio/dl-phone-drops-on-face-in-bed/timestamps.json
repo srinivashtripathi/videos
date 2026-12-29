@@ -1,0 +1,1797 @@
+{
+  "video_id": "dl-phone-drops-on-face-in-bed",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "total_duration_sec": 85.773,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "wav_path": "audio/dl-phone-drops-on-face-in-bed/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 15.494,
+      "duration_sec": 15.494,
+      "narration": "You lie perfectly flat at 6:47 AM, phone hovering over your face like a titanium dinner plate. One peaceful minute. Just one. Your thumb swipes. Your pinky hooks the corner. Physics is already taking notes.",
+      "segments": [
+        {
+          "text": "You lie perfectly flat at 6.47 am, phone hovering over your face like a titanium dinner plate.",
+          "start": 0.0,
+          "end": 6.62,
+          "global_start": 0.0,
+          "global_end": 6.62
+        },
+        {
+          "text": "One peaceful minute, just one, your thumb swipes, your pinky hooks the corner, physics",
+          "start": 7.5,
+          "end": 13.42,
+          "global_start": 7.5,
+          "global_end": 13.42
+        },
+        {
+          "text": "is already taking notes.",
+          "start": 13.42,
+          "end": 14.86,
+          "global_start": 13.42,
+          "global_end": 14.86
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 0.0,
+          "global_end": 0.14
+        },
+        {
+          "word": "lie",
+          "start": 0.14,
+          "end": 0.32,
+          "global_start": 0.14,
+          "global_end": 0.32
+        },
+        {
+          "word": "perfectly",
+          "start": 0.32,
+          "end": 0.76,
+          "global_start": 0.32,
+          "global_end": 0.76
+        },
+        {
+          "word": "flat",
+          "start": 0.76,
+          "end": 1.24,
+          "global_start": 0.76,
+          "global_end": 1.24
+        },
+        {
+          "word": "at",
+          "start": 1.24,
+          "end": 1.5,
+          "global_start": 1.24,
+          "global_end": 1.5
+        },
+        {
+          "word": "6",
+          "start": 1.5,
+          "end": 1.76,
+          "global_start": 1.5,
+          "global_end": 1.76
+        },
+        {
+          "word": ".47",
+          "start": 1.76,
+          "end": 2.54,
+          "global_start": 1.76,
+          "global_end": 2.54
+        },
+        {
+          "word": "am,",
+          "start": 2.54,
+          "end": 3.06,
+          "global_start": 2.54,
+          "global_end": 3.06
+        },
+        {
+          "word": "phone",
+          "start": 3.5,
+          "end": 3.7,
+          "global_start": 3.5,
+          "global_end": 3.7
+        },
+        {
+          "word": "hovering",
+          "start": 3.7,
+          "end": 4.02,
+          "global_start": 3.7,
+          "global_end": 4.02
+        },
+        {
+          "word": "over",
+          "start": 4.02,
+          "end": 4.4,
+          "global_start": 4.02,
+          "global_end": 4.4
+        },
+        {
+          "word": "your",
+          "start": 4.4,
+          "end": 4.5,
+          "global_start": 4.4,
+          "global_end": 4.5
+        },
+        {
+          "word": "face",
+          "start": 4.5,
+          "end": 4.8,
+          "global_start": 4.5,
+          "global_end": 4.8
+        },
+        {
+          "word": "like",
+          "start": 4.8,
+          "end": 5.1,
+          "global_start": 4.8,
+          "global_end": 5.1
+        },
+        {
+          "word": "a",
+          "start": 5.1,
+          "end": 5.22,
+          "global_start": 5.1,
+          "global_end": 5.22
+        },
+        {
+          "word": "titanium",
+          "start": 5.22,
+          "end": 5.7,
+          "global_start": 5.22,
+          "global_end": 5.7
+        },
+        {
+          "word": "dinner",
+          "start": 5.7,
+          "end": 6.26,
+          "global_start": 5.7,
+          "global_end": 6.26
+        },
+        {
+          "word": "plate.",
+          "start": 6.26,
+          "end": 6.62,
+          "global_start": 6.26,
+          "global_end": 6.62
+        },
+        {
+          "word": "One",
+          "start": 7.5,
+          "end": 7.56,
+          "global_start": 7.5,
+          "global_end": 7.56
+        },
+        {
+          "word": "peaceful",
+          "start": 7.56,
+          "end": 7.94,
+          "global_start": 7.56,
+          "global_end": 7.94
+        },
+        {
+          "word": "minute,",
+          "start": 7.94,
+          "end": 8.42,
+          "global_start": 7.94,
+          "global_end": 8.42
+        },
+        {
+          "word": "just",
+          "start": 8.82,
+          "end": 9.1,
+          "global_start": 8.82,
+          "global_end": 9.1
+        },
+        {
+          "word": "one,",
+          "start": 9.1,
+          "end": 9.4,
+          "global_start": 9.1,
+          "global_end": 9.4
+        },
+        {
+          "word": "your",
+          "start": 9.82,
+          "end": 9.94,
+          "global_start": 9.82,
+          "global_end": 9.94
+        },
+        {
+          "word": "thumb",
+          "start": 9.94,
+          "end": 10.22,
+          "global_start": 9.94,
+          "global_end": 10.22
+        },
+        {
+          "word": "swipes,",
+          "start": 10.22,
+          "end": 10.76,
+          "global_start": 10.22,
+          "global_end": 10.76
+        },
+        {
+          "word": "your",
+          "start": 11.36,
+          "end": 11.46,
+          "global_start": 11.36,
+          "global_end": 11.46
+        },
+        {
+          "word": "pinky",
+          "start": 11.46,
+          "end": 11.94,
+          "global_start": 11.46,
+          "global_end": 11.94
+        },
+        {
+          "word": "hooks",
+          "start": 11.94,
+          "end": 12.12,
+          "global_start": 11.94,
+          "global_end": 12.12
+        },
+        {
+          "word": "the",
+          "start": 12.12,
+          "end": 12.36,
+          "global_start": 12.12,
+          "global_end": 12.36
+        },
+        {
+          "word": "corner,",
+          "start": 12.36,
+          "end": 12.66,
+          "global_start": 12.36,
+          "global_end": 12.66
+        },
+        {
+          "word": "physics",
+          "start": 13.24,
+          "end": 13.42,
+          "global_start": 13.24,
+          "global_end": 13.42
+        },
+        {
+          "word": "is",
+          "start": 13.42,
+          "end": 13.76,
+          "global_start": 13.42,
+          "global_end": 13.76
+        },
+        {
+          "word": "already",
+          "start": 13.76,
+          "end": 14.1,
+          "global_start": 13.76,
+          "global_end": 14.1
+        },
+        {
+          "word": "taking",
+          "start": 14.1,
+          "end": 14.54,
+          "global_start": 14.1,
+          "global_end": 14.54
+        },
+        {
+          "word": "notes.",
+          "start": 14.54,
+          "end": 14.86,
+          "global_start": 14.54,
+          "global_end": 14.86
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "wav_path": "audio/dl-phone-drops-on-face-in-bed/scene_2.wav",
+      "start_sec": 15.494,
+      "end_sec": 30.113,
+      "duration_sec": 14.619,
+      "narration": "Your pinky stretches to its limit, trembling like a wobbly bridge. The phone tilts three degrees. Six degrees. Nine. Your eyes go wide as the screen slides across your nose and gravity grabs the wheel.",
+      "segments": [
+        {
+          "text": "Your pinky stretches to its limit, trembling like a wobbly bridge.",
+          "start": 0.0,
+          "end": 3.54,
+          "global_start": 15.494,
+          "global_end": 19.034
+        },
+        {
+          "text": "The phone tilts three degrees, six degrees, nine.",
+          "start": 4.38,
+          "end": 8.22,
+          "global_start": 19.874,
+          "global_end": 23.714
+        },
+        {
+          "text": "Your eyes go wide as the screen slides across your nose and gravity grabs the wheel.",
+          "start": 9.0,
+          "end": 14.06,
+          "global_start": 24.494,
+          "global_end": 29.554
+        }
+      ],
+      "words": [
+        {
+          "word": "Your",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 15.494,
+          "global_end": 15.634
+        },
+        {
+          "word": "pinky",
+          "start": 0.14,
+          "end": 0.52,
+          "global_start": 15.634,
+          "global_end": 16.014
+        },
+        {
+          "word": "stretches",
+          "start": 0.52,
+          "end": 0.78,
+          "global_start": 16.014,
+          "global_end": 16.274
+        },
+        {
+          "word": "to",
+          "start": 0.78,
+          "end": 1.12,
+          "global_start": 16.274,
+          "global_end": 16.614
+        },
+        {
+          "word": "its",
+          "start": 1.12,
+          "end": 1.28,
+          "global_start": 16.614,
+          "global_end": 16.774
+        },
+        {
+          "word": "limit,",
+          "start": 1.28,
+          "end": 1.54,
+          "global_start": 16.774,
+          "global_end": 17.034
+        },
+        {
+          "word": "trembling",
+          "start": 2.02,
+          "end": 2.14,
+          "global_start": 17.514,
+          "global_end": 17.634
+        },
+        {
+          "word": "like",
+          "start": 2.14,
+          "end": 2.6,
+          "global_start": 17.634,
+          "global_end": 18.094
+        },
+        {
+          "word": "a",
+          "start": 2.6,
+          "end": 2.72,
+          "global_start": 18.094,
+          "global_end": 18.214
+        },
+        {
+          "word": "wobbly",
+          "start": 2.72,
+          "end": 3.24,
+          "global_start": 18.214,
+          "global_end": 18.734
+        },
+        {
+          "word": "bridge.",
+          "start": 3.24,
+          "end": 3.54,
+          "global_start": 18.734,
+          "global_end": 19.034
+        },
+        {
+          "word": "The",
+          "start": 4.38,
+          "end": 4.44,
+          "global_start": 19.874,
+          "global_end": 19.934
+        },
+        {
+          "word": "phone",
+          "start": 4.44,
+          "end": 4.74,
+          "global_start": 19.934,
+          "global_end": 20.234
+        },
+        {
+          "word": "tilts",
+          "start": 4.74,
+          "end": 5.3,
+          "global_start": 20.234,
+          "global_end": 20.794
+        },
+        {
+          "word": "three",
+          "start": 5.3,
+          "end": 5.5,
+          "global_start": 20.794,
+          "global_end": 20.994
+        },
+        {
+          "word": "degrees,",
+          "start": 5.5,
+          "end": 5.8,
+          "global_start": 20.994,
+          "global_end": 21.294
+        },
+        {
+          "word": "six",
+          "start": 6.58,
+          "end": 6.76,
+          "global_start": 22.074,
+          "global_end": 22.254
+        },
+        {
+          "word": "degrees,",
+          "start": 6.76,
+          "end": 7.16,
+          "global_start": 22.254,
+          "global_end": 22.654
+        },
+        {
+          "word": "nine.",
+          "start": 7.96,
+          "end": 8.22,
+          "global_start": 23.454,
+          "global_end": 23.714
+        },
+        {
+          "word": "Your",
+          "start": 9.0,
+          "end": 9.08,
+          "global_start": 24.494,
+          "global_end": 24.574
+        },
+        {
+          "word": "eyes",
+          "start": 9.08,
+          "end": 9.46,
+          "global_start": 24.574,
+          "global_end": 24.954
+        },
+        {
+          "word": "go",
+          "start": 9.46,
+          "end": 9.72,
+          "global_start": 24.954,
+          "global_end": 25.214
+        },
+        {
+          "word": "wide",
+          "start": 9.72,
+          "end": 10.08,
+          "global_start": 25.214,
+          "global_end": 25.574
+        },
+        {
+          "word": "as",
+          "start": 10.08,
+          "end": 10.38,
+          "global_start": 25.574,
+          "global_end": 25.874
+        },
+        {
+          "word": "the",
+          "start": 10.38,
+          "end": 10.52,
+          "global_start": 25.874,
+          "global_end": 26.014
+        },
+        {
+          "word": "screen",
+          "start": 10.52,
+          "end": 10.82,
+          "global_start": 26.014,
+          "global_end": 26.314
+        },
+        {
+          "word": "slides",
+          "start": 10.82,
+          "end": 11.16,
+          "global_start": 26.314,
+          "global_end": 26.654
+        },
+        {
+          "word": "across",
+          "start": 11.16,
+          "end": 11.72,
+          "global_start": 26.654,
+          "global_end": 27.214
+        },
+        {
+          "word": "your",
+          "start": 11.72,
+          "end": 12.02,
+          "global_start": 27.214,
+          "global_end": 27.514
+        },
+        {
+          "word": "nose",
+          "start": 12.02,
+          "end": 12.34,
+          "global_start": 27.514,
+          "global_end": 27.834
+        },
+        {
+          "word": "and",
+          "start": 12.34,
+          "end": 12.68,
+          "global_start": 27.834,
+          "global_end": 28.174
+        },
+        {
+          "word": "gravity",
+          "start": 12.68,
+          "end": 13.0,
+          "global_start": 28.174,
+          "global_end": 28.494
+        },
+        {
+          "word": "grabs",
+          "start": 13.0,
+          "end": 13.42,
+          "global_start": 28.494,
+          "global_end": 28.914
+        },
+        {
+          "word": "the",
+          "start": 13.42,
+          "end": 13.84,
+          "global_start": 28.914,
+          "global_end": 29.334
+        },
+        {
+          "word": "wheel.",
+          "start": 13.84,
+          "end": 14.06,
+          "global_start": 29.334,
+          "global_end": 29.554
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "wav_path": "audio/dl-phone-drops-on-face-in-bed/scene_3.wav",
+      "start_sec": 30.113,
+      "end_sec": 43.793,
+      "duration_sec": 13.68,
+      "narration": "The pinky lets go. The phone free-falls straight down and bonks your nose with a hollow CLONK. Your head snaps back into the pillow, eyes spinning, while the phone bounces twice and lands screen-up on your chest.",
+      "segments": [
+        {
+          "text": "The pinky lets go.",
+          "start": 0.0,
+          "end": 0.94,
+          "global_start": 30.113,
+          "global_end": 31.053
+        },
+        {
+          "text": "The phone free falls straight down and bonks your nose with a hollow clonk.",
+          "start": 1.84,
+          "end": 5.98,
+          "global_start": 31.953,
+          "global_end": 36.093
+        },
+        {
+          "text": "Your head snaps back into the pillow, eyes spinning, while the phone bounces twice and",
+          "start": 6.46,
+          "end": 11.72,
+          "global_start": 36.573,
+          "global_end": 41.833
+        },
+        {
+          "text": "lands screen up on your chest.",
+          "start": 11.72,
+          "end": 13.1,
+          "global_start": 41.833,
+          "global_end": 43.213
+        }
+      ],
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 30.113,
+          "global_end": 30.193
+        },
+        {
+          "word": "pinky",
+          "start": 0.08,
+          "end": 0.46,
+          "global_start": 30.193,
+          "global_end": 30.573
+        },
+        {
+          "word": "lets",
+          "start": 0.46,
+          "end": 0.62,
+          "global_start": 30.573,
+          "global_end": 30.733
+        },
+        {
+          "word": "go.",
+          "start": 0.62,
+          "end": 0.94,
+          "global_start": 30.733,
+          "global_end": 31.053
+        },
+        {
+          "word": "The",
+          "start": 1.84,
+          "end": 1.85,
+          "global_start": 31.953,
+          "global_end": 31.963
+        },
+        {
+          "word": "phone",
+          "start": 1.84,
+          "end": 2.12,
+          "global_start": 31.953,
+          "global_end": 32.233
+        },
+        {
+          "word": "free",
+          "start": 2.12,
+          "end": 2.48,
+          "global_start": 32.233,
+          "global_end": 32.593
+        },
+        {
+          "word": "falls",
+          "start": 2.48,
+          "end": 2.68,
+          "global_start": 32.593,
+          "global_end": 32.793
+        },
+        {
+          "word": "straight",
+          "start": 2.68,
+          "end": 3.06,
+          "global_start": 32.793,
+          "global_end": 33.173
+        },
+        {
+          "word": "down",
+          "start": 3.06,
+          "end": 3.56,
+          "global_start": 33.173,
+          "global_end": 33.673
+        },
+        {
+          "word": "and",
+          "start": 3.56,
+          "end": 3.8,
+          "global_start": 33.673,
+          "global_end": 33.913
+        },
+        {
+          "word": "bonks",
+          "start": 3.8,
+          "end": 4.2,
+          "global_start": 33.913,
+          "global_end": 34.313
+        },
+        {
+          "word": "your",
+          "start": 4.2,
+          "end": 4.3,
+          "global_start": 34.313,
+          "global_end": 34.413
+        },
+        {
+          "word": "nose",
+          "start": 4.3,
+          "end": 4.6,
+          "global_start": 34.413,
+          "global_end": 34.713
+        },
+        {
+          "word": "with",
+          "start": 4.6,
+          "end": 4.92,
+          "global_start": 34.713,
+          "global_end": 35.033
+        },
+        {
+          "word": "a",
+          "start": 4.92,
+          "end": 5.0,
+          "global_start": 35.033,
+          "global_end": 35.113
+        },
+        {
+          "word": "hollow",
+          "start": 5.0,
+          "end": 5.26,
+          "global_start": 35.113,
+          "global_end": 35.373
+        },
+        {
+          "word": "clonk.",
+          "start": 5.26,
+          "end": 5.98,
+          "global_start": 35.373,
+          "global_end": 36.093
+        },
+        {
+          "word": "Your",
+          "start": 6.46,
+          "end": 6.62,
+          "global_start": 36.573,
+          "global_end": 36.733
+        },
+        {
+          "word": "head",
+          "start": 6.62,
+          "end": 6.86,
+          "global_start": 36.733,
+          "global_end": 36.973
+        },
+        {
+          "word": "snaps",
+          "start": 6.86,
+          "end": 7.08,
+          "global_start": 36.973,
+          "global_end": 37.193
+        },
+        {
+          "word": "back",
+          "start": 7.08,
+          "end": 7.56,
+          "global_start": 37.193,
+          "global_end": 37.673
+        },
+        {
+          "word": "into",
+          "start": 7.56,
+          "end": 7.76,
+          "global_start": 37.673,
+          "global_end": 37.873
+        },
+        {
+          "word": "the",
+          "start": 7.76,
+          "end": 7.9,
+          "global_start": 37.873,
+          "global_end": 38.013
+        },
+        {
+          "word": "pillow,",
+          "start": 7.9,
+          "end": 8.16,
+          "global_start": 38.013,
+          "global_end": 38.273
+        },
+        {
+          "word": "eyes",
+          "start": 8.64,
+          "end": 8.88,
+          "global_start": 38.753,
+          "global_end": 38.993
+        },
+        {
+          "word": "spinning,",
+          "start": 8.88,
+          "end": 9.38,
+          "global_start": 38.993,
+          "global_end": 39.493
+        },
+        {
+          "word": "while",
+          "start": 9.88,
+          "end": 10.04,
+          "global_start": 39.993,
+          "global_end": 40.153
+        },
+        {
+          "word": "the",
+          "start": 10.04,
+          "end": 10.16,
+          "global_start": 40.153,
+          "global_end": 40.273
+        },
+        {
+          "word": "phone",
+          "start": 10.16,
+          "end": 10.46,
+          "global_start": 40.273,
+          "global_end": 40.573
+        },
+        {
+          "word": "bounces",
+          "start": 10.46,
+          "end": 10.94,
+          "global_start": 40.573,
+          "global_end": 41.053
+        },
+        {
+          "word": "twice",
+          "start": 10.94,
+          "end": 11.26,
+          "global_start": 41.053,
+          "global_end": 41.373
+        },
+        {
+          "word": "and",
+          "start": 11.26,
+          "end": 11.72,
+          "global_start": 41.373,
+          "global_end": 41.833
+        },
+        {
+          "word": "lands",
+          "start": 11.72,
+          "end": 12.0,
+          "global_start": 41.833,
+          "global_end": 42.113
+        },
+        {
+          "word": "screen",
+          "start": 12.0,
+          "end": 12.32,
+          "global_start": 42.113,
+          "global_end": 42.433
+        },
+        {
+          "word": "up",
+          "start": 12.32,
+          "end": 12.56,
+          "global_start": 42.433,
+          "global_end": 42.673
+        },
+        {
+          "word": "on",
+          "start": 12.56,
+          "end": 12.7,
+          "global_start": 42.673,
+          "global_end": 42.813
+        },
+        {
+          "word": "your",
+          "start": 12.7,
+          "end": 12.78,
+          "global_start": 42.813,
+          "global_end": 42.893
+        },
+        {
+          "word": "chest.",
+          "start": 12.78,
+          "end": 13.1,
+          "global_start": 42.893,
+          "global_end": 43.213
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "wav_path": "audio/dl-phone-drops-on-face-in-bed/scene_4.wav",
+      "start_sec": 43.793,
+      "end_sec": 57.452,
+      "duration_sec": 13.659,
+      "narration": "Your flailing elbow whacks the nightstand. The alarm clock launches into the air, the water glass tips, and a full splash soaks your face. The lamp falls, the blanket tangles, and you're wrapped like a burrito.",
+      "segments": [
+        {
+          "text": "your flailing elbow wax the nightstand.",
+          "start": 0.0,
+          "end": 2.14,
+          "global_start": 43.793,
+          "global_end": 45.933
+        },
+        {
+          "text": "The alarm clock launches into the air,",
+          "start": 2.98,
+          "end": 5.04,
+          "global_start": 46.773,
+          "global_end": 48.833
+        },
+        {
+          "text": "the water glass tips, and a full splash soaks your face.",
+          "start": 5.44,
+          "end": 8.64,
+          "global_start": 49.233,
+          "global_end": 52.433
+        },
+        {
+          "text": "The lamp falls, the blanket tangles,",
+          "start": 9.44,
+          "end": 11.52,
+          "global_start": 53.233,
+          "global_end": 55.313
+        },
+        {
+          "text": "and you're wrapped like a burrito.",
+          "start": 11.76,
+          "end": 13.04,
+          "global_start": 55.553,
+          "global_end": 56.833
+        }
+      ],
+      "words": [
+        {
+          "word": "your",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 43.793,
+          "global_end": 43.933
+        },
+        {
+          "word": "flailing",
+          "start": 0.14,
+          "end": 0.48,
+          "global_start": 43.933,
+          "global_end": 44.273
+        },
+        {
+          "word": "elbow",
+          "start": 0.48,
+          "end": 0.96,
+          "global_start": 44.273,
+          "global_end": 44.753
+        },
+        {
+          "word": "wax",
+          "start": 0.96,
+          "end": 1.42,
+          "global_start": 44.753,
+          "global_end": 45.213
+        },
+        {
+          "word": "the",
+          "start": 1.42,
+          "end": 1.66,
+          "global_start": 45.213,
+          "global_end": 45.453
+        },
+        {
+          "word": "nightstand.",
+          "start": 1.66,
+          "end": 2.14,
+          "global_start": 45.453,
+          "global_end": 45.933
+        },
+        {
+          "word": "The",
+          "start": 2.98,
+          "end": 3.02,
+          "global_start": 46.773,
+          "global_end": 46.813
+        },
+        {
+          "word": "alarm",
+          "start": 3.02,
+          "end": 3.26,
+          "global_start": 46.813,
+          "global_end": 47.053
+        },
+        {
+          "word": "clock",
+          "start": 3.26,
+          "end": 3.68,
+          "global_start": 47.053,
+          "global_end": 47.473
+        },
+        {
+          "word": "launches",
+          "start": 3.68,
+          "end": 4.24,
+          "global_start": 47.473,
+          "global_end": 48.033
+        },
+        {
+          "word": "into",
+          "start": 4.24,
+          "end": 4.52,
+          "global_start": 48.033,
+          "global_end": 48.313
+        },
+        {
+          "word": "the",
+          "start": 4.52,
+          "end": 4.64,
+          "global_start": 48.313,
+          "global_end": 48.433
+        },
+        {
+          "word": "air,",
+          "start": 4.64,
+          "end": 5.04,
+          "global_start": 48.433,
+          "global_end": 48.833
+        },
+        {
+          "word": "the",
+          "start": 5.44,
+          "end": 5.48,
+          "global_start": 49.233,
+          "global_end": 49.273
+        },
+        {
+          "word": "water",
+          "start": 5.48,
+          "end": 5.66,
+          "global_start": 49.273,
+          "global_end": 49.453
+        },
+        {
+          "word": "glass",
+          "start": 5.66,
+          "end": 5.96,
+          "global_start": 49.453,
+          "global_end": 49.753
+        },
+        {
+          "word": "tips,",
+          "start": 5.96,
+          "end": 6.42,
+          "global_start": 49.753,
+          "global_end": 50.213
+        },
+        {
+          "word": "and",
+          "start": 6.88,
+          "end": 6.94,
+          "global_start": 50.673,
+          "global_end": 50.733
+        },
+        {
+          "word": "a",
+          "start": 6.94,
+          "end": 7.02,
+          "global_start": 50.733,
+          "global_end": 50.813
+        },
+        {
+          "word": "full",
+          "start": 7.02,
+          "end": 7.22,
+          "global_start": 50.813,
+          "global_end": 51.013
+        },
+        {
+          "word": "splash",
+          "start": 7.22,
+          "end": 7.72,
+          "global_start": 51.013,
+          "global_end": 51.513
+        },
+        {
+          "word": "soaks",
+          "start": 7.72,
+          "end": 8.24,
+          "global_start": 51.513,
+          "global_end": 52.033
+        },
+        {
+          "word": "your",
+          "start": 8.24,
+          "end": 8.36,
+          "global_start": 52.033,
+          "global_end": 52.153
+        },
+        {
+          "word": "face.",
+          "start": 8.36,
+          "end": 8.64,
+          "global_start": 52.153,
+          "global_end": 52.433
+        },
+        {
+          "word": "The",
+          "start": 9.44,
+          "end": 9.52,
+          "global_start": 53.233,
+          "global_end": 53.313
+        },
+        {
+          "word": "lamp",
+          "start": 9.52,
+          "end": 9.74,
+          "global_start": 53.313,
+          "global_end": 53.533
+        },
+        {
+          "word": "falls,",
+          "start": 9.74,
+          "end": 10.18,
+          "global_start": 53.533,
+          "global_end": 53.973
+        },
+        {
+          "word": "the",
+          "start": 10.46,
+          "end": 10.6,
+          "global_start": 54.253,
+          "global_end": 54.393
+        },
+        {
+          "word": "blanket",
+          "start": 10.6,
+          "end": 10.88,
+          "global_start": 54.393,
+          "global_end": 54.673
+        },
+        {
+          "word": "tangles,",
+          "start": 10.88,
+          "end": 11.52,
+          "global_start": 54.673,
+          "global_end": 55.313
+        },
+        {
+          "word": "and",
+          "start": 11.76,
+          "end": 11.84,
+          "global_start": 55.553,
+          "global_end": 55.633
+        },
+        {
+          "word": "you're",
+          "start": 11.84,
+          "end": 12.02,
+          "global_start": 55.633,
+          "global_end": 55.813
+        },
+        {
+          "word": "wrapped",
+          "start": 12.02,
+          "end": 12.24,
+          "global_start": 55.813,
+          "global_end": 56.033
+        },
+        {
+          "word": "like",
+          "start": 12.24,
+          "end": 12.52,
+          "global_start": 56.033,
+          "global_end": 56.313
+        },
+        {
+          "word": "a",
+          "start": 12.52,
+          "end": 12.64,
+          "global_start": 56.313,
+          "global_end": 56.433
+        },
+        {
+          "word": "burrito.",
+          "start": 12.64,
+          "end": 13.04,
+          "global_start": 56.433,
+          "global_end": 56.833
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "wav_path": "audio/dl-phone-drops-on-face-in-bed/scene_5.wav",
+      "start_sec": 57.452,
+      "end_sec": 72.071,
+      "duration_sec": 14.619,
+      "narration": "The bedroom door creaks open. Your roommate stands there in a bathrobe, toothbrush foaming, watching you squirm out of the blanket pile. Nobody speaks. The ceiling fan creaks. Your soul leaves your body through your ears.",
+      "segments": [
+        {
+          "text": "The bedroom door creaks open.",
+          "start": 0.0,
+          "end": 1.52,
+          "global_start": 57.452,
+          "global_end": 58.972
+        },
+        {
+          "text": "Your roommate stands there in a bathrobe toothbrush foaming,",
+          "start": 2.26,
+          "end": 5.46,
+          "global_start": 59.712,
+          "global_end": 62.912
+        },
+        {
+          "text": "watching you squirm out of the blanket pile.",
+          "start": 5.64,
+          "end": 7.62,
+          "global_start": 63.092,
+          "global_end": 65.072
+        },
+        {
+          "text": "Nobody speaks.",
+          "start": 8.34,
+          "end": 9.1,
+          "global_start": 65.792,
+          "global_end": 66.552
+        },
+        {
+          "text": "The ceiling fan creaks.",
+          "start": 9.96,
+          "end": 11.26,
+          "global_start": 67.412,
+          "global_end": 68.712
+        },
+        {
+          "text": "Your soul leaves your body through your ears.",
+          "start": 11.82,
+          "end": 13.94,
+          "global_start": 69.272,
+          "global_end": 71.392
+        }
+      ],
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 57.452,
+          "global_end": 57.552
+        },
+        {
+          "word": "bedroom",
+          "start": 0.1,
+          "end": 0.36,
+          "global_start": 57.552,
+          "global_end": 57.812
+        },
+        {
+          "word": "door",
+          "start": 0.36,
+          "end": 0.76,
+          "global_start": 57.812,
+          "global_end": 58.212
+        },
+        {
+          "word": "creaks",
+          "start": 0.76,
+          "end": 1.2,
+          "global_start": 58.212,
+          "global_end": 58.652
+        },
+        {
+          "word": "open.",
+          "start": 1.2,
+          "end": 1.52,
+          "global_start": 58.652,
+          "global_end": 58.972
+        },
+        {
+          "word": "Your",
+          "start": 2.26,
+          "end": 2.27,
+          "global_start": 59.712,
+          "global_end": 59.722
+        },
+        {
+          "word": "roommate",
+          "start": 2.26,
+          "end": 2.58,
+          "global_start": 59.712,
+          "global_end": 60.032
+        },
+        {
+          "word": "stands",
+          "start": 2.58,
+          "end": 2.96,
+          "global_start": 60.032,
+          "global_end": 60.412
+        },
+        {
+          "word": "there",
+          "start": 2.96,
+          "end": 3.34,
+          "global_start": 60.412,
+          "global_end": 60.792
+        },
+        {
+          "word": "in",
+          "start": 3.34,
+          "end": 3.48,
+          "global_start": 60.792,
+          "global_end": 60.932
+        },
+        {
+          "word": "a",
+          "start": 3.48,
+          "end": 3.54,
+          "global_start": 60.932,
+          "global_end": 60.992
+        },
+        {
+          "word": "bathrobe",
+          "start": 3.54,
+          "end": 4.14,
+          "global_start": 60.992,
+          "global_end": 61.592
+        },
+        {
+          "word": "toothbrush",
+          "start": 4.14,
+          "end": 4.82,
+          "global_start": 61.592,
+          "global_end": 62.272
+        },
+        {
+          "word": "foaming,",
+          "start": 4.82,
+          "end": 5.46,
+          "global_start": 62.272,
+          "global_end": 62.912
+        },
+        {
+          "word": "watching",
+          "start": 5.64,
+          "end": 6.1,
+          "global_start": 63.092,
+          "global_end": 63.552
+        },
+        {
+          "word": "you",
+          "start": 6.1,
+          "end": 6.3,
+          "global_start": 63.552,
+          "global_end": 63.752
+        },
+        {
+          "word": "squirm",
+          "start": 6.3,
+          "end": 6.78,
+          "global_start": 63.752,
+          "global_end": 64.232
+        },
+        {
+          "word": "out",
+          "start": 6.78,
+          "end": 6.88,
+          "global_start": 64.232,
+          "global_end": 64.332
+        },
+        {
+          "word": "of",
+          "start": 6.88,
+          "end": 6.96,
+          "global_start": 64.332,
+          "global_end": 64.412
+        },
+        {
+          "word": "the",
+          "start": 6.96,
+          "end": 7.04,
+          "global_start": 64.412,
+          "global_end": 64.492
+        },
+        {
+          "word": "blanket",
+          "start": 7.04,
+          "end": 7.3,
+          "global_start": 64.492,
+          "global_end": 64.752
+        },
+        {
+          "word": "pile.",
+          "start": 7.3,
+          "end": 7.62,
+          "global_start": 64.752,
+          "global_end": 65.072
+        },
+        {
+          "word": "Nobody",
+          "start": 8.34,
+          "end": 8.6,
+          "global_start": 65.792,
+          "global_end": 66.052
+        },
+        {
+          "word": "speaks.",
+          "start": 8.6,
+          "end": 9.1,
+          "global_start": 66.052,
+          "global_end": 66.552
+        },
+        {
+          "word": "The",
+          "start": 9.96,
+          "end": 9.98,
+          "global_start": 67.412,
+          "global_end": 67.432
+        },
+        {
+          "word": "ceiling",
+          "start": 9.98,
+          "end": 10.28,
+          "global_start": 67.432,
+          "global_end": 67.732
+        },
+        {
+          "word": "fan",
+          "start": 10.28,
+          "end": 10.7,
+          "global_start": 67.732,
+          "global_end": 68.152
+        },
+        {
+          "word": "creaks.",
+          "start": 10.7,
+          "end": 11.26,
+          "global_start": 68.152,
+          "global_end": 68.712
+        },
+        {
+          "word": "Your",
+          "start": 11.82,
+          "end": 11.9,
+          "global_start": 69.272,
+          "global_end": 69.352
+        },
+        {
+          "word": "soul",
+          "start": 11.9,
+          "end": 12.26,
+          "global_start": 69.352,
+          "global_end": 69.712
+        },
+        {
+          "word": "leaves",
+          "start": 12.26,
+          "end": 12.62,
+          "global_start": 69.712,
+          "global_end": 70.072
+        },
+        {
+          "word": "your",
+          "start": 12.62,
+          "end": 12.84,
+          "global_start": 70.072,
+          "global_end": 70.292
+        },
+        {
+          "word": "body",
+          "start": 12.84,
+          "end": 13.18,
+          "global_start": 70.292,
+          "global_end": 70.632
+        },
+        {
+          "word": "through",
+          "start": 13.18,
+          "end": 13.46,
+          "global_start": 70.632,
+          "global_end": 70.912
+        },
+        {
+          "word": "your",
+          "start": 13.46,
+          "end": 13.68,
+          "global_start": 70.912,
+          "global_end": 71.132
+        },
+        {
+          "word": "ears.",
+          "start": 13.68,
+          "end": 13.94,
+          "global_start": 71.132,
+          "global_end": 71.392
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "wav_path": "audio/dl-phone-drops-on-face-in-bed/scene_6.wav",
+      "start_sec": 72.071,
+      "end_sec": 85.773,
+      "duration_sec": 13.702,
+      "narration": "You sit up, victorious, and check the crack. Then you lie back down for 'one minute.' The phone slips again, hits your nose, and the roommate slowly closes the door. Subscribe if this literally happened to you.",
+      "segments": [
+        {
+          "text": "You sit up victorious and check the crack.",
+          "start": 0.0,
+          "end": 2.16,
+          "global_start": 72.071,
+          "global_end": 74.231
+        },
+        {
+          "text": "Then you lie back down for one minute.",
+          "start": 3.0,
+          "end": 4.76,
+          "global_start": 75.071,
+          "global_end": 76.831
+        },
+        {
+          "text": "The phone slips again, hits your nose, and the roommate slowly closes the door.",
+          "start": 5.34,
+          "end": 10.14,
+          "global_start": 77.411,
+          "global_end": 82.211
+        },
+        {
+          "text": "Subscribe if this literally happened to you.",
+          "start": 10.98,
+          "end": 13.24,
+          "global_start": 83.051,
+          "global_end": 85.311
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 72.071,
+          "global_end": 72.171
+        },
+        {
+          "word": "sit",
+          "start": 0.1,
+          "end": 0.32,
+          "global_start": 72.171,
+          "global_end": 72.391
+        },
+        {
+          "word": "up",
+          "start": 0.32,
+          "end": 0.54,
+          "global_start": 72.391,
+          "global_end": 72.611
+        },
+        {
+          "word": "victorious",
+          "start": 0.54,
+          "end": 0.8,
+          "global_start": 72.611,
+          "global_end": 72.871
+        },
+        {
+          "word": "and",
+          "start": 0.8,
+          "end": 1.54,
+          "global_start": 72.871,
+          "global_end": 73.611
+        },
+        {
+          "word": "check",
+          "start": 1.54,
+          "end": 1.74,
+          "global_start": 73.611,
+          "global_end": 73.811
+        },
+        {
+          "word": "the",
+          "start": 1.74,
+          "end": 1.96,
+          "global_start": 73.811,
+          "global_end": 74.031
+        },
+        {
+          "word": "crack.",
+          "start": 1.96,
+          "end": 2.16,
+          "global_start": 74.031,
+          "global_end": 74.231
+        },
+        {
+          "word": "Then",
+          "start": 3.0,
+          "end": 3.04,
+          "global_start": 75.071,
+          "global_end": 75.111
+        },
+        {
+          "word": "you",
+          "start": 3.04,
+          "end": 3.16,
+          "global_start": 75.111,
+          "global_end": 75.231
+        },
+        {
+          "word": "lie",
+          "start": 3.16,
+          "end": 3.34,
+          "global_start": 75.231,
+          "global_end": 75.411
+        },
+        {
+          "word": "back",
+          "start": 3.34,
+          "end": 3.66,
+          "global_start": 75.411,
+          "global_end": 75.731
+        },
+        {
+          "word": "down",
+          "start": 3.66,
+          "end": 3.96,
+          "global_start": 75.731,
+          "global_end": 76.031
+        },
+        {
+          "word": "for",
+          "start": 3.96,
+          "end": 4.24,
+          "global_start": 76.031,
+          "global_end": 76.311
+        },
+        {
+          "word": "one",
+          "start": 4.24,
+          "end": 4.42,
+          "global_start": 76.311,
+          "global_end": 76.491
+        },
+        {
+          "word": "minute.",
+          "start": 4.42,
+          "end": 4.76,
+          "global_start": 76.491,
+          "global_end": 76.831
+        },
+        {
+          "word": "The",
+          "start": 5.34,
+          "end": 5.36,
+          "global_start": 77.411,
+          "global_end": 77.431
+        },
+        {
+          "word": "phone",
+          "start": 5.36,
+          "end": 5.64,
+          "global_start": 77.431,
+          "global_end": 77.711
+        },
+        {
+          "word": "slips",
+          "start": 5.64,
+          "end": 6.02,
+          "global_start": 77.711,
+          "global_end": 78.091
+        },
+        {
+          "word": "again,",
+          "start": 6.02,
+          "end": 6.48,
+          "global_start": 78.091,
+          "global_end": 78.551
+        },
+        {
+          "word": "hits",
+          "start": 6.82,
+          "end": 7.04,
+          "global_start": 78.891,
+          "global_end": 79.111
+        },
+        {
+          "word": "your",
+          "start": 7.04,
+          "end": 7.24,
+          "global_start": 79.111,
+          "global_end": 79.311
+        },
+        {
+          "word": "nose,",
+          "start": 7.24,
+          "end": 7.62,
+          "global_start": 79.311,
+          "global_end": 79.691
+        },
+        {
+          "word": "and",
+          "start": 8.04,
+          "end": 8.1,
+          "global_start": 80.111,
+          "global_end": 80.171
+        },
+        {
+          "word": "the",
+          "start": 8.1,
+          "end": 8.2,
+          "global_start": 80.171,
+          "global_end": 80.271
+        },
+        {
+          "word": "roommate",
+          "start": 8.2,
+          "end": 8.46,
+          "global_start": 80.271,
+          "global_end": 80.531
+        },
+        {
+          "word": "slowly",
+          "start": 8.46,
+          "end": 8.96,
+          "global_start": 80.531,
+          "global_end": 81.031
+        },
+        {
+          "word": "closes",
+          "start": 8.96,
+          "end": 9.62,
+          "global_start": 81.031,
+          "global_end": 81.691
+        },
+        {
+          "word": "the",
+          "start": 9.62,
+          "end": 9.86,
+          "global_start": 81.691,
+          "global_end": 81.931
+        },
+        {
+          "word": "door.",
+          "start": 9.86,
+          "end": 10.14,
+          "global_start": 81.931,
+          "global_end": 82.211
+        },
+        {
+          "word": "Subscribe",
+          "start": 10.98,
+          "end": 11.02,
+          "global_start": 83.051,
+          "global_end": 83.091
+        },
+        {
+          "word": "if",
+          "start": 11.02,
+          "end": 11.6,
+          "global_start": 83.091,
+          "global_end": 83.671
+        },
+        {
+          "word": "this",
+          "start": 11.6,
+          "end": 11.82,
+          "global_start": 83.671,
+          "global_end": 83.891
+        },
+        {
+          "word": "literally",
+          "start": 11.82,
+          "end": 12.26,
+          "global_start": 83.891,
+          "global_end": 84.331
+        },
+        {
+          "word": "happened",
+          "start": 12.26,
+          "end": 12.78,
+          "global_start": 84.331,
+          "global_end": 84.851
+        },
+        {
+          "word": "to",
+          "start": 12.78,
+          "end": 13.02,
+          "global_start": 84.851,
+          "global_end": 85.091
+        },
+        {
+          "word": "you.",
+          "start": 13.02,
+          "end": 13.24,
+          "global_start": 85.091,
+          "global_end": 85.311
+        }
+      ]
+    }
+  ]
+}
