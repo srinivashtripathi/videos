@@ -51,7 +51,7 @@ SPEAKER_VOICE_PREFS: dict[str, list[str]] = {
     "narrator": ["am_michael", "af_bella"],
 }
 
-INLINE_CUE_RE = re.compile(r"\[(ACTION|MOOD|CAM|PROP|PAUSE):([^\]]+)\]", re.IGNORECASE)
+INLINE_CUE_RE = re.compile(r"\[(ACTION|MOOD|CAM|PROP|SILHOUETTE|PAUSE|SMEAR|PARTICLES):([^\]]+)\]", re.IGNORECASE)
 
 
 def load_audio_16k(audio_path: Path) -> np.ndarray:
@@ -753,9 +753,65 @@ def main() -> int:
         scene_id = str(scene.get("scene_id") or f"scene_{idx}").strip()
         scene_number = parse_scene_number(scene, idx)
         tagged_text, spoken_text, raw_cues = parse_scene_text_and_cues(scene)
-        if not spoken_text:
-            print(f"Scene {scene_id} has empty narration.", file=sys.stderr)
-            return 1
+        is_silent_beat = not spoken_text
+        if is_silent_beat:
+            sil_dur = max(0.8, min(5.0, float(scene.get("estimated_duration_sec") or scene.get("dead_silence_s") or 2.2)))
+            sample_rate_seen = 24000
+            padded_samples = np.zeros(int(round(sil_dur * sample_rate_seen)), dtype=np.float32)
+            wav_path = audio_dir / f"{scene_id}.wav"
+            sf.write(str(wav_path), padded_samples, sample_rate_seen, subtype="PCM_16")
+            duration_sec = measure_wav_duration(wav_path)
+            start_sec = round(timeline_offset, 3)
+            end_sec = round(timeline_offset + duration_sec, 3)
+            timeline_offset = end_sec
+            rel_wav_path = f"audio/{args.video_id}/{scene_id}.wav"
+            per_scene_payload = {
+                "video_id": args.video_id,
+                "scene_id": scene_id,
+                "scene_number": scene_number,
+                "lang": norm_lang,
+                "tts_backend": "silence",
+                "speaker": str(scene.get("speaker") or "lead").strip().lower(),
+                "voice": "silence",
+                "speed": 1.0,
+                "pitch_shift_semitones": 0.0,
+                "sample_rate": sample_rate_seen,
+                "wav_path": rel_wav_path,
+                "start_sec": start_sec,
+                "end_sec": end_sec,
+                "duration_sec": duration_sec,
+                "narration": "",
+                "tagged_text": tagged_text,
+                "inline_cues": [],
+                "visemes": [],
+                "alignment_skipped": True,
+                "segments": [],
+                "words": [],
+            }
+            (audio_dir / f"{scene_id}.timestamps.json").write_text(json.dumps(per_scene_payload, indent=2) + "\n", encoding="utf-8")
+            scene_records.append({
+                "scene_id": scene_id,
+                "scene_number": scene_number,
+                "lang": norm_lang,
+                "tts_backend": "silence",
+                "speaker": per_scene_payload["speaker"],
+                "voice": "silence",
+                "wav_path": rel_wav_path,
+                "start_sec": start_sec,
+                "end_sec": end_sec,
+                "duration_sec": duration_sec,
+                "narration": "",
+                "inline_cues": [],
+                "visemes": [],
+                "segments": [],
+                "words": [],
+            })
+            prosody_scenes[scene_id] = [
+                {"frame": fi, "rms": 0.0, "pitch_norm": 0.0, "is_emphasis": False, "is_pause": True}
+                for fi in range(max(1, int(math.ceil(duration_sec * VIDEO_FPS))))
+            ]
+            prosody_all_frames.extend(prosody_scenes[scene_id])
+            continue
 
         speaker = str(scene.get("speaker") or "lead").strip().lower()
         char_prof = (
@@ -925,6 +981,19 @@ def main() -> int:
     }
     prosody_path.write_text(json.dumps(prosody_payload) + "\n", encoding="utf-8")
 
+    pause_windows: list[dict[str, Any]] = []
+    for sr_rec in scene_records:
+        for c in sr_rec.get("inline_cues") or []:
+            if str(c.get("cue_type", "")).upper() == "PAUSE":
+                p_start = float(c.get("global_time_s", sr_rec["start_sec"]))
+                p_dur = max(0.25, min(0.45, float(c.get("pause_sec") or 0.30)))
+                pause_windows.append({
+                    "scene_id": sr_rec["scene_id"],
+                    "start_s": round(p_start, 3),
+                    "end_s": round(p_start + p_dur, 3),
+                    "dur_s": round(p_dur, 3),
+                })
+
     timestamps_payload = {
         "video_id": args.video_id,
         "lang": norm_lang,
@@ -937,6 +1006,7 @@ def main() -> int:
         "word_time_base": "scene_relative",
         "alignment_skipped": bool(args.skip_align),
         "prosody_path": f"audio/{args.video_id}/prosody.json",
+        "pause_windows": pause_windows,
         "total_duration_sec": round(timeline_offset, 3),
         "scenes": scene_records,
     }

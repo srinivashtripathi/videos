@@ -482,6 +482,8 @@ def build_episode_skill_plan(
         "video_id": video_id,
         "category": category,
         "topic": topic_text,
+        "style_profile": "rico_authentic_25d",
+        "allow_fullscreen_explainer_cutaways": False,
         "created_at": _now_iso(),
         "total_discovered_skills": manifest["total_skills"],
         "quarantined_count": manifest["quarantined_count"],
@@ -508,57 +510,50 @@ def build_episode_skill_plan(
 def _build_default_cutaway_content(archetype: str, beat: dict[str, Any], topic_text: str) -> dict[str, Any]:
     line = str(beat.get("line_text") or topic_text or "DAILY CHAOS").strip()
     tag = str(beat.get("reaction_tag") or "OOF.").strip().upper()
-    short_title = re.sub(r"[^A-Za-z0-9 &'-]+", "", str(beat.get("speech_text") or "DAILY MATH")).strip().upper()[:24] or "REALITY CHECK"
+    short_title = re.sub(r"[^A-Za-z0-9 &'-]+", "", str(beat.get("speech_text") or topic_text)).strip().upper()[:24] or re.sub(r"[^A-Za-z0-9 &'-]+", "", str(topic_text)).strip().upper()[:24] or "PLOT TWIST"
 
     if archetype == "manim_chart_gag":
         return {
-            "headline": short_title if len(short_title) >= 4 else "MORNING MATH",
-            "metric_formula": "PLAN 100% -> CHAOS 120%",
+            "headline": short_title,
+            "metric_formula": line[:38].upper(),
             "data_points": [
-                {"label": "Confidence", "value": 94, "color_role": "muted"},
-                {"label": "Skill", "value": 8, "color_role": "danger"},
-                {"label": "Panic", "value": 100, "color_role": "accent"},
+                {"label": "Plan", "value": 90, "color_role": "muted"},
+                {"label": "Result", "value": 12, "color_role": "danger"},
+                {"label": "Chaos", "value": 100, "color_role": "accent"},
             ],
             "callout_badge": tag,
         }
     if archetype == "split_reality_vs_expectation":
         return {
-            "headline": "PLAN VS REALITY",
-            "left_title": "EXPECTATION",
-            "left_body": "Smooth, calm, zero spills",
-            "right_title": "REALITY",
+            "headline": short_title,
+            "left_title": "EXPECTED",
+            "left_body": str(topic_text)[:40],
+            "right_title": "ACTUAL",
             "right_body": line[:54],
             "callout_badge": tag,
         }
     if archetype == "diagram_breakdown":
         return {
-            "headline": "PHYSICS BREAKDOWN",
-            "metric_formula": "g = 9.81 m/s²",
+            "headline": short_title,
+            "metric_formula": line[:38].upper(),
             "data_points": [
-                {"label": "Slip Angle", "value": 72, "color_role": "accent"},
-                {"label": "Reaction Delay", "value": 88, "color_role": "danger"},
-                {"label": "Recovery", "value": 4, "color_role": "muted"},
+                {"label": "Effort", "value": 85, "color_role": "accent"},
+                {"label": "Luck", "value": 5, "color_role": "danger"},
             ],
             "callout_badge": tag,
         }
     if archetype == "spotlight_hud_overlay":
         return {
-            "headline": f"STATUS: {tag}",
-            "metric_formula": "AURA: -999 | HP: 12%",
-            "data_points": [
-                {"label": "Dignity", "value": 6, "color_role": "danger"},
-                {"label": "Witnesses", "value": 84, "color_role": "accent"},
-            ],
-            "callout_badge": "DETECTED",
+            "headline": short_title,
+            "metric_formula": line[:38].upper(),
+            "data_points": [],
+            "callout_badge": tag,
         }
     if archetype == "papercut_diorama":
         return {
             "headline": short_title,
-            "metric_formula": "LIVE SCENE CARD",
-            "data_points": [
-                {"label": "Chaos", "value": 91, "color_role": "danger"},
-                {"label": "Relatable", "value": 99, "color_role": "accent"},
-            ],
+            "metric_formula": line[:38].upper(),
+            "data_points": [],
             "callout_badge": tag,
         }
     # kinetic_typographic_card
@@ -577,18 +572,27 @@ def route_cutaways_for_beats(
     fps: int = 24,
 ) -> list[dict[str, Any]]:
     """
-    Guarantee 1-4 non-adjacent parametric cutaways across the episode's spoken beats.
-    Mutates beat dicts in place (setting beat['cutaway']) and returns the modified list.
+    Attach topic-relevant parametric cutaways only when a beat genuinely matches
+    archetype trigger keywords (never forcing unrelated cards onto pure comedy action).
     """
     palette = skill_plan.get("cutaway_palette") or []
+    if skill_plan.get("allow_fullscreen_explainer_cutaways") is False:
+        for beat in all_beats:
+            beat["cutaway"] = {"enabled": False}
+        return all_beats
     if not all_beats or not palette:
         return all_beats
 
-    target_count = max(1, min(4, len(all_beats) // 3 or 1))
-    # Score candidate beat indices (skip very first beat index 0 so hook stays in live action)
+    target_count = max(1, min(3, len(all_beats) // 4 or 1))
+    banned_phrases = ("10x ai idea", "morning math", "generic explainer")
     scored_beats: list[tuple[int, int, dict[str, Any]]] = []
     for idx, beat in enumerate(all_beats):
-        text_low = f"{beat.get('line_text', '')} {beat.get('reaction_tag', '')} {beat.get('action', '')}".lower()
+        # Never hide Rico silhouette hooks, snap reaction close-ups, or worm's-eye twists behind cutaway cards
+        if beat.get("beat_role") in ("silhouette_hook", "snap_cut_twist", "worms_eye_payoff"):
+            continue
+        if beat.get("camera_mode") in ("silhouette_enter", "snap_reaction_cu", "worms_eye_twist"):
+            continue
+        text_low = f"{beat.get('line_text', '')} {beat.get('reaction_tag', '')}".lower()
         words = set(re.findall(r"[a-z0-9%$]{2,}", text_low))
         best_score = 0
         best_entry = palette[idx % len(palette)]
@@ -599,16 +603,13 @@ def route_cutaways_for_beats(
             if score > best_score:
                 best_score = score
                 best_entry = entry
-        # Slight penalty for index 0 so opening frame is always the stickman room action
-        if idx == 0 and len(all_beats) > 1:
-            best_score -= 3
-        scored_beats.append((best_score, idx, best_entry))
+        if best_score >= 2:
+            scored_beats.append((best_score, idx, best_entry))
 
     scored_beats.sort(key=lambda x: (-x[0], x[1]))
     chosen_indices: list[int] = []
     chosen_map: dict[int, dict[str, Any]] = {}
     for _, idx, entry in scored_beats:
-        # Enforce non-adjacent placement
         if any(abs(idx - ci) <= 1 for ci in chosen_indices):
             continue
         chosen_indices.append(idx)
@@ -616,16 +617,14 @@ def route_cutaways_for_beats(
         if len(chosen_indices) >= target_count:
             break
 
-    # Guarantee at least 1 cutaway even for very short 2-beat tests
-    if not chosen_indices:
-        fallback_idx = 1 if len(all_beats) > 1 else 0
-        chosen_indices.append(fallback_idx)
-        chosen_map[fallback_idx] = palette[0]
-
     for idx in sorted(chosen_indices):
         beat = all_beats[idx]
         entry = chosen_map[idx]
         arch = entry.get("archetype") or "diagram_breakdown"
+        content = _build_default_cutaway_content(arch, beat, topic_text)
+        blob = json.dumps(content).lower()
+        if any(bp in blob for bp in banned_phrases):
+            continue
         enter_tr, exit_tr = ARCHETYPE_TRANSITIONS.get(arch, ("whip_pan_left", "iris_snap"))
         beat_dur_s = float(beat.get("duration_sec") or 2.8)
         dur_frames = max(36, min(96, int(round(beat_dur_s * fps * 0.85))))
@@ -637,7 +636,7 @@ def route_cutaways_for_beats(
             "enter_transition": enter_tr,
             "exit_transition": exit_tr,
             "duration_frames": dur_frames,
-            "content": _build_default_cutaway_content(arch, beat, topic_text),
+            "content": content,
             "style_tokens": entry.get("style_tokens") or DEFAULT_PALETTES[0],
         }
     return all_beats

@@ -28,7 +28,7 @@ export const RemotionRoot: React.FC = () => {
         const p = props as unknown as ExplainerProps & { durationSec?: number; width?: number; height?: number };
         const dur = Number(p.durationSec || 6);
         return {
-          durationInFrames: Math.max(24, Math.round(dur * 24)),
+          durationInFrames: Math.max(24, Math.ceil(dur * 24)),
           fps: 24,
           width: Number(p.width || 540),
           height: Number(p.height || 960),

@@ -1,16 +1,29 @@
 {
-  "style_id": "rico_2d_flipaclip_minimal",
-  "renderer_engine": "shared_remotion_canvas2d_rapier2d",
-  "note": "Clean minimalist 2D FlipaClip stickman comedy style inspired by @ricoanimations0 (zero HUD clutter, no cutaway chart cards, no duplicate speech bubbles, huge exaggerated faces, snap close-up cuts, 1-2 word pop captions).",
+  "style_id": "rico_3d_toon_stickman",
+  "renderer_engine": "three_3d_toon_swiftshader_rapier2d",
+  "note": "True Rico-style 3D cel-shaded bean-stickman comedy engine rendered on CPU via Three.js + SwiftShader WebGL + Rapier2D WASM physics. Zero pure-white void backgrounds, dark foreground silhouette framing, rubber-hose limbs, oversized oval cartoon eyes, snap reaction close-ups, and worm's-eye twist payoff.",
   "cel_shading": {
-    "background_hex": "#FFFDF7",
-    "ink_outline_hex": "#111111",
-    "head_highlight_hex": "#FFFFFF",
-    "head_mid_hex": "#FFFFFF",
-    "head_shadow_hex": "#FFFFFF",
-    "shoe_hex": "#111111",
-    "line_boil_fps": 12,
+    "banned_clear_hex": "#FFFFFF",
+    "background_hex": "#2B3A55",
+    "ink_outline_hex": "#0E1016",
+    "head_highlight_hex": "#FFF9EE",
+    "head_mid_hex": "#E2E6EE",
+    "head_shadow_hex": "#A9B5C9",
+    "silhouette_fill_hex": "#05070B",
+    "foreground_frame_hex": "#0B0F19",
+    "shoe_hex": "#1B1E28",
+    "outline_scale": 1.07,
+    "head_radius": 0.30,
     "pose_quantize_fps": 12
+  },
+  "camera_presets": {
+    "silhouette_enter": { "fov": 50, "description": "Low dramatic backlit silhouette entrance revealing into key light" },
+    "wide_stage": { "fov": 46, "description": "Full 2-character cel-shaded stage framed by dark foreground silhouettes" },
+    "ots_speaker_l": { "fov": 42, "description": "Over-the-shoulder targeting left speaker with right listener reaction" },
+    "ots_speaker_r": { "fov": 42, "description": "Over-the-shoulder targeting right speaker with left listener reaction" },
+    "snap_reaction_cu": { "fov": 32, "description": "0-frame snap cut tight onto reacting character giant eyes and mouth" },
+    "worms_eye_twist": { "fov": 96, "description": "Extreme low-angle worm's-eye (y=0.28, pitch +38deg) foreshortening legs massively" },
+    "dutch_chaos": { "fov": 70, "description": "Tilted chaos angle (+/-13deg roll) with physics shake and 2-frame hitstop" }
   },
   "overlays": {
     "cutaway_cards": false,
@@ -18,12 +31,18 @@
     "corner_reaction_badges": false,
     "duplicate_speech_bubbles": false
   },
+  "safe_zones": {
+    "caption_bottom_pct": 14.5,
+    "caption_max_bottom_pct": 21.0,
+    "subscribe_top_pct": 10.0,
+    "subscribe_duration_sec": 2.5
+  },
   "typography": {
     "font_family": "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif",
     "caption_chunk_words": 2,
     "caption_active_hex": "#FFE135",
     "caption_idle_hex": "#FFFFFF",
-    "caption_stroke_hex": "#111111",
+    "caption_stroke_hex": "#0E1016",
     "cta_labels": {
       "en": "▶ SUBSCRIBE · DAILY COMEDY",
       "hinglish": "▶ SUBSCRIBE · DAILY COMEDY",

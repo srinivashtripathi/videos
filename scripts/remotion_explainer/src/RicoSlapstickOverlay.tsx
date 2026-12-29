@@ -1,0 +1,167 @@
+import React from 'react';
+
+export interface RicoSlapstickOverlayProps {
+  vfx: string;
+  x: number;
+  y: number;
+  frame: number;
+  fps: number;
+  width: number;
+  height: number;
+}
+
+const INK = '#1A1A18';
+
+export const RicoSlapstickOverlay: React.FC<RicoSlapstickOverlayProps> = ({
+  vfx,
+  x,
+  y,
+  frame,
+  fps,
+  width,
+  height,
+}) => {
+  const kind = String(vfx || 'none').toLowerCase();
+  if (kind === 'none' || !kind) return null;
+
+  // 12fps slapstick animation on 2s
+  const f2 = Math.floor(frame / 2) * 2;
+  const t = f2 / Math.max(1, fps);
+
+  if (kind === 'brawl_dust_cloud') {
+    const pulse = 1 + Math.sin(t * 16) * 0.08;
+    const rot = Math.sin(t * 11) * 8;
+    const lobes = [
+      [-68, -22, 54],
+      [-26, -62, 62],
+      [38, -56, 56],
+      [76, -12, 50],
+      [42, 34, 52],
+      [-32, 36, 54],
+      [0, -10, 74],
+    ];
+    return (
+      <g transform={`translate(${x}, ${y}) rotate(${rot.toFixed(1)}) scale(${pulse.toFixed(3)})`}>
+        {/* Pass 1: seamless outer charcoal ink silhouette */}
+        {lobes.map(([cx, cy, r], i) => (
+          <circle
+            key={`o-${i}`}
+            cx={cx + Math.sin(t * 14 + i) * 6}
+            cy={cy + Math.cos(t * 12 + i) * 5}
+            r={r + 5}
+            fill={INK}
+          />
+        ))}
+        {/* Pass 2: smooth interior airbrushed cloud fill (zero overlapping inner lines!) */}
+        {lobes.map(([cx, cy, r], i) => (
+          <circle
+            key={`f-${i}`}
+            cx={cx + Math.sin(t * 14 + i) * 6}
+            cy={cy + Math.cos(t * 12 + i) * 5}
+            r={r}
+            fill="#EDEAD8"
+          />
+        ))}
+        {/* Ejecting D-shoe & peeking shocked eyes */}
+        <path
+          d={`M ${88 + Math.sin(t * 10) * 18} ${-70 + Math.cos(t * 12) * 12} l 26 0 c 2 -14 -24 -14 -26 0 z`}
+          fill="#262623"
+          stroke={INK}
+          strokeWidth={3.2}
+        />
+        <ellipse cx={-28} cy={-20} rx={12} ry={14} fill="#FBFBF4" stroke={INK} strokeWidth={3.0} />
+        <ellipse cx={-2} cy={-20} rx={12} ry={14} fill="#FBFBF4" stroke={INK} strokeWidth={3.0} />
+        <circle cx={-26} cy={-20} r={3.5} fill={INK} />
+        <circle cx={-4} cy={-20} r={3.5} fill={INK} />
+        {/* Impact starburst & # scribbles */}
+        <path d="M 38 -30 L 48 -46 L 52 -28 L 70 -32 L 54 -18 L 64 -2 L 46 -12 L 36 4 L 38 -14 L 22 -18 Z" fill="#FACC15" stroke={INK} strokeWidth={2.8} />
+        <text x={-62} y={24} fontSize={30} fontWeight={900} fill={INK} fontFamily="sans-serif">
+          #
+        </text>
+        <text x={18} y={38} fontSize={26} fontWeight={900} fill="#DC2626" fontFamily="sans-serif">
+          !
+        </text>
+      </g>
+    );
+  }
+
+  if (kind === 'crescent_smear') {
+    return (
+      <path
+        d={`M ${x - 86} ${y - 40} Q ${x + 12} ${y - 95} ${x + 92} ${y - 12} Q ${x + 10} ${y - 52} ${x - 86} ${y - 40} Z`}
+        fill="#F5F3E8"
+        opacity={0.78}
+        stroke={INK}
+        strokeWidth={2.6}
+      />
+    );
+  }
+
+  if (kind === 'morph_puff_rings') {
+    const r = 46 + ((t * 110) % 90);
+    const op = Math.max(0.15, 0.85 - (r - 46) / 95);
+    return (
+      <g transform={`translate(${x}, ${y})`} opacity={op}>
+        <ellipse cx={0} cy={0} rx={r} ry={r * 0.62} fill="none" stroke="#F5F3E8" strokeWidth={12} />
+        <ellipse cx={0} cy={0} rx={r} ry={r * 0.62} fill="none" stroke={INK} strokeWidth={3.2} strokeDasharray="16 10" />
+      </g>
+    );
+  }
+
+  if (kind === 'impact_stars') {
+    return (
+      <g transform={`translate(${x}, ${y - 78})`}>
+        {[0, 1, 2].map((i) => {
+          const ang = t * 5 + (i * Math.PI * 2) / 3;
+          const sx = Math.cos(ang) * 44;
+          const sy = Math.sin(ang) * 14;
+          return (
+            <polygon
+              key={i}
+              points="0,-12 4,-4 12,-4 6,2 8,10 0,5 -8,10 -6,2 -12,-4 -4,-4"
+              transform={`translate(${sx.toFixed(1)}, ${sy.toFixed(1)})`}
+              fill="#FACC15"
+              stroke={INK}
+              strokeWidth={2.4}
+            />
+          );
+        })}
+      </g>
+    );
+  }
+
+  if (kind === 'sweat_drops') {
+    return (
+      <g transform={`translate(${x + 48}, ${y - 72 + ((t * 28) % 24)})`}>
+        <path d="M 0 -16 C -10 -4, -10 8, 0 12 C 10 8, 10 -4, 0 -16 Z" fill="#60A5FA" stroke={INK} strokeWidth={2.8} />
+      </g>
+    );
+  }
+
+  if (kind === 'shock_speed_lines') {
+    const cx = width * 0.5;
+    const cy = height * 0.46;
+    return (
+      <g opacity={0.34}>
+        {Array.from({ length: 16 }).map((_, i) => {
+          const a = (i / 16) * Math.PI * 2 + (f2 % 2) * 0.08;
+          const r0 = Math.min(width, height) * 0.24;
+          const r1 = Math.max(width, height) * 0.78;
+          return (
+            <line
+              key={i}
+              x1={cx + Math.cos(a) * r0}
+              y1={cy + Math.sin(a) * r0}
+              x2={cx + Math.cos(a) * r1}
+              y2={cy + Math.sin(a) * r1}
+              stroke={INK}
+              strokeWidth={i % 2 === 0 ? 4.5 : 2.5}
+            />
+          );
+        })}
+      </g>
+    );
+  }
+
+  return null;
+};

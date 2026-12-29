@@ -55,13 +55,13 @@ on:
           - "9:16"
           - "16:9"
       scenes:
-        description: "Target scene count (default 6 for 1.5-min Shorts)"
+        description: "Target scene count (default 4 for 16-28s Rico 2.5D Shorts)"
         required: false
-        default: "6"
+        default: "4"
       duration:
-        description: "Target duration in seconds (default 90 for 1.5-min Shorts)"
+        description: "Target duration in seconds (default 22 for 16-28s Rico 2.5D Shorts)"
         required: false
-        default: "90"
+        default: "22"
       voice:
         description: "Kokoro TTS voice ID"
         required: false
@@ -172,7 +172,7 @@ jobs:
           if [ -n "${{ github.event.inputs.scenes }}" ]; then
             ARGS+=(--scenes "${{ github.event.inputs.scenes }}")
           fi
-          DUR="${{ github.event.inputs.duration || '90' }}"
+          DUR="${{ github.event.inputs.duration || '22' }}"
           ARGS+=(--duration "$DUR")
 
           OUT=$(node scripts/step_a_draft_verify.mjs "${ARGS[@]}")

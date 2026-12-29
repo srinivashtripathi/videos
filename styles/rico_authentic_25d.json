@@ -1,0 +1,132 @@
+{
+  "style_id": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "renderer_engine": "remotion_svg_canvas2d_css_dof_rapier2d",
+  "note": "95% authentic Rico Animations 2.5D hand-inked puppet comedy engine. Warm parchment/olive airbrushed gradients (zero #FFFFFF voids), perfect-freehand charcoal ink (#1A1A18), 8fps ink boil, 12fps character acting on 2s, 4-plane depth with CSS rack-focus DoF, 6 signature camera modes, slapstick brawl dust clouds, continuous bean-to-buff body morph, clean screen defaults (zero giant captions / zero subscribe pill unless opted in).",
+  "banned_clear_hex": "#FFFFFF",
+  "palettes": {
+    "outdoor_parchment": {
+      "bg_top": "#F4F2DC",
+      "bg_bottom": "#E6E2C3",
+      "ground": "#D8D3AE",
+      "horizon_accent": "#C9C29B",
+      "vignette": "rgba(26, 26, 24, 0.22)",
+      "silhouette": "#23231F"
+    },
+    "interior_olive": {
+      "bg_top": "#9B9E89",
+      "bg_bottom": "#7E826E",
+      "ground": "#6B6E5C",
+      "horizon_accent": "#B0B39E",
+      "vignette": "rgba(20, 22, 18, 0.30)",
+      "silhouette": "#1E201C"
+    },
+    "night_dread": {
+      "bg_top": "#4B525A",
+      "bg_bottom": "#2E3339",
+      "ground": "#25292E",
+      "horizon_accent": "#646D77",
+      "vignette": "rgba(10, 12, 15, 0.48)",
+      "silhouette": "#121417"
+    },
+    "gym_muted": {
+      "bg_top": "#C8C7B6",
+      "bg_bottom": "#A7A696",
+      "ground": "#8E8D7E",
+      "horizon_accent": "#D8D7C8",
+      "vignette": "rgba(26, 26, 22, 0.26)",
+      "silhouette": "#21211D"
+    }
+  },
+  "ink": {
+    "charcoal_hex": "#1A1A18",
+    "stroke_width_px": 4.2,
+    "boil_fps": 8,
+    "acting_fps": 12
+  },
+  "shading": {
+    "head_highlight_hex": "#F5F3E8",
+    "head_mid_hex": "#DCD9C9",
+    "head_shadow_hex": "#B9B5A1",
+    "silhouette_fill_hex": "#191A18"
+  },
+  "camera_modes": [
+    "wide_tiny_stage",
+    "rack_focus_prop_to_face",
+    "crowd_silhouette_ots",
+    "overhead_pov",
+    "worms_eye_looming",
+    "staring_cu_hold"
+  ],
+  "expressions": [
+    "neutral_deadpan",
+    "smug_scheming",
+    "side_eye_suspicious",
+    "happy_excited",
+    "wide_eyed_shock",
+    "dread_horror",
+    "angry_rage",
+    "crying_bawl",
+    "manic_grin",
+    "exhausted_blank",
+    "embarrassed_sweat",
+    "confused_squint",
+    "evil_looming",
+    "laugh_hard",
+    "flustered_panic",
+    "staring_soul"
+  ],
+  "body_morphs": [
+    "skinny_bean",
+    "normal_bean",
+    "absurdly_buff_upper",
+    "deflated_noodle"
+  ],
+  "slapstick_vfx": [
+    "none",
+    "brawl_dust_cloud",
+    "crescent_smear",
+    "morph_puff_rings",
+    "impact_stars",
+    "sweat_drops",
+    "shock_speed_lines"
+  ],
+  "overlays": {
+    "burn_captions": false,
+    "show_subscribe_pill": false,
+    "allow_fullscreen_explainer_cutaways": false,
+    "diegetic_watermark_opacity": 0.22,
+    "diegetic_watermark_text": "@dailyrico2d"
+  },
+  "timing": {
+    "target_duration_s": 22,
+    "min_duration_s": 16,
+    "max_duration_s": 28,
+    "max_spoken_words": 45,
+    "min_silent_beat_ratio": 0.40,
+    "fps": 24,
+    "viseme_lead_ms": 50
+  },
+  "physics": {
+    "engine": "@dimforge/rapier2d-compat",
+    "sim_hz": 120,
+    "render_fps": 24,
+    "gravity_mps2": 9.81,
+    "px_per_meter": 195
+  },
+  "supported_accessories": [
+    "chef_hat",
+    "backward_cap",
+    "baseball_cap",
+    "ponytail_bow",
+    "necktie",
+    "hoodie_collar",
+    "sunglasses",
+    "glasses",
+    "crown",
+    "laurel_wreath",
+    "suit_jacket",
+    "vr_headset",
+    "gold_chain"
+  ]
+}

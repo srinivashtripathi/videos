@@ -6,6 +6,8 @@ import { CartoonStickmanScene } from './CartoonStickmanScene';
 import { DynamicExplainerScene } from './DynamicExplainerScene';
 import { VisualBlueprint } from './dynamicVisuals';
 import { DailyComedyScene } from './DailyComedyScene';
+import { ThreeDailyStage } from './ThreeDailyStage';
+import { RicoCameraStage } from './RicoCameraStage';
 import { ComedyBlueprint } from './dailyComedyRooms';
 
 export interface WordTiming {
@@ -39,6 +41,15 @@ export interface ExplainerProps {
   physicsEvents?: any[] | null;
   prosodyFrames?: any[] | null;
   skillTokens?: Record<string, any> | null;
+  styleProfile?: string;
+  rendererBackend?: string;
+  burnCaptions?: boolean;
+  showSubscribePill?: boolean;
+  watermarkText?: string;
+  castRegistry?: Record<string, any> | null;
+  force2d?: boolean;
+  isFinalScene?: boolean;
+  lang?: string;
 }
 
 function buildActiveWordWindow(
@@ -101,6 +112,15 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   physicsEvents = null,
   prosodyFrames = null,
   skillTokens = null,
+  styleProfile = '',
+  rendererBackend = '',
+  burnCaptions = false,
+  showSubscribePill = false,
+  watermarkText = '@dailyrico2d',
+  castRegistry = null,
+  force2d = false,
+  isFinalScene = false,
+  lang = 'en',
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames, width, height } = useVideoConfig();
@@ -121,12 +141,16 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   const titleFont = isPortrait ? 23 : 28;
   const captionFont = isPortrait ? 24 : 26;
 
-  // Primary path for Rico-style 2D FlipaClip stickman comedy (clean 1-2 word pop captions, zero clutter)
-  if (comedyBlueprint && Array.isArray(comedyBlueprint.beats) && comedyBlueprint.beats.length > 0) {
-    const ricoWindow = buildActiveWordWindow(words, narration, currentTimeSec, totalDurSec, 2);
+  // Primary path: Authentic 95% Rico 2.5D hand-inked puppet comedy engine (clean-screen defaults!)
+  const resolvedStyle = String(styleProfile || (comedyBlueprint as any)?.style_profile || '');
+  const resolvedBackend = String(rendererBackend || (comedyBlueprint as any)?.renderer_backend || '');
+  if (resolvedStyle === 'rico_authentic_25d' || resolvedBackend === 'rico_25d_puppet') {
+    if (!comedyBlueprint || !Array.isArray(comedyBlueprint.beats) || comedyBlueprint.beats.length === 0) {
+      throw new Error('rico_authentic_25d requested with empty comedyBlueprint.beats — refusing silent white-void fallback.');
+    }
     return (
-      <AbsoluteFill style={{ backgroundColor: '#FFFDF7', fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif" }}>
-        <DailyComedyScene
+      <AbsoluteFill style={{ backgroundColor: '#9B9E89', fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif" }}>
+        <RicoCameraStage
           title={title}
           blueprint={comedyBlueprint}
           words={words}
@@ -135,24 +159,72 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
           durationInFrames={durationInFrames}
           width={width}
           height={height}
-          physicsFrames={physicsFrames || undefined}
           physicsEvents={physicsEvents || undefined}
           prosodyFrames={prosodyFrames || undefined}
-          skillTokens={skillTokens || comedyBlueprint.skill_tokens || undefined}
+          burnCaptions={Boolean(burnCaptions)}
+          showSubscribePill={Boolean(showSubscribePill)}
+          watermarkText={watermarkText}
+          castRegistry={castRegistry}
+          isFinalScene={Boolean(isFinalScene || comedyBlueprint.is_last_scene)}
+          lang={String(lang || comedyBlueprint.lang || 'en')}
         />
+      </AbsoluteFill>
+    );
+  }
+
+  // Secondary path for legacy Rico-style 3D cel-shaded stickman comedy (Three.js + SwiftShader WebGL)
+  if (comedyBlueprint && Array.isArray(comedyBlueprint.beats) && comedyBlueprint.beats.length > 0) {
+    const ricoWindow = buildActiveWordWindow(words, narration, currentTimeSec, totalDurSec, 2);
+    const resolvedFinal = Boolean(isFinalScene || comedyBlueprint.is_last_scene);
+    const resolvedLang = String(lang || comedyBlueprint.lang || 'en');
+    return (
+      <AbsoluteFill style={{ backgroundColor: '#2B3A55', fontFamily: "'Inter', 'Noto Sans Devanagari', 'Noto Sans', sans-serif" }}>
+        {force2d ? (
+          <DailyComedyScene
+            title={title}
+            blueprint={comedyBlueprint}
+            words={words}
+            frame={frame}
+            fps={fps}
+            durationInFrames={durationInFrames}
+            width={width}
+            height={height}
+            physicsFrames={physicsFrames || undefined}
+            physicsEvents={physicsEvents || undefined}
+            prosodyFrames={prosodyFrames || undefined}
+            skillTokens={skillTokens || comedyBlueprint.skill_tokens || undefined}
+          />
+        ) : (
+          <ThreeDailyStage
+            title={title}
+            blueprint={comedyBlueprint}
+            words={words}
+            frame={frame}
+            fps={fps}
+            durationInFrames={durationInFrames}
+            width={width}
+            height={height}
+            physicsFrames={physicsFrames || undefined}
+            physicsEvents={physicsEvents || undefined}
+            prosodyFrames={prosodyFrames || undefined}
+            isFinalScene={resolvedFinal}
+            lang={resolvedLang}
+          />
+        )}
 
         {ricoWindow.items.length > 0 ? (
           <div
             style={{
               position: 'absolute',
-              bottom: isPortrait ? Math.round(height * 0.145) : Math.round(height * 0.09),
-              left: Math.round(width * 0.05),
-              right: Math.round(width * 0.05),
+              bottom: isPortrait ? '14.5%' : '9%',
+              left: '5%',
+              right: '5%',
               display: 'flex',
               flexWrap: 'nowrap',
               justifyContent: 'center',
               alignItems: 'center',
               gap: '0 14px',
+              zIndex: 15,
             }}
           >
             {ricoWindow.items.map((item, idx) => (
@@ -164,9 +236,9 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
                   lineHeight: 1.08,
                   letterSpacing: 0.4,
                   color: item.active ? '#FFE135' : '#FFFFFF',
-                  WebkitTextStroke: '3px #111111',
+                  WebkitTextStroke: '3px #0E1016',
                   paintOrder: 'stroke fill',
-                  textShadow: '0 4px 0 #111111',
+                  textShadow: '0 4px 0 #0E1016',
                   transform: item.active ? 'scale(1.12)' : 'scale(1)',
                   display: 'inline-block',
                 }}

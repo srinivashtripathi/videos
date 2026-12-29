@@ -32,7 +32,7 @@ const SPEAKER_VOICE_MAP = {
   boss: 'am_adam',
 };
 
-const INLINE_CUE_RE = /\[(ACTION|MOOD|CAM|PROP|PAUSE):([^\]]+)\]/gi;
+const INLINE_CUE_RE = /\[(ACTION|MOOD|CAM|PROP|SILHOUETTE|PAUSE|SMEAR|PARTICLES):([^\]]+)\]/gi;
 
 function parseInlineCues(rawText) {
   const tagged_text = String(rawText || '').trim();
@@ -1152,17 +1152,17 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
     : '';
   const systemPrompt = isDailyComedy
     ? (
-      'You are an elite viral stickman comedy writer creating 90-second 9:16 YouTube Shorts about hilariously relatable daily-life moments (morning chaos, kitchen fails, commute struggles, chores, grocery shopping, work/school life). ' +
+      'You are an elite viral Rico-style 3D stickman comedy writer creating punchy 30-45 second 9:16 YouTube Shorts about hilariously relatable daily-life moments. ' +
       skillRulesBlock +
       'Produce ONLY valid JSON (no markdown code fences, no <think> blocks). ' +
-      'Write bright, punchy, physical slapstick dialogue alternating between speaker "lead" (voice am_michael) and "buddy" (voice af_bella) where funny! ' +
-      'Embed inline beat cues directly inside narration using ONLY: [ACTION:drop_bounce|scroll_drop_on_face|wave_panic|jump_shock|sprint_miss|trip_slip|smash_desk|stare_silent], [MOOD:smug|shock|panic|laugh_tears|facepalm_cringe|angry_rage|deadpan], [CAM:wide|close_left|dutch_shock|ots_right|macro_prop], [PROP:phone|coffee_mug|toast|alarm_clock|umbrella|banana|laptop], [PAUSE:0.25]. ' +
-      'Keep it clean, universally relatable, and safe for YouTube (no hate speech, slurs, or self-harm). ' +
-      'RETENTION: Scene 1 opens immediately mid-disaster or mid-confidence. Middle scenes escalate with physical chain reactions. Final scene lands the punchline + natural 1-line subscribe CTA. ' +
+      'BAN SPLITTING A SINGLE MONOLOGUE ACROSS VOICES. Write genuine rapid 2-character banter (each line 6-14 words max) strictly between speaker_id and listener_id from cast/characters.json (sam_sarcastic, maya_spouse, dev_chaotic_friend, vik_petty_rival). ' +
+      'STRICT 4-BEAT RICO COMEDY ARC: Beat 1 (beat_role="silhouette_hook") opens with [CAM:silhouette_enter] [SILHOUETTE:true] backlit silhouette reveal. Beat 2 (beat_role="banter_escalation") escalates dialogue with physical action. Beat 3 (beat_role="snap_cut_twist") does instant [CAM:snap_reaction_cu] [PAUSE:0.30] dead-air silence flipping mood to shock/dread. Beat 4 (beat_role="worms_eye_payoff") lands [CAM:worms_eye_twist] with exaggerated action and punchline + subscribe CTA. ' +
+      'Use ONLY props directly tied to this topic inside exact_props (e.g., grocery_bag_stack, orange_fruit, front_stairs, fries_tray, burger_box, alarm_clock, coffee_mug, phone, wallet, power_drill, sofa, frying_pan, salt_shaker, sandwich, hot_sauce). NEVER drop unrelated props like bananas or laptops unless the story is about them. ' +
+      'Embed inline cues inside narration using: [ACTION:carry_heavy_stack|snap_and_launch|sneak_tiptoe|slap_smash|point_roast|dramatic_sprinkle|stagger_ragdoll|jaw_drop_freeze|sprint_blur], [MOOD:smug|shock|panic|laugh_tears|side_eye|evil_scheme|deadpan], [CAM:silhouette_enter|wide_stage|ots_speaker_l|ots_speaker_r|snap_reaction_cu|worms_eye_twist|dutch_chaos], [SILHOUETTE:true], [PAUSE:0.30]. ' +
       'JSON keys required: ' +
-      `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance} describing expressive stickman characters with round cel-shaded white heads, brown shoes, and daily-life accessories), ` +
-      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, speaker: "lead"|"buddy", title (punchy 3-6 word comedic beat), narration (~${wordsPerScene} energetic spoken words with inline [ACTION]/[MOOD]/[CAM]/[PROP]/[PAUSE] tags), citations: [{claim: "relatable comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short punchy HUD badge <=22 chars like '9.81 m/s² DROP' or 'AURA: -999'"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|dolly_forward", visual_focus: "exact daily-life room, falling/bouncing prop, and stickman physical pose"}, lighting_mood: "bright warm daylight room with 3-point key light and crisp grounded shadows"}}), ` +
-      `seo ({title (relatable curiosity hook <=68 chars), description (punchy 2-line setup, comment prompt, subscribe CTA), tags (8-12 search phrases), hashtags (6-8 tiered tags including #Shorts, #StickmanComedy, #FunnyAnimation, #Relatable; NO spam), categoryId: "23"}).`
+      `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance}), ` +
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, beat_role: "silhouette_hook|banter_escalation|snap_cut_twist|worms_eye_payoff", speaker_id, listener_id, speaker (same as speaker_id), speaker_mood, listener_mood, action_choreography, camera_mode, silhouette (bool), exact_props (string[]), title (3-5 words), narration (~${wordsPerScene} spoken words with inline tags), citations: [{claim: "comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short badge <=20 chars"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type, camera_movement, visual_focus}, lighting_mood: "warm cel-shaded 3-point lighting with dark foreground silhouette framing"}}), ` +
+      `seo ({title (<=68 chars), description (2-line hook, comment prompt, subscribe CTA), tags (8-12 search phrases), hashtags (6-8 tags including #Shorts, #StickmanComedy, #Relatable; NO spam), categoryId: "23"}).`
     )
     : isSarcasm
     ? (
@@ -1479,32 +1479,54 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
       ];
 
   const picked = [];
-  for (let i = 0; i < numScenes; i++) {
-    const b = baseBeats[i % baseBeats.length];
+  const limit = Math.min(numScenes, baseBeats.length);
+  for (let i = 0; i < limit; i++) {
+    const b = baseBeats[i];
     const textForLang = normLang === 'hi'
       ? (b.hi || b.hinglish || b.en)
       : normLang === 'hinglish'
         ? (b.hinglish || b.en)
         : (b.en || b.hinglish);
     const parsed = parseInlineCues(textForLang);
-    const speaker = String(b.speaker || (i % 2 === 1 ? 'rival' : 'lead')).toLowerCase();
+    const rawSpeaker = String(b.speaker_id || b.speaker || (i % 2 === 1 ? 'maya_spouse' : 'sam_sarcastic')).toLowerCase();
+    const speakerAliases = { lead: 'sam_sarcastic', buddy: 'maya_spouse', friend: 'dev_chaotic_friend', rival: 'vik_petty_rival', boss: 'vik_petty_rival', intern: 'pip_innocent', narrator: 'narrator_roast' };
+    const speakerId = speakerAliases[rawSpeaker] || rawSpeaker;
+    const listenerId = String(b.listener_id || (speakerId === 'sam_sarcastic' ? 'maya_spouse' : 'sam_sarcastic')).toLowerCase();
+    const exactProps = Array.isArray(b.exact_props) && b.exact_props.length > 0
+      ? b.exact_props.map((p) => String(p))
+      : (b.prop ? [String(b.prop)] : [String(pack.default_prop || 'phone')]);
+    const beatRole = String(b.beat_role || (i === 0 ? 'silhouette_hook' : i === limit - 1 ? 'worms_eye_payoff' : i === limit - 2 ? 'snap_cut_twist' : 'banter_escalation'));
+    const cameraMode = String(b.camera_mode || (beatRole === 'silhouette_hook' ? 'silhouette_enter' : beatRole === 'snap_cut_twist' ? 'snap_reaction_cu' : beatRole === 'worms_eye_payoff' ? 'worms_eye_twist' : (i % 2 === 1 ? 'ots_speaker_r' : 'wide_stage')));
+    const actionChoreo = String(b.action_choreography || b.action || (beatRole === 'snap_cut_twist' ? 'jaw_drop_freeze' : 'point_roast'));
+    const silhouette = typeof b.silhouette === 'boolean' ? b.silhouette : beatRole === 'silhouette_hook';
+    const speakerMood = String(b.speaker_mood || (i % 2 === 0 ? b.mood_left : b.mood_right) || 'smug');
+    const listenerMood = String(b.listener_mood || (i % 2 === 0 ? b.mood_right : b.mood_left) || 'side_eye');
     picked.push({
       scene_id: `scene_${i + 1}`,
       scene_number: i + 1,
-      speaker,
+      beat_role: beatRole,
+      speaker_id: speakerId,
+      listener_id: listenerId,
+      speaker: speakerId,
+      speaker_mood: speakerMood,
+      listener_mood: listenerMood,
+      action_choreography: actionChoreo,
+      camera_mode: cameraMode,
+      silhouette,
       room: b.room || pack.default_room,
-      prop: b.prop || pack.default_prop,
+      prop: exactProps[0],
+      exact_props: exactProps,
       title: String(resolvedTitle).slice(0, 48),
       tagged_text: parsed.tagged_text,
       spoken_text: parsed.spoken_text,
-      display_text: normLang === 'hi' ? parsed.spoken_text : parsed.spoken_text,
+      display_text: parsed.spoken_text,
       narration: parsed.spoken_text,
       inline_cues: parsed.inline_cues,
       citations: [{ claim: 'Comedy beat', source: `${pack.display_name} Writers Room`, date_or_metric: normLang === 'hi' ? '9.81 m/s² FAIL' : 'REALITY CHECK' }],
       verification_flag: 'verified',
       review_notes: 'Seeded pack comedy script (fiction/satire — no factual claims requiring hold).',
       neutrality_status: 'not_applicable',
-      estimated_duration_sec: Math.round((durationSec / Math.max(1, numScenes)) * 10) / 10,
+      estimated_duration_sec: Math.round((durationSec / Math.max(1, limit)) * 10) / 10,
       _isComedyPackSeed: true,
     });
   }
@@ -1539,6 +1561,7 @@ async function main() {
   if (!Array.isArray(queueData.topics)) queueData.topics = [];
 
   const packId = args['niche-pack'] || config?.active_niche_pack || 'daily_life_comedy';
+  const styleProfile = String(args['style-profile'] || config?.style_profile || 'rico_authentic_25d').trim();
   const pack = loadNichePack(packId, ROOT);
   const lang = ['en', 'hi', 'hinglish'].includes(String(args.lang || 'en').toLowerCase())
     ? String(args.lang || 'en').toLowerCase()
@@ -1683,9 +1706,12 @@ async function main() {
   const createdAt = new Date().toISOString();
   const neutralityRequired = Boolean(CATEGORY_META[category]?.neutralityRequired);
 
+  const rendererBackend = styleProfile === 'rico_authentic_25d' ? 'rico_25d_puppet' : 'three_3d_toon';
   const scriptPayload = {
     video_id: videoId,
     niche_pack: pack.pack_id,
+    style_profile: styleProfile,
+    renderer_backend: rendererBackend,
     lang,
     topic,
     category,
@@ -1727,6 +1753,8 @@ async function main() {
   const metadataPayload = {
     video_id: videoId,
     niche_pack: pack.pack_id,
+    style_profile: styleProfile,
+    renderer_backend: rendererBackend,
     lang,
     topic,
     category,

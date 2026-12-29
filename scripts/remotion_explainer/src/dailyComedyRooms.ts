@@ -27,6 +27,15 @@ export interface ComedyBeat {
   left_tie?: string | null;
   right_tie?: string | null;
   display_text?: string;
+  speaker_id?: string;
+  listener_id?: string;
+  speaker_mood?: string;
+  listener_mood?: string;
+  action_choreography?: string;
+  exact_props?: string[];
+  silhouette?: boolean;
+  beat_role?: string;
+  pause_after_sec?: number;
   cutaway?: CutawaySpec | null;
 }
 
@@ -94,12 +103,12 @@ export function drawDailyRoom(
   const palettes: Record<string, { wall: string; floor: string; accent: string }> = {
     bedroom_morning: { wall: '#FFFDF7', floor: '#F3ECE0', accent: '#E2E8F0' },
     laundry_bedroom: { wall: '#FAF8FF', floor: '#EFEAF6', accent: '#DDD6FE' },
-    kitchen_chaos: { wall: '#FFFFFF', floor: '#F1F5F9', accent: '#E2E8F0' },
-    bathroom_mirror: { wall: '#F5FBFF', floor: '#E6F2FA', accent: '#BAE6FD' },
-    bus_stop_rain: { wall: '#F0F4F8', floor: '#DCE3EA', accent: '#CBD5E1' },
-    street_sidewalk: { wall: '#F8FCFF', floor: '#EBEFF3', accent: '#E0F2FE' },
-    living_room_couch: { wall: '#FFFEFA', floor: '#F4EDE2', accent: '#E5DFD3' },
-    grocery_store: { wall: '#FFFFFF', floor: '#F1F5F9', accent: '#E2E8F0' },
+    kitchen_chaos: { wall: '#FFF5E4', floor: '#E8D5BC', accent: '#D8C2A6' },
+    bathroom_mirror: { wall: '#E3F2FA', floor: '#C8DFEC', accent: '#9CCBE4' },
+    bus_stop_rain: { wall: '#D4E0EC', floor: '#94A3B8', accent: '#64748B' },
+    street_sidewalk: { wall: '#DCEBFF', floor: '#CBD5E1', accent: '#94A3B8' },
+    living_room_couch: { wall: '#F7EFE0', floor: '#DECBB2', accent: '#C6B092' },
+    grocery_store: { wall: '#EBF2F7', floor: '#D1DCE6', accent: '#94A3B8' },
     office_cubicle: { wall: '#F9FBFD', floor: '#EAEEF3', accent: '#CBD5E1' },
     elevator_interior: { wall: '#F4F6F8', floor: '#E2E6EB', accent: '#CBD5E1' },
     staircase_hall: { wall: '#FFFDF8', floor: '#F1ECE4', accent: '#E2E8F0' },
@@ -268,7 +277,7 @@ export function drawDailyRoom(
     ctx.fillStyle = INK;
     ctx.font = '900 26px "Inter", sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('10X AI IDEA', w * 0.5, h * 0.2 + 80);
+    ctx.fillText('PITCH DECK', w * 0.5, h * 0.2 + 80);
     // Clean podium
     ctx.fillStyle = pal.accent;
     ctx.fillRect(w * 0.12, floorY - 78, 68, 78);

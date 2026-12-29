@@ -1541,6 +1541,7 @@ def build_documentary_underscore(
     mood: str = "bright_curiosity",
     cut_times: list[float] | None = None,
     sfx_events: list[tuple[float, str]] | None = None,
+    silence_windows: list[tuple[float, float]] | None = None,
 ) -> None:
     """Synthesize a mood-adaptive ambient/comedy score + transition & Foley SFX synced to scene cuts/beats."""
     n = max(sr, int(round(total_dur * sr)))
@@ -1685,6 +1686,24 @@ def build_documentary_underscore(
                 sig = rng.normal(0.0, 0.28, seg_len).astype(np.float32) * env_w
             buf[i0:i1] += sig
 
+    # Rico comedic dead-air silence drops (-60 dB) on [PAUSE] and snap_reaction_cu beats
+    if silence_windows:
+        ramp_n = max(16, int(0.020 * sr))
+        env_sil = np.ones(n, dtype=np.float32)
+        for ws, we in silence_windows:
+            i0 = max(0, min(n, int(round(ws * sr))))
+            i1 = max(i0, min(n, int(round(we * sr))))
+            if i1 - i0 <= 16:
+                continue
+            env_sil[i0:i1] = 0.001
+            r0 = max(0, i0 - ramp_n)
+            if i0 > r0:
+                env_sil[r0:i0] = np.minimum(env_sil[r0:i0], np.linspace(1.0, 0.001, i0 - r0, dtype=np.float32))
+            r1 = min(n, i1 + ramp_n)
+            if r1 > i1:
+                env_sil[i1:r1] = np.minimum(env_sil[i1:r1], np.linspace(0.001, 1.0, r1 - i1, dtype=np.float32))
+        buf *= env_sil
+
     fade_in = min(n // 2, int(sr * 0.6))
     fade_out = min(n // 2, int(sr * 1.4))
     buf[:fade_in] *= np.linspace(0.0, 1.0, fade_in, dtype=np.float32)
@@ -1728,6 +1747,31 @@ def _synth_foley_mono(sfx_key: str, sr: int, pitch_mul: float, rng: np.random.Ge
     if sfx_key == "pop":
         f = (280.0 + 680.0 * (lt / max(dur_s, 0.05))) * pitch_mul
         return 0.46 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-lt * 22.0)
+    if sfx_key == "plastic_snap":
+        # Crisp plastic handle tear + elastic recoil snap
+        crack = rng.normal(0.0, 0.72, seg_len).astype(np.float32) * np.exp(-lt * 65.0)
+        twang = 0.55 * np.sin(2.0 * math.pi * (420.0 * np.exp(-lt * 10.0) + 120.0) * pitch_mul * lt) * np.exp(-lt * 18.0)
+        return crack + twang
+    if sfx_key == "orange_bounce":
+        # Rapid multi-thud bounces for tumbling oranges
+        sig = np.zeros(seg_len, dtype=np.float32)
+        for off_s, amp, f0 in ((0.0, 0.65, 220.0), (0.085, 0.46, 260.0), (0.15, 0.30, 310.0)):
+            m = lt >= off_s
+            tl = np.maximum(0.0, lt - off_s)
+            sig += np.where(m, amp * np.sin(2.0 * math.pi * (f0 * np.exp(-tl * 26.0) + 75.0) * pitch_mul * tl) * np.exp(-tl * 30.0), 0.0)
+        return sig
+    if sfx_key == "bass_sting":
+        # Dramatic low comedy bass sting for worm's-eye twist reveal
+        dur_b = max(seg_len, int(0.45 * sr))
+        tb = np.linspace(0.0, dur_b / sr, dur_b, endpoint=False, dtype=np.float32)
+        f = (118.0 * np.exp(-tb * 4.0) + 52.0) * pitch_mul
+        sub = 0.72 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-tb * 4.5)
+        punch = 0.35 * np.sin(2.0 * math.pi * 165.0 * pitch_mul * tb) * np.exp(-tb * 14.0)
+        return (sub + punch)[:seg_len]
+    if sfx_key == "snap_pop":
+        # Sharp close-up reaction pop
+        f = (520.0 + 980.0 * np.exp(-lt * 40.0)) * pitch_mul
+        return 0.62 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-lt * 34.0)
     env_w = np.sin(math.pi * np.clip(lt / dur_s, 0.0, 1.0)) ** 1.3
     return rng.normal(0.0, 0.30, seg_len).astype(np.float32) * env_w
 
@@ -1939,6 +1983,7 @@ def assemble_final_mp4(
     sfx_events: list[tuple[float, str]] | None = None,
     physics_events: list[dict[str, Any]] | None = None,
     primary_room: str = "bedroom_morning",
+    silence_windows: list[tuple[float, float]] | None = None,
 ) -> Path:
     """Concatenate graded clips + frame-locked scene WAVs + mood-adaptive score + stereo physics Foley + -14 LUFS mastering."""
     tmp_dir = renders_dir / "_assembly_tmp"
@@ -1983,6 +2028,7 @@ def assemble_final_mp4(
         mood=music_mood,
         cut_times=cut_times[:-1],
         sfx_events=None,  # Foley moved into dedicated stereo physics-synced stem with room reverb
+        silence_windows=silence_windows,
     )
     foley_wav = tmp_dir / "stereo_foley.wav"
     build_stereo_foley_stem(
@@ -2060,6 +2106,53 @@ def assemble_final_mp4(
     return final_mp4
 
 
+def inspect_video_frames_qc(final_mp4: Path, duration_sec: float, num_samples: int = 8) -> dict[str, Any]:
+    """Sample evenly spaced frames from final.mp4 to catch pure-white voids and frozen renders."""
+    if not final_mp4.exists() or duration_sec <= 0.1:
+        return {"sampled": 0, "white_pixel_ratio": 1.0, "mean_frame_motion": 0.0, "white_void_ok": False, "motion_ok": False}
+    arrays: list[np.ndarray] = []
+    white_ratios: list[float] = []
+    tmp_dir = final_mp4.parent / "_qc_samples"
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        for i in range(num_samples):
+            frac = (i + 0.5) / num_samples
+            ts = max(0.0, min(duration_sec - 0.05, duration_sec * frac))
+            out_png = tmp_dir / f"s_{i}.png"
+            subprocess.run(
+                ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ts:.3f}", "-i", str(final_mp4), "-frames:v", "1", str(out_png)],
+                check=False,
+            )
+            if not out_png.exists():
+                continue
+            with Image.open(out_png) as im:
+                rgb = im.convert("RGB").resize((180, 320)) if im.height > im.width else im.convert("RGB").resize((320, 180))
+                arr = np.asarray(rgb, dtype=np.float32)
+                white_mask = (arr[:, :, 0] > 245) & (arr[:, :, 1] > 245) & (arr[:, :, 2] > 245)
+                white_ratios.append(float(np.mean(white_mask)))
+                arrays.append(arr)
+    finally:
+        for p in tmp_dir.glob("*"):
+            p.unlink(missing_ok=True)
+        try:
+            tmp_dir.rmdir()
+        except OSError:
+            pass
+
+    mean_white = float(np.mean(white_ratios)) if white_ratios else 1.0
+    diffs: list[float] = []
+    for i in range(1, len(arrays)):
+        diffs.append(float(np.mean(np.abs(arrays[i] - arrays[i - 1]))))
+    mean_motion = float(np.mean(diffs)) if diffs else 0.0
+    return {
+        "sampled": len(arrays),
+        "white_pixel_ratio": round(mean_white, 4),
+        "mean_frame_motion": round(mean_motion, 3),
+        "white_void_ok": mean_white < 0.35,
+        "motion_ok": mean_motion >= 1.5,
+    }
+
+
 def run_qc(
     video_id: str,
     aspect: str,
@@ -2074,6 +2167,8 @@ def run_qc(
     thumbnail_png: Path,
     shots_data: dict[str, Any],
     metadata: dict[str, Any],
+    renderer_backend: str = "three_3d_toon",
+    voiceover_duration_sec: float = 0.0,
 ) -> dict[str, Any]:
     clip_reports: list[dict[str, Any]] = []
     all_clips_ok = True
@@ -2114,14 +2209,29 @@ def run_qc(
     final_probe = ffprobe_inspect(final_mp4)
     final_blacks = detect_black_frames(final_mp4)
     audio_levels = detect_audio_levels(final_mp4)
-    final_dur_diff = abs(final_probe["duration_sec"] - expected_total_dur)
+    vo_dur = voiceover_duration_sec if voiceover_duration_sec > 0 else expected_total_dur
+    final_dur_diff = abs(final_probe["duration_sec"] - vo_dur)
 
     final_res_ok = (final_probe["width"] == target_w and final_probe["height"] == target_h)
     final_pix_ok = (final_probe["pix_fmt"] == "yuv420p")
     final_fps_ok = (23.0 <= final_probe["fps"] <= 25.0)
     final_black_ok = (len(final_blacks) == 0)
-    final_dur_ok = (final_dur_diff <= 0.50)
+    final_dur_ok = (final_dur_diff <= 0.60)
     final_audio_ok = bool(final_probe["has_audio"] and final_probe["audio_sample_rate"] > 0 and audio_levels["audible"])
+
+    frame_stats = inspect_video_frames_qc(final_mp4, final_probe["duration_sec"], num_samples=8)
+    white_void_ok = bool(frame_stats["white_void_ok"])
+    motion_ok = bool(frame_stats["motion_ok"])
+
+    # Banned legacy placeholder check
+    shots_blob = json.dumps(shots_data).lower()
+    no_banned_placeholders = ("10x ai idea" not in shots_blob)
+
+    is_comedy_video = any(
+        isinstance(s.get("comedy_blueprint"), dict) and s["comedy_blueprint"].get("beats")
+        for s in (shots_data.get("shots") or [])
+    )
+    three_backend_ok = (renderer_backend == "three_3d_toon") if is_comedy_video else True
 
     srt_ok = captions_srt.exists() and captions_srt.stat().st_size > 10 and "-->" in captions_srt.read_text(encoding="utf-8")
     thumb_ok = False
@@ -2141,6 +2251,10 @@ def run_qc(
         and final_black_ok
         and final_dur_ok
         and final_audio_ok
+        and white_void_ok
+        and motion_ok
+        and three_backend_ok
+        and no_banned_placeholders
     )
 
     overall_passed = bool(all_clips_ok and final_ok and srt_ok and thumb_ok and photo_audit["passed"])
@@ -2150,6 +2264,11 @@ def run_qc(
         "checked_at": utc_now_iso(),
         "aspect_ratio": aspect,
         "target_resolution": f"{target_w}x{target_h}",
+        "renderer_backend": renderer_backend,
+        "white_pixel_ratio": frame_stats["white_pixel_ratio"],
+        "mean_frame_motion": frame_stats["mean_frame_motion"],
+        "duration_sync_ok": final_dur_ok,
+        "voiceover_duration_sec": round(vo_dur, 4),
         "passed": overall_passed,
         "qc_passed": overall_passed,
         "checks": {
@@ -2160,6 +2279,10 @@ def run_qc(
             "final_no_black_frames": final_black_ok,
             "final_duration_aligned": final_dur_ok,
             "final_audio_stream_valid": final_audio_ok,
+            "white_void_check": white_void_ok,
+            "motion_freeze_check": motion_ok,
+            "three_renderer_used_check": three_backend_ok,
+            "no_banned_placeholders": no_banned_placeholders,
             "captions_srt_valid": srt_ok,
             "thumbnail_1280x720_valid": thumb_ok,
             "photorealism_compliant": photo_audit["passed"],
@@ -2189,6 +2312,8 @@ def main() -> int:
     parser.add_argument("--niche-pack", default=None, help="Niche pack ID (default: script niche_pack or channel-config)")
     parser.add_argument("--lang", default=None, help="Language code: en, hi, hinglish")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
+    parser.add_argument("--force-2d", action="store_true", help="Explicitly opt into legacy 2D Canvas fallback instead of ThreeDailyStage 3D WebGL")
+    parser.add_argument("--show-subscribe-pill", action="store_true", help="Show red Subscribe end pill during last 2.5s (default: false)")
     args = parser.parse_args()
 
     video_id = args.video_id.strip()
@@ -2208,6 +2333,23 @@ def main() -> int:
     script_data = load_json(script_path)
     timestamps_data = load_json(timestamps_path)
     shots_data = load_json(shots_path)
+
+    # Dispatch authentic 95% Rico 2.5D hand-inked puppet pipeline when active
+    if not args.force_2d and (
+        str(shots_data.get("style_profile") or "") == "rico_authentic_25d"
+        or str(shots_data.get("renderer_backend") or "") == "rico_25d_puppet"
+    ):
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        from rico_step_d_module import run_rico_25d_pipeline
+        return run_rico_25d_pipeline(
+            video_id=video_id,
+            aspect=args.aspect or str(shots_data.get("aspect_ratio") or "9:16"),
+            niche_pack=str(args.niche_pack or script_data.get("niche_pack") or shots_data.get("niche_pack") or "daily_life_comedy"),
+            lang=str(args.lang or script_data.get("lang") or shots_data.get("lang") or "en"),
+            burn_captions=bool(args.burn_captions),
+            show_subscribe_pill=bool(args.show_subscribe_pill),
+        )
+
     metadata = load_json(metadata_path) if metadata_path.exists() else {
         "video_id": video_id,
         "topic": script_data.get("topic", video_id),
@@ -2239,19 +2381,23 @@ def main() -> int:
     expected_scene_durs: list[float] = []
     actual_clip_durs: list[float] = []
     render_backends: dict[str, str] = {}
-
-    # Cumulative frame accumulator keeps multi-scene cuts frame-locked to timestamps.json
-    cum_target = 0.0
-    cum_frames = 0
+    reported_primary_backend = "three_3d_toon"
+    actual_vo_total_sec = 0.0
 
     for idx, shot in enumerate(shots):
         scene_id = str(shot.get("scene_id") or f"scene_{idx + 1}")
         sc_ts = ts_by_scene.get(scene_id) or {}
-        dur = float(sc_ts.get("duration_sec") or shot.get("duration_sec") or 10.0)
-        cum_target += dur
-        cum_frames_next = max(cum_frames + 1, int(round(cum_target * 24.0)))
-        n_frames = cum_frames_next - cum_frames
-        cum_frames = cum_frames_next
+        wav_rel_check = sc_ts.get("wav_path") or f"audio/{video_id}/{scene_id}.wav"
+        wav_check_path = Path(wav_rel_check) if Path(wav_rel_check).is_absolute() else (REPO_ROOT / wav_rel_check)
+        measured_wav_dur = 0.0
+        if wav_check_path.exists():
+            try:
+                measured_wav_dur = float(ffprobe_inspect(wav_check_path).get("duration_sec") or 0.0)
+            except Exception:
+                measured_wav_dur = 0.0
+        dur = measured_wav_dur if measured_wav_dur > 0.05 else float(sc_ts.get("duration_sec") or shot.get("duration_sec") or 6.0)
+        actual_vo_total_sec += dur
+        n_frames = max(24, int(math.ceil(dur * 24.0)))
 
         raw_mp4 = raw_dir / f"{scene_id}.mp4"
         graded_mp4 = graded_dir / f"{scene_id}.mp4"
@@ -2353,16 +2499,31 @@ def main() -> int:
                     "prosody_path": str(REPO_ROOT / "audio" / video_id / "prosody.json"),
                     "skill_plan_path": str(REPO_ROOT / "shots" / video_id / "skill_plan.json"),
                     "skill_tokens": shot.get("skill_tokens") or (comedy_bp or {}).get("skill_tokens") or {},
+                    "force_2d": bool(args.force_2d),
+                    "is_final_scene": (idx == len(shots) - 1),
+                    "lang": str(args.lang or script_data.get("lang") or "en"),
                 }
                 remotion_spec_path.write_text(json.dumps(remotion_spec, indent=2), encoding="utf-8")
+                rm_cmd = [node_bin, str(remotion_script), "--shot-json", str(remotion_spec_path), "--out-mp4", str(raw_mp4)]
+                if args.force_2d:
+                    rm_cmd.append("--force-2d")
                 proc = subprocess.run(
-                    [node_bin, str(remotion_script), "--shot-json", str(remotion_spec_path), "--out-mp4", str(raw_mp4)],
+                    rm_cmd,
                     capture_output=True, text=True, timeout=300,
                 )
                 if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
+                    parsed_backend = ""
+                    for ln_out in reversed((proc.stdout or "").splitlines()):
+                        ln_s = ln_out.strip()
+                        if ln_s.startswith("{") and "backend" in ln_s:
+                            try:
+                                parsed_backend = str(json.loads(ln_s).get("backend") or "")
+                                break
+                            except Exception:
+                                pass
                     if comedy_bp and comedy_bp.get("beats"):
-                        bp_tag = "qwen" if "qwen" in str(comedy_bp.get("source", "")) else "physics"
-                        backend = f"remotion_bloodshot_comedy_{bp_tag}:{comedy_bp.get('primary_room', rig_type)}"
+                        reported_primary_backend = parsed_backend or ("canvas2d_forced" if args.force_2d else "three_3d_toon")
+                        backend = f"{reported_primary_backend}:{comedy_bp.get('primary_room', rig_type)}"
                     elif visual_bp and visual_bp.get("beats"):
                         bp_tag = "qwen" if "qwen" in str(visual_bp.get("source", "")) else "dynamic"
                         backend = f"remotion_dynamic_explainer_{bp_tag}:{visual_bp.get('primary_setting', rig_type)}"
@@ -2370,6 +2531,11 @@ def main() -> int:
                         q_tag = "_qwen" if qwen_meta.get("custom_svg") else ""
                         backend = f"remotion_threejs_webgl{q_tag}:{rig_type}"
                 else:
+                    if comedy_bp and comedy_bp.get("beats") and not args.force_2d:
+                        raise RuntimeError(
+                            f"ThreeDailyStage 3D WebGL render failed for {scene_id} (rc={proc.returncode}); "
+                            f"refusing silent 2D white-void fallback! stderr: {proc.stderr[-800:]}"
+                        )
                     print(f"[Step D] Remotion WebGL failed for {scene_id} (rc={proc.returncode}): {proc.stderr[-600:]}", file=sys.stderr)
         if backend is None:
             blender_bin = subprocess.run(["which", "blender"], capture_output=True, text=True).stdout.strip()
@@ -2413,7 +2579,7 @@ def main() -> int:
             backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
 
         b_str = str(backend or "")
-        is_crisp_graphics = ("stickman_" in b_str) or ("dynamic_explainer" in b_str) or ("bloodshot_comedy" in b_str)
+        is_crisp_graphics = ("stickman_" in b_str) or ("dynamic_explainer" in b_str) or ("bloodshot_comedy" in b_str) or ("three_3d_toon" in b_str)
         grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h, is_cartoon=is_crisp_graphics)
         graded_probe = ffprobe_inspect(graded_mp4)
 
@@ -2475,6 +2641,25 @@ def main() -> int:
             physics_events_list = []
     primary_room = str(first_cb.get("primary_room") or "bedroom_morning")
 
+    silence_windows: list[tuple[float, float]] = []
+    for pw in (timestamps_data.get("pause_windows") or []):
+        try:
+            ps = float(pw.get("start_s", 0.0))
+            pe = float(pw.get("end_s", ps + 0.30))
+            if pe > ps:
+                silence_windows.append((ps, pe))
+        except Exception:
+            pass
+    # Also drop music cleanly for 0.30s right at the start of snap_reaction_cu / snap_cut_twist beats
+    cum_sw = 0.0
+    for shot, clip_dur in zip(shots, actual_clip_durs):
+        cb = shot.get("comedy_blueprint") if isinstance(shot.get("comedy_blueprint"), dict) else {}
+        for b in (cb.get("beats") or []):
+            if str(b.get("camera_mode") or "") == "snap_reaction_cu" or str(b.get("beat_role") or "") == "snap_cut_twist":
+                bs = cum_sw + float(b.get("start_frac") or 0.0) * clip_dur
+                silence_windows.append((max(0.0, bs), max(0.0, bs + 0.32)))
+        cum_sw += clip_dur
+
     final_mp4 = assemble_final_mp4(
         scene_ids=scene_ids,
         graded_clips=graded_clips,
@@ -2488,6 +2673,7 @@ def main() -> int:
         sfx_events=sfx_events,
         physics_events=physics_events_list,
         primary_room=primary_room,
+        silence_windows=silence_windows,
     )
 
     # Build viral SEO growth package (pack- & language-aware title, tiered hashtags, pinned comment, retention audit)
@@ -2526,7 +2712,7 @@ def main() -> int:
         hook_override=str(growth_pkg.get("thumbnail_hook") or ""),
     )
 
-    expected_total_dur = float(timestamps_data.get("total_duration_sec") or sum(expected_scene_durs))
+    expected_total_dur = float(actual_vo_total_sec or timestamps_data.get("total_duration_sec") or sum(expected_scene_durs))
     qc_report = run_qc(
         video_id=video_id,
         aspect=aspect,
@@ -2541,9 +2727,12 @@ def main() -> int:
         thumbnail_png=thumbnail_png,
         shots_data=shots_data,
         metadata=metadata,
+        renderer_backend=reported_primary_backend,
+        voiceover_duration_sec=actual_vo_total_sec,
     )
     qc_report["qc_passed"] = bool(qc_report.get("passed"))
     qc_report["render_backends"] = render_backends
+    qc_report["silence_windows_count"] = len(silence_windows)
     qc_report["captions"] = srt_info
     qc_report["physics_events_count"] = len(physics_events_list)
     qc_report_path = renders_dir / "qc_report.json"

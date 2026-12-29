@@ -1,15 +1,25 @@
 {
   "channelName": "Daily Stickman Comedy",
+  "style_profile": "rico_authentic_25d",
   "active_niche_pack": "daily_life_comedy",
-  "mode": "daily-life-stickman-comedy",
-  "visualStyle": "bloodshot-physics-stickman-daily-comedy",
+  "mode": "rico-authentic-25d-puppet-comedy",
+  "visualStyle": "rico_authentic_25d",
   "defaultLanguage": "en",
   "defaultAspectRatio": "9:16",
-  "supportedAspectRatios": [
-    "9:16",
-    "16:9"
-  ],
+  "supportedAspectRatios": ["9:16", "16:9"],
+  "target_duration_s": 22,
+  "duration_range_s": [16, 28],
+  "burn_captions": false,
+  "show_subscribe_pill": false,
+  "allow_fullscreen_explainer_cutaways": false,
+  "diegetic_watermark": "@dailyrico2d",
   "allowedCategories": [
+    "married_life",
+    "sarcastic_real_life",
+    "friends_chaos",
+    "enemies_rivals",
+    "daily_struggles",
+    "social_awkwardness",
     "morning_chaos",
     "kitchen_fails",
     "commute_struggles",
@@ -18,52 +28,22 @@
     "work_school_life"
   ],
   "categories": {
-    "morning_chaos": {
-      "label": "Morning & Alarm Chaos",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "23"
-    },
-    "kitchen_fails": {
-      "label": "Kitchen & Cooking Fails",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "23"
-    },
-    "commute_struggles": {
-      "label": "Commute & Traffic Comedy",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "23"
-    },
-    "home_chores": {
-      "label": "Home Chores & Roommates",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "23"
-    },
-    "shopping_money": {
-      "label": "Shopping & Wallet Comedy",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "23"
-    },
-    "work_school_life": {
-      "label": "Work, School & Daily Life",
-      "neutralityRequired": false,
-      "youtubeCategoryId": "23"
-    }
+    "married_life": { "label": "Married Life Comedy", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "sarcastic_real_life": { "label": "Sarcastic Real Life", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "friends_chaos": { "label": "Friends Chaos", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "enemies_rivals": { "label": "Enemies & Petty Rivals", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "daily_struggles": { "label": "Daily Struggles", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "social_awkwardness": { "label": "Social Awkwardness", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "morning_chaos": { "label": "Morning & Alarm Chaos", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "kitchen_fails": { "label": "Kitchen & Cooking Fails", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "commute_struggles": { "label": "Commute & Traffic Comedy", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "home_chores": { "label": "Home Chores & Roommates", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "shopping_money": { "label": "Shopping & Wallet Comedy", "neutralityRequired": false, "youtubeCategoryId": "23" },
+    "work_school_life": { "label": "Work, School & Daily Life", "neutralityRequired": false, "youtubeCategoryId": "23" }
   },
   "formats": {
-    "longForm": {
-      "ratio": "16:9",
-      "resolution": "1920x1080",
-      "fps": 24,
-      "targetDurationSec": 300,
-      "sampleDurationSec": 30
-    },
-    "shorts": {
-      "ratio": "9:16",
-      "resolution": "1080x1920",
-      "fps": 24,
-      "targetDurationSec": 90,
-      "sampleDurationSec": 15
-    }
+    "longForm": { "ratio": "16:9", "resolution": "1920x1080", "fps": 24, "targetDurationSec": 180, "sampleDurationSec": 22 },
+    "shorts": { "ratio": "9:16", "resolution": "1080x1920", "fps": 24, "targetDurationSec": 22, "sampleDurationSec": 22 }
   },
   "dailySchedule": {
     "runsPerDay": 2,
@@ -72,45 +52,12 @@
     "shortsPerDay": 2,
     "rotateCategories": true
   },
-  "photorealism": {
-    "mode": "daily-life-stickman-comedy",
-    "requireMultiAngle": true,
-    "noConsecutiveDuplicateCameraAngle": true,
-    "requirePhotorealismAudit": false,
-    "disallowSyntheticAndIllustratedTerms": false,
-    "allowedCameraAngles": [
-      "wide establishing",
-      "over-the-shoulder",
-      "low-angle heroic",
-      "Dutch/high-angle overview",
-      "tracking dolly",
-      "macro/insert detail",
-      "rack-focus cutaway"
-    ],
-    "allowedLensMm": [
-      24,
-      35,
-      50,
-      85
-    ]
-  },
   "videoGeneration": {
-    "mode": "daily-life-stickman-comedy",
-    "providers": [
-      "remotion-bloodshot-physics-stickman",
-      "qwen-nim-comedy-director",
-      "media-tool-cmd"
-    ],
-    "skillsApplied": [
-      "bloodshot (acting, simulation, lighting, camera, grade)",
-      "animated-drawings (two-bone IK & FK hierarchy)",
-      "animejs (springs, anticipation, overshoot)",
-      "cartoon-stickman-sketch (22 expressions, bold ink)",
-      "krita (warm/cool depth separation)",
-      "libresprite (anticipation & smear timing)",
-      "waifu2x (crisp Lanczos/unsharp line-art upscale)"
-    ],
-    "note": "90-second 9:16 real-physics daily-life stickman comedy Shorts with line-by-line room/character/prop matching, Bloodshot acting & two-bone IK, parabolic gravity/bounce props, contact dust puffs, 3-point lighting, grounded shadows, 12-viseme lip-sync, comedy Foley SFX, -14 LUFS mastering, and viral Shorts SEO."
+    "mode": "rico-authentic-25d-puppet-comedy",
+    "providers": ["rico_25d_puppet", "qwen-nim-comedy-director"],
+    "renderer_backend": "rico_25d_puppet",
+    "video_model_used": false,
+    "claude_used": false
   },
   "growthSeo": {
     "maxTitleChars": 68,
@@ -118,16 +65,16 @@
     "maxHashtags": 8,
     "includeShortsTag": true,
     "targetLoudnessLufs": -14,
-    "enableFrame0HookBanner": true,
-    "enableRetentionProgressBar": true,
-    "enableSubscribeEndPill": true,
+    "enableFrame0HookBanner": false,
+    "enableRetentionProgressBar": false,
+    "enableSubscribeEndPill": false,
     "enablePinnedEngagementComment": true
   },
   "audio": {
     "preferredTtsProvider": "kokoro-onnx",
     "defaultVoice": "am_michael",
     "masterLufs": -14,
-    "moodAdaptiveUnderscore": true,
-    "comedyFoleySfx": true
+    "moodAdaptiveUnderscore": false,
+    "ricoSoundboardSfx": true
   }
 }

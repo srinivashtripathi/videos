@@ -1,35 +1,33 @@
 {
-  "updated_at": "2026-12-29T20:09:45.208791+00:00",
+  "counts": {
+    "ams-3d-and-cad": 1,
+    "ams-captions-and-subtitles": 6,
+    "ams-voice-and-audio": 6,
+    "anatomy": 1,
+    "animated-drawings": 6,
+    "animejs": 6,
+    "bloodshot": 6,
+    "cartoon-stickman-sketch": 6,
+    "cinematic-film": 1,
+    "embed-three-ws-avatar": 1,
+    "generate-3d-model": 1,
+    "iki-create-image": 1,
+    "iki-visual-test": 1,
+    "krita": 6,
+    "libresprite": 6,
+    "manimvox-voice": 6,
+    "papercut-hook": 6,
+    "papercut-script": 6,
+    "papercut-strategy": 6,
+    "waifu2x": 6
+  },
   "episodes_audited": [
     "smoke_upgrade_test",
     "smoke_finance_en",
     "smoke_tech_hinglish",
     "smoke_rico_2d",
-    "dl-fighting-fitted-bedsheet"
+    "verify_rico_3d",
+    "verify_rico_25d"
   ],
-  "counts": {
-    "ams-3d-and-cad": 1,
-    "ams-captions-and-subtitles": 5,
-    "ams-voice-and-audio": 5,
-    "animated-drawings": 5,
-    "animejs": 5,
-    "bloodshot": 5,
-    "cartoon-stickman-sketch": 5,
-    "krita": 5,
-    "libresprite": 5,
-    "manimvox-voice": 5,
-    "papercut-hook": 5,
-    "papercut-script": 5,
-    "papercut-strategy": 5,
-    "waifu2x": 5,
-    "cinematic-film": 1,
-    "generate-3d-model": 1,
-    "iki-create-image": 1,
-    "iki-visual-test": 1,
-    "anatomy": 1,
-    "embed-three-ws-avatar": 1,
-    "explainer-stickman-night-choice": 1,
-    "explainer-survival-scenario": 1,
-    "explainer-veritasium": 1
-  }
+  "updated_at": "2026-12-29T21:13:53.316230+00:00"
 }

@@ -45,6 +45,8 @@ ROOMS = [
     "medieval_gate",
     "observatory_hill",
     "server_room",
+    "front_door_porch",
+    "dining_table",
 ]
 
 LIGHTINGS = [
@@ -61,6 +63,17 @@ PROPS = [
     "toast",
     "coffee_mug",
     "grocery_bag",
+    "grocery_bag_stack",
+    "orange_fruit",
+    "front_stairs",
+    "fries_tray",
+    "burger_box",
+    "power_drill",
+    "sofa",
+    "frying_pan",
+    "salt_shaker",
+    "sandwich",
+    "hot_sauce",
     "umbrella",
     "alarm_clock",
     "banana",
@@ -86,6 +99,15 @@ PROPS = [
 ]
 
 ACTIONS = [
+    "carry_heavy_stack",
+    "snap_and_launch",
+    "sneak_tiptoe",
+    "slap_smash",
+    "point_roast",
+    "dramatic_sprinkle",
+    "stagger_ragdoll",
+    "jaw_drop_freeze",
+    "sprint_blur",
     "scroll_drop_on_face",
     "carry_heavy_snap",
     "trip_slip",
@@ -110,11 +132,18 @@ MOODS = [
 ]
 
 CAMERAS = [
+    "silhouette_enter",
+    "wide_stage",
+    "ots_speaker_l",
+    "ots_speaker_r",
+    "snap_reaction_cu",
+    "worms_eye_twist",
+    "dutch_chaos",
     "wide", "close_left", "dutch_shock", "close_right",
     "ots_right", "macro_prop", "ots_left", "low_heroic",
 ]
 
-SFX_LIST = ["bonk", "boing", "splash", "clang", "whoosh", "pop", "alarm", "squeak"]
+SFX_LIST = ["bonk", "boing", "splash", "clang", "whoosh", "pop", "alarm", "squeak", "plastic_snap", "orange_bounce", "bass_sting", "snap_pop"]
 
 # (keywords, room, lighting, prop, action, mood_l, mood_r, sfx, second_char, tag)
 LINE_RULES: list[tuple[list[str], str, str, str, str, str, str, str, bool, str]] = [
@@ -282,26 +311,38 @@ def build_deterministic_comedy_blueprint(
         dur_total = float(words[-1].get("end", words[-1].get("end_sec", 1.0)))
     dur_total = max(1.0, dur_total)
 
-    # Resolve cast accessories & colors from merged pack cast registry
+    # Resolve stable spatial cast placement: Sam/lead always LEFT, partner/friend/rival always RIGHT
     left_acc: list[str] = []
     right_acc: list[str] = []
     left_color: str | None = None
     right_color: str | None = None
     left_tie: str | None = None
     right_tie: str | None = None
-    scene_speaker = str(scene.get("speaker") or "lead").lower()
+    speaker_aliases = {
+        "lead": "sam_sarcastic",
+        "buddy": "maya_spouse",
+        "friend": "dev_chaotic_friend",
+        "rival": "vik_petty_rival",
+        "boss": "vik_petty_rival",
+        "intern": "pip_innocent",
+        "narrator": "narrator_roast",
+    }
+    raw_spk = str(scene.get("speaker_id") or scene.get("speaker") or "sam_sarcastic").lower()
+    scene_speaker_id = speaker_aliases.get(raw_spk, raw_spk)
+    raw_lst = str(scene.get("listener_id") or ("maya_spouse" if scene_speaker_id == "sam_sarcastic" else "sam_sarcastic")).lower()
+    scene_listener_id = speaker_aliases.get(raw_lst, raw_lst)
+    if scene_speaker_id == scene_listener_id:
+        scene_listener_id = "maya_spouse" if scene_speaker_id == "sam_sarcastic" else "sam_sarcastic"
+
+    left_char_id = "sam_sarcastic" if ("sam_sarcastic" in (scene_speaker_id, scene_listener_id)) else scene_speaker_id
+    right_char_id = scene_listener_id if left_char_id == scene_speaker_id else scene_speaker_id
+    active_side: str = "left" if scene_speaker_id == left_char_id else "right"
+
     try:
         from niche_loader import get_character_voice_profile, load_niche_pack
         p = pack_data or load_niche_pack(resolved_pack_id)
-        l_key = "sam_sarcastic" if scene_speaker in ("lead", "narrator", "sam_sarcastic") else scene_speaker
-        l_prof = get_character_voice_profile(l_key, resolved_lang, p)
-        if l_key in ("dev_chaotic_friend", "friend", "vik_petty_rival", "rival", "boss"):
-            r_key = "sam_sarcastic"
-        elif resolved_pack_id == "daily_life_comedy":
-            r_key = "maya_spouse"
-        else:
-            r_key = "vik_petty_rival"
-        r_prof = get_character_voice_profile(r_key, resolved_lang, p)
+        l_prof = get_character_voice_profile(left_char_id, resolved_lang, p)
+        r_prof = get_character_voice_profile(right_char_id, resolved_lang, p)
         left_acc = list(l_prof.get("accessories") or [])
         right_acc = list(r_prof.get("accessories") or [])
         left_color = (l_prof.get("colors") or {}).get("primary")
@@ -311,12 +352,34 @@ def build_deterministic_comedy_blueprint(
     except Exception:
         pass
 
+    # Strict prop whitelist: if scene declares exact_props, ONLY those props are allowed!
+    raw_exact_props = [str(p).strip() for p in (scene.get("exact_props") or []) if str(p).strip() in PROPS]
+    if not raw_exact_props and scene.get("prop") in PROPS:
+        raw_exact_props = [str(scene["prop"])]
+    prop_whitelist = raw_exact_props if raw_exact_props else None
+
     cues_list = list(inline_cues if inline_cues is not None else (scene.get("inline_cues") or []))
+    scene_beat_role = str(scene.get("beat_role") or "").strip().lower()
+    if not scene_beat_role:
+        if scene_idx == 0:
+            scene_beat_role = "silhouette_hook"
+        elif scene_idx == max(0, total_scenes - 1):
+            scene_beat_role = "worms_eye_payoff"
+        elif scene_idx == max(0, total_scenes - 2):
+            scene_beat_role = "snap_cut_twist"
+        else:
+            scene_beat_role = "banter_escalation"
+
+    scene_silhouette = bool(scene.get("silhouette", scene_beat_role == "silhouette_hook"))
+    scene_camera = str(scene.get("camera_mode") or "").strip()
+    scene_action = str(scene.get("action_choreography") or scene.get("action") or "").strip()
+    scene_spk_mood = str(scene.get("speaker_mood") or "").strip()
+    scene_lst_mood = str(scene.get("listener_mood") or "").strip()
 
     beats: list[dict[str, Any]] = []
     prev_cam = ""
     prev_mood = ""
-    props_in_scene: list[str] = []
+    props_in_scene: list[str] = list(prop_whitelist) if prop_whitelist else []
 
     for i, ln in enumerate(lines):
         low_l = f" {ln['text'].lower()} "
@@ -327,15 +390,36 @@ def build_deterministic_comedy_blueprint(
             scene_idx + i,
         )
 
-        # Honor explicit scene hints from niche pack seed topics when present
-        if i == 0 and scene.get("room") in ROOMS:
+        # Honor explicit scene room & strict prop whitelist
+        if scene.get("room") in ROOMS:
             room = str(scene["room"])
-        if i == 0 and scene.get("prop") in PROPS:
+        if prop_whitelist:
+            prop = prop_whitelist[min(i, len(prop_whitelist) - 1)] if i < len(prop_whitelist) else prop_whitelist[0]
+        elif scene.get("prop") in PROPS:
             prop = str(scene["prop"])
+
+        # Honor explicit scene choreography & moods (guarantee state progression across beats)
+        if scene_action in ACTIONS and i == 0:
+            action = scene_action
+        elif scene_action in ACTIONS:
+            action = scene_action
+
+        if active_side == "left":
+            if scene_spk_mood in MOODS:
+                ml = scene_spk_mood
+            if scene_lst_mood in MOODS:
+                mr = scene_lst_mood
+        else:
+            if scene_spk_mood in MOODS:
+                mr = scene_spk_mood
+            if scene_lst_mood in MOODS:
+                ml = scene_lst_mood
 
         # Apply any inline cues whose trigger timestamp falls inside this beat window
         beat_start_s = ln["start_frac"] * dur_total
         beat_end_s = ln["end_frac"] * dur_total
+        pause_after_s = 0.0
+        beat_silhouette = scene_silhouette and i == 0
         for c in cues_list:
             ct = float(c.get("trigger_time_s", -1.0))
             in_beat = (ct >= beat_start_s - 0.15 and ct <= beat_end_s + 0.15) if ct >= 0 else (i == 0)
@@ -346,30 +430,48 @@ def build_deterministic_comedy_blueprint(
             if ctype == "ACTION" and cval in ACTIONS:
                 action = cval
             elif ctype == "MOOD" and cval in MOODS:
-                ml = cval
+                if active_side == "left":
+                    ml = cval
+                else:
+                    mr = cval
             elif ctype == "PROP" and cval in PROPS:
-                prop = cval
+                if not prop_whitelist or cval in prop_whitelist:
+                    prop = cval
+            elif ctype == "SILHOUETTE":
+                beat_silhouette = cval.lower() in ("true", "1", "yes", "on")
+            elif ctype == "PAUSE":
+                try:
+                    pause_after_s = max(pause_after_s, float(cval))
+                except ValueError:
+                    pause_after_s = max(pause_after_s, 0.30)
 
-        # Ensure acting progression across beats even on the same topic
-        if i > 0 and ml == prev_mood:
-            prog = ["shock", "panic", "angry_rage", "facepalm_cringe", "exhausted", "crying_sad"]
-            ml = prog[(scene_idx + i) % len(prog)]
-        prev_mood = ml
+        # Ensure acting progression across beats (never frozen in one mood >1.5s)
+        cur_active_mood = ml if active_side == "left" else mr
+        if i > 0 and cur_active_mood == prev_mood:
+            if scene_beat_role in ("silhouette_hook", "banter_escalation"):
+                prog = ["side_eye", "smug", "confused", "deadpan"]
+            else:
+                prog = ["shock", "panic", "angry_rage", "laugh_tears"]
+            next_mood = prog[(scene_idx + i) % len(prog)]
+            if active_side == "left":
+                ml = next_mood
+            else:
+                mr = next_mood
+            cur_active_mood = next_mood
+        prev_mood = cur_active_mood
 
-        # Rotate action dynamically across setup -> physics impact -> aftermath
-        if i == 0 and action == "scroll_drop_on_face":
-            action = "sit_scroll"
-            tag = "CHILL..."
-        elif i == len(lines) - 1 and len(lines) >= 3 and action in ("sit_scroll", "scroll_drop_on_face"):
-            action = "facepalm_slump" if scene_idx % 2 else "scroll_drop_on_face"
-
-        # Guarantee non-repeating snappy Rico cadence (wide -> face close-up -> reaction shock!)
-        if i == 0 and scene_idx == 0:
-            cam = "wide"
-        elif i % 2 == 1:
-            cam = "close_right" if (two and i % 4 == 1) else "close_left"
+        # Pick Rico 3D signature camera mode per beat role, always targeting speaker (except reaction cutaway)
+        if i == 0 and scene_camera in CAMERAS:
+            cam = scene_camera
+        elif scene_beat_role == "silhouette_hook":
+            cam = "silhouette_enter" if i == 0 else ("ots_speaker_l" if active_side == "left" else "ots_speaker_r")
+        elif scene_beat_role == "snap_cut_twist":
+            cam = "snap_reaction_cu" if i == 0 else "dutch_chaos"
+        elif scene_beat_role == "worms_eye_payoff":
+            cam = "worms_eye_twist" if i == 0 else "dutch_chaos"
         else:
-            cam = CAMERAS[(scene_idx * 2 + i * 2) % len(CAMERAS)]
+            cam = ("ots_speaker_l" if active_side == "left" else "ots_speaker_r") if i % 2 == 0 else "wide_stage"
+
         for c in cues_list:
             ct = float(c.get("trigger_time_s", -1.0))
             if str(c.get("cue_type", "")).upper() == "CAM" and c.get("value") in CAMERAS:
@@ -377,17 +479,26 @@ def build_deterministic_comedy_blueprint(
                     cam = str(c["value"])
                     break
         if cam == prev_cam:
-            cam = CAMERAS[(CAMERAS.index(cam) + 1) % len(CAMERAS)]
+            cycle = ["wide_stage", "ots_speaker_l", "ots_speaker_r", "dutch_chaos", "snap_reaction_cu", "worms_eye_twist"]
+            cam = cycle[(cycle.index(cam) + 1) % len(cycle)] if cam in cycle else "wide_stage"
         prev_cam = cam
+
+        # Upgrade SFX cue for signature Rico 3D moments
+        if action in ("snap_and_launch", "carry_heavy_snap"):
+            sfx = "plastic_snap" if i == 0 else "orange_bounce"
+        elif cam == "snap_reaction_cu":
+            sfx = "snap_pop"
+        elif cam == "worms_eye_twist":
+            sfx = "bass_sting"
 
         if prop not in props_in_scene:
             props_in_scene.append(prop)
 
-        speaker = "right" if (scene_speaker in ("buddy", "rival", "friend", "vik_petty_rival", "dev_chaotic_friend") and two) or (two and i % 2 == 1) else "left"
-        gaze_target = "active_prop" if action in ("drop_bounce", "scroll_drop_on_face", "carry_heavy_snap", "chug_coffee") else ("other_speaker" if two else "active_prop")
+        gaze_target = "active_prop" if action in ("drop_bounce", "scroll_drop_on_face", "carry_heavy_stack", "snap_and_launch", "dramatic_sprinkle") else "other_speaker"
 
         beats.append({
             "beat_idx": i,
+            "beat_role": scene_beat_role,
             "line_text": ln["text"],
             "display_text": display_text if i == 0 else ln["text"],
             "start_frac": ln["start_frac"],
@@ -396,14 +507,22 @@ def build_deterministic_comedy_blueprint(
             "room": room,
             "lighting": light,
             "prop": prop,
+            "exact_props": list(prop_whitelist) if prop_whitelist else [prop],
             "props_in_scene": list(props_in_scene),
             "action": action,
+            "action_choreography": action,
             "mood_left": ml,
             "mood_right": mr,
+            "speaker_mood": ml if active_side == "left" else mr,
+            "listener_mood": mr if active_side == "left" else ml,
             "camera_mode": cam,
+            "silhouette": beat_silhouette,
+            "pause_after_sec": pause_after_s,
             "sfx": sfx,
-            "has_second_char": two or (scene_speaker in ("buddy", "rival", "friend")) or (scene_idx % 3 == 1 and i >= 1),
-            "speaker": speaker,
+            "has_second_char": True if scene_beat_role != "silhouette_hook" or i > 0 else False,
+            "speaker": active_side,
+            "speaker_id": scene_speaker_id,
+            "listener_id": scene_listener_id,
             "gaze_target": gaze_target,
             "speech_text": _punchy_snippet(ln["text"], 3) if resolved_lang != "hi" else tag,
             "reaction_tag": tag,
@@ -417,7 +536,7 @@ def build_deterministic_comedy_blueprint(
 
     tokens = dict((skill_plan or {}).get("skill_tokens") or {})
     return {
-        "source": "bloodshot_physics_comedy_director",
+        "source": "rico_3d_toon_comedy_director",
         "music_mood": "bright_comedy",
         "niche_pack": resolved_pack_id,
         "lang": resolved_lang,
@@ -584,3 +703,229 @@ def build_comedy_blueprint_with_llm(
     except Exception as exc:
         print(f"[Comedy Director] {scene.get('scene_id', 'scene')} fallback ({exc})", file=sys.stderr)
         return base
+
+
+RICO_CAMERA_MODES = [
+    "wide_tiny_stage",
+    "rack_focus_prop_to_face",
+    "crowd_silhouette_ots",
+    "overhead_pov",
+    "worms_eye_looming",
+    "staring_cu_hold",
+]
+
+RICO_EXPRESSIONS = [
+    "neutral_deadpan",
+    "smug_scheming",
+    "side_eye_suspicious",
+    "happy_excited",
+    "wide_eyed_shock",
+    "dread_horror",
+    "angry_rage",
+    "crying_bawl",
+    "manic_grin",
+    "exhausted_blank",
+    "embarrassed_sweat",
+    "confused_squint",
+    "evil_looming",
+    "laugh_hard",
+    "flustered_panic",
+    "staring_soul",
+]
+
+RICO_BODY_MORPHS = ["skinny_bean", "normal_bean", "absurdly_buff_upper", "deflated_noodle"]
+RICO_SLAPSTICK_VFX = [
+    "none",
+    "brawl_dust_cloud",
+    "crescent_smear",
+    "morph_puff_rings",
+    "impact_stars",
+    "sweat_drops",
+    "shock_speed_lines",
+]
+RICO_PALETTES = ["outdoor_parchment", "interior_olive", "night_dread", "gym_muted"]
+
+_MOOD_TO_RICO_EXPR = {
+    "deadpan": "neutral_deadpan",
+    "blank_stare": "staring_soul",
+    "smug": "smug_scheming",
+    "side_eye": "side_eye_suspicious",
+    "eyeroll": "side_eye_suspicious",
+    "focused": "neutral_deadpan",
+    "shock": "wide_eyed_shock",
+    "mind_blown": "dread_horror",
+    "panic": "flustered_panic",
+    "angry_rage": "angry_rage",
+    "crying_sad": "crying_bawl",
+    "laugh_tears": "laugh_hard",
+    "manic_grin": "manic_grin",
+    "evil_scheme": "evil_looming",
+    "exhausted": "exhausted_blank",
+    "sleepy_yawn": "exhausted_blank",
+    "facepalm_cringe": "embarrassed_sweat",
+    "confused": "confused_squint",
+    "disgusted": "confused_squint",
+    "love_hearts": "happy_excited",
+    "cool_shades": "smug_scheming",
+    "chug": "happy_excited",
+}
+
+_ROOM_TO_RICO_PALETTE = {
+    "front_door_porch": "outdoor_parchment",
+    "street_sidewalk": "outdoor_parchment",
+    "medieval_gate": "outdoor_parchment",
+    "ancient_colosseum": "outdoor_parchment",
+    "observatory_hill": "outdoor_parchment",
+    "bus_stop_rain": "night_dread",
+    "server_room": "night_dread",
+    "trading_desk": "night_dread",
+    "bedroom_morning": "interior_olive",
+    "living_room_couch": "interior_olive",
+    "dining_table": "interior_olive",
+    "kitchen_chaos": "interior_olive",
+    "coffee_shop": "interior_olive",
+    "office_cubicle": "gym_muted",
+    "grocery_store": "gym_muted",
+    "bank_counter": "gym_muted",
+    "startup_stage": "gym_muted",
+    "elevator_interior": "gym_muted",
+}
+
+_ROOM_TO_AMBIENCE = {
+    "front_door_porch": "morning_birds",
+    "street_sidewalk": "morning_birds",
+    "observatory_hill": "morning_birds",
+    "ancient_colosseum": "distant_crowd",
+    "medieval_gate": "distant_crowd",
+    "startup_stage": "distant_crowd",
+    "bus_stop_rain": "night_crickets",
+    "server_room": "room_tone",
+}
+
+
+def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
+    """Enrich and strictly validate shots_payload for the authentic Rico 2.5D puppet engine."""
+    shots_payload["style_profile"] = "rico_authentic_25d"
+    shots_payload["renderer_backend"] = "rico_25d_puppet"
+    shots_payload["allow_fullscreen_explainer_cutaways"] = False
+
+    shots = shots_payload.get("shots") or []
+    total_shots = max(1, len(shots))
+    all_beats: list[dict[str, Any]] = []
+    for si, shot in enumerate(shots):
+        cb = shot.get("comedy_blueprint")
+        if not (isinstance(cb, dict) and cb.get("beats")):
+            continue
+        room = str(cb.get("primary_room") or "living_room_couch")
+        palette = _ROOM_TO_RICO_PALETTE.get(room, "outdoor_parchment" if si % 2 == 0 else "interior_olive")
+        cb["style_profile"] = "rico_authentic_25d"
+        cb["renderer_backend"] = "rico_25d_puppet"
+        cb["palette"] = palette
+        cb["ambience_type"] = _ROOM_TO_AMBIENCE.get(room, "room_tone")
+        for bi, b in enumerate(cb["beats"]):
+            b["_shot_idx"] = si
+            b["_beat_in_shot"] = bi
+            b["_room"] = str(b.get("room") or room)
+            all_beats.append(b)
+
+    if not all_beats:
+        return shots_payload
+
+    prev_cam = ""
+    total_b = len(all_beats)
+    for gi, b in enumerate(all_beats):
+        si = int(b.pop("_shot_idx", 0))
+        b.pop("_beat_in_shot", None)
+        room = str(b.pop("_room", "living_room_couch"))
+        frac = gi / max(1, total_b - 1)
+
+        # 4-phase Rico arc camera choreography (never repeat consecutive camera modes!)
+        if gi == 0:
+            cam = "wide_tiny_stage"
+            phase = "calm_setup"
+            vfx = "none"
+            morph_l, morph_r = "normal_bean", "normal_bean"
+            dead_sil = 0.0
+        elif gi == total_b - 1:
+            cam = "staring_cu_hold"
+            phase = "staring_cu_punchline"
+            vfx = "sweat_drops"
+            morph_l, morph_r = "deflated_noodle", "normal_bean"
+            dead_sil = 0.35
+        elif gi == total_b - 2 or b.get("beat_role") == "worms_eye_payoff":
+            cam = "worms_eye_looming"
+            phase = "abrupt_chaos_twist"
+            vfx = "brawl_dust_cloud" if str(b.get("action") or "") in ("snap_and_launch", "slap_smash", "stagger_ragdoll", "carry_heavy_stack") else "morph_puff_rings"
+            morph_l, morph_r = "skinny_bean", "absurdly_buff_upper"
+            dead_sil = 0.25
+        elif gi == 1:
+            cam = "rack_focus_prop_to_face"
+            phase = "escalation_bait"
+            vfx = "none"
+            morph_l, morph_r = "normal_bean", "normal_bean"
+            dead_sil = 0.0
+        elif gi % 3 == 0:
+            cam = "overhead_pov"
+            phase = "escalation_bait"
+            vfx = "crescent_smear"
+            morph_l, morph_r = "normal_bean", "normal_bean"
+            dead_sil = 0.0
+        else:
+            cam = "crowd_silhouette_ots"
+            phase = "abrupt_chaos_twist" if frac > 0.55 else "escalation_bait"
+            vfx = "impact_stars" if frac > 0.55 else "sweat_drops"
+            morph_l, morph_r = "normal_bean", "absurdly_buff_upper" if frac > 0.6 else "normal_bean"
+            dead_sil = 0.20 if frac > 0.55 else 0.0
+
+        if cam == prev_cam:
+            cam = RICO_CAMERA_MODES[(RICO_CAMERA_MODES.index(cam) + 1) % len(RICO_CAMERA_MODES)]
+        prev_cam = cam
+
+        expr_l = _MOOD_TO_RICO_EXPR.get(str(b.get("mood_left") or "deadpan"), "neutral_deadpan")
+        expr_r = _MOOD_TO_RICO_EXPR.get(str(b.get("mood_right") or "smug"), "smug_scheming")
+        if phase == "staring_cu_punchline":
+            if b.get("speaker") == "left":
+                expr_l = "staring_soul"
+            else:
+                expr_r = "staring_soul"
+        elif phase == "abrupt_chaos_twist":
+            if b.get("speaker") == "left":
+                expr_l = "wide_eyed_shock"
+                expr_r = "evil_looming"
+            else:
+                expr_r = "evil_looming"
+                expr_l = "dread_horror"
+
+        b["rico_phase"] = phase
+        b["rico_camera_mode"] = cam
+        b["camera_mode"] = cam
+        b["palette"] = _ROOM_TO_RICO_PALETTE.get(room, "outdoor_parchment" if si == 0 else "interior_olive")
+        b["expression_left"] = expr_l if expr_l in RICO_EXPRESSIONS else "neutral_deadpan"
+        b["expression_right"] = expr_r if expr_r in RICO_EXPRESSIONS else "smug_scheming"
+        b["body_morph_left"] = morph_l if morph_l in RICO_BODY_MORPHS else "normal_bean"
+        b["body_morph_right"] = morph_r if morph_r in RICO_BODY_MORPHS else "normal_bean"
+        b["morph_target"] = morph_r if b.get("speaker") == "right" else morph_l
+        b["slapstick_vfx"] = vfx if vfx in RICO_SLAPSTICK_VFX else "none"
+        b["dead_silence_s"] = max(float(b.get("pause_after_sec") or 0.0), dead_sil)
+        # Hard guard: zero fullscreen corporate/explainer cutaway bleed in Rico 2.5D mode
+        b["cutaway"] = {"enabled": False}
+        # Rico SFX hint mapping for soundboard
+        if vfx == "brawl_dust_cloud":
+            b["sfx"] = "cartoon_brawl"
+        elif vfx == "morph_puff_rings":
+            b["sfx"] = "deflate_squeak" if "deflated" in (morph_l, morph_r) else "vine_boom"
+        elif cam == "staring_cu_hold":
+            b["sfx"] = "cricket_chirp"
+        elif cam == "worms_eye_looming":
+            b["sfx"] = "dread_horn"
+        elif vfx == "crescent_smear":
+            b["sfx"] = "whoosh_smear"
+        elif dead_sil >= 0.25:
+            b["sfx"] = "record_scratch"
+
+    first_room = str(all_beats[0].get("room") or "living_room_couch")
+    shots_payload["palette"] = _ROOM_TO_RICO_PALETTE.get(first_room, "outdoor_parchment")
+    shots_payload["ambience_type"] = _ROOM_TO_AMBIENCE.get(first_room, "morning_birds")
+    shots_payload["cutaway_count"] = 0
+    return shots_payload
+

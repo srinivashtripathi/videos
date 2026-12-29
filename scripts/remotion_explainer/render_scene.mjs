@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { bundle } from '@remotion/bundler';
@@ -7,43 +8,82 @@ import { ensureBrowser, renderMedia, selectComposition } from '@remotion/rendere
 function parseArgs(argv) {
   const args = {};
   for (let i = 0; i < argv.length; i++) {
-    if (argv[i].startsWith('--') && argv[i + 1] && !argv[i + 1].startsWith('--')) {
-      args[argv[i].slice(2)] = argv[++i];
+    if (argv[i].startsWith('--')) {
+      const key = argv[i].slice(2);
+      if (argv[i + 1] && !argv[i + 1].startsWith('--')) {
+        args[key] = argv[++i];
+      } else {
+        args[key] = true;
+      }
     }
   }
   return args;
 }
 
+function computeBundleFingerprint(remotionRoot) {
+  const hash = crypto.createHash('sha256');
+  const pkgPath = path.join(remotionRoot, 'package.json');
+  if (fs.existsSync(pkgPath)) {
+    hash.update(fs.readFileSync(pkgPath));
+  }
+  const srcDir = path.join(remotionRoot, 'src');
+  if (fs.existsSync(srcDir)) {
+    const files = fs.readdirSync(srcDir).sort();
+    for (const f of files) {
+      const fp = path.join(srcDir, f);
+      if (fs.statSync(fp).isFile()) {
+        hash.update(f);
+        hash.update(fs.readFileSync(fp));
+      }
+    }
+  }
+  return hash.digest('hex').slice(0, 16);
+}
+
+function loadOptionalJson(inlineVal, pathVal) {
+  if (inlineVal) return inlineVal;
+  if (pathVal && fs.existsSync(pathVal)) {
+    try {
+      return JSON.parse(fs.readFileSync(pathVal, 'utf8'));
+    } catch {
+      return null;
+    }
+  }
+  return null;
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
+  const scriptDir = path.dirname(new URL(import.meta.url).pathname);
+  const repoRoot = path.resolve(scriptDir, '..', '..');
   const shotPath = path.resolve(args['shot-json']);
   const outMp4 = path.resolve(args['out-mp4']);
   const shot = JSON.parse(fs.readFileSync(shotPath, 'utf8'));
 
   const bundleDir = path.resolve('/tmp/remotion_explainer_bundle');
-  if (!fs.existsSync(path.join(bundleDir, 'index.html'))) {
+  const fpFile = path.join(bundleDir, '.src_fingerprint');
+  const curFp = computeBundleFingerprint(scriptDir);
+  const cachedFp = fs.existsSync(fpFile) ? fs.readFileSync(fpFile, 'utf8').trim() : '';
+  if (!fs.existsSync(path.join(bundleDir, 'index.html')) || cachedFp !== curFp) {
+    if (fs.existsSync(bundleDir)) {
+      fs.rmSync(bundleDir, { recursive: true, force: true });
+    }
     await bundle({
-      entryPoint: path.resolve(path.dirname(new URL(import.meta.url).pathname), 'src/index.ts'),
+      entryPoint: path.resolve(scriptDir, 'src/index.ts'),
       outDir: bundleDir,
     });
+    fs.writeFileSync(fpFile, curFp, 'utf8');
   }
 
   const aspect = shot.aspect_ratio || '9:16';
   const width = aspect === '9:16' ? 540 : 960;
   const height = aspect === '9:16' ? 960 : 540;
+  const fps = 24;
+  const durationS = Number(shot.duration_sec || 6);
+  const durationInFrames = Math.max(24, Math.ceil(durationS * fps));
 
-  const loadOptionalJson = (inlineVal, pathVal) => {
-    if (inlineVal) return inlineVal;
-    if (pathVal && fs.existsSync(pathVal)) {
-      try {
-        return JSON.parse(fs.readFileSync(pathVal, 'utf8'));
-      } catch {
-        return null;
-      }
-    }
-    return null;
-  };
-
+  const channelCfg = loadOptionalJson(null, path.join(repoRoot, 'channel-config.json')) || {};
+  const castDoc = loadOptionalJson(null, path.join(repoRoot, 'cast', 'characters.json')) || {};
   const physicsTrackDoc = loadOptionalJson(shot.physics_track, shot.physics_track_path);
   const physicsEventsDoc = loadOptionalJson(shot.physics_events, shot.physics_events_path);
   const prosodyDoc = loadOptionalJson(shot.prosody, shot.prosody_path);
@@ -59,15 +99,20 @@ async function main() {
     ? shot.prosody_frames
     : prosodyDoc?.scenes?.[shot.scene_id] || null;
 
+  const force2d = Boolean(shot.force_2d || args['force-2d']);
+  const styleProfile = String(shot.style_profile || shot.comedy_blueprint?.style_profile || channelCfg.style_profile || 'rico_authentic_25d');
+  const isRico25d = Boolean(shot.comedy_blueprint?.beats?.length) && (styleProfile === 'rico_authentic_25d' || shot.renderer_backend === 'rico_25d_puppet');
+  const glMode = process.env.REMOTION_GL || 'swangle';
+
   const inputProps = {
     sceneId: shot.scene_id || 'scene_1',
-    title: shot.title || 'Documentary Scene',
-    categoryLabel: shot.category_label || 'DOCUMENTARY',
-    rigType: shot.rig_type || 'science_atom_wave',
-    keyLabels: shot.key_labels || ['KEY INSIGHT'],
-    cameraAngle: shot.camera_angle || 'wide establishing',
+    title: shot.title || 'Comedy Scene',
+    categoryLabel: shot.category_label || 'COMEDY',
+    rigType: shot.rig_type || 'stickman_comedy',
+    keyLabels: shot.key_labels || ['COMEDY'],
+    cameraAngle: shot.camera_angle || 'wide_tiny_stage',
     lensMm: Number(shot.lens_mm || 35),
-    durationSec: Number(shot.duration_sec || 6),
+    durationSec: durationInFrames / fps,
     aspectRatio: aspect,
     narration: shot.narration || '',
     citations: Array.isArray(shot.citations) ? shot.citations : [],
@@ -79,6 +124,15 @@ async function main() {
     physicsEvents: scenePhysicsEvents,
     prosodyFrames: sceneProsodyFrames,
     skillTokens: shot.skill_tokens || skillPlanDoc?.skill_tokens || null,
+    styleProfile,
+    rendererBackend: isRico25d ? 'rico_25d_puppet' : (shot.renderer_backend || 'three_3d_toon'),
+    burnCaptions: Boolean(shot.burn_captions ?? channelCfg.burn_captions ?? false),
+    showSubscribePill: Boolean(shot.show_subscribe_pill ?? channelCfg.show_subscribe_pill ?? false),
+    watermarkText: String(shot.watermark_text || channelCfg.diegetic_watermark || '@dailyrico2d'),
+    castRegistry: castDoc.characters || null,
+    force2d,
+    isFinalScene: Boolean(shot.is_final_scene || shot.comedy_blueprint?.is_last_scene),
+    lang: String(shot.lang || shot.comedy_blueprint?.lang || 'en'),
     width,
     height,
   };
@@ -93,7 +147,7 @@ async function main() {
     id: 'ExplainerScene',
     inputProps,
     browserExecutable,
-    chromiumOptions: { gl: 'angle' },
+    chromiumOptions: { gl: glMode },
   });
 
   fs.mkdirSync(path.dirname(outMp4), { recursive: true });
@@ -104,11 +158,29 @@ async function main() {
     outputLocation: outMp4,
     inputProps,
     browserExecutable,
-    chromiumOptions: { gl: 'angle' },
+    chromiumOptions: { gl: glMode },
     concurrency: 2,
   });
 
-  console.log(JSON.stringify({ rendered: outMp4, backend: 'remotion_threejs_webgl', rig_type: inputProps.rigType }));
+  const reportedBackend = isRico25d ? 'rico_25d_puppet' : (shot.comedy_blueprint?.beats?.length && !force2d ? 'three_3d_toon' : (force2d ? 'canvas2d_forced' : 'remotion_threejs_webgl'));
+  const meta = {
+    rendered: outMp4,
+    backend: reportedBackend,
+    renderer_backend: reportedBackend,
+    style_profile: styleProfile,
+    gl: glMode,
+    duration_s: Number((durationInFrames / fps).toFixed(3)),
+    duration_in_frames: durationInFrames,
+    beats_count: Array.isArray(shot.comedy_blueprint?.beats) ? shot.comedy_blueprint.beats.length : 0,
+    physics_events_count: scenePhysicsEvents.length,
+    rig_type: inputProps.rigType,
+  };
+  if (args['meta-out']) {
+    const mp = path.resolve(args['meta-out']);
+    fs.mkdirSync(path.dirname(mp), { recursive: true });
+    fs.writeFileSync(mp, JSON.stringify(meta, null, 2) + '\n', 'utf8');
+  }
+  console.log(JSON.stringify(meta));
 }
 
 main().catch((err) => {

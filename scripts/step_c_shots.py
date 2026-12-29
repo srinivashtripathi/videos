@@ -999,6 +999,15 @@ def main() -> int:
         "shots": final_shots,
     }
 
+    if all_comedy_beats:
+        try:
+            sys.path.insert(0, str(root / "scripts"))
+            from comedy_director import direct_rico_episode
+            shots_payload = direct_rico_episode(shots_payload)
+            cutaway_count = int(shots_payload.get("cutaway_count", 0))
+        except Exception as rico_exc:
+            print(f"[Step C] direct_rico_episode warning: {rico_exc}", file=sys.stderr)
+
     validate_shots_payload(shots_payload)
 
     shots_dir = root / "shots" / args.video_id
