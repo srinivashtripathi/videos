@@ -7,7 +7,7 @@
   "target_duration_sec": 90,
   "generation_source": "curated_factual_knowledge_base",
   "created_at": "2026-12-27T02:35:45.744Z",
-  "updated_at": "2026-12-27T03:46:14Z",
+  "updated_at": "2026-12-29T00:01:56Z",
   "approval_status": "pending_human_approval",
   "ready_for_upload": false,
   "published": false,
@@ -19,28 +19,47 @@
     "requires_human_review": false
   },
   "seo": {
-    "title": "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean Floor",
-    "description": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic basalt. Instead, searchlights illuminated shimmering warm springs surrounded by giant red-plumed tube worms and white clams. For the first time, science encountered a complex animal ecosystem thriving without sunlight.\n\nCategory: Scientific Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#ScientificFacts #ScienceDocumentary #Physics #Biology",
+    "title": "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean",
+    "description": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic basalt. Instead,...\n\nWhat you'll learn in 90 seconds:\n\u2022 The 1977 Galapagos Rift Discovery\n\u2022 Chemosynthesis Replaces Photosynthesis\n\u2022 Boiling Fluids Under Crushing Pressure\n\u2022 Clues to the Origin of Early Life\n\nSources & References: Woods Hole Oceanographic Institution (Corliss & Ballard, Science 1979), Woods Hole Oceanographic Institution Biology Dept, USGS Marine Chemistry, Philosophical Transactions of the Royal Society B (Lane & Martin)\n\nSubscribe for daily mind-blowing science, space, history & hidden-fact explainers!\n\n#Shorts #Explainer #ScienceFacts #Physics #MindBlown #Hydrothermal #Vents",
     "tags": [
-      "Shorts",
-      "YouTube Shorts",
-      "scientific facts",
-      "science documentary",
-      "physics",
-      "biology",
-      "research",
-      "photorealistic documentary"
+      "shorts",
+      "explainer",
+      "did you know",
+      "facts explained",
+      "mind blowing facts",
+      "science facts",
+      "physics explained",
+      "scientific discoveries",
+      "stem explainer",
+      "hydrothermal vents how life thrives without sunlight on",
+      "hydrothermal vents life",
+      "hydrothermal vents explained"
     ],
     "hashtags": [
       "#Shorts",
-      "#ScientificFacts",
-      "#ScienceDocumentary",
+      "#Explainer",
+      "#ScienceFacts",
       "#Physics",
-      "#Biology"
+      "#MindBlown",
+      "#Hydrothermal",
+      "#Vents"
     ],
-    "categoryId": "28"
+    "categoryId": "28",
+    "pinned_comment": "What everyday science mystery should we break down next? Top comment gets made into a video! \ud83d\udc47",
+    "thumbnail_hook": "HYDROTHERMAL VENTS",
+    "retention_audit": {
+      "score": 65,
+      "has_hook": true,
+      "has_rehook": false,
+      "has_cta": false,
+      "notes": [
+        "Strong curiosity-gap hook detected",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Add a brief subscribe/comment loop CTA in the final scene"
+      ]
+    }
   },
-  "title": "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean Floor",
+  "title": "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean",
   "description": "In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic basalt. Instead, searchlights illuminated shimmering warm springs surrounded by giant red-plumed tube worms and white clams. For the first time, science encountered a complex animal ecosystem thriving without sunlight.\n\nCategory: Scientific Facts\nPhotorealistic documentary script verified with primary institutional citations.\n\n#ScientificFacts #ScienceDocumentary #Physics #Biology",
   "tags": [
     "Shorts",
@@ -54,10 +73,12 @@
   ],
   "hashtags": [
     "#Shorts",
-    "#ScientificFacts",
-    "#ScienceDocumentary",
+    "#Explainer",
+    "#ScienceFacts",
     "#Physics",
-    "#Biology"
+    "#MindBlown",
+    "#Hydrothermal",
+    "#Vents"
   ],
   "categoryId": "28",
   "citations_summary": {
@@ -128,12 +149,25 @@
   "qc_summary": {
     "passed": true,
     "qc_report_path": "renders/sf-deep-ocean-hydrothermal-vents/qc_report.json",
-    "checked_at": "2026-12-27T03:46:14Z",
+    "checked_at": "2026-12-29T00:01:56Z",
     "duration_sec": 125.875,
     "aspect_ratio": "9:16",
     "resolution": "1080x1920",
     "photorealism_compliant": true,
     "black_frames_detected": 0,
     "burn_captions": false
-  }
+  },
+  "pinned_comment": "What everyday science mystery should we break down next? Top comment gets made into a video! \ud83d\udc47",
+  "retention_audit": {
+    "score": 65,
+    "has_hook": true,
+    "has_rehook": false,
+    "has_cta": false,
+    "notes": [
+      "Strong curiosity-gap hook detected",
+      "Add a mid-video twist phrase ('Here is the wild part')",
+      "Add a brief subscribe/comment loop CTA in the final scene"
+    ]
+  },
+  "music_mood": "mystery_science"
 }

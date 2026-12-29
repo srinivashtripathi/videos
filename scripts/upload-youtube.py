@@ -106,8 +106,10 @@ def extract_seo_fields(
         if isinstance(src.get("tags"), list) and src["tags"]:
             tags = [str(t).strip() for t in src["tags"] if str(t).strip()]
         hashtags = src.get("hashtags") or []
-        if isinstance(hashtags, list) and hashtags and not any(str(h) in description for h in hashtags):
-            description = f"{description}\n\n{' '.join(str(h) for h in hashtags)}".strip()
+        if isinstance(hashtags, list) and hashtags:
+            capped = [str(h).strip() for h in hashtags if str(h).strip().startswith("#")][:8]
+            if capped and not any(h in description for h in capped):
+                description = f"{description}\n\n{' '.join(capped)}".strip()
         if src.get("categoryId"):
             category_id = str(src["categoryId"])
 
@@ -116,7 +118,7 @@ def extract_seo_fields(
     if title == "Documentary Video" and metadata.get("topic"):
         title = str(metadata["topic"])
 
-    return title, description, tags, category_id
+    return title[:100], description[:4900], tags[:25], category_id
 
 
 def main() -> int:

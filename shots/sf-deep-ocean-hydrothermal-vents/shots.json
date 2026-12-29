@@ -34,6 +34,114 @@
         "THE 1977 GALAPAGOS",
         "FEB 1977; ~2,500 M DEPTH"
       ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "mystery_science",
+        "primary_setting": "quantum_lab",
+        "palette": {
+          "bgTop": "#0a1628",
+          "bgBottom": "#0f2e42",
+          "accent": "#2dd4bf",
+          "secondary": "#38bdf8",
+          "highlight": "#fde047",
+          "ink": "#f0fdfa"
+        },
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 6,
+        "hook_banner": "THE 1977 GALAPAGOS RIFT",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "In February 1977, marine geologists diving aboard the submersible",
+            "start_frac": 0.0,
+            "end_frac": 0.257,
+            "setting": "quantum_lab",
+            "palette": {
+              "bgTop": "#0a1628",
+              "bgBottom": "#0f2e42",
+              "accent": "#2dd4bf",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#f0fdfa"
+            },
+            "hero_icon": "wave_spectrum",
+            "vfx": "floating_formulas",
+            "camera_mode": "wide",
+            "transition": "whip_pan",
+            "headline_tag": "FEBRUARY 1977 MARINE",
+            "stat_callout": "1977",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "Alvin 2,500 meters down along the Galapagos Rift expected",
+            "start_frac": 0.257,
+            "end_frac": 0.483,
+            "setting": "tech_datacenter",
+            "palette": {
+              "bgTop": "#060d1f",
+              "bgBottom": "#0c2340",
+              "accent": "#22d3ee",
+              "secondary": "#6366f1",
+              "highlight": "#fde047",
+              "ink": "#ecfeff"
+            },
+            "hero_icon": "cell_divide",
+            "vfx": "glow_rays",
+            "camera_mode": "pan_rl",
+            "transition": "zoom_through",
+            "headline_tag": "ALVIN 2500 METERS",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "barren volcanic basalt. Instead, searchlights illuminated shimmering warm springs",
+            "start_frac": 0.483,
+            "end_frac": 0.782,
+            "setting": "ocean_surface",
+            "palette": {
+              "bgTop": "#0ea5e9",
+              "bgBottom": "#0369a1",
+              "accent": "#fde047",
+              "secondary": "#7dd3fc",
+              "highlight": "#ffffff",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "compass",
+            "vfx": "bubbles",
+            "camera_mode": "high_overview",
+            "transition": "flash_cut",
+            "headline_tag": "BARREN VOLCANIC BASALT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "surrounded by giant red-plumed tube worms and white clams.",
+            "start_frac": 0.782,
+            "end_frac": 1.0,
+            "setting": "microscopic_cell",
+            "palette": {
+              "bgTop": "#04221d",
+              "bgBottom": "#0b453b",
+              "accent": "#34d399",
+              "secondary": "#a7f3d0",
+              "highlight": "#fde047",
+              "ink": "#ecfdf5"
+            },
+            "hero_icon": "cell_divide",
+            "vfx": "bubbles",
+            "camera_mode": "push_zoom",
+            "transition": "iris_pop",
+            "headline_tag": "SURROUNDED GIANT RED",
+            "stat_callout": "FEB 1977; ~2,500 M D",
+            "custom_svg": ""
+          }
+        ]
+      },
       "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: The 1977 Galapagos Rift Discovery \u2014 Feb 1977; ~2,500 m depth \u2014 In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic . Setting: working physics laboratory bench with brushed stainless steel optical rails, quartz prisms, and worn calibration dials, grounded in visual context of The 1977 Galapagos Rift Discovery \u2014 Feb 1977; ~2,500 m depth \u2014 In February 1977, marine geologists diving aboard the submersible Alvin 2,500 meters down along the Galapagos Rift expected barren volcanic. Subjects: Marine Geochemist wearing Field jacket over laboratory coveralls, holding rock core (Scientist in her thirties with dark pulled-back hair and keen gaze, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips); Submersible Pilot wearing Navy jumpsuit with woven mission emblem (Experienced pilot in his forties examining sonar telemetry, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: crisp directional laboratory task lighting catching faint glass reflections and suspended dust particles, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
       "negative_constraints": [
         "synthetic glossy surfaces",
@@ -68,6 +176,92 @@
         "CHEMOSYNTHESIS REPLACES PH",
         "H2S CHEMOSYNTHESIS"
       ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "mystery_science",
+        "primary_setting": "solar_system",
+        "palette": {
+          "bgTop": "#080d24",
+          "bgBottom": "#162447",
+          "accent": "#fbbf24",
+          "secondary": "#38bdf8",
+          "highlight": "#fef08a",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "At the surface, plants capture solar photons to convert carbon dioxide into sugars.",
+            "start_frac": 0.0,
+            "end_frac": 0.231,
+            "setting": "solar_system",
+            "palette": {
+              "bgTop": "#080d24",
+              "bgBottom": "#162447",
+              "accent": "#fbbf24",
+              "secondary": "#38bdf8",
+              "highlight": "#fef08a",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "saturn_planet",
+            "vfx": "glow_rays",
+            "camera_mode": "pan_lr",
+            "transition": "zoom_through",
+            "headline_tag": "SURFACE PLANTS CAPTURE",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "On the dark seabed, specialized microbes oxidize hydrogen sulfide dissolved in vent plumes to drive carbon fixation.",
+            "start_frac": 0.269,
+            "end_frac": 0.614,
+            "setting": "microscopic_cell",
+            "palette": {
+              "bgTop": "#04221d",
+              "bgBottom": "#0b453b",
+              "accent": "#34d399",
+              "secondary": "#a7f3d0",
+              "highlight": "#fde047",
+              "ink": "#ecfdf5"
+            },
+            "hero_icon": "cell_divide",
+            "vfx": "bubbles",
+            "camera_mode": "low_heroic",
+            "transition": "flash_cut",
+            "headline_tag": "DARK SEABED",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "This process, called chemosynthesis, converts toxic volcanic gases into the foundational food web of the abyss.",
+            "start_frac": 0.666,
+            "end_frac": 1.0,
+            "setting": "microscopic_cell",
+            "palette": {
+              "bgTop": "#04221d",
+              "bgBottom": "#0b453b",
+              "accent": "#34d399",
+              "secondary": "#a7f3d0",
+              "highlight": "#fde047",
+              "ink": "#ecfdf5"
+            },
+            "hero_icon": "pyramid",
+            "vfx": "bubbles",
+            "camera_mode": "wide",
+            "transition": "iris_pop",
+            "headline_tag": "PROCESS CALLED",
+            "stat_callout": "H2S CHEMOSYNTHESIS",
+            "custom_svg": ""
+          }
+        ]
+      },
       "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Chemosynthesis Replaces Photosynthesis \u2014 H2S chemosynthesis \u2014 At the surface, plants capture solar photons to convert carbon dioxide into sugars. Setting: high-desert geological research station with stratified sandstone cliffs, brass inclinometers, and canvas gear bags, grounded in visual context of Chemosynthesis Replaces Photosynthesis \u2014 H2S chemosynthesis \u2014 At the surface, plants capture solar photons to convert carbon dioxide into sugars. Subjects: Submersible Pilot wearing Navy jumpsuit with woven mission emblem (Experienced pilot in his forties examining sonar telemetry, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook). Lighting & atmosphere: sharp collimated beam light cutting through subtle atmospheric vapor against matte charcoal surfaces, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
       "negative_constraints": [
         "synthetic glossy surfaces",
@@ -109,6 +303,114 @@
         "BOILING FLUIDS UNDER",
         "~250 ATM; >380 C LIQUID"
       ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "mystery_science",
+        "primary_setting": "ocean_surface",
+        "palette": {
+          "bgTop": "#0ea5e9",
+          "bgBottom": "#0369a1",
+          "accent": "#fde047",
+          "secondary": "#7dd3fc",
+          "highlight": "#ffffff",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "At sea level, water boils into steam at",
+            "start_frac": 0.0,
+            "end_frac": 0.203,
+            "setting": "ocean_surface",
+            "palette": {
+              "bgTop": "#0ea5e9",
+              "bgBottom": "#0369a1",
+              "accent": "#fde047",
+              "secondary": "#7dd3fc",
+              "highlight": "#ffffff",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "compass",
+            "vfx": "bubbles",
+            "camera_mode": "dutch_shock",
+            "transition": "flash_cut",
+            "headline_tag": "SEA LEVEL WATER",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "100 degrees Celsius. Two and a half kilometers",
+            "start_frac": 0.203,
+            "end_frac": 0.43,
+            "setting": "volcano_magma",
+            "palette": {
+              "bgTop": "#1c0a0a",
+              "bgBottom": "#5c1608",
+              "accent": "#fb923c",
+              "secondary": "#ef4444",
+              "highlight": "#fde047",
+              "ink": "#fff7ed"
+            },
+            "hero_icon": "volcano",
+            "vfx": "heat_waves",
+            "camera_mode": "macro_insert",
+            "transition": "iris_pop",
+            "headline_tag": "100 DEGREES CELSIUS",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "underwater, roughly 250 atmospheres of pressure raises the",
+            "start_frac": 0.43,
+            "end_frac": 0.795,
+            "setting": "ocean_surface",
+            "palette": {
+              "bgTop": "#0ea5e9",
+              "bgBottom": "#0369a1",
+              "accent": "#fde047",
+              "secondary": "#7dd3fc",
+              "highlight": "#ffffff",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "compass",
+            "vfx": "bubbles",
+            "camera_mode": "pan_lr",
+            "transition": "slide_wipe",
+            "headline_tag": "UNDERWATER ROUGHLY 250",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "boiling point past 400 degrees Celsius.",
+            "start_frac": 0.795,
+            "end_frac": 1.0,
+            "setting": "volcano_magma",
+            "palette": {
+              "bgTop": "#1c0a0a",
+              "bgBottom": "#5c1608",
+              "accent": "#fb923c",
+              "secondary": "#ef4444",
+              "highlight": "#fde047",
+              "ink": "#fff7ed"
+            },
+            "hero_icon": "volcano",
+            "vfx": "heat_waves",
+            "camera_mode": "low_heroic",
+            "transition": "whip_pan",
+            "headline_tag": "BOILING POINT PAST",
+            "stat_callout": "~250 ATM; >380 C LIQ",
+            "custom_svg": ""
+          }
+        ]
+      },
       "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Boiling Fluids Under Crushing Pressure \u2014 ~250 atm; >380 C liquid \u2014 At sea level, water boils into steam at 100 degrees Celsius. Setting: clean glass-walled microbiology preparation bench with borosilicate flasks, copper piping, and slate countertops, grounded in visual context of Boiling Fluids Under Crushing Pressure \u2014 ~250 atm; >380 C liquid \u2014 At sea level, water boils into steam at 100 degrees Celsius. Subjects: Marine Geochemist wearing Field jacket over laboratory coveralls, holding rock core (Scientist in her thirties with dark pulled-back hair and keen gaze, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table); Submersible Pilot wearing Navy jumpsuit with woven mission emblem (Experienced pilot in his forties examining sonar telemetry, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: natural desert morning sunlight revealing mineral grain and weathered instrument housing, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
       "negative_constraints": [
         "synthetic glossy surfaces",
@@ -143,6 +445,114 @@
         "CLUES TO THE",
         "PH 9-11 ALKALINE PORE GR"
       ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "mystery_science",
+        "primary_setting": "quantum_lab",
+        "palette": {
+          "bgTop": "#0a1628",
+          "bgBottom": "#0f2e42",
+          "accent": "#2dd4bf",
+          "secondary": "#38bdf8",
+          "highlight": "#fde047",
+          "ink": "#f0fdfa"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Alkaline hydrothermal vents create natural proton gradients across thin porous",
+            "start_frac": 0.0,
+            "end_frac": 0.236,
+            "setting": "quantum_lab",
+            "palette": {
+              "bgTop": "#0a1628",
+              "bgBottom": "#0f2e42",
+              "accent": "#2dd4bf",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#f0fdfa"
+            },
+            "hero_icon": "atom",
+            "vfx": "floating_formulas",
+            "camera_mode": "high_overview",
+            "transition": "iris_pop",
+            "headline_tag": "ALKALINE HYDROTHERMAL",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "mineral membranes\u2014remarkably similar to how all living cells generate ATP",
+            "start_frac": 0.236,
+            "end_frac": 0.445,
+            "setting": "dna_helix_bio",
+            "palette": {
+              "bgTop": "#0b1930",
+              "bgBottom": "#17375e",
+              "accent": "#34d399",
+              "secondary": "#60a5fa",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "dna",
+            "vfx": "bubbles",
+            "camera_mode": "push_zoom",
+            "transition": "slide_wipe",
+            "headline_tag": "MINERAL MEMBRANES",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "energy. Many origin-of-life biochemists propose that early prebiotic chemistry began",
+            "start_frac": 0.445,
+            "end_frac": 0.691,
+            "setting": "quantum_lab",
+            "palette": {
+              "bgTop": "#0a1628",
+              "bgBottom": "#0f2e42",
+              "accent": "#2dd4bf",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#f0fdfa"
+            },
+            "hero_icon": "wave_spectrum",
+            "vfx": "floating_formulas",
+            "camera_mode": "dutch_shock",
+            "transition": "whip_pan",
+            "headline_tag": "ENERGY MANY ORIGIN",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "inside warm mineral pores protected from harsh ultraviolet radiation.",
+            "start_frac": 0.691,
+            "end_frac": 1.0,
+            "setting": "tech_datacenter",
+            "palette": {
+              "bgTop": "#060d1f",
+              "bgBottom": "#0c2340",
+              "accent": "#22d3ee",
+              "secondary": "#6366f1",
+              "highlight": "#fde047",
+              "ink": "#ecfeff"
+            },
+            "hero_icon": "sound_wave",
+            "vfx": "glow_rays",
+            "camera_mode": "macro_insert",
+            "transition": "zoom_through",
+            "headline_tag": "WARM MINERAL PORES",
+            "stat_callout": "PH 9-11 ALKALINE POR",
+            "custom_svg": ""
+          }
+        ]
+      },
       "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Clues to the Origin of Early Life \u2014 pH 9-11 alkaline pore gradients (2012) \u2014 Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes\u2014remarkably similar to how all living cells . Setting: observatory instrument workshop with copper-wound electromagnet coils, oiled steel lathes, and handwritten chalkboards, grounded in visual context of Clues to the Origin of Early Life \u2014 pH 9-11 alkaline pore gradients (2012) \u2014 Alkaline hydrothermal vents create natural proton gradients across thin porous mineral membranes\u2014remarkably similar to how all living cells. Subjects: Submersible Pilot wearing Navy jumpsuit with woven mission emblem (Experienced pilot in his forties examining sonar telemetry, natural skin pores, candid expression, adjusting an anodized brass micrometer screw with steady ungloved fingertips). Lighting & atmosphere: crisp directional laboratory task lighting catching faint glass reflections and suspended dust particles, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
       "negative_constraints": [
         "synthetic glossy surfaces",
@@ -184,6 +594,114 @@
         "BLUEPRINT FOR EXPLORING",
         "2017 CASSINI FINDING"
       ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "mystery_science",
+        "primary_setting": "deep_ocean_abyss",
+        "palette": {
+          "bgTop": "#031326",
+          "bgBottom": "#073452",
+          "accent": "#22d3ee",
+          "secondary": "#f97316",
+          "highlight": "#fde047",
+          "ink": "#ecfeff"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 4,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Hydrothermal vents transformed astrobiology by expanding the habitable zone",
+            "start_frac": 0.0,
+            "end_frac": 0.276,
+            "setting": "deep_ocean_abyss",
+            "palette": {
+              "bgTop": "#031326",
+              "bgBottom": "#073452",
+              "accent": "#22d3ee",
+              "secondary": "#f97316",
+              "highlight": "#fde047",
+              "ink": "#ecfeff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "bubbles",
+            "camera_mode": "wide",
+            "transition": "slide_wipe",
+            "headline_tag": "HYDROTHERMAL VENTS",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "beyond sunlit planetary surfaces. Jupiter\u2019s moon Europa and Saturn\u2019s",
+            "start_frac": 0.276,
+            "end_frac": 0.574,
+            "setting": "solar_system",
+            "palette": {
+              "bgTop": "#080d24",
+              "bgBottom": "#162447",
+              "accent": "#fbbf24",
+              "secondary": "#38bdf8",
+              "highlight": "#fef08a",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "saturn_planet",
+            "vfx": "glow_rays",
+            "camera_mode": "pan_rl",
+            "transition": "whip_pan",
+            "headline_tag": "BEYOND SUNLIT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "moon Enceladus both harbor global liquid water oceans beneath",
+            "start_frac": 0.574,
+            "end_frac": 0.835,
+            "setting": "solar_system",
+            "palette": {
+              "bgTop": "#080d24",
+              "bgBottom": "#162447",
+              "accent": "#fbbf24",
+              "secondary": "#38bdf8",
+              "highlight": "#fef08a",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "earth_globe",
+            "vfx": "glow_rays",
+            "camera_mode": "high_overview",
+            "transition": "zoom_through",
+            "headline_tag": "MOON ENCELADUS BOTH",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "thick ice shells warmed by tidal flexing.",
+            "start_frac": 0.835,
+            "end_frac": 1.0,
+            "setting": "arctic_glacier",
+            "palette": {
+              "bgTop": "#0c2d48",
+              "bgBottom": "#2e8bc0",
+              "accent": "#bae6fd",
+              "secondary": "#38bdf8",
+              "highlight": "#ffffff",
+              "ink": "#f0f9ff"
+            },
+            "hero_icon": "snowflake",
+            "vfx": "snow",
+            "camera_mode": "push_zoom",
+            "transition": "flash_cut",
+            "headline_tag": "THICK ICE SHELLS",
+            "stat_callout": "2017 CASSINI FINDING",
+            "custom_svg": ""
+          }
+        ]
+      },
       "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: A Blueprint for Exploring Ocean Worlds \u2014 2017 Cassini finding \u2014 Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit planetary surfaces. Setting: working physics laboratory bench with brushed stainless steel optical rails, quartz prisms, and worn calibration dials, grounded in visual context of A Blueprint for Exploring Ocean Worlds \u2014 2017 Cassini finding \u2014 Hydrothermal vents transformed astrobiology by expanding the habitable zone beyond sunlit planetary surfaces. Subjects: Marine Geochemist wearing Field jacket over laboratory coveralls, holding rock core (Scientist in her thirties with dark pulled-back hair and keen gaze, natural skin pores, candid expression, recording instrument readings in a grease-smudged bound laboratory logbook); Submersible Pilot wearing Navy jumpsuit with woven mission emblem (Experienced pilot in his forties examining sonar telemetry, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: sharp collimated beam light cutting through subtle atmospheric vapor against matte charcoal surfaces, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
       "negative_constraints": [
         "synthetic glossy surfaces",
@@ -218,6 +736,114 @@
         "PROTECTING DEEP SEA",
         "1994 UNCLOS / UN ISA FRA"
       ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "mystery_science",
+        "primary_setting": "ocean_surface",
+        "palette": {
+          "bgTop": "#0ea5e9",
+          "bgBottom": "#0369a1",
+          "accent": "#fde047",
+          "secondary": "#7dd3fc",
+          "highlight": "#ffffff",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 5,
+        "total_scenes": 6,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Under the 1994 United Nations Law of the Sea framework,",
+            "start_frac": 0.0,
+            "end_frac": 0.195,
+            "setting": "ocean_surface",
+            "palette": {
+              "bgTop": "#0ea5e9",
+              "bgBottom": "#0369a1",
+              "accent": "#fde047",
+              "secondary": "#7dd3fc",
+              "highlight": "#ffffff",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "compass",
+            "vfx": "bubbles",
+            "camera_mode": "pan_lr",
+            "transition": "whip_pan",
+            "headline_tag": "UNDER 1994 UNITED",
+            "stat_callout": "1994",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "commercial deep-sea mining surveys around inactive polymetal sulfide vent fields",
+            "start_frac": 0.224,
+            "end_frac": 0.455,
+            "setting": "deep_ocean_abyss",
+            "palette": {
+              "bgTop": "#031326",
+              "bgBottom": "#073452",
+              "accent": "#22d3ee",
+              "secondary": "#f97316",
+              "highlight": "#fde047",
+              "ink": "#ecfeff"
+            },
+            "hero_icon": "submarine",
+            "vfx": "bubbles",
+            "camera_mode": "low_heroic",
+            "transition": "zoom_through",
+            "headline_tag": "COMMERCIAL DEEP SEA",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "face strict environmental scrutiny. Marine ecologists warn that slow-growing vent",
+            "start_frac": 0.455,
+            "end_frac": 0.76,
+            "setting": "aerospace_runway",
+            "palette": {
+              "bgTop": "#0f2042",
+              "bgBottom": "#3b82b6",
+              "accent": "#f97316",
+              "secondary": "#7dd3fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "airplane_wing",
+            "vfx": "speed_lines",
+            "camera_mode": "wide",
+            "transition": "flash_cut",
+            "headline_tag": "FACE STRICT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "communities recover poorly from sediment plumes and habitat scraping.",
+            "start_frac": 0.76,
+            "end_frac": 1.0,
+            "setting": "ocean_surface",
+            "palette": {
+              "bgTop": "#0ea5e9",
+              "bgBottom": "#0369a1",
+              "accent": "#fde047",
+              "secondary": "#7dd3fc",
+              "highlight": "#ffffff",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "compass",
+            "vfx": "bubbles",
+            "camera_mode": "pan_rl",
+            "transition": "iris_pop",
+            "headline_tag": "COMMUNITIES RECOVER",
+            "stat_callout": "1994 UNCLOS / UN ISA",
+            "custom_svg": ""
+          }
+        ]
+      },
       "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Protecting Deep Sea Mineral Ecosystems \u2014 1994 UNCLOS / UN ISA framework \u2014 Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields fac. Setting: high-desert geological research station with stratified sandstone cliffs, brass inclinometers, and canvas gear bags, grounded in visual context of Protecting Deep Sea Mineral Ecosystems \u2014 1994 UNCLOS / UN ISA framework \u2014 Under the 1994 United Nations Law of the Sea framework, commercial deep-sea mining surveys around inactive polymetal sulfide vent fields fac. Subjects: Submersible Pilot wearing Navy jumpsuit with woven mission emblem (Experienced pilot in his forties examining sonar telemetry, natural skin pores, candid expression, inspecting refracted light across a beveled quartz prism on a dampened optical table). Lighting & atmosphere: natural desert morning sunlight revealing mineral grain and weathered instrument housing, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
       "negative_constraints": [
         "synthetic glossy surfaces",

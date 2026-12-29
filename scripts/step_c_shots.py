@@ -775,6 +775,21 @@ def finalize_shots(
 
         rig_type, key_labels = infer_3d_rig_and_labels(sc, category)
 
+        visual_blueprint: dict[str, Any] = {}
+        try:
+            sys.path.insert(0, str(REPO_ROOT / "scripts"))
+            from visual_director import build_scene_blueprint_with_llm
+            ts_words = ts_entry.get("words") if isinstance(ts_entry, dict) else []
+            visual_blueprint = build_scene_blueprint_with_llm(
+                scene=sc,
+                category=category,
+                words=ts_words or [],
+                scene_idx=idx,
+                total_scenes=len(scenes),
+            )
+        except Exception as bp_exc:
+            print(f"[Step C] visual_blueprint warning for {scene_id}: {bp_exc}", file=sys.stderr)
+
         shot_obj = sanitize_obj({
             "scene_id": scene_id,
             "scene_number": scene_number,
@@ -787,6 +802,7 @@ def finalize_shots(
             "duration_sec": duration_sec,
             "rig_type": rig_type,
             "key_labels": key_labels,
+            "visual_blueprint": visual_blueprint,
             "visual_prompt": visual_prompt,
             "negative_constraints": negative_constraints,
         })

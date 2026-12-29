@@ -24,17 +24,21 @@ const RENDERS_DIR = path.join(ROOT, 'renders');
 const NVIDIA_BASE = 'https://integrate.api.nvidia.com/v1';
 
 const ALLOWED_CATEGORIES = [
+  'hidden_facts',
+  'everyday_science',
+  'scientific_facts',
+  'space_facts',
+  'psychology_mind',
+  'world_facts',
+  'ancient_civilizations',
+  'world_history',
+  'tech_future',
+  'geopolitical_facts',
   'dark_sarcasm',
   'corporate_satire',
   'modern_life_irony',
   'social_absurdity',
   'existential_humor',
-  'world_facts',
-  'scientific_facts',
-  'space_facts',
-  'geopolitical_facts',
-  'world_history',
-  'ancient_civilizations',
 ];
 
 const SARCASM_CATEGORIES = new Set([
@@ -46,17 +50,21 @@ const SARCASM_CATEGORIES = new Set([
 ]);
 
 const CATEGORY_META = {
+  hidden_facts: { label: 'Unknown & Hidden Facts', neutralityRequired: false, youtubeCategoryId: '27' },
+  everyday_science: { label: 'Everyday Science', neutralityRequired: false, youtubeCategoryId: '28' },
+  scientific_facts: { label: 'Science & Physics', neutralityRequired: false, youtubeCategoryId: '28' },
+  space_facts: { label: 'Space & Cosmos', neutralityRequired: false, youtubeCategoryId: '28' },
+  psychology_mind: { label: 'Brain & Psychology', neutralityRequired: false, youtubeCategoryId: '27' },
+  world_facts: { label: 'World & Nature Facts', neutralityRequired: false, youtubeCategoryId: '27' },
+  ancient_civilizations: { label: 'Ancient Civilizations', neutralityRequired: false, youtubeCategoryId: '27' },
+  world_history: { label: 'World History', neutralityRequired: true, youtubeCategoryId: '27' },
+  tech_future: { label: 'Tech & How It Works', neutralityRequired: false, youtubeCategoryId: '28' },
+  geopolitical_facts: { label: 'Geopolitics & Systems', neutralityRequired: true, youtubeCategoryId: '25' },
   dark_sarcasm: { label: 'Dark Sarcasm', neutralityRequired: false, youtubeCategoryId: '23' },
   corporate_satire: { label: 'Corporate & Work Satire', neutralityRequired: false, youtubeCategoryId: '23' },
   modern_life_irony: { label: 'Modern Life & Tech Irony', neutralityRequired: false, youtubeCategoryId: '23' },
   social_absurdity: { label: 'Social Absurdity', neutralityRequired: false, youtubeCategoryId: '23' },
   existential_humor: { label: 'Existential Dark Humor', neutralityRequired: false, youtubeCategoryId: '23' },
-  world_facts: { label: 'World Facts', neutralityRequired: false, youtubeCategoryId: '27' },
-  scientific_facts: { label: 'Scientific Facts', neutralityRequired: false, youtubeCategoryId: '28' },
-  space_facts: { label: 'Space Facts', neutralityRequired: false, youtubeCategoryId: '28' },
-  geopolitical_facts: { label: 'Geopolitical / Political Facts', neutralityRequired: true, youtubeCategoryId: '25' },
-  world_history: { label: 'World History', neutralityRequired: true, youtubeCategoryId: '27' },
-  ancient_civilizations: { label: 'Ancient Civilizations', neutralityRequired: false, youtubeCategoryId: '27' },
 };
 
 const LOADED_PARTISAN_REGEX = /\b(evil|corrupt regime|heroic triumph|glorious victory|glorious leader|barbaric|savages|tyrant|rogue nation|puppet state|villainous|treacherous|wicked|monstrous|fanatical|brainwashed|propaganda machine|cowardly|justified conquest|crushed their enemies|freedom fighters|terrorist regime|utterly crushed|rightfully belongs|destined to rule)\b/gi;
@@ -957,15 +965,16 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
       `seo ({title (<=95 chars), description, tags (array), hashtags (array including #Shorts), categoryId: "23"}).`
     )
     : (
-      'You are an authoritative documentary scriptwriter and fact-checking researcher. ' +
-      'Produce ONLY valid JSON (no markdown code fences, no <think> blocks) for a cinema documentary. ' +
+      'You are an elite viral YouTube Shorts explainer writer (Kurzgesagt / Veritasium / Vox pacing) and fact-checking researcher. ' +
+      'Produce ONLY valid JSON (no markdown code fences, no <think> blocks) for a punchy, scroll-stopping 90-second 9:16 explainer Short. ' +
+      'RETENTION ARCHITECTURE: Scene 1 MUST open with a jaw-dropping curiosity-gap hook in the first 2 seconds (no slow intros like "Welcome back"). Middle scenes escalate with concrete visual metaphors and a mid-video re-hook ("Here is the wild part..."). Final scene lands the payoff, asks a subtle curiosity question, and includes a natural 1-line subscribe CTA ("Subscribe for daily mind-blowing explainers.") that loops smoothly back to the opening idea. ' +
       (meta.neutralityRequired
         ? 'STRICT NEUTRALITY & DATING: Use strictly neutral, non-partisan, objective language and include EXPLICIT dates (years/months/centuries) in every scene narration AND citation date_or_metric. '
         : 'STRICT FACTUALITY: Cite real institutional sources and concrete verifiable numbers, metrics, or dates in every scene. ') +
       'JSON keys required: ' +
-      `character_cast (array of 2-3 objects: {cast_id, role, wardrobe, appearance}), ` +
-      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title, narration (~${wordsPerScene} spoken words), citations: [{claim, source, date_or_metric}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|static|dolly_forward|dolly_backward", visual_focus: "brief description of what fills the frame"}, lighting_mood: "brief lighting description"}}), ` +
-      `seo ({title (<=95 chars), description, tags (array), hashtags (array), categoryId: "${meta.youtubeCategoryId}"}).`
+      `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance}), ` +
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, title (punchy 3-5 word visual hook), narration (~${wordsPerScene} crisp spoken words), citations: [{claim, source, date_or_metric}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type: "wide_establishing|medium|close_up|macro|tracking|low_angle|over_shoulder", camera_movement: "slow_push_in|slow_pull_out|pan_left|pan_right|tilt_up|tilt_down|dolly_forward", visual_focus: "exact concrete objects, environment, and action to illustrate line by line"}, lighting_mood: "vivid atmospheric palette matching the setting"}}), ` +
+      `seo ({title (curiosity-gap <=68 chars, front-load main keyword), description (strong 2-line hook, bullet takeaways, sources, subscribe CTA), tags (8-12 search phrases), hashtags (6-8 tiered tags including #Shorts, #Explainer, niche tag, and topic tags; NO spam), categoryId: "${meta.youtubeCategoryId}"}).`
     );
 
   const userPrompt =

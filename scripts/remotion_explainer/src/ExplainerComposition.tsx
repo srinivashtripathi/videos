@@ -3,6 +3,8 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { ThreeScene } from './ThreeScene';
 import { DiagramOverlay } from './DiagramOverlay';
 import { CartoonStickmanScene } from './CartoonStickmanScene';
+import { DynamicExplainerScene } from './DynamicExplainerScene';
+import { VisualBlueprint } from './dynamicVisuals';
 
 export interface WordTiming {
   word: string;
@@ -29,6 +31,7 @@ export interface ExplainerProps {
   words?: WordTiming[];
   aspectRatio?: string;
   customSvg?: string;
+  visualBlueprint?: VisualBlueprint | null;
 }
 
 function buildActiveWordWindow(
@@ -85,6 +88,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   citations = [],
   words = [],
   customSvg = '',
+  visualBlueprint = null,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames, width, height } = useVideoConfig();
@@ -104,6 +108,60 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   const pillFont = isPortrait ? 13 : 15;
   const titleFont = isPortrait ? 23 : 28;
   const captionFont = isPortrait ? 24 : 26;
+
+  // Primary path: LLM / deterministic line-by-line dynamic explainer worlds
+  if (visualBlueprint && Array.isArray(visualBlueprint.beats) && visualBlueprint.beats.length > 0) {
+    return (
+      <AbsoluteFill style={{ backgroundColor: visualBlueprint.palette?.bgTop || '#080d24', fontFamily: 'DejaVu Sans, Arial, sans-serif' }}>
+        <DynamicExplainerScene
+          title={title}
+          categoryLabel={categoryLabel}
+          blueprint={visualBlueprint}
+          frame={frame}
+          fps={fps}
+          durationInFrames={durationInFrames}
+          width={width}
+          height={height}
+          customSvg={customSvg}
+        />
+
+        {/* High-CTR word-by-word kinetic captions (active word pop + bright yellow highlight) */}
+        {captionWindow.items.length > 0 ? (
+          <div
+            style={{
+              position: 'absolute',
+              bottom: isPortrait ? Math.round(height * 0.14) : Math.round(height * 0.1),
+              left: Math.round(width * 0.05),
+              right: Math.round(width * 0.05),
+              display: 'flex',
+              flexWrap: 'wrap',
+              justifyContent: 'center',
+              gap: '4px 14px',
+            }}
+          >
+            {captionWindow.items.map((item, idx) => (
+              <span
+                key={idx}
+                style={{
+                  fontSize: isPortrait ? 28 : 30,
+                  fontWeight: 900,
+                  lineHeight: 1.15,
+                  color: item.active ? '#fde047' : '#ffffff',
+                  WebkitTextStroke: '2px #0f172a',
+                  paintOrder: 'stroke fill',
+                  textShadow: '0 3px 0 #0f172a, 0 6px 16px rgba(0,0,0,0.65)',
+                  transform: item.active ? 'scale(1.07)' : 'scale(1)',
+                  display: 'inline-block',
+                }}
+              >
+                {item.text}
+              </span>
+            ))}
+          </div>
+        ) : null}
+      </AbsoluteFill>
+    );
+  }
 
   const isStickmanCartoon = String(rigType || '').startsWith('stickman_');
   if (isStickmanCartoon) {

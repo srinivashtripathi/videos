@@ -1,7 +1,7 @@
 {
-  "channelName": "Deadpan Stickman Sarcasm",
-  "mode": "stickman-sketch-3d-dark-sarcasm",
-  "visualStyle": "stickman-sketch-3d-dark-sarcasm",
+  "channelName": "Curious Mind Explainers",
+  "mode": "dynamic-explainer-shorts",
+  "visualStyle": "dynamic-llm-explainer-motion-graphics",
   "defaultLanguage": "en",
   "defaultAspectRatio": "9:16",
   "supportedAspectRatios": [
@@ -9,37 +9,67 @@
     "16:9"
   ],
   "allowedCategories": [
-    "dark_sarcasm",
-    "corporate_satire",
-    "modern_life_irony",
-    "social_absurdity",
-    "existential_humor"
+    "hidden_facts",
+    "everyday_science",
+    "scientific_facts",
+    "space_facts",
+    "psychology_mind",
+    "world_facts",
+    "ancient_civilizations",
+    "world_history",
+    "tech_future",
+    "geopolitical_facts"
   ],
   "categories": {
-    "dark_sarcasm": {
-      "label": "Dark Sarcasm",
+    "hidden_facts": {
+      "label": "Unknown & Hidden Facts",
       "neutralityRequired": false,
-      "youtubeCategoryId": "23"
+      "youtubeCategoryId": "27"
     },
-    "corporate_satire": {
-      "label": "Corporate & Work Satire",
+    "everyday_science": {
+      "label": "Everyday Science",
       "neutralityRequired": false,
-      "youtubeCategoryId": "23"
+      "youtubeCategoryId": "28"
     },
-    "modern_life_irony": {
-      "label": "Modern Life & Tech Irony",
+    "scientific_facts": {
+      "label": "Science & Physics",
       "neutralityRequired": false,
-      "youtubeCategoryId": "23"
+      "youtubeCategoryId": "28"
     },
-    "social_absurdity": {
-      "label": "Social Absurdity",
+    "space_facts": {
+      "label": "Space & Cosmos",
       "neutralityRequired": false,
-      "youtubeCategoryId": "23"
+      "youtubeCategoryId": "28"
     },
-    "existential_humor": {
-      "label": "Existential Dark Humor",
+    "psychology_mind": {
+      "label": "Brain & Psychology",
       "neutralityRequired": false,
-      "youtubeCategoryId": "23"
+      "youtubeCategoryId": "27"
+    },
+    "world_facts": {
+      "label": "World & Nature Facts",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "27"
+    },
+    "ancient_civilizations": {
+      "label": "Ancient Civilizations",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "27"
+    },
+    "world_history": {
+      "label": "World History",
+      "neutralityRequired": true,
+      "youtubeCategoryId": "27"
+    },
+    "tech_future": {
+      "label": "Tech & How It Works",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "geopolitical_facts": {
+      "label": "Geopolitics & Systems",
+      "neutralityRequired": true,
+      "youtubeCategoryId": "25"
     }
   },
   "formats": {
@@ -66,7 +96,7 @@
     "rotateCategories": true
   },
   "photorealism": {
-    "mode": "stickman-sketch-3d-dark-sarcasm",
+    "mode": "dynamic-explainer-shorts",
     "requireMultiAngle": true,
     "noConsecutiveDuplicateCameraAngle": true,
     "requirePhotorealismAudit": false,
@@ -88,45 +118,30 @@
     ]
   },
   "videoGeneration": {
-    "mode": "stickman-sketch-3d-dark-sarcasm",
+    "mode": "dynamic-explainer-shorts",
     "providers": [
-      "remotion-threejs-stickman-3d",
-      "qwen-nim-svg-director",
+      "remotion-dynamic-line-by-line",
+      "qwen-nim-visual-director",
       "media-tool-cmd"
     ],
-    "note": "90-second 9:16 Shorts pipeline for 3D animated stickman sketch videos on dark sarcasm using Step A->B->C->D with Kokoro TTS, faster-whisper alignment, articulated 3D stickman rigs, FFmpeg grading/QC, and auto-upload."
+    "note": "90-second 9:16 explainer Shorts with LLM-directed line-by-line environments, 24 procedural illustrated worlds, 36+ animated vector hero visuals, custom Qwen SVG artwork, Kokoro TTS, faster-whisper word alignment, -14 LUFS broadcast audio mastering, and viral SEO growth packaging."
+  },
+  "growthSeo": {
+    "maxTitleChars": 68,
+    "targetHashtagCount": 7,
+    "maxHashtags": 8,
+    "includeShortsTag": true,
+    "targetLoudnessLufs": -14,
+    "enableFrame0HookBanner": true,
+    "enableRetentionProgressBar": true,
+    "enableSubscribeEndPill": true,
+    "enablePinnedEngagementComment": true
   },
   "audio": {
     "preferredTtsProvider": "kokoro-onnx",
     "defaultVoice": "am_michael",
-    "recommendedVoices": [
-      "am_michael",
-      "am_adam",
-      "bm_george",
-      "af_bella",
-      "bf_emma"
-    ],
-    "ttsScript": "scripts/step_b_voiceover.py",
-    "wordAlignment": "faster-whisper",
-    "whisperModel": "base.en"
-  },
-  "editorialGuardrails": {
-    "factVerificationRequired": false,
-    "neutralityRequiredCategories": [],
-    "requireExplicitDatesForHistoryAndGeopolitics": false,
-    "haltOnFlaggedClaimsByDefault": false
-  },
-  "publishing": {
-    "requireHumanApproval": false,
-    "autoUpload": true,
-    "defaultApprovalStatus": "approved_on_qc_pass",
-    "requireQcPass": true,
-    "uploadScript": "scripts/upload-youtube.py"
-  },
-  "pipelineOrder": [
-    "scripts/step_a_draft_verify.mjs",
-    "scripts/step_b_voiceover.py",
-    "scripts/step_c_shots.py",
-    "scripts/step_d_render_qc.py"
-  ]
+    "masterLufs": -14,
+    "moodAdaptiveUnderscore": true,
+    "beatTransitionSfx": true
+  }
 }

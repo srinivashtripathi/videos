@@ -1,4 +1,4 @@
-name: Twice-Daily Dark Sarcasm Stickman 3D Shorts Pipeline
+name: Twice-Daily Viral Explainer Shorts Pipeline
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       category:
-        description: "Niche category (dark_sarcasm, corporate_satire, modern_life_irony, social_absurdity, existential_humor)"
+        description: "Niche category (hidden_facts, everyday_science, scientific_facts, space_facts, psychology_mind, world_facts, ancient_civilizations, world_history, tech_future, geopolitical_facts)"
         required: false
         default: ""
       topic:
@@ -250,7 +250,7 @@ jobs:
           git add "scripts/${VID}.json" "shots/${VID}/shots.json" "audio/${VID}/timestamps.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
           git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
           git add episodes/viral-radar-*.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "chore: stickman sarcasm pipeline run (${VID})"
+          git diff --cached --quiet || git commit -m "chore: dynamic explainer pipeline run (${VID})"
           git pull --rebase --autostash -X ours origin main || true
           git push
 
@@ -258,13 +258,24 @@ jobs:
         if: always() && steps.step_a.outputs.video_id != ''
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
-          {
-            echo "## Documentary Pipeline Summary"
-            echo ""
-            echo "- **Video ID:** \`${VID}\`"
-            echo "- **Run ID:** \`${{ github.run_id }}\`"
-            echo "- Verified & QC-passed episodes are automatically published to YouTube. Flagged episodes remain \`pending_human_approval\` until reviewed."
-          } >> "$GITHUB_STEP_SUMMARY"
+          export VID
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os, pathlib
+          vid = os.environ["VID"]
+          meta_path = pathlib.Path(f"renders/{vid}/metadata.json")
+          print("## Viral Explainer Pipeline Summary\n")
+          print(f"- **Video ID:** `{vid}`")
+          print(f"- **Run ID:** `${{ github.run_id }}`")
+          if meta_path.exists():
+              m = json.loads(meta_path.read_text(encoding="utf-8"))
+              print(f"- **SEO Title:** {m.get('title', '')}")
+              print(f"- **Hashtags:** {' '.join(m.get('hashtags') or [])}")
+              ra = m.get('retention_audit') or {}
+              print(f"- **Retention Score:** {ra.get('score', 'n/a')}/100")
+              print(f"- **Music Mood:** `{m.get('music_mood', 'n/a')}`")
+              if m.get('pinned_comment'):
+                  print(f"- **Suggested Pinned Comment:** {m['pinned_comment']}")
+          PY
 
   approve-and-publish:
     if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.approve_video_id != '' }}

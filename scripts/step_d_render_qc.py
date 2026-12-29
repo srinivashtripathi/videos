@@ -1534,40 +1534,92 @@ def build_captions_srt(
     return {"cue_count": len(cues), "path": str(out_srt)}
 
 
-def build_documentary_underscore(total_dur: float, out_wav: Path, sr: int = 48000) -> None:
-    """Synthesize a restrained cinema documentary ambient underscore (D Dorian harmonic drone)."""
+def build_documentary_underscore(
+    total_dur: float,
+    out_wav: Path,
+    sr: int = 48000,
+    mood: str = "bright_curiosity",
+    cut_times: list[float] | None = None,
+) -> None:
+    """Synthesize a mood-adaptive ambient score + subtle transition whoosh/chime SFX synced to scene cuts."""
     n = max(sr, int(round(total_dur * sr)))
     t = np.linspace(0.0, total_dur, n, endpoint=False, dtype=np.float32)
 
-    chords = [
-        (73.42, 110.00, 146.83, 220.00),   # D2-A2-D3-A3
-        (65.41, 98.00, 130.81, 196.00),    # C2-G2-C3-G3
-        (87.31, 130.81, 174.61, 220.00),   # F2-C3-F3-A3
-        (73.42, 110.00, 164.81, 220.00),   # D2-A2-E3-A3
-    ]
+    mood_chords: dict[str, list[tuple[float, float, float, float]]] = {
+        "cosmos_wonder": [
+            (65.41, 98.00, 146.83, 196.00),   # Csus2
+            (55.00, 82.41, 130.81, 196.00),   # Am7
+            (73.42, 110.00, 164.81, 220.00),  # Dm9
+            (61.74, 92.50, 146.83, 185.00),   # G/B shimmer
+        ],
+        "mystery_science": [
+            (73.42, 110.00, 146.83, 207.65),  # Dm(maj)/Dorian
+            (65.41, 98.00, 130.81, 196.00),   # C5
+            (58.27, 87.31, 130.81, 174.61),   # Bbmaj7
+            (69.30, 103.83, 138.59, 207.65),  # C# tension resolve
+        ],
+        "epic_history": [
+            (55.00, 82.41, 110.00, 164.81),   # A minor epic
+            (43.65, 65.41, 87.31, 130.81),    # F major
+            (65.41, 98.00, 130.81, 196.00),   # C major
+            (49.00, 73.42, 98.00, 146.83),    # G major
+        ],
+        "bright_curiosity": [
+            (87.31, 130.81, 174.61, 220.00),  # Fmaj7
+            (98.00, 146.83, 196.00, 246.94),  # G6
+            (82.41, 123.47, 164.81, 196.00),  # Em7
+            (110.00, 164.81, 220.00, 261.63), # Am9
+        ],
+    }
+    chords = mood_chords.get(mood, mood_chords["bright_curiosity"])
     buf = np.zeros(n, dtype=np.float32)
-    bar_sec = 6.0
+    bar_sec = 4.5
     for idx, freqs in enumerate(chords):
         mask = ((t // bar_sec) % len(chords)) == idx
         local_t = t % bar_sec
-        env = np.sin(math.pi * local_t / bar_sec) ** 0.75
+        env = np.sin(math.pi * local_t / bar_sec) ** 0.7
         chord_sig = (
-            0.42 * np.sin(2.0 * math.pi * freqs[0] * t)
+            0.38 * np.sin(2.0 * math.pi * freqs[0] * t)
             + 0.28 * np.sin(2.0 * math.pi * freqs[1] * t)
-            + 0.18 * np.sin(2.0 * math.pi * freqs[2] * t)
-            + 0.12 * np.sin(2.0 * math.pi * freqs[3] * t)
+            + 0.20 * np.sin(2.0 * math.pi * freqs[2] * t)
+            + 0.14 * np.sin(2.0 * math.pi * freqs[3] * t)
         )
-        buf += np.where(mask, chord_sig * env, 0.0)
+        # Subtle rhythmic shimmer pulse for modern Shorts pacing
+        pulse = 0.82 + 0.18 * np.sin(2.0 * math.pi * (1.85 if mood == "bright_curiosity" else 1.1) * t)
+        buf += np.where(mask, chord_sig * env * pulse, 0.0)
 
-    # Gentle LFO breathing + fade in/out
-    lfo = 0.78 + 0.22 * np.sin(2.0 * math.pi * 0.12 * t)
-    buf *= lfo
-    fade_in = min(n // 2, int(sr * 1.5))
-    fade_out = min(n // 2, int(sr * 2.5))
+    # Subtle gentle melodic arp ping (keeps Shorts engaging without fighting voiceover)
+    arp_notes = [freqs[2] * 2.0 for freqs in chords]
+    step_sec = 0.75
+    step_idx = (t // step_sec).astype(np.int32)
+    local_step = t % step_sec
+    arp_env = np.exp(-local_step * 5.2) * 0.22
+    arp_freq = np.choose(step_idx % len(arp_notes), arp_notes)
+    buf += np.sin(2.0 * math.pi * arp_freq * t) * arp_env
+
+    # Add soft transition chime + airy whoosh on each scene cut
+    if cut_times:
+        rng = np.random.default_rng(42)
+        for ct in cut_times:
+            if ct <= 0.1 or ct >= total_dur - 0.1:
+                continue
+            i0 = max(0, int((ct - 0.12) * sr))
+            i1 = min(n, int((ct + 0.28) * sr))
+            seg_len = i1 - i0
+            if seg_len <= 16:
+                continue
+            lt = np.linspace(0.0, seg_len / sr, seg_len, endpoint=False, dtype=np.float32)
+            whoosh_env = np.sin(math.pi * np.clip(lt / (seg_len / sr), 0.0, 1.0)) ** 1.4
+            chime = 0.16 * np.sin(2.0 * math.pi * 523.25 * lt) * np.exp(-lt * 10.0)
+            noise = rng.normal(0.0, 0.06, seg_len).astype(np.float32) * whoosh_env
+            buf[i0:i1] += chime + noise
+
+    fade_in = min(n // 2, int(sr * 0.8))
+    fade_out = min(n // 2, int(sr * 1.8))
     buf[:fade_in] *= np.linspace(0.0, 1.0, fade_in, dtype=np.float32)
     buf[-fade_out:] *= np.linspace(1.0, 0.0, fade_out, dtype=np.float32)
 
-    pcm = np.clip(buf * 0.055 * 32767.0, -32768, 32767).astype(np.int16)
+    pcm = np.clip(buf * 0.14 * 32767.0, -32768, 32767).astype(np.int16)
     out_wav.parent.mkdir(parents=True, exist_ok=True)
     with wave.open(str(out_wav), "wb") as wf:
         wf.setnchannels(1)
@@ -1583,49 +1635,83 @@ def generate_documentary_thumbnail(
     first_shot: dict[str, Any],
     raw_dir: Path,
     out_png: Path,
+    hook_override: str = "",
 ) -> Path:
-    """Create a 1280x720 photorealistic documentary thumbnail with clean bold title."""
+    """Create a vibrant, high-CTR 1280x720 explainer thumbnail matching the opening world palette."""
     w, h = 1280, 720
     hf_still = raw_dir / f"{first_shot.get('scene_id', 'scene_1')}.hf_still.png"
-    if hf_still.exists():
-        base = Image.open(hf_still).convert("RGB").resize((w, h), Image.Resampling.LANCZOS)
-    else:
-        seed = int.from_bytes(hashlib.sha256(f"thumb:{video_id}".encode()).digest()[:4], "big")
-        archetype = _classify_archetype(first_shot, category)
-        bg, mg, fg, _ = _build_scene_plates(w, h, archetype, first_shot, seed)
-        comp = bg.copy()
-        comp.alpha_composite(mg)
-        comp.alpha_composite(fg)
-        base = comp.convert("RGB")
+    bp = first_shot.get("visual_blueprint") if isinstance(first_shot.get("visual_blueprint"), dict) else {}
+    pal = bp.get("palette") if isinstance(bp.get("palette"), dict) else {}
 
-    # Apply dark cinematic contrast scrim on left/bottom third for clear typography
+    def _hex_to_rgb(hx: str, fallback: tuple[int, int, int]) -> tuple[int, int, int]:
+        m = re.match(r"^#?([0-9a-fA-F]{6})$", str(hx or "").strip())
+        if not m:
+            return fallback
+        s = m.group(1)
+        return (int(s[0:2], 16), int(s[2:4], 16), int(s[4:6], 16))
+
+    c_top = _hex_to_rgb(pal.get("bgTop", ""), (8, 16, 42))
+    c_bot = _hex_to_rgb(pal.get("bgBottom", ""), (22, 42, 86))
+    c_acc = _hex_to_rgb(pal.get("accent", ""), (56, 189, 248))
+    c_hi = _hex_to_rgb(pal.get("highlight", ""), (253, 224, 71))
+
+    if hf_still.exists():
+        img = Image.open(hf_still).convert("RGB")
+        # Aspect-preserving cover crop so stills never squash
+        sw, sh = img.size
+        scale = max(w / sw, h / sh)
+        nw, nh = int(round(sw * scale)), int(round(sh * scale))
+        img = img.resize((nw, nh), Image.Resampling.LANCZOS)
+        left, top = (nw - w) // 2, (nh - h) // 2
+        base = img.crop((left, top, left + w, top + h))
+    else:
+        # Clean, vibrant, aspect-perfect studio gradient backdrop matching the video's palette (zero duplicate text)
+        yy = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None]
+        xx = np.linspace(0.0, 1.0, w, dtype=np.float32)[None, :]
+        arr = np.zeros((h, w, 3), dtype=np.float32)
+        for ch in range(3):
+            arr[:, :, ch] = c_top[ch] * (1.0 - yy) + c_bot[ch] * yy
+        glow = np.exp(-(((xx - 0.78) ** 2) / 0.11 + ((yy - 0.48) ** 2) / 0.22))
+        glow2 = np.exp(-(((xx - 0.18) ** 2) / 0.14 + ((yy - 0.82) ** 2) / 0.18))
+        for ch in range(3):
+            arr[:, :, ch] = np.clip(arr[:, :, ch] + glow * c_acc[ch] * 0.65 + glow2 * c_hi[ch] * 0.22, 0, 255)
+        base = Image.fromarray(arr.astype(np.uint8), mode="RGB")
+        bd = ImageDraw.Draw(base, "RGBA")
+        # Stylized luminous orbital rings + focal energy sphere on right side for Shorts/YouTube CTR pop
+        cx, cy = int(w * 0.79), int(h * 0.49)
+        for r, alpha, lw in [(260, 45, 3), (205, 85, 4), (150, 130, 5)]:
+            bd.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(*c_acc, alpha), width=lw)
+        bd.ellipse([cx - 88, cy - 88, cx + 88, cy + 88], fill=(*c_acc, 75), outline=(*c_hi, 235), width=6)
+        bd.ellipse([cx - 38, cy - 38, cx + 38, cy + 38], fill=(*c_hi, 240))
+
+    # Subtle contrast scrim on left side so big hook headline pops at phone-screen size
     arr = np.asarray(base, dtype=np.float32)
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     xn = xx / float(w)
-    yn = yy / float(h)
-    scrim = np.clip(1.0 - 0.62 * np.maximum(0.0, 1.0 - xn * 1.35) - 0.38 * np.maximum(0.0, yn - 0.35), 0.24, 1.0)
-    arr = np.clip(arr * scrim[:, :, None], 10, 245).astype(np.uint8)
+    scrim = np.clip(1.0 - 0.55 * np.maximum(0.0, 1.0 - xn * 1.45), 0.32, 1.0)
+    arr = np.clip(arr * scrim[:, :, None], 8, 250).astype(np.uint8)
     canvas = Image.fromarray(arr, mode="RGB")
 
     d = ImageDraw.Draw(canvas, "RGBA")
-    cat_label = re.sub(r"_+", " ", category or "DOCUMENTARY").upper()
-    badge_font = find_font(FONT_BOLD_CANDIDATES, 22)
-    title_font = find_font(FONT_BOLD_CANDIDATES, 60)
+    cat_label = re.sub(r"_+", " ", category or "EXPLAINER").upper()
+    badge_font = find_font(FONT_BOLD_CANDIDATES, 26)
+    title_font = find_font(FONT_BOLD_CANDIDATES, 82)
 
-    # Category pill + thin documentary accent bar
-    bx, by = 64, 128
-    d.rectangle([bx, by, bx + 4, by + 340], fill=(212, 168, 84, 240))
-    d.rectangle([bx + 22, by, bx + 22 + len(cat_label) * 15 + 28, by + 38], fill=(24, 28, 36, 215), outline=(212, 168, 84, 220), width=2)
-    d.text((bx + 36, by + 7), cat_label, font=badge_font, fill=(238, 206, 134, 255))
+    bx, by = 64, 118
+    d.rounded_rectangle([bx, by, bx + len(cat_label) * 18 + 38, by + 48], radius=12, fill=(*c_hi, 255))
+    d.text((bx + 18, by + 9), cat_label, font=badge_font, fill=(15, 23, 42, 255))
 
-    clean_title = sanitize_photorealistic_prompt(title).strip() or "DOCUMENTARY ARCHIVE"
-    wrapped = textwrap.wrap(clean_title, width=24)[:3]
-    ty = by + 64
-    for line in wrapped:
-        d.text((bx + 24, ty + 3), line, font=title_font, fill=(8, 10, 14, 215))
-        d.text((bx + 22, ty), line, font=title_font, fill=(246, 244, 238, 255))
-        ty += 74
+    clean_title = (hook_override or sanitize_photorealistic_prompt(title) or "WAIT—WHAT?!").strip().upper()
+    wrapped = textwrap.wrap(clean_title, width=14)[:3]
+    ty = by + 76
+    for idx, line in enumerate(wrapped):
+        fill_col = (*c_hi, 255) if idx == len(wrapped) - 1 else (255, 255, 255, 255)
+        d.text((bx + 6, ty + 6), line, font=title_font, fill=(8, 12, 24, 235))
+        d.text((bx, ty), line, font=title_font, fill=fill_col)
+        ty += 98
 
+    # Bold accent border bottom
+    d.rectangle([0, h - 12, w, h], fill=(*c_acc, 255))
     out_png.parent.mkdir(parents=True, exist_ok=True)
     canvas.save(out_png, format="PNG")
     return out_png
@@ -1640,13 +1726,15 @@ def assemble_final_mp4(
     captions_srt: Path,
     burn_captions: bool,
     aspect: str,
+    music_mood: str = "bright_curiosity",
 ) -> Path:
-    """Concatenate graded clips + frame-locked scene WAVs + subtle documentary underscore into final.mp4."""
+    """Concatenate graded clips + frame-locked scene WAVs + mood-adaptive score + -14 LUFS mastering."""
     tmp_dir = renders_dir / "_assembly_tmp"
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
-    # Pad/trim each scene wav to exact scene clip duration so A/V never drifts across scenes
     locked_wavs: list[Path] = []
+    cut_times: list[float] = []
+    cum_t = 0.0
     for scene_id, wav_path, dur in zip(scene_ids, scene_wavs, clip_durations):
         if not wav_path.exists():
             raise FileNotFoundError(f"Missing scene audio WAV: {wav_path}")
@@ -1663,6 +1751,8 @@ def assemble_final_mp4(
             stderr=subprocess.DEVNULL,
         )
         locked_wavs.append(locked_wav)
+        cum_t += dur
+        cut_times.append(cum_t)
 
     wav_concat = tmp_dir / "wav_concat.txt"
     wav_concat.write_text("\n".join(f"file '{p.resolve()}'" for p in locked_wavs) + "\n", encoding="utf-8")
@@ -1674,8 +1764,9 @@ def assemble_final_mp4(
 
     total_dur = sum(clip_durations)
     underscore_wav = tmp_dir / "documentary_underscore.wav"
-    build_documentary_underscore(total_dur, underscore_wav, sr=48000)
+    build_documentary_underscore(total_dur, underscore_wav, sr=48000, mood=music_mood, cut_times=cut_times[:-1])
 
+    # Broadcast -14 LUFS mastering + vocal presence EQ + clean music bed under voiceover
     mixed_wav = tmp_dir / "mixed_master.wav"
     subprocess.run(
         [
@@ -1683,7 +1774,9 @@ def assemble_final_mp4(
             "-i", str(voice_wav),
             "-i", str(underscore_wav),
             "-filter_complex",
-            "[0:a]volume=1.0[v];[1:a]volume=0.80[m];[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
+            "[0:a]highpass=f=85,equalizer=f=3200:t=q:w=1.2:g=2.5,volume=1.15[v];"
+            "[1:a]volume=0.34[m];"
+            "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=11[a]",
             "-map", "[a]", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le",
             str(mixed_wav),
         ],
@@ -1956,6 +2049,30 @@ def main() -> int:
                 }
                 rig_type = str(qwen_meta.get("rig_type") or shot.get("rig_type") or _classify_archetype(shot, category))
                 rig_type = arch_map.get(rig_type, rig_type)
+
+                # Line-by-line visual blueprint (use Step C blueprint, or generate/enrich dynamically)
+                visual_bp = shot.get("visual_blueprint") if isinstance(shot.get("visual_blueprint"), dict) and shot["visual_blueprint"].get("beats") else None
+                if visual_bp is None and not str(rig_type).startswith("stickman_"):
+                    try:
+                        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+                        from visual_director import build_scene_blueprint_with_llm
+                        bp_key = "" if args.skip_media_api else None
+                        visual_bp = build_scene_blueprint_with_llm(
+                            scene=sc_meta or {"scene_id": scene_id, "title": str(metadata.get("title") or scene_id), "narration": ""},
+                            category=category,
+                            words=sc_ts.get("words") or [],
+                            scene_idx=idx,
+                            total_scenes=len(shots),
+                            api_key=bp_key,
+                        )
+                        shot["visual_blueprint"] = visual_bp
+                    except Exception as bp_exc:
+                        print(f"[Step D] visual_blueprint warning for {scene_id}: {bp_exc}", file=sys.stderr)
+                if visual_bp is not None and qwen_meta.get("custom_svg"):
+                    beats_list = visual_bp.get("beats") or []
+                    if beats_list:
+                        beats_list[min(1, len(beats_list) - 1)]["custom_svg"] = qwen_meta["custom_svg"]
+
                 remotion_spec = {
                     "scene_id": scene_id,
                     "title": str(sc_meta.get("title") or metadata.get("title") or scene_id),
@@ -1970,6 +2087,7 @@ def main() -> int:
                     "citations": sc_meta.get("citations") or [],
                     "words": sc_ts.get("words") or [],
                     "custom_svg": qwen_meta.get("custom_svg") or "",
+                    "visual_blueprint": visual_bp,
                 }
                 remotion_spec_path.write_text(json.dumps(remotion_spec, indent=2), encoding="utf-8")
                 proc = subprocess.run(
@@ -1977,8 +2095,12 @@ def main() -> int:
                     capture_output=True, text=True, timeout=300,
                 )
                 if proc.returncode == 0 and raw_mp4.exists() and raw_mp4.stat().st_size > 1000:
-                    q_tag = "_qwen" if qwen_meta.get("custom_svg") else ""
-                    backend = f"remotion_threejs_webgl{q_tag}:{rig_type}"
+                    if visual_bp and visual_bp.get("beats"):
+                        bp_tag = "qwen" if "qwen" in str(visual_bp.get("source", "")) else "dynamic"
+                        backend = f"remotion_dynamic_explainer_{bp_tag}:{visual_bp.get('primary_setting', rig_type)}"
+                    else:
+                        q_tag = "_qwen" if qwen_meta.get("custom_svg") else ""
+                        backend = f"remotion_threejs_webgl{q_tag}:{rig_type}"
                 else:
                     print(f"[Step D] Remotion WebGL failed for {scene_id} (rc={proc.returncode}): {proc.stderr[-600:]}", file=sys.stderr)
         if backend is None:
@@ -2022,7 +2144,9 @@ def main() -> int:
         if backend is None:
             backend = render_procedural_documentary_clip(shot, category, raw_mp4, raw_w, raw_h, n_frames, fps=24)
 
-        grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h, is_cartoon=("stickman_" in str(backend or "")))
+        b_str = str(backend or "")
+        is_crisp_graphics = ("stickman_" in b_str) or ("dynamic_explainer" in b_str)
+        grade_and_upscale_clip(raw_mp4, graded_mp4, target_w, target_h, is_cartoon=is_crisp_graphics)
         graded_probe = ffprobe_inspect(graded_mp4)
 
         wav_rel = sc_ts.get("wav_path") or f"audio/{video_id}/{scene_id}.wav"
@@ -2038,6 +2162,10 @@ def main() -> int:
     captions_srt = renders_dir / "captions.srt"
     srt_info = build_captions_srt(timestamps_data, script_data, captions_srt)
 
+    # Pick mood-adaptive music bed from the opening scene blueprint
+    first_bp = shots[0].get("visual_blueprint") if isinstance(shots[0].get("visual_blueprint"), dict) else {}
+    music_mood = str(first_bp.get("music_mood") or "bright_curiosity")
+
     final_mp4 = assemble_final_mp4(
         scene_ids=scene_ids,
         graded_clips=graded_clips,
@@ -2047,12 +2175,36 @@ def main() -> int:
         captions_srt=captions_srt,
         burn_captions=args.burn_captions,
         aspect=aspect,
+        music_mood=music_mood,
     )
 
+    # Build viral SEO growth package (high-CTR title, tiered hashtags, pinned comment, retention audit)
     seo_block = metadata.get("seo") if isinstance(metadata.get("seo"), dict) else {}
-    thumb_title = str(metadata.get("title") or seo_block.get("title") or script_data.get("topic") or video_id)
+    growth_pkg: dict[str, Any] = {}
+    try:
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        from growth_seo import build_growth_package
+        growth_pkg = build_growth_package(script_data, existing_seo=seo_block, aspect=aspect)
+    except Exception as g_exc:
+        print(f"[Step D] growth_seo warning: {g_exc}", file=sys.stderr)
+
+    # Grab a live rendered frame from scene 1 for the high-CTR thumbnail backdrop
+    thumb_frame = raw_dir / "thumb_source_frame.png"
+    first_shot_thumb = dict(shots[0])
+    if graded_clips and graded_clips[0].exists():
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.4", "-i", str(graded_clips[0]), "-frames:v", "1", str(thumb_frame)],
+            check=False,
+        )
+        if thumb_frame.exists():
+            first_shot_thumb["video_frame_override"] = str(thumb_frame)
+
+    thumb_title = str(growth_pkg.get("title") or metadata.get("title") or seo_block.get("title") or script_data.get("topic") or video_id)
     thumbnail_png = renders_dir / "thumbnail.png"
-    generate_documentary_thumbnail(video_id, thumb_title, category, shots[0], raw_dir, thumbnail_png)
+    generate_documentary_thumbnail(
+        video_id, thumb_title, category, first_shot_thumb, raw_dir, thumbnail_png,
+        hook_override=str(growth_pkg.get("thumbnail_hook") or ""),
+    )
 
     expected_total_dur = float(timestamps_data.get("total_duration_sec") or sum(expected_scene_durs))
     qc_report = run_qc(
@@ -2081,6 +2233,23 @@ def main() -> int:
     metadata["category"] = category
     metadata["aspect_ratio"] = aspect
     metadata["updated_at"] = utc_now_iso()
+    if growth_pkg:
+        metadata["seo"] = {
+            **seo_block,
+            "title": growth_pkg["title"],
+            "description": growth_pkg["description"],
+            "hashtags": growth_pkg["hashtags"],
+            "tags": growth_pkg["tags"],
+            "categoryId": growth_pkg["categoryId"],
+            "pinned_comment": growth_pkg["pinned_comment"],
+            "thumbnail_hook": growth_pkg["thumbnail_hook"],
+            "retention_audit": growth_pkg["retention_audit"],
+        }
+        metadata["title"] = growth_pkg["title"]
+        metadata["hashtags"] = growth_pkg["hashtags"]
+        metadata["pinned_comment"] = growth_pkg["pinned_comment"]
+        metadata["retention_audit"] = growth_pkg["retention_audit"]
+    metadata["music_mood"] = music_mood
     metadata["verification_summary"] = script_data.get("verification_summary", metadata.get("verification_summary", {}))
     metadata["qc_passed"] = qc_report["passed"]
     metadata["qc_summary"] = {
@@ -2120,6 +2289,10 @@ def main() -> int:
         "aspect_ratio": aspect,
         "resolution": f"{target_w}x{target_h}",
         "qc_passed": qc_report["passed"],
+        "music_mood": music_mood,
+        "seo_title": metadata.get("title", ""),
+        "hashtags": metadata.get("hashtags", []),
+        "retention_score": (metadata.get("retention_audit") or {}).get("score"),
         "final_mp4": str(final_mp4),
         "captions_srt": str(captions_srt),
         "thumbnail_png": str(thumbnail_png),

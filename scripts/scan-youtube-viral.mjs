@@ -23,20 +23,60 @@ const EPISODES_DIR = path.join(ROOT, 'episodes');
 const HISTORY_PATH = path.join(EPISODES_DIR, 'history.json');
 
 const ALLOWED_CATEGORIES = [
+  'hidden_facts',
+  'everyday_science',
+  'scientific_facts',
+  'space_facts',
+  'psychology_mind',
+  'world_facts',
+  'ancient_civilizations',
+  'world_history',
+  'tech_future',
+  'geopolitical_facts',
   'dark_sarcasm',
   'corporate_satire',
   'modern_life_irony',
   'social_absurdity',
   'existential_humor',
-  'world_facts',
-  'scientific_facts',
-  'space_facts',
-  'geopolitical_facts',
-  'world_history',
-  'ancient_civilizations',
 ];
 
 const CATEGORY_SEARCH_MAP = {
+  hidden_facts: {
+    label: 'Unknown & Hidden Facts',
+    queries: [
+      'unknown facts science explained shorts',
+      'mind blowing hidden facts explainer',
+      'rare facts nobody knows shorts',
+    ],
+    keywords: ['hidden', 'unknown', 'nobody knows', 'secret', 'point nemo', 'jellyfish', 'rare', 'weird', 'mystery'],
+  },
+  everyday_science: {
+    label: 'Everyday Science',
+    queries: [
+      'everyday science explained shorts',
+      'why does this happen physics explainer',
+      'common science myths debunked shorts',
+    ],
+    keywords: ['airplane', 'onion', 'sky', 'blue', 'sunset', 'microwave', 'goosebumps', 'mirror', 'everyday', 'why'],
+  },
+  psychology_mind: {
+    label: 'Brain & Psychology',
+    queries: [
+      'psychology brain facts explained shorts',
+      'neuroscience mind tricks explainer',
+      'deja vu placebo brain explained',
+    ],
+    keywords: ['brain', 'deja vu', 'placebo', 'memory', 'psychology', 'neuroscience', 'sleep', 'mind', 'dopamine'],
+  },
+  tech_future: {
+    label: 'Tech & How It Works',
+    queries: [
+      'how technology works explained shorts',
+      'how ai llm internet works animation',
+      'subsea internet cables explained',
+    ],
+    keywords: ['ai', 'llm', 'transformer', 'internet', 'cable', 'fiber', 'laser', 'chip', 'computer', 'tech'],
+  },
   dark_sarcasm: {
     label: 'Dark Sarcasm',
     queries: [

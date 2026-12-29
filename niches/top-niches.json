@@ -1,135 +1,212 @@
 {
   "niches": [
     {
-      "id": "world_facts",
-      "name": "World Facts",
-      "rpmTier": "High (Broad Evergreen Documentary)",
-      "visualMode": "photorealistic-documentary",
-      "defaultStyle": "photorealistic-documentary",
-      "defaultRatio": "16:9",
-      "bestRatios": ["16:9", "9:16"],
+      "id": "hidden_facts",
+      "name": "Unknown & Hidden Facts",
+      "rpmTier": "High (Curiosity-Gap Viral Shorts)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
       "youtubeCategoryId": "27",
-      "hookFormula": "At [specific physical coordinate or metric], an overlooked planetary system quietly shapes [real-world global impact].",
+      "hookFormula": "Almost nobody knows that [specific overlooked real-world thing] actually [surprising verified fact].",
       "searchQueries": [
-        "world geography engineering facts documentary",
-        "deep ocean planetary facts documentary",
-        "global infrastructure documentary"
+        "unknown facts science explained shorts",
+        "mind blowing hidden facts explainer",
+        "things nobody knows about earth shorts"
       ],
       "topicSeeds": [
-        "Inside the Svalbard Global Seed Vault: Earth's Backup Hard Drive in the Arctic",
-        "Challenger Deep: What Really Exists 10,935 Meters Beneath the Pacific Ocean",
-        "The Invisible Subsea Cable Network Carrying 99 Percent of Intercontinental Internet Traffic"
+        "Point Nemo: The Loneliest Place on Earth Full of Dead Spacecraft",
+        "The Tiny Ocean Creature That Can Reset Its Age Forever"
+      ]
+    },
+    {
+      "id": "everyday_science",
+      "name": "Everyday Science",
+      "rpmTier": "High (Mass Evergreen Search + Shorts)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28",
+      "hookFormula": "Most people get taught the wrong reason [common everyday phenomenon] happens—here's the real physics.",
+      "searchQueries": [
+        "everyday science explained shorts",
+        "why does this happen physics explainer",
+        "common science myths debunked shorts"
+      ],
+      "topicSeeds": [
+        "How a 400-Ton Airplane Actually Stays in the Sky",
+        "The Chemical Weapon Inside Every Onion That Makes You Cry",
+        "Why the Sky Is Blue at Noon and Blood Red at Sunset",
+        "How Your Microwave Heats Food Without Heating the Air",
+        "Why Music and Fear Both Give You Tiny Goosebumps"
       ]
     },
     {
       "id": "scientific_facts",
-      "name": "Scientific Facts",
-      "rpmTier": "High (STEM & Educational CPM)",
-      "visualMode": "photorealistic-documentary",
-      "defaultStyle": "photorealistic-documentary",
-      "defaultRatio": "16:9",
-      "bestRatios": ["16:9", "9:16"],
+      "name": "Science & Physics",
+      "rpmTier": "High (STEM CPM + High Retention)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
       "youtubeCategoryId": "28",
-      "hookFormula": "In [year], researchers measured [surprising empirical phenomenon], overturning what textbooks assumed about [scientific domain].",
+      "hookFormula": "By classical logic, [phenomenon] shouldn't work—until [exact principle] steps in.",
       "searchQueries": [
-        "scientific breakthroughs explained documentary",
-        "physics biology extremophiles documentary",
-        "how relativity and atomic clocks work documentary"
+        "physics quantum relativity explained shorts",
+        "scientific discoveries animation explainer",
+        "mind bending science facts shorts"
       ],
       "topicSeeds": [
-        "Hydrothermal Vents: How Life Thrives Without Sunlight on the Ocean Floor",
-        "How Einstein's Relativity Keeps GPS Accurate Within Meters Every Day",
-        "Melanin and Extreme Radiation: How Fungi Colonized the Chernobyl Reactor Walls"
+        "The Impossible Quantum Trick That Makes the Sun Shine",
+        "How Einstein's Relativity Keeps Your GPS From Missing by 10 km",
+        "Why Mirrors Flip Left and Right—But Never Up and Down"
       ]
     },
     {
       "id": "space_facts",
-      "name": "Space Facts",
-      "rpmTier": "High (High Watch-Time Retention)",
-      "visualMode": "photorealistic-documentary",
-      "defaultStyle": "photorealistic-documentary",
-      "defaultRatio": "16:9",
-      "bestRatios": ["16:9", "9:16"],
+      "name": "Space & Cosmos",
+      "rpmTier": "High (Top Watch-Time & Shares)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
       "youtubeCategoryId": "28",
-      "hookFormula": "[Spacecraft or telescope] at [exact distance or orbit] captured [verified measurement] across [cosmic timescale].",
+      "hookFormula": "Out at [cosmic scale or distance], [astrophysical object] bends reality in a way that sounds impossible.",
       "searchQueries": [
-        "james webb space telescope discoveries documentary",
-        "voyager interstellar space documentary",
-        "saturn moon titan cassini documentary"
+        "space facts black hole explained shorts",
+        "cosmos astrophysics animation explainer",
+        "mind blowing universe facts shorts"
       ],
       "topicSeeds": [
-        "Voyager 1 and 2: What Humanity's Farthest Spacecraft Found Beyond the Heliopause",
-        "How the James Webb Space Telescope Sees Light From 300 Million Years After the Big Bang",
-        "Saturn's Moon Titan: Liquid Methane Rivers Under a Thick Orange Haze"
+        "Why Time Literally Slows Down Near a Black Hole",
+        "The Boötes Void: A 330-Million-Light-Year Hole in Space",
+        "One Teaspoon of a Neutron Star Weighs as Much as a Mountain"
       ]
     },
     {
-      "id": "geopolitical_facts",
-      "name": "Geopolitical / Political Facts",
-      "rpmTier": "Premium (Finance & Policy Audience)",
-      "visualMode": "photorealistic-documentary",
-      "defaultStyle": "photorealistic-documentary",
-      "defaultRatio": "16:9",
-      "bestRatios": ["16:9", "9:16"],
-      "neutralityRequired": true,
-      "youtubeCategoryId": "25",
-      "hookFormula": "Since [explicit treaty date], [geographic chokepoint or international institution] has governed [verified global share or rule].",
-      "searchQueries": [
-        "geopolitics maritime chokepoints documentary",
-        "bretton woods international treaties documentary",
-        "global trade governance history documentary"
-      ],
-      "topicSeeds": [
-        "The Strait of Malacca: Geography, Treaties, and Global Maritime Trade",
-        "The 1944 Bretton Woods Conference: How 44 Nations Designed Post-War Global Finance",
-        "The 1959 Antarctic Treaty: How Seven Territorial Claims Were Frozen for Science"
-      ]
-    },
-    {
-      "id": "world_history",
-      "name": "World History",
-      "rpmTier": "High (Long-Form Documentary Watch-Time)",
-      "visualMode": "photorealistic-documentary",
-      "defaultStyle": "photorealistic-documentary",
-      "defaultRatio": "16:9",
-      "bestRatios": ["16:9", "9:16"],
-      "neutralityRequired": true,
+      "id": "psychology_mind",
+      "name": "Brain & Psychology",
+      "rpmTier": "High (Viral Relatability & Comments)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
+      "neutralityRequired": false,
       "youtubeCategoryId": "27",
-      "hookFormula": "In [explicit year and city], [documented turning point] forced engineers, scholars, or states to transform [historical system].",
+      "hookFormula": "That strange feeling of [relatable brain quirk] isn't random—it's [real neurological mechanism].",
       "searchQueries": [
-        "world history turning points documentary",
-        "industrial revolution engineering history documentary",
-        "navigation printing history documentary"
+        "psychology brain facts explained shorts",
+        "neuroscience mind tricks explainer",
+        "why humans do this psychology shorts"
       ],
       "topicSeeds": [
-        "1455 Mainz: How Metal Movable Type Transformed Information Across Europe",
-        "London 1858: How a Summer Crisis Forced Joseph Bazalgette to Engineer Modern Sewers",
-        "The Longitude Problem: How John Harrison's 1759 Sea Watch Solved Open-Ocean Navigation"
+        "What Actually Happens Inside Your Brain During Déjà Vu",
+        "How a Fake Sugar Pill Can Trigger Real Brain Chemistry"
+      ]
+    },
+    {
+      "id": "world_facts",
+      "name": "World & Nature Facts",
+      "rpmTier": "High (Broad Global Audience)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
+      "neutralityRequired": false,
+      "youtubeCategoryId": "27",
+      "hookFormula": "At [specific extreme place on Earth], life and engineering obey totally different rules.",
+      "searchQueries": [
+        "extreme earth facts nature explained shorts",
+        "deep ocean geography explainer shorts"
+      ],
+      "topicSeeds": [
+        "How Entire Alien Ecosystems Survive Without Sunlight",
+        "Inside Earth's Frozen Backup Drive Built Inside an Arctic Mountain"
       ]
     },
     {
       "id": "ancient_civilizations",
       "name": "Ancient Civilizations",
-      "rpmTier": "High (Evergreen Archaeology & History)",
-      "visualMode": "photorealistic-documentary",
-      "defaultStyle": "photorealistic-documentary",
-      "defaultRatio": "16:9",
-      "bestRatios": ["16:9", "9:16"],
+      "rpmTier": "High (Evergreen Archaeology & Mysteries)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
       "neutralityRequired": false,
       "youtubeCategoryId": "27",
-      "hookFormula": "Dated to [BCE/CE era], archaeological evidence at [site] reveals how [civilization] engineered [physical achievement].",
+      "hookFormula": "Built over [age] ago, this ancient discovery still outperforms modern engineering in one surprising way.",
       "searchQueries": [
-        "ancient civilizations archaeology documentary",
-        "antikythera mechanism bronze age engineering documentary",
-        "indus valley petra hydraulics documentary"
+        "ancient civilizations mysteries explained shorts",
+        "ancient engineering discoveries explainer"
       ],
       "topicSeeds": [
-        "Mohenjo-daro 2500 BCE: Standardized Bricks and Urban Sanitation in the Indus Valley",
-        "The Antikythera Mechanism: Decoding a 2nd-Century BCE Bronze Astronomical Calculator",
-        "Petra's Hidden Hydraulics: How the Nabataeans Captured Flash Floods in the Desert"
+        "Why 2,000-Year-Old Roman Concrete Heals Its Own Cracks",
+        "The 2,000-Year-Old Bronze Computer Nobody Could Explain"
+      ]
+    },
+    {
+      "id": "world_history",
+      "name": "World History",
+      "rpmTier": "High (High Watch-Time Storytelling)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
+      "neutralityRequired": true,
+      "youtubeCategoryId": "27",
+      "hookFormula": "In [explicit year], one bizarre historical crisis accidentally invented [modern system we use today].",
+      "searchQueries": [
+        "world history turning points explained shorts",
+        "forgotten history facts animation shorts"
+      ],
+      "topicSeeds": [
+        "The Hot Summer Crisis of 1858 That Invented Modern Cities"
+      ]
+    },
+    {
+      "id": "tech_future",
+      "name": "Tech & How It Works",
+      "rpmTier": "Premium (Tech & AI Advertiser CPM)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28",
+      "hookFormula": "Most people think [everyday tech] works by [myth]—here is what actually moves behind the screen.",
+      "searchQueries": [
+        "how technology works explained shorts",
+        "how internet and ai work animation explainer"
+      ],
+      "topicSeeds": [
+        "How 99% of the Internet Travels Under the Ocean Floor",
+        "How AI Actually Understands Nothing Yet Writes Like a Human"
+      ]
+    },
+    {
+      "id": "geopolitical_facts",
+      "name": "Geopolitics & Systems",
+      "rpmTier": "Premium (Global Policy & Finance Audience)",
+      "visualMode": "dynamic-explainer-shorts",
+      "defaultStyle": "dynamic-llm-explainer-motion-graphics",
+      "defaultRatio": "9:16",
+      "bestRatios": ["9:16", "16:9"],
+      "neutralityRequired": true,
+      "youtubeCategoryId": "25",
+      "hookFormula": "Since [explicit year], one tiny stretch of land or treaty has quietly governed [huge global stake].",
+      "searchQueries": [
+        "geopolitics geography explained shorts",
+        "how global trade treaties work explainer"
+      ],
+      "topicSeeds": [
+        "The Tiny 2.8-Kilometer Water Strip That Powers Global Trade",
+        "How 12 Rival Nations Agreed to Freeze an Entire Continent for Peace"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "video_id": "sf-deep-ocean-hydrothermal-vents",
-  "checked_at": "2026-12-27T03:46:14Z",
+  "checked_at": "2026-12-29T00:01:56Z",
   "aspect_ratio": "9:16",
   "target_resolution": "1080x1920",
   "passed": true,
@@ -157,8 +157,8 @@
     "duration_diff_sec": 0.016,
     "black_segments": [],
     "audio_levels": {
-      "mean_volume_db": -26.9,
-      "max_volume_db": -3.0,
+      "mean_volume_db": -19.1,
+      "max_volume_db": -3.8,
       "audible": true
     }
   },
@@ -178,12 +178,12 @@
     "shots_audited": 6
   },
   "render_backends": {
-    "scene_1": "remotion_threejs_webgl:hydrothermal_vent",
-    "scene_2": "remotion_threejs_webgl:microbe_chemosynthesis",
-    "scene_3": "remotion_threejs_webgl:pressure_vessel",
-    "scene_4": "remotion_threejs_webgl:hydrothermal_vent",
-    "scene_5": "remotion_threejs_webgl:hydrothermal_vent",
-    "scene_6": "remotion_threejs_webgl:geopolitical_globe"
+    "scene_1": "remotion_dynamic_explainer_dynamic:quantum_lab",
+    "scene_2": "remotion_dynamic_explainer_dynamic:solar_system",
+    "scene_3": "remotion_dynamic_explainer_dynamic:ocean_surface",
+    "scene_4": "remotion_dynamic_explainer_dynamic:quantum_lab",
+    "scene_5": "remotion_dynamic_explainer_dynamic:deep_ocean_abyss",
+    "scene_6": "remotion_dynamic_explainer_dynamic:ocean_surface"
   },
   "captions": {
     "cue_count": 40,

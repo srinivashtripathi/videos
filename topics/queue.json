@@ -81,38 +81,200 @@
       "updated_at": "2026-12-28T21:43:22.254Z"
     },
     {
-      "video_id": "ds-gym-membership-monthly-donation",
-      "topic": "The Joy of Buying a Gym Membership Just to Donate Monthly",
-      "category": "dark_sarcasm",
-      "hook": "Every January, millions of optimistic humans sign a twelve-month gym contract as a charitable donation to a building they will visit twice.",
-      "source_notes": "Deadpan dark sarcasm stickman sketch on New Year resolutions, gym guilt, and canceling subscriptions.",
+      "video_id": "ex-why-onions-make-you-cry",
+      "topic": "The Chemical Weapon Inside Every Onion That Makes You Cry",
+      "category": "everyday_science",
+      "hook": "The second your knife slices an onion, two trapped chemicals mix and fire a mild tear-gas molecule straight into your eyes.",
+      "source_notes": "Alliinase enzyme + lachrymatory-factor synthase producing syn-propanethial-S-oxide; sulfuric acid reaction on tear film.",
       "status": "queued",
       "target_duration_sec": 90
     },
     {
-      "video_id": "ds-unlimited-pto-trap",
-      "topic": "The Miracle of 'Unlimited PTO' Where Nobody Takes Any Days Off",
-      "category": "corporate_satire",
-      "hook": "'Unlimited PTO' sounds like paradise until you realize you now feel guilty taking a single Tuesday off for your own funeral.",
-      "source_notes": "Deadpan dark sarcasm stickman sketch on corporate perks that subtly trap employees.",
+      "video_id": "ex-bootes-void-nothingness",
+      "topic": "The Boötes Void: A 330-Million-Light-Year Hole in Space",
+      "category": "space_facts",
+      "hook": "If Earth sat inside the Boötes Void, humans wouldn't have known other galaxies existed until the 1960s.",
+      "source_notes": "Discovered in 1981 by Robert Kirshner et al.; ~330 million light-years diameter, only ~60 galaxies detected vs thousands expected.",
       "status": "queued",
       "target_duration_sec": 90
     },
     {
-      "video_id": "ds-imposter-syndrome-actual-imposters",
-      "topic": "Why Everyone Has Imposter Syndrome Except the Actual Imposters",
-      "category": "social_absurdity",
-      "hook": "Qualified people lie awake wondering if they are frauds, while the loudest person in the meeting just learned the word 'synergy' five minutes ago.",
-      "source_notes": "Deadpan dark sarcasm stickman sketch on workplace confidence vs competence.",
+      "video_id": "ex-why-sky-is-blue-sunset-red",
+      "topic": "Why the Sky Is Blue at Noon and Blood Red at Sunset",
+      "category": "everyday_science",
+      "hook": "Sunlight is actually white, not yellow—and our atmosphere works like a giant prism scattering short blue waves first.",
+      "source_notes": "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.",
       "status": "queued",
       "target_duration_sec": 90
     },
     {
-      "video_id": "ds-algorithms-know-your-fears",
-      "topic": "How Algorithms Know Your Deepest Fears Better Than Your Therapist",
-      "category": "existential_humor",
-      "hook": "You whispered one existential dread into the dark, and three seconds later your feed offered a twenty-percent discount on weighted blankets.",
-      "source_notes": "Deadpan dark sarcasm stickman sketch on creepy ad targeting and phone algorithms.",
+      "video_id": "ex-deja-vu-brain-glitch",
+      "topic": "What Actually Happens Inside Your Brain During Déjà Vu",
+      "category": "psychology_mind",
+      "hook": "Déjà vu isn't a glitch in the matrix—it's your brain catching its own memory error in real time.",
+      "source_notes": "Neuroscience research (Akira O'Connor, St Andrews; fMRI prefrontal cortex conflict monitoring vs temporal lobe familiarity signal).",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-hidden-subsea-internet-cables",
+      "topic": "How 99% of the Internet Travels Under the Ocean Floor",
+      "category": "tech_future",
+      "hook": "Your satellite dream is a myth—almost every text, video, and bank transfer shoots as laser pulses through garden-hose cables past sharks.",
+      "source_notes": "TeleGeography Submarine Cable Map; ~550+ active cables spanning 1.4 million km carrying ~98-99% of intercontinental data.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-roman-self-healing-concrete",
+      "topic": "Why 2,000-Year-Old Roman Concrete Heals Its Own Cracks",
+      "category": "ancient_civilizations",
+      "hook": "Modern concrete cracks in decades—yet ancient Roman sea walls are still standing stronger after two thousand years.",
+      "source_notes": "MIT 2023 Science Advances study on hot-mixed lime clasts in Roman concrete enabling calcium carbonate self-healing.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-quantum-tunneling-sun",
+      "topic": "The Impossible Quantum Trick That Makes the Sun Shine",
+      "category": "scientific_facts",
+      "hook": "The Sun isn't actually hot enough to fuse protons by classical physics—it only burns because particles cheat through solid barriers.",
+      "source_notes": "Quantum tunneling (Gamow factor) in solar core at ~15 million Kelvin overcoming Coulomb barrier.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-microwave-oven-water-physics",
+      "topic": "How Your Microwave Heats Food Without Heating the Air",
+      "category": "everyday_science",
+      "hook": "Your microwave doesn't cook from the inside out—it blasts invisible 2.45 GHz waves that flip water molecules billions of times a second.",
+      "source_notes": "Dielectric heating via cavity magnetron at 2.45 GHz; dipole rotation friction in polar water molecules.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-deep-ocean-hydrothermal-life",
+      "topic": "How Entire Alien Ecosystems Survive Without Sunlight",
+      "category": "world_facts",
+      "hook": "Two miles beneath the Pacific, boiling 380°C vents feed giant worms that have never seen the Sun—or eaten a single plant.",
+      "source_notes": "NOAA hydrothermal vent discovery (1977 Galapagos Rift); chemosynthesis turning hydrogen sulfide into energy.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-gps-einstein-relativity",
+      "topic": "How Einstein's Relativity Keeps Your GPS From Missing by 10 km",
+      "category": "scientific_facts",
+      "hook": "Without two equations Einstein wrote a century ago, every map app on Earth would drift off by over ten kilometers every single day.",
+      "source_notes": "GPS atomic clock offset: +45 us/day general relativity - 7 us/day special relativity = +38 us/day net correction (NIST/NASA).",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-unknown-point-nemo-spacecraft",
+      "topic": "Point Nemo: The Loneliest Place on Earth Full of Dead Spacecraft",
+      "category": "hidden_facts",
+      "hook": "If you floated at Point Nemo in the South Pacific, the closest humans to you would literally be astronauts orbiting overhead.",
+      "source_notes": "Oceanic pole of inaccessibility (2,688 km from nearest land); ~260-300 decommissioned spacecraft cemetery since 1971.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-placebo-effect-mind-medicine",
+      "topic": "How a Fake Sugar Pill Can Trigger Real Brain Chemistry",
+      "category": "psychology_mind",
+      "hook": "Even when doctors tell patients a pill is completely fake, brain scans show it can still release real pain-blocking opioids.",
+      "source_notes": "Open-label placebo trials & neuroimaging studies (Harvard/Beth Israel; endogenous opioid & dopamine release).",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-antikythera-ancient-computer",
+      "topic": "The 2,000-Year-Old Bronze Computer Nobody Could Explain",
+      "category": "ancient_civilizations",
+      "hook": "Pulled from a Greek shipwreck in 1901, this corroded bronze box predicted eclipses with gears a thousand years ahead of its time.",
+      "source_notes": "Antikythera mechanism (~100-205 BCE), 30+ surviving precision bronze gears mapped by X-ray CT (National Archaeological Museum, Athens).",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-why-goosebumps-exist",
+      "topic": "Why Music and Fear Both Give You Tiny Goosebumps",
+      "category": "everyday_science",
+      "hook": "Goosebumps are a useless leftover from when humans had thick fur—yet your amygdala still fires them when a song drops.",
+      "source_notes": "Arrector pili muscle reflex (piloerection) triggered by sympathetic nervous system norepinephrine release during cold, fear, or awe.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-neutron-star-teaspoon",
+      "topic": "One Teaspoon of a Neutron Star Weighs as Much as a Mountain",
+      "category": "space_facts",
+      "hook": "Crush a star heavier than our Sun into a city 20 kilometers wide, and physics creates the densest matter outside a black hole.",
+      "source_notes": "NASA HEASARC neutron star density (~10^17 kg/m^3); ~1 billion to 4 billion tons per teaspoon; millisecond pulsars.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-svalbard-arctic-seed-vault",
+      "topic": "Inside Earth's Frozen Backup Drive Built Inside an Arctic Mountain",
+      "category": "world_facts",
+      "hook": "Buried 120 meters inside Arctic permafrost, this steel bunker holds over one million crop seeds to reboot human food after disaster.",
+      "source_notes": "Svalbard Global Seed Vault (opened 2008, Spitsbergen); -18°C storage holding 1.2M+ seed samples from nearly every nation.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-strait-of-malacca-chokepoint",
+      "topic": "The Tiny 2.8-Kilometer Water Strip That Powers Global Trade",
+      "category": "geopolitical_facts",
+      "hook": "Nearly one-third of all ships on Earth squeeze through a single narrow lane in Southeast Asia—and history shaped every rule around it.",
+      "source_notes": "US EIA & UNCTAD maritime transit data; ~80,000-90,000 vessels/year, ~2.8 km narrowest navigable Phillips Channel.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-hidden-immortal-jellyfish",
+      "topic": "The Tiny Ocean Creature That Can Reset Its Age Forever",
+      "category": "hidden_facts",
+      "hook": "When injured or starving, one jellyfish the size of your pinky nail reverses its cells back into a baby—and starts life over.",
+      "source_notes": "Turritopsis dohrnii transdifferentiation (documented since 1988, University of Lecce / Marine Biological Laboratory).",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-1858-great-stink-sewers",
+      "topic": "The Hot Summer Crisis of 1858 That Invented Modern Cities",
+      "category": "world_history",
+      "hook": "In 1858, London smelled so unbearable that Parliament nearly fled—and within months approved sewers that saved millions of lives.",
+      "source_notes": "Great Stink of London (June-August 1858); Joseph Bazalgette's 1,300+ miles of intercepting sewers transforming public sanitation.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-how-ai-llms-predict-words",
+      "topic": "How AI Actually Understands Nothing Yet Writes Like a Human",
+      "category": "tech_future",
+      "hook": "An AI doesn't store paragraphs or read feelings—it converts every word into floating coordinates and guesses the next token with math.",
+      "source_notes": "Vaswani et al. (2017) Transformer architecture; tokenization, vector embeddings, and multi-head self-attention.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-why-mirrors-flip-left-right",
+      "topic": "Why Mirrors Flip Left and Right—But Never Up and Down",
+      "category": "scientific_facts",
+      "hook": "Stop and test this: a mirror doesn't actually flip left to right at all. It flips you front to back in 3D space.",
+      "source_notes": "Optical reflection reverses the z-axis (normal vector perpendicular to mirror plane), creating enantiomorphic inversion.",
+      "status": "queued",
+      "target_duration_sec": 90
+    },
+    {
+      "video_id": "ex-1959-antarctic-treaty-frozen-land",
+      "topic": "How 12 Rival Nations Agreed to Freeze an Entire Continent for Peace",
+      "category": "geopolitical_facts",
+      "hook": "At the height of the Cold War in 1959, twelve competing countries signed one rare treaty banning weapons across all of Antarctica.",
+      "source_notes": "Antarctic Treaty signed December 1, 1959 (effective 1961); now 50+ signatory nations protecting science and peaceful use.",
       "status": "queued",
       "target_duration_sec": 90
     }
