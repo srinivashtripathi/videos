@@ -1,0 +1,171 @@
+{
+  "video_id": "ex-why-sky-is-blue-sunset-red",
+  "topic": "Why the Sky Is Blue at Noon and Blood Red at Sunset",
+  "category": "everyday_science",
+  "category_label": "Everyday Science",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 90,
+  "generation_source": "curated_explainer_fallback",
+  "created_at": "2026-12-29T18:11:28.114Z",
+  "updated_at": "2026-12-29T18:15:09Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 6,
+    "verified_count": 6,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "Why the Sky Is Blue at Noon and Blood Red at Sunset #Shorts",
+    "description": "Sunlight is actually white, not yellow\u2014and our atmosphere works like a giant prism scattering short blue waves first.\n\nWhat you'll learn in 90 seconds:\n\u2022 The Hook Nobody Expects\n\u2022 What Actually Triggers It\n\u2022 Here Is the Wild Part\n\u2022 The Hidden Mechanism\n\nSources & References: Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.\n\nSubscribe for daily mind-blowing science, space, history & hidden-fact explainers!\n\n#Shorts #Explainer #EverydayScience #ScienceExplained #DidYouKnow #Blue #Noon",
+    "tags": [
+      "shorts",
+      "explainer",
+      "did you know",
+      "facts explained",
+      "mind blowing facts",
+      "everyday science",
+      "science explained",
+      "how things work",
+      "physics in real life",
+      "why the sky is blue at noon and blood red at sunset",
+      "blue noon blood",
+      "blue noon explained"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Explainer",
+      "#EverydayScience",
+      "#ScienceExplained",
+      "#DidYouKnow",
+      "#Blue",
+      "#Noon"
+    ],
+    "categoryId": "28",
+    "pinned_comment": "Be honest\u2014did school teach you the myth or the real answer? Comment below! \ud83d\udc47",
+    "thumbnail_hook": "SKY IS BLUE",
+    "retention_audit": {
+      "score": 75,
+      "has_hook": false,
+      "has_rehook": true,
+      "has_cta": true,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Mid-video pattern-interrupt/re-hook present",
+        "Subscribe/comment CTA detected in finale"
+      ]
+    }
+  },
+  "title": "Why the Sky Is Blue at Noon and Blood Red at Sunset #Shorts",
+  "description": "Sunlight is actually white, not yellow\u2014and our atmosphere works like a giant prism scattering short blue waves first.\n\nCategory: Everyday Science\n\n#Shorts #Explainer #EverydayScience #ScienceExplained #DidYouKnow",
+  "tags": [
+    "everyday science",
+    "science explained",
+    "how things work",
+    "physics",
+    "explainer",
+    "shorts"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#Explainer",
+    "#EverydayScience",
+    "#ScienceExplained",
+    "#DidYouKnow",
+    "#Blue",
+    "#Noon"
+  ],
+  "categoryId": "28",
+  "citations_summary": {
+    "total_citations": 6,
+    "verified_scenes": 6,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red."
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Why the Sky Is Blue at Noon and Blood Red at Sunset \u2014 The Hook Nobody Expects",
+        "source": "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.",
+        "date_or_metric": "Fact 6 Key"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Why the Sky Is Blue at Noon and Blood Red at Sunset \u2014 What Actually Triggers It",
+        "source": "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.",
+        "date_or_metric": "Step 1 Trigger"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Why the Sky Is Blue at Noon and Blood Red at Sunset \u2014 Here Is the Wild Part",
+        "source": "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.",
+        "date_or_metric": "Stage 2 Mechanism"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "Why the Sky Is Blue at Noon and Blood Red at Sunset \u2014 The Hidden Mechanism",
+        "source": "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.",
+        "date_or_metric": "Stage 3 Evidence"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "Why the Sky Is Blue at Noon and Blood Red at Sunset \u2014 Why It Matters Everyday",
+        "source": "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.",
+        "date_or_metric": "Stage 4 Impact"
+      },
+      {
+        "scene_id": "scene_6",
+        "claim": "Why the Sky Is Blue at Noon and Blood Red at Sunset \u2014 The Takeaway and Next Question",
+        "source": "Rayleigh scattering (1/lambda^4 law); atmospheric path length increases at horizon shifting transmitted spectrum red.",
+        "date_or_metric": "90-Sec Takeaway"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/ex-why-sky-is-blue-sunset-red.json",
+    "script_json": "scripts/ex-why-sky-is-blue-sunset-red.json",
+    "metadata_json": "renders/ex-why-sky-is-blue-sunset-red/metadata.json",
+    "timestamps": "audio/ex-why-sky-is-blue-sunset-red/timestamps.json",
+    "shots": "shots/ex-why-sky-is-blue-sunset-red/shots.json",
+    "raw_dir": "renders/ex-why-sky-is-blue-sunset-red/raw",
+    "graded_dir": "renders/ex-why-sky-is-blue-sunset-red/graded",
+    "final_mp4": "renders/ex-why-sky-is-blue-sunset-red/final.mp4",
+    "captions_srt": "renders/ex-why-sky-is-blue-sunset-red/captions.srt",
+    "thumbnail_png": "renders/ex-why-sky-is-blue-sunset-red/thumbnail.png",
+    "qc_report": "renders/ex-why-sky-is-blue-sunset-red/qc_report.json"
+  },
+  "pinned_comment": "Be honest\u2014did school teach you the myth or the real answer? Comment below! \ud83d\udc47",
+  "retention_audit": {
+    "score": 75,
+    "has_hook": false,
+    "has_rehook": true,
+    "has_cta": true,
+    "notes": [
+      "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+      "Mid-video pattern-interrupt/re-hook present",
+      "Subscribe/comment CTA detected in finale"
+    ]
+  },
+  "music_mood": "bright_curiosity",
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/ex-why-sky-is-blue-sunset-red/qc_report.json",
+    "checked_at": "2026-12-29T18:15:09Z",
+    "duration_sec": 78.0827,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "photorealism_compliant": true,
+    "black_frames_detected": 0,
+    "burn_captions": false
+  },
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "5ca9cHmhJs4",
+  "youtube_url": "https://www.youtube.com/watch?v=5ca9cHmhJs4",
+  "published_at": "2026-12-29T18:15:14Z",
+  "auto_approved_by_qc": true
+}

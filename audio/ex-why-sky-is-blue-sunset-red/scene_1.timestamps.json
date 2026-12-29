@@ -1,0 +1,123 @@
+{
+  "video_id": "ex-why-sky-is-blue-sunset-red",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/ex-why-sky-is-blue-sunset-red/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 8.411,
+  "duration_sec": 8.411,
+  "narration": "Sunlight is actually white, not yellow\u2014and our atmosphere works like a giant prism scattering short blue waves first.",
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Sunlight is actually white, not yellow, and our atmosphere works like a giant prism scattering",
+      "start": 0.0,
+      "end": 6.28
+    },
+    {
+      "text": "short blue waves first.",
+      "start": 6.28,
+      "end": 7.8
+    }
+  ],
+  "words": [
+    {
+      "word": "Sunlight",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "word": "is",
+      "start": 0.46,
+      "end": 0.66
+    },
+    {
+      "word": "actually",
+      "start": 0.66,
+      "end": 1.0
+    },
+    {
+      "word": "white,",
+      "start": 1.0,
+      "end": 1.46
+    },
+    {
+      "word": "not",
+      "start": 2.04,
+      "end": 2.24
+    },
+    {
+      "word": "yellow,",
+      "start": 2.24,
+      "end": 2.62
+    },
+    {
+      "word": "and",
+      "start": 3.24,
+      "end": 3.44
+    },
+    {
+      "word": "our",
+      "start": 3.44,
+      "end": 3.56
+    },
+    {
+      "word": "atmosphere",
+      "start": 3.56,
+      "end": 3.98
+    },
+    {
+      "word": "works",
+      "start": 3.98,
+      "end": 4.42
+    },
+    {
+      "word": "like",
+      "start": 4.42,
+      "end": 4.76
+    },
+    {
+      "word": "a",
+      "start": 4.76,
+      "end": 4.88
+    },
+    {
+      "word": "giant",
+      "start": 4.88,
+      "end": 5.22
+    },
+    {
+      "word": "prism",
+      "start": 5.22,
+      "end": 5.54
+    },
+    {
+      "word": "scattering",
+      "start": 5.54,
+      "end": 6.28
+    },
+    {
+      "word": "short",
+      "start": 6.28,
+      "end": 6.68
+    },
+    {
+      "word": "blue",
+      "start": 6.68,
+      "end": 7.0
+    },
+    {
+      "word": "waves",
+      "start": 7.0,
+      "end": 7.36
+    },
+    {
+      "word": "first.",
+      "start": 7.36,
+      "end": 7.8
+    }
+  ]
+}
