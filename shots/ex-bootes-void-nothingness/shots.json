@@ -1,0 +1,630 @@
+{
+  "video_id": "ex-bootes-void-nothingness",
+  "aspect_ratio": "9:16",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "photorealism_validated": true,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "Cold ambient night: residual moonlight raking across weathered limestone observatory blocks, faint warm sodium-vapor spill from a single caged service lamp near the dome slit, deep unlit shadows in the lower third, natural starlight only, no artificial fill on the subject",
+      "character_cast": [
+        {
+          "cast_id": "astrophysicist",
+          "role": "Observatory Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark turtleneck",
+          "appearance": "Astronomer in her forties analyzing deep-space spectral data, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "High-altitude mountaintop observatory exterior at 2 a.m.: hand-laid limestone masonry with mineral staining, oxidized bronze railing with green patina, flaking pale dome paint, gravel path, thin drifting haze and airborne dust catching the lamp light, dense honest starfield overhead",
+      "motion_prompt": "Slow vertical rise from the gravel approach up the dome face, ending with the slit and starfield filling the upper frame; the figure turns her head upward in the final beat. Vertical 9:16 framing, subject occupying the lower third.",
+      "duration_sec": 8.944,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "THE HOOK NOBODY",
+        "1960S"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "cosmos_wonder",
+        "primary_setting": "cosmos_nebula",
+        "palette": {
+          "bgTop": "#070b22",
+          "bgBottom": "#1e1240",
+          "accent": "#38bdf8",
+          "secondary": "#c084fc",
+          "highlight": "#fde047",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 5,
+        "hook_banner": "THE HOOK NOBODY EXPECTS",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "If Earth sat inside the Bo\u00f6tes",
+            "start_frac": 0.0,
+            "end_frac": 0.253,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "telescope",
+            "vfx": "star_twinkle",
+            "camera_mode": "wide",
+            "transition": "whip_pan",
+            "headline_tag": "EARTH SAT BOTES",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "Void, humans wouldn't have known other",
+            "start_frac": 0.253,
+            "end_frac": 0.53,
+            "setting": "solar_system",
+            "palette": {
+              "bgTop": "#080d24",
+              "bgBottom": "#162447",
+              "accent": "#fbbf24",
+              "secondary": "#38bdf8",
+              "highlight": "#fef08a",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "cell_divide",
+            "vfx": "star_twinkle",
+            "camera_mode": "pan_rl",
+            "transition": "zoom_through",
+            "headline_tag": "VOID HUMANS WOULDNT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "galaxies existed until the 1960s.",
+            "start_frac": 0.53,
+            "end_frac": 1.0,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "telescope",
+            "vfx": "star_twinkle",
+            "camera_mode": "high_overview",
+            "transition": "flash_cut",
+            "headline_tag": "GALAXIES EXISTED UNTIL",
+            "stat_callout": "1960S",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "visual_prompt": "Photoreal documentary frame, 24mm wide lens, natural perspective, real stone and metal texture, visible fabric weave on the wool jacket, atmospheric dust and cold air haze, physically accurate long shadows, grain consistent with high-ISO night capture, muted blue-and-amber palette, candid observational tone, natural skin pores",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "Single diffused light table glowing from beneath the photographic plate, cool white transmission through emulsion, one small angled tungsten task lamp skimming the surface at a low raking angle to reveal scratches and dust relief, room falling to near-black around the table edge",
+      "character_cast": [
+        {
+          "cast_id": "astrophysicist",
+          "role": "Observatory Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark turtleneck",
+          "appearance": "Astronomer in her forties analyzing deep-space spectral data, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "1981 archival plate room: glass photographic plate with emulsion scratches, dust motes and hairline cracks, handwritten pencil annotations on the cardboard sleeve reading survey coordinates, aged card stock with foxing, chipped enamel table surface, cotton handling gloves folded aside",
+      "motion_prompt": "Macro push-in along the plate's absorption lines, then a rack of focus from the loupe glass to the pencil annotation as her hand tilts the plate one degree. Vertical 9:16 framing, plate filling the frame diagonally.",
+      "duration_sec": 14.704,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "WHAT ACTUALLY TRIGGERS",
+        "1960S"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "cosmos_wonder",
+        "primary_setting": "quantum_lab",
+        "palette": {
+          "bgTop": "#0a1628",
+          "bgBottom": "#0f2e42",
+          "accent": "#2dd4bf",
+          "secondary": "#38bdf8",
+          "highlight": "#fde047",
+          "ink": "#f0fdfa"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 5,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Look closely at the moment it begins.",
+            "start_frac": 0.0,
+            "end_frac": 0.121,
+            "setting": "quantum_lab",
+            "palette": {
+              "bgTop": "#0a1628",
+              "bgBottom": "#0f2e42",
+              "accent": "#2dd4bf",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#f0fdfa"
+            },
+            "hero_icon": "wave_spectrum",
+            "vfx": "glow_rays",
+            "camera_mode": "pan_lr",
+            "transition": "zoom_through",
+            "headline_tag": "LOOK CLOSELY MOMENT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "Discovered in 1981 by Robert Kirshner et al..",
+            "start_frac": 0.181,
+            "end_frac": 0.444,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "earth_globe",
+            "vfx": "energy_pulse",
+            "camera_mode": "low_heroic",
+            "transition": "flash_cut",
+            "headline_tag": "DISCOVERED 1981 ROBERT",
+            "stat_callout": "1981",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "That single chain reaction kicks off faster than your brain expects, documented since 1960s.",
+            "start_frac": 0.503,
+            "end_frac": 1.0,
+            "setting": "human_brain_neural",
+            "palette": {
+              "bgTop": "#140a29",
+              "bgBottom": "#2e1065",
+              "accent": "#e879f9",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#faf5ff"
+            },
+            "hero_icon": "brain",
+            "vfx": "energy_pulse",
+            "camera_mode": "wide",
+            "transition": "iris_pop",
+            "headline_tag": "SINGLE CHAIN REACTION",
+            "stat_callout": "1960S",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "visual_prompt": "Photoreal macro insert, 85mm, shallow depth of field with honest falloff, real glass and emulsion texture, visible paper fiber and foxing, dust particles suspended in the task-lamp beam, physically accurate specular highlights on the loupe barrel, fine film-like grain, restrained neutral color, natural skin pores, authentic fabric weave, physically accurate shadows",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "Mixed available light: rows of low-wattage fluorescent tubes with visible flicker and green cast down the corridor, countered by warm desk lamps pooling on work surfaces, hard falloff into unlit doorways, dust in the air catching the beams",
+      "character_cast": [
+        {
+          "cast_id": "astrophysicist",
+          "role": "Observatory Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark turtleneck",
+          "appearance": "Astronomer in her forties analyzing deep-space spectral data, natural skin pores, candid expression",
+          "posture": "inspecting crinkled gold foil thermal shielding under directional bay lamps"
+        }
+      ],
+      "environment": "Observatory archive corridor: steel shelving with redshift survey printouts and bound plate atlases, cardboard boxes with brittle tape, corkboard edges curling, scuffed linoleum, exposed conduit, faint water staining on plaster, floating dust disturbed by her movement",
+      "motion_prompt": "Lateral dolly track moving with her at walking pace as she passes shelving, camera drifting slightly behind her shoulder line then settling; parallax between foreground shelf edges and the far doorway. Vertical 9:16 framing with shelving compressing the sides.",
+      "duration_sec": 19.995,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "HERE IS THE",
+        "1960S"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "cosmos_wonder",
+        "primary_setting": "cosmos_nebula",
+        "palette": {
+          "bgTop": "#070b22",
+          "bgBottom": "#1e1240",
+          "accent": "#38bdf8",
+          "secondary": "#c084fc",
+          "highlight": "#fde047",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 5,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Here is the wild part most people miss about The Bo\u00f6tes Void:",
+            "start_frac": 0.0,
+            "end_frac": 0.176,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "telescope",
+            "vfx": "star_twinkle",
+            "camera_mode": "dutch_shock",
+            "transition": "flash_cut",
+            "headline_tag": "WILD PART PEOPLE",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "A 330-Million-Light-Year Hole in Space.",
+            "start_frac": 0.176,
+            "end_frac": 0.329,
+            "setting": "solar_system",
+            "palette": {
+              "bgTop": "#080d24",
+              "bgBottom": "#162447",
+              "accent": "#fbbf24",
+              "secondary": "#38bdf8",
+              "highlight": "#fef08a",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "magnet_field",
+            "vfx": "star_twinkle",
+            "camera_mode": "macro_insert",
+            "transition": "iris_pop",
+            "headline_tag": "330 MILLION LIGHT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "Once those physical or chemical forces interact, ordinary everyday conditions turn into a measurable high-speed reaction observed around 1960s.",
+            "start_frac": 0.329,
+            "end_frac": 1.0,
+            "setting": "quantum_lab",
+            "palette": {
+              "bgTop": "#0a1628",
+              "bgBottom": "#0f2e42",
+              "accent": "#2dd4bf",
+              "secondary": "#38bdf8",
+              "highlight": "#fde047",
+              "ink": "#f0fdfa"
+            },
+            "hero_icon": "scale_balance",
+            "vfx": "energy_pulse",
+            "camera_mode": "pan_lr",
+            "transition": "slide_wipe",
+            "headline_tag": "ONCE PHYSICAL CHEMICAL",
+            "stat_callout": "1960S",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "visual_prompt": "Photoreal documentary tracking shot, 35mm, natural handheld micro-correction, real paper and cardboard texture, visible fluorescent flicker and color cast, authentic dust in the light beams, physically accurate shadow direction from mixed sources, muted institutional palette, fine grain, natural skin pores, authentic fabric weave",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "Warm desk lamp from camera-left as key with a soft bounce off the printout wall, cool spill from a nearby CRT terminal adding faint blue rim on her jacket shoulder, deep shadow behind her head, single practical overhead falling off quickly",
+      "character_cast": [
+        {
+          "cast_id": "astrophysicist",
+          "role": "Observatory Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark turtleneck",
+          "appearance": "Astronomer in her forties analyzing deep-space spectral data, natural skin pores, candid expression",
+          "posture": "calibrating multi-pin avionics connectors with a torque-limited anodized wrench"
+        }
+      ],
+      "environment": "Analysis room wall of pinned redshift survey charts: overlapping printed galaxy distribution maps, thumbtacks and rusted pins, hand-inked circles marking roughly sixty detections against an expected thousands, yellowed graph paper, eraser crumbs, coffee ring on a log sheet, chipped windowsill",
+      "motion_prompt": "Slow arc from behind her shoulder around toward profile as her pencil circles a cluster on the chart, focus holding on the paper and drifting slightly to her cheek. Vertical 9:16 framing with the chart wall dominating the upper frame.",
+      "duration_sec": 16.347,
+      "rig_type": "mechanical_gears",
+      "key_labels": [
+        "THE HIDDEN MECHANISM",
+        "1960S"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "cosmos_wonder",
+        "primary_setting": "historical_archive",
+        "palette": {
+          "bgTop": "#1f1812",
+          "bgBottom": "#4a3728",
+          "accent": "#e6b86a",
+          "secondary": "#c9a675",
+          "highlight": "#fef3c7",
+          "ink": "#faf6ef"
+        },
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 5,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Break it down layer by layer and",
+            "start_frac": 0.0,
+            "end_frac": 0.121,
+            "setting": "historical_archive",
+            "palette": {
+              "bgTop": "#1f1812",
+              "bgBottom": "#4a3728",
+              "accent": "#e6b86a",
+              "secondary": "#c9a675",
+              "highlight": "#fef3c7",
+              "ink": "#faf6ef"
+            },
+            "hero_icon": "gears",
+            "vfx": "sparks",
+            "camera_mode": "high_overview",
+            "transition": "iris_pop",
+            "headline_tag": "BREAK DOWN LAYER",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "every piece follows strict real-world rules. ~330",
+            "start_frac": 0.121,
+            "end_frac": 0.291,
+            "setting": "historical_archive",
+            "palette": {
+              "bgTop": "#1f1812",
+              "bgBottom": "#4a3728",
+              "accent": "#e6b86a",
+              "secondary": "#c9a675",
+              "highlight": "#fef3c7",
+              "ink": "#faf6ef"
+            },
+            "hero_icon": "airplane_wing",
+            "vfx": "sparks",
+            "camera_mode": "push_zoom",
+            "transition": "slide_wipe",
+            "headline_tag": "PIECE FOLLOWS STRICT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "million light-years diameter, only ~60 galaxies detected",
+            "start_frac": 0.338,
+            "end_frac": 0.528,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "telescope",
+            "vfx": "star_twinkle",
+            "camera_mode": "dutch_shock",
+            "transition": "whip_pan",
+            "headline_tag": "MILLION LIGHT YEARS",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 3,
+            "line_text": "vs thousands expected. in 1960s.",
+            "start_frac": 0.572,
+            "end_frac": 1.0,
+            "setting": "desert_canyon",
+            "palette": {
+              "bgTop": "#431407",
+              "bgBottom": "#c2410c",
+              "accent": "#fde047",
+              "secondary": "#fb923c",
+              "highlight": "#fef3c7",
+              "ink": "#fff7ed"
+            },
+            "hero_icon": "thermometer",
+            "vfx": "heat_waves",
+            "camera_mode": "macro_insert",
+            "transition": "zoom_through",
+            "headline_tag": "THOUSANDS EXPECTED",
+            "stat_callout": "1960S",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "visual_prompt": "Photoreal over-the-shoulder frame, 50mm, natural depth of field, real paper curl and pin shadows, visible wool weave and turtleneck knit, dust in the lamp beam, physically accurate falloff and contact shadows, warm-cool practical contrast, subtle grain, documentary restraint, natural skin pores",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "Pre-dawn: soft directional blue-hour skylight from the open dome slit as key, warm bounce from a corridor lamp below her, natural rim light along the jacket shoulder, no artificial fill, long soft shadows across the dome floor",
+      "character_cast": [
+        {
+          "cast_id": "astrophysicist",
+          "role": "Observatory Astrophysicist",
+          "wardrobe": "Charcoal wool jacket over dark turtleneck",
+          "appearance": "Astronomer in her forties analyzing deep-space spectral data, natural skin pores, candid expression",
+          "posture": "studying star-chart telemetry printouts beside an illuminated dark console"
+        }
+      ],
+      "environment": "Interior of the dome at first light: curved ribbed steel shell with flaking paint and rivet lines, oxidized bronze railing, dust and cold breath haze in the air, gravel and cable runs on the floor, the last stars fading in the slit above",
+      "motion_prompt": "Low camera rising slowly from floor level as she looks up and then past the lens, dome ribs converging overhead; slight settle at the end of the move. Vertical 9:16 framing emphasizing the dome curvature above her.",
+      "duration_sec": 20.144,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "THE TAKEAWAY AND",
+        "1960S"
+      ],
+      "visual_blueprint": {
+        "source": "deterministic_line_by_line_director",
+        "music_mood": "cosmos_wonder",
+        "primary_setting": "cosmos_nebula",
+        "palette": {
+          "bgTop": "#070b22",
+          "bgBottom": "#1e1240",
+          "accent": "#38bdf8",
+          "secondary": "#c084fc",
+          "highlight": "#fde047",
+          "ink": "#f8fafc"
+        },
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 4,
+        "total_scenes": 5,
+        "hook_banner": "",
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "So the next time you encounter The Bo\u00f6tes Void:",
+            "start_frac": 0.0,
+            "end_frac": 0.126,
+            "setting": "cosmos_nebula",
+            "palette": {
+              "bgTop": "#070b22",
+              "bgBottom": "#1e1240",
+              "accent": "#38bdf8",
+              "secondary": "#c084fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "telescope",
+            "vfx": "star_twinkle",
+            "camera_mode": "wide",
+            "transition": "slide_wipe",
+            "headline_tag": "NEXT TIME ENCOUNTER",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "A 330-Million-Light-Year Hole in Space, remember what is actually happening beneath the surface.",
+            "start_frac": 0.126,
+            "end_frac": 0.44,
+            "setting": "solar_system",
+            "palette": {
+              "bgTop": "#080d24",
+              "bgBottom": "#162447",
+              "accent": "#fbbf24",
+              "secondary": "#38bdf8",
+              "highlight": "#fef08a",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "submarine",
+            "vfx": "star_twinkle",
+            "camera_mode": "pan_rl",
+            "transition": "whip_pan",
+            "headline_tag": "330 MILLION LIGHT",
+            "stat_callout": "",
+            "custom_svg": ""
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "Subscribe for daily mind-blowing explainers\u2014and tell us in the comments which mystery we should break down next after 1960s!",
+            "start_frac": 0.44,
+            "end_frac": 1.0,
+            "setting": "aerospace_runway",
+            "palette": {
+              "bgTop": "#0f2042",
+              "bgBottom": "#3b82b6",
+              "accent": "#f97316",
+              "secondary": "#7dd3fc",
+              "highlight": "#fde047",
+              "ink": "#f8fafc"
+            },
+            "hero_icon": "airplane_wing",
+            "vfx": "speed_lines",
+            "camera_mode": "high_overview",
+            "transition": "zoom_through",
+            "headline_tag": "SUBSCRIBE DAILY MIND",
+            "stat_callout": "1960S",
+            "custom_svg": ""
+          }
+        ]
+      },
+      "visual_prompt": "Photoreal low-angle documentary frame, 35mm, natural perspective with mild vertical convergence, real painted steel and patina texture, visible fabric weave and boot scuffs, atmospheric dust and breath haze, physically accurate blue-hour shadow behavior, muted cool palette with one warm accent, fine grain, natural skin pores",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
