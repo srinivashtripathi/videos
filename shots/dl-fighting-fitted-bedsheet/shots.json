@@ -1,0 +1,2332 @@
+{
+  "video_id": "dl-fighting-fitted-bedsheet",
+  "niche_pack": "daily_life_comedy",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/dl-fighting-fitted-bedsheet/skill_plan.json",
+  "prosody_path": "audio/dl-fighting-fitted-bedsheet/prosody.json",
+  "cutaway_count": 4,
+  "continuity_validated": true,
+  "continuity_fixes": 0,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "lead",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Red baseball cap and rolled sleeves",
+          "appearance": "Round cel-shaded white head, expressive brows, brown shoes, crisp black ink silhouette, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Navy blazer trim and subtle gold earrings",
+          "appearance": "Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Two easy trips? Never",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 4.87,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "CARRYING 12 GROCERY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "O",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "viseme": "E",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "viseme": "L",
+          "start": 0.33,
+          "end": 0.45
+        },
+        {
+          "viseme": "E",
+          "start": 0.45,
+          "end": 0.57
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.57,
+          "end": 0.69
+        },
+        {
+          "viseme": "L",
+          "start": 1.37,
+          "end": 1.398
+        },
+        {
+          "viseme": "E",
+          "start": 1.398,
+          "end": 1.426
+        },
+        {
+          "viseme": "FV",
+          "start": 1.426,
+          "end": 1.454
+        },
+        {
+          "viseme": "E",
+          "start": 1.454,
+          "end": 1.482
+        },
+        {
+          "viseme": "L",
+          "start": 1.482,
+          "end": 1.51
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.27
+        },
+        {
+          "viseme": "E",
+          "start": 2.263,
+          "end": 2.283
+        },
+        {
+          "viseme": "L",
+          "start": 2.277,
+          "end": 2.297
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.383
+        },
+        {
+          "viseme": "E",
+          "start": 2.383,
+          "end": 2.517
+        },
+        {
+          "viseme": "L",
+          "start": 2.517,
+          "end": 2.65
+        },
+        {
+          "viseme": "AI",
+          "start": 2.65,
+          "end": 2.757
+        },
+        {
+          "viseme": "L",
+          "start": 2.757,
+          "end": 2.863
+        },
+        {
+          "viseme": "E",
+          "start": 2.863,
+          "end": 2.97
+        },
+        {
+          "viseme": "Rest",
+          "start": 2.97,
+          "end": 3.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.41,
+          "end": 3.57
+        },
+        {
+          "viseme": "AI",
+          "start": 3.57,
+          "end": 3.73
+        },
+        {
+          "viseme": "AI",
+          "start": 3.73,
+          "end": 3.87
+        },
+        {
+          "viseme": "L",
+          "start": 3.87,
+          "end": 4.01
+        },
+        {
+          "viseme": "O",
+          "start": 4.01,
+          "end": 4.09
+        },
+        {
+          "viseme": "L",
+          "start": 4.09,
+          "end": 4.17
+        },
+        {
+          "viseme": "E",
+          "start": 4.17,
+          "end": 4.25
+        }
+      ],
+      "prosody_ref": "audio/dl-fighting-fitted-bedsheet/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "street_sidewalk",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 6,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Two easy trips? Never.",
+            "display_text": "Two easy trips? Never. Real legends carry twelve bags at once.",
+            "start_frac": 0.0,
+            "end_frac": 0.363,
+            "duration_sec": 1.768,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "wide",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "TWO EASY TRIPS?",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "Real legends carry twelve",
+            "display_text": "Real legends carry twelve",
+            "start_frac": 0.535,
+            "end_frac": 0.805,
+            "duration_sec": 1.315,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "panic",
+            "mood_right": "laugh_tears",
+            "camera_mode": "close_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "REAL LEGENDS CARRY",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": true,
+              "skill_id": "explainer-survival-scenario",
+              "archetype": "papercut_diorama",
+              "display_mode": "full_cutaway",
+              "enter_transition": "paper_flip",
+              "exit_transition": "iris_snap",
+              "duration_frames": 36,
+              "content": {
+                "headline": "REAL LEGENDS CARRY",
+                "metric_formula": "LIVE SCENE CARD",
+                "data_points": [
+                  {
+                    "label": "Chaos",
+                    "value": 91,
+                    "color_role": "danger"
+                  },
+                  {
+                    "label": "Relatable",
+                    "value": 99,
+                    "color_role": "accent"
+                  }
+                ],
+                "callout_badge": "SNAP!"
+              },
+              "style_tokens": {
+                "bg_hex": "#111827",
+                "surface_hex": "#1F2937",
+                "ink_hex": "#F9FAFB",
+                "accent_hex": "#0D1831",
+                "danger_hex": "#F97316",
+                "line_boil_fps": 8,
+                "stroke_width": 3.0,
+                "paper_grain": 0.14,
+                "drop_shadow_depth": 10,
+                "spring_stiffness": 180,
+                "spring_damping": 22,
+                "style_seed": 78345
+              }
+            }
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "bags at once.",
+            "display_text": "bags at once.",
+            "start_frac": 0.805,
+            "end_frac": 1.0,
+            "duration_sec": 0.95,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "ots_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "BAGS ONCE",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Two easy trips? Never. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Two easy trips? Never. Subjects: Sleep-Deprived Everyman wearing Red baseball cap and rolled sleeves (Round cel-shaded white head, expressive brows, brown shoes, crisp black ink silhouette, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Zero-Patience Partner wearing Navy blazer trim and subtle gold earrings (Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "buddy",
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Navy blazer trim and subtle gold earrings",
+          "appearance": "Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 My fingers turned purple before I reached the front stairs",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 3.512,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "CARRYING 12 GROCERY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.05
+        },
+        {
+          "viseme": "FV",
+          "start": 0.05,
+          "end": 0.126
+        },
+        {
+          "viseme": "E",
+          "start": 0.126,
+          "end": 0.202
+        },
+        {
+          "viseme": "L",
+          "start": 0.202,
+          "end": 0.278
+        },
+        {
+          "viseme": "E",
+          "start": 0.278,
+          "end": 0.354
+        },
+        {
+          "viseme": "L",
+          "start": 0.354,
+          "end": 0.43
+        },
+        {
+          "viseme": "L",
+          "start": 0.43,
+          "end": 0.498
+        },
+        {
+          "viseme": "U",
+          "start": 0.498,
+          "end": 0.566
+        },
+        {
+          "viseme": "L",
+          "start": 0.566,
+          "end": 0.634
+        },
+        {
+          "viseme": "E",
+          "start": 0.634,
+          "end": 0.702
+        },
+        {
+          "viseme": "L",
+          "start": 0.702,
+          "end": 0.77
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.77,
+          "end": 0.854
+        },
+        {
+          "viseme": "U",
+          "start": 0.854,
+          "end": 0.938
+        },
+        {
+          "viseme": "L",
+          "start": 0.938,
+          "end": 1.022
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.022,
+          "end": 1.106
+        },
+        {
+          "viseme": "L",
+          "start": 1.106,
+          "end": 1.19
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.19,
+          "end": 1.318
+        },
+        {
+          "viseme": "E",
+          "start": 1.318,
+          "end": 1.446
+        },
+        {
+          "viseme": "FV",
+          "start": 1.446,
+          "end": 1.574
+        },
+        {
+          "viseme": "O",
+          "start": 1.574,
+          "end": 1.702
+        },
+        {
+          "viseme": "L",
+          "start": 1.702,
+          "end": 1.83
+        },
+        {
+          "viseme": "E",
+          "start": 1.83,
+          "end": 2.01
+        },
+        {
+          "viseme": "L",
+          "start": 2.01,
+          "end": 2.05
+        },
+        {
+          "viseme": "E",
+          "start": 2.05,
+          "end": 2.09
+        },
+        {
+          "viseme": "L",
+          "start": 2.09,
+          "end": 2.13
+        },
+        {
+          "viseme": "E",
+          "start": 2.13,
+          "end": 2.17
+        },
+        {
+          "viseme": "L",
+          "start": 2.17,
+          "end": 2.21
+        },
+        {
+          "viseme": "L",
+          "start": 2.21,
+          "end": 2.3
+        },
+        {
+          "viseme": "E",
+          "start": 2.3,
+          "end": 2.39
+        },
+        {
+          "viseme": "FV",
+          "start": 2.39,
+          "end": 2.43
+        },
+        {
+          "viseme": "L",
+          "start": 2.43,
+          "end": 2.47
+        },
+        {
+          "viseme": "O",
+          "start": 2.47,
+          "end": 2.51
+        },
+        {
+          "viseme": "L",
+          "start": 2.51,
+          "end": 2.55
+        },
+        {
+          "viseme": "L",
+          "start": 2.55,
+          "end": 2.655
+        },
+        {
+          "viseme": "AI",
+          "start": 2.655,
+          "end": 2.76
+        },
+        {
+          "viseme": "E",
+          "start": 2.76,
+          "end": 2.865
+        },
+        {
+          "viseme": "L",
+          "start": 2.865,
+          "end": 2.97
+        }
+      ],
+      "prosody_ref": "audio/dl-fighting-fitted-bedsheet/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "street_sidewalk",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag",
+          "briefcase"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 6,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "My fingers turned purple",
+            "display_text": "My fingers turned purple before I reached the front stairs.",
+            "start_frac": 0.0,
+            "end_frac": 0.411,
+            "duration_sec": 1.443,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag",
+              "briefcase"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "dutch_shock",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "MY FINGERS TURNED",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "glasses"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#2563eb",
+            "right_color": "#2563eb",
+            "left_tie": "#ec4899",
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": true,
+              "skill_id": "explainer-stickman-night-choice",
+              "archetype": "split_reality_vs_expectation",
+              "display_mode": "full_cutaway",
+              "enter_transition": "whip_pan_left",
+              "exit_transition": "paper_flip",
+              "duration_frames": 36,
+              "content": {
+                "headline": "PLAN VS REALITY",
+                "left_title": "EXPECTATION",
+                "left_body": "Smooth, calm, zero spills",
+                "right_title": "REALITY",
+                "right_body": "My fingers turned purple",
+                "callout_badge": "SNAP!"
+              },
+              "style_tokens": {
+                "bg_hex": "#111827",
+                "surface_hex": "#1F2937",
+                "ink_hex": "#F9FAFB",
+                "accent_hex": "#0C1223",
+                "danger_hex": "#F97316",
+                "line_boil_fps": 8,
+                "stroke_width": 3.0,
+                "paper_grain": 0.04,
+                "drop_shadow_depth": 5,
+                "spring_stiffness": 180,
+                "spring_damping": 22,
+                "style_seed": 48894
+              }
+            }
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "before I reached the",
+            "display_text": "before I reached the",
+            "start_frac": 0.411,
+            "end_frac": 0.808,
+            "duration_sec": 1.394,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag",
+              "briefcase"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "angry_rage",
+            "mood_right": "laugh_tears",
+            "camera_mode": "close_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "BEFORE REACHED",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "glasses"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#2563eb",
+            "right_color": "#2563eb",
+            "left_tie": "#ec4899",
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "front stairs.",
+            "display_text": "front stairs.",
+            "start_frac": 0.808,
+            "end_frac": 1.0,
+            "duration_sec": 0.674,
+            "room": "startup_stage",
+            "lighting": "harsh_office",
+            "prop": "briefcase",
+            "props_in_scene": [
+              "grocery_bag",
+              "briefcase"
+            ],
+            "action": "jump_shock",
+            "mood_left": "deadpan",
+            "mood_right": "cool_shades",
+            "camera_mode": "ots_left",
+            "sfx": "pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "other_speaker",
+            "speech_text": "FRONT STAIRS",
+            "reaction_tag": "10X!",
+            "left_accessories": [
+              "glasses"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#2563eb",
+            "right_color": "#2563eb",
+            "left_tie": "#ec4899",
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": true,
+              "skill_id": "explainer-veritasium",
+              "archetype": "manim_chart_gag",
+              "display_mode": "full_cutaway",
+              "enter_transition": "whip_pan_left",
+              "exit_transition": "iris_snap",
+              "duration_frames": 36,
+              "content": {
+                "headline": "FRONT STAIRS",
+                "metric_formula": "PLAN 100% -> CHAOS 120%",
+                "data_points": [
+                  {
+                    "label": "Confidence",
+                    "value": 94,
+                    "color_role": "muted"
+                  },
+                  {
+                    "label": "Skill",
+                    "value": 8,
+                    "color_role": "danger"
+                  },
+                  {
+                    "label": "Panic",
+                    "value": 100,
+                    "color_role": "accent"
+                  }
+                ],
+                "callout_badge": "10X!"
+              },
+              "style_tokens": {
+                "bg_hex": "#0F172A",
+                "surface_hex": "#1E293B",
+                "ink_hex": "#F8FAFC",
+                "accent_hex": "#111113",
+                "danger_hex": "#EF4444",
+                "line_boil_fps": 4,
+                "stroke_width": 2.5,
+                "paper_grain": 0.04,
+                "drop_shadow_depth": 5,
+                "spring_stiffness": 180,
+                "spring_damping": 22,
+                "style_seed": 23477
+              }
+            }
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 My fingers turned purple before I reached the front stairs. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 My fingers turned purple before I reached the front stairs. Subjects: Zero-Patience Partner wearing Navy blazer trim and subtle gold earrings (Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "lead",
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Red baseball cap and rolled sleeves",
+          "appearance": "Round cel-shaded white head, expressive brows, brown shoes, crisp black ink silhouette, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Navy blazer trim and subtle gold earrings",
+          "appearance": "Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 One plastic handle snapped and launched six oranges into orbit",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 4.187,
+      "rig_type": "planetary_orbit",
+      "key_labels": [
+        "CARRYING 12 GROCERY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "O",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.017,
+          "end": 0.083
+        },
+        {
+          "viseme": "E",
+          "start": 0.083,
+          "end": 0.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.15,
+          "end": 0.222
+        },
+        {
+          "viseme": "L",
+          "start": 0.222,
+          "end": 0.294
+        },
+        {
+          "viseme": "AI",
+          "start": 0.294,
+          "end": 0.366
+        },
+        {
+          "viseme": "L",
+          "start": 0.366,
+          "end": 0.438
+        },
+        {
+          "viseme": "E",
+          "start": 0.438,
+          "end": 0.51
+        },
+        {
+          "viseme": "AI",
+          "start": 0.51,
+          "end": 0.63
+        },
+        {
+          "viseme": "L",
+          "start": 0.63,
+          "end": 0.75
+        },
+        {
+          "viseme": "E",
+          "start": 0.75,
+          "end": 0.87
+        },
+        {
+          "viseme": "L",
+          "start": 0.87,
+          "end": 0.954
+        },
+        {
+          "viseme": "AI",
+          "start": 0.954,
+          "end": 1.038
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.038,
+          "end": 1.122
+        },
+        {
+          "viseme": "E",
+          "start": 1.122,
+          "end": 1.206
+        },
+        {
+          "viseme": "L",
+          "start": 1.206,
+          "end": 1.29
+        },
+        {
+          "viseme": "AI",
+          "start": 1.29,
+          "end": 1.55
+        },
+        {
+          "viseme": "L",
+          "start": 1.55,
+          "end": 1.81
+        },
+        {
+          "viseme": "L",
+          "start": 1.81,
+          "end": 1.846
+        },
+        {
+          "viseme": "AI",
+          "start": 1.846,
+          "end": 1.882
+        },
+        {
+          "viseme": "U",
+          "start": 1.882,
+          "end": 1.918
+        },
+        {
+          "viseme": "L",
+          "start": 1.918,
+          "end": 1.954
+        },
+        {
+          "viseme": "E",
+          "start": 1.954,
+          "end": 1.99
+        },
+        {
+          "viseme": "E",
+          "start": 1.99,
+          "end": 2.37
+        },
+        {
+          "viseme": "O",
+          "start": 2.37,
+          "end": 2.446
+        },
+        {
+          "viseme": "L",
+          "start": 2.446,
+          "end": 2.522
+        },
+        {
+          "viseme": "AI",
+          "start": 2.522,
+          "end": 2.598
+        },
+        {
+          "viseme": "L",
+          "start": 2.598,
+          "end": 2.674
+        },
+        {
+          "viseme": "E",
+          "start": 2.674,
+          "end": 2.75
+        },
+        {
+          "viseme": "E",
+          "start": 2.75,
+          "end": 2.91
+        },
+        {
+          "viseme": "L",
+          "start": 2.91,
+          "end": 3.07
+        },
+        {
+          "viseme": "O",
+          "start": 3.07,
+          "end": 3.23
+        },
+        {
+          "viseme": "O",
+          "start": 3.23,
+          "end": 3.302
+        },
+        {
+          "viseme": "L",
+          "start": 3.302,
+          "end": 3.374
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.374,
+          "end": 3.446
+        },
+        {
+          "viseme": "E",
+          "start": 3.446,
+          "end": 3.518
+        },
+        {
+          "viseme": "L",
+          "start": 3.518,
+          "end": 3.59
+        }
+      ],
+      "prosody_ref": "audio/dl-fighting-fitted-bedsheet/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "staircase_hall",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 6,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "One plastic handle snapped",
+            "display_text": "One plastic handle snapped and launched six oranges into orbit.",
+            "start_frac": 0.0,
+            "end_frac": 0.368,
+            "duration_sec": 1.541,
+            "room": "staircase_hall",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "ots_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "PLASTIC HANDLE SNAPPED",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "and launched six oranges",
+            "display_text": "and launched six oranges",
+            "start_frac": 0.368,
+            "end_frac": 0.769,
+            "duration_sec": 1.679,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "laugh_tears",
+            "camera_mode": "close_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "LAUNCHED SIX ORANGES",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": true,
+              "skill_id": "explainer-survival-scenario",
+              "archetype": "papercut_diorama",
+              "display_mode": "full_cutaway",
+              "enter_transition": "paper_flip",
+              "exit_transition": "iris_snap",
+              "duration_frames": 36,
+              "content": {
+                "headline": "LAUNCHED SIX ORANGES",
+                "metric_formula": "LIVE SCENE CARD",
+                "data_points": [
+                  {
+                    "label": "Chaos",
+                    "value": 91,
+                    "color_role": "danger"
+                  },
+                  {
+                    "label": "Relatable",
+                    "value": 99,
+                    "color_role": "accent"
+                  }
+                ],
+                "callout_badge": "SNAP!"
+              },
+              "style_tokens": {
+                "bg_hex": "#111827",
+                "surface_hex": "#1F2937",
+                "ink_hex": "#F9FAFB",
+                "accent_hex": "#0D1831",
+                "danger_hex": "#F97316",
+                "line_boil_fps": 8,
+                "stroke_width": 3.0,
+                "paper_grain": 0.14,
+                "drop_shadow_depth": 10,
+                "spring_stiffness": 180,
+                "spring_damping": 22,
+                "style_seed": 78345
+              }
+            }
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "into orbit.",
+            "display_text": "into orbit.",
+            "start_frac": 0.769,
+            "end_frac": 1.0,
+            "duration_sec": 0.967,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "wide",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "ORBIT",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 One plastic handle snapped and launched six oranges into orbit. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 One plastic handle snapped and launched six oranges into orbit. Subjects: Sleep-Deprived Everyman wearing Red baseball cap and rolled sleeves (Round cel-shaded white head, expressive brows, brown shoes, crisp black ink silhouette, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Zero-Patience Partner wearing Navy blazer trim and subtle gold earrings (Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "lead",
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Navy blazer trim and subtle gold earrings",
+          "appearance": "Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Still counts as one trip in my heart",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 3.59,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "CARRYING 12 GROCERY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.023
+        },
+        {
+          "viseme": "E",
+          "start": 0.023,
+          "end": 0.097
+        },
+        {
+          "viseme": "L",
+          "start": 0.097,
+          "end": 0.17
+        },
+        {
+          "viseme": "U",
+          "start": 0.17,
+          "end": 0.37
+        },
+        {
+          "viseme": "L",
+          "start": 0.37,
+          "end": 0.57
+        },
+        {
+          "viseme": "AI",
+          "start": 0.57,
+          "end": 0.75
+        },
+        {
+          "viseme": "O",
+          "start": 0.75,
+          "end": 0.823
+        },
+        {
+          "viseme": "L",
+          "start": 0.823,
+          "end": 0.897
+        },
+        {
+          "viseme": "E",
+          "start": 0.897,
+          "end": 0.97
+        },
+        {
+          "viseme": "L",
+          "start": 0.97,
+          "end": 1.077
+        },
+        {
+          "viseme": "E",
+          "start": 1.077,
+          "end": 1.183
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.183,
+          "end": 1.29
+        },
+        {
+          "viseme": "E",
+          "start": 1.29,
+          "end": 1.35
+        },
+        {
+          "viseme": "L",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "viseme": "E",
+          "start": 1.47,
+          "end": 1.53
+        },
+        {
+          "viseme": "E",
+          "start": 1.53,
+          "end": 1.69
+        },
+        {
+          "viseme": "L",
+          "start": 1.69,
+          "end": 1.85
+        },
+        {
+          "viseme": "U",
+          "start": 2.23,
+          "end": 2.298
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.298,
+          "end": 2.366
+        },
+        {
+          "viseme": "L",
+          "start": 2.366,
+          "end": 2.434
+        },
+        {
+          "viseme": "E",
+          "start": 2.434,
+          "end": 2.502
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.502,
+          "end": 2.57
+        }
+      ],
+      "prosody_ref": "audio/dl-fighting-fitted-bedsheet/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "kitchen_chaos",
+        "primary_prop": "banana",
+        "props_in_scene": [
+          "banana",
+          "grocery_bag"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 6,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Still counts as",
+            "display_text": "Still counts as one trip in my heart. Subscribe!",
+            "start_frac": 0.0,
+            "end_frac": 0.305,
+            "duration_sec": 1.095,
+            "room": "kitchen_chaos",
+            "lighting": "morning_gold",
+            "prop": "banana",
+            "props_in_scene": [
+              "banana",
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "ots_left",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "STILL COUNTS AS",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "one trip in",
+            "display_text": "one trip in",
+            "start_frac": 0.305,
+            "end_frac": 0.557,
+            "duration_sec": 0.905,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "banana",
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "exhausted",
+            "mood_right": "laugh_tears",
+            "camera_mode": "close_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "TRIP",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "my heart. Subscribe!",
+            "display_text": "my heart. Subscribe!",
+            "start_frac": 0.557,
+            "end_frac": 1.0,
+            "duration_sec": 1.59,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "banana",
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "dutch_shock",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "MY HEART SUBSCRIBE!",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Still counts as one trip in my heart. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Still counts as one trip in my heart. Subjects: Zero-Patience Partner wearing Navy blazer trim and subtle gold earrings (Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "speaker": "lead",
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Red baseball cap and rolled sleeves",
+          "appearance": "Round cel-shaded white head, expressive brows, brown shoes, crisp black ink silhouette, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Navy blazer trim and subtle gold earrings",
+          "appearance": "Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Two easy trips? Never",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 4.87,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "CARRYING 12 GROCERY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "O",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "viseme": "E",
+          "start": 0.13,
+          "end": 0.33
+        },
+        {
+          "viseme": "L",
+          "start": 0.33,
+          "end": 0.45
+        },
+        {
+          "viseme": "E",
+          "start": 0.45,
+          "end": 0.57
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.57,
+          "end": 0.69
+        },
+        {
+          "viseme": "L",
+          "start": 1.37,
+          "end": 1.398
+        },
+        {
+          "viseme": "E",
+          "start": 1.398,
+          "end": 1.426
+        },
+        {
+          "viseme": "FV",
+          "start": 1.426,
+          "end": 1.454
+        },
+        {
+          "viseme": "E",
+          "start": 1.454,
+          "end": 1.482
+        },
+        {
+          "viseme": "L",
+          "start": 1.482,
+          "end": 1.51
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.27
+        },
+        {
+          "viseme": "E",
+          "start": 2.263,
+          "end": 2.283
+        },
+        {
+          "viseme": "L",
+          "start": 2.277,
+          "end": 2.297
+        },
+        {
+          "viseme": "L",
+          "start": 2.25,
+          "end": 2.383
+        },
+        {
+          "viseme": "E",
+          "start": 2.383,
+          "end": 2.517
+        },
+        {
+          "viseme": "L",
+          "start": 2.517,
+          "end": 2.65
+        },
+        {
+          "viseme": "AI",
+          "start": 2.65,
+          "end": 2.757
+        },
+        {
+          "viseme": "L",
+          "start": 2.757,
+          "end": 2.863
+        },
+        {
+          "viseme": "E",
+          "start": 2.863,
+          "end": 2.97
+        },
+        {
+          "viseme": "Rest",
+          "start": 2.97,
+          "end": 3.41
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.41,
+          "end": 3.57
+        },
+        {
+          "viseme": "AI",
+          "start": 3.57,
+          "end": 3.73
+        },
+        {
+          "viseme": "AI",
+          "start": 3.73,
+          "end": 3.87
+        },
+        {
+          "viseme": "L",
+          "start": 3.87,
+          "end": 4.01
+        },
+        {
+          "viseme": "O",
+          "start": 4.01,
+          "end": 4.09
+        },
+        {
+          "viseme": "L",
+          "start": 4.09,
+          "end": 4.17
+        },
+        {
+          "viseme": "E",
+          "start": 4.17,
+          "end": 4.25
+        }
+      ],
+      "prosody_ref": "audio/dl-fighting-fitted-bedsheet/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "street_sidewalk",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 4,
+        "total_scenes": 6,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "Two easy trips? Never.",
+            "display_text": "Two easy trips? Never. Real legends carry twelve bags at once.",
+            "start_frac": 0.0,
+            "end_frac": 0.363,
+            "duration_sec": 1.768,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "wide",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "TWO EASY TRIPS?",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "Real legends carry twelve",
+            "display_text": "Real legends carry twelve",
+            "start_frac": 0.535,
+            "end_frac": 0.805,
+            "duration_sec": 1.315,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "crying_sad",
+            "mood_right": "laugh_tears",
+            "camera_mode": "close_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "REAL LEGENDS CARRY",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "bags at once.",
+            "display_text": "bags at once.",
+            "start_frac": 0.805,
+            "end_frac": 1.0,
+            "duration_sec": 0.95,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "ots_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "gaze_target": "active_prop",
+            "speech_text": "BAGS ONCE",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Two easy trips? Never. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 Two easy trips? Never. Subjects: Sleep-Deprived Everyman wearing Red baseball cap and rolled sleeves (Round cel-shaded white head, expressive brows, brown shoes, crisp black ink silhouette, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Zero-Patience Partner wearing Navy blazer trim and subtle gold earrings (Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "speaker": "buddy",
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Navy blazer trim and subtle gold earrings",
+          "appearance": "Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 My fingers turned purple before I reached the front stairs",
+      "motion_prompt": "Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot",
+      "duration_sec": 3.512,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "CARRYING 12 GROCERY",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.05
+        },
+        {
+          "viseme": "FV",
+          "start": 0.05,
+          "end": 0.126
+        },
+        {
+          "viseme": "E",
+          "start": 0.126,
+          "end": 0.202
+        },
+        {
+          "viseme": "L",
+          "start": 0.202,
+          "end": 0.278
+        },
+        {
+          "viseme": "E",
+          "start": 0.278,
+          "end": 0.354
+        },
+        {
+          "viseme": "L",
+          "start": 0.354,
+          "end": 0.43
+        },
+        {
+          "viseme": "L",
+          "start": 0.43,
+          "end": 0.498
+        },
+        {
+          "viseme": "U",
+          "start": 0.498,
+          "end": 0.566
+        },
+        {
+          "viseme": "L",
+          "start": 0.566,
+          "end": 0.634
+        },
+        {
+          "viseme": "E",
+          "start": 0.634,
+          "end": 0.702
+        },
+        {
+          "viseme": "L",
+          "start": 0.702,
+          "end": 0.77
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.77,
+          "end": 0.854
+        },
+        {
+          "viseme": "U",
+          "start": 0.854,
+          "end": 0.938
+        },
+        {
+          "viseme": "L",
+          "start": 0.938,
+          "end": 1.022
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.022,
+          "end": 1.106
+        },
+        {
+          "viseme": "L",
+          "start": 1.106,
+          "end": 1.19
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.19,
+          "end": 1.318
+        },
+        {
+          "viseme": "E",
+          "start": 1.318,
+          "end": 1.446
+        },
+        {
+          "viseme": "FV",
+          "start": 1.446,
+          "end": 1.574
+        },
+        {
+          "viseme": "O",
+          "start": 1.574,
+          "end": 1.702
+        },
+        {
+          "viseme": "L",
+          "start": 1.702,
+          "end": 1.83
+        },
+        {
+          "viseme": "E",
+          "start": 1.83,
+          "end": 2.01
+        },
+        {
+          "viseme": "L",
+          "start": 2.01,
+          "end": 2.05
+        },
+        {
+          "viseme": "E",
+          "start": 2.05,
+          "end": 2.09
+        },
+        {
+          "viseme": "L",
+          "start": 2.09,
+          "end": 2.13
+        },
+        {
+          "viseme": "E",
+          "start": 2.13,
+          "end": 2.17
+        },
+        {
+          "viseme": "L",
+          "start": 2.17,
+          "end": 2.21
+        },
+        {
+          "viseme": "L",
+          "start": 2.21,
+          "end": 2.3
+        },
+        {
+          "viseme": "E",
+          "start": 2.3,
+          "end": 2.39
+        },
+        {
+          "viseme": "FV",
+          "start": 2.39,
+          "end": 2.43
+        },
+        {
+          "viseme": "L",
+          "start": 2.43,
+          "end": 2.47
+        },
+        {
+          "viseme": "O",
+          "start": 2.47,
+          "end": 2.51
+        },
+        {
+          "viseme": "L",
+          "start": 2.51,
+          "end": 2.55
+        },
+        {
+          "viseme": "L",
+          "start": 2.55,
+          "end": 2.655
+        },
+        {
+          "viseme": "AI",
+          "start": 2.655,
+          "end": 2.76
+        },
+        {
+          "viseme": "E",
+          "start": 2.76,
+          "end": 2.865
+        },
+        {
+          "viseme": "L",
+          "start": 2.865,
+          "end": 2.97
+        }
+      ],
+      "prosody_ref": "audio/dl-fighting-fitted-bedsheet/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "bloodshot_physics_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "street_sidewalk",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag",
+          "briefcase"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 5,
+        "total_scenes": 6,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "line_text": "My fingers turned purple",
+            "display_text": "My fingers turned purple before I reached the front stairs.",
+            "start_frac": 0.0,
+            "end_frac": 0.411,
+            "duration_sec": 1.443,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag",
+              "briefcase"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "camera_mode": "dutch_shock",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "MY FINGERS TURNED",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "glasses"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#2563eb",
+            "right_color": "#2563eb",
+            "left_tie": "#ec4899",
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 1,
+            "line_text": "before I reached the",
+            "display_text": "before I reached the",
+            "start_frac": 0.411,
+            "end_frac": 0.808,
+            "duration_sec": 1.394,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "props_in_scene": [
+              "grocery_bag",
+              "briefcase"
+            ],
+            "action": "carry_heavy_snap",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "camera_mode": "close_right",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "active_prop",
+            "speech_text": "BEFORE REACHED",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "glasses"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#2563eb",
+            "right_color": "#2563eb",
+            "left_tie": "#ec4899",
+            "right_tie": "#ec4899"
+          },
+          {
+            "beat_idx": 2,
+            "line_text": "front stairs.",
+            "display_text": "front stairs.",
+            "start_frac": 0.808,
+            "end_frac": 1.0,
+            "duration_sec": 0.674,
+            "room": "startup_stage",
+            "lighting": "harsh_office",
+            "prop": "briefcase",
+            "props_in_scene": [
+              "grocery_bag",
+              "briefcase"
+            ],
+            "action": "jump_shock",
+            "mood_left": "deadpan",
+            "mood_right": "cool_shades",
+            "camera_mode": "ots_left",
+            "sfx": "pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "gaze_target": "other_speaker",
+            "speech_text": "FRONT STAIRS",
+            "reaction_tag": "10X!",
+            "left_accessories": [
+              "glasses"
+            ],
+            "right_accessories": [
+              "glasses"
+            ],
+            "left_color": "#2563eb",
+            "right_color": "#2563eb",
+            "left_tie": "#ec4899",
+            "right_tie": "#ec4899"
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, rack-focus cutaway shot on a 50mm prime lens at f/2.0 (shallow optical focus shift transitioning from foreground artifact to distant environment). Subject context: Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 My fingers turned purple before I reached the front stairs. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Carrying 12 Grocery Bags in One Trip \u2014 REALITY CHECK \u2014 My fingers turned purple before I reached the front stairs. Subjects: Zero-Patience Partner wearing Navy blazer trim and subtle gold earrings (Round cel-shaded white head, sharp side-eye expressions, brown shoes, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Locked-off tripod frame executing a smooth manual follow-focus pull mid-shot.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
