@@ -1,0 +1,1522 @@
+{
+  "video_id": "dl-snooze-teleport",
+  "niche_pack": "daily_life_comedy",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/dl-snooze-teleport/skill_plan.json",
+  "prosody_path": "audio/dl-snooze-teleport/prosody.json",
+  "cutaway_count": 0,
+  "continuity_validated": true,
+  "continuity_fixes": 0,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "lead",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "Pre-dawn blue-grey window spill from a cracked-blind left window, single warm practical from the alarm clock's amber LED digits raking across the pillow, deep soft falloff in the corners, faint volumetric haze of dust in the cold air, no fill except bounced light off the ceiling plaster",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "professional snoozer who negotiates with his own alarm clock",
+          "wardrobe": "oversized grey boxy tee, mismatched plaid boxers, one sock only, messy bedhead spikes",
+          "appearance": "thin 3D stickman, droopy half-lidded eyes, permanent pillow crease on face, springy antenna hair tuft, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Small cramped apartment bedroom, hairline-cracked lime plaster wall with a scuffed baseboard, rumpled percale sheets with real creases and pilling, pale oak nightstand ringed by a white water stain and one chipped pill bottle, oxidized brass twin-bell alarm clock with scratched chrome bezel and a frayed braided cord, thin curtain breathing at the seam",
+      "motion_prompt": "Camera locked off at mattress height with a barely perceptible handheld breath; Sam's arm swings out from under the duvet in one dead-weight arc, palm slapping the clock's top button, the bells shudder and one bell dings crooked, dust lifts off the blanket in the cold light and settles slowly back down",
+      "duration_sec": 4.188,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "FIVE MORE MINUTES",
+        "BEAT_V1"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "MOOD",
+          "value": "deadpan",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 19,
+          "pause_sec": 0.3,
+          "trigger_time_s": 1.74,
+          "trigger_frame": 42,
+          "global_time_s": 1.74,
+          "global_frame": 42
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "sneak_grab_across",
+          "char_offset": 19,
+          "pause_sec": 0.0,
+          "trigger_time_s": 1.74,
+          "trigger_frame": 42,
+          "global_time_s": 1.74,
+          "global_frame": 42
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "FV",
+          "start": 0.0,
+          "end": 0.025
+        },
+        {
+          "viseme": "E",
+          "start": 0.025,
+          "end": 0.1
+        },
+        {
+          "viseme": "FV",
+          "start": 0.1,
+          "end": 0.175
+        },
+        {
+          "viseme": "E",
+          "start": 0.175,
+          "end": 0.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.25,
+          "end": 0.31
+        },
+        {
+          "viseme": "O",
+          "start": 0.31,
+          "end": 0.37
+        },
+        {
+          "viseme": "L",
+          "start": 0.37,
+          "end": 0.43
+        },
+        {
+          "viseme": "E",
+          "start": 0.43,
+          "end": 0.49
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.49,
+          "end": 0.554
+        },
+        {
+          "viseme": "E",
+          "start": 0.554,
+          "end": 0.618
+        },
+        {
+          "viseme": "L",
+          "start": 0.618,
+          "end": 0.682
+        },
+        {
+          "viseme": "U",
+          "start": 0.682,
+          "end": 0.746
+        },
+        {
+          "viseme": "L",
+          "start": 0.746,
+          "end": 0.81
+        },
+        {
+          "viseme": "L",
+          "start": 1.69,
+          "end": 1.723
+        },
+        {
+          "viseme": "AI",
+          "start": 1.723,
+          "end": 1.757
+        },
+        {
+          "viseme": "L",
+          "start": 1.757,
+          "end": 1.79
+        },
+        {
+          "viseme": "L",
+          "start": 1.79,
+          "end": 1.843
+        },
+        {
+          "viseme": "O",
+          "start": 1.843,
+          "end": 1.897
+        },
+        {
+          "viseme": "L",
+          "start": 1.897,
+          "end": 1.95
+        },
+        {
+          "viseme": "L",
+          "start": 1.95,
+          "end": 2.078
+        },
+        {
+          "viseme": "AI",
+          "start": 2.078,
+          "end": 2.206
+        },
+        {
+          "viseme": "E",
+          "start": 2.206,
+          "end": 2.334
+        },
+        {
+          "viseme": "L",
+          "start": 2.334,
+          "end": 2.462
+        },
+        {
+          "viseme": "E",
+          "start": 2.462,
+          "end": 2.59
+        },
+        {
+          "viseme": "L",
+          "start": 2.81,
+          "end": 2.863
+        },
+        {
+          "viseme": "AI",
+          "start": 2.863,
+          "end": 2.917
+        },
+        {
+          "viseme": "L",
+          "start": 2.917,
+          "end": 2.97
+        },
+        {
+          "viseme": "L",
+          "start": 2.97,
+          "end": 3.045
+        },
+        {
+          "viseme": "AI",
+          "start": 3.045,
+          "end": 3.12
+        },
+        {
+          "viseme": "L",
+          "start": 3.12,
+          "end": 3.195
+        },
+        {
+          "viseme": "E",
+          "start": 3.195,
+          "end": 3.27
+        }
+      ],
+      "prosody_ref": "audio/dl-snooze-teleport/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "alarm_clock",
+        "props_in_scene": [
+          "alarm_clock"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "silhouette_hook",
+            "line_text": "Five more minutes. That's not laziness, that's strategy.",
+            "display_text": "Five more minutes. That's not laziness, that's strategy.",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 4.188,
+            "room": "bedroom_morning",
+            "lighting": "morning_gold",
+            "prop": "alarm_clock",
+            "exact_props": [
+              "alarm_clock"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "alarm_clock"
+            ],
+            "action": "sneak_grab_across",
+            "action_choreography": "sneak_grab_across",
+            "mood_left": "deadpan",
+            "mood_right": "smug",
+            "speaker_mood": "deadpan",
+            "listener_mood": "smug",
+            "camera_mode": "wide_tiny_stage",
+            "explicit_camera_mode": null,
+            "silhouette": true,
+            "pause_after_sec": 0.3,
+            "dead_silence_s": 0.3,
+            "is_silent_beat": false,
+            "category": "morning_chaos",
+            "sfx": "whoosh_smear",
+            "has_second_char": false,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "FIVE MORE MINUTES",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "calm_setup",
+            "rico_camera_mode": "wide_tiny_stage",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "puffy_cheek_snatch",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Vertical 9:16 framing, bed occupying the lower two thirds, glowing amber clock digits in the upper right third as the only warm point in a cold room, shot on a full-frame body with a 24mm prime at f/2.8, ISO 1600, natural grain, true-to-life colour science, real fabric weave and skin texture readable in the highlight rolloff, natural skin pores, physically accurate shadows, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "buddy",
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 35,
+      "lighting": "Warmer full daylight now, hard low sun through the same window cutting a bright parallelogram across the floor, soft bounce from a beige wall filling Sam's shadow side, steam from the mug catching the beam, practical clock LED now washed out and dim in the brighter room",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "already-dressed witness to the time travel",
+          "wardrobe": "teal zip-up hoodie, leggings, yellow towel wrapped as a hair turban, house slippers",
+          "appearance": "slender 3D stickman, sharp arched brows, coffee mug always in hand, single confident antenna strand, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "professional snoozer who negotiates with his own alarm clock",
+          "wardrobe": "oversized grey boxy tee, mismatched plaid boxers, one sock only, messy bedhead spikes",
+          "appearance": "thin 3D stickman, droopy half-lidded eyes, permanent pillow crease on face, springy antenna hair tuft, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Same bedroom in morning light, duvet shoved to the foot of the bed, nightstand now showing a crumpled receipt and a dead AA battery beside the alarm clock, the clock's LCD reading 07:22 with faint segment ghosting, sunlight scuffing the lime plaster into visible texture",
+      "motion_prompt": "Slow dolly-in over Sam's shoulder toward Maya, she lifts the mug one centimetre and exhales, steam curls and thins, her eyes flick down to the clock and back to him without hurrying, Sam's antenna tuft twitches once as he registers the time",
+      "duration_sec": 3.9,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "NINETY MINUTES AGO",
+        "BEAT_V2"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "MOOD",
+          "value": "side_eye",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.188,
+          "global_frame": 101
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 42,
+          "pause_sec": 0.3,
+          "trigger_time_s": 2.44,
+          "trigger_frame": 59,
+          "global_time_s": 6.628,
+          "global_frame": 159
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 42,
+          "pause_sec": 0.0,
+          "trigger_time_s": 2.44,
+          "trigger_frame": 59,
+          "global_time_s": 6.628,
+          "global_frame": 159
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "U",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "AI",
+          "start": 0.03,
+          "end": 0.083
+        },
+        {
+          "viseme": "E",
+          "start": 0.083,
+          "end": 0.137
+        },
+        {
+          "viseme": "L",
+          "start": 0.137,
+          "end": 0.19
+        },
+        {
+          "viseme": "Rest",
+          "start": 0.19,
+          "end": 0.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.59,
+          "end": 0.634
+        },
+        {
+          "viseme": "E",
+          "start": 0.634,
+          "end": 0.678
+        },
+        {
+          "viseme": "L",
+          "start": 0.678,
+          "end": 0.722
+        },
+        {
+          "viseme": "U",
+          "start": 0.722,
+          "end": 0.766
+        },
+        {
+          "viseme": "L",
+          "start": 0.766,
+          "end": 0.81
+        },
+        {
+          "viseme": "Rest",
+          "start": 0.81,
+          "end": 1.17
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.17,
+          "end": 1.23
+        },
+        {
+          "viseme": "E",
+          "start": 1.23,
+          "end": 1.29
+        },
+        {
+          "viseme": "L",
+          "start": 1.29,
+          "end": 1.35
+        },
+        {
+          "viseme": "U",
+          "start": 1.35,
+          "end": 1.41
+        },
+        {
+          "viseme": "L",
+          "start": 1.41,
+          "end": 1.47
+        },
+        {
+          "viseme": "AI",
+          "start": 1.47,
+          "end": 1.63
+        },
+        {
+          "viseme": "O",
+          "start": 1.63,
+          "end": 1.79
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.39,
+          "end": 2.457
+        },
+        {
+          "viseme": "O",
+          "start": 2.457,
+          "end": 2.523
+        },
+        {
+          "viseme": "L",
+          "start": 2.523,
+          "end": 2.59
+        },
+        {
+          "viseme": "L",
+          "start": 2.59,
+          "end": 2.66
+        },
+        {
+          "viseme": "AI",
+          "start": 2.66,
+          "end": 2.73
+        },
+        {
+          "viseme": "E",
+          "start": 2.73,
+          "end": 2.8
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.8,
+          "end": 2.87
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.87,
+          "end": 2.955
+        },
+        {
+          "viseme": "U",
+          "start": 2.955,
+          "end": 3.04
+        },
+        {
+          "viseme": "L",
+          "start": 3.04,
+          "end": 3.125
+        },
+        {
+          "viseme": "E",
+          "start": 3.125,
+          "end": 3.21
+        }
+      ],
+      "prosody_ref": "audio/dl-snooze-teleport/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "startup_stage",
+        "primary_prop": "briefcase",
+        "props_in_scene": [
+          "briefcase",
+          "alarm_clock"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "You said five minutes",
+            "display_text": "You said five minutes ninety minutes ago. Bold claim, buddy.",
+            "start_frac": 0.0,
+            "end_frac": 0.264,
+            "duration_sec": 1.03,
+            "room": "startup_stage",
+            "lighting": "harsh_office",
+            "prop": "briefcase",
+            "exact_props": [
+              "briefcase"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "briefcase",
+              "alarm_clock"
+            ],
+            "action": "jump_shock",
+            "action_choreography": "jump_shock",
+            "mood_left": "deadpan",
+            "mood_right": "side_eye",
+            "speaker_mood": "side_eye",
+            "listener_mood": "deadpan",
+            "camera_mode": "rack_focus_prop_to_face",
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "morning_chaos",
+            "sfx": "pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "SAID FIVE MINUTES",
+            "reaction_tag": "10X!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "rack_focus_prop_to_face",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "gym_muted",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "ninety minutes ago. Bold",
+            "display_text": "ninety minutes ago. Bold",
+            "start_frac": 0.264,
+            "end_frac": 0.81,
+            "duration_sec": 2.129,
+            "room": "bedroom_morning",
+            "lighting": "morning_gold",
+            "prop": "alarm_clock",
+            "exact_props": [
+              "alarm_clock"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "briefcase",
+              "alarm_clock"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "crowd_silhouette_ots",
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.3,
+            "dead_silence_s": 0.3,
+            "is_silent_beat": false,
+            "category": "morning_chaos",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "NINETY MINUTES AGO",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "back_ots",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "embarrassed_sweat",
+            "expression_right": "neutral_deadpan",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "claim, buddy.",
+            "display_text": "claim, buddy.",
+            "start_frac": 0.81,
+            "end_frac": 1.0,
+            "duration_sec": 0.741,
+            "room": "startup_stage",
+            "lighting": "harsh_office",
+            "prop": "briefcase",
+            "exact_props": [
+              "briefcase"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "briefcase",
+              "alarm_clock"
+            ],
+            "action": "jump_shock",
+            "action_choreography": "jump_shock",
+            "mood_left": "deadpan",
+            "mood_right": "cool_shades",
+            "speaker_mood": "cool_shades",
+            "listener_mood": "deadpan",
+            "camera_mode": "overhead_pov",
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "morning_chaos",
+            "sfx": "whoosh_smear",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "CLAIM BUDDY",
+            "reaction_tag": "10X!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "gym_muted",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "crescent_smear",
+            "smear_duration_frames": 3,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "distant_crowd"
+      },
+      "visual_prompt": "Vertical 9:16 composition, Sam's shoulder anchoring the lower left foreground as a soft out-of-focus mass, Maya sharp in the upper right at eye level, 35mm prime at f/2.0, focus plane on her eyes and the mug rim, shallow but honest depth, documentary handheld stability, natural daylight white balance near 5200K, natural skin pores, authentic fabric weave, physically accurate shadows, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "lead",
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "Full harsh morning sun now flooding the room, hard directional key from frame left throwing a crisp window-mullion shadow across the mattress, bright specular kick off the clock's chrome bezel, deep but detailed shadow under the bed frame, slight lens flare grazing the top of the frame",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "professional snoozer who negotiates with his own alarm clock",
+          "wardrobe": "oversized grey boxy tee, mismatched plaid boxers, one sock only, messy bedhead spikes",
+          "appearance": "thin 3D stickman, droopy half-lidded eyes, permanent pillow crease on face, springy antenna hair tuft, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "already-dressed witness to the time travel",
+          "wardrobe": "teal zip-up hoodie, leggings, yellow towel wrapped as a hair turban, house slippers",
+          "appearance": "slender 3D stickman, sharp arched brows, coffee mug always in hand, single confident antenna strand, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "Bedroom from above at a tilt, alarm clock LCD glaring 08:52 with the colon blinking, a bus passing outside casting a moving light bar across the far wall, floor showing scattered slippers, a dropped phone face-down with a fingerprint-smudged screen, plaster texture and a nail hole with a leaning picture hook",
+      "motion_prompt": "Camera tilts and rolls into the Dutch angle in one quick controlled move as Sam jerks upright, the duvet slides off in a single sheet, the clock's colon blinks twice, sunlight bar from the passing bus sweeps slowly across the wall behind them",
+      "duration_sec": 4.594,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "IT 52 ALREADY",
+        "BEAT_V3"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 8.088,
+          "global_frame": 194
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 12,
+          "pause_sec": 0.3,
+          "trigger_time_s": 1.9,
+          "trigger_frame": 46,
+          "global_time_s": 9.988,
+          "global_frame": 240
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "viseme": "L",
+          "start": 0.08,
+          "end": 0.21
+        },
+        {
+          "viseme": "Rest",
+          "start": 0.21,
+          "end": 0.39
+        },
+        {
+          "viseme": "Rest",
+          "start": 0.39,
+          "end": 0.95
+        },
+        {
+          "viseme": "E",
+          "start": 1.85,
+          "end": 2.07
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.07,
+          "end": 2.11
+        },
+        {
+          "viseme": "L",
+          "start": 2.11,
+          "end": 2.15
+        },
+        {
+          "viseme": "E",
+          "start": 2.15,
+          "end": 2.19
+        },
+        {
+          "viseme": "L",
+          "start": 2.19,
+          "end": 2.23
+        },
+        {
+          "viseme": "E",
+          "start": 2.23,
+          "end": 2.27
+        },
+        {
+          "viseme": "O",
+          "start": 2.27,
+          "end": 2.39
+        },
+        {
+          "viseme": "L",
+          "start": 2.39,
+          "end": 2.51
+        },
+        {
+          "viseme": "E",
+          "start": 2.51,
+          "end": 2.63
+        },
+        {
+          "viseme": "AI",
+          "start": 2.63,
+          "end": 2.8
+        },
+        {
+          "viseme": "L",
+          "start": 2.8,
+          "end": 2.97
+        },
+        {
+          "viseme": "L",
+          "start": 2.97,
+          "end": 3.04
+        },
+        {
+          "viseme": "E",
+          "start": 3.04,
+          "end": 3.11
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.11,
+          "end": 3.18
+        },
+        {
+          "viseme": "E",
+          "start": 3.18,
+          "end": 3.25
+        },
+        {
+          "viseme": "L",
+          "start": 3.25,
+          "end": 3.326
+        },
+        {
+          "viseme": "O",
+          "start": 3.326,
+          "end": 3.402
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.402,
+          "end": 3.478
+        },
+        {
+          "viseme": "E",
+          "start": 3.478,
+          "end": 3.554
+        },
+        {
+          "viseme": "L",
+          "start": 3.554,
+          "end": 3.63
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.63,
+          "end": 3.8
+        },
+        {
+          "viseme": "E",
+          "start": 3.8,
+          "end": 3.97
+        }
+      ],
+      "prosody_ref": "audio/dl-snooze-teleport/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "alarm_clock",
+        "props_in_scene": [
+          "alarm_clock",
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "snap_cut_twist",
+            "line_text": "It's 8:52?! I",
+            "display_text": "It's 8:52?! I blinked once and time robbed me!",
+            "start_frac": 0.0,
+            "end_frac": 0.249,
+            "duration_sec": 1.144,
+            "room": "bedroom_morning",
+            "lighting": "morning_gold",
+            "prop": "alarm_clock",
+            "exact_props": [
+              "alarm_clock"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "alarm_clock",
+              "phone"
+            ],
+            "action": "jump_shock",
+            "action_choreography": "jump_shock",
+            "mood_left": "shock",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "shock",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "snap_reaction_cu",
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.25,
+            "is_silent_beat": false,
+            "category": "morning_chaos",
+            "sfx": "gasp_shock",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "IT'S 852?!",
+            "reaction_tag": "WAKE UP!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "snap_cut_twist",
+            "line_text": "blinked once and",
+            "display_text": "blinked once and",
+            "start_frac": 0.473,
+            "end_frac": 0.667,
+            "duration_sec": 0.891,
+            "room": "bedroom_morning",
+            "lighting": "morning_gold",
+            "prop": "alarm_clock",
+            "exact_props": [
+              "alarm_clock"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "alarm_clock",
+              "phone"
+            ],
+            "action": "jump_shock",
+            "action_choreography": "jump_shock",
+            "mood_left": "panic",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "panic",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "worms_eye_looming",
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.25,
+            "is_silent_beat": false,
+            "category": "morning_chaos",
+            "sfx": "dread_horn",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "BLINKED ONCE",
+            "reaction_tag": "WAKE UP!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "worms_eye_looming",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "snap_cut_twist",
+            "line_text": "time robbed me!",
+            "display_text": "time robbed me!",
+            "start_frac": 0.667,
+            "end_frac": 1.0,
+            "duration_sec": 1.53,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "alarm_clock",
+              "phone"
+            ],
+            "action": "scroll_drop_on_face",
+            "action_choreography": "scroll_drop_on_face",
+            "mood_left": "sleepy_yawn",
+            "mood_right": "smug",
+            "speaker_mood": "sleepy_yawn",
+            "listener_mood": "smug",
+            "camera_mode": "snap_reaction_cu",
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.25,
+            "is_silent_beat": false,
+            "category": "morning_chaos",
+            "sfx": "gasp_shock",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "active_prop",
+            "speech_text": "TIME ROBBED ME!",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Vertical 9:16 with the tilted horizon breaking the frame's balance, Sam's upturned face in the lower centre and the clock digits readable in the upper third, 24mm prime at f/4 to hold both faces and the display, ISO 400, crisp midday contrast with retained shadow detail, real-world lens behaviour and slight barrel at the edges, natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "buddy",
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 50,
+      "lighting": "Softened late-morning light bounced off an opposite building through the sheer curtain, low-contrast wraparound key, no hard shadows, the clock's amber LED now the only saturated colour in a neutral palette, faint ambient bounce from the beige wall",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "professional snoozer who negotiates with his own alarm clock",
+          "wardrobe": "oversized grey boxy tee, mismatched plaid boxers, one sock only, messy bedhead spikes",
+          "appearance": "thin 3D stickman, droopy half-lidded eyes, permanent pillow crease on face, springy antenna hair tuft, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "already-dressed witness to the time travel",
+          "wardrobe": "teal zip-up hoodie, leggings, yellow towel wrapped as a hair turban, house slippers",
+          "appearance": "slender 3D stickman, sharp arched brows, coffee mug always in hand, single confident antenna strand, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Headboard close-up, chipped paint on the pale wood, a single crumb and a folded charging cable on the mattress, the oxidized brass clock sitting slightly behind Sam's shoulder with 08:52 legible once focus lands, curtain fabric weave visible as texture in the background",
+      "motion_prompt": "Focus pulls slowly from Maya's mug and shoulder in the foreground to Sam's dead-eyed face behind, he does not blink for the full beat, one shallow breath moves the tee fabric, dust drifts through the soft light between the planes",
+      "duration_sec": 2.0,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "NO WORDS LEFT",
+        "BEAT_V4"
+      ],
+      "inline_cues": [],
+      "visemes": [],
+      "prosody_ref": "audio/dl-snooze-teleport/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "alarm_clock",
+        "props_in_scene": [
+          "alarm_clock"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 3,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "",
+            "display_text": "",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 2.0,
+            "room": "bedroom_morning",
+            "lighting": "morning_gold",
+            "prop": "alarm_clock",
+            "exact_props": [
+              "alarm_clock"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "alarm_clock"
+            ],
+            "action": "jump_shock",
+            "action_choreography": "jump_shock",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "angry_rage",
+            "camera_mode": "staring_cu_hold",
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 1.8,
+            "is_silent_beat": true,
+            "category": "morning_chaos",
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "staring_cu_punchline",
+            "rico_camera_mode": "staring_cu_hold",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "angry_rage",
+            "expression_right": "staring_soul",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Vertical 9:16 tight on the face with generous headroom for the silent beat, 50mm prime at f/1.8, foreground element melting into a soft neutral bokeh, natural grain in the shadow areas, documentary stillness, colour temperature near 4800K with muted skin tones, natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ],
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "allow_fullscreen_explainer_cutaways": false,
+  "palette": "interior_olive",
+  "ambience_type": "morning_birds"
+}

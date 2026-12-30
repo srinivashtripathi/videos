@@ -1,0 +1,205 @@
+{
+  "video_id": "dl-snooze-teleport",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "lang": "en",
+  "topic": "Snoozing Your Alarm for 5 Minutes",
+  "category": "morning_chaos",
+  "target_duration_sec": 22,
+  "created_at": "2026-12-30T06:36:21.111Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 4,
+    "verified_count": 4,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "sam_sarcastic",
+      "role": "professional snoozer who negotiates with his own alarm clock",
+      "wardrobe": "oversized grey boxy tee, mismatched plaid boxers, one sock only, messy bedhead spikes",
+      "appearance": "thin 3D stickman, droopy half-lidded eyes, permanent pillow crease on face, springy antenna hair tuft"
+    },
+    {
+      "cast_id": "maya_spouse",
+      "role": "already-dressed witness to the time travel",
+      "wardrobe": "teal zip-up hoodie, leggings, yellow towel wrapped as a hair turban, house slippers",
+      "appearance": "slender 3D stickman, sharp arched brows, coffee mug always in hand, single confident antenna strand"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Five More Minutes",
+      "narration": "Five more minutes. That's not laziness, that's strategy.",
+      "citations": [
+        {
+          "claim": "Snooze button first-tap comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "beat_v1"
+        }
+      ],
+      "estimated_duration_sec": 6.8,
+      "visual_direction": {
+        "shot_type": "wide low-angle bed-level two-shot, tiny stage framing with lots of empty negative space above the mattress",
+        "camera_movement": "slow 8% push-in on the alarm_clock, then a 1-frame micro-jolt when the hand slaps snooze",
+        "visual_focus": "the glowing red 7:00 digits on the alarm_clock, with Sam's limp wrist as secondary focus"
+      },
+      "lighting_mood": "warm parchment 2.5D lighting, cold blue pre-dawn window rim on Sam's back, single amber alarm LED as the only saturated point",
+      "lang": "en",
+      "speaker": "lead",
+      "voice_id": "am_michael",
+      "tagged_text": "[MOOD:deadpan] Five more minutes. [PAUSE:0.30] [ACTION:sneak_grab_across] That's not laziness, that's strategy.",
+      "spoken_text": "Five more minutes. That's not laziness, that's strategy.",
+      "display_text": "Five more minutes. That's not laziness, that's strategy.",
+      "inline_cues": [
+        {
+          "cue_type": "MOOD",
+          "value": "deadpan",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 19,
+          "pause_sec": 0.3
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "sneak_grab_across",
+          "char_offset": 19,
+          "pause_sec": 0
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Ninety Minutes Ago",
+      "narration": "You said five minutes ninety minutes ago. Bold claim, buddy.",
+      "citations": [
+        {
+          "claim": "Snooze time-warp escalation beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "beat_v2"
+        }
+      ],
+      "estimated_duration_sec": 6.6,
+      "visual_direction": {
+        "shot_type": "over-the-shoulder from behind Maya, her silhouette framing the left third, Sam a small lump on the right",
+        "camera_movement": "handheld micro-drift down and tilt up to Maya's face, snap-settle on her eyebrow raise",
+        "visual_focus": "steam curling off the coffee_mug against Sam's unbothered face"
+      },
+      "lighting_mood": "warm parchment 2.5D lighting blown out by hard morning shaft, Maya rendered as a soft dark silhouette with a bright rim edge",
+      "lang": "en",
+      "speaker": "buddy",
+      "voice_id": "af_bella",
+      "tagged_text": "[MOOD:side_eye] You said five minutes ninety minutes ago. [PAUSE:0.30] [ACTION:point_roast] Bold claim, buddy.",
+      "spoken_text": "You said five minutes ninety minutes ago. Bold claim, buddy.",
+      "display_text": "You said five minutes ninety minutes ago. Bold claim, buddy.",
+      "inline_cues": [
+        {
+          "cue_type": "MOOD",
+          "value": "side_eye",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 42,
+          "pause_sec": 0.3
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 42,
+          "pause_sec": 0
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "It's 8:52 Already",
+      "narration": "It's 8:52?! I blinked once and time robbed me!",
+      "citations": [
+        {
+          "claim": "Snooze time-travel betrayal punchline",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "beat_v3"
+        }
+      ],
+      "estimated_duration_sec": 6.6,
+      "visual_direction": {
+        "shot_type": "worm's-eye close low angle from the floor, Sam's horrified face towering over the frame with the phone thrust toward lens",
+        "camera_movement": "whip-pan up from the phone screen to Sam's face, then a violent 2-frame shake on the 8:52 reveal",
+        "visual_focus": "the 8:52 phone digits snapping into razor focus while Maya laughs in soft background bokeh"
+      },
+      "lighting_mood": "warm parchment 2.5D lighting with harsh overhead noon spill, deep contrast under Sam's jaw, screen glow punching cyan on his face",
+      "lang": "en",
+      "speaker": "lead",
+      "voice_id": "am_michael",
+      "tagged_text": "[MOOD:shock] It's 8:52?! [PAUSE:0.30] I blinked once and time robbed me!",
+      "spoken_text": "It's 8:52?! I blinked once and time robbed me!",
+      "display_text": "It's 8:52?! I blinked once and time robbed me!",
+      "inline_cues": [
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 12,
+          "pause_sec": 0.3
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "No Words Left",
+      "narration": "",
+      "citations": [
+        {
+          "claim": "silent stare-out vine_boom button",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "beat_v4"
+        }
+      ],
+      "estimated_duration_sec": 2,
+      "visual_direction": {
+        "shot_type": "extreme centered close-up, eyes filling the upper frame, alarm_clock clipped at the bottom edge",
+        "camera_movement": "locked-off tripod hold, zero movement, one subtle 1% zoom creep for unease",
+        "visual_focus": "Sam's unblinking hollow eyes and the dead snoozed alarm_clock in his fist"
+      },
+      "lighting_mood": "muted olive 2.5D lighting, flat frontal key with crushed shadows, no rim light for a deadpan freeze-frame feel",
+      "lang": "en",
+      "speaker": "buddy",
+      "voice_id": "af_bella",
+      "tagged_text": "",
+      "spoken_text": "",
+      "display_text": "",
+      "inline_cues": [],
+      "verification_flag": "verified",
+      "review_notes": "Intentional silent Rico visual-acting hold beat (verified comedy staging).",
+      "neutrality_status": "not_applicable"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "video_id": "dl-snooze-teleport",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "lead",
+  "voice": "am_michael",
+  "speed": 1.02,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-snooze-teleport/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 4.188,
+  "duration_sec": 4.188,
+  "narration": "Five more minutes. That's not laziness, that's strategy.",
+  "tagged_text": "[MOOD:deadpan] Five more minutes. [PAUSE:0.30] [ACTION:sneak_grab_across] That's not laziness, that's strategy.",
+  "inline_cues": [
+    {
+      "cue_type": "MOOD",
+      "value": "deadpan",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 0.0,
+      "global_frame": 0
+    },
+    {
+      "cue_type": "PAUSE",
+      "value": "0.30",
+      "char_offset": 19,
+      "pause_sec": 0.3,
+      "trigger_time_s": 1.74,
+      "trigger_frame": 42,
+      "global_time_s": 1.74,
+      "global_frame": 42
+    },
+    {
+      "cue_type": "ACTION",
+      "value": "sneak_grab_across",
+      "char_offset": 19,
+      "pause_sec": 0.0,
+      "trigger_time_s": 1.74,
+      "trigger_frame": 42,
+      "global_time_s": 1.74,
+      "global_frame": 42
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "FV",
+      "start": 0.0,
+      "end": 0.025
+    },
+    {
+      "viseme": "E",
+      "start": 0.025,
+      "end": 0.1
+    },
+    {
+      "viseme": "FV",
+      "start": 0.1,
+      "end": 0.175
+    },
+    {
+      "viseme": "E",
+      "start": 0.175,
+      "end": 0.25
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.25,
+      "end": 0.31
+    },
+    {
+      "viseme": "O",
+      "start": 0.31,
+      "end": 0.37
+    },
+    {
+      "viseme": "L",
+      "start": 0.37,
+      "end": 0.43
+    },
+    {
+      "viseme": "E",
+      "start": 0.43,
+      "end": 0.49
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.49,
+      "end": 0.554
+    },
+    {
+      "viseme": "E",
+      "start": 0.554,
+      "end": 0.618
+    },
+    {
+      "viseme": "L",
+      "start": 0.618,
+      "end": 0.682
+    },
+    {
+      "viseme": "U",
+      "start": 0.682,
+      "end": 0.746
+    },
+    {
+      "viseme": "L",
+      "start": 0.746,
+      "end": 0.81
+    },
+    {
+      "viseme": "L",
+      "start": 1.69,
+      "end": 1.723
+    },
+    {
+      "viseme": "AI",
+      "start": 1.723,
+      "end": 1.757
+    },
+    {
+      "viseme": "L",
+      "start": 1.757,
+      "end": 1.79
+    },
+    {
+      "viseme": "L",
+      "start": 1.79,
+      "end": 1.843
+    },
+    {
+      "viseme": "O",
+      "start": 1.843,
+      "end": 1.897
+    },
+    {
+      "viseme": "L",
+      "start": 1.897,
+      "end": 1.95
+    },
+    {
+      "viseme": "L",
+      "start": 1.95,
+      "end": 2.078
+    },
+    {
+      "viseme": "AI",
+      "start": 2.078,
+      "end": 2.206
+    },
+    {
+      "viseme": "E",
+      "start": 2.206,
+      "end": 2.334
+    },
+    {
+      "viseme": "L",
+      "start": 2.334,
+      "end": 2.462
+    },
+    {
+      "viseme": "E",
+      "start": 2.462,
+      "end": 2.59
+    },
+    {
+      "viseme": "L",
+      "start": 2.81,
+      "end": 2.863
+    },
+    {
+      "viseme": "AI",
+      "start": 2.863,
+      "end": 2.917
+    },
+    {
+      "viseme": "L",
+      "start": 2.917,
+      "end": 2.97
+    },
+    {
+      "viseme": "L",
+      "start": 2.97,
+      "end": 3.045
+    },
+    {
+      "viseme": "AI",
+      "start": 3.045,
+      "end": 3.12
+    },
+    {
+      "viseme": "L",
+      "start": 3.12,
+      "end": 3.195
+    },
+    {
+      "viseme": "E",
+      "start": 3.195,
+      "end": 3.27
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Five more minutes. That's not laziness. That's strategy.",
+      "start": 0.0,
+      "end": 3.32
+    }
+  ],
+  "words": [
+    {
+      "word": "Five",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "more",
+      "start": 0.3,
+      "end": 0.54
+    },
+    {
+      "word": "minutes.",
+      "start": 0.54,
+      "end": 0.86
+    },
+    {
+      "word": "That's",
+      "start": 1.74,
+      "end": 1.84
+    },
+    {
+      "word": "not",
+      "start": 1.84,
+      "end": 2.0
+    },
+    {
+      "word": "laziness.",
+      "start": 2.0,
+      "end": 2.64
+    },
+    {
+      "word": "That's",
+      "start": 2.86,
+      "end": 3.02
+    },
+    {
+      "word": "strategy.",
+      "start": 3.02,
+      "end": 3.32
+    }
+  ]
+}
