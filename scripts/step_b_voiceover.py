@@ -111,15 +111,43 @@ def collect_flagged_scenes(script_data: dict[str, Any]) -> tuple[bool, list[dict
     for idx, sc in enumerate(scenes, start=1):
         vflag = str(sc.get("verification_flag", "verified")).strip()
         if vflag != "verified":
+            note = str(sc.get("review_notes") or "").strip()
+            neut = str(sc.get("neutrality_status", "unknown")).strip()
+            narr_empty = not str(sc.get("spoken_text") if sc.get("spoken_text") is not None else (sc.get("narration") or "")).strip()
+            is_stale_silent_comedy = (
+                neut == "not_applicable"
+                and "Narration missing or too short for documentary verification" in note
+                and (
+                    narr_empty
+                    or str(sc.get("beat_role") or "").lower() == "staring_cu_punchline"
+                    or str(sc.get("camera_mode") or "").lower() == "staring_cu_hold"
+                    or "silent" in str(sc.get("title") or "").lower()
+                )
+            )
+            if is_stale_silent_comedy:
+                continue
             flagged.append({
                 "scene_id": sc.get("scene_id") or f"scene_{idx}",
                 "scene_number": parse_scene_number(sc, idx),
                 "title": sc.get("title", ""),
                 "verification_flag": vflag,
-                "neutrality_status": sc.get("neutrality_status", "unknown"),
-                "review_notes": sc.get("review_notes") or "Claim verification or neutrality requires human review.",
+                "neutrality_status": neut,
+                "review_notes": note or "Claim verification or neutrality requires human review.",
                 "citations": sc.get("citations") or [],
             })
+
+    if not flagged and len(scenes) > 0:
+        # Only honor summary flag if non-silent scenes actually failed verification
+        all_stale_silent = all(
+            (str(s.get("verification_flag", "verified")).strip() == "verified")
+            or (
+                str(s.get("neutrality_status", "")).strip() == "not_applicable"
+                and "Narration missing or too short for documentary verification" in str(s.get("review_notes") or "")
+            )
+            for s in scenes
+        )
+        if all_stale_silent:
+            return False, []
 
     requires_review = bool(vs.get("requires_human_review", False)) or len(flagged) > 0
     return requires_review, flagged

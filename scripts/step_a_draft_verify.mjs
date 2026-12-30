@@ -105,6 +105,25 @@ const SARCASM_CATEGORIES = new Set([
   'home_chores',
   'shopping_money',
   'work_school_life',
+  'married_life',
+  'sarcastic_real_life',
+  'friends_chaos',
+  'enemies_rivals',
+  'daily_struggles',
+  'social_awkwardness',
+  'budget_delusions',
+  'crypto_hype_fails',
+  'emi_credit_traps',
+  'salary_day_vanish',
+  'startup_bs_pitch',
+  'ancient_blunders',
+  'royal_drama',
+  'science_petty_feuds',
+  'war_tactics_gone_wrong',
+  'prod_deploy_chaos',
+  'ai_buzzword_ceo',
+  'helpdesk_pain',
+  'password_nightmares',
   'dark_sarcasm',
   'corporate_satire',
   'modern_life_irony',
@@ -1343,13 +1362,21 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
       reasons.push('Custom uncached topic drafted offline without external Qwen verification or primary source confirmation');
     }
 
-    if (!sc.narration || sc.narration.split(/\s+/).length < 5) {
+    const isComedyOrSilent =
+      SARCASM_CATEGORIES.has(category) ||
+      String(sc.beat_role || '').toLowerCase() === 'staring_cu_punchline' ||
+      String(sc.camera_mode || '').toLowerCase() === 'staring_cu_hold' ||
+      Number(sc.dead_silence_s || 0) >= 0.5 ||
+      (!neutralityRequired && String(sc.title || '').toLowerCase().includes('silent'));
+
+    const narrTrim = String(sc.narration || '').trim();
+    if (!isComedyOrSilent && (!narrTrim || narrTrim.split(/\s+/).length < 5)) {
       reasons.push('Narration missing or too short for documentary verification');
     }
 
     // Citation completeness & source quality (documentary categories only)
     const citations = Array.isArray(sc.citations) ? sc.citations : [];
-    if (!SARCASM_CATEGORIES.has(category)) {
+    if (!isComedyOrSilent) {
       if (citations.length === 0) {
         reasons.push('Missing citations array for factual claims');
       } else {
@@ -1369,20 +1396,22 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
       }
     }
 
-    // Speculative / uncertain claims scan
+    // Speculative / uncertain claims scan (documentary categories only)
     const combinedText = `${sc.title} ${sc.narration} ${citations.map((c) => c.claim).join(' ')}`;
-    const speculativeHits = combinedText.match(UNCERTAIN_SPECULATIVE_REGEX);
-    if (speculativeHits && speculativeHits.length > 0) {
-      reasons.push(`Speculative or unverified phrasing detected: ${[...new Set(speculativeHits)].join(', ')}`);
-    }
+    if (!isComedyOrSilent) {
+      const speculativeHits = combinedText.match(UNCERTAIN_SPECULATIVE_REGEX);
+      if (speculativeHits && speculativeHits.length > 0) {
+        reasons.push(`Speculative or unverified phrasing detected: ${[...new Set(speculativeHits)].join(', ')}`);
+      }
 
-    // Photorealism check
-    const styleHits = combinedText.match(FORBIDDEN_STYLE_REGEX);
-    if (styleHits && styleHits.length > 0) {
-      reasons.push(`Non-documentary style buzzwords detected: ${[...new Set(styleHits)].join(', ')}`);
-    }
-    if (idx === 0 && castForbidden.length > 0) {
-      reasons.push(`Character cast contains forbidden non-photorealistic terms: ${[...new Set(castForbidden)].join(', ')}`);
+      // Photorealism check (documentary categories only)
+      const styleHits = combinedText.match(FORBIDDEN_STYLE_REGEX);
+      if (styleHits && styleHits.length > 0) {
+        reasons.push(`Non-documentary style buzzwords detected: ${[...new Set(styleHits)].join(', ')}`);
+      }
+      if (idx === 0 && castForbidden.length > 0) {
+        reasons.push(`Character cast contains forbidden non-photorealistic terms: ${[...new Set(castForbidden)].join(', ')}`);
+      }
     }
 
     // Geopolitical & World History guardrails: explicit dates + neutral non-partisan phrasing
@@ -1417,10 +1446,11 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
 
     const { _isUnverifiedCustomTemplate, ...cleanScene } = sc;
     audited.push({
+      ...cleanScene,
       scene_id: `scene_${idx + 1}`,
       scene_number: idx + 1,
       title: String(cleanScene.title),
-      narration: String(cleanScene.narration),
+      narration: String(cleanScene.narration ?? ''),
       citations: citations.map((c) => ({
         claim: String(c.claim || ''),
         source: String(c.source || ''),
@@ -1429,11 +1459,15 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
       verification_flag: flagged ? 'needs_human_review' : 'verified',
       review_notes: flagged
         ? reasons.join('; ')
-        : (neutralityRequired
-          ? 'Verified against primary citations; explicit dates and neutral non-partisan language confirmed.'
-          : 'Verified against cited institutional sources; quantitative metrics and dates confirmed.'),
+        : (isComedyOrSilent && !narrTrim
+          ? 'Intentional silent Rico visual-acting hold beat (verified comedy staging).'
+          : isComedyOrSilent
+            ? 'Comedy fiction beat (no factual documentary claim review required).'
+            : (neutralityRequired
+              ? 'Verified against primary citations; explicit dates and neutral non-partisan language confirmed.'
+              : 'Verified against cited institutional sources; quantitative metrics and dates confirmed.')),
       neutrality_status: neutralityRequired ? 'neutral_dated' : 'not_applicable',
-      estimated_duration_sec: Math.round(Number(cleanScene.estimated_duration_sec || 25) * 10) / 10,
+      estimated_duration_sec: Math.round(Number(cleanScene.estimated_duration_sec || (isComedyOrSilent && !narrTrim ? 1.8 : 25)) * 10) / 10,
     });
   }
 
