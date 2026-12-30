@@ -1,0 +1,342 @@
+{
+  "video_id": "tec-en-it-works-on-my-machine-friday-5-pm-deploy",
+  "scene_id": "scene_2",
+  "scene_number": 2,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "voice": "am_michael",
+  "speed": 1.02,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/tec-en-it-works-on-my-machine-friday-5-pm-deploy/scene_2.wav",
+  "start_sec": 6.902,
+  "end_sec": 11.964,
+  "duration_sec": 5.062,
+  "narration": "Why is the production server rack blinking bright red and screaming like a kettle?",
+  "tagged_text": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] Why is the production server rack blinking bright red and screaming like a kettle?",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "dutch_shock",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 6.902,
+      "global_frame": 166
+    },
+    {
+      "cue_type": "ACTION",
+      "value": "jump_shock",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 6.902,
+      "global_frame": 166
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "panic",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 6.902,
+      "global_frame": 166
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "WQ",
+      "start": 0.0,
+      "end": 0.06
+    },
+    {
+      "viseme": "E",
+      "start": 0.06,
+      "end": 0.17
+    },
+    {
+      "viseme": "E",
+      "start": 0.17,
+      "end": 0.37
+    },
+    {
+      "viseme": "L",
+      "start": 0.37,
+      "end": 0.44
+    },
+    {
+      "viseme": "E",
+      "start": 0.44,
+      "end": 0.51
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.51,
+      "end": 0.558
+    },
+    {
+      "viseme": "L",
+      "start": 0.558,
+      "end": 0.606
+    },
+    {
+      "viseme": "O",
+      "start": 0.606,
+      "end": 0.654
+    },
+    {
+      "viseme": "L",
+      "start": 0.654,
+      "end": 0.702
+    },
+    {
+      "viseme": "U",
+      "start": 0.702,
+      "end": 0.75
+    },
+    {
+      "viseme": "E",
+      "start": 0.75,
+      "end": 0.854
+    },
+    {
+      "viseme": "L",
+      "start": 0.854,
+      "end": 0.958
+    },
+    {
+      "viseme": "FV",
+      "start": 0.958,
+      "end": 1.062
+    },
+    {
+      "viseme": "E",
+      "start": 1.062,
+      "end": 1.166
+    },
+    {
+      "viseme": "L",
+      "start": 1.166,
+      "end": 1.27
+    },
+    {
+      "viseme": "L",
+      "start": 1.27,
+      "end": 1.53
+    },
+    {
+      "viseme": "AI",
+      "start": 1.53,
+      "end": 1.79
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.79,
+      "end": 1.89
+    },
+    {
+      "viseme": "L",
+      "start": 1.89,
+      "end": 1.99
+    },
+    {
+      "viseme": "E",
+      "start": 1.99,
+      "end": 2.09
+    },
+    {
+      "viseme": "L",
+      "start": 2.09,
+      "end": 2.19
+    },
+    {
+      "viseme": "E",
+      "start": 2.19,
+      "end": 2.29
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.29,
+      "end": 2.41
+    },
+    {
+      "viseme": "L",
+      "start": 2.41,
+      "end": 2.53
+    },
+    {
+      "viseme": "E",
+      "start": 2.53,
+      "end": 2.65
+    },
+    {
+      "viseme": "L",
+      "start": 2.65,
+      "end": 2.77
+    },
+    {
+      "viseme": "L",
+      "start": 2.77,
+      "end": 2.87
+    },
+    {
+      "viseme": "E",
+      "start": 2.87,
+      "end": 2.97
+    },
+    {
+      "viseme": "L",
+      "start": 2.97,
+      "end": 3.07
+    },
+    {
+      "viseme": "AI",
+      "start": 3.07,
+      "end": 3.2
+    },
+    {
+      "viseme": "L",
+      "start": 3.2,
+      "end": 3.33
+    },
+    {
+      "viseme": "L",
+      "start": 3.33,
+      "end": 3.382
+    },
+    {
+      "viseme": "E",
+      "start": 3.382,
+      "end": 3.434
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.434,
+      "end": 3.486
+    },
+    {
+      "viseme": "E",
+      "start": 3.486,
+      "end": 3.538
+    },
+    {
+      "viseme": "L",
+      "start": 3.538,
+      "end": 3.59
+    },
+    {
+      "viseme": "L",
+      "start": 3.59,
+      "end": 3.87
+    },
+    {
+      "viseme": "E",
+      "start": 3.87,
+      "end": 4.15
+    },
+    {
+      "viseme": "AI",
+      "start": 4.15,
+      "end": 4.23
+    },
+    {
+      "viseme": "E",
+      "start": 4.23,
+      "end": 4.303
+    },
+    {
+      "viseme": "L",
+      "start": 4.303,
+      "end": 4.377
+    },
+    {
+      "viseme": "E",
+      "start": 4.377,
+      "end": 4.45
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Why is the production server rack blinking bright red and screaming like a kettle?",
+      "start": 0.0,
+      "end": 4.5
+    }
+  ],
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "is",
+      "start": 0.22,
+      "end": 0.42
+    },
+    {
+      "word": "the",
+      "start": 0.42,
+      "end": 0.56
+    },
+    {
+      "word": "production",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "word": "server",
+      "start": 0.8,
+      "end": 1.32
+    },
+    {
+      "word": "rack",
+      "start": 1.32,
+      "end": 1.84
+    },
+    {
+      "word": "blinking",
+      "start": 1.84,
+      "end": 2.34
+    },
+    {
+      "word": "bright",
+      "start": 2.34,
+      "end": 2.82
+    },
+    {
+      "word": "red",
+      "start": 2.82,
+      "end": 3.12
+    },
+    {
+      "word": "and",
+      "start": 3.12,
+      "end": 3.38
+    },
+    {
+      "word": "screaming",
+      "start": 3.38,
+      "end": 3.64
+    },
+    {
+      "word": "like",
+      "start": 3.64,
+      "end": 4.2
+    },
+    {
+      "word": "a",
+      "start": 4.2,
+      "end": 4.28
+    },
+    {
+      "word": "kettle?",
+      "start": 4.28,
+      "end": 4.5
+    }
+  ]
+}

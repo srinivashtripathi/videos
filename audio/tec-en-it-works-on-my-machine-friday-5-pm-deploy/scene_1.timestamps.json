@@ -1,0 +1,397 @@
+{
+  "video_id": "tec-en-it-works-on-my-machine-friday-5-pm-deploy",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "dev_chaotic_friend",
+  "voice": "am_adam",
+  "speed": 1.1,
+  "pitch_shift_semitones": 1.2,
+  "sample_rate": 24000,
+  "wav_path": "audio/tec-en-it-works-on-my-machine-friday-5-pm-deploy/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 6.902,
+  "duration_sec": 6.902,
+  "narration": "Tiny one-line CSS fix at 4:59 PM Friday! Zero tests needed, pushing straight to main!",
+  "tagged_text": "[CAM:wide] [MOOD:smug] Tiny one-line CSS fix at 4:59 PM Friday! Zero tests needed, pushing straight to main!",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "wide",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 0.0,
+      "global_frame": 0
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "smug",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 0.0,
+      "global_frame": 0
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.05
+    },
+    {
+      "viseme": "L",
+      "start": 0.05,
+      "end": 0.1
+    },
+    {
+      "viseme": "E",
+      "start": 0.1,
+      "end": 0.15
+    },
+    {
+      "viseme": "O",
+      "start": 0.15,
+      "end": 0.217
+    },
+    {
+      "viseme": "L",
+      "start": 0.217,
+      "end": 0.283
+    },
+    {
+      "viseme": "E",
+      "start": 0.283,
+      "end": 0.35
+    },
+    {
+      "viseme": "L",
+      "start": 0.35,
+      "end": 0.425
+    },
+    {
+      "viseme": "E",
+      "start": 0.425,
+      "end": 0.5
+    },
+    {
+      "viseme": "L",
+      "start": 0.5,
+      "end": 0.575
+    },
+    {
+      "viseme": "E",
+      "start": 0.575,
+      "end": 0.65
+    },
+    {
+      "viseme": "Rest",
+      "start": 0.65,
+      "end": 0.93
+    },
+    {
+      "viseme": "FV",
+      "start": 0.93,
+      "end": 1.21
+    },
+    {
+      "viseme": "E",
+      "start": 1.21,
+      "end": 1.49
+    },
+    {
+      "viseme": "AI",
+      "start": 1.49,
+      "end": 1.6
+    },
+    {
+      "viseme": "L",
+      "start": 1.6,
+      "end": 1.71
+    },
+    {
+      "viseme": "Rest",
+      "start": 1.71,
+      "end": 1.93
+    },
+    {
+      "viseme": "Rest",
+      "start": 1.93,
+      "end": 2.79
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.79,
+      "end": 3.17
+    },
+    {
+      "viseme": "FV",
+      "start": 3.17,
+      "end": 3.27
+    },
+    {
+      "viseme": "L",
+      "start": 3.27,
+      "end": 3.37
+    },
+    {
+      "viseme": "E",
+      "start": 3.37,
+      "end": 3.47
+    },
+    {
+      "viseme": "L",
+      "start": 3.47,
+      "end": 3.57
+    },
+    {
+      "viseme": "AI",
+      "start": 3.57,
+      "end": 3.67
+    },
+    {
+      "viseme": "E",
+      "start": 4.51,
+      "end": 4.53
+    },
+    {
+      "viseme": "L",
+      "start": 4.523,
+      "end": 4.543
+    },
+    {
+      "viseme": "O",
+      "start": 4.537,
+      "end": 4.557
+    },
+    {
+      "viseme": "L",
+      "start": 4.51,
+      "end": 4.61
+    },
+    {
+      "viseme": "E",
+      "start": 4.61,
+      "end": 4.71
+    },
+    {
+      "viseme": "L",
+      "start": 4.71,
+      "end": 4.81
+    },
+    {
+      "viseme": "L",
+      "start": 4.81,
+      "end": 4.878
+    },
+    {
+      "viseme": "E",
+      "start": 4.878,
+      "end": 4.946
+    },
+    {
+      "viseme": "L",
+      "start": 4.946,
+      "end": 5.014
+    },
+    {
+      "viseme": "E",
+      "start": 5.014,
+      "end": 5.082
+    },
+    {
+      "viseme": "L",
+      "start": 5.082,
+      "end": 5.15
+    },
+    {
+      "viseme": "MBP",
+      "start": 5.15,
+      "end": 5.226
+    },
+    {
+      "viseme": "U",
+      "start": 5.226,
+      "end": 5.302
+    },
+    {
+      "viseme": "L",
+      "start": 5.302,
+      "end": 5.378
+    },
+    {
+      "viseme": "E",
+      "start": 5.378,
+      "end": 5.454
+    },
+    {
+      "viseme": "L",
+      "start": 5.454,
+      "end": 5.53
+    },
+    {
+      "viseme": "L",
+      "start": 5.53,
+      "end": 5.615
+    },
+    {
+      "viseme": "AI",
+      "start": 5.615,
+      "end": 5.7
+    },
+    {
+      "viseme": "E",
+      "start": 5.7,
+      "end": 5.785
+    },
+    {
+      "viseme": "L",
+      "start": 5.785,
+      "end": 5.87
+    },
+    {
+      "viseme": "L",
+      "start": 5.87,
+      "end": 6.0
+    },
+    {
+      "viseme": "O",
+      "start": 6.0,
+      "end": 6.13
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.13,
+      "end": 6.162
+    },
+    {
+      "viseme": "AI",
+      "start": 6.162,
+      "end": 6.194
+    },
+    {
+      "viseme": "E",
+      "start": 6.194,
+      "end": 6.226
+    },
+    {
+      "viseme": "L",
+      "start": 6.226,
+      "end": 6.258
+    },
+    {
+      "viseme": "E",
+      "start": 6.258,
+      "end": 6.29
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Tiny one-line CSS fix at 4.59 PM Friday.",
+      "start": 0.0,
+      "end": 3.72
+    },
+    {
+      "text": "Zero tests needed pushing straight to Maine.",
+      "start": 4.56,
+      "end": 6.34
+    }
+  ],
+  "words": [
+    {
+      "word": "Tiny",
+      "start": 0.0,
+      "end": 0.2
+    },
+    {
+      "word": "one",
+      "start": 0.2,
+      "end": 0.4
+    },
+    {
+      "word": "-line",
+      "start": 0.4,
+      "end": 0.7
+    },
+    {
+      "word": "CSS",
+      "start": 0.7,
+      "end": 0.98
+    },
+    {
+      "word": "fix",
+      "start": 0.98,
+      "end": 1.54
+    },
+    {
+      "word": "at",
+      "start": 1.54,
+      "end": 1.76
+    },
+    {
+      "word": "4",
+      "start": 1.76,
+      "end": 1.98
+    },
+    {
+      "word": ".59",
+      "start": 1.98,
+      "end": 2.84
+    },
+    {
+      "word": "PM",
+      "start": 2.84,
+      "end": 3.22
+    },
+    {
+      "word": "Friday.",
+      "start": 3.22,
+      "end": 3.72
+    },
+    {
+      "word": "Zero",
+      "start": 4.56,
+      "end": 4.57
+    },
+    {
+      "word": "tests",
+      "start": 4.56,
+      "end": 4.86
+    },
+    {
+      "word": "needed",
+      "start": 4.86,
+      "end": 5.2
+    },
+    {
+      "word": "pushing",
+      "start": 5.2,
+      "end": 5.58
+    },
+    {
+      "word": "straight",
+      "start": 5.58,
+      "end": 5.92
+    },
+    {
+      "word": "to",
+      "start": 5.92,
+      "end": 6.18
+    },
+    {
+      "word": "Maine.",
+      "start": 6.18,
+      "end": 6.34
+    }
+  ]
+}

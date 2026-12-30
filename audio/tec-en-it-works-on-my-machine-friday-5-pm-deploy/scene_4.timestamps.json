@@ -1,0 +1,107 @@
+{
+  "video_id": "tec-en-it-works-on-my-machine-friday-5-pm-deploy",
+  "scene_id": "scene_4",
+  "scene_number": 4,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "voice": "am_michael",
+  "speed": 1.02,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/tec-en-it-works-on-my-machine-friday-5-pm-deploy/scene_4.wav",
+  "start_sec": 15.966,
+  "end_sec": 17.614,
+  "duration_sec": 1.648,
+  "narration": "Weekend canceled!",
+  "tagged_text": "[CAM:close_left] [MOOD:exhausted] Weekend canceled!",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "close_left",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 15.966,
+      "global_frame": 383
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "exhausted",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 15.966,
+      "global_frame": 383
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "WQ",
+      "start": 0.0,
+      "end": 0.05
+    },
+    {
+      "viseme": "E",
+      "start": 0.05,
+      "end": 0.15
+    },
+    {
+      "viseme": "AI",
+      "start": 0.15,
+      "end": 0.24
+    },
+    {
+      "viseme": "L",
+      "start": 0.24,
+      "end": 0.33
+    },
+    {
+      "viseme": "AI",
+      "start": 0.33,
+      "end": 0.46
+    },
+    {
+      "viseme": "L",
+      "start": 0.46,
+      "end": 0.59
+    },
+    {
+      "viseme": "E",
+      "start": 0.59,
+      "end": 0.72
+    },
+    {
+      "viseme": "L",
+      "start": 0.72,
+      "end": 0.85
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "We can cancel.",
+      "start": 0.0,
+      "end": 0.9
+    }
+  ],
+  "words": [
+    {
+      "word": "We",
+      "start": 0.0,
+      "end": 0.2
+    },
+    {
+      "word": "can",
+      "start": 0.2,
+      "end": 0.38
+    },
+    {
+      "word": "cancel.",
+      "start": 0.38,
+      "end": 0.9
+    }
+  ]
+}

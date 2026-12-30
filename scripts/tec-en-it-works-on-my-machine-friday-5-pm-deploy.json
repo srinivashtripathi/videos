@@ -1,0 +1,331 @@
+{
+  "video_id": "tec-en-it-works-on-my-machine-friday-5-pm-deploy",
+  "niche_pack": "tech_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "choreography_id": "",
+  "furniture_parent": "",
+  "allow_brawl_cloud": true,
+  "lang": "en",
+  "topic": "It Works on My Machine Friday 5 PM Deploy",
+  "category": "prod_deploy_chaos",
+  "target_duration_sec": 22,
+  "created_at": "2026-12-30T14:06:44.854Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "sam_sarcastic",
+      "role": "Burnt-Out Senior Engineer",
+      "wardrobe": "Backward cap and subtle hoodie collar",
+      "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink"
+    },
+    {
+      "cast_id": "maya_spouse",
+      "role": "Sharp Voice of Reason",
+      "wardrobe": "Ponytail bow and crisp collar",
+      "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "beat_role": "calm_setup",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "dev_chaotic_friend",
+      "listener_id": "sam_sarcastic",
+      "speaker": "dev_chaotic_friend",
+      "speaker_mood": "focused",
+      "listener_mood": "smug",
+      "action_choreography": "sit_scroll",
+      "camera_mode": "wide",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "office_cubicle",
+      "prop": "laptop",
+      "exact_props": [
+        "laptop"
+      ],
+      "prop_state": null,
+      "title": "It Works on My Machine Friday 5 PM Deploy",
+      "tagged_text": "[CAM:wide] [MOOD:smug] Tiny one-line CSS fix at 4:59 PM Friday! Zero tests needed, pushing straight to main!",
+      "spoken_text": "Tiny one-line CSS fix at 4:59 PM Friday! Zero tests needed, pushing straight to main!",
+      "display_text": "Tiny one-line CSS fix at 4:59 PM Friday! Zero tests needed, pushing straight to main!",
+      "narration": "Tiny one-line CSS fix at 4:59 PM Friday! Zero tests needed, pushing straight to main!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "wide",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Tech & Office Satire Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "beat_role": "escalation_bait",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "maya_spouse",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "shock",
+      "listener_mood": "panic",
+      "action_choreography": "jump_shock",
+      "camera_mode": "dutch_shock",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "server_room",
+      "prop": "server_rack",
+      "exact_props": [
+        "server_rack"
+      ],
+      "prop_state": null,
+      "title": "It Works on My Machine Friday 5 PM Deploy",
+      "tagged_text": "[CAM:dutch_shock] [ACTION:jump_shock] [MOOD:panic] Why is the production server rack blinking bright red and screaming like a kettle?",
+      "spoken_text": "Why is the production server rack blinking bright red and screaming like a kettle?",
+      "display_text": "Why is the production server rack blinking bright red and screaming like a kettle?",
+      "narration": "Why is the production server rack blinking bright red and screaming like a kettle?",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "dutch_shock",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "jump_shock",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Tech & Office Satire Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "beat_role": "escalation_bait",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "dev_chaotic_friend",
+      "listener_id": "sam_sarcastic",
+      "speaker": "dev_chaotic_friend",
+      "speaker_mood": "angry_rage",
+      "listener_mood": "cool_shades",
+      "action_choreography": "wave_panic",
+      "camera_mode": "ots_right",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "server_room",
+      "prop": "fire_extinguisher",
+      "exact_props": [
+        "fire_extinguisher"
+      ],
+      "prop_state": null,
+      "title": "It Works on My Machine Friday 5 PM Deploy",
+      "tagged_text": "[CAM:ots_right] [MOOD:angry_rage] Weird! It worked completely fine on my laptop while muted in dark mode!",
+      "spoken_text": "Weird! It worked completely fine on my laptop while muted in dark mode!",
+      "display_text": "Weird! It worked completely fine on my laptop while muted in dark mode!",
+      "narration": "Weird! It worked completely fine on my laptop while muted in dark mode!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_right",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "angry_rage",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Tech & Office Satire Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "beat_role": "abrupt_chaos_twist",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "maya_spouse",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "deadpan",
+      "listener_mood": "exhausted",
+      "action_choreography": "facepalm_slump",
+      "camera_mode": "close_left",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "bedroom_morning",
+      "prop": "phone",
+      "exact_props": [
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "It Works on My Machine Friday 5 PM Deploy",
+      "tagged_text": "[CAM:close_left] [MOOD:exhausted] Weekend canceled!",
+      "spoken_text": "Weekend canceled!",
+      "display_text": "Weekend canceled!",
+      "narration": "Weekend canceled!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "close_left",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "exhausted",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Tech & Office Satire Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "beat_role": "staring_cu_punchline",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "maya_spouse",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "blank_stare",
+      "listener_mood": "smug",
+      "action_choreography": "look_down_shock",
+      "camera_mode": "staring_cu_hold",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 1.8,
+      "room": "bedroom_morning",
+      "prop": "phone",
+      "exact_props": [
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "It Works on My Machine Friday 5 PM Deploy",
+      "tagged_text": "",
+      "spoken_text": "",
+      "display_text": "",
+      "narration": "",
+      "inline_cues": [],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Tech & Office Satire Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 1.8,
+      "lang": "en",
+      "voice_id": "am_michael"
+    }
+  ],
+  "originality": {
+    "video_id": "tec-en-it-works-on-my-machine-friday-5-pm-deploy",
+    "originality_passed": true,
+    "max_prior_similarity": 0,
+    "most_similar_video_id": "",
+    "threshold": 0.3,
+    "compared_scripts": 40,
+    "banned_plot_hits": [],
+    "third_party_brand_hits": [],
+    "reasons": []
+  }
+}
