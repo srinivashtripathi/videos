@@ -1,0 +1,1699 @@
+{
+  "video_id": "dl-grocery-one-trip",
+  "niche_pack": "daily_life_comedy",
+  "lang": "en",
+  "choreography_id": "",
+  "furniture_parent": "",
+  "allow_dust_fight": true,
+  "aspect_ratio": "9:16",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/dl-grocery-one-trip/skill_plan.json",
+  "prosody_path": "audio/dl-grocery-one-trip/prosody.json",
+  "cutaway_count": 0,
+  "continuity_validated": true,
+  "continuity_fixes": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "lead",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "Overcast north-facing window daylight as key, soft and directional from camera left; a single warm tungsten hallway bulb as practical fill above, bouncing off beige plaster; natural falloff into the corridor, faint dust motes catching the beam, physically accurate contact shadows under every bag",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "The deadpan roommate who warned everyone and enjoyed the disaster",
+          "wardrobe": "Faded grey hoodie, drawstring loose, one sock visible, house slippers",
+          "appearance": "Thin ink-line stickman, dot eyes, permanent flat brow, tiny coffee stain on chest, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "The overconfident buddy who refuses to make two trips",
+          "wardrobe": "Bright orange tee, backwards cap, one sneaker untied, wristband on forearm",
+          "appearance": "Springy ink-line stickman, wide dot eyes, exaggerated stick fingers, sweat ticks, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Narrow apartment entryway: chipped terrazzo floor, scuffed white baseboard, dented brass deadbolt plate, weathered wooden shoe rack with salt-crusted soles, a produce box of bruised apples, faint water ring on the linoleum, dust settled in the door threshold",
+      "motion_prompt": "Slow, steady 4-second push-in down the hallway at chest height; Dev shuffles forward under the tower of bags, shoulders hunched, bags swaying a half-second behind his body weight; Sam does not move, only blinks once as the frame tightens on the doorway",
+      "duration_sec": 4.315,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "TWELVE BAGS ONE",
+        "12 BAGS 0 ARMS"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "sneak_grab_across|MOOD:side_eye|CAM:wide_tiny_stage",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "Rest",
+          "start": 0.0,
+          "end": 0.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.15,
+          "end": 0.28
+        },
+        {
+          "viseme": "AI",
+          "start": 0.28,
+          "end": 0.41
+        },
+        {
+          "viseme": "O",
+          "start": 0.81,
+          "end": 0.83
+        },
+        {
+          "viseme": "L",
+          "start": 0.823,
+          "end": 0.843
+        },
+        {
+          "viseme": "E",
+          "start": 0.837,
+          "end": 0.857
+        },
+        {
+          "viseme": "L",
+          "start": 0.85,
+          "end": 0.95
+        },
+        {
+          "viseme": "E",
+          "start": 0.95,
+          "end": 1.05
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "viseme": "L",
+          "start": 1.63,
+          "end": 1.663
+        },
+        {
+          "viseme": "E",
+          "start": 1.663,
+          "end": 1.697
+        },
+        {
+          "viseme": "FV",
+          "start": 1.697,
+          "end": 1.73
+        },
+        {
+          "viseme": "L",
+          "start": 1.73,
+          "end": 1.85
+        },
+        {
+          "viseme": "AI",
+          "start": 1.85,
+          "end": 1.97
+        },
+        {
+          "viseme": "L",
+          "start": 1.97,
+          "end": 2.09
+        },
+        {
+          "viseme": "L",
+          "start": 2.09,
+          "end": 2.137
+        },
+        {
+          "viseme": "O",
+          "start": 2.137,
+          "end": 2.183
+        },
+        {
+          "viseme": "L",
+          "start": 2.183,
+          "end": 2.23
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.23,
+          "end": 2.282
+        },
+        {
+          "viseme": "L",
+          "start": 2.282,
+          "end": 2.334
+        },
+        {
+          "viseme": "AI",
+          "start": 2.334,
+          "end": 2.386
+        },
+        {
+          "viseme": "FV",
+          "start": 2.386,
+          "end": 2.438
+        },
+        {
+          "viseme": "E",
+          "start": 2.438,
+          "end": 2.49
+        },
+        {
+          "viseme": "L",
+          "start": 2.49,
+          "end": 2.697
+        },
+        {
+          "viseme": "AI",
+          "start": 2.697,
+          "end": 2.903
+        },
+        {
+          "viseme": "L",
+          "start": 2.903,
+          "end": 3.11
+        },
+        {
+          "viseme": "FV",
+          "start": 3.11,
+          "end": 3.17
+        },
+        {
+          "viseme": "E",
+          "start": 3.17,
+          "end": 3.23
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.23,
+          "end": 3.322
+        },
+        {
+          "viseme": "U",
+          "start": 3.322,
+          "end": 3.414
+        },
+        {
+          "viseme": "L",
+          "start": 3.414,
+          "end": 3.506
+        },
+        {
+          "viseme": "E",
+          "start": 3.506,
+          "end": 3.598
+        },
+        {
+          "viseme": "L",
+          "start": 3.598,
+          "end": 3.69
+        }
+      ],
+      "prosody_ref": "audio/dl-grocery-one-trip/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "street_sidewalk",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "silhouette_hook",
+            "line_text": "Twelve bags, one trip?",
+            "display_text": "Twelve bags, one trip? Dev, that's not bravery, that's physics bullying.",
+            "start_frac": 0.0,
+            "end_frac": 0.321,
+            "duration_sec": 1.385,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "focused",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "wide_tiny_stage",
+            "camera_vantage": "vantage_wide_establishing",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": true,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "none",
+            "has_second_char": false,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "TWELVE BAGS TRIP?",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "calm_setup",
+            "rico_camera_mode": "wide_tiny_stage",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "outdoor_parchment",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "silhouette_hook",
+            "line_text": "Dev, that's not bravery",
+            "display_text": "Dev, that's not bravery",
+            "start_frac": 0.449,
+            "end_frac": 0.679,
+            "duration_sec": 0.992,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "smug",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "smug",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "rack_focus_prop_to_face",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "sarcastic_deadpan",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "orange_bounce",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "DEV THAT'S NOT",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "rack_focus_prop_to_face",
+            "view_angle": "side_profile",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "outdoor_parchment",
+            "expression_left": "smug_scheming",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "silhouette_hook",
+            "line_text": "that's physics bullying.",
+            "display_text": "that's physics bullying.",
+            "start_frac": 0.679,
+            "end_frac": 1.0,
+            "duration_sec": 1.385,
+            "room": "street_sidewalk",
+            "lighting": "morning_gold",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "focused",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "orange_bounce",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "THAT'S PHYSICS",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "outdoor_parchment",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "outdoor_parchment",
+        "ambience_type": "morning_birds"
+      },
+      "visual_prompt": "Vertical 9:16 documentary frame, 24mm prime, deep focus from the terrazzo floor to the hallway ceiling; twelve grocery bags stacked in Dev's arms, plastic and canvas textures reading individually, one paper bag splitting at the seam; Sam framed in the doorway right, half in shadow, flat brow lit by window spill; grain structure of real film stock, natural skin pores, fabric weave legible, muted domestic color palette of beige, grey and one saturated orange, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "no waxy or airbrushed skin surfaces",
+        "no plastic sheen on fabric or bag handles",
+        "no oversaturated contrast or crushed blacks",
+        "no lens flare, no artificial light streaks",
+        "no watermarks, subtitles, or on-screen text",
+        "no duplicated limbs or extra grocery bags",
+        "no glossy synthetic surface reflections"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "buddy",
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "Hard low side light from a kitchen window raking across the floor, single overhead tungsten bulb creating a warm rim on the cap brim; deep soft shadow pooling at Dev's feet, cool ambient bounce from the refrigerator door",
+      "character_cast": [
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "The overconfident buddy who refuses to make two trips",
+          "wardrobe": "Bright orange tee, backwards cap, one sneaker untied, wristband on forearm",
+          "appearance": "Springy ink-line stickman, wide dot eyes, exaggerated stick fingers, sweat ticks, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "Apartment kitchen threshold: cracked ceramic tile, a dented aluminum step stool, a chipped enamel colander drying on a towel rail, worn oak cabinet fronts with warped veneer edges, a scuffed mop head leaning in the corner",
+      "motion_prompt": "Camera holds low and tilts up slightly over 4.4 seconds as Dev redistributes the bags onto one elbow, tendons and stick fingers straining; Sam's head turns a few degrees into frame, unimpressed; the top bag list and settles",
+      "duration_sec": 4.4,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "WATCH PROFESSIONAL",
+        "CONFIDENCE PEAK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "carry_heavy_stack|MOOD:smug|CAM:vantage_side_action",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.315,
+          "global_frame": 104
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "L",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "viseme": "AI",
+          "start": 0.13,
+          "end": 0.27
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.27,
+          "end": 0.326
+        },
+        {
+          "viseme": "L",
+          "start": 0.326,
+          "end": 0.382
+        },
+        {
+          "viseme": "O",
+          "start": 0.382,
+          "end": 0.438
+        },
+        {
+          "viseme": "FV",
+          "start": 0.438,
+          "end": 0.494
+        },
+        {
+          "viseme": "E",
+          "start": 0.494,
+          "end": 0.55
+        },
+        {
+          "viseme": "E",
+          "start": 1.35,
+          "end": 1.37
+        },
+        {
+          "viseme": "FV",
+          "start": 1.37,
+          "end": 1.39
+        },
+        {
+          "viseme": "E",
+          "start": 1.39,
+          "end": 1.41
+        },
+        {
+          "viseme": "L",
+          "start": 1.41,
+          "end": 1.483
+        },
+        {
+          "viseme": "E",
+          "start": 1.483,
+          "end": 1.557
+        },
+        {
+          "viseme": "L",
+          "start": 1.557,
+          "end": 1.63
+        },
+        {
+          "viseme": "O",
+          "start": 1.63,
+          "end": 1.73
+        },
+        {
+          "viseme": "L",
+          "start": 1.73,
+          "end": 1.83
+        },
+        {
+          "viseme": "E",
+          "start": 1.83,
+          "end": 1.886
+        },
+        {
+          "viseme": "L",
+          "start": 1.886,
+          "end": 1.942
+        },
+        {
+          "viseme": "U",
+          "start": 1.942,
+          "end": 1.998
+        },
+        {
+          "viseme": "L",
+          "start": 1.998,
+          "end": 2.054
+        },
+        {
+          "viseme": "AI",
+          "start": 2.054,
+          "end": 2.11
+        },
+        {
+          "viseme": "E",
+          "start": 2.11,
+          "end": 2.38
+        },
+        {
+          "viseme": "L",
+          "start": 2.38,
+          "end": 2.65
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.65,
+          "end": 2.71
+        },
+        {
+          "viseme": "E",
+          "start": 2.71,
+          "end": 2.77
+        },
+        {
+          "viseme": "E",
+          "start": 2.77,
+          "end": 2.83
+        },
+        {
+          "viseme": "L",
+          "start": 2.83,
+          "end": 2.89
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.89,
+          "end": 2.95
+        },
+        {
+          "viseme": "U",
+          "start": 2.95,
+          "end": 3.01
+        },
+        {
+          "viseme": "L",
+          "start": 3.01,
+          "end": 3.185
+        },
+        {
+          "viseme": "E",
+          "start": 3.185,
+          "end": 3.36
+        },
+        {
+          "viseme": "L",
+          "start": 3.36,
+          "end": 3.535
+        },
+        {
+          "viseme": "AI",
+          "start": 3.535,
+          "end": 3.71
+        }
+      ],
+      "prosody_ref": "audio/dl-grocery-one-trip/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "Watch a professional. I've",
+            "display_text": "Watch a professional. I've still got circulation in my elbows, relax.",
+            "start_frac": 0.0,
+            "end_frac": 0.388,
+            "duration_sec": 1.707,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "shock",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "whoosh_smear",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "WATCH PROFESSIONAL",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "crescent_smear",
+            "smear_duration_frames": 3,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "still got circulation in",
+            "display_text": "still got circulation in",
+            "start_frac": 0.388,
+            "end_frac": 0.718,
+            "duration_sec": 1.452,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "orange_bounce",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "STILL GOT CIRCULATION",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "embarrassed_sweat",
+            "expression_right": "neutral_deadpan",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "my elbows, relax.",
+            "display_text": "my elbows, relax.",
+            "start_frac": 0.718,
+            "end_frac": 1.0,
+            "duration_sec": 1.241,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "angry_rage",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "angry_shout",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "orange_bounce",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "MY ELBOWS RELAX",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "tiny_tremble_shadow",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "dread_horror",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "impact_stars",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Vertical 9:16 low-angle 35mm prime, ceiling line and light bulb in the upper third, Dev towering against the hallway wall; frayed bag handles cutting into ink-line fingers, knuckle stress visible, tile grime and floor scuffs sharp in the foreground; tungsten warmth against cool window light, natural skin pores, honest fabric weave, documentary framing with slight handheld breathing, physically accurate shadows, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "no waxy skin texture or smoothed pores",
+        "no synthetic gloss on the tile or bag plastic",
+        "no dramatic colored gels or artificial rim lighting",
+        "no lens flare or bloom halos",
+        "no on-screen captions, logos, or watermarks",
+        "no floating bags or unsupported props",
+        "no exaggerated caricature distortion beyond the ink-line figure design"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "lead",
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "Soft window daylight from the left with a white foam-core bounce from the floor filling the shadow side; shallow directional falloff, single specular highlight on the slipper buckle area, dust visible in the air column",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "The deadpan roommate who warned everyone and enjoyed the disaster",
+          "wardrobe": "Faded grey hoodie, drawstring loose, one sock visible, house slippers",
+          "appearance": "Thin ink-line stickman, dot eyes, permanent flat brow, tiny coffee stain on chest, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "The overconfident buddy who refuses to make two trips",
+          "wardrobe": "Bright orange tee, backwards cap, one sneaker untied, wristband on forearm",
+          "appearance": "Springy ink-line stickman, wide dot eyes, exaggerated stick fingers, sweat ticks, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Living room floor edge: worn oak plank with wax finish and old scratch marks, a frayed jute rug border, one lone grocery bag with a dented can pressing the side, a dropped receipt on the boards, household dust along the baseboard",
+      "motion_prompt": "Static macro insert for 3 seconds; Sam's fingers rotate a quarter turn, shifting the single bag's weight from one hand to the other, the handle fibers lifting slightly; background hallway blur stays perfectly still",
+      "duration_sec": 3.035,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "CARRIED ONE BAG",
+        "BETRAYAL DROP"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "stagger_ragdoll|MOOD:deadpan|CAM:worms_eye_looming",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 8.715,
+          "global_frame": 209
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 8.715,
+          "global_frame": 209
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "AI",
+          "start": 0.03,
+          "end": 0.1
+        },
+        {
+          "viseme": "L",
+          "start": 0.1,
+          "end": 0.17
+        },
+        {
+          "viseme": "E",
+          "start": 0.17,
+          "end": 0.24
+        },
+        {
+          "viseme": "L",
+          "start": 0.24,
+          "end": 0.31
+        },
+        {
+          "viseme": "O",
+          "start": 0.31,
+          "end": 0.39
+        },
+        {
+          "viseme": "L",
+          "start": 0.39,
+          "end": 0.47
+        },
+        {
+          "viseme": "E",
+          "start": 0.47,
+          "end": 0.55
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.55,
+          "end": 0.72
+        },
+        {
+          "viseme": "AI",
+          "start": 0.72,
+          "end": 0.89
+        },
+        {
+          "viseme": "E",
+          "start": 1.27,
+          "end": 1.41
+        },
+        {
+          "viseme": "U",
+          "start": 1.41,
+          "end": 1.49
+        },
+        {
+          "viseme": "L",
+          "start": 1.49,
+          "end": 1.57
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.57,
+          "end": 1.614
+        },
+        {
+          "viseme": "AI",
+          "start": 1.614,
+          "end": 1.658
+        },
+        {
+          "viseme": "L",
+          "start": 1.658,
+          "end": 1.702
+        },
+        {
+          "viseme": "E",
+          "start": 1.702,
+          "end": 1.746
+        },
+        {
+          "viseme": "L",
+          "start": 1.746,
+          "end": 1.79
+        },
+        {
+          "viseme": "L",
+          "start": 1.79,
+          "end": 1.87
+        },
+        {
+          "viseme": "O",
+          "start": 1.87,
+          "end": 1.95
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.95,
+          "end": 2.023
+        },
+        {
+          "viseme": "AI",
+          "start": 2.023,
+          "end": 2.097
+        },
+        {
+          "viseme": "L",
+          "start": 2.097,
+          "end": 2.17
+        },
+        {
+          "viseme": "L",
+          "start": 2.17,
+          "end": 2.33
+        },
+        {
+          "viseme": "E",
+          "start": 2.33,
+          "end": 2.49
+        }
+      ],
+      "prosody_ref": "audio/dl-grocery-one-trip/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "snap_cut_twist",
+            "line_text": "I carried one bag.",
+            "display_text": "I carried one bag. I just wanted to watch this.",
+            "start_frac": 0.0,
+            "end_frac": 0.37,
+            "duration_sec": 1.123,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "facepalm_cringe",
+            "listener_mood": "deadpan",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.3,
+            "dead_silence_s": 0.3,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "gasp_shock",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "CARRIED BAG",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "snap_cut_twist",
+            "line_text": "I just wanted to",
+            "display_text": "I just wanted to",
+            "start_frac": 0.52,
+            "end_frac": 0.787,
+            "duration_sec": 0.81,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "worms_eye_looming",
+            "camera_vantage": "vantage_low_prop_worms_eye",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.25,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "dread_horn",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "WANTED",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "worms_eye_looming",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "snap_cut_twist",
+            "line_text": "watch this.",
+            "display_text": "watch this.",
+            "start_frac": 0.787,
+            "end_frac": 1.0,
+            "duration_sec": 0.646,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "focused",
+            "listener_mood": "smug",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.25,
+            "is_silent_beat": false,
+            "category": "home_chores",
+            "sfx": "gasp_shock",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "WATCH",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Vertical 9:16 macro insert on 50mm prime, extremely shallow depth of field, focus on the frayed stitched handle and the ink-line fingers wrapped through it; visible fiber texture, lint caught in the weave, natural skin pores where the hand meets the handle, warm oak tones against cool grey hoodie; quiet, unglamorized framing with real film grain, physically accurate shadows, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "no waxy or poreless hand surfaces",
+        "no glossy plastic bag sheen",
+        "no creamy artificial bokeh shapes",
+        "no chromatic fringing or lens artifacts",
+        "no text, receipts with readable writing, or watermarks",
+        "no dust particles added as visible overlays",
+        "no saturated color grading"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "buddy",
+      "camera_angle": "rack-focus cutaway",
+      "lens_mm": 85,
+      "lighting": "Single soft window source from camera right, negative fill on the left cheek, tungsten hallway bulb reduced to a faint warm accent behind; deep natural shadow under the brow, honest falloff across the plaster wall",
+      "character_cast": [
+        {
+          "cast_id": "dev_chaotic_friend",
+          "role": "The overconfident buddy who refuses to make two trips",
+          "wardrobe": "Bright orange tee, backwards cap, one sneaker untied, wristband on forearm",
+          "appearance": "Springy ink-line stickman, wide dot eyes, exaggerated stick fingers, sweat ticks, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "Apartment wall corner: hairline-cracked eggshell paint, a scuffed light switch plate with a worn screw slot, baseboard paint chipping, faint outline of a former poster on the wall, dust along the floor line",
+      "motion_prompt": "Two-second silent hold; focus pulls slowly from the sagging orange shoulder in the foreground to Sam's flat brow in the background, Sam not blinking, one slow breath; nothing else moves",
+      "duration_sec": 2.2,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "SAY NOTHING HOLD",
+        "SILENT HOLD 2S"
+      ],
+      "inline_cues": [],
+      "visemes": [],
+      "prosody_ref": "audio/dl-grocery-one-trip/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "grocery_bag",
+        "props_in_scene": [
+          "grocery_bag"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 3,
+        "total_scenes": 4,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "",
+            "display_text": "",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 2.2,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "grocery_bag",
+            "exact_props": [
+              "grocery_bag"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "grocery_bag"
+            ],
+            "action": "carry_heavy_snap",
+            "action_choreography": "carry_heavy_snap",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "angry_rage",
+            "camera_mode": "staring_cu_hold",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 1.8,
+            "is_silent_beat": true,
+            "category": "home_chores",
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "staring_cu_punchline",
+            "rico_camera_mode": "staring_cu_hold",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "angry_rage",
+            "expression_right": "staring_soul",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Vertical 9:16 85mm prime portrait framing, compressed depth, foreground orange fabric dissolving into soft out-of-focus mass while the ink-line face resolves with visible pores, fabric weave on the hoodie hood, and cracked wall texture; muted domestic palette, natural shadow gradation, documentary stillness, real film grain, subtle atmospheric dust motes",
+      "negative_constraints": [
+        "no waxy skin or beauty-filter smoothing",
+        "no synthetic gloss on skin or fabric",
+        "no artificial bokeh rings or vignette darkening",
+        "no lens flare or halation",
+        "no on-screen text, timing marks, or watermarks",
+        "no exaggerated facial expression changes",
+        "no added atmospheric haze or fog"
+      ]
+    }
+  ],
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "allow_fullscreen_explainer_cutaways": false,
+  "palette": "outdoor_parchment",
+  "ambience_type": "morning_birds"
+}

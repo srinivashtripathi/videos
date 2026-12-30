@@ -1,0 +1,33 @@
+{
+  "video_id": "dl-grocery-one-trip",
+  "scene_id": "scene_4",
+  "scene_number": 4,
+  "lang": "en",
+  "tts_backend": "silence",
+  "speaker": "buddy",
+  "speaker_id": "maya_spouse",
+  "listener_id": "",
+  "voice": "silence",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-grocery-one-trip/scene_4.wav",
+  "start_sec": 11.75,
+  "end_sec": 13.95,
+  "duration_sec": 2.2,
+  "narration": "",
+  "tagged_text": "",
+  "inline_cues": [],
+  "visemes": [],
+  "lipsync_engine": "silence",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": true,
+  "segments": [],
+  "words": []
+}

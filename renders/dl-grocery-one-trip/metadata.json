@@ -1,0 +1,155 @@
+{
+  "video_id": "dl-grocery-one-trip",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "blender_gp_3d2d",
+  "lang": "en",
+  "topic": "Carrying 12 Grocery Bags in One Trip",
+  "category": "home_chores",
+  "category_label": "Home Chores & Roommates",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 22,
+  "generation_source": "nvidia:qwen/qwen4-35b-a3b",
+  "created_at": "2026-12-30T15:22:26.151Z",
+  "updated_at": "2026-12-30T15:22:26.151Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 4,
+    "verified_count": 4,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "He Carried All 12 Grocery Bags In One Trip. Big Mistake. #Shorts",
+    "description": "Twelve bags, one trip? Dev, that's not bravery, that's physics bullying.\n\n\u2022 Twelve Bags One Trip\n\u2022 Watch A Professional\n\u2022 I Carried One Bag\n\nSubscribe to Daily Stickman Comedy for daily comedy Shorts!\n\n#Shorts #StickmanComedy #Relatable #FunnyShorts #DailyLife #Stickman3D #Stickman",
+    "hashtags": [
+      "#Shorts",
+      "#StickmanComedy",
+      "#Relatable",
+      "#FunnyShorts",
+      "#DailyLife",
+      "#Stickman3D",
+      "#Stickman"
+    ],
+    "tags": [
+      "stickman comedy",
+      "daily life fails",
+      "relatable shorts",
+      "funny stick figure",
+      "3d stickman animation",
+      "shorts",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "relatable humor",
+      "carrying 12 grocery bags in one trip",
+      "carrying grocery bags",
+      "carrying grocery comedy"
+    ],
+    "categoryId": "23",
+    "pinned_comment": "Which daily disaster has personally victimized you this week? Comment below! \ud83d\ude02\ud83d\udc47",
+    "thumbnail_hook": "CARRYING 12 GROCERY BAGS",
+    "retention_audit": {
+      "score": 40,
+      "has_hook": false,
+      "has_rehook": false,
+      "has_cta": false,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Add a brief subscribe/comment loop CTA in the final scene"
+      ]
+    },
+    "niche_pack": "daily_life_comedy",
+    "lang": "en"
+  },
+  "title": "He Carried All 12 Grocery Bags In One Trip. Big Mistake.",
+  "description": "One roommate insists on a single trip with 12 grocery bags. The other roommate carries one bag and just watches.\nWould you have helped him, or filmed it? Drop your grocery-trip record in the comments.",
+  "tags": [
+    "Shorts",
+    "YouTube Shorts",
+    "grocery bags one trip",
+    "carrying too many bags",
+    "roommate comedy",
+    "stickman animation",
+    "2d stickman comedy",
+    "grocery haul fail",
+    "relatable daily life",
+    "home chores humor",
+    "funny roommate moments",
+    "hand drawn shorts",
+    "overconfidence fail",
+    "comedy shorts"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#StickmanComedy",
+    "#Relatable",
+    "#RoommateLife",
+    "#GroceryRun",
+    "#HandDrawn",
+    "#DailyLifeComedy"
+  ],
+  "categoryId": "23",
+  "citations_summary": {
+    "total_citations": 4,
+    "verified_scenes": 4,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "Daily Stickman Comedy Lab"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "12 bags 0 arms"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "confidence peak"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "betrayal drop"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "silent hold 2s"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/dl-grocery-one-trip.json",
+    "script_json": "scripts/dl-grocery-one-trip.json",
+    "metadata_json": "renders/dl-grocery-one-trip/metadata.json"
+  },
+  "originality_passed": true,
+  "max_prior_similarity": 0.0515,
+  "blender_status": "ok",
+  "qc_passed": true,
+  "no_third_party_branding": true,
+  "visual_critic_score": 9.85,
+  "duration_s": 14.0,
+  "final_mp4": "/home/runner/work/videos/videos/renders/dl-grocery-one-trip/final.mp4",
+  "preview_frames": [
+    "/home/runner/work/videos/videos/renders/dl-grocery-one-trip/preview_frame_1.png",
+    "/home/runner/work/videos/videos/renders/dl-grocery-one-trip/preview_frame_2.png",
+    "/home/runner/work/videos/videos/renders/dl-grocery-one-trip/preview_frame_3.png",
+    "/home/runner/work/videos/videos/renders/dl-grocery-one-trip/preview_frame_4.png"
+  ],
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "MZ4Ql6E_bzg",
+  "youtube_url": "https://www.youtube.com/watch?v=MZ4Ql6E_bzg",
+  "published_at": "2026-12-30T15:26:13Z",
+  "auto_approved_by_qc": true
+}

@@ -1,0 +1,207 @@
+{
+  "video_id": "dl-grocery-one-trip",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "choreography_id": "",
+  "furniture_parent": "",
+  "allow_brawl_cloud": true,
+  "lang": "en",
+  "topic": "Carrying 12 Grocery Bags in One Trip",
+  "category": "home_chores",
+  "target_duration_sec": 22,
+  "created_at": "2026-12-30T15:22:26.151Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 4,
+    "verified_count": 4,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "sam_sarcastic",
+      "role": "The deadpan roommate who warned everyone and enjoyed the disaster",
+      "wardrobe": "Faded grey hoodie, drawstring loose, one sock visible, house slippers",
+      "appearance": "Thin ink-line stickman, dot eyes, permanent flat brow, tiny coffee stain on chest"
+    },
+    {
+      "cast_id": "dev_chaotic_friend",
+      "role": "The overconfident buddy who refuses to make two trips",
+      "wardrobe": "Bright orange tee, backwards cap, one sneaker untied, wristband on forearm",
+      "appearance": "Springy ink-line stickman, wide dot eyes, exaggerated stick fingers, sweat ticks"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Twelve Bags One Trip",
+      "narration": "Twelve bags, one trip? Dev, that's not bravery, that's physics bullying.",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "12 bags 0 arms"
+        }
+      ],
+      "estimated_duration_sec": 6.5,
+      "visual_direction": {
+        "shot_type": "Wide 9:16 establishing, tiny stage floor with huge empty ceiling space above the bag tower",
+        "camera_movement": "Locked-off wide, then a 4% slow push toward the wobbling bag stack on the last second",
+        "visual_focus": "The grocery_bag_stack silhouette towering over Dev's head, Sam's single lonely bag in the lower-left foreground for scale contrast"
+      },
+      "lighting_mood": "Warm parchment 2.5D lighting, soft doorway shaft from stage left, long ink shadows under the bag tower",
+      "lang": "en",
+      "speaker": "lead",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "voice_id": "am_michael",
+      "tagged_text": "[ACTION:sneak_grab_across|MOOD:side_eye|CAM:wide_tiny_stage] Twelve bags, one trip? Dev, that's not bravery, that's physics bullying.",
+      "spoken_text": "Twelve bags, one trip? Dev, that's not bravery, that's physics bullying.",
+      "display_text": "Twelve bags, one trip? Dev, that's not bravery, that's physics bullying.",
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "sneak_grab_across|MOOD:side_eye|CAM:wide_tiny_stage",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Watch A Professional",
+      "narration": "Watch a professional. I've still got circulation in my elbows, relax.",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "confidence peak"
+        }
+      ],
+      "estimated_duration_sec": 6.5,
+      "visual_direction": {
+        "shot_type": "Lateral medium-wide profile shot, Dev crossing frame left to right against a flat parchment wall",
+        "camera_movement": "Slow lateral dolly matching Dev's shuffle, with a tiny 2-frame shake on each footfall",
+        "visual_focus": "Dev's locked elbows and the tide-sway of the bags; Sam's shrinking silhouette drifting into the right edge of frame"
+      },
+      "lighting_mood": "Warm parchment 2.5D lighting, single overhead bulb pool, hard ink rim light on the bag handles",
+      "lang": "en",
+      "speaker": "buddy",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "voice_id": "af_bella",
+      "tagged_text": "[ACTION:carry_heavy_stack|MOOD:smug|CAM:vantage_side_action] Watch a professional. I've still got circulation in my elbows, relax.",
+      "spoken_text": "Watch a professional. I've still got circulation in my elbows, relax.",
+      "display_text": "Watch a professional. I've still got circulation in my elbows, relax.",
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "carry_heavy_stack|MOOD:smug|CAM:vantage_side_action",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "I Carried One Bag",
+      "narration": "I carried one bag. I just wanted to watch this.",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "betrayal drop"
+        }
+      ],
+      "estimated_duration_sec": 6.5,
+      "visual_direction": {
+        "shot_type": "Floor-level worm's-eye low angle looking up the collapsing bag tower into Dev's flailing legs",
+        "camera_movement": "Snap drop to floor height, then a violent 6% shake as the bags burst; freeze on the last frame",
+        "visual_focus": "Exploding grocery_bag_stack in the foreground, the flying orange_fruit streaking across the lens, Sam's calm stick legs framed above it"
+      },
+      "lighting_mood": "Muted olive 2.5D lighting with a hard floor bounce, dust motes caught in the doorway shaft",
+      "lang": "en",
+      "speaker": "lead",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "voice_id": "am_michael",
+      "tagged_text": "[ACTION:stagger_ragdoll|MOOD:deadpan|CAM:worms_eye_looming] [PAUSE:0.30] I carried one bag. I just wanted to watch this.",
+      "spoken_text": "I carried one bag. I just wanted to watch this.",
+      "display_text": "I carried one bag. I just wanted to watch this.",
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "stagger_ragdoll|MOOD:deadpan|CAM:worms_eye_looming",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Say Nothing Hold",
+      "narration": "",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "silent hold 2s"
+        }
+      ],
+      "estimated_duration_sec": 2.2,
+      "visual_direction": {
+        "shot_type": "Tight 9:16 close-up of Sam's ink face, dead center, huge negative space above the head",
+        "camera_movement": "Absolutely locked off, zero movement, one blink at 1.1s, hard cut to black",
+        "visual_focus": "Sam's unblinking dot eyes and flat brow; blurred orange_fruit entering the lower-right corner"
+      },
+      "lighting_mood": "Muted olive 2.5D lighting, single flat key, background falling to near-black parchment for the silent hold",
+      "lang": "en",
+      "speaker": "buddy",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "voice_id": "af_bella",
+      "tagged_text": "",
+      "spoken_text": "",
+      "display_text": "",
+      "inline_cues": [],
+      "verification_flag": "verified",
+      "review_notes": "Intentional silent Rico visual-acting hold beat (verified comedy staging).",
+      "neutrality_status": "not_applicable"
+    }
+  ],
+  "originality": {
+    "video_id": "dl-grocery-one-trip",
+    "originality_passed": true,
+    "max_prior_similarity": 0.0515,
+    "most_similar_video_id": "dl-fighting-fitted-bedsheet",
+    "threshold": 0.3,
+    "compared_scripts": 41,
+    "banned_plot_hits": [],
+    "third_party_brand_hits": [],
+    "reasons": []
+  }
+}
