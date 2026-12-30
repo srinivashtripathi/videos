@@ -66,6 +66,15 @@ on:
         description: "Kokoro TTS voice ID"
         required: false
         default: "am_michael"
+      render_engine:
+        description: "Rico hybrid render engine (auto, blender_gp, remotion_4angle)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - "auto"
+          - "blender_gp"
+          - "remotion_4angle"
       burn_captions:
         description: "Burn captions.srt directly into final.mp4"
         required: false
@@ -121,16 +130,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install FFmpeg, Devanagari fonts, and pipeline dependencies
+      - name: Install Blender, Xvfb, Mesa, FFmpeg, Devanagari fonts, and pipeline dependencies
         run: |
-          sudo apt-get update && sudo apt-get install -y ffmpeg blender fonts-noto-core
+          sudo apt-get update && sudo apt-get install -y blender xvfb libgl1-mesa-dri libegl1 libxi6 libxrender1 fonts-noto-core ffmpeg
           python3 -m pip install -q kokoro-onnx edge-tts soundfile faster-whisper numpy scipy pillow huggingface_hub pyyaml google-api-python-client google-auth
           python3 -m pip install -q pedalboard || echo "pedalboard skipped; scipy reverb fallback active"
           npm install --prefix scripts/remotion_explainer --no-audit --no-fund
           npm rebuild --prefix scripts/remotion_explainer esbuild || true
 
-      - name: "Step 0: Auto-discover all installed skills (scripts/skill_registry.py)"
-        run: python3 scripts/skill_registry.py --scan
+      - name: "Step 0: Build HQ CC0 soundboard pack & auto-discover all installed skills"
+        run: |
+          python3 scripts/fetch_cc0_sfx.py --build-hq-pack
+          python3 scripts/skill_registry.py --scan
 
       - name: Download Kokoro v1.0 TTS models
         run: |
@@ -217,7 +228,7 @@ jobs:
           PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
           node scripts/physics_bake.mjs --video-id "$VID" --niche-pack "$PACK" --aspect "$ASPECT" --fps 24
 
-      - name: "Step D: Render, grade, captions, thumbnail & QC (scripts/step_d_render_qc.py)"
+      - name: "Step D: Hybrid render (Blender GP / 4-Angle Remotion), soundboard, Visual Critic & QC"
         id: step_d
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -227,7 +238,8 @@ jobs:
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
           PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
-          ARGS=(--video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT")
+          ENGINE="${{ github.event.inputs.render_engine || 'auto' }}"
+          ARGS=(--video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT" --render-engine "$ENGINE")
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
             ARGS+=(--burn-captions)
           fi
@@ -281,6 +293,10 @@ jobs:
             renders/${{ steps.step_a.outputs.video_id }}/final.mp4
             renders/${{ steps.step_a.outputs.video_id }}/captions.srt
             renders/${{ steps.step_a.outputs.video_id }}/thumbnail.png
+            renders/${{ steps.step_a.outputs.video_id }}/preview_frame_1.png
+            renders/${{ steps.step_a.outputs.video_id }}/preview_frame_2.png
+            renders/${{ steps.step_a.outputs.video_id }}/preview_frame_3.png
+            renders/${{ steps.step_a.outputs.video_id }}/preview_frame_4.png
             renders/${{ steps.step_a.outputs.video_id }}/qc_report.json
             renders/${{ steps.step_a.outputs.video_id }}/metadata.json
             scripts/${{ steps.step_a.outputs.video_id }}.json

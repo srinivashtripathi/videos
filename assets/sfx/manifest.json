@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "sample_rate": 48000,
+  "channels": 1,
+  "custom_override_dir": "assets/sfx/custom",
+  "license_note": "All generated procedural fallback WAVs are CC0/public-domain. Drop custom CC0 WAV files into assets/sfx/custom/<slot>.wav to override any slot automatically.",
+  "slots": {
+    "vine_boom": { "type": "sfx", "duration_s": 0.72, "description": "Sub-heavy comedic bass boom for staring close-up twists", "cc0_url": "" },
+    "dread_horn": { "type": "sfx", "duration_s": 0.95, "description": "Low brass dread sting for worm's-eye twist reveals", "cc0_url": "" },
+    "deflate_squeak": { "type": "sfx", "duration_s": 0.42, "description": "High-to-low cartoon rubber deflate squeak", "cc0_url": "" },
+    "cartoon_brawl": { "type": "sfx", "duration_s": 0.78, "description": "Slapstick dust-cloud scuffle impacts & pops", "cc0_url": "" },
+    "heavy_slam": { "type": "sfx", "duration_s": 0.36, "description": "Hard tabletop/floor impact thud with transient crack", "cc0_url": "" },
+    "whoosh_smear": { "type": "sfx", "duration_s": 0.28, "description": "Fast swept hand-smear air whoosh", "cc0_url": "" },
+    "snap_crack": { "type": "sfx", "duration_s": 0.20, "description": "Sharp plastic handle / bag snap crack", "cc0_url": "" },
+    "pop_blink": { "type": "sfx", "duration_s": 0.14, "description": "Crisp cartoon blink/pop cue", "cc0_url": "" },
+    "record_scratch": { "type": "sfx", "duration_s": 0.30, "description": "Abrupt vinyl scratch freeze-frame cue", "cc0_url": "" },
+    "cricket_chirp": { "type": "sfx", "duration_s": 0.55, "description": "Awkward silence cricket chirp", "cc0_url": "" },
+    "gasp_shock": { "type": "sfx", "duration_s": 0.32, "description": "Sharp inhaled formant shock gasp", "cc0_url": "" },
+    "awkward_cough": { "type": "sfx", "duration_s": 0.38, "description": "Short dual-burst dry awkward throat clear", "cc0_url": "" },
+    "morning_birds": { "type": "ambience", "duration_s": 6.0, "description": "Subtle outdoor morning bird ambience loop", "cc0_url": "" },
+    "distant_crowd": { "type": "ambience", "duration_s": 6.0, "description": "Muted distant crowd murmur ambience loop", "cc0_url": "" },
+    "room_tone": { "type": "ambience", "duration_s": 6.0, "description": "Quiet interior room tone bed (drops to -60 dB on punchlines)", "cc0_url": "" }
+  }
+}

@@ -2313,6 +2313,8 @@ def main() -> int:
     parser.add_argument("--lang", default=None, help="Language code: en, hi, hinglish")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
     parser.add_argument("--force-2d", action="store_true", help="Explicitly opt into legacy 2D Canvas fallback instead of ThreeDailyStage 3D WebGL")
+    parser.add_argument("--render-engine", choices=["auto", "blender_gp", "remotion_4angle"], default="auto", help="Rico Hybrid engine selector (default: auto)")
+    parser.add_argument("--offline", action="store_true", help="Keep Visual Critic strictly offline CPU-only")
     parser.add_argument("--show-subscribe-pill", action="store_true", help="Show red Subscribe end pill during last 2.5s (default: false)")
     args = parser.parse_args()
 
@@ -2334,10 +2336,10 @@ def main() -> int:
     timestamps_data = load_json(timestamps_path)
     shots_data = load_json(shots_path)
 
-    # Dispatch authentic 95% Rico 2.5D hand-inked puppet pipeline when active
+    # Dispatch 99% Rico Hybrid Engine (Blender GP 3D-to-2D <-> 4-Angle Remotion Puppet)
     if not args.force_2d and (
         str(shots_data.get("style_profile") or "") == "rico_authentic_25d"
-        or str(shots_data.get("renderer_backend") or "") == "rico_25d_puppet"
+        or str(shots_data.get("renderer_backend") or "") in ("rico_25d_puppet", "blender_gp_3d2d")
     ):
         sys.path.insert(0, str(REPO_ROOT / "scripts"))
         from rico_step_d_module import run_rico_25d_pipeline
@@ -2348,6 +2350,8 @@ def main() -> int:
             lang=str(args.lang or script_data.get("lang") or shots_data.get("lang") or "en"),
             burn_captions=bool(args.burn_captions),
             show_subscribe_pill=bool(args.show_subscribe_pill),
+            render_engine=str(args.render_engine),
+            offline=bool(args.offline or args.skip_media_api),
         )
 
     metadata = load_json(metadata_path) if metadata_path.exists() else {

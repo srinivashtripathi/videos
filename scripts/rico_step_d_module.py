@@ -250,7 +250,7 @@ def run_rico_visual_audio_qc(
 
     # 5. Hard gate evaluations
     backend_val = str(render_meta.get("renderer_backend") or render_meta.get("backend") or "")
-    backend_ok = backend_val == "rico_25d_puppet"
+    backend_ok = backend_val in ("rico_25d_puppet", "blender_gp_3d2d")
     res_ok = probe["width"] == expected_w and probe["height"] == expected_h
     fps_ok = 23.0 <= probe["fps"] <= 25.0
     pix_ok = probe["pix_fmt"] == "yuv420p"
@@ -328,6 +328,155 @@ def run_rico_visual_audio_qc(
     return qc_report
 
 
+def _render_with_blender_gp(
+    *,
+    video_id: str,
+    shots_json: Path,
+    physics_track_path: Path,
+    physics_events_path: Path,
+    prosody_path: Path,
+    raw_dir: Path,
+    work_dir: Path,
+    aspect: str,
+) -> tuple[Path, dict[str, Any], float]:
+    """Invoke headless CPU-only Blender Grease Pencil 3D-to-2D engine via xvfb-run + Mesa."""
+    import os
+    import shutil
+
+    blender_bin = shutil.which("blender")
+    xvfb_bin = shutil.which("xvfb-run")
+    if not blender_bin or not xvfb_bin:
+        raise RuntimeError("blender or xvfb-run not available on PATH")
+
+    raw_mp4 = raw_dir / "rico_blender_raw.mp4"
+    meta_out = raw_dir / "render_meta.json"
+    gp_script = REPO_ROOT / "scripts" / "blender_rico_3d2d.py"
+    cast_json = REPO_ROOT / "cast" / "characters.json"
+
+    env = os.environ.copy()
+    env["LIBGL_ALWAYS_SOFTWARE"] = "1"
+    cmd = [
+        xvfb_bin, "-a", blender_bin, "-b", "--python-exit-code", "1", "--python", str(gp_script), "--",
+        "--shot-json", str(shots_json),
+        "--cast-json", str(cast_json),
+        "--physics-track", str(physics_track_path),
+        "--physics-events", str(physics_events_path),
+        "--prosody-json", str(prosody_path),
+        "--out-mp4", str(raw_mp4),
+        "--meta-out", str(meta_out),
+        "--aspect", aspect,
+        "--fps", "24",
+        "--frame-step", "2",
+    ]
+    proc = subprocess.run(cmd, capture_output=True, text=True, env=env, timeout=420)
+    if proc.returncode != 0 or not raw_mp4.is_file():
+        raise RuntimeError(
+            f"[blender_gp] failed ({proc.returncode})\n"
+            f"STDOUT:\n{proc.stdout[-1500:]}\nSTDERR:\n{proc.stderr[-1500:]}"
+        )
+    meta = json.loads(meta_out.read_text(encoding="utf-8")) if meta_out.is_file() else {"renderer_backend": "blender_gp_3d2d"}
+    stitched = work_dir / "stitched_video.mp4"
+    shutil.copy2(raw_mp4, stitched)
+    total_dur = float(meta.get("duration_s") or _ffprobe_media(stitched)["duration_s"])
+    return stitched, meta, total_dur
+
+
+def _render_with_remotion_4angle(
+    *,
+    video_id: str,
+    shots_data: dict[str, Any],
+    ts_by_scene: dict[str, Any],
+    script_data: dict[str, Any],
+    physics_track_path: Path,
+    physics_events_path: Path,
+    prosody_path: Path,
+    skill_plan_path: Path,
+    raw_dir: Path,
+    graded_dir: Path,
+    work_dir: Path,
+    aspect: str,
+    lang: str,
+    burn_captions: bool,
+    show_subscribe_pill: bool,
+) -> tuple[Path, dict[str, Any], float]:
+    """Render every scene through the 4-angle Remotion RicoPuppet + RicoCameraStage engine."""
+    target_w, target_h = (1920, 1080) if aspect == "16:9" else (1080, 1920)
+    render_script = REPO_ROOT / "scripts" / "remotion_explainer" / "render_scene.mjs"
+    shots = shots_data.get("shots") or []
+    graded_clips: list[Path] = []
+    last_meta: dict[str, Any] = {}
+    clip_durations: list[float] = []
+
+    for idx, shot in enumerate(shots):
+        scene_id = str(shot.get("scene_id") or f"scene_{idx + 1}")
+        sc_ts = ts_by_scene.get(scene_id) or {}
+        sc_meta = next((s for s in (script_data.get("scenes") or []) if str(s.get("scene_id")) == scene_id), {})
+        wav_rel = sc_ts.get("wav_path") or f"audio/{video_id}/{scene_id}.wav"
+        wav_path = Path(wav_rel) if Path(wav_rel).is_absolute() else (REPO_ROOT / wav_rel)
+        dur_s = float(sf.info(wav_path).duration) if wav_path.is_file() else float(sc_ts.get("duration_sec") or shot.get("duration_sec") or 5.0)
+        n_frames = max(24, int(math.ceil(dur_s * 24.0)))
+        locked_dur_s = n_frames / 24.0
+
+        spec_path = raw_dir / f"{scene_id}.rico.json"
+        raw_mp4 = raw_dir / f"{scene_id}.mp4"
+        graded_mp4 = graded_dir / f"{scene_id}.mp4"
+        meta_out = raw_dir / f"{scene_id}.meta.json"
+
+        spec = {
+            "scene_id": scene_id,
+            "title": str(sc_meta.get("title") or script_data.get("topic") or scene_id),
+            "category_label": str(script_data.get("category") or "comedy").replace("_", " ").upper(),
+            "style_profile": "rico_authentic_25d",
+            "renderer_backend": "rico_25d_puppet",
+            "duration_sec": locked_dur_s,
+            "aspect_ratio": aspect,
+            "narration": str(sc_meta.get("narration") or ""),
+            "words": sc_ts.get("words") or [],
+            "comedy_blueprint": shot.get("comedy_blueprint") or {},
+            "physics_track_path": str(physics_track_path),
+            "physics_events_path": str(physics_events_path),
+            "prosody_path": str(prosody_path),
+            "skill_plan_path": str(skill_plan_path),
+            "burn_captions": bool(burn_captions),
+            "show_subscribe_pill": bool(show_subscribe_pill),
+            "is_final_scene": (idx == len(shots) - 1),
+            "lang": lang,
+        }
+        spec_path.write_text(json.dumps(spec, indent=2) + "\n", encoding="utf-8")
+
+        _run_cmd(
+            [
+                "node", str(render_script),
+                "--shot-json", str(spec_path),
+                "--out-mp4", str(raw_mp4),
+                "--meta-out", str(meta_out),
+            ],
+            f"render_{scene_id}",
+        )
+        last_meta = json.loads(meta_out.read_text(encoding="utf-8"))
+
+        _run_cmd(
+            [
+                "ffmpeg", "-y", "-i", str(raw_mp4),
+                "-vf", f"scale={target_w}:{target_h}:flags=lanczos,unsharp=3:3:0.45:3:3:0.0,format=yuv420p",
+                "-c:v", "libx264", "-r", "24", "-crf", "18", "-preset", "veryfast", "-an",
+                str(graded_mp4),
+            ],
+            f"upscale_{scene_id}",
+        )
+        graded_clips.append(graded_mp4)
+        clip_durations.append(locked_dur_s)
+
+    concat_list = work_dir / "clips.txt"
+    concat_list.write_text("\n".join(f"file '{p.resolve()}'" for p in graded_clips) + "\n", encoding="utf-8")
+    stitched_video = work_dir / "stitched_video.mp4"
+    _run_cmd(
+        ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list), "-c", "copy", str(stitched_video)],
+        "concat_video",
+    )
+    return stitched_video, last_meta, float(sum(clip_durations))
+
+
 def run_rico_25d_pipeline(
     *,
     video_id: str,
@@ -336,8 +485,13 @@ def run_rico_25d_pipeline(
     lang: str = "en",
     burn_captions: bool = False,
     show_subscribe_pill: bool = False,
+    render_engine: str = "auto",
+    offline: bool = False,
 ) -> int:
-    """Render every scene via RicoCameraStage, mix Rico soundboard SFX, upscale, extract previews, and run hard QC."""
+    """Hybrid Rico renderer (Blender GP 3D-to-2D <-> 4-Angle Remotion) + CC0 Soundboard + Visual Critic + auto-retry."""
+    import shutil
+    from visual_critic import evaluate_video_visual_critic
+
     shots_json = REPO_ROOT / "shots" / video_id / "shots.json"
     timestamps_json = REPO_ROOT / "audio" / video_id / "timestamps.json"
     physics_track_path = REPO_ROOT / "shots" / video_id / "physics_track.json"
@@ -355,130 +509,122 @@ def run_rico_25d_pipeline(
     ts_data = json.loads(timestamps_json.read_text(encoding="utf-8")) if timestamps_json.is_file() else {}
     script_data = json.loads(script_json.read_text(encoding="utf-8")) if script_json.is_file() else {}
     ts_by_scene = {str(s.get("scene_id")): s for s in (ts_data.get("scenes") or [])}
-
     target_w, target_h = (1920, 1080) if aspect == "16:9" else (1080, 1920)
-    render_script = REPO_ROOT / "scripts" / "remotion_explainer" / "render_scene.mjs"
-    shots = shots_data.get("shots") or []
-    graded_clips: list[Path] = []
-    last_meta: dict[str, Any] = {}
-    clip_durations: list[float] = []
+    final_mp4 = renders_dir / "final.mp4"
+
+    # Decide primary engine
+    has_blender = bool(shutil.which("blender") and shutil.which("xvfb-run"))
+    if render_engine == "remotion_4angle":
+        attempts = ["remotion_4angle"]
+    elif render_engine == "blender_gp":
+        attempts = ["blender_gp", "remotion_4angle"]
+    else:
+        attempts = ["blender_gp", "remotion_4angle"] if has_blender else ["remotion_4angle"]
+
+    chosen_meta: dict[str, Any] = {}
+    fallback_reason = ""
+    qc_report: dict[str, Any] = {}
+    critic_res: dict[str, Any] = {}
+    previews: list[str] = []
+    retry_used = False
 
     with tempfile.TemporaryDirectory() as td:
         work_dir = Path(td)
-        for idx, shot in enumerate(shots):
-            scene_id = str(shot.get("scene_id") or f"scene_{idx + 1}")
-            sc_ts = ts_by_scene.get(scene_id) or {}
-            sc_meta = next((s for s in (script_data.get("scenes") or []) if str(s.get("scene_id")) == scene_id), {})
-            wav_rel = sc_ts.get("wav_path") or f"audio/{video_id}/{scene_id}.wav"
-            wav_path = Path(wav_rel) if Path(wav_rel).is_absolute() else (REPO_ROOT / wav_rel)
-            dur_s = float(sf.info(wav_path).duration) if wav_path.is_file() else float(sc_ts.get("duration_sec") or shot.get("duration_sec") or 5.0)
-            n_frames = max(24, int(math.ceil(dur_s * 24.0)))
-            locked_dur_s = n_frames / 24.0
-
-            spec_path = raw_dir / f"{scene_id}.rico.json"
-            raw_mp4 = raw_dir / f"{scene_id}.mp4"
-            graded_mp4 = graded_dir / f"{scene_id}.mp4"
-            meta_out = raw_dir / f"{scene_id}.meta.json"
-
-            spec = {
-                "scene_id": scene_id,
-                "title": str(sc_meta.get("title") or script_data.get("topic") or scene_id),
-                "category_label": str(script_data.get("category") or "comedy").replace("_", " ").upper(),
-                "style_profile": "rico_authentic_25d",
-                "renderer_backend": "rico_25d_puppet",
-                "duration_sec": locked_dur_s,
-                "aspect_ratio": aspect,
-                "narration": str(sc_meta.get("narration") or ""),
-                "words": sc_ts.get("words") or [],
-                "comedy_blueprint": shot.get("comedy_blueprint") or {},
-                "physics_track_path": str(physics_track_path),
-                "physics_events_path": str(physics_events_path),
-                "prosody_path": str(prosody_path),
-                "skill_plan_path": str(skill_plan_path),
-                "burn_captions": bool(burn_captions),
-                "show_subscribe_pill": bool(show_subscribe_pill),
-                "is_final_scene": (idx == len(shots) - 1),
-                "lang": lang,
-            }
-            spec_path.write_text(json.dumps(spec, indent=2) + "\n", encoding="utf-8")
-
-            _run_cmd(
-                [
-                    "node", str(render_script),
-                    "--shot-json", str(spec_path),
-                    "--out-mp4", str(raw_mp4),
-                    "--meta-out", str(meta_out),
-                ],
-                f"render_{scene_id}",
-            )
-            last_meta = json.loads(meta_out.read_text(encoding="utf-8"))
-
-            # Crisp waifu2x-inspired Lanczos + gentle unsharp line-art upscale to 1080x1920
-            _run_cmd(
-                [
-                    "ffmpeg", "-y", "-i", str(raw_mp4),
-                    "-vf", f"scale={target_w}:{target_h}:flags=lanczos,unsharp=3:3:0.45:3:3:0.0,format=yuv420p",
-                    "-c:v", "libx264", "-r", "24", "-crf", "18", "-preset", "veryfast", "-an",
-                    str(graded_mp4),
-                ],
-                f"upscale_{scene_id}",
-            )
-            graded_clips.append(graded_mp4)
-            clip_durations.append(locked_dur_s)
-
-        # Stitch video clips cleanly (zero looping!)
-        concat_list = work_dir / "clips.txt"
-        concat_list.write_text("\n".join(f"file '{p.resolve()}'" for p in graded_clips) + "\n", encoding="utf-8")
-        stitched_video = work_dir / "stitched_video.mp4"
-        _run_cmd(
-            ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list), "-c", "copy", str(stitched_video)],
-            "concat_video",
-        )
-
-        # Stitch dialogue WAV cleanly (never looped!) and mix Rico soundboard soundtrack at -14 LUFS
         dialogue_wav, expected_audio_dur = _find_or_concat_dialogue_wav(video_id, work_dir)
-        total_vid_dur = float(sum(clip_durations))
         sfx_events, silence_windows, ambience_type = collect_events_from_pipeline(shots_json, physics_events_path)
         for pw in ts_data.get("pause_windows") or []:
             silence_windows.append((float(pw.get("start_s", 0.0)), float(pw.get("end_s", 0.3))))
-        mixed_wav = work_dir / "rico_master.wav"
-        mix_rico_soundtrack(
-            dialogue_wav=dialogue_wav,
-            sfx_events=sfx_events,
-            out_wav=mixed_wav,
-            total_duration_s=total_vid_dur,
-            ambience_type=ambience_type,
-            silence_windows=silence_windows,
-            target_lufs=-14.0,
-        )
 
-        final_mp4 = renders_dir / "final.mp4"
-        _run_cmd(
-            [
-                "ffmpeg", "-y",
-                "-i", str(stitched_video),
-                "-i", str(mixed_wav),
-                "-map", "0:v:0", "-map", "1:a:0",
-                "-c:v", "copy",
-                "-c:a", "aac", "-b:a", "192k",
-                "-shortest", "-movflags", "+faststart",
-                str(final_mp4),
-            ],
-            "mux_final",
-        )
+        for attempt_idx, eng in enumerate(attempts):
+            try:
+                if eng == "blender_gp":
+                    stitched_video, chosen_meta, total_vid_dur = _render_with_blender_gp(
+                        video_id=video_id,
+                        shots_json=shots_json,
+                        physics_track_path=physics_track_path,
+                        physics_events_path=physics_events_path,
+                        prosody_path=prosody_path,
+                        raw_dir=raw_dir,
+                        work_dir=work_dir,
+                        aspect=aspect,
+                    )
+                else:
+                    stitched_video, chosen_meta, total_vid_dur = _render_with_remotion_4angle(
+                        video_id=video_id,
+                        shots_data=shots_data,
+                        ts_by_scene=ts_by_scene,
+                        script_data=script_data,
+                        physics_track_path=physics_track_path,
+                        physics_events_path=physics_events_path,
+                        prosody_path=prosody_path,
+                        skill_plan_path=skill_plan_path,
+                        raw_dir=raw_dir,
+                        graded_dir=graded_dir,
+                        work_dir=work_dir,
+                        aspect=aspect,
+                        lang=lang,
+                        burn_captions=burn_captions,
+                        show_subscribe_pill=show_subscribe_pill,
+                    )
+            except Exception as exc:
+                fallback_reason = f"{eng}_error: {str(exc)[:300]}"
+                if attempt_idx < len(attempts) - 1:
+                    retry_used = True
+                    continue
+                raise
 
-    # Extract 4 preview frames + 1280x720 thumbnail.png
-    previews = extract_preview_frames_and_thumbnail(final_mp4, renders_dir, total_vid_dur)
+            mixed_wav = work_dir / "rico_master.wav"
+            mix_rico_soundtrack(
+                dialogue_wav=dialogue_wav,
+                sfx_events=sfx_events,
+                out_wav=mixed_wav,
+                total_duration_s=total_vid_dur,
+                ambience_type=ambience_type,
+                silence_windows=silence_windows,
+                target_lufs=-14.0,
+            )
+            _run_cmd(
+                [
+                    "ffmpeg", "-y",
+                    "-i", str(stitched_video),
+                    "-i", str(mixed_wav),
+                    "-map", "0:v:0", "-map", "1:a:0",
+                    "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "192k",
+                    "-shortest", "-movflags", "+faststart",
+                    str(final_mp4),
+                ],
+                "mux_final",
+            )
 
-    # Run hard automated QC gates
-    qc_report = run_rico_visual_audio_qc(
-        video_id=video_id,
-        final_mp4=final_mp4,
-        shots_json=shots_json,
-        render_meta=last_meta,
-        expected_audio_duration_s=expected_audio_dur,
-        target_aspect=aspect,
-    )
+            previews = extract_preview_frames_and_thumbnail(final_mp4, renders_dir, total_vid_dur)
+            qc_report = run_rico_visual_audio_qc(
+                video_id=video_id,
+                final_mp4=final_mp4,
+                shots_json=shots_json,
+                render_meta=chosen_meta,
+                expected_audio_duration_s=expected_audio_dur,
+                target_aspect=aspect,
+            )
+            critic_res = evaluate_video_visual_critic(
+                video_id=video_id,
+                preview_paths=previews,
+                shots_json=shots_json,
+                offline=offline,
+            )
+            qc_report["visual_critic"] = critic_res
+            qc_report["checks"]["visual_critic_check"] = bool(critic_res.get("passed"))
+            qc_report["fallback_reason"] = fallback_reason
+            qc_report["auto_retry_used"] = retry_used
+
+            if float(critic_res.get("critic_score") or 0.0) >= 7.5 or attempt_idx >= len(attempts) - 1:
+                break
+            fallback_reason = f"{eng}_critic_low:{critic_res.get('critic_score')}({critic_res.get('issues')})"
+            retry_used = True
+
+    final_ok = bool(qc_report.get("qc_passed") and critic_res.get("passed"))
+    qc_report["passed"] = final_ok
+    qc_report["qc_passed"] = final_ok
     qc_report["preview_frames"] = previews
     (renders_dir / "qc_report.json").write_text(json.dumps(qc_report, indent=2) + "\n", encoding="utf-8")
 
@@ -503,7 +649,7 @@ def run_rico_25d_pipeline(
             cue_i += 1
         srt_path.write_text("\n".join(srt_lines), encoding="utf-8")
 
-    # Update metadata.json with growth SEO & approval gate
+    backend_used = str(chosen_meta.get("renderer_backend") or "rico_25d_puppet")
     meta_path = renders_dir / "metadata.json"
     metadata = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.is_file() else {}
     try:
@@ -515,13 +661,14 @@ def run_rico_25d_pipeline(
     metadata.update({
         "video_id": video_id,
         "style_profile": "rico_authentic_25d",
-        "renderer_backend": "rico_25d_puppet",
+        "renderer_backend": backend_used,
         "niche_pack": niche_pack,
         "lang": lang,
-        "qc_passed": qc_report["qc_passed"],
+        "qc_passed": final_ok,
+        "visual_critic_score": critic_res.get("critic_score"),
         "approval_status": "pending_human_approval",
         "published": False,
-        "duration_s": qc_report["duration_s"],
+        "duration_s": qc_report.get("duration_s"),
         "final_mp4": str(final_mp4),
         "preview_frames": previews,
     })
@@ -530,16 +677,20 @@ def run_rico_25d_pipeline(
     print(json.dumps({
         "video_id": video_id,
         "style_profile": "rico_authentic_25d",
-        "renderer_backend": "rico_25d_puppet",
+        "renderer_backend": backend_used,
         "aspect_ratio": aspect,
         "resolution": f"{target_w}x{target_h}",
-        "qc_passed": qc_report["qc_passed"],
-        "white_pixel_ratio": qc_report["white_pixel_ratio"],
-        "mean_frame_motion": qc_report["mean_frame_motion"],
-        "duration_s": qc_report["duration_s"],
-        "duration_diff_s": qc_report["duration_diff_s"],
+        "qc_passed": final_ok,
+        "visual_critic_score": critic_res.get("critic_score"),
+        "auto_retry_used": retry_used,
+        "fallback_reason": fallback_reason,
+        "white_pixel_ratio": qc_report.get("white_pixel_ratio"),
+        "mean_frame_motion": qc_report.get("mean_frame_motion"),
+        "duration_s": qc_report.get("duration_s"),
+        "duration_diff_s": qc_report.get("duration_diff_s"),
         "final_mp4": str(final_mp4),
         "preview_frames": previews,
         "qc_report": str(renders_dir / "qc_report.json"),
     }, indent=2))
-    return 0 if qc_report["qc_passed"] else 1
+    return 0 if final_ok else 1
+

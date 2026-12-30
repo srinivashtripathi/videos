@@ -674,139 +674,160 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
         {/* PLANE 2: Strict 3-sub-layer Z-ordering (2A behind table -> 2B wooden table -> 2C props + reaching arm!) */}
         <svg width={width} height={height} style={{ position: 'absolute', inset: 0, filter: cam.stageBlur > 0 ? `blur(${cam.stageBlur.toFixed(1)}px)` : undefined }}>
           {/* SUB-LAYER 2A: Characters behind the table (waist/legs occluded by Sub-layer 2B!) */}
-          <RicoPuppet
-            id="left_puppet"
-            x={baseLeftX}
-            y={charY}
-            facing={1}
-            heightScale={leftScale}
-            expression={exprL}
-            bodyMorph={morphL}
-            accentColor={String(activeBeat.left_color || '#58636D')}
-            accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
-            silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
-            isSpeaking={isSpeakingL}
-            prosodyRms={isSpeakingL ? prosRms : 0}
-            gazeX={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (speaker === 'left' ? 0.65 : 0.85)}
-            gazeY={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (poseL.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? -0.35 : 0.05))}
-            action={leftAction}
-            frame={frame}
-            fps={fps}
-            layerMode={showTable ? 'behind_table' : 'full'}
-            forceBlink={stareForceBlink && speaker === 'left'}
-            heldPropRenderer={!showTable && leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
-          />
-
-          {showRight ? (
-            <RicoPuppet
-              id="right_puppet"
-              x={baseRightX}
-              y={charY}
-              facing={-1}
-              heightScale={rightScale}
-              expression={exprR}
-              bodyMorph={morphR}
-              accentColor={String(activeBeat.right_color || '#8E6B6B')}
-              accessories={activeBeat.right_accessories || ['glasses']}
-              silhouette={false}
-              isSpeaking={isSpeakingR}
-              prosodyRms={isSpeakingR ? prosRms : 0}
-              gazeX={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (speaker === 'right' ? -0.65 : -0.85)}
-              gazeY={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (poseR.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? 0.25 : 0.05))}
-              action={rightAction}
-              frame={frame}
-              fps={fps}
-              layerMode={showTable ? 'behind_table' : 'full'}
-              forceBlink={stareForceBlink && speaker === 'right'}
-              heldPropRenderer={!showTable && rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
-            />
-          ) : null}
-
-          {/* SUB-LAYER 2B: Hand-inked 3D-perspective wooden table/counter occluding character legs! */}
-          {showTable ? (
-            <g>
-              {/* Table legs reaching down to floor */}
-              <rect x={tLeftFront + 32} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
-              <rect x={tRightFront - 54} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
-              {/* Under-table shadow band */}
-              <rect x={tLeftFront + 54} y={tFrontY} width={tRightFront - tLeftFront - 108} height={18} fill="rgba(26,26,24,0.22)" />
-              {/* Perspective tabletop surface */}
-              <polygon
-                points={`${tLeftBack},${tBackY} ${tRightBack},${tBackY} ${tRightFront},${tFrontY} ${tLeftFront},${tFrontY}`}
-                fill={pal.tableTop}
-                stroke={INK}
-                strokeWidth={4.0}
-                strokeLinejoin="round"
-              />
-              {/* Subtle perspective wood grain lines */}
-              <line x1={tLeftBack + 40} y1={tBackY + 14} x2={tRightBack - 55} y2={tBackY + 14} stroke={INK} strokeWidth={1.6} opacity={0.18} />
-              <line x1={tLeftFront + 60} y1={tFrontY - 12} x2={tRightFront - 65} y2={tFrontY - 12} stroke={INK} strokeWidth={1.6} opacity={0.18} />
-              {/* Thick front apron edge */}
-              <rect x={tLeftFront} y={tFrontY} width={tRightFront - tLeftFront} height={24} rx={3} fill={pal.tableFront} stroke={INK} strokeWidth={4.0} />
-            </g>
-          ) : null}
-
-          {/* SUB-LAYER 2C: Tabletop props anchored solidly to tableSurfaceY + reaching arms OVER table! */}
-          {allowedProps.map((pName, idx) => {
-            if (pName === 'front_stairs') return null;
-            const totalP = Math.max(1, allowedProps.length);
-            const spread = totalP === 1 ? 0 : (idx - (totalP - 1) / 2) * 116;
-            const px = showTable ? width * 0.5 + spread : width * 0.5 + spread * 0.7;
-            const py = showTable ? tableSurfaceY - 18 : floorY - 22;
+          {(() => {
+            const explicitView = String(activeBeat.view_angle || '').toLowerCase();
+            const fallbackView = (camMode === 'staring_cu_hold' || camMode === 'snap_reaction_cu') ? 'front' : 'three_quarter';
+            const leftView = String(activeBeat.view_angle_left || (speaker === 'left' && explicitView ? explicitView : fallbackView));
+            const rightView = String(activeBeat.view_angle_right || (speaker === 'right' && explicitView ? explicitView : fallbackView));
+            const beatExtreme = String(activeBeat.extreme_pose || 'none');
+            const leftExtreme = speaker === 'left' ? beatExtreme : (activeBeat.extreme_pose_left ? String(activeBeat.extreme_pose_left) : 'none');
+            const rightExtreme = speaker === 'right' ? beatExtreme : (activeBeat.extreme_pose_right ? String(activeBeat.extreme_pose_right) : 'none');
             return (
-              <React.Fragment key={`${pName}-${idx}`}>
-                {renderHandInkedProp(pName, px, py, 0.96, {
-                  fillLevel: pName === 'fries_tray' ? friesFill : 'full',
-                  onTable: showTable,
-                })}
-              </React.Fragment>
-            );
-          })}
-
-          {showTable ? (
-            <>
-              <RicoPuppet
-                id="left_puppet_reach"
-                x={baseLeftX}
-                y={charY}
-                facing={1}
-                heightScale={leftScale}
-                expression={exprL}
-                bodyMorph={morphL}
-                accentColor={String(activeBeat.left_color || '#58636D')}
-                accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
-                silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
-                isSpeaking={isSpeakingL}
-                prosodyRms={isSpeakingL ? prosRms : 0}
-                action={leftAction}
-                frame={frame}
-                fps={fps}
-                layerMode="reaching_arm_only"
-                heldPropRenderer={leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
-              />
-              {showRight ? (
+              <>
                 <RicoPuppet
-                  id="right_puppet_reach"
-                  x={baseRightX}
+                  id="left_puppet"
+                  x={baseLeftX}
                   y={charY}
-                  facing={-1}
-                  heightScale={rightScale}
-                  expression={exprR}
-                  bodyMorph={morphR}
-                  accentColor={String(activeBeat.right_color || '#8E6B6B')}
-                  accessories={activeBeat.right_accessories || ['glasses']}
-                  silhouette={false}
-                  isSpeaking={isSpeakingR}
-                  prosodyRms={isSpeakingR ? prosRms : 0}
-                  action={rightAction}
+                  facing={1}
+                  heightScale={leftScale}
+                  expression={exprL}
+                  bodyMorph={morphL}
+                  accentColor={String(activeBeat.left_color || '#58636D')}
+                  accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
+                  silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
+                  isSpeaking={isSpeakingL}
+                  prosodyRms={isSpeakingL ? prosRms : 0}
+                  gazeX={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (speaker === 'left' ? 0.65 : 0.85)}
+                  gazeY={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (poseL.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? -0.35 : 0.05))}
+                  action={leftAction}
                   frame={frame}
                   fps={fps}
-                  layerMode="reaching_arm_only"
-                  heldPropRenderer={rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                  layerMode={showTable ? 'behind_table' : 'full'}
+                  forceBlink={stareForceBlink && speaker === 'left'}
+                  viewAngle={leftView}
+                  extremePose={leftExtreme}
+                  heldPropRenderer={!showTable && leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
                 />
-              ) : null}
-            </>
-          ) : null}
+
+                {showRight ? (
+                  <RicoPuppet
+                    id="right_puppet"
+                    x={baseRightX}
+                    y={charY}
+                    facing={-1}
+                    heightScale={rightScale}
+                    expression={exprR}
+                    bodyMorph={morphR}
+                    accentColor={String(activeBeat.right_color || '#8E6B6B')}
+                    accessories={activeBeat.right_accessories || ['glasses']}
+                    silhouette={false}
+                    isSpeaking={isSpeakingR}
+                    prosodyRms={isSpeakingR ? prosRms : 0}
+                    gazeX={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (speaker === 'right' ? -0.65 : -0.85)}
+                    gazeY={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (poseR.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? 0.25 : 0.05))}
+                    action={rightAction}
+                    frame={frame}
+                    fps={fps}
+                    layerMode={showTable ? 'behind_table' : 'full'}
+                    forceBlink={stareForceBlink && speaker === 'right'}
+                    viewAngle={rightView}
+                    extremePose={rightExtreme}
+                    heldPropRenderer={!showTable && rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                  />
+                ) : null}
+
+                {/* SUB-LAYER 2B: Hand-inked 3D-perspective wooden table/counter occluding character legs! */}
+                {showTable ? (
+                  <g>
+                    {/* Table legs reaching down to floor */}
+                    <rect x={tLeftFront + 32} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
+                    <rect x={tRightFront - 54} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
+                    {/* Under-table shadow band */}
+                    <rect x={tLeftFront + 54} y={tFrontY} width={tRightFront - tLeftFront - 108} height={18} fill="rgba(26,26,24,0.22)" />
+                    {/* Perspective tabletop surface */}
+                    <polygon
+                      points={`${tLeftBack},${tBackY} ${tRightBack},${tBackY} ${tRightFront},${tFrontY} ${tLeftFront},${tFrontY}`}
+                      fill={pal.tableTop}
+                      stroke={INK}
+                      strokeWidth={4.0}
+                      strokeLinejoin="round"
+                    />
+                    {/* Subtle perspective wood grain lines */}
+                    <line x1={tLeftBack + 40} y1={tBackY + 14} x2={tRightBack - 55} y2={tBackY + 14} stroke={INK} strokeWidth={1.6} opacity={0.18} />
+                    <line x1={tLeftFront + 60} y1={tFrontY - 12} x2={tRightFront - 65} y2={tFrontY - 12} stroke={INK} strokeWidth={1.6} opacity={0.18} />
+                    {/* Thick front apron edge */}
+                    <rect x={tLeftFront} y={tFrontY} width={tRightFront - tLeftFront} height={24} rx={3} fill={pal.tableFront} stroke={INK} strokeWidth={4.0} />
+                  </g>
+                ) : null}
+
+                {/* SUB-LAYER 2C: Tabletop props anchored solidly to tableSurfaceY + reaching arms OVER table! */}
+                {allowedProps.map((pName, idx) => {
+                  if (pName === 'front_stairs') return null;
+                  const totalP = Math.max(1, allowedProps.length);
+                  const spread = totalP === 1 ? 0 : (idx - (totalP - 1) / 2) * 116;
+                  const px = showTable ? width * 0.5 + spread : width * 0.5 + spread * 0.7;
+                  const py = showTable ? tableSurfaceY - 18 : floorY - 22;
+                  return (
+                    <React.Fragment key={`${pName}-${idx}`}>
+                      {renderHandInkedProp(pName, px, py, 0.96, {
+                        fillLevel: pName === 'fries_tray' ? friesFill : 'full',
+                        onTable: showTable,
+                      })}
+                    </React.Fragment>
+                  );
+                })}
+
+                {showTable ? (
+                  <>
+                    <RicoPuppet
+                      id="left_puppet_reach"
+                      x={baseLeftX}
+                      y={charY}
+                      facing={1}
+                      heightScale={leftScale}
+                      expression={exprL}
+                      bodyMorph={morphL}
+                      accentColor={String(activeBeat.left_color || '#58636D')}
+                      accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
+                      silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
+                      isSpeaking={isSpeakingL}
+                      prosodyRms={isSpeakingL ? prosRms : 0}
+                      action={leftAction}
+                      frame={frame}
+                      fps={fps}
+                      layerMode="reaching_arm_only"
+                      viewAngle={leftView}
+                      extremePose={leftExtreme}
+                      heldPropRenderer={leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                    />
+                    {showRight ? (
+                      <RicoPuppet
+                        id="right_puppet_reach"
+                        x={baseRightX}
+                        y={charY}
+                        facing={-1}
+                        heightScale={rightScale}
+                        expression={exprR}
+                        bodyMorph={morphR}
+                        accentColor={String(activeBeat.right_color || '#8E6B6B')}
+                        accessories={activeBeat.right_accessories || ['glasses']}
+                        silhouette={false}
+                        isSpeaking={isSpeakingR}
+                        prosodyRms={isSpeakingR ? prosRms : 0}
+                        action={rightAction}
+                        frame={frame}
+                        fps={fps}
+                        layerMode="reaching_arm_only"
+                        viewAngle={rightView}
+                        extremePose={rightExtreme}
+                        heldPropRenderer={rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                      />
+                    ) : null}
+                  </>
+                ) : null}
+              </>
+            );
+          })()}
 
           <RicoSlapstickOverlay
             vfx={vfx}

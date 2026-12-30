@@ -989,9 +989,44 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
                 expr_r = "evil_looming"
                 expr_l = "dread_horror"
 
+        # Populate 4-angle turn rig, extreme comic poses & strict prop_anchor for hybrid engines
+        if cam in ("staring_cu_hold", "snap_reaction_cu"):
+            view_l, view_r = "front", "front"
+        elif cam == "crowd_silhouette_ots":
+            view_l = "back_ots" if b.get("speaker") == "right" else "three_quarter"
+            view_r = "back_ots" if b.get("speaker") == "left" else "three_quarter"
+        elif cam == "worms_eye_looming":
+            view_l, view_r = "three_quarter", "front"
+        else:
+            view_l, view_r = "three_quarter", "three_quarter"
+
+        act_low = str(b.get("action") or "").lower()
+        if phase == "snap_cut_twist":
+            extreme_pose = "hyper_detailed_shock_face"
+        elif act_low == "stuff_cheeks_smug" and phase == "abrupt_chaos_twist":
+            extreme_pose = "none"  # keep crisp puffed cheeks + stolen fry cleanly
+        elif act_low == "sneak_grab_across":
+            extreme_pose = "puffy_cheek_snatch"
+        elif act_low == "lean_into_lens":
+            extreme_pose = "looming_hand_into_lens"
+        elif act_low in ("trip_slip", "stagger_ragdoll"):
+            extreme_pose = "collapsed_limb_pile"
+        elif expr_l == "dread_horror" or expr_r == "dread_horror":
+            extreme_pose = "tiny_tremble_shadow"
+        else:
+            extreme_pose = "none"
+
+        room_has_table = room in ("dining_table", "coffee_shop", "kitchen_chaos", "office_cubicle", "cinema_booth", "bank_counter")
+        prop_anchor = "table" if room_has_table else ("hand_right" if act_low in ("carry_heavy_stack", "stuff_cheeks_smug") else "physics_arc")
+
         b["rico_phase"] = phase
         b["rico_camera_mode"] = cam
         b["camera_mode"] = cam
+        b["view_angle"] = view_r if b.get("speaker") == "right" else view_l
+        b["view_angle_left"] = view_l
+        b["view_angle_right"] = view_r
+        b["extreme_pose"] = extreme_pose
+        b["prop_anchor"] = prop_anchor
         b["palette"] = _ROOM_TO_RICO_PALETTE.get(room, "outdoor_parchment" if si == 0 else "interior_olive")
         b["expression_left"] = expr_l if expr_l in RICO_EXPRESSIONS else "neutral_deadpan"
         b["expression_right"] = expr_r if expr_r in RICO_EXPRESSIONS else "smug_scheming"
@@ -1012,7 +1047,7 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
         elif vfx == "morph_puff_rings":
             b["sfx"] = "deflate_squeak" if "deflated" in (morph_l, morph_r) else "vine_boom"
         elif cam == "snap_reaction_cu":
-            b["sfx"] = "record_scratch"
+            b["sfx"] = "gasp_shock"
         elif cam == "worms_eye_looming":
             b["sfx"] = "dread_horn"
         elif vfx == "crescent_smear":

@@ -27,6 +27,16 @@ export type RicoBodyMorph =
 
 export type RicoLayerMode = 'full' | 'behind_table' | 'reaching_arm_only';
 
+export type RicoViewAngle = 'front' | 'three_quarter' | 'side_profile' | 'back_ots';
+
+export type RicoExtremePose =
+  | 'none'
+  | 'looming_hand_into_lens'
+  | 'hyper_detailed_shock_face'
+  | 'collapsed_limb_pile'
+  | 'puffy_cheek_snatch'
+  | 'tiny_tremble_shadow';
+
 export interface RicoPuppetProps {
   id: string;
   x: number;
@@ -48,6 +58,8 @@ export interface RicoPuppetProps {
   layerMode?: RicoLayerMode;
   forceBlink?: boolean;
   cheekPuff?: boolean;
+  viewAngle?: RicoViewAngle | string;
+  extremePose?: RicoExtremePose | string;
   heldPropRenderer?: (handX: number, handY: number) => React.ReactNode;
 }
 
@@ -400,6 +412,8 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   layerMode = 'full',
   forceBlink = false,
   cheekPuff: cheekPuffProp = false,
+  viewAngle = 'front',
+  extremePose = 'none',
   heldPropRenderer,
 }) => {
   // 8fps ink boil seed (updates every 3 frames at 24fps) & 12fps character acting ("on 2s")
@@ -412,21 +426,63 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   const bodyGradId = `rico-body-${id}-${layerMode}`;
   const expr = String(expression || 'neutral_deadpan').toLowerCase();
   const morph = String(bodyMorph || 'skinny_bean').toLowerCase();
+  const view = String(viewAngle || 'front').toLowerCase() as RicoViewAngle;
+  const exPose = String(extremePose || 'none').toLowerCase() as RicoExtremePose;
   const muted = normalizeRicoColor(accentColor);
 
+  const effectiveAction = exPose === 'puffy_cheek_snatch' ? 'sneak_grab_across' : action;
   const pose = computeRicoPose({
-    action,
+    action: effectiveAction,
     expression: expr,
     bodyMorph: morph,
     isSpeaking,
     facing,
     frame,
     fps,
-    cheekPuffProp,
+    cheekPuffProp: cheekPuffProp || exPose === 'puffy_cheek_snatch',
   });
 
   const { torsoLean, bobY, headTilt, scaleMult, chestW, waistW, torsoH, armL, armR, legL, legR, reachArmOverTable, cheekPuff, lookDown } = pose;
   const isBuff = morph === 'absurdly_buff_upper';
+  const isBackOts = view === 'back_ots';
+  const isSide = view === 'side_profile';
+  const is3Q = view === 'three_quarter';
+  const isHyperShock = exPose === 'hyper_detailed_shock_face';
+  const trembleX = exPose === 'tiny_tremble_shadow' ? Math.sin(t * 46) * 5.0 : 0;
+  const tinyScale = exPose === 'tiny_tremble_shadow' ? 0.68 : 1.0;
+
+  // Special full-body gag override: post-brawl / post-trip tangled rubber-hose noodle pile
+  if (exPose === 'collapsed_limb_pile' && layerMode !== 'reaching_arm_only') {
+    return (
+      <g transform={`translate(${x.toFixed(1)}, ${(y + 92).toFixed(1)}) scale(${(facing * heightScale).toFixed(3)}, ${heightScale.toFixed(3)})`}>
+        <ellipse cx={0} cy={42} rx={92} ry={16} fill="rgba(26,26,24,0.32)" />
+        {/* Tangled rubber-hose limbs */}
+        <path d="M -78 24 C -40 -26, 22 46, 74 10" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+        <path d="M -62 34 C -10 -34, 46 -18, 66 32" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />
+        {/* Slumped bean torso */}
+        <ellipse cx={-6} cy={18} rx={48} ry={24} fill={muted.base} stroke={INK} strokeWidth={4.4} />
+        {/* Egg head tilted flat with spinning spiral eyes */}
+        <g transform="translate(26, -6) rotate(26)">
+          <ellipse cx={0} cy={0} rx={42} ry={38} fill="#EFECE0" stroke={INK} strokeWidth={4.6} />
+          {[-14, 14].map((ex, ei) => (
+            <g key={ei} transform={`translate(${ex}, -4)`}>
+              <circle cx={0} cy={0} r={12} fill="#FBFBF4" stroke={INK} strokeWidth={2.8} />
+              <path
+                d="M 0 0 m -6 0 a 6 6 0 1 0 12 0 a 3 3 0 1 0 -6 0"
+                fill="none"
+                stroke={INK}
+                strokeWidth={2.2}
+                transform={`rotate(${(t * 240 + ei * 90).toFixed(0)})`}
+              />
+            </g>
+          ))}
+          <path d="M -12 16 Q 0 24 12 16" fill="none" stroke={INK} strokeWidth={3.2} strokeLinecap="round" />
+        </g>
+        {/* Detached D-shoe resting comically on top */}
+        <path d="M -46 -6 L -12 -6 C -10 -24, -44 -24, -46 -6 Z" fill="#262623" stroke={INK} strokeWidth={3.4} transform="rotate(-14, -28, -6)" />
+      </g>
+    );
+  }
 
   const torsoPts: Array<[number, number]> = isBuff
     ? [
@@ -497,7 +553,7 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   const limbColor = silhouette ? '#191A18' : INK;
   const handFill = silhouette ? '#191A18' : '#F5F3E8';
   const shoeFill = silhouette ? '#191A18' : '#262623';
-  const s = heightScale * scaleMult;
+  const s = heightScale * scaleMult * tinyScale;
 
   const renderHand = (hx: number, hy: number, keyName: string) => (
     <g key={keyName} transform={`translate(${hx}, ${hy})`}>
@@ -510,14 +566,40 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
 
   // Sub-layer 2C pass: render ONLY the reaching foreground arm + hand (and optional held prop) over tabletop!
   if (layerMode === 'reaching_arm_only') {
-    if (!reachArmOverTable) return null;
+    if (!reachArmOverTable && exPose !== 'looming_hand_into_lens') return null;
     return (
-      <g transform={`translate(${x.toFixed(1)}, ${(y + bobY).toFixed(1)}) scale(${(facing * s).toFixed(3)}, ${s.toFixed(3)})`}>
-        <g transform={`rotate(${torsoLean.toFixed(1)}, 0, 62)`}>
-          <path d={armRPath} fill={limbColor} />
-          {heldPropRenderer ? heldPropRenderer(armR[0], armR[1]) : null}
-          {renderHand(armR[0], armR[1], 'reach-r')}
-        </g>
+      <g transform={`translate(${(x + trembleX).toFixed(1)}, ${(y + bobY).toFixed(1)}) scale(${(facing * s).toFixed(3)}, ${s.toFixed(3)})`}>
+        {exPose === 'looming_hand_into_lens' ? (
+          <g transform={`translate(${(armR[0] * 0.4 + 28).toFixed(1)}, 22) scale(2.85)`}>
+            <circle cx={0} cy={0} r={14} fill={handFill} stroke={INK} strokeWidth={3.0} />
+            {[-9, -3, 3, 9].map((fx, fi) => (
+              <path
+                key={fi}
+                d={`M ${fx} -8 Q ${fx + (fi - 1.5) * 2.5} -24 ${fx + (fi - 1.5) * 3.2} -30`}
+                fill="none"
+                stroke={handFill}
+                strokeWidth={8.5}
+                strokeLinecap="round"
+              />
+            ))}
+            {[-9, -3, 3, 9].map((fx, fi) => (
+              <path
+                key={`i-${fi}`}
+                d={`M ${fx} -8 Q ${fx + (fi - 1.5) * 2.5} -24 ${fx + (fi - 1.5) * 3.2} -30`}
+                fill="none"
+                stroke={INK}
+                strokeWidth={2.8}
+                strokeLinecap="round"
+              />
+            ))}
+          </g>
+        ) : (
+          <g transform={`rotate(${torsoLean.toFixed(1)}, 0, 62)`}>
+            <path d={armRPath} fill={limbColor} />
+            {heldPropRenderer ? heldPropRenderer(armR[0], armR[1]) : null}
+            {renderHand(armR[0], armR[1], 'reach-r')}
+          </g>
+        )}
       </g>
     );
   }
@@ -525,7 +607,7 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   const drawRightArmHere = layerMode === 'full' || !reachArmOverTable;
 
   return (
-    <g transform={`translate(${x.toFixed(1)}, ${(y + bobY).toFixed(1)}) scale(${(facing * s).toFixed(3)}, ${s.toFixed(3)})`}>
+    <g transform={`translate(${(x + trembleX).toFixed(1)}, ${(y + bobY).toFixed(1)}) scale(${(facing * s).toFixed(3)}, ${s.toFixed(3)})`}>
       <defs>
         {/* 100% opaque radial airbrush shading */}
         <radialGradient id={gradId} cx="36%" cy="32%" r="72%">
@@ -538,6 +620,11 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
           <stop offset="100%" stopColor={muted.shade} stopOpacity={1} />
         </radialGradient>
       </defs>
+
+      {/* Giant looming shadow cone cast over character on tiny_tremble_shadow */}
+      {exPose === 'tiny_tremble_shadow' ? (
+        <polygon points="-220,136 160,136 90,-190 -40,-190" fill="rgba(26,26,24,0.34)" />
+      ) : null}
 
       {/* Soft grounded elliptical contact shadow */}
       <ellipse cx={0} cy={134 - bobY} rx={isBuff ? 58 : 42} ry={10} fill="rgba(26,26,24,0.28)" />
@@ -589,19 +676,49 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
           </>
         ) : null}
 
-        {/* Egg/pear head group */}
+        {/* Egg/pear head group — 4-angle turn rig (front / three_quarter / side_profile / back_ots) */}
         <g transform={`rotate(${headTilt.toFixed(1)}, 0, -18)`}>
-          {/* Protruding C-ears */}
-          <ellipse cx={-headRx + 2} cy={-48} rx={9} ry={13} fill={headFill} stroke={INK} strokeWidth={3.8} />
-          <ellipse cx={headRx - 2} cy={-48} rx={9} ry={13} fill={headFill} stroke={INK} strokeWidth={3.8} />
+          {/* Protruding C-ears by viewAngle */}
+          {isSide ? (
+            <ellipse cx={-12} cy={-48} rx={9} ry={13} fill={headFill} stroke={INK} strokeWidth={3.8} />
+          ) : is3Q ? (
+            <>
+              {/* Far ear tucked behind contour; near ear prominent */}
+              <ellipse cx={-headRx + 6} cy={-48} rx={8} ry={12} fill={headFill} stroke={INK} strokeWidth={3.6} />
+              <ellipse cx={headRx - 8} cy={-48} rx={6} ry={11} fill={headFill} stroke={INK} strokeWidth={3.2} opacity={0.9} />
+            </>
+          ) : (
+            <>
+              <ellipse cx={-headRx + 2} cy={-48} rx={9} ry={13} fill={headFill} stroke={INK} strokeWidth={3.8} />
+              <ellipse cx={headRx - 2} cy={-48} rx={9} ry={13} fill={headFill} stroke={INK} strokeWidth={3.8} />
+            </>
+          )}
 
           {/* Airbrushed head interior (100% opaque) + charcoal ink outline */}
-          <path d={headFillD} fill={headFill} />
+          <path d={headFillD} fill={isBackOts ? '#32322D' : headFill} />
           <path d={headInkD} fill={INK} />
+
+          {/* Back OTS subtle rim shading */}
+          {isBackOts ? (
+            <path d="M -38 -78 Q 0 -100 38 -78" fill="none" stroke="rgba(245,243,232,0.28)" strokeWidth={4} strokeLinecap="round" />
+          ) : null}
+
+          {/* Hyper-detailed dread forehead cross-hatch shadow gag (drawn UNDER hats/caps!) */}
+          {!isBackOts && !silhouette && isHyperShock ? (
+            <g opacity={0.72}>
+              <path d="M -44 -68 Q 0 -104 44 -68 L 40 -48 Q 0 -66 -40 -48 Z" fill="rgba(26,26,24,0.22)" />
+              {[-32, -24, -16, -8, 0, 8, 16, 24, 32].map((hx, hi) => (
+                <line key={hi} x1={hx} y1={-96} x2={hx - 4} y2={-62} stroke={INK} strokeWidth={2.0} />
+              ))}
+              {[-28, -18, -8, 2, 12, 22].map((hx, hi) => (
+                <line key={`c-${hi}`} x1={hx} y1={-88} x2={hx + 10} y2={-68} stroke={INK} strokeWidth={1.6} />
+              ))}
+            </g>
+          ) : null}
 
           {/* Modular head accessories (muted Rico tones) */}
           {!silhouette && (accessories.includes('backward_cap') || accessories.includes('baseball_cap')) ? (
-            <g transform="translate(0, -92)">
+            <g transform={`translate(${is3Q ? 4 : 0}, -92)`}>
               <path d="M -42 12 C -36 -28, 36 -28, 42 12 Z" fill={muted.base} stroke={INK} strokeWidth={3.8} />
               <path d={accessories.includes('backward_cap') ? 'M -40 12 L -68 18 L -34 22 Z' : 'M 38 12 L 70 18 L 32 22 Z'} fill={muted.shade} stroke={INK} strokeWidth={3.6} />
             </g>
@@ -610,17 +727,23 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
             <path d="M -34 -90 C -50 -122, -16 -140, 0 -126 C 18 -144, 52 -122, 34 -90 Z" fill="#F5F3E8" stroke={INK} strokeWidth={3.8} />
           ) : null}
           {!silhouette && accessories.includes('ponytail_bow') ? (
-            <g transform="translate(-38, -86)">
+            <g transform={`translate(${is3Q ? -42 : -38}, -86)`}>
               <path d="M 0 0 L -22 -14 L -16 14 Z" fill="#8E6B6B" stroke={INK} strokeWidth={3.0} />
               <path d="M 0 0 L 18 -12 L 14 14 Z" fill="#8E6B6B" stroke={INK} strokeWidth={3.0} />
               <circle cx={0} cy={0} r={6} fill="#D8C2B8" stroke={INK} strokeWidth={2.8} />
             </g>
           ) : null}
-          {!silhouette && accessories.includes('glasses') ? (
-            <g transform="translate(0, -56)">
-              <rect x={-36} y={-11} width={30} height={22} rx={6} fill="none" stroke={INK} strokeWidth={3.2} />
-              <rect x={6} y={-11} width={30} height={22} rx={6} fill="none" stroke={INK} strokeWidth={3.2} />
-              <line x1={-6} y1={-3} x2={6} y2={-3} stroke={INK} strokeWidth={3.0} />
+          {!isBackOts && !silhouette && accessories.includes('glasses') ? (
+            <g transform={`translate(${isSide ? 22 : is3Q ? 8 : 0}, -56)`}>
+              {isSide ? (
+                <rect x={-12} y={-11} width={28} height={22} rx={6} fill="none" stroke={INK} strokeWidth={3.2} />
+              ) : (
+                <>
+                  <rect x={-36} y={-11} width={30} height={22} rx={6} fill="none" stroke={INK} strokeWidth={3.2} />
+                  <rect x={6} y={-11} width={is3Q ? 25 : 30} height={22} rx={6} fill="none" stroke={INK} strokeWidth={3.2} />
+                  <line x1={-6} y1={-3} x2={6} y2={-3} stroke={INK} strokeWidth={3.0} />
+                </>
+              )}
             </g>
           ) : null}
           {!silhouette && accessories.includes('crown') ? (
@@ -630,110 +753,148 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
             <path d="M -42 -84 Q 0 -106 42 -84" fill="none" stroke="#5C6F5B" strokeWidth={7} strokeDasharray="8 6" strokeLinecap="round" />
           ) : null}
 
-          {/* Giant almond eyes + curved lower cheek creases + darting pinpoint pupils */}
-          {[-17, 17].map((ex, ei) => (
-            <g key={ei} transform={`translate(${ex}, -56)`}>
-              <ellipse cx={0} cy={0} rx={eyeRx} ry={eyeRy} fill={silhouette ? '#F5F3E8' : '#FBFBF4'} stroke={INK} strokeWidth={silhouette ? 0 : 3.6} />
-              {!silhouette && !blink ? (
-                <>
-                  {isSmug ? (
-                    <path d={`M ${-eyeRx + 1} -3 L ${eyeRx - 1} -3`} stroke={INK} strokeWidth={3.6} />
+          {/* Face features skipped completely in back_ots view */}
+          {!isBackOts ? (
+            <>
+
+              {/* Giant almond eyes + curved lower cheek creases + darting pinpoint pupils */}
+              {(isSide ? [{ ex: 22, rxMult: 0.92 }] : is3Q ? [{ ex: -8, rxMult: 1.0 }, { ex: 24, rxMult: 0.85 }] : [{ ex: -17, rxMult: 1.0 }, { ex: 17, rxMult: 1.0 }]).map(({ ex, rxMult }, ei) => (
+                <g key={ei} transform={`translate(${ex}, -56)`}>
+                  <ellipse cx={0} cy={0} rx={eyeRx * rxMult} ry={isHyperShock ? 23 : eyeRy} fill={silhouette ? '#F5F3E8' : '#FBFBF4'} stroke={INK} strokeWidth={silhouette ? 0 : 3.6} />
+                  {!silhouette && !blink ? (
+                    <>
+                      {isSmug && !isHyperShock ? (
+                        <path d={`M ${-eyeRx * rxMult + 1} -3 L ${eyeRx * rxMult - 1} -3`} stroke={INK} strokeWidth={3.6} />
+                      ) : null}
+                      {isHyperShock ? (
+                        <>
+                          <path d="M -14 -4 L -6 -1 M 14 2 L 7 1 M -10 11 L -4 6 M 11 -10 L 5 -4" stroke="#8E3838" strokeWidth={1.6} strokeLinecap="round" />
+                        </>
+                      ) : null}
+                      <circle cx={pxOff} cy={gy} r={isHyperShock ? 1.9 : pupilR} fill={INK} />
+                      <circle cx={pxOff - 1.1} cy={gy - 1.1} r={isHyperShock ? 0.9 : 1.4} fill="#FFFFFF" />
+                      {/* Curved lower cheek crease (signature Rico detail!) */}
+                      <path d={`M ${-eyeRx * 0.55 * rxMult} ${eyeRy + 6} Q 0 ${eyeRy + 10} ${eyeRx * 0.55 * rxMult} ${eyeRy + 6}`} fill="none" stroke={INK} strokeWidth={2.2} strokeLinecap="round" opacity={0.68} />
+                    </>
                   ) : null}
-                  <circle cx={pxOff} cy={gy} r={pupilR} fill={INK} />
-                  <circle cx={pxOff - 1.3} cy={gy - 1.3} r={1.4} fill="#FFFFFF" />
-                  {/* Curved lower cheek crease (signature Rico detail!) */}
-                  <path d={`M ${-eyeRx * 0.55} ${eyeRy + 6} Q 0 ${eyeRy + 10} ${eyeRx * 0.55} ${eyeRy + 6}`} fill="none" stroke={INK} strokeWidth={2.2} strokeLinecap="round" opacity={0.68} />
+                </g>
+              ))}
+
+              {/* Sunglasses accessory */}
+              {!silhouette && accessories.includes('sunglasses') ? (
+                <g transform={`translate(${isSide ? 22 : is3Q ? 8 : 0}, -56)`}>
+                  {isSide ? (
+                    <rect x={-12} y={-10} width={28} height={20} rx={5} fill="#1A1A18" stroke={INK} strokeWidth={2.6} />
+                  ) : (
+                    <>
+                      <rect x={-36} y={-10} width={30} height={20} rx={5} fill="#1A1A18" stroke={INK} strokeWidth={2.6} />
+                      <rect x={6} y={-10} width={is3Q ? 25 : 30} height={20} rx={5} fill="#1A1A18" stroke={INK} strokeWidth={2.6} />
+                      <line x1={-6} y1={-3} x2={6} y2={-3} stroke={INK} strokeWidth={3.4} />
+                    </>
+                  )}
+                </g>
+              ) : null}
+
+              {/* Expressive floating eyebrows */}
+              {!silhouette ? (
+                <>
+                  {!isSide ? (
+                    <path
+                      d={
+                        isAngry
+                          ? `M ${is3Q ? -24 : -34} -80 L ${is3Q ? 4 : -6} -70`
+                          : isShock || isHyperShock
+                            ? `M ${is3Q ? -24 : -32} -98 Q ${is3Q ? -10 : -18} -112 ${is3Q ? 4 : -4} -96`
+                            : isSad
+                              ? `M ${is3Q ? -24 : -32} -76 L ${is3Q ? 4 : -6} -86`
+                              : `M ${is3Q ? -24 : -32} -82 Q ${is3Q ? -10 : -18} -88 ${is3Q ? 4 : -4} -80`
+                      }
+                      stroke={INK}
+                      strokeWidth={4.6}
+                      fill="none"
+                      strokeLinecap="round"
+                    />
+                  ) : null}
+                  <path
+                    d={
+                      isSide
+                        ? (isShock || isHyperShock ? 'M 8 -96 Q 22 -110 38 -94' : 'M 10 -82 Q 22 -90 36 -80')
+                        : isAngry
+                          ? `M ${is3Q ? 12 : 6} -70 L ${is3Q ? 38 : 34} -80`
+                          : isShock || isHyperShock
+                            ? `M ${is3Q ? 10 : 4} -96 Q ${is3Q ? 24 : 18} -112 ${is3Q ? 38 : 32} -98`
+                            : isSmug
+                              ? `M ${is3Q ? 10 : 4} -82 Q ${is3Q ? 24 : 18} -96 ${is3Q ? 38 : 34} -84`
+                              : isSad
+                                ? `M ${is3Q ? 12 : 6} -86 L ${is3Q ? 36 : 32} -76`
+                                : `M ${is3Q ? 10 : 4} -80 Q ${is3Q ? 24 : 18} -88 ${is3Q ? 38 : 32} -82`
+                    }
+                    stroke={INK}
+                    strokeWidth={4.6}
+                    fill="none"
+                    strokeLinecap="round"
+                  />
                 </>
               ) : null}
-            </g>
-          ))}
 
-          {/* Sunglasses accessory */}
-          {!silhouette && accessories.includes('sunglasses') ? (
-            <g transform="translate(0, -56)">
-              <rect x={-36} y={-10} width={30} height={20} rx={5} fill="#1A1A18" stroke={INK} strokeWidth={2.6} />
-              <rect x={6} y={-10} width={30} height={20} rx={5} fill="#1A1A18" stroke={INK} strokeWidth={2.6} />
-              <line x1={-6} y1={-3} x2={6} y2={-3} stroke={INK} strokeWidth={3.4} />
-            </g>
-          ) : null}
+              {/* Signature 3-bump bulbous Rico nose (shifts off-center in 3Q and protrudes in side_profile!) */}
+              {!silhouette ? (
+                isSide ? (
+                  <path d={`M ${headRx - 4} -44 C ${headRx + 16} -42, ${headRx + 18} -29, ${headRx - 2} -28`} fill="#EAE6D5" stroke={INK} strokeWidth={3.2} strokeLinecap="round" />
+                ) : (
+                  <path
+                    d={`M ${-8 + (is3Q ? 11 : 0)} -38 C ${-10 + (is3Q ? 11 : 0)} -31, ${-4 + (is3Q ? 11 : 0)} -29, ${0 + (is3Q ? 11 : 0)} -32 C ${4 + (is3Q ? 11 : 0)} -29, ${10 + (is3Q ? 11 : 0)} -31, ${8 + (is3Q ? 11 : 0)} -38`}
+                    fill="#EAE6D5"
+                    stroke={INK}
+                    strokeWidth={3.0}
+                    strokeLinecap="round"
+                  />
+                )
+              ) : null}
 
-          {/* Expressive floating eyebrows */}
-          {!silhouette ? (
-            <>
-              <path
-                d={
-                  isAngry
-                    ? 'M -34 -80 L -6 -70'
-                    : isShock
-                      ? 'M -32 -96 Q -18 -108 -4 -94'
-                      : isSad
-                        ? 'M -32 -76 L -6 -86'
-                        : 'M -32 -82 Q -18 -88 -4 -80'
-                }
-                stroke={INK}
-                strokeWidth={4.6}
-                fill="none"
-                strokeLinecap="round"
-              />
-              <path
-                d={
-                  isAngry
-                    ? 'M 6 -70 L 34 -80'
-                    : isShock
-                      ? 'M 4 -94 Q 18 -108 32 -96'
-                      : isSmug
-                        ? 'M 4 -82 Q 18 -96 34 -84'
-                        : isSad
-                          ? 'M 6 -86 L 32 -76'
-                          : 'M 4 -80 Q 18 -88 32 -82'
-                }
-                stroke={INK}
-                strokeWidth={4.6}
-                fill="none"
-                strokeLinecap="round"
-              />
-            </>
-          ) : null}
+              {/* Puffed-cheek arcs when stuffing fries/food */}
+              {!silhouette && cheekPuff ? (
+                <>
+                  <path d="M -38 -32 Q -50 -20 -36 -10" fill="#F0ECDA" stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
+                  <path d="M 38 -32 Q 50 -20 36 -10" fill="#F0ECDA" stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
+                  <path d="M -18 -18 Q 0 -12 18 -18" stroke={INK} strokeWidth={3.4} fill="none" strokeLinecap="round" />
+                </>
+              ) : !silhouette ? (
+                /* Preston Blair viseme mouth (with trembling double-inked jaw on hyper_detailed_shock_face!) */
+                isHyperShock ? (
+                  <g transform={`translate(${(isSide ? 18 : is3Q ? 8 : 0) + Math.sin(t * 48) * 2.2}, -16)`}>
+                    <ellipse cx={0} cy={0} rx={17} ry={21} fill="#361414" stroke={INK} strokeWidth={4.2} />
+                    <ellipse cx={0} cy={0} rx={21} ry={25} fill="none" stroke={INK} strokeWidth={2.0} opacity={0.65} />
+                    <rect x={-11} y={-17} width={22} height={6} fill="#F5F3E8" />
+                    <ellipse cx={0} cy={10} rx={10} ry={5} fill="#A34040" />
+                  </g>
+                ) : isShock || expr === 'dread_horror' ? (
+                  <g transform={`translate(${isSide ? 18 : is3Q ? 8 : 0}, -18)`}>
+                    <ellipse cx={0} cy={0} rx={15} ry={18 * Math.max(0.65, mouthOpen)} fill="#451A1A" stroke={INK} strokeWidth={3.6} />
+                    <ellipse cx={0} cy={8} rx={9} ry={5} fill="#A34040" />
+                  </g>
+                ) : isLaugh || mouthOpen > 0.42 ? (
+                  <g transform={`translate(${isSide ? 16 : is3Q ? 8 : 0}, -20)`}>
+                    <path d={`M -20 -4 L 20 -4 Q 20 ${16 + mouthOpen * 12} 0 ${16 + mouthOpen * 12} Q -20 ${16 + mouthOpen * 12} -20 -4 Z`} fill="#451A1A" stroke={INK} strokeWidth={3.4} />
+                    <rect x={-16} y={-3} width={32} height={6} fill="#F5F3E8" />
+                    <ellipse cx={0} cy={8 + mouthOpen * 5} rx={10} ry={4.5} fill="#A34040" />
+                  </g>
+                ) : isSmug ? (
+                  <path d={`M ${-10 + (isSide ? 18 : is3Q ? 8 : 0)} -18 Q ${6 + (isSide ? 18 : is3Q ? 8 : 0)} -12 ${18 + (isSide ? 18 : is3Q ? 8 : 0)} -24`} stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />
+                ) : isSad ? (
+                  <path d={`M ${-14 + (isSide ? 18 : is3Q ? 8 : 0)} -12 Q ${0 + (isSide ? 18 : is3Q ? 8 : 0)} -24 ${14 + (isSide ? 18 : is3Q ? 8 : 0)} -12`} stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />
+                ) : (
+                  <line x1={-12 + (isSide ? 18 : is3Q ? 8 : 0)} y1={-18} x2={12 + (isSide ? 18 : is3Q ? 8 : 0)} y2={-18} stroke={INK} strokeWidth={3.6} strokeLinecap="round" />
+                )
+              ) : null}
 
-          {/* Signature 3-bump bulbous Rico nose */}
-          {!silhouette ? (
-            <path d="M -8 -38 C -10 -31, -4 -29, 0 -32 C 4 -29, 10 -31, 8 -38" fill="#EAE6D5" stroke={INK} strokeWidth={3.0} strokeLinecap="round" />
-          ) : null}
-
-          {/* Puffed-cheek arcs when stuffing fries/food */}
-          {!silhouette && cheekPuff ? (
-            <>
-              <path d="M -38 -26 Q -48 -14 -34 -4" fill="#F0ECDA" stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
-              <path d="M 38 -26 Q 48 -14 34 -4" fill="#F0ECDA" stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
-              <path d="M -20 -16 Q 0 -10 20 -16" stroke={INK} strokeWidth={3.4} fill="none" strokeLinecap="round" />
-            </>
-          ) : !silhouette ? (
-            /* Preston Blair viseme mouth */
-            isShock || expr === 'dread_horror' ? (
-              <g transform="translate(0, -18)">
-                <ellipse cx={0} cy={0} rx={15} ry={18 * Math.max(0.65, mouthOpen)} fill="#451A1A" stroke={INK} strokeWidth={3.6} />
-                <ellipse cx={0} cy={8} rx={9} ry={5} fill="#A34040" />
-              </g>
-            ) : isLaugh || mouthOpen > 0.42 ? (
-              <g transform="translate(0, -20)">
-                <path d={`M -20 -4 L 20 -4 Q 20 ${16 + mouthOpen * 12} 0 ${16 + mouthOpen * 12} Q -20 ${16 + mouthOpen * 12} -20 -4 Z`} fill="#451A1A" stroke={INK} strokeWidth={3.4} />
-                <rect x={-16} y={-3} width={32} height={6} fill="#F5F3E8" />
-                <ellipse cx={0} cy={8 + mouthOpen * 5} rx={10} ry={4.5} fill="#A34040" />
-              </g>
-            ) : isSmug ? (
-              <path d="M -10 -18 Q 6 -12 18 -24" stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />
-            ) : isSad ? (
-              <path d="M -14 -12 Q 0 -24 14 -12" stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />
-            ) : (
-              <line x1={-12} y1={-18} x2={12} y2={-18} stroke={INK} strokeWidth={3.6} strokeLinecap="round" />
-            )
-          ) : null}
-
-          {/* Tears on crying_bawl only */}
-          {!silhouette && expr === 'crying_bawl' ? (
-            <>
-              <path d="M -22 -36 Q -32 -12 -24 8" stroke="#6B8EAE" strokeWidth={5} fill="none" strokeLinecap="round" />
-              <path d="M 22 -36 Q 32 -12 24 8" stroke="#6B8EAE" strokeWidth={5} fill="none" strokeLinecap="round" />
+              {/* Tears on crying_bawl only */}
+              {!silhouette && expr === 'crying_bawl' ? (
+                <>
+                  <path d="M -22 -36 Q -32 -12 -24 8" stroke="#6B8EAE" strokeWidth={5} fill="none" strokeLinecap="round" />
+                  <path d="M 22 -36 Q 32 -12 24 8" stroke="#6B8EAE" strokeWidth={5} fill="none" strokeLinecap="round" />
+                </>
+              ) : null}
             </>
           ) : null}
         </g>

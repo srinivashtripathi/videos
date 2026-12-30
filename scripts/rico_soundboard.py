@@ -25,31 +25,79 @@ SFX_OVERRIDE_DIR = REPO_ROOT / "assets" / "sfx"
 
 
 def _load_override_wav(sfx_name: str, sr: int) -> np.ndarray | None:
-    p = SFX_OVERRIDE_DIR / f"{sfx_name}.wav"
-    if not p.is_file():
-        return None
+    """Priority: assets/sfx/custom/<name>.wav -> assets/sfx/<name>.wav -> None."""
+    candidates = [
+        SFX_OVERRIDE_DIR / "custom" / f"{sfx_name}.wav",
+        SFX_OVERRIDE_DIR / f"{sfx_name}.wav",
+    ]
+    for p in candidates:
+        if not p.is_file():
+            continue
+        try:
+            data, in_sr = sf.read(str(p), dtype="float32", always_2d=False)
+            if data.ndim > 1:
+                data = np.mean(data, axis=1)
+            if in_sr != sr and len(data) > 8:
+                from scipy import signal as sp_signal
+
+                g = math.gcd(int(in_sr), int(sr))
+                data = sp_signal.resample_poly(data, sr // g, int(in_sr) // g).astype(np.float32)
+            return np.asarray(data, dtype=np.float32)
+        except Exception:
+            continue
+    return None
+
+
+def synth_gasp_shock(sr: int = 48000, rng: np.random.Generator | None = None) -> np.ndarray:
+    """Sharp inhaled formant noise burst for sudden Rico shock beats."""
+    r = rng if rng is not None else np.random.default_rng(19)
+    dur = 0.32
+    n = int(dur * sr)
+    t = np.linspace(0.0, dur, n, endpoint=False, dtype=np.float32)
+    noise = r.normal(0.0, 0.45, n).astype(np.float32)
+    # Rising inhaled breath envelope with tight cutoff
+    env = np.minimum(1.0, t / 0.03) * ((1.0 - t / dur) ** 0.75) * (0.65 + 0.35 * np.sin(math.pi * t / dur))
     try:
-        data, in_sr = sf.read(str(p), dtype="float32", always_2d=False)
-        if data.ndim > 1:
-            data = np.mean(data, axis=1)
-        if in_sr != sr and len(data) > 8:
-            from scipy import signal as sp_signal
+        from scipy import signal as sp_signal
 
-            g = math.gcd(int(in_sr), int(sr))
-            data = sp_signal.resample_poly(data, sr // g, in_sr // g).astype(np.float32)
-        return np.asarray(data, dtype=np.float32)
+        sos = sp_signal.butter(4, [750, 2900], btype="bandpass", fs=sr, output="sos")
+        breath = sp_signal.sosfilt(sos, noise).astype(np.float32)
     except Exception:
-        return None
+        breath = noise * 0.65
+    # Subtle vocal-cord catch tone rising quickly
+    tone = 0.14 * np.sin(2.0 * math.pi * np.cumsum(380.0 + 420.0 * (t / dur)) / sr)
+    return np.clip((breath * 1.4 + tone) * env, -1.0, 1.0).astype(np.float32)
 
 
-def synth_rico_sfx(sfx_name: str, sr: int = 48000, rng: np.random.Generator | None = None) -> np.ndarray:
-    """Synthesize punchy cartoon/meme SFX cleanly on CPU using NumPy."""
+def synth_awkward_cough(sr: int = 48000, rng: np.random.Generator | None = None) -> np.ndarray:
+    """Short dual-burst dry throat clear for awkward silent reaction holds."""
+    r = rng if rng is not None else np.random.default_rng(23)
+    dur = 0.38
+    n = int(dur * sr)
+    t = np.linspace(0.0, dur, n, endpoint=False, dtype=np.float32)
+    noise = r.normal(0.0, 0.55, n).astype(np.float32)
+    b1 = np.exp(-((t - 0.075) / 0.038) ** 2)
+    b2 = 0.82 * np.exp(-((t - 0.215) / 0.044) ** 2)
+    env = (b1 + b2).astype(np.float32)
+    try:
+        from scipy import signal as sp_signal
+
+        sos = sp_signal.butter(3, [420, 2100], btype="bandpass", fs=sr, output="sos")
+        filtered = sp_signal.sosfilt(sos, noise).astype(np.float32)
+    except Exception:
+        filtered = noise * 0.7
+    chest = 0.18 * np.sin(2.0 * math.pi * 175.0 * t) * env
+    return np.clip(filtered * env * 1.25 + chest, -1.0, 1.0).astype(np.float32)
+
+
+def synth_rico_sfx(
+    sfx_name: str,
+    sr: int = 48000,
+    rng: np.random.Generator | None = None,
+    use_disk_cache: bool = True,
+) -> np.ndarray:
+    """Load custom/CC0 WAV from assets/sfx/ or synthesize punchy cartoon/meme SFX cleanly on CPU."""
     key = str(sfx_name or "pop_blink").strip().lower()
-    override = _load_override_wav(key, sr)
-    if override is not None:
-        return override
-
-    r = rng if rng is not None else np.random.default_rng(7)
     alias = {
         "bonk": "heavy_slam",
         "clang": "heavy_slam",
@@ -63,8 +111,23 @@ def synth_rico_sfx(sfx_name: str, sr: int = 48000, rng: np.random.Generator | No
         "whoosh": "whoosh_smear",
         "splash": "cartoon_brawl",
         "alarm": "dread_horn",
+        "gasp": "gasp_shock",
+        "cough": "awkward_cough",
     }
     key = alias.get(key, key)
+
+    if use_disk_cache:
+        override = _load_override_wav(key, sr)
+        if override is not None:
+            return override
+
+    r = rng if rng is not None else np.random.default_rng(7)
+
+    if key == "gasp_shock":
+        return synth_gasp_shock(sr=sr, rng=r)
+
+    if key == "awkward_cough":
+        return synth_awkward_cough(sr=sr, rng=r)
 
     if key == "vine_boom":
         dur = 0.72
@@ -157,12 +220,18 @@ def synth_rico_sfx(sfx_name: str, sr: int = 48000, rng: np.random.Generator | No
     return (0.56 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * np.exp(-t * 28.0)).astype(np.float32)
 
 
-def synth_ambience_bed(ambience_type: str, total_dur: float, sr: int = 48000) -> np.ndarray:
-    """Synthesize subtle diegetic background ambience (NO flat generic elevator loop!)."""
+def synth_ambience_bed(ambience_type: str, total_dur: float, sr: int = 48000, use_disk_cache: bool = False) -> np.ndarray:
+    """Synthesize subtle diegetic background ambience (NO continuous drum/music loop!)."""
     n = max(sr // 2, int(round(total_dur * sr)))
+    amb = str(ambience_type or "room_tone").strip().lower()
+    if use_disk_cache:
+        custom_bed = _load_override_wav(amb, sr)
+        if custom_bed is not None and len(custom_bed) >= sr // 2:
+            reps = int(math.ceil(n / len(custom_bed)))
+            return np.tile(custom_bed, reps)[:n].astype(np.float32) * 0.25
+
     t = np.linspace(0.0, total_dur, n, endpoint=False, dtype=np.float32)
     rng = np.random.default_rng(101)
-    amb = str(ambience_type or "room_tone").strip().lower()
 
     if amb == "morning_birds":
         bed = rng.normal(0.0, 0.008, n).astype(np.float32)
@@ -264,7 +333,7 @@ def mix_rico_soundtrack(
     right = np.zeros(n, dtype=np.float32)
 
     # 1. Diegetic ambience bed with crisp -60 dB dead-silence drops on punchline beats
-    amb = synth_ambience_bed(ambience_type, total_duration_s, sr=sr)[:n]
+    amb = synth_ambience_bed(ambience_type, total_duration_s, sr=sr, use_disk_cache=True)[:n]
     if silence_windows:
         env = np.ones(n, dtype=np.float32)
         ramp = max(16, int(0.02 * sr))

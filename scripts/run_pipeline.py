@@ -168,6 +168,7 @@ def main() -> int:
     parser.add_argument("--niche-pack", default=None, help="Niche pack ID (daily_life_comedy, finance_satire, history_roasts, tech_comedy)")
     parser.add_argument("--lang", default="en", choices=["en", "hi", "hinglish"], help="Language code: en, hi, hinglish (default: en)")
     parser.add_argument("--tts-backend", default="auto", choices=["auto", "kokoro", "edge"], help="TTS backend (default: auto)")
+    parser.add_argument("--render-engine", default="auto", choices=["auto", "blender_gp", "remotion_4angle"], help="Rico Hybrid engine (default: auto)")
     parser.add_argument("--skip-trend-swarm", action="store_true", help="Skip YouTube trend swarm scan and use queue topic directly")
     args = parser.parse_args()
 
@@ -296,7 +297,10 @@ def main() -> int:
         "--video-id", video_id,
         "--aspect", args.aspect,
         "--lang", args.lang,
+        "--render-engine", args.render_engine,
     ]
+    if args.offline:
+        step_d_cmd.append("--offline")
     if args.niche_pack:
         step_d_cmd.extend(["--niche-pack", args.niche_pack])
     if args.burn_captions:
