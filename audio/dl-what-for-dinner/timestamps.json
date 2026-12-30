@@ -1,0 +1,746 @@
+{
+  "video_id": "dl-what-for-dinner",
+  "lang": "en",
+  "tts_backends_used": [
+    "kokoro"
+  ],
+  "whisper_model": "base.en",
+  "voice": "am_michael",
+  "voices_used": [
+    "af_bella",
+    "am_michael"
+  ],
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "prosody_path": "audio/dl-what-for-dinner/prosody.json",
+  "pause_windows": [],
+  "total_duration_sec": 11.233,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "sam_sarcastic",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-what-for-dinner/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 2.331,
+      "duration_sec": 2.331,
+      "narration": "Babe, you sure you don't want fries?",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.0,
+          "end": 0.05
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.05,
+          "end": 0.1
+        },
+        {
+          "viseme": "E",
+          "start": 0.1,
+          "end": 0.15
+        },
+        {
+          "viseme": "E",
+          "start": 0.43,
+          "end": 0.46
+        },
+        {
+          "viseme": "U",
+          "start": 0.46,
+          "end": 0.49
+        },
+        {
+          "viseme": "U",
+          "start": 0.49,
+          "end": 0.55
+        },
+        {
+          "viseme": "L",
+          "start": 0.55,
+          "end": 0.61
+        },
+        {
+          "viseme": "E",
+          "start": 0.61,
+          "end": 0.67
+        },
+        {
+          "viseme": "E",
+          "start": 0.67,
+          "end": 0.75
+        },
+        {
+          "viseme": "U",
+          "start": 0.75,
+          "end": 0.83
+        },
+        {
+          "viseme": "L",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "viseme": "O",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "viseme": "L",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.01,
+          "end": 1.063
+        },
+        {
+          "viseme": "AI",
+          "start": 1.063,
+          "end": 1.117
+        },
+        {
+          "viseme": "L",
+          "start": 1.117,
+          "end": 1.17
+        },
+        {
+          "viseme": "FV",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "viseme": "L",
+          "start": 1.27,
+          "end": 1.37
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.47
+        }
+      ],
+      "segments": [
+        {
+          "text": "Babe, you sure you don't want fries.",
+          "start": 0.0,
+          "end": 1.52,
+          "global_start": 0.0,
+          "global_end": 1.52
+        }
+      ],
+      "words": [
+        {
+          "word": "Babe,",
+          "start": 0.0,
+          "end": 0.2,
+          "global_start": 0.0,
+          "global_end": 0.2
+        },
+        {
+          "word": "you",
+          "start": 0.48,
+          "end": 0.54,
+          "global_start": 0.48,
+          "global_end": 0.54
+        },
+        {
+          "word": "sure",
+          "start": 0.54,
+          "end": 0.72,
+          "global_start": 0.54,
+          "global_end": 0.72
+        },
+        {
+          "word": "you",
+          "start": 0.72,
+          "end": 0.88,
+          "global_start": 0.72,
+          "global_end": 0.88
+        },
+        {
+          "word": "don't",
+          "start": 0.88,
+          "end": 1.06,
+          "global_start": 0.88,
+          "global_end": 1.06
+        },
+        {
+          "word": "want",
+          "start": 1.06,
+          "end": 1.22,
+          "global_start": 1.06,
+          "global_end": 1.22
+        },
+        {
+          "word": "fries.",
+          "start": 1.22,
+          "end": 1.52,
+          "global_start": 1.22,
+          "global_end": 1.52
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "maya_spouse",
+      "voice": "af_bella",
+      "wav_path": "audio/dl-what-for-dinner/scene_2.wav",
+      "start_sec": 2.331,
+      "end_sec": 4.482,
+      "duration_sec": 2.151,
+      "narration": "I'm totally full! Leave me out.",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.02,
+          "end": 0.09
+        },
+        {
+          "viseme": "L",
+          "start": 0.09,
+          "end": 0.134
+        },
+        {
+          "viseme": "O",
+          "start": 0.134,
+          "end": 0.178
+        },
+        {
+          "viseme": "L",
+          "start": 0.178,
+          "end": 0.222
+        },
+        {
+          "viseme": "AI",
+          "start": 0.222,
+          "end": 0.266
+        },
+        {
+          "viseme": "L",
+          "start": 0.266,
+          "end": 0.31
+        },
+        {
+          "viseme": "FV",
+          "start": 0.31,
+          "end": 0.423
+        },
+        {
+          "viseme": "U",
+          "start": 0.423,
+          "end": 0.537
+        },
+        {
+          "viseme": "L",
+          "start": 0.537,
+          "end": 0.65
+        },
+        {
+          "viseme": "L",
+          "start": 1.05,
+          "end": 1.09
+        },
+        {
+          "viseme": "E",
+          "start": 1.09,
+          "end": 1.13
+        },
+        {
+          "viseme": "FV",
+          "start": 1.13,
+          "end": 1.17
+        },
+        {
+          "viseme": "E",
+          "start": 1.17,
+          "end": 1.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.21,
+          "end": 1.29
+        },
+        {
+          "viseme": "E",
+          "start": 1.29,
+          "end": 1.37
+        },
+        {
+          "viseme": "U",
+          "start": 1.37,
+          "end": 1.48
+        },
+        {
+          "viseme": "L",
+          "start": 1.48,
+          "end": 1.59
+        }
+      ],
+      "segments": [
+        {
+          "text": "I'm totally full. Leave me out.",
+          "start": 0.0,
+          "end": 1.64,
+          "global_start": 2.331,
+          "global_end": 3.971
+        }
+      ],
+      "words": [
+        {
+          "word": "I'm",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 2.331,
+          "global_end": 2.471
+        },
+        {
+          "word": "totally",
+          "start": 0.14,
+          "end": 0.36,
+          "global_start": 2.471,
+          "global_end": 2.691
+        },
+        {
+          "word": "full.",
+          "start": 0.36,
+          "end": 0.7,
+          "global_start": 2.691,
+          "global_end": 3.031
+        },
+        {
+          "word": "Leave",
+          "start": 1.1,
+          "end": 1.26,
+          "global_start": 3.431,
+          "global_end": 3.591
+        },
+        {
+          "word": "me",
+          "start": 1.26,
+          "end": 1.42,
+          "global_start": 3.591,
+          "global_end": 3.751
+        },
+        {
+          "word": "out.",
+          "start": 1.42,
+          "end": 1.64,
+          "global_start": 3.751,
+          "global_end": 3.971
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "sam_sarcastic",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-what-for-dinner/scene_3.wav",
+      "start_sec": 4.482,
+      "end_sec": 7.112,
+      "duration_sec": 2.63,
+      "narration": "Wait\u2014why is my entire tray empty?!",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.015,
+          "end": 0.08
+        },
+        {
+          "viseme": "E",
+          "start": 0.08,
+          "end": 0.145
+        },
+        {
+          "viseme": "L",
+          "start": 0.145,
+          "end": 0.21
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "viseme": "E",
+          "start": 0.53,
+          "end": 0.61
+        },
+        {
+          "viseme": "E",
+          "start": 0.61,
+          "end": 0.81
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.81,
+          "end": 0.88
+        },
+        {
+          "viseme": "E",
+          "start": 0.88,
+          "end": 0.95
+        },
+        {
+          "viseme": "E",
+          "start": 0.95,
+          "end": 1.006
+        },
+        {
+          "viseme": "L",
+          "start": 1.006,
+          "end": 1.062
+        },
+        {
+          "viseme": "E",
+          "start": 1.062,
+          "end": 1.118
+        },
+        {
+          "viseme": "L",
+          "start": 1.118,
+          "end": 1.174
+        },
+        {
+          "viseme": "E",
+          "start": 1.174,
+          "end": 1.23
+        },
+        {
+          "viseme": "L",
+          "start": 1.23,
+          "end": 1.37
+        },
+        {
+          "viseme": "AI",
+          "start": 1.37,
+          "end": 1.51
+        },
+        {
+          "viseme": "E",
+          "start": 1.51,
+          "end": 1.65
+        },
+        {
+          "viseme": "E",
+          "start": 1.65,
+          "end": 1.725
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.725,
+          "end": 1.8
+        },
+        {
+          "viseme": "L",
+          "start": 1.8,
+          "end": 1.875
+        },
+        {
+          "viseme": "E",
+          "start": 1.875,
+          "end": 1.95
+        }
+      ],
+      "segments": [
+        {
+          "text": "Wait, why is my entire tray empty?",
+          "start": 0.0,
+          "end": 2.0,
+          "global_start": 4.482,
+          "global_end": 6.482
+        }
+      ],
+      "words": [
+        {
+          "word": "Wait,",
+          "start": 0.0,
+          "end": 0.26,
+          "global_start": 4.482,
+          "global_end": 4.742
+        },
+        {
+          "word": "why",
+          "start": 0.5,
+          "end": 0.66,
+          "global_start": 4.982,
+          "global_end": 5.142
+        },
+        {
+          "word": "is",
+          "start": 0.66,
+          "end": 0.86,
+          "global_start": 5.142,
+          "global_end": 5.342
+        },
+        {
+          "word": "my",
+          "start": 0.86,
+          "end": 1.0,
+          "global_start": 5.342,
+          "global_end": 5.482
+        },
+        {
+          "word": "entire",
+          "start": 1.0,
+          "end": 1.28,
+          "global_start": 5.482,
+          "global_end": 5.762
+        },
+        {
+          "word": "tray",
+          "start": 1.28,
+          "end": 1.7,
+          "global_start": 5.762,
+          "global_end": 6.182
+        },
+        {
+          "word": "empty?",
+          "start": 1.7,
+          "end": 2.0,
+          "global_start": 6.182,
+          "global_end": 6.482
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "maya_spouse",
+      "voice": "af_bella",
+      "wav_path": "audio/dl-what-for-dinner/scene_4.wav",
+      "start_sec": 7.112,
+      "end_sec": 9.433,
+      "duration_sec": 2.321,
+      "narration": "Our fries taste better when they're yours.",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "AI",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "FV",
+          "start": 0.03,
+          "end": 0.09
+        },
+        {
+          "viseme": "L",
+          "start": 0.09,
+          "end": 0.15
+        },
+        {
+          "viseme": "E",
+          "start": 0.15,
+          "end": 0.21
+        },
+        {
+          "viseme": "L",
+          "start": 0.21,
+          "end": 0.305
+        },
+        {
+          "viseme": "AI",
+          "start": 0.305,
+          "end": 0.4
+        },
+        {
+          "viseme": "L",
+          "start": 0.4,
+          "end": 0.495
+        },
+        {
+          "viseme": "E",
+          "start": 0.495,
+          "end": 0.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.59,
+          "end": 0.666
+        },
+        {
+          "viseme": "E",
+          "start": 0.666,
+          "end": 0.742
+        },
+        {
+          "viseme": "L",
+          "start": 0.742,
+          "end": 0.818
+        },
+        {
+          "viseme": "E",
+          "start": 0.818,
+          "end": 0.894
+        },
+        {
+          "viseme": "L",
+          "start": 0.894,
+          "end": 0.97
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.97,
+          "end": 1.037
+        },
+        {
+          "viseme": "E",
+          "start": 1.037,
+          "end": 1.103
+        },
+        {
+          "viseme": "L",
+          "start": 1.103,
+          "end": 1.17
+        },
+        {
+          "viseme": "L",
+          "start": 1.17,
+          "end": 1.215
+        },
+        {
+          "viseme": "E",
+          "start": 1.215,
+          "end": 1.26
+        },
+        {
+          "viseme": "L",
+          "start": 1.26,
+          "end": 1.305
+        },
+        {
+          "viseme": "E",
+          "start": 1.305,
+          "end": 1.35
+        },
+        {
+          "viseme": "E",
+          "start": 1.35,
+          "end": 1.43
+        },
+        {
+          "viseme": "U",
+          "start": 1.43,
+          "end": 1.51
+        },
+        {
+          "viseme": "L",
+          "start": 1.51,
+          "end": 1.59
+        }
+      ],
+      "segments": [
+        {
+          "text": "A fries taste better when they're yours.",
+          "start": 0.0,
+          "end": 1.64,
+          "global_start": 7.112,
+          "global_end": 8.752
+        }
+      ],
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 7.112,
+          "global_end": 7.192
+        },
+        {
+          "word": "fries",
+          "start": 0.08,
+          "end": 0.26,
+          "global_start": 7.192,
+          "global_end": 7.372
+        },
+        {
+          "word": "taste",
+          "start": 0.26,
+          "end": 0.64,
+          "global_start": 7.372,
+          "global_end": 7.752
+        },
+        {
+          "word": "better",
+          "start": 0.64,
+          "end": 1.02,
+          "global_start": 7.752,
+          "global_end": 8.132
+        },
+        {
+          "word": "when",
+          "start": 1.02,
+          "end": 1.22,
+          "global_start": 8.132,
+          "global_end": 8.332
+        },
+        {
+          "word": "they're",
+          "start": 1.22,
+          "end": 1.4,
+          "global_start": 8.332,
+          "global_end": 8.512
+        },
+        {
+          "word": "yours.",
+          "start": 1.4,
+          "end": 1.64,
+          "global_start": 8.512,
+          "global_end": 8.752
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "lang": "en",
+      "tts_backend": "silence",
+      "speaker": "sam_sarcastic",
+      "voice": "silence",
+      "wav_path": "audio/dl-what-for-dinner/scene_5.wav",
+      "start_sec": 9.433,
+      "end_sec": 11.233,
+      "duration_sec": 1.8,
+      "narration": "",
+      "inline_cues": [],
+      "visemes": [],
+      "segments": [],
+      "words": []
+    }
+  ]
+}

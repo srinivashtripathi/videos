@@ -1,0 +1,171 @@
+{
+  "video_id": "dl-what-for-dinner",
+  "scene_id": "scene_3",
+  "scene_number": 3,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "voice": "am_michael",
+  "speed": 1.02,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-what-for-dinner/scene_3.wav",
+  "start_sec": 4.482,
+  "end_sec": 7.112,
+  "duration_sec": 2.63,
+  "narration": "Wait\u2014why is my entire tray empty?!",
+  "tagged_text": "Wait\u2014why is my entire tray empty?!",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "WQ",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "AI",
+      "start": 0.015,
+      "end": 0.08
+    },
+    {
+      "viseme": "E",
+      "start": 0.08,
+      "end": 0.145
+    },
+    {
+      "viseme": "L",
+      "start": 0.145,
+      "end": 0.21
+    },
+    {
+      "viseme": "WQ",
+      "start": 0.45,
+      "end": 0.53
+    },
+    {
+      "viseme": "E",
+      "start": 0.53,
+      "end": 0.61
+    },
+    {
+      "viseme": "E",
+      "start": 0.61,
+      "end": 0.81
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.81,
+      "end": 0.88
+    },
+    {
+      "viseme": "E",
+      "start": 0.88,
+      "end": 0.95
+    },
+    {
+      "viseme": "E",
+      "start": 0.95,
+      "end": 1.006
+    },
+    {
+      "viseme": "L",
+      "start": 1.006,
+      "end": 1.062
+    },
+    {
+      "viseme": "E",
+      "start": 1.062,
+      "end": 1.118
+    },
+    {
+      "viseme": "L",
+      "start": 1.118,
+      "end": 1.174
+    },
+    {
+      "viseme": "E",
+      "start": 1.174,
+      "end": 1.23
+    },
+    {
+      "viseme": "L",
+      "start": 1.23,
+      "end": 1.37
+    },
+    {
+      "viseme": "AI",
+      "start": 1.37,
+      "end": 1.51
+    },
+    {
+      "viseme": "E",
+      "start": 1.51,
+      "end": 1.65
+    },
+    {
+      "viseme": "E",
+      "start": 1.65,
+      "end": 1.725
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.725,
+      "end": 1.8
+    },
+    {
+      "viseme": "L",
+      "start": 1.8,
+      "end": 1.875
+    },
+    {
+      "viseme": "E",
+      "start": 1.875,
+      "end": 1.95
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Wait, why is my entire tray empty?",
+      "start": 0.0,
+      "end": 2.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Wait,",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "why",
+      "start": 0.5,
+      "end": 0.66
+    },
+    {
+      "word": "is",
+      "start": 0.66,
+      "end": 0.86
+    },
+    {
+      "word": "my",
+      "start": 0.86,
+      "end": 1.0
+    },
+    {
+      "word": "entire",
+      "start": 1.0,
+      "end": 1.28
+    },
+    {
+      "word": "tray",
+      "start": 1.28,
+      "end": 1.7
+    },
+    {
+      "word": "empty?",
+      "start": 1.7,
+      "end": 2.0
+    }
+  ]
+}

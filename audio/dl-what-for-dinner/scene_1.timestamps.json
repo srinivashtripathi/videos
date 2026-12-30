@@ -1,0 +1,166 @@
+{
+  "video_id": "dl-what-for-dinner",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "voice": "am_michael",
+  "speed": 1.02,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-what-for-dinner/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 2.331,
+  "duration_sec": 2.331,
+  "narration": "Babe, you sure you don't want fries?",
+  "tagged_text": "Babe, you sure you don't want fries?",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "MBP",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "AI",
+      "start": 0.0,
+      "end": 0.05
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.05,
+      "end": 0.1
+    },
+    {
+      "viseme": "E",
+      "start": 0.1,
+      "end": 0.15
+    },
+    {
+      "viseme": "E",
+      "start": 0.43,
+      "end": 0.46
+    },
+    {
+      "viseme": "U",
+      "start": 0.46,
+      "end": 0.49
+    },
+    {
+      "viseme": "U",
+      "start": 0.49,
+      "end": 0.55
+    },
+    {
+      "viseme": "L",
+      "start": 0.55,
+      "end": 0.61
+    },
+    {
+      "viseme": "E",
+      "start": 0.61,
+      "end": 0.67
+    },
+    {
+      "viseme": "E",
+      "start": 0.67,
+      "end": 0.75
+    },
+    {
+      "viseme": "U",
+      "start": 0.75,
+      "end": 0.83
+    },
+    {
+      "viseme": "L",
+      "start": 0.83,
+      "end": 0.89
+    },
+    {
+      "viseme": "O",
+      "start": 0.89,
+      "end": 0.95
+    },
+    {
+      "viseme": "L",
+      "start": 0.95,
+      "end": 1.01
+    },
+    {
+      "viseme": "WQ",
+      "start": 1.01,
+      "end": 1.063
+    },
+    {
+      "viseme": "AI",
+      "start": 1.063,
+      "end": 1.117
+    },
+    {
+      "viseme": "L",
+      "start": 1.117,
+      "end": 1.17
+    },
+    {
+      "viseme": "FV",
+      "start": 1.17,
+      "end": 1.27
+    },
+    {
+      "viseme": "L",
+      "start": 1.27,
+      "end": 1.37
+    },
+    {
+      "viseme": "E",
+      "start": 1.37,
+      "end": 1.47
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Babe, you sure you don't want fries.",
+      "start": 0.0,
+      "end": 1.52
+    }
+  ],
+  "words": [
+    {
+      "word": "Babe,",
+      "start": 0.0,
+      "end": 0.2
+    },
+    {
+      "word": "you",
+      "start": 0.48,
+      "end": 0.54
+    },
+    {
+      "word": "sure",
+      "start": 0.54,
+      "end": 0.72
+    },
+    {
+      "word": "you",
+      "start": 0.72,
+      "end": 0.88
+    },
+    {
+      "word": "don't",
+      "start": 0.88,
+      "end": 1.06
+    },
+    {
+      "word": "want",
+      "start": 1.06,
+      "end": 1.22
+    },
+    {
+      "word": "fries.",
+      "start": 1.22,
+      "end": 1.52
+    }
+  ]
+}
