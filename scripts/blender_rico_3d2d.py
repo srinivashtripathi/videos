@@ -140,6 +140,26 @@ def normalize_rico_hex(raw: str | None) -> str:
     return "#58636D"
 
 
+def _iter_action_fcurves(action: Any) -> list[Any]:
+    """Return fcurves for both legacy Blender <=4.3 actions and Blender 4.4+/5.0 slotted actions."""
+    if action is None:
+        return []
+    fcs = getattr(action, "fcurves", None)
+    if fcs is not None:
+        try:
+            return list(fcs)
+        except Exception:
+            pass
+    out: list[Any] = []
+    layers = getattr(action, "layers", None) or []
+    for layer in layers:
+        for strip in (getattr(layer, "strips", None) or []):
+            for cb in (getattr(strip, "channelbags", None) or []):
+                for fc in (getattr(cb, "fcurves", None) or []):
+                    out.append(fc)
+    return out
+
+
 def make_mat(name: str, hx: str, alpha: float = 1.0) -> bpy.types.Material:
     existing = bpy.data.materials.get(name)
     if existing is not None:
@@ -147,14 +167,21 @@ def make_mat(name: str, hx: str, alpha: float = 1.0) -> bpy.types.Material:
     mat = bpy.data.materials.new(name=name)
     rgba = hex_to_linear_rgba(hx, alpha)
     mat.diffuse_color = rgba
-    mat.use_nodes = True
-    bsdf = mat.node_tree.nodes.get("Principled BSDF")
-    if bsdf is not None:
-        bsdf.inputs["Base Color"].default_value = rgba
-        if "Roughness" in bsdf.inputs:
-            bsdf.inputs["Roughness"].default_value = 0.85
-        if alpha < 0.99 and "Alpha" in bsdf.inputs:
-            bsdf.inputs["Alpha"].default_value = alpha
+    if bpy.app.version < (5, 0, 0) and hasattr(mat, "use_nodes"):
+        try:
+            mat.use_nodes = True
+        except Exception:
+            pass
+    nt = getattr(mat, "node_tree", None)
+    if nt is not None and getattr(nt, "nodes", None) is not None:
+        bsdf = nt.nodes.get("Principled BSDF")
+        if bsdf is not None:
+            if "Base Color" in bsdf.inputs:
+                bsdf.inputs["Base Color"].default_value = rgba
+            if "Roughness" in bsdf.inputs:
+                bsdf.inputs["Roughness"].default_value = 0.85
+            if alpha < 0.99 and "Alpha" in bsdf.inputs:
+                bsdf.inputs["Alpha"].default_value = alpha
     if alpha < 0.99 and hasattr(mat, "blend_method"):
         mat.blend_method = "BLEND"
     return mat
@@ -178,7 +205,7 @@ def set_keyframe_interp_constant(obj: bpy.types.Object | bpy.types.Key) -> None:
     ad = getattr(obj, "animation_data", None)
     if not ad or not ad.action:
         return
-    for fc in ad.action.fcurves:
+    for fc in _iter_action_fcurves(ad.action):
         for kp in fc.keyframe_points:
             kp.interpolation = "CONSTANT"
 
@@ -214,19 +241,34 @@ def add_cylinder(name: str, radius: float, depth: float, loc: tuple[float, float
     return obj
 
 
+def _eval_quad_bezier(pts: list[tuple[float, float, float]], n: int = 7) -> list[tuple[float, float, float]]:
+    if len(pts) < 3:
+        return pts
+    p0, p1, p2 = pts[0], pts[1], pts[2]
+    out: list[tuple[float, float, float]] = []
+    for i in range(n):
+        t = i / float(max(1, n - 1))
+        mt = 1.0 - t
+        out.append((
+            mt * mt * p0[0] + 2.0 * mt * t * p1[0] + t * t * p2[0],
+            mt * mt * p0[1] + 2.0 * mt * t * p1[1] + t * t * p2[1],
+            mt * mt * p0[2] + 2.0 * mt * t * p1[2] + t * t * p2[2],
+        ))
+    return out
+
+
 def add_rubber_hose_curve(name: str, pts: list[tuple[float, float, float]], bevel: float, mat: bpy.types.Material, col: bpy.types.Collection) -> bpy.types.Object:
     curve_data = bpy.data.curves.new(name=f"{name}_data", type="CURVE")
     curve_data.dimensions = "3D"
     curve_data.bevel_depth = bevel
     curve_data.bevel_resolution = 3
-    curve_data.use_fill_caps = True
-    spline = curve_data.splines.new(type="BEZIER")
-    spline.bezier_points.add(len(pts) - 1)
-    for i, p in enumerate(pts):
-        bp = spline.bezier_points[i]
-        bp.co = Vector(p)
-        bp.handle_left_type = "AUTO"
-        bp.handle_right_type = "AUTO"
+    if hasattr(curve_data, "use_fill_caps"):
+        curve_data.use_fill_caps = True
+    sampled = _eval_quad_bezier(pts, 7)
+    spline = curve_data.splines.new(type="POLY")
+    spline.points.add(len(sampled) - 1)
+    for i, p in enumerate(sampled):
+        spline.points[i].co = (p[0], p[1], p[2], 1.0)
     obj = bpy.data.objects.new(name, curve_data)
     obj.data.materials.append(mat)
     col.objects.link(obj)
@@ -235,10 +277,11 @@ def add_rubber_hose_curve(name: str, pts: list[tuple[float, float, float]], beve
 
 def update_curve_points(curve_obj: bpy.types.Object, pts: list[tuple[float, float, float]], frame: int) -> None:
     spline = curve_obj.data.splines[0]
-    for i, p in enumerate(pts):
-        bp = spline.bezier_points[i]
-        bp.co = Vector(p)
-        bp.keyframe_insert(data_path="co", frame=frame)
+    sampled = _eval_quad_bezier(pts, len(spline.points))
+    for i, p in enumerate(sampled):
+        pt = spline.points[i]
+        pt.co = (p[0], p[1], p[2], 1.0)
+        pt.keyframe_insert(data_path="co", frame=frame)
 
 
 def clear_scene() -> None:
@@ -270,35 +313,74 @@ def setup_workbench_and_gp(scene: bpy.types.Scene, width: int, height: int, fps:
 
 
 def build_grease_pencil_lineart(scene: bpy.types.Scene, stage_col: bpy.types.Collection, cam: bpy.types.Object) -> None:
-    """Attach global Line Art + 8fps Noise line-boil modifier (Blender 3.x/4.0-4.2 and 4.3+ safe)."""
+    """Attach global Line Art + 8fps Noise line-boil modifier (Blender 3.x/4.0-4.2/4.3+/5.0+ safe)."""
     ink_mat = bpy.data.materials.new(name="Rico_GP_Ink")
-    bpy.data.materials.create_gpencil_data(ink_mat)
-    ink_mat.grease_pencil.color = hex_to_linear_rgba("#1A1A18", 1.0)
-    ink_mat.grease_pencil.show_stroke = True
-    ink_mat.grease_pencil.show_fill = False
+    if hasattr(bpy.data.materials, "create_gpencil_data"):
+        try:
+            bpy.data.materials.create_gpencil_data(ink_mat)
+        except Exception:
+            pass
+    if getattr(ink_mat, "grease_pencil", None) is not None:
+        ink_mat.grease_pencil.color = hex_to_linear_rgba("#1A1A18", 1.0)
+        ink_mat.grease_pencil.show_stroke = True
+        ink_mat.grease_pencil.show_fill = False
 
     if IS_BLENDER_43:
-        gp_data = bpy.data.grease_pencils_v3.new("Rico_LineArt_Data")
+        gp_coll = getattr(bpy.data, "grease_pencils_v3", None) or getattr(bpy.data, "grease_pencils", None)
+        if gp_coll is None:
+            return
+        gp_data = gp_coll.new("Rico_LineArt_Data")
         gp_obj = bpy.data.objects.new("Rico_LineArt", gp_data)
         scene.collection.objects.link(gp_obj)
         gp_data.materials.append(ink_mat)
         layer = gp_data.layers.new("Lines")
-        la = gp_obj.modifiers.new(name="LineArt", type="GREASE_PENCIL_LINEART")
-        la.source_type = "COLLECTION"
-        la.source_collection = stage_col
-        la.target_layer = layer.name
-        la.target_material = ink_mat
-        la.thickness = 14
-        la.crease_threshold = math.radians(135)
-        la.use_contour = True
-        la.use_crease = True
-        la.use_material = True
-        la.use_intersection = True
-        ns = gp_obj.modifiers.new(name="InkBoil", type="GREASE_PENCIL_NOISE")
-        ns.factor = 0.14
-        ns.factor_thickness = 0.18
-        ns.use_random = True
-        ns.step = 3
+        if hasattr(layer, "frames") and len(layer.frames) == 0:
+            try:
+                layer.frames.new(1)
+            except Exception:
+                pass
+        la = None
+        for mod_type in ("LINEART", "GREASE_PENCIL_LINEART"):
+            try:
+                la = gp_obj.modifiers.new(name="LineArt", type=mod_type)
+                break
+            except Exception:
+                continue
+        if la is not None:
+            if hasattr(la, "source_type"):
+                la.source_type = "COLLECTION"
+            if hasattr(la, "source_collection"):
+                la.source_collection = stage_col
+            if hasattr(la, "target_layer"):
+                la.target_layer = getattr(layer, "name", "Lines")
+            if hasattr(la, "target_material"):
+                la.target_material = ink_mat
+            if hasattr(la, "thickness"):
+                la.thickness = 14
+            if hasattr(la, "crease_threshold"):
+                la.crease_threshold = math.radians(135)
+            for flag in ("use_contour", "use_crease", "use_material", "use_intersection"):
+                if hasattr(la, flag):
+                    setattr(la, flag, True)
+            if hasattr(la, "use_custom_camera") and hasattr(la, "source_camera"):
+                la.use_custom_camera = True
+                la.source_camera = cam
+        ns = None
+        for mod_type in ("GREASE_PENCIL_NOISE", "NOISE"):
+            try:
+                ns = gp_obj.modifiers.new(name="InkBoil", type=mod_type)
+                break
+            except Exception:
+                continue
+        if ns is not None:
+            if hasattr(ns, "factor"):
+                ns.factor = 0.08
+            if hasattr(ns, "factor_thickness"):
+                ns.factor_thickness = 0.14
+            if hasattr(ns, "use_random"):
+                ns.use_random = True
+            if hasattr(ns, "step"):
+                ns.step = 3
     else:
         gp_data = bpy.data.grease_pencils.new("Rico_LineArt_Data")
         gp_obj = bpy.data.objects.new("Rico_LineArt", gp_data)
@@ -453,12 +535,27 @@ class RicoCharacter3D:
         self.brow_l.parent = self.head_pivot
         self.brow_r.parent = self.head_pivot
 
-        # Sculpted 3-bump bulbous Rico nose
-        self.nose_c = add_uv_sphere(f"{name}_NoseC", 0.042, (0.0, -0.30, 0.015), (1.0, 0.85, 0.85), self.mat_nose, col, segs=10, rings=8)
-        self.nose_l = add_uv_sphere(f"{name}_NoseL", 0.028, (-0.034, -0.29, 0.01), (1.0, 0.8, 0.8), self.mat_nose, col, segs=10, rings=8)
-        self.nose_r = add_uv_sphere(f"{name}_NoseR", 0.028, (0.034, -0.29, 0.01), (1.0, 0.8, 0.8), self.mat_nose, col, segs=10, rings=8)
+        # Sculpted 3-bump Rico nose (lifted & narrowed 30% so it never looks like a mustache!)
+        self.nose_c = add_uv_sphere(f"{name}_NoseC", 0.032, (0.0, -0.30, 0.048), (0.95, 0.85, 0.80), self.mat_nose, col, segs=10, rings=8)
+        self.nose_l = add_uv_sphere(f"{name}_NoseL", 0.020, (-0.023, -0.292, 0.043), (0.95, 0.8, 0.78), self.mat_nose, col, segs=10, rings=8)
+        self.nose_r = add_uv_sphere(f"{name}_NoseR", 0.020, (0.023, -0.292, 0.043), (0.95, 0.8, 0.78), self.mat_nose, col, segs=10, rings=8)
         for nobj in (self.nose_c, self.nose_l, self.nose_r):
             nobj.parent = self.head_pivot
+
+        # Red swelling cartoon forehead bump (hidden until phone/prop impact!)
+        self.mat_bump = make_mat(f"{name}_bump_mat", "#C95249")
+        self.forehead_bump = add_uv_sphere(f"{name}_ForeheadBump", 0.095, (0.02, -0.22, 0.30), (1.15, 0.72, 0.92), self.mat_bump, col, segs=12, rings=8)
+        self.forehead_bump.parent = self.head_pivot
+        self.forehead_bump.scale = (0.0001, 0.0001, 0.0001)
+
+        # Swirling gold dizzy stars orbiting above head
+        self.mat_star = make_mat(f"{name}_star_mat", "#E5C158")
+        self.dizzy_stars: list[bpy.types.Object] = []
+        for si_idx in range(3):
+            st = add_box(f"{name}_DizzyStar_{si_idx}", (0.075, 0.035, 0.075), (0.0, 0.0, 0.50), self.mat_star, col, rot=(0.0, math.radians(45), 0.0))
+            st.parent = self.head_pivot
+            st.scale = (0.0001, 0.0001, 0.0001)
+            self.dizzy_stars.append(st)
 
         # Animated mouth cavity
         self.mouth = add_uv_sphere(f"{name}_Mouth", 0.075, (0.0, -0.268, -0.09), (1.35, 0.42, 0.24), self.mat_mouth, col, segs=12, rings=8)
@@ -521,6 +618,10 @@ class RicoCharacter3D:
         beat_f0: int = 1,
         beat_f1: int = 24,
         base_z: float = 0.0,
+        force_lying: bool = False,
+        forehead_bump: float = 0.0,
+        dizzy_stars: bool = False,
+        override_x: float | None = None,
     ) -> None:
         local_f = max(0, frame - beat_f0)
         beat_len = max(2, beat_f1 - beat_f0)
@@ -546,16 +647,17 @@ class RicoCharacter3D:
         self.sk_puff.value = 1.0 if puff_on else 0.0
         self.sk_puff.keyframe_insert(data_path="value", frame=frame)
 
-        # 4. Head turn angle (true 3D turn — NEVER flip midground away from partner!)
+        # 4. Head turn angle (true 3D turn — face points -Y, so +Z rotation turns face RIGHT +X!)
         yaw = 0.0
-        if view_angle == "three_quarter":
-            yaw = math.radians(-26.0 if self.facing_sign > 0 else 26.0)
-        elif view_angle == "side_profile":
-            yaw = math.radians(-62.0 if self.facing_sign > 0 else 62.0)
+        if not force_lying:
+            if view_angle == "three_quarter":
+                yaw = math.radians(26.0 if self.facing_sign > 0 else -26.0)
+            elif view_angle == "side_profile":
+                yaw = math.radians(58.0 if self.facing_sign > 0 else -58.0)
         pitch = 0.0
-        if action == "look_down_shock":
+        if action == "look_down_shock" and not force_lying:
             pitch = math.radians(-16.0)
-        elif expr in ("evil_looming", "smug_scheming"):
+        elif expr in ("evil_looming", "smug_scheming") and not force_lying:
             pitch = math.radians(5.0)
         self.head_pivot.rotation_euler = Euler((pitch, 0.0, yaw))
         self.head_pivot.keyframe_insert(data_path="rotation_euler", frame=frame)
@@ -599,6 +701,25 @@ class RicoCharacter3D:
             bo.keyframe_insert(data_path="rotation_euler", frame=frame)
             bo.keyframe_insert(data_path="location", frame=frame)
 
+        # 6b. Red swelling forehead bump + swirling gold dizzy stars (EXACT tiny scale — never 1.0!)
+        if forehead_bump > 0.01:
+            pulse = 1.0 + 0.14 * math.sin(frame * 0.45)
+            bs = forehead_bump * pulse
+            self.forehead_bump.scale = (1.15 * bs, 0.72 * bs, 0.92 * bs)
+        else:
+            self.forehead_bump.scale = (0.0001, 0.0001, 0.0001)
+        self.forehead_bump.keyframe_insert(data_path="scale", frame=frame)
+
+        for si_idx, st in enumerate(self.dizzy_stars):
+            if dizzy_stars:
+                ang = frame * 0.28 + si_idx * (2.0 * math.pi / 3.0)
+                st.location = (math.cos(ang) * 0.28, math.sin(ang) * 0.10 - 0.10, 0.46 + 0.03 * math.sin(ang * 2.0))
+                st.scale = (0.075, 0.035, 0.075)
+            else:
+                st.scale = (0.0001, 0.0001, 0.0001)
+            st.keyframe_insert(data_path="location", frame=frame)
+            st.keyframe_insert(data_path="scale", frame=frame)
+
         # 7. Mouth open synced to prosody RMS / shock
         if puff_on:
             mz = 0.14
@@ -612,25 +733,48 @@ class RicoCharacter3D:
         self.mouth.keyframe_insert(data_path="scale", frame=frame)
 
         # 8. Continuous physical trajectories & expressive rubber-hose arms!
-        rx = self.x_pos
+        rx = self.x_pos if override_x is None else override_x
         ry = 0.0
         rz = base_z
         sx = sy = sz = self.height_scale
         rot_x = rot_y = rot_z = 0.0
         sil_dx = (1.0 - min(1.0, local_f / 18.0)) * (-0.36 * self.facing_sign) if silhouette else 0.0
 
-        if action == "sleep_in_bed":
-            # Lying cleanly ON TOP of the mattress (head on pillow, full body inside 9:16 frame!)
+        if force_lying:
+            # Character lies horizontally on bed mattress (head resting on pillow at left (-1.14, 0.50, 0.72), body stretching right!)
+            rx = 0.10
+            ry = 0.50
+            rz = 0.63
+            rot_y = math.radians(-86.0)
+            rot_x = math.radians(-6.0)
+            # Local +X goes straight UP toward the ceiling!
+            tremble = 0.045 * math.sin(frame * 1.7) if action in ("phone_drop_in_bed", "scroll_drop_on_face") else 0.0
+            if action == "phone_drop_in_bed":
+                pts_r = [(0.16, -0.06, 0.90), (0.48 + tremble, -0.14, 1.10), (0.76 + tremble, -0.18, 1.24)]
+                pts_l = [(-0.14, -0.02, 0.88), (-0.18, -0.04, 0.66), (-0.14, -0.04, 0.44)]
+            elif action == "scroll_drop_on_face":
+                if u < 0.30:
+                    pts_r = [(0.16, -0.06, 0.90), (0.48 + tremble, -0.14, 1.10), (0.78 + tremble, -0.18, 1.24)]
+                else:
+                    pts_r = [(0.16, -0.06, 0.90), (0.44, -0.22, 1.00), (0.64, -0.24, 1.12)]
+                pts_l = [(-0.14, -0.02, 0.88), (0.04, -0.16, 1.02), (0.20, -0.20, 1.14)]
+            else:
+                pts_r = [(0.16, -0.06, 0.90), (0.16, -0.12, 0.68), (0.02, -0.10, 0.46)]
+                pts_l = [(-0.14, -0.02, 0.88), (-0.18, -0.04, 0.66), (-0.14, -0.04, 0.44)]
+            update_curve_points(self.arm_r, pts_r, frame)
+            update_curve_points(self.arm_l, pts_l, frame)
+            self.hand_r.location = pts_r[-1]
+            self.hand_l.location = pts_l[-1]
+        elif action == "sleep_in_bed":
             rx = 0.08 + sil_dx * 0.25
-            ry = 0.22
-            rz = 0.68
+            ry = 0.50
+            rz = 0.66
             rot_y = math.radians(-82.0 * self.facing_sign)
             reach = 0.35 + 0.35 * max(0.0, math.sin(u * math.pi * 2.5))
             pts = [(0.16, -0.02, 0.88), (0.34, -0.18, 0.96), (0.28 + reach, -0.22, 0.72)]
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         elif action == "spring_out_of_bed":
-            # Explosive squash-and-stretch upward launch (0.72 -> 1.32 -> 1.0)!
             ry = -0.28
             if u < 0.20:
                 k = 0.72
@@ -646,7 +790,6 @@ class RicoCharacter3D:
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         elif action == "slam_prop":
-            # Wind-up anticipation -> fast downward slam toward nightstand/table!
             if u < 0.25:
                 rot_y = math.radians(-14.0 * self.facing_sign)
                 pts = [(0.16, -0.04, 0.92), (0.04, -0.10, 1.24), (-0.08, -0.14, 1.48)]
@@ -656,8 +799,7 @@ class RicoCharacter3D:
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         elif action == "stumble_recoil":
-            # Knockback sliding feet backward with lean
-            rx = self.x_pos + (-0.34 * self.facing_sign * math.sin(min(1.0, u * 1.4) * math.pi * 0.5))
+            rx = (self.x_pos if override_x is None else override_x) + (-0.34 * self.facing_sign * math.sin(min(1.0, u * 1.4) * math.pi * 0.5))
             rot_y = math.radians(-18.0 * self.facing_sign)
             pts = [(0.16, -0.02, 0.90), (0.38, -0.18, 1.02), (0.44, -0.24, 0.92)]
             update_curve_points(self.arm_r, pts, frame)
@@ -679,12 +821,21 @@ class RicoCharacter3D:
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         elif action == "point_roast":
-            rot_y = math.radians(4.0 * self.facing_sign)
-            pts = [(0.17, -0.02, 0.90), (0.34, -0.22, 0.86), (0.50, -0.32, 0.78)]
-            update_curve_points(self.arm_r, pts, frame)
-            self.hand_r.location = pts[-1]
+            s = self.facing_sign
+            rot_y = math.radians(4.0 * s)
+            if s < 0:
+                pts_l = [(-0.17, -0.02, 0.90), (-0.36, -0.18, 0.88), (-0.54, -0.24, 0.84)]
+                update_curve_points(self.arm_l, pts_l, frame)
+                self.hand_l.location = pts_l[-1]
+                pts_r = [(0.17, 0.0, 0.90), (0.25, -0.08, 0.74), (0.24, -0.14, 0.60)]
+                update_curve_points(self.arm_r, pts_r, frame)
+                self.hand_r.location = pts_r[-1]
+            else:
+                pts_r = [(0.17, -0.02, 0.90), (0.36, -0.18, 0.88), (0.54, -0.24, 0.84)]
+                update_curve_points(self.arm_r, pts_r, frame)
+                self.hand_r.location = pts_r[-1]
         else:
-            rx = self.x_pos + sil_dx
+            rx = (self.x_pos if override_x is None else override_x) + sil_dx
             pts = [(0.17, 0.0, 0.90), (0.26, -0.10, 0.74), (0.28, -0.20, 0.62)]
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
@@ -696,9 +847,15 @@ class RicoCharacter3D:
         self.root.keyframe_insert(data_path="rotation_euler", frame=frame)
         self.root.keyframe_insert(data_path="scale", frame=frame)
         self.hand_r.keyframe_insert(data_path="location", frame=frame)
+        self.hand_l.keyframe_insert(data_path="location", frame=frame)
 
     def finalize_stepped_12fps(self) -> None:
-        for obj in (self.root, self.head_pivot, self.eye_l, self.eye_r, self.pupil_l, self.pupil_r, self.brow_l, self.brow_r, self.mouth, self.hand_r):
+        objs = [
+            self.root, self.head_pivot, self.eye_l, self.eye_r, self.pupil_l, self.pupil_r,
+            self.brow_l, self.brow_r, self.mouth, self.hand_r, self.hand_l, self.forehead_bump,
+            *self.dizzy_stars,
+        ]
+        for obj in objs:
             set_keyframe_interp_constant(obj)
         if self.torso.data.shape_keys:
             set_keyframe_interp_constant(self.torso.data.shape_keys)
@@ -713,6 +870,8 @@ def build_room_and_props(
     stage_col: bpy.types.Collection,
     env_col: bpy.types.Collection,
     needed_props: set[str] | None = None,
+    alarm_times: list[str] | None = None,
+    has_hero_phone: bool = False,
 ) -> dict[str, Any]:
     needed = set(p.lower() for p in (needed_props or set()))
     pal = PALETTES.get(palette_key, PALETTES["interior_olive"])
@@ -722,7 +881,6 @@ def build_room_and_props(
     mat_win = make_mat("Env_Window", pal["window"])
     mat_frame = make_mat("Env_Frame", "#7D5B3E")
     mat_canvas = make_mat("Env_Canvas", "#ECE7CF")
-    mat_sil = make_mat("Env_Sil", "#161816")
 
     # Floor & enclosed tall walls (cover steep 16mm worm's-eye & swung side vantages with zero void!)
     add_box("Floor_Plane", (18.0, 18.0, 0.08), (0.0, 0.0, -0.04), mat_floor, env_col)
@@ -754,9 +912,13 @@ def build_room_and_props(
         "fries_bars": [],
         "pillow": None,
         "duvet": None,
-        "alarm_text_700": None,
-        "alarm_text_852": None,
+        "alarm_texts": {},
         "alarm_body": None,
+        "nightstand_objs": [],
+        "bedside_phone": None,
+        "phone_hero": None,
+        "phone_hero_screen": None,
+        "impact_flash": None,
     }
 
     if is_outdoor:
@@ -772,7 +934,7 @@ def build_room_and_props(
             add_box("Park_Bench_Seat", (1.85, 0.45, 0.09), (0.0, 0.45, 0.48), mat_frame, stage_col)
             add_box("Park_Bench_Back", (1.85, 0.09, 0.42), (0.0, 0.66, 0.78), mat_frame, stage_col)
     else:
-        # Angled morning window with mullions on back wall
+        # Angled morning/night window with mullions on back wall
         add_box("Window_Glass", (1.55, 0.06, 1.15), (-1.20, 1.44, 2.05), mat_win, stage_col)
         add_box("Window_MullionV", (0.05, 0.09, 1.18), (-1.20, 1.41, 2.05), mat_trim, stage_col)
         add_box("Window_MullionH", (1.58, 0.09, 0.05), (-1.20, 1.41, 2.05), mat_trim, stage_col)
@@ -798,33 +960,52 @@ def build_room_and_props(
         env_objs["pillow"] = pillow
         env_objs["duvet"] = duvet
 
-        # Bedside nightstand positioned cleanly to the right of Maya so zero clipping!
-        add_box("Nightstand", (0.62, 0.52, 0.62), (1.02, 0.40, 0.31), mat_wood, stage_col)
-        add_box("Nightstand_Drawer", (0.50, 0.05, 0.22), (1.02, 0.12, 0.40), make_mat("Drawer_Dark", "#543827"), stage_col)
-        add_uv_sphere("Nightstand_Knob", 0.032, (1.02, 0.08, 0.40), (1.0, 0.8, 1.0), make_mat("Knob_Brass", "#C9A84C"), stage_col)
-
+        # Bedside nightstand & children (hidden automatically on vantage_ots_doorway!)
+        ns_body = add_box("Nightstand", (0.62, 0.52, 0.62), (1.02, 0.40, 0.31), mat_wood, stage_col)
+        ns_drawer = add_box("Nightstand_Drawer", (0.50, 0.05, 0.22), (1.02, 0.12, 0.40), make_mat("Drawer_Dark", "#543827"), stage_col)
+        ns_knob = add_uv_sphere("Nightstand_Knob", 0.032, (1.02, 0.08, 0.40), (1.0, 0.8, 1.0), make_mat("Knob_Brass", "#C9A84C"), stage_col)
         alarm_body = add_box("Alarm_Clock_Body", (0.38, 0.18, 0.22), (0.94, 0.28, 0.73), make_mat("Alarm_Red", "#8E4B4B"), stage_col)
-        add_box("Alarm_Clock_Face", (0.32, 0.02, 0.15), (0.94, 0.185, 0.73), make_mat("Alarm_Face", "#1A1C19"), stage_col)
-        add_uv_sphere("Alarm_Bell_L", 0.058, (0.80, 0.28, 0.87), (1.0, 0.7, 0.8), make_mat("Knob_Brass", "#C9A84C"), stage_col)
-        add_uv_sphere("Alarm_Bell_R", 0.058, (1.08, 0.28, 0.87), (1.0, 0.7, 0.8), make_mat("Knob_Brass", "#C9A84C"), stage_col)
+        alarm_face = add_box("Alarm_Clock_Face", (0.32, 0.02, 0.15), (0.94, 0.185, 0.73), make_mat("Alarm_Face", "#1A1C19"), stage_col)
+        bell_l = add_uv_sphere("Alarm_Bell_L", 0.058, (0.80, 0.28, 0.87), (1.0, 0.7, 0.8), make_mat("Knob_Brass", "#C9A84C"), stage_col)
+        bell_r = add_uv_sphere("Alarm_Bell_R", 0.058, (1.08, 0.28, 0.87), (1.0, 0.7, 0.8), make_mat("Knob_Brass", "#C9A84C"), stage_col)
         env_objs["alarm_body"] = alarm_body
+        env_objs["nightstand_objs"] = [ns_body, ns_drawer, ns_knob, alarm_body, alarm_face, bell_l, bell_r]
 
-        # Two crisp 3D LED clock text meshes toggled cleanly between 7:00 and 8:52!
-        for key, label, col_hx in (("alarm_text_700", "7:00", "#A9D69A"), ("alarm_text_852", "8:52", "#E06055")):
-            tc = bpy.data.curves.new(name=f"AlarmText_{key}", type="FONT")
+        # Dynamic crisp 3D LED clock text meshes for all times appearing in episode
+        unique_times = list(dict.fromkeys([t for t in (alarm_times or []) if t])) or ["7:00", "8:52"]
+        for t_idx, label in enumerate(unique_times):
+            is_urgent = (t_idx == len(unique_times) - 1 and len(unique_times) > 1) or label.startswith("8") or label.startswith("9")
+            col_hx = "#E06055" if is_urgent else "#A9D69A"
+            safe_lbl = label.replace(":", "_")
+            tc = bpy.data.curves.new(name=f"AlarmText_{safe_lbl}", type="FONT")
             tc.body = label
             tc.size = 0.105
             tc.align_x = "CENTER"
             tc.align_y = "CENTER"
-            to = bpy.data.objects.new(f"AlarmTextObj_{key}", tc)
+            to = bpy.data.objects.new(f"AlarmTextObj_{safe_lbl}", tc)
             to.location = (0.94, 0.168, 0.73)
             to.rotation_euler = Euler((math.radians(90), 0.0, 0.0))
-            to.data.materials.append(make_mat(f"AlarmLED_{key}", col_hx))
+            to.data.materials.append(make_mat(f"AlarmLED_{safe_lbl}", col_hx))
             env_col.objects.link(to)
-            env_objs[key] = to
+            env_objs["alarm_texts"][label] = to
 
-        if "phone" in needed or True:
-            add_box("Bedside_Phone", (0.11, 0.20, 0.025), (1.22, 0.36, 0.635), make_mat("Phone_Body", "#2A2A26"), stage_col)
+        if not has_hero_phone:
+            bs_phone = add_box("Bedside_Phone", (0.11, 0.20, 0.025), (1.22, 0.36, 0.635), make_mat("Phone_Body", "#2A2A26"), stage_col)
+            env_objs["bedside_phone"] = bs_phone
+            env_objs["nightstand_objs"].append(bs_phone)
+
+        if has_hero_phone:
+            # Movable 3D hero smartphone held directly above Sam's nose -> gravity drop onto forehead!
+            ph = add_box("Phone_Hero", (0.18, 0.032, 0.30), (-1.09, 0.28, 1.48), make_mat("PhoneHero_Body", "#232629"), stage_col)
+            ph_scr = add_box("Phone_Hero_Screen", (0.145, 0.015, 0.25), (0.0, -0.014, 0.0), make_mat("PhoneHero_Glow", "#9EC8DF"), stage_col)
+            ph_scr.parent = ph
+            env_objs["phone_hero"] = ph
+            env_objs["phone_hero_screen"] = ph_scr
+
+            # Crisp impact starburst flash right at forehead contact point (hidden except 4 impact frames!)
+            imp = add_uv_sphere("Impact_Flash", 0.18, (-1.09, 0.18, 0.88), (1.25, 0.25, 0.95), make_mat("Impact_Gold", "#F5D97E"), stage_col, segs=10, rings=6)
+            imp.scale = (0.0001, 0.0001, 0.0001)
+            env_objs["impact_flash"] = imp
     elif room == "living_room_couch":
         mat_couch = make_mat("Couch_Fabric", "#7B6A58")
         add_box("Couch_Base", (2.25, 0.85, 0.42), (0.0, 0.35, 0.21), mat_couch, stage_col)
@@ -869,9 +1050,7 @@ def build_room_and_props(
         if "burger_box" in needed:
             add_box("Burger_Box", (0.34, 0.28, 0.16), (0.30, -0.32, table_top_z + 0.08), make_mat("Prop_BurgerBox", "#C99642"), stage_col)
 
-    # Dark foreground silhouette framing heads at bottom corners
-    env_objs["fg_sil_l"] = add_uv_sphere("FG_Sil_L", 0.34, (-0.82, -2.15, 0.15), (0.95, 0.8, 1.35), mat_sil, env_col)
-    env_objs["fg_sil_r"] = add_uv_sphere("FG_Sil_R", 0.34, (0.98, -2.20, 0.12), (0.95, 0.8, 1.35), mat_sil, env_col)
+    # Zero black dome foreground blobs! (Clean eyeless architectural framing only.)
     return env_objs
 
 
@@ -945,11 +1124,30 @@ def main() -> int:
             needed_props.add(str(pn).lower())
         if tb.get("prop"):
             needed_props.add(str(tb.get("prop")).lower())
-    env = build_room_and_props(first_room, first_pal, args.watermark, stage_col, env_col, needed_props=needed_props)
+    choreo_id = str(shots_data.get("choreography_id") or "").strip().lower()
+    if not choreo_id and timeline_beats:
+        choreo_id = str(timeline_beats[0].get("choreography_id") or "").strip().lower()
+    is_phone_drop = (choreo_id == "phone_drop_in_bed") or any(
+        str(tb.get("action_choreography") or tb.get("action") or "") in ("phone_drop_in_bed", "scroll_drop_on_face")
+        for tb in timeline_beats
+    )
+    alarm_times = [str(tb.get("alarm_time") or "").strip() for tb in timeline_beats if str(tb.get("alarm_time") or "").strip()]
+    if is_phone_drop and not alarm_times:
+        alarm_times = ["1:12", "1:13"]
+    env = build_room_and_props(
+        first_room,
+        first_pal,
+        args.watermark,
+        stage_col,
+        env_col,
+        needed_props=needed_props,
+        alarm_times=alarm_times,
+        has_hero_phone=is_phone_drop,
+    )
 
     # Create cast characters (left & right anchored consistently!)
     left_id = "sam_sarcastic"
-    right_id = "maya_spouse"
+    right_id = "dev_chaotic_friend" if is_phone_drop else "maya_spouse"
     if timeline_beats:
         tb0 = timeline_beats[0]
         if tb0.get("speaker") == "left":
@@ -961,17 +1159,21 @@ def main() -> int:
 
     l_meta = chars_reg.get(left_id) or {}
     r_meta = chars_reg.get(right_id) or {}
+    l_hex = normalize_rico_hex(str((l_meta.get("colors") or {}).get("primary") or "#8E6B6B"))
+    r_hex = normalize_rico_hex(str((r_meta.get("colors") or {}).get("primary") or "#58636D"))
+    if r_hex == l_hex:
+        r_hex = "#58636D" if l_hex != "#58636D" else "#5C6F5B"
     char_l = RicoCharacter3D(
         "Sam", -0.62, 1.0,
-        str((l_meta.get("colors") or {}).get("primary") or "#8E6B6B"),
+        l_hex,
         list(l_meta.get("accessories") or ["backward_cap"]),
         float(l_meta.get("height_scale") or 1.0),
         stage_col,
     )
     char_r = RicoCharacter3D(
-        "Maya", 0.50, -1.0,
-        str((r_meta.get("colors") or {}).get("primary") or "#58636D"),
-        list(r_meta.get("accessories") or ["glasses", "ponytail_bow"]),
+        "RightChar", 1.52 if is_phone_drop else 0.50, -1.0,
+        r_hex,
+        list(r_meta.get("accessories") or (["headphones"] if is_phone_drop else ["glasses", "ponytail_bow"])),
         float(r_meta.get("height_scale") or 0.96),
         stage_col,
     )
@@ -987,8 +1189,9 @@ def main() -> int:
     build_grease_pencil_lineart(scene, stage_col, cam_obj)
 
     vantages_rendered: set[str] = set()
+    phone_dropped_yet = False
     # Keyframe beats + 12fps stepped acting + mouth lip-sync + multi-vantage 3D cameras
-    for b in timeline_beats:
+    for b_idx, b in enumerate(timeline_beats):
         f0, f1 = int(b["_f0"]), int(b["_f1"])
         cam_mode = str(b.get("rico_camera_mode") or b.get("camera_mode") or "wide_tiny_stage")
         vantage = str(b.get("camera_vantage") or "")
@@ -1020,6 +1223,13 @@ def main() -> int:
         sil_r = bool(b.get("silhouette")) and speaker == "right"
         speaking_text = bool(str(b.get("line_text") or "").strip())
 
+        # Hide nightstand & its child props on doorway cuts (strict parent-furniture binding!)
+        show_nightstand = vantage != "vantage_ots_doorway"
+        for nobj in env.get("nightstand_objs") or []:
+            nobj.hide_render = not show_nightstand
+            nobj.hide_viewport = not show_nightstand
+            nobj.keyframe_insert(data_path="hide_render", frame=f0)
+
         # State-driven 3D fries_tray visibility (only when fries_tray exists)
         if env["fries_bars"]:
             ps = b.get("prop_state") or {}
@@ -1032,14 +1242,16 @@ def main() -> int:
                 fbar.scale = (0.032, 0.032, 0.22) if fi < keep_n else (0.0001, 0.0001, 0.0001)
                 fbar.keyframe_insert(data_path="scale", frame=f0)
 
-        # Toggle bedroom alarm LED display between 7:00 and 8:52
-        if env.get("alarm_text_700") and env.get("alarm_text_852"):
-            alarm_t = str(b.get("alarm_time") or "7:00")
-            is_late = alarm_t.startswith("8") or alarm_t.startswith("9")
-            env["alarm_text_700"].scale = (0.0001, 0.0001, 0.0001) if is_late else (1.0, 1.0, 1.0)
-            env["alarm_text_852"].scale = (1.0, 1.0, 1.0) if is_late else (0.0001, 0.0001, 0.0001)
-            env["alarm_text_700"].keyframe_insert(data_path="scale", frame=f0)
-            env["alarm_text_852"].keyframe_insert(data_path="scale", frame=f0)
+        # Toggle dynamic bedroom alarm LED display times (hide all on doorway cuts!)
+        alarm_texts_map = env.get("alarm_texts") or {}
+        if alarm_texts_map:
+            desired_t = str(b.get("alarm_time") or "").strip()
+            if desired_t not in alarm_texts_map:
+                desired_t = list(alarm_texts_map.keys())[-1 if (b_idx >= len(timeline_beats) - 2) else 0]
+            for lbl, tobj in alarm_texts_map.items():
+                vis = show_nightstand and (lbl == desired_t)
+                tobj.scale = (1.0, 1.0, 1.0) if vis else (0.0001, 0.0001, 0.0001)
+                tobj.keyframe_insert(data_path="scale", frame=f0)
 
         # Animate bedroom pillow & duvet toss behind/aside on spring_out_of_bed so faces are 100% clear!
         if env.get("pillow") and env.get("duvet"):
@@ -1059,12 +1271,32 @@ def main() -> int:
 
         # True 3D Multi-Vantage Camera Rig (switches actual room perspective & visible walls!)
         cam_data.dof.use_dof = False
-        if vantage == "vantage_side_action":
+        if is_phone_drop:
+            # Literal story-matched cameras for phone_drop_in_bed!
+            if vantage == "vantage_ots_doorway":
+                cam_obj.location = (0.35, -3.25, 1.32)
+                cam_data.lens = 42.0
+                aim_camera(cam_obj, (1.58, 0.78, 1.15))
+            elif vantage == "vantage_side_action" or act == "scroll_drop_on_face":
+                # Crisp side-action close framing showing lying Sam, raised phone, and gravity drop!
+                cam_obj.location = (-0.82, -3.25, 1.12)
+                cam_data.lens = 38.0
+                aim_camera(cam_obj, (-0.96, 0.44, 0.98))
+            elif vantage == "vantage_closeup_reaction" or cam_mode == "staring_cu_hold":
+                # Dead-center close-up on Sam's face on the pillow (-1.14, 0.50, 0.72) showing bump & stars!
+                cam_obj.location = (-1.14, -2.75, 0.90)
+                cam_data.lens = 52.0
+                aim_camera(cam_obj, (-1.14, 0.42, 0.78))
+            else:
+                # vantage_wide_establishing: full bed + lying Sam + held phone + nightstand (1:12) + Dev in doorway!
+                cam_obj.location = (0.12, -5.85, 1.52)
+                cam_data.lens = 26.0
+                aim_camera(cam_obj, (0.05, 0.46, 0.96))
+        elif vantage == "vantage_side_action":
             cam_obj.location = (-2.05, -3.55, 1.24)
             cam_data.lens = 30.0
             aim_camera(cam_obj, (0.28, 0.16, 0.90))
         elif vantage == "vantage_low_prop_worms_eye":
-            # Ultra-wide 16mm right behind foreground hero prop looking steeply UP (both faces & 8:52 visible!)
             if env.get("alarm_body"):
                 cam_obj.location = (0.48, -2.55, 0.52)
                 cam_data.lens = 18.0
@@ -1074,12 +1306,10 @@ def main() -> int:
                 cam_data.lens = 16.0
                 aim_camera(cam_obj, (target_char.x_pos * 0.45, 0.0, 1.25))
         elif vantage == "vantage_ots_doorway":
-            # Over-the-shoulder aimed toward opposite doorway wall!
             cam_obj.location = (-1.45 if speaker == "right" else 1.45, -3.15, 1.26)
             cam_data.lens = 42.0
             aim_camera(cam_obj, (target_char.x_pos + 0.22, 0.50, 1.15))
         elif vantage == "vantage_closeup_reaction":
-            # Dead-center 82mm telephoto portrait hold!
             cam_obj.location = (target_char.x_pos, -3.45, 1.30)
             cam_data.lens = 82.0
             aim_camera(cam_obj, (target_char.x_pos, -0.38, 1.28))
@@ -1105,7 +1335,6 @@ def main() -> int:
                 cam_data.dof.focus_distance = 3.85
                 cam_data.dof.keyframe_insert(data_path="focus_distance", frame=min(f1, f0 + 8))
         else:
-            # vantage_wide_establishing: full bed + BOTH characters + nightstand + full 7:00 clock fit cleanly in 9:16!
             cam_obj.location = (-0.05, -6.35, 1.48)
             cam_data.lens = 24.0
             aim_camera(cam_obj, (-0.05, 0.18, 0.96))
@@ -1117,23 +1346,91 @@ def main() -> int:
 
         # Stepped 12fps acting + exact 3-frame blink at 55% of staring_cu_hold
         blink_f = f0 + int((f1 - f0) * 0.55)
+        beat_len = max(2, f1 - f0)
+        phone_hero = env.get("phone_hero")
+        impact_flash = env.get("impact_flash")
         for ff in range(f0, f1 + 1, 2):
+            u = max(0.0, min(1.0, (ff - f0) / float(beat_len)))
             p_idx = min(max(0, len(prosody_frames) - 1), ff - 1)
             rms = float(prosody_frames[p_idx].get("rms", 0.3)) if prosody_frames else 0.35
             is_blink_now = (cam_mode == "staring_cu_hold" and blink_f <= ff < blink_f + 4)
+
+            sam_bump = 0.0
+            sam_stars = False
+            sam_act = act if speaker == "left" else ("look_down_shock" if expr_l == "wide_eyed_shock" else "idle")
+            if is_phone_drop:
+                if act == "scroll_drop_on_face" or (b_idx == 2):
+                    phone_dropped_yet = True
+                    # Phone drop phases: 0..0.30 trembling above nose, 0.30..0.52 gravity fall, 0.52..1.0 bounce + bump + stars!
+                    if u < 0.30:
+                        trem = 0.045 * math.sin(ff * 1.7)
+                        if phone_hero:
+                            phone_hero.location = (-1.09 + trem, 0.28, 1.50)
+                            phone_hero.rotation_euler = Euler((math.radians(-24), math.radians(trem * 180), 0.0))
+                        if impact_flash:
+                            impact_flash.scale = (0.0001, 0.0001, 0.0001)
+                    elif u < 0.52:
+                        ft_n = (u - 0.30) / 0.22
+                        drop_z = 1.50 - 0.64 * (ft_n * ft_n)  # true gravity 0.5*g*t^2!
+                        if phone_hero:
+                            phone_hero.location = (-1.09, 0.24, drop_z)
+                            phone_hero.rotation_euler = Euler((math.radians(-24 + ft_n * 22), math.radians(ft_n * 18), 0.0))
+                        if impact_flash:
+                            impact_flash.scale = (0.0001, 0.0001, 0.0001)
+                    else:
+                        bt_n = min(1.0, (u - 0.52) / 0.35)
+                        bounce_z = 0.86 - 0.28 * bt_n + 0.24 * math.sin(bt_n * math.pi)
+                        if phone_hero:
+                            phone_hero.location = (-1.09 + bt_n * 0.72, 0.34, bounce_z)
+                            phone_hero.rotation_euler = Euler((math.radians(-46 + bt_n * 135), math.radians(bt_n * 65), 0.0))
+                        if impact_flash:
+                            flash_on = u < 0.64
+                            fs = 1.25 if flash_on else 0.0001
+                            impact_flash.scale = (fs, 0.25 if flash_on else 0.0001, fs * 0.85)
+                        sam_bump = min(1.0, (u - 0.52) / 0.16)
+                        sam_stars = True
+                    sam_act = "scroll_drop_on_face"
+                elif phone_dropped_yet or cam_mode == "staring_cu_hold":
+                    # Final deadpan hold on pillow with forehead bump & dizzy stars!
+                    if phone_hero:
+                        phone_hero.location = (-0.37, 0.36, 0.58)
+                        phone_hero.rotation_euler = Euler((math.radians(89), math.radians(40), 0.0))
+                    if impact_flash:
+                        impact_flash.scale = (0.0001, 0.0001, 0.0001)
+                    sam_bump = 1.0
+                    sam_stars = True
+                    sam_act = "idle"
+                else:
+                    # Setup / OTS warning: Sam holds glowing phone straight up trembling slightly!
+                    trem = 0.045 * math.sin(ff * 1.7)
+                    if phone_hero:
+                        phone_hero.location = (-1.09 + trem, 0.28, 1.50)
+                        phone_hero.rotation_euler = Euler((math.radians(-24), math.radians(trem * 180), 0.0))
+                    if impact_flash:
+                        impact_flash.scale = (0.0001, 0.0001, 0.0001)
+                    sam_act = "phone_drop_in_bed"
+                if phone_hero:
+                    phone_hero.keyframe_insert(data_path="location", frame=ff)
+                    phone_hero.keyframe_insert(data_path="rotation_euler", frame=ff)
+                if impact_flash:
+                    impact_flash.keyframe_insert(data_path="scale", frame=ff)
+
             char_l.keyframe_state(
                 ff,
                 expr=expr_l,
-                action=(act if speaker == "left" else ("look_down_shock" if expr_l == "wide_eyed_shock" else "idle")),
+                action=sam_act,
                 morph=morph_l,
                 view_angle=view_l,
                 extreme_pose=(ex_pose if speaker == "left" else "none"),
                 is_speaking=(speaking_text and speaker == "left"),
                 mouth_open=rms,
                 silhouette=sil_l,
-                blink=(is_blink_now and speaker == "left"),
+                blink=(is_blink_now and (speaker == "left" or is_phone_drop)),
                 beat_f0=f0,
                 beat_f1=f1,
+                force_lying=is_phone_drop,
+                forehead_bump=sam_bump,
+                dizzy_stars=sam_stars,
             )
             char_r.keyframe_state(
                 ff,
@@ -1145,9 +1442,10 @@ def main() -> int:
                 is_speaking=(speaking_text and speaker == "right"),
                 mouth_open=rms,
                 silhouette=sil_r,
-                blink=(is_blink_now and speaker == "right"),
+                blink=(is_blink_now and speaker == "right" and not is_phone_drop),
                 beat_f0=f0,
                 beat_f1=f1,
+                override_x=(1.58 if is_phone_drop else None),
             )
 
     # Hard cuts between camera angles (CONSTANT interpolation)
@@ -1157,7 +1455,11 @@ def main() -> int:
     char_r.finalize_stepped_12fps()
     for fbar in env["fries_bars"]:
         set_keyframe_interp_constant(fbar)
-    for k_obj in ("alarm_text_700", "alarm_text_852", "pillow", "duvet"):
+    for tobj in (env.get("alarm_texts") or {}).values():
+        set_keyframe_interp_constant(tobj)
+    for nobj in env.get("nightstand_objs") or []:
+        set_keyframe_interp_constant(nobj)
+    for k_obj in ("pillow", "duvet", "phone_hero", "impact_flash"):
         if env.get(k_obj):
             set_keyframe_interp_constant(env[k_obj])
 

@@ -60,6 +60,10 @@ export interface RicoPuppetProps {
   cheekPuff?: boolean;
   viewAngle?: RicoViewAngle | string;
   extremePose?: RicoExtremePose | string;
+  foreheadBump?: number;
+  dizzyStars?: boolean;
+  bodyRotationDeg?: number;
+  poseOverride?: Partial<RicoPoseMetrics>;
   heldPropRenderer?: (handX: number, handY: number) => React.ReactNode;
 }
 
@@ -86,15 +90,15 @@ export interface RicoPoseMetrics {
 
 const INK = '#1A1A18';
 
-// Muted cohesive Rico tones (ban bright neon blues / oranges / glowing reds)
+// Clean opaque muted/pastel cartoon shirt tones (never hollow brown potatoes or neon voids)
 export const RICO_MUTED_PALETTE = {
-  cream: '#E8E4D3',
+  cream: '#D9D5C3',
   taupe: '#B8B49E',
-  slate: '#58636D',
-  brick: '#8E6B6B',
-  sage: '#5C6F5B',
+  slate: '#64748B',
+  brick: '#7C6F64',
+  sage: '#5B6E5C',
   shadeWarm: '#9E9B87',
-  shadeCool: '#3E464D',
+  shadeCool: '#475569',
 };
 
 export function normalizeRicoColor(raw?: string): { base: string; shade: string } {
@@ -487,6 +491,10 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   cheekPuff: cheekPuffProp = false,
   viewAngle = 'front',
   extremePose = 'none',
+  foreheadBump = 0,
+  dizzyStars = false,
+  bodyRotationDeg,
+  poseOverride,
   heldPropRenderer,
 }) => {
   // 8fps ink boil seed (updates every 3 frames at 24fps) & 12fps character acting ("on 2s")
@@ -504,7 +512,7 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   const muted = normalizeRicoColor(accentColor);
 
   const effectiveAction = exPose === 'puffy_cheek_snatch' ? 'sneak_grab_across' : action;
-  const pose = computeRicoPose({
+  const basePose = computeRicoPose({
     action: effectiveAction,
     expression: expr,
     bodyMorph: morph,
@@ -514,6 +522,11 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
     fps,
     cheekPuffProp: cheekPuffProp || exPose === 'puffy_cheek_snatch',
   });
+  const pose: RicoPoseMetrics = {
+    ...basePose,
+    ...(poseOverride || {}),
+    rotOffsetDeg: bodyRotationDeg !== undefined ? bodyRotationDeg : (poseOverride?.rotOffsetDeg ?? basePose.rotOffsetDeg),
+  };
 
   const { torsoLean, bobY, headTilt, scaleMult, chestW, waistW, torsoH, armL, armR, legL, legR, reachArmOverTable, cheekPuff, lookDown, scaleXMult, scaleYMult, rotOffsetDeg, moveOffsetX } = pose;
   const isBuff = morph === 'absurdly_buff_upper';
@@ -565,20 +578,20 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
         [chestW * 0.65, -24],
         [chestW, -6],
         [chestW * 0.72, 26],
-        [waistW, torsoH],
+        [waistW * 1.10, torsoH],
         [0, torsoH + 10],
-        [-waistW, torsoH],
+        [-waistW * 1.10, torsoH],
         [-chestW * 0.72, 26],
       ]
     : [
-        [-chestW * 0.88, -4],
-        [0, -10],
-        [chestW * 0.88, -4],
-        [waistW * 1.04, torsoH * 0.48],
-        [waistW * 0.96, torsoH],
-        [0, torsoH + 9],
-        [-waistW * 0.96, torsoH],
-        [-waistW * 1.04, torsoH * 0.48],
+        [-chestW * 0.90, -4],
+        [0, -9],
+        [chestW * 0.90, -4],
+        [waistW * 1.12, torsoH * 0.50],
+        [waistW * 1.14, torsoH],
+        [0, torsoH + 7],
+        [-waistW * 1.14, torsoH],
+        [-waistW * 1.12, torsoH * 0.50],
       ];
 
   const headRx = isBuff ? 46 : 48;
@@ -741,6 +754,14 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
         {/* Subtle chest line on absurdly buff morph */}
         {isBuff && !silhouette ? (
           <path d="M -38 14 Q -18 28 0 18 Q 18 28 38 14 M 0 18 L 0 46" stroke={INK} strokeWidth={3.2} fill="none" strokeLinecap="round" />
+        ) : null}
+
+        {/* Subtle crisp shirt neckline & hem so body reads as a clean shirt, never a hollow potato */}
+        {!silhouette ? (
+          <>
+            <path d={`M ${(-chestW * 0.42).toFixed(1)} -7 Q 0 6 ${(chestW * 0.42).toFixed(1)} -7`} fill="none" stroke={INK} strokeWidth={2.8} strokeLinecap="round" opacity={0.85} />
+            <path d={`M ${(-waistW * 1.06).toFixed(1)} ${(torsoH - 3).toFixed(1)} Q 0 ${(torsoH + 4).toFixed(1)} ${(waistW * 1.06).toFixed(1)} ${(torsoH - 3).toFixed(1)}`} fill="none" stroke={INK} strokeWidth={2.2} strokeLinecap="round" opacity={0.45} />
+          </>
         ) : null}
 
         {/* Torso accessories: necktie / hoodie collar */}
@@ -925,16 +946,43 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
                 </>
               ) : null}
 
-              {/* Signature 3-bump bulbous Rico nose (shifts off-center in 3Q and protrudes in side_profile!) */}
+              {/* Swelling red cartoon forehead bump (throbbing after impact!) */}
+              {!silhouette && foreheadBump > 0.02 ? (
+                <g transform={`translate(0, -96) scale(${(Math.min(1.2, foreheadBump) * (1 + Math.sin(t * 14) * 0.08)).toFixed(3)})`}>
+                  <ellipse cx={0} cy={-6} rx={15} ry={12} fill="#C94F48" stroke={INK} strokeWidth={3.0} />
+                  <ellipse cx={-5} cy={-10} rx={4.5} ry={2.8} fill="#EB9C96" opacity={0.85} />
+                </g>
+              ) : null}
+
+              {/* Swirling dizzy stars above head after phone drop / bonk */}
+              {!silhouette && dizzyStars ? (
+                <g transform="translate(0, -118)">
+                  {[0, 1, 2].map((si) => {
+                    const ang = t * 5.2 + (si * Math.PI * 2) / 3;
+                    return (
+                      <polygon
+                        key={si}
+                        points="0,-9 3,-3 9,-3 4,1 6,7 0,3.5 -6,7 -4,1 -9,-3 -3,-3"
+                        transform={`translate(${(Math.cos(ang) * 44).toFixed(1)}, ${(Math.sin(ang) * 11).toFixed(1)})`}
+                        fill="#E5C054"
+                        stroke={INK}
+                        strokeWidth={2.0}
+                      />
+                    );
+                  })}
+                </g>
+              ) : null}
+
+              {/* Compact 3-bump nose lifted higher & 30% narrower so it never reads as a mustache! */}
               {!silhouette ? (
                 isSide ? (
-                  <path d={`M ${headRx - 4} -44 C ${headRx + 16} -42, ${headRx + 18} -29, ${headRx - 2} -28`} fill="#EAE6D5" stroke={INK} strokeWidth={3.2} strokeLinecap="round" />
+                  <path d={`M ${headRx - 4} -49 C ${headRx + 11} -47, ${headRx + 12} -37, ${headRx - 3} -36`} fill="#EAE6D5" stroke={INK} strokeWidth={2.9} strokeLinecap="round" />
                 ) : (
                   <path
-                    d={`M ${-8 + (is3Q ? 11 : 0)} -38 C ${-10 + (is3Q ? 11 : 0)} -31, ${-4 + (is3Q ? 11 : 0)} -29, ${0 + (is3Q ? 11 : 0)} -32 C ${4 + (is3Q ? 11 : 0)} -29, ${10 + (is3Q ? 11 : 0)} -31, ${8 + (is3Q ? 11 : 0)} -38`}
+                    d={`M ${-5.4 + (is3Q ? 9 : 0)} -46 C ${-6.5 + (is3Q ? 9 : 0)} -40, ${-2.8 + (is3Q ? 9 : 0)} -39, ${0 + (is3Q ? 9 : 0)} -41.5 C ${2.8 + (is3Q ? 9 : 0)} -39, ${6.5 + (is3Q ? 9 : 0)} -40, ${5.4 + (is3Q ? 9 : 0)} -46`}
                     fill="#EAE6D5"
                     stroke={INK}
-                    strokeWidth={3.0}
+                    strokeWidth={2.6}
                     strokeLinecap="round"
                   />
                 )

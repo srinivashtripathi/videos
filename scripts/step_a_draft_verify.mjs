@@ -1483,19 +1483,52 @@ function auditAndVerifyScenes(scenes, category, topic, cast) {
   };
 }
 
-function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang }) {
+function loadChoreographyCatalog() {
+  try {
+    const p = path.join(SCRIPTS_DIR, 'choreography_catalog.json');
+    if (fs.existsSync(p)) {
+      return JSON.parse(fs.readFileSync(p, 'utf8'));
+    }
+  } catch {
+    // ignore catalog read errors
+  }
+  return { choreographies: {} };
+}
+
+function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang, choreographyId = '' }) {
+  const catalog = loadChoreographyCatalog();
+  const choreoMap = catalog?.choreographies || {};
+  const choreoEntry = choreographyId && choreoMap[choreographyId] ? choreoMap[choreographyId] : null;
   const seeds = Array.isArray(pack?.seed_topics) ? pack.seed_topics : [];
   const normLang = ['en', 'hi', 'hinglish'].includes(lang) ? lang : 'en';
   const lowTopic = String(topic || '').toLowerCase();
-  const chosen =
-    seeds.find((s) => category && s.category === category && (!lowTopic || String(s.title_en || '').toLowerCase().includes(lowTopic.slice(0, 12)))) ||
-    seeds.find((s) => category && s.category === category) ||
-    seeds.find((s) => lowTopic && String(s.title_en || '').toLowerCase().includes(lowTopic.slice(0, 12))) ||
-    seeds[0];
+  const chosen = choreoEntry
+    ? {
+        title_en: choreoEntry.title,
+        title_hinglish: choreoEntry.title,
+        title_hi: choreoEntry.title,
+        category: choreoEntry.category || category,
+        hook_en: choreoEntry.title,
+        choreography_id: choreoEntry.choreography_id,
+        furniture_parent: choreoEntry.furniture_parent || '',
+        allow_brawl_cloud: choreoEntry.allow_brawl_cloud !== undefined ? Boolean(choreoEntry.allow_brawl_cloud) : false,
+        allowed_props: Array.isArray(choreoEntry.allowed_props) ? choreoEntry.allowed_props : [],
+        beats: choreoEntry.beats,
+      }
+    : (
+        seeds.find((s) => category && s.category === category && (!lowTopic || String(s.title_en || '').toLowerCase().includes(lowTopic.slice(0, 12)))) ||
+        seeds.find((s) => category && s.category === category) ||
+        seeds.find((s) => lowTopic && String(s.title_en || '').toLowerCase().includes(lowTopic.slice(0, 12))) ||
+        seeds[0]
+      );
 
   const resolvedTitle = chosen
     ? (normLang === 'hi' ? (chosen.title_hi || chosen.title_hinglish || chosen.title_en) : normLang === 'hinglish' ? (chosen.title_hinglish || chosen.title_en) : chosen.title_en)
     : (topic || `${pack.display_name} Short`);
+
+  const resolvedChoreoId = String(chosen?.choreography_id || choreographyId || '').trim();
+  const resolvedFurnitureParent = String(chosen?.furniture_parent || '').trim();
+  const resolvedAllowBrawl = chosen?.allow_brawl_cloud !== undefined ? Boolean(chosen.allow_brawl_cloud) : (resolvedChoreoId ? false : true);
 
   const baseBeats = Array.isArray(chosen?.beats) && chosen.beats.length > 0
     ? chosen.beats
@@ -1530,7 +1563,7 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
     const speakerAliases = { lead: 'sam_sarcastic', buddy: 'maya_spouse', friend: 'dev_chaotic_friend', rival: 'vik_petty_rival', boss: 'vik_petty_rival', intern: 'pip_innocent', narrator: 'narrator_roast' };
     const speakerId = speakerAliases[rawSpeaker] || rawSpeaker;
     const listenerId = String(b.listener_id || (speakerId === 'sam_sarcastic' ? 'maya_spouse' : 'sam_sarcastic')).toLowerCase();
-    const exactProps = Array.isArray(b.exact_props) && b.exact_props.length > 0
+    const exactProps = Array.isArray(b.exact_props)
       ? b.exact_props.map((p) => String(p))
       : (b.prop ? [String(b.prop)] : [String(pack.default_prop || 'phone')]);
     const beatRole = String(b.beat_role || (i === 0 ? 'calm_setup' : i === limit - 1 ? 'staring_cu_punchline' : i === limit - 2 ? 'abrupt_chaos_twist' : 'escalation_bait'));
@@ -1545,6 +1578,9 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
       scene_id: `scene_${i + 1}`,
       scene_number: i + 1,
       beat_role: beatRole,
+      choreography_id: resolvedChoreoId,
+      furniture_parent: b.furniture_parent || resolvedFurnitureParent,
+      allow_brawl_cloud: resolvedAllowBrawl,
       speaker_id: speakerId,
       listener_id: listenerId,
       speaker: speakerId,
@@ -1558,7 +1594,7 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
       silhouette,
       dead_silence_s: Number(b.dead_silence_s || (isSilent ? 1.8 : 0)),
       room: b.room || pack.default_room,
-      prop: exactProps[0],
+      prop: exactProps[0] || '',
       exact_props: exactProps,
       prop_state: b.prop_state || (b.alarm_time ? { alarm_clock: { displayTime: b.alarm_time, anchor: 'nightstand' } } : null),
       title: String(resolvedTitle).slice(0, 48),
@@ -1576,24 +1612,23 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
     });
   }
 
-  const chars = Object.values(pack?.resolved_cast?.characters || {});
-  const cast = chars.slice(0, 2).map((c) => ({
-    cast_id: c.cast_id,
-    role: c.role,
-    wardrobe: c.wardrobe || 'Bold ink cartoon silhouette',
-    appearance: c.appearance || 'Round cel-shaded white head, expressive face',
-  }));
-  const seoPolicy = pack?.seo_policy || {};
-  const hashtags = (normLang === 'hi' ? seoPolicy.hashtags_hi : normLang === 'hinglish' ? seoPolicy.hashtags_hinglish : seoPolicy.hashtags_en) || ['#Shorts', '#Stickman3D', '#Comedy'];
   return {
-    source: `niche_pack_seed:${pack.pack_id}:${normLang}`,
-    character_cast: cast,
+    choreography_id: resolvedChoreoId,
+    furniture_parent: resolvedFurnitureParent,
+    allow_brawl_cloud: resolvedAllowBrawl,
+    source: resolvedChoreoId ? `choreography_catalog:${resolvedChoreoId}:${normLang}` : `niche_pack_seed:${pack.pack_id}:${normLang}`,
+    character_cast: (Object.values(pack?.resolved_cast?.characters || {})).slice(0, 2).map((c) => ({
+      cast_id: c.cast_id,
+      role: c.role,
+      wardrobe: c.wardrobe || 'Bold ink cartoon silhouette',
+      appearance: c.appearance || 'Round cel-shaded white head, expressive face',
+    })),
     scenes: picked,
     seo: {
       title: String(resolvedTitle).slice(0, 68),
-      description: `${chosen?.hook_hinglish && normLang === 'hinglish' ? chosen.hook_hinglish : (chosen?.hook_en || resolvedTitle)}\n\n${hashtags.join(' ')}`,
-      tags: seoPolicy.tags || ['stickman comedy', 'shorts'],
-      hashtags,
+      description: `${chosen?.hook_hinglish && normLang === 'hinglish' ? chosen.hook_hinglish : (chosen?.hook_en || resolvedTitle)}\n\n${(((normLang === 'hi' ? pack?.seo_policy?.hashtags_hi : normLang === 'hinglish' ? pack?.seo_policy?.hashtags_hinglish : pack?.seo_policy?.hashtags_en) || ['#Shorts', '#Stickman3D', '#Comedy']).join(' '))}`,
+      tags: pack?.seo_policy?.tags || ['stickman comedy', 'shorts'],
+      hashtags: (normLang === 'hi' ? pack?.seo_policy?.hashtags_hi : normLang === 'hinglish' ? pack?.seo_policy?.hashtags_hinglish : pack?.seo_policy?.hashtags_en) || ['#Shorts', '#Stickman3D', '#Comedy'],
       categoryId: String(pack?.youtube_category_id || '23'),
     },
   };
@@ -1607,6 +1642,7 @@ async function main() {
 
   const packId = args['niche-pack'] || config?.active_niche_pack || 'daily_life_comedy';
   const styleProfile = String(args['style-profile'] || config?.style_profile || 'rico_authentic_25d').trim();
+  const explicitChoreography = String(args.choreography || '').trim();
   const pack = loadNichePack(packId, ROOT);
   const lang = ['en', 'hi', 'hinglish'].includes(String(args.lang || 'en').toLowerCase())
     ? String(args.lang || 'en').toLowerCase()
@@ -1648,6 +1684,13 @@ async function main() {
     }) || null;
   }
 
+  const choreographyId = explicitChoreography || String(selectedQueueEntry?.choreography_id || '').trim();
+  const catalogForMeta = choreographyId ? (loadChoreographyCatalog()?.choreographies?.[choreographyId] || null) : null;
+
+  if (!selectedQueueEntry && !topic && catalogForMeta) {
+    topic = String(catalogForMeta.title || '').trim();
+    category = category || String(catalogForMeta.category || 'daily_struggles');
+  }
   if (!selectedQueueEntry && !topic) {
     const firstSeed = (pack.seed_topics || []).find((s) => !category || s.category === category) || (pack.seed_topics || [])[0];
     if (firstSeed) {
@@ -1681,7 +1724,9 @@ async function main() {
   const curatedMatch = isCustomPack ? null : findCuratedDoc(videoId, topic, category);
 
   let draft = null;
-  if (apiKey) {
+  if (explicitChoreography && catalogForMeta) {
+    draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang, choreographyId: explicitChoreography });
+  } else if (apiKey) {
     try {
       const langInstruction = lang === 'hi'
         ? ' Write spoken dialogue in natural everyday Hindi using Devanagari script; keep ALL inline tags ([ACTION], [MOOD], [CAM], [PROP], [PAUSE]) strictly in ASCII.'
@@ -1702,12 +1747,14 @@ async function main() {
   }
 
   if (!draft) {
-    if (isCustomPack || lang !== 'en') {
-      draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang });
+    if (choreographyId && catalogForMeta) {
+      draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang, choreographyId });
+    } else if (isCustomPack || lang !== 'en') {
+      draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang, choreographyId });
     } else if (curatedMatch) {
       draft = buildCuratedScenes(curatedMatch.data, topic, category, numScenes, durationSec);
     } else {
-      draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang });
+      draft = buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec, lang, choreographyId });
     }
   }
 
@@ -1720,6 +1767,9 @@ async function main() {
       ...sc,
       lang,
       speaker,
+      choreography_id: sc.choreography_id || draft.choreography_id || choreographyId || '',
+      furniture_parent: sc.furniture_parent || draft.furniture_parent || '',
+      allow_brawl_cloud: sc.allow_brawl_cloud !== undefined ? Boolean(sc.allow_brawl_cloud) : (draft.allow_brawl_cloud !== undefined ? Boolean(draft.allow_brawl_cloud) : (choreographyId ? false : true)),
       voice_id: sc.voice_id || SPEAKER_VOICE_MAP[speaker] || 'am_michael',
       narration: parsed.spoken_text,
       tagged_text: parsed.tagged_text,
@@ -1757,6 +1807,9 @@ async function main() {
     niche_pack: pack.pack_id,
     style_profile: styleProfile,
     renderer_backend: rendererBackend,
+    choreography_id: draft.choreography_id || choreographyId || '',
+    furniture_parent: draft.furniture_parent || '',
+    allow_brawl_cloud: draft.allow_brawl_cloud !== undefined ? Boolean(draft.allow_brawl_cloud) : (choreographyId ? false : true),
     lang,
     topic,
     category,

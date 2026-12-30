@@ -645,9 +645,10 @@ def run_rico_25d_pipeline(
                         show_subscribe_pill=show_subscribe_pill,
                     )
             except Exception as exc:
-                fallback_reason = f"{eng}_error: {str(exc)[:300]}"
+                err_tail = str(exc)[-340:]
+                fallback_reason = f"{eng}_error: {err_tail}"
                 if eng == "blender_gp":
-                    blender_status = f"error: {str(exc)[:240]}"
+                    blender_status = f"error: {err_tail}"
                 if attempt_idx < len(attempts) - 1:
                     retry_used = True
                     continue

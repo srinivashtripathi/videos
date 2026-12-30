@@ -3,6 +3,7 @@ import type { ComedyBeat, ComedyBlueprint } from './dailyComedyRooms';
 import type { WordTiming } from './ExplainerComposition';
 import { computeRicoPose, getRicoAnchorWorld, RicoPuppet } from './RicoPuppet';
 import { RicoSlapstickOverlay } from './RicoSlapstickOverlay';
+import { computeLivingProsodyMotion, evaluateChoreographyRoutine } from './motionTimeline';
 
 export interface RicoCameraStageProps {
   title: string;
@@ -471,7 +472,36 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
     ? 'stare_silent'
     : (speaker === 'right' ? activeAction : (exprR === 'wide_eyed_shock' ? 'look_down_shock' : 'idle'));
 
-  const poseL = computeRicoPose({
+  const choreographyId = String(activeBeat.choreography_id || (blueprint as any).choreography_id || '').toLowerCase();
+  const beatRole = String(activeBeat.beat_role || activeBeat.rico_phase || '').toLowerCase();
+  const kfL = evaluateChoreographyRoutine({
+    choreographyId,
+    beatRole,
+    action: leftAction,
+    localFrame: localBeatFrame,
+    beatDurationFrames: beatDurFrames,
+    fps,
+    speaker,
+    isLeftPuppet: true,
+    prosodyRms: speaker === 'left' ? prosRms : 0,
+    isSpeaking: speaker === 'left' && Boolean(activeBeat.line_text),
+  });
+  const kfR = evaluateChoreographyRoutine({
+    choreographyId,
+    beatRole,
+    action: rightAction,
+    localFrame: localBeatFrame,
+    beatDurationFrames: beatDurFrames,
+    fps,
+    speaker,
+    isLeftPuppet: false,
+    prosodyRms: speaker === 'right' ? prosRms : 0,
+    isSpeaking: speaker === 'right' && Boolean(activeBeat.line_text),
+  });
+  const liveL = computeLivingProsodyMotion({ frame, fps, prosodyRms: speaker === 'left' ? prosRms : 0, isSpeaking: speaker === 'left' && Boolean(activeBeat.line_text), seed: 0.4 });
+  const liveR = computeLivingProsodyMotion({ frame, fps, prosodyRms: speaker === 'right' ? prosRms : 0, isSpeaking: speaker === 'right' && Boolean(activeBeat.line_text), seed: 2.1 });
+
+  const basePoseL = computeRicoPose({
     action: leftAction,
     expression: exprL,
     bodyMorph: morphL,
@@ -480,7 +510,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
     frame,
     fps,
   });
-  const poseR = computeRicoPose({
+  const basePoseR = computeRicoPose({
     action: rightAction,
     expression: exprR,
     bodyMorph: morphR,
@@ -489,6 +519,55 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
     frame,
     fps,
   });
+
+  const poseL = kfL
+    ? {
+        ...basePoseL,
+        torsoLean: kfL.torsoLeanDeg,
+        bobY: kfL.rootY,
+        headTilt: kfL.headTiltDeg,
+        scaleYMult: kfL.squashK,
+        scaleXMult: 1 / Math.sqrt(Math.max(0.5, kfL.squashK)),
+        armL: kfL.leftHand,
+        armR: kfL.rightHand,
+        legL: kfL.leftFoot,
+        legR: kfL.rightFoot,
+        cheekPuff: kfL.cheekPuff,
+        rotOffsetDeg: kfL.bodyRotationDeg,
+        moveOffsetX: kfL.rootX,
+      }
+    : {
+        ...basePoseL,
+        headTilt: basePoseL.headTilt + liveL.nodDeg,
+        bobY: basePoseL.bobY + liveL.breathY,
+        scaleYMult: basePoseL.scaleYMult * liveL.squashBounce,
+        scaleXMult: basePoseL.scaleXMult / Math.sqrt(Math.max(0.5, liveL.squashBounce)),
+        armR: [basePoseL.armR[0] + liveL.handWaveX, basePoseL.armR[1] + liveL.handWaveY] as [number, number],
+      };
+  const poseR = kfR
+    ? {
+        ...basePoseR,
+        torsoLean: kfR.torsoLeanDeg,
+        bobY: kfR.rootY,
+        headTilt: kfR.headTiltDeg,
+        scaleYMult: kfR.squashK,
+        scaleXMult: 1 / Math.sqrt(Math.max(0.5, kfR.squashK)),
+        armL: kfR.leftHand,
+        armR: kfR.rightHand,
+        legL: kfR.leftFoot,
+        legR: kfR.rightFoot,
+        cheekPuff: kfR.cheekPuff,
+        rotOffsetDeg: kfR.bodyRotationDeg,
+        moveOffsetX: kfR.rootX,
+      }
+    : {
+        ...basePoseR,
+        headTilt: basePoseR.headTilt + liveR.nodDeg,
+        bobY: basePoseR.bobY + liveR.breathY,
+        scaleYMult: basePoseR.scaleYMult * liveR.squashBounce,
+        scaleXMult: basePoseR.scaleXMult / Math.sqrt(Math.max(0.5, liveR.squashBounce)),
+        armR: [basePoseR.armR[0] + liveR.handWaveX, basePoseR.armR[1] + liveR.handWaveY] as [number, number],
+      };
 
   const anchorL = getRicoAnchorWorld({ x: baseLeftX, y: charY, facing: 1, heightScale: leftScale, pose: poseL });
   const anchorR = getRicoAnchorWorld({ x: baseRightX, y: charY, facing: -1, heightScale: rightScale, pose: poseR });
@@ -842,13 +921,13 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                   heightScale={leftScale}
                   expression={exprL}
                   bodyMorph={morphL}
-                  accentColor={String(activeBeat.left_color || '#58636D')}
+                  accentColor={String(activeBeat.left_color || '#64748B')}
                   accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
                   silhouette={isSilActive && speaker === 'left'}
                   isSpeaking={isSpeakingL}
                   prosodyRms={isSpeakingL ? prosRms : 0}
-                  gazeX={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (speaker === 'left' ? 0.65 : 0.85)}
-                  gazeY={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (poseL.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? -0.35 : 0.05))}
+                  gazeX={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (kfL ? kfL.eyeGaze[0] : (speaker === 'left' ? 0.65 : 0.85))}
+                  gazeY={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (kfL ? kfL.eyeGaze[1] : (poseL.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? -0.35 : 0.05)))}
                   action={leftAction}
                   frame={frame}
                   fps={fps}
@@ -856,7 +935,23 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                   forceBlink={stareForceBlink && speaker === 'left'}
                   viewAngle={leftView}
                   extremePose={leftExtreme}
-                  heldPropRenderer={!showTable && leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                  foreheadBump={kfL?.foreheadBump || 0}
+                  dizzyStars={Boolean(kfL?.dizzyStars)}
+                  bodyRotationDeg={kfL?.bodyRotationDeg}
+                  poseOverride={poseL}
+                  heldPropRenderer={
+                    kfL?.attachedPropId === 'phone'
+                      ? (hx, hy) => (
+                          <g transform={`translate(${hx}, ${(hy + (kfL.droppedPropOffsetY || 0)).toFixed(1)})`}>
+                            <rect x={-11} y={-22} width={22} height={42} rx={4} fill="#2A2A26" stroke={INK} strokeWidth={3.0} />
+                            <rect x={-7.5} y={-16} width={15} height={29} rx={2} fill="#8DA3AE" />
+                            {kfL.impactFlash ? (
+                              <polygon points="0,-28 7,-9 26,-11 11,2 20,20 0,9 -20,20 -11,2 -26,-11 -7,-9" fill="#E5C054" stroke={INK} strokeWidth={2.5} />
+                            ) : null}
+                          </g>
+                        )
+                      : (!showTable && leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined)
+                  }
                 />
 
                 {showRight ? (
@@ -868,13 +963,13 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                     heightScale={rightScale}
                     expression={exprR}
                     bodyMorph={morphR}
-                    accentColor={String(activeBeat.right_color || '#8E6B6B')}
+                    accentColor={String(activeBeat.right_color || '#7C6F64')}
                     accessories={activeBeat.right_accessories || ['glasses']}
                     silhouette={isSilActive && speaker === 'right'}
                     isSpeaking={isSpeakingR}
                     prosodyRms={isSpeakingR ? prosRms : 0}
-                    gazeX={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (speaker === 'right' ? -0.65 : -0.85)}
-                    gazeY={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (poseR.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? 0.25 : 0.05))}
+                    gazeX={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (kfR ? kfR.eyeGaze[0] : (speaker === 'right' ? -0.65 : -0.85))}
+                    gazeY={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (kfR ? kfR.eyeGaze[1] : (poseR.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? 0.25 : 0.05)))}
                     action={rightAction}
                     frame={frame}
                     fps={fps}
@@ -882,19 +977,20 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                     forceBlink={stareForceBlink && speaker === 'right'}
                     viewAngle={rightView}
                     extremePose={rightExtreme}
-                    heldPropRenderer={!showTable && rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                    foreheadBump={kfR?.foreheadBump || 0}
+                    dizzyStars={Boolean(kfR?.dizzyStars)}
+                    bodyRotationDeg={kfR?.bodyRotationDeg}
+                    poseOverride={poseR}
+                    heldPropRenderer={!showTable && (rightAction === 'stuff_cheeks_smug' || kfR?.attachedPropId === 'fry') ? heldFryRenderer : undefined}
                   />
                 ) : null}
 
-                {/* SUB-LAYER 2B: Hand-inked 3D-perspective wooden table/counter occluding character legs! */}
-                {showTable ? (
+                {/* SUB-LAYER 2B: Hand-inked 3D-perspective wooden table/counter (hidden on doorway OTS cuts!) */}
+                {showTable && vantage !== 'vantage_ots_doorway' ? (
                   <g>
-                    {/* Table legs reaching down to floor */}
                     <rect x={tLeftFront + 32} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
                     <rect x={tRightFront - 54} y={tFrontY} width={22} height={floorY - tFrontY + 6} fill={pal.tableLeg} stroke={INK} strokeWidth={3.4} />
-                    {/* Under-table shadow band */}
                     <rect x={tLeftFront + 54} y={tFrontY} width={tRightFront - tLeftFront - 108} height={18} fill="rgba(26,26,24,0.22)" />
-                    {/* Perspective tabletop surface */}
                     <polygon
                       points={`${tLeftBack},${tBackY} ${tRightBack},${tBackY} ${tRightFront},${tFrontY} ${tLeftFront},${tFrontY}`}
                       fill={pal.tableTop}
@@ -902,23 +998,28 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                       strokeWidth={4.0}
                       strokeLinejoin="round"
                     />
-                    {/* Subtle perspective wood grain lines */}
                     <line x1={tLeftBack + 40} y1={tBackY + 14} x2={tRightBack - 55} y2={tBackY + 14} stroke={INK} strokeWidth={1.6} opacity={0.18} />
                     <line x1={tLeftFront + 60} y1={tFrontY - 12} x2={tRightFront - 65} y2={tFrontY - 12} stroke={INK} strokeWidth={1.6} opacity={0.18} />
-                    {/* Thick front apron edge */}
                     <rect x={tLeftFront} y={tFrontY} width={tRightFront - tLeftFront} height={24} rx={3} fill={pal.tableFront} stroke={INK} strokeWidth={4.0} />
                   </g>
                 ) : null}
 
-                {/* SUB-LAYER 2C: Tabletop/nightstand props anchored solidly with contact shadows */}
-                {allowedProps.map((pName, idx) => {
+                {/* SUB-LAYER 2C: Parent-furniture-bound props (NEVER float when parent furniture is off-screen!) */}
+                {vantage !== 'vantage_ots_doorway' && allowedProps.map((pName, idx) => {
                   if (pName === 'front_stairs') return null;
+                  // Skip phone on nightstand when held/dropped in hand bone during phone_drop_in_bed!
+                  if (pName === 'phone' && (kfL?.attachedPropId === 'phone' || kfR?.attachedPropId === 'phone')) return null;
+                  const parentTableVisible = showTable && vantage !== 'vantage_ots_doorway';
+                  const parentNightstandVisible = isBedRoom && vantage !== 'vantage_ots_doorway';
+                  if ((pName === 'alarm_clock' || pName === 'phone') && isBedRoom && !parentNightstandVisible) return null;
+                  if ((pName === 'fries_tray' || pName === 'burger_box' || pName === 'hot_sauce') && !parentTableVisible) return null;
+
                   const totalP = Math.max(1, allowedProps.length);
                   const spread = totalP === 1 ? 0 : (idx - (totalP - 1) / 2) * 116;
-                  let px = showTable ? width * 0.5 + spread : width * 0.5 + spread * 0.7;
-                  let py = showTable ? tableSurfaceY - 18 : floorY - 22;
+                  let px = parentTableVisible ? width * 0.5 + spread : width * 0.5 + spread * 0.7;
+                  let py = parentTableVisible ? tableSurfaceY - 18 : floorY - 22;
                   let pScale = 0.96;
-                  if (isBedRoom && (pName === 'alarm_clock' || pName === 'phone')) {
+                  if (parentNightstandVisible && (pName === 'alarm_clock' || pName === 'phone')) {
                     px = width * 0.64 + (pName === 'alarm_clock' ? 50 : 104);
                     py = floorY - 128;
                     pScale = pName === 'alarm_clock' ? 0.94 : 0.72;
@@ -928,14 +1029,14 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                     <React.Fragment key={`${pName}-${idx}`}>
                       {renderHandInkedProp(pName, px, py + slamBounce, pScale, {
                         fillLevel: pName === 'fries_tray' ? friesFill : 'full',
-                        onTable: showTable || (isBedRoom && (pName === 'alarm_clock' || pName === 'phone')),
+                        onTable: parentTableVisible || (parentNightstandVisible && (pName === 'alarm_clock' || pName === 'phone')),
                         displayTime: alarmTime,
                       })}
                     </React.Fragment>
                   );
                 })}
 
-                {showTable ? (
+                {showTable && vantage !== 'vantage_ots_doorway' ? (
                   <>
                     <RicoPuppet
                       id="left_puppet_reach"
@@ -945,9 +1046,9 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                       heightScale={leftScale}
                       expression={exprL}
                       bodyMorph={morphL}
-                      accentColor={String(activeBeat.left_color || '#58636D')}
+                      accentColor={String(activeBeat.left_color || '#64748B')}
                       accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
-                      silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
+                      silhouette={isSilActive && speaker === 'left'}
                       isSpeaking={isSpeakingL}
                       prosodyRms={isSpeakingL ? prosRms : 0}
                       action={leftAction}
@@ -956,6 +1057,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                       layerMode="reaching_arm_only"
                       viewAngle={leftView}
                       extremePose={leftExtreme}
+                      poseOverride={poseL}
                       heldPropRenderer={leftAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
                     />
                     {showRight ? (
@@ -967,7 +1069,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                         heightScale={rightScale}
                         expression={exprR}
                         bodyMorph={morphR}
-                        accentColor={String(activeBeat.right_color || '#8E6B6B')}
+                        accentColor={String(activeBeat.right_color || '#7C6F64')}
                         accessories={activeBeat.right_accessories || ['glasses']}
                         silhouette={false}
                         isSpeaking={isSpeakingR}
@@ -978,7 +1080,8 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                         layerMode="reaching_arm_only"
                         viewAngle={rightView}
                         extremePose={rightExtreme}
-                        heldPropRenderer={rightAction === 'stuff_cheeks_smug' ? heldFryRenderer : undefined}
+                        poseOverride={poseR}
+                        heldPropRenderer={(rightAction === 'stuff_cheeks_smug' || kfR?.attachedPropId === 'fry') ? heldFryRenderer : undefined}
                       />
                     ) : null}
                   </>
@@ -988,7 +1091,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
           })()}
 
           <RicoSlapstickOverlay
-            vfx={vfx}
+            vfx={choreographyId === 'phone_drop_in_bed' && vfx === 'brawl_dust_cloud' ? 'none' : vfx}
             x={overlayX}
             y={overlayY}
             frame={frame}
@@ -1000,39 +1103,23 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
         </svg>
       </div>
 
-      {/* PLANE 3: Dark charcoal foreground silhouette framing + rack-focus prop */}
+      {/* PLANE 3: Eyeless dark architectural foreground framing edges ONLY (NO creepy 2-eyed blob, NO duplicate floating props!) */}
       <svg
         width={width}
         height={height}
         style={{ position: 'absolute', inset: 0, pointerEvents: 'none', filter: cam.fgBlur > 0 ? `blur(${cam.fgBlur.toFixed(1)}px)` : undefined }}
       >
-        {camMode === 'crowd_silhouette_ots' ? (
+        {vantage === 'vantage_ots_doorway' ? (
           <>
-            <ellipse cx={width * 0.10} cy={height * 0.96} rx={78} ry={110} fill={pal.sil} />
-            <ellipse cx={width * 0.90} cy={height * 0.98} rx={84} ry={118} fill={pal.sil} />
-          </>
-        ) : camMode === 'worms_eye_looming' ? (
-          <>
-            {/* Victim's tiny shocked silhouette peeking at bottom corner during worm's-eye twist */}
-            <ellipse cx={width * 0.14} cy={height * 0.94} rx={74} ry={96} fill={pal.sil} />
-            <ellipse cx={width * 0.11} cy={height * 0.90} rx={10} ry={13} fill="#F5F3E8" />
-            <ellipse cx={width * 0.17} cy={height * 0.90} rx={10} ry={13} fill="#F5F3E8" />
-            <circle cx={width * 0.12} cy={height * 0.89} r={3} fill={INK} />
-            <circle cx={width * 0.16} cy={height * 0.89} r={3} fill={INK} />
-            <ellipse cx={width + 18} cy={height * 0.93} rx={74} ry={156} fill={pal.sil} opacity={0.9} />
+            <rect x={-16} y={0} width={58} height={height} fill={pal.sil} opacity={0.86} />
+            <rect x={width - 42} y={0} width={58} height={height} fill={pal.sil} opacity={0.78} />
           </>
         ) : (
           <>
-            <ellipse cx={-12} cy={height * 0.92} rx={68} ry={146} fill={pal.sil} opacity={0.9} />
-            <ellipse cx={width + 12} cy={height * 0.93} rx={72} ry={152} fill={pal.sil} opacity={0.9} />
+            <polygon points={`0,${height} 0,${height * 0.80} ${width * 0.08},${height}`} fill={pal.sil} opacity={0.52} />
+            <polygon points={`${width},${height} ${width},${height * 0.82} ${width * 0.92},${height}`} fill={pal.sil} opacity={0.52} />
           </>
         )}
-        {camMode === 'rack_focus_prop_to_face' && allowedProps[0] ? (
-          renderHandInkedProp(allowedProps[0], width * 0.24, height * 0.80, 1.85, {
-            fillLevel: allowedProps[0] === 'fries_tray' ? friesFill : 'full',
-            displayTime: alarmTime,
-          })
-        ) : null}
       </svg>
 
       {/* Opt-in captions ONLY (burnCaptions === false by default!) */}

@@ -353,7 +353,7 @@ def mix_rico_soundtrack(
     left += amb
     right += amb
 
-    # 2. Constant-power stereo-panned Rico SFX (deduplicated within 0.45s per SFX name to prevent double-thumps!)
+    # 2. Constant-power stereo-panned Rico SFX (hard 0.8s dedup for vine_boom & dread_horn to guarantee zero double-thumps!)
     rng = np.random.default_rng(42)
     last_fired_by_sfx: dict[str, float] = {}
     ordered_events = sorted(sfx_events, key=lambda e: float(e.get("time_s") or 0.0))
@@ -362,12 +362,17 @@ def mix_rico_soundtrack(
         if ts < 0.0 or ts >= total_duration_s - 0.05:
             continue
         sfx_key = str(ev.get("sfx") or "pop_blink").strip().lower()
+        intensity = float(ev.get("intensity") or 0.72)
+        # Suppress stray low-intensity knocking/pop clicks
+        if sfx_key in ("heavy_slam", "pop_blink", "bonk", "clang", "pop") and intensity < 0.42:
+            continue
+        dedup_window = 0.80 if sfx_key in ("vine_boom", "dread_horn", "bass_sting", "alarm") else 0.45
         prev_t = last_fired_by_sfx.get(sfx_key, -999.0)
-        if (ts - prev_t) < 0.45:
+        if (ts - prev_t) < dedup_window:
             continue
         last_fired_by_sfx[sfx_key] = ts
         mono = synth_rico_sfx(sfx_key, sr=sr, rng=rng)
-        gain = max(0.15, min(1.0, float(ev.get("intensity") or 0.72))) * 0.52
+        gain = max(0.15, min(1.0, intensity)) * 0.52
         x_norm = max(0.0, min(1.0, float(ev.get("x_norm") or 0.5)))
         pan_ang = x_norm * (math.pi * 0.5)
         gl = math.cos(pan_ang) * gain

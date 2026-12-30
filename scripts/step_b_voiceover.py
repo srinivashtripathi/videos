@@ -866,13 +866,19 @@ def main() -> int:
 
         vocal_emo = str(scene.get("vocal_emotion") or "").strip().lower()
         if vocal_emo == "sleepy_mumble":
-            char_speed *= 0.88
-            pitch_shift -= 1.0
-            dsp_eq["lowpass_hz"] = 3500
+            char_speed *= 0.86
+            pitch_shift -= 1.2
+            dsp_eq["lowpass_hz"] = 3400
             dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) - 1.5
+        elif vocal_emo == "shocked_yelp":
+            char_speed *= 1.18
+            pitch_shift += 2.2
+            dsp_eq["presence_db"] = float(dsp_eq.get("presence_db") or 0.0) + 4.0
+            dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) + 2.5
+            dsp_eq["saturate"] = True
         elif vocal_emo in ("frantic_panic", "angry_shout"):
             char_speed *= 1.16
-            pitch_shift += 1.6
+            pitch_shift += 1.8
             dsp_eq["presence_db"] = float(dsp_eq.get("presence_db") or 0.0) + 3.5
             dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) + 2.5
             dsp_eq["saturate"] = True
@@ -882,6 +888,9 @@ def main() -> int:
             dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) - 2.5
         elif vocal_emo == "sarcastic_deadpan":
             char_speed *= 0.96
+        elif vocal_emo == "smug_casual":
+            char_speed *= 0.98
+            pitch_shift += 0.3
 
         use_edge = (args.tts_backend == "edge") or (args.tts_backend == "auto" and norm_lang == "hinglish")
         chunks = split_by_pause_segments(tagged_text) or [(spoken_text, 0.0)]

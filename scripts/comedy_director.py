@@ -99,6 +99,11 @@ PROPS = [
 ]
 
 ACTIONS = [
+    "phone_drop_in_bed",
+    "fry_heist_at_table",
+    "alarm_snooze_launch",
+    "gym_flex_collapse",
+    "borrowed_item_betrayal",
     "sleep_in_bed",
     "spring_out_of_bed",
     "slam_prop",
@@ -287,7 +292,7 @@ def _punchy_snippet(line: str, max_words: int = 3) -> str:
 def _match_line(text: str, category: str, beat_i: int) -> tuple[str, str, str, str, str, str, str, bool, str]:
     low = f" {text.lower()} "
     for kws, room, light, prop, act, ml, mr, sfx, two, tag in LINE_RULES:
-        if any(k in low for k in kws):
+        if any(re.search(rf"\b{re.escape(k)}\b", low) for k in kws):
             return room, light, prop, act, ml, mr, sfx, two, tag
     d_room, d_light, d_prop, d_act = CATEGORY_DEFAULTS.get(category, ("living_room_couch", "cozy_lamp", "phone", "drop_bounce"))
     alt_moods = [("focused", "smug"), ("shock", "laugh_tears"), ("facepalm_cringe", "deadpan"), ("angry_rage", "evil_scheme")]
@@ -333,7 +338,10 @@ def build_deterministic_comedy_blueprint(
     display_text = "" if is_explicit_silent else _strip_banned_cta(str(scene.get("display_text") or narration).strip())
     resolved_lang = str(lang or scene.get("lang") or "en").strip().lower()
     resolved_pack_id = str(niche_pack or (pack_data or {}).get("pack_id") or "daily_life_comedy").strip()
-    lines = _split_lines(narration, words)
+    if str(scene.get("choreography_id") or "").strip():
+        lines = [{"text": narration, "start_frac": 0.0, "end_frac": 1.0}]
+    else:
+        lines = _split_lines(narration, words)
     dur_total = float(scene_duration_sec or scene.get("estimated_duration_sec") or 0.0)
     if dur_total <= 0.0 and words:
         dur_total = float(words[-1].get("end", words[-1].get("end_sec", 1.0)))
@@ -380,11 +388,12 @@ def build_deterministic_comedy_blueprint(
     except Exception:
         pass
 
-    # Strict prop whitelist: if scene declares exact_props, ONLY those props are allowed!
+    # Strict prop whitelist: if scene declares exact_props (including explicit []), ONLY those props are allowed!
+    exact_props_explicit = isinstance(scene.get("exact_props"), list)
     raw_exact_props = [str(p).strip() for p in (scene.get("exact_props") or []) if str(p).strip() in PROPS]
-    if not raw_exact_props and scene.get("prop") in PROPS:
+    if not exact_props_explicit and not raw_exact_props and scene.get("prop") in PROPS:
         raw_exact_props = [str(scene["prop"])]
-    prop_whitelist = raw_exact_props if raw_exact_props else None
+    prop_whitelist = raw_exact_props if exact_props_explicit else (raw_exact_props if raw_exact_props else None)
 
     cues_list = list(inline_cues if inline_cues is not None else (scene.get("inline_cues") or []))
     scene_beat_role = str(scene.get("beat_role") or "").strip().lower()
@@ -407,22 +416,22 @@ def build_deterministic_comedy_blueprint(
     beats: list[dict[str, Any]] = []
     prev_cam = ""
     prev_mood = ""
-    props_in_scene: list[str] = list(prop_whitelist) if prop_whitelist else []
+    props_in_scene: list[str] = list(prop_whitelist) if prop_whitelist is not None else []
 
     for i, ln in enumerate(lines):
         low_l = f" {ln['text'].lower()} "
-        hit = any(any(k in low_l for k in kws) for kws, *_ in LINE_RULES)
+        hit = any(any(re.search(rf"\b{re.escape(k)}\b", low_l) for k in kws) for kws, *_ in LINE_RULES)
         room, light, prop, action, ml, mr, sfx, two, tag = _match_line(
             ln["text"] if hit else f"{ln['text']} {title}",
             category,
             scene_idx + i,
         )
 
-        # Honor explicit scene room & strict prop whitelist
+        # Honor explicit scene room & strict prop whitelist (including explicit [])
         if scene.get("room") in ROOMS:
             room = str(scene["room"])
-        if prop_whitelist:
-            prop = prop_whitelist[min(i, len(prop_whitelist) - 1)] if i < len(prop_whitelist) else prop_whitelist[0]
+        if prop_whitelist is not None:
+            prop = prop_whitelist[min(i, len(prop_whitelist) - 1)] if prop_whitelist else ""
         elif scene.get("prop") in PROPS:
             prop = str(scene["prop"])
 
@@ -519,10 +528,10 @@ def build_deterministic_comedy_blueprint(
         elif cam == "worms_eye_twist":
             sfx = "bass_sting"
 
-        if prop not in props_in_scene:
+        if prop and prop not in props_in_scene:
             props_in_scene.append(prop)
 
-        gaze_target = "active_prop" if action in ("drop_bounce", "scroll_drop_on_face", "carry_heavy_stack", "snap_and_launch", "dramatic_sprinkle") else "other_speaker"
+        gaze_target = "active_prop" if action in ("drop_bounce", "scroll_drop_on_face", "carry_heavy_stack", "snap_and_launch", "dramatic_sprinkle", "phone_drop_in_bed") else "other_speaker"
 
         beats.append({
             "beat_idx": i,
@@ -535,7 +544,7 @@ def build_deterministic_comedy_blueprint(
             "room": room,
             "lighting": light,
             "prop": prop,
-            "exact_props": list(prop_whitelist) if prop_whitelist else [prop],
+            "exact_props": list(prop_whitelist) if prop_whitelist is not None else ([prop] if prop else []),
             "prop_state": scene.get("prop_state") if isinstance(scene.get("prop_state"), dict) else None,
             "props_in_scene": list(props_in_scene),
             "action": action,
@@ -548,6 +557,9 @@ def build_deterministic_comedy_blueprint(
             "camera_vantage": str(scene.get("camera_vantage") or ""),
             "vocal_emotion": str(scene.get("vocal_emotion") or ""),
             "alarm_time": str(scene.get("alarm_time") or ""),
+            "choreography_id": str(scene.get("choreography_id") or ""),
+            "furniture_parent": str(scene.get("furniture_parent") or ""),
+            "allow_dust_fight": scene.get("allow_dust_fight") if isinstance(scene.get("allow_dust_fight"), bool) else (scene.get("allow_brawl_cloud") if isinstance(scene.get("allow_brawl_cloud"), bool) else (False if str(scene.get("choreography_id") or "") == "phone_drop_in_bed" else True)),
             "explicit_camera_mode": scene_camera if scene_camera else None,
             "silhouette": beat_silhouette,
             "pause_after_sec": pause_after_s,
@@ -934,8 +946,12 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
             cam = "worms_eye_looming"
             phase = "abrupt_chaos_twist"
             act_s = str(b.get("action") or "")
-            if act_s in ("snap_and_launch", "slap_smash", "stagger_ragdoll", "carry_heavy_stack"):
+            b_choreo_chk = str(b.get("choreography_id") or shots_payload.get("choreography_id") or "").lower()
+            allow_brawl = (shots_payload.get("allow_dust_fight") is not False) and (shots_payload.get("allow_brawl_cloud") is not False) and (b.get("allow_dust_fight") is not False) and (b.get("allow_brawl_cloud") is not False) and (b_choreo_chk != "phone_drop_in_bed")
+            if allow_brawl and act_s in ("snap_and_launch", "slap_smash", "stagger_ragdoll", "carry_heavy_stack"):
                 vfx = "brawl_dust_cloud"
+            elif b_choreo_chk == "phone_drop_in_bed" or act_s == "scroll_drop_on_face":
+                vfx = "impact_stars"
             elif buff_allowed:
                 vfx = "morph_puff_rings"
             elif act_s in ("sneak_grab_across", "dramatic_sprinkle", "point_roast"):
@@ -1013,7 +1029,7 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
             vantage = "vantage_low_prop_worms_eye"
         elif cam == "crowd_silhouette_ots":
             vantage = "vantage_ots_doorway"
-        elif cam in ("rack_focus_prop_to_face", "overhead_pov") or str(b.get("action") or "") in ("sleep_in_bed", "slam_prop", "sprint_blur", "sneak_grab_across"):
+        elif cam in ("rack_focus_prop_to_face", "overhead_pov") or str(b.get("action") or "") in ("sleep_in_bed", "slam_prop", "sprint_blur", "sneak_grab_across", "scroll_drop_on_face"):
             vantage = "vantage_side_action"
         else:
             vantage = "vantage_wide_establishing"
@@ -1035,9 +1051,25 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
             vocal_emo = "smug_casual"
 
         # Readable digital alarm clock progression on bedroom_morning beats
+        choreo_id_eff = str(b.get("choreography_id") or shots_payload.get("choreography_id") or "").strip()
+        allow_brawl_eff = (shots_payload.get("allow_dust_fight") is not False) and (shots_payload.get("allow_brawl_cloud") is not False) and (b.get("allow_dust_fight") is not False) and (b.get("allow_brawl_cloud") is not False) and (choreo_id_eff != "phone_drop_in_bed")
+        furn_parent_eff = str(b.get("furniture_parent") or shots_payload.get("furniture_parent") or "").strip()
+        if not furn_parent_eff:
+            if room == "bedroom_morning":
+                furn_parent_eff = "bed_nightstand"
+            elif room in ("dining_table", "coffee_shop", "kitchen_chaos", "office_cubicle", "cinema_booth", "bank_counter"):
+                furn_parent_eff = "dining_table"
+            elif room == "gym_floor":
+                furn_parent_eff = "gym_bench"
+            elif room == "front_door_porch":
+                furn_parent_eff = "front_porch"
+
         alarm_time = str(b.get("alarm_time") or "").strip()
         if not alarm_time and room == "bedroom_morning":
-            alarm_time = "8:52" if (phase in ("snap_cut_twist", "abrupt_chaos_twist", "staring_cu_punchline") or frac >= 0.45) else "7:00"
+            if choreo_id_eff == "phone_drop_in_bed":
+                alarm_time = "1:13" if (phase in ("snap_cut_twist", "abrupt_chaos_twist", "staring_cu_punchline") or frac >= 0.45) else "1:12"
+            else:
+                alarm_time = "8:52" if (phase in ("snap_cut_twist", "abrupt_chaos_twist", "staring_cu_punchline") or frac >= 0.45) else "7:00"
 
         # Populate 4-angle turn rig — NEVER flip midground dialogue character into back_ots away from partner!
         if cam in ("staring_cu_hold", "snap_reaction_cu"):
@@ -1067,6 +1099,13 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
         room_has_table = room in ("dining_table", "coffee_shop", "kitchen_chaos", "office_cubicle", "cinema_booth", "bank_counter")
         prop_anchor = "nightstand" if (room == "bedroom_morning" and b.get("prop") == "alarm_clock") else ("table" if room_has_table else ("hand_right" if act_low in ("carry_heavy_stack", "stuff_cheeks_smug") else "physics_arc"))
 
+        if not allow_brawl_eff and vfx == "brawl_dust_cloud":
+            vfx = "impact_stars"
+
+        b.pop("allow_brawl_cloud", None)
+        b["choreography_id"] = choreo_id_eff
+        b["furniture_parent"] = furn_parent_eff
+        b["allow_dust_fight"] = allow_brawl_eff
         b["rico_phase"] = phase
         b["rico_camera_mode"] = cam
         b["camera_mode"] = cam
