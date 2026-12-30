@@ -1,0 +1,332 @@
+{
+  "video_id": "dl-phone-face-drop",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "lang": "en",
+  "topic": "Dropping Your Phone on Your Face at Night",
+  "category": "daily_struggles",
+  "target_duration_sec": 22,
+  "created_at": "2026-12-30T08:47:21.348Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "sam_sarcastic",
+      "role": "Sleep-Deprived Everyman",
+      "wardrobe": "Backward cap and subtle hoodie collar",
+      "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink"
+    },
+    {
+      "cast_id": "maya_spouse",
+      "role": "Zero-Patience Partner",
+      "wardrobe": "Ponytail bow and crisp collar",
+      "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "beat_role": "silhouette_hook",
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "dev_chaotic_friend",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "smug",
+      "listener_mood": "side_eye",
+      "action_choreography": "sneak_tiptoe",
+      "camera_mode": "silhouette_enter",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": true,
+      "dead_silence_s": 0,
+      "room": "bedroom_morning",
+      "prop": "phone",
+      "exact_props": [
+        "phone",
+        "alarm_clock"
+      ],
+      "prop_state": null,
+      "title": "Dropping Your Phone on Your Face at Night",
+      "tagged_text": "[CAM:silhouette_enter] [SILHOUETTE:true] [MOOD:smug] Holding my phone over my face with one pinky is pure skill.",
+      "spoken_text": "Holding my phone over my face with one pinky is pure skill.",
+      "display_text": "Holding my phone over my face with one pinky is pure skill.",
+      "narration": "Holding my phone over my face with one pinky is pure skill.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "beat_role": "banter_escalation",
+      "speaker_id": "dev_chaotic_friend",
+      "listener_id": "sam_sarcastic",
+      "speaker": "dev_chaotic_friend",
+      "speaker_mood": "laugh_tears",
+      "listener_mood": "focused",
+      "action_choreography": "point_roast",
+      "camera_mode": "ots_speaker_r",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "bedroom_morning",
+      "prop": "phone",
+      "exact_props": [
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "Dropping Your Phone on Your Face at Night",
+      "tagged_text": "[CAM:ots_speaker_r] [ACTION:point_roast] [MOOD:laugh_tears] Bro, gravity is counting down to ruin your entire nose bridge.",
+      "spoken_text": "Bro, gravity is counting down to ruin your entire nose bridge.",
+      "display_text": "Bro, gravity is counting down to ruin your entire nose bridge.",
+      "narration": "Bro, gravity is counting down to ruin your entire nose bridge.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "laugh_tears",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "beat_role": "snap_cut_twist",
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "dev_chaotic_friend",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "shock",
+      "listener_mood": "evil_scheme",
+      "action_choreography": "jaw_drop_freeze",
+      "camera_mode": "snap_reaction_cu",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "bedroom_morning",
+      "prop": "phone",
+      "exact_props": [
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "Dropping Your Phone on Your Face at Night",
+      "tagged_text": "[CAM:snap_reaction_cu] [PAUSE:0.30] [MOOD:shock] Oh no—my pinky just clocked out!",
+      "spoken_text": "Oh no—my pinky just clocked out!",
+      "display_text": "Oh no—my pinky just clocked out!",
+      "narration": "Oh no—my pinky just clocked out!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "beat_role": "worms_eye_payoff",
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "dev_chaotic_friend",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "panic",
+      "listener_mood": "laugh_tears",
+      "action_choreography": "stagger_ragdoll",
+      "camera_mode": "worms_eye_twist",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "bedroom_morning",
+      "prop": "phone",
+      "exact_props": [
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "Dropping Your Phone on Your Face at Night",
+      "tagged_text": "[CAM:worms_eye_twist] [ACTION:stagger_ragdoll] [MOOD:panic] Instant concrete brick to the forehead! Still unlocked it!",
+      "spoken_text": "Instant concrete brick to the forehead! Still unlocked it!",
+      "display_text": "Instant concrete brick to the forehead! Still unlocked it!",
+      "narration": "Instant concrete brick to the forehead! Still unlocked it!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "stagger_ragdoll",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "beat_role": "staring_cu_punchline",
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "dev_chaotic_friend",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "blank_stare",
+      "listener_mood": "smug",
+      "action_choreography": "look_down_shock",
+      "camera_mode": "staring_cu_hold",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 1.8,
+      "room": "bedroom_morning",
+      "prop": "phone",
+      "exact_props": [
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "Dropping Your Phone on Your Face at Night",
+      "tagged_text": "",
+      "spoken_text": "",
+      "display_text": "",
+      "narration": "",
+      "inline_cues": [],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 1.8,
+      "lang": "en",
+      "voice_id": "am_michael"
+    }
+  ],
+  "originality": {
+    "video_id": "dl-phone-face-drop",
+    "originality_passed": true,
+    "max_prior_similarity": 0,
+    "most_similar_video_id": "",
+    "threshold": 0.3,
+    "compared_scripts": 38,
+    "banned_plot_hits": [],
+    "third_party_brand_hits": [],
+    "reasons": []
+  }
+}

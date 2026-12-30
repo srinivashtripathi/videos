@@ -1,0 +1,1161 @@
+{
+  "video_id": "dl-phone-face-drop",
+  "lang": "en",
+  "tts_backends_used": [
+    "kokoro"
+  ],
+  "whisper_model": "base.en",
+  "voice": "am_michael",
+  "voices_used": [
+    "am_adam",
+    "am_michael"
+  ],
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "prosody_path": "audio/dl-phone-face-drop/prosody.json",
+  "pause_windows": [
+    {
+      "scene_id": "scene_3",
+      "start_s": 7.792,
+      "end_s": 8.092,
+      "dur_s": 0.3
+    }
+  ],
+  "total_duration_sec": 15.939,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "sam_sarcastic",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-phone-face-drop/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 4.102,
+      "duration_sec": 4.102,
+      "narration": "Holding my phone over my face with one pinky is pure skill.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "O",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "E",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.19,
+          "end": 0.31
+        },
+        {
+          "viseme": "E",
+          "start": 0.31,
+          "end": 0.43
+        },
+        {
+          "viseme": "FV",
+          "start": 0.43,
+          "end": 0.515
+        },
+        {
+          "viseme": "O",
+          "start": 0.515,
+          "end": 0.6
+        },
+        {
+          "viseme": "L",
+          "start": 0.6,
+          "end": 0.685
+        },
+        {
+          "viseme": "E",
+          "start": 0.685,
+          "end": 0.77
+        },
+        {
+          "viseme": "O",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "viseme": "FV",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "viseme": "E",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "viseme": "L",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "viseme": "E",
+          "start": 1.09,
+          "end": 1.17
+        },
+        {
+          "viseme": "FV",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "viseme": "AI",
+          "start": 1.27,
+          "end": 1.37
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.47
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.47,
+          "end": 1.55
+        },
+        {
+          "viseme": "E",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "viseme": "L",
+          "start": 1.63,
+          "end": 1.71
+        },
+        {
+          "viseme": "O",
+          "start": 1.71,
+          "end": 1.777
+        },
+        {
+          "viseme": "L",
+          "start": 1.777,
+          "end": 1.843
+        },
+        {
+          "viseme": "E",
+          "start": 1.843,
+          "end": 1.91
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.91,
+          "end": 2.05
+        },
+        {
+          "viseme": "E",
+          "start": 2.05,
+          "end": 2.19
+        },
+        {
+          "viseme": "L",
+          "start": 2.19,
+          "end": 2.33
+        },
+        {
+          "viseme": "E",
+          "start": 2.33,
+          "end": 2.47
+        },
+        {
+          "viseme": "E",
+          "start": 2.47,
+          "end": 2.81
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.81,
+          "end": 2.86
+        },
+        {
+          "viseme": "U",
+          "start": 2.86,
+          "end": 2.91
+        },
+        {
+          "viseme": "L",
+          "start": 2.91,
+          "end": 2.96
+        },
+        {
+          "viseme": "E",
+          "start": 2.96,
+          "end": 3.01
+        },
+        {
+          "viseme": "E",
+          "start": 3.01,
+          "end": 3.26
+        },
+        {
+          "viseme": "L",
+          "start": 3.26,
+          "end": 3.51
+        }
+      ],
+      "segments": [
+        {
+          "text": "Holding my phone over my face with one pinky is pure skill.",
+          "start": 0.0,
+          "end": 3.56,
+          "global_start": 0.0,
+          "global_end": 3.56
+        }
+      ],
+      "words": [
+        {
+          "word": "Holding",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 0.0,
+          "global_end": 0.24
+        },
+        {
+          "word": "my",
+          "start": 0.24,
+          "end": 0.48,
+          "global_start": 0.24,
+          "global_end": 0.48
+        },
+        {
+          "word": "phone",
+          "start": 0.48,
+          "end": 0.82,
+          "global_start": 0.48,
+          "global_end": 0.82
+        },
+        {
+          "word": "over",
+          "start": 0.82,
+          "end": 1.06,
+          "global_start": 0.82,
+          "global_end": 1.06
+        },
+        {
+          "word": "my",
+          "start": 1.06,
+          "end": 1.22,
+          "global_start": 1.06,
+          "global_end": 1.22
+        },
+        {
+          "word": "face",
+          "start": 1.22,
+          "end": 1.52,
+          "global_start": 1.22,
+          "global_end": 1.52
+        },
+        {
+          "word": "with",
+          "start": 1.52,
+          "end": 1.76,
+          "global_start": 1.52,
+          "global_end": 1.76
+        },
+        {
+          "word": "one",
+          "start": 1.76,
+          "end": 1.96,
+          "global_start": 1.76,
+          "global_end": 1.96
+        },
+        {
+          "word": "pinky",
+          "start": 1.96,
+          "end": 2.52,
+          "global_start": 1.96,
+          "global_end": 2.52
+        },
+        {
+          "word": "is",
+          "start": 2.52,
+          "end": 2.86,
+          "global_start": 2.52,
+          "global_end": 2.86
+        },
+        {
+          "word": "pure",
+          "start": 2.86,
+          "end": 3.06,
+          "global_start": 2.86,
+          "global_end": 3.06
+        },
+        {
+          "word": "skill.",
+          "start": 3.06,
+          "end": 3.56,
+          "global_start": 3.06,
+          "global_end": 3.56
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "dev_chaotic_friend",
+      "voice": "am_adam",
+      "wav_path": "audio/dl-phone-face-drop/scene_2.wav",
+      "start_sec": 4.102,
+      "end_sec": 7.792,
+      "duration_sec": 3.69,
+      "narration": "Bro, gravity is counting down to ruin your entire nose bridge.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.102,
+          "global_frame": 98
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.102,
+          "global_frame": 98
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "laugh_tears",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.102,
+          "global_frame": 98
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "O",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.41,
+          "end": 0.446
+        },
+        {
+          "viseme": "AI",
+          "start": 0.446,
+          "end": 0.482
+        },
+        {
+          "viseme": "FV",
+          "start": 0.482,
+          "end": 0.518
+        },
+        {
+          "viseme": "E",
+          "start": 0.518,
+          "end": 0.554
+        },
+        {
+          "viseme": "L",
+          "start": 0.554,
+          "end": 0.59
+        },
+        {
+          "viseme": "E",
+          "start": 0.59,
+          "end": 0.89
+        },
+        {
+          "viseme": "U",
+          "start": 0.89,
+          "end": 0.945
+        },
+        {
+          "viseme": "L",
+          "start": 0.945,
+          "end": 1.0
+        },
+        {
+          "viseme": "E",
+          "start": 1.0,
+          "end": 1.055
+        },
+        {
+          "viseme": "L",
+          "start": 1.055,
+          "end": 1.11
+        },
+        {
+          "viseme": "L",
+          "start": 1.11,
+          "end": 1.223
+        },
+        {
+          "viseme": "U",
+          "start": 1.223,
+          "end": 1.337
+        },
+        {
+          "viseme": "L",
+          "start": 1.337,
+          "end": 1.45
+        },
+        {
+          "viseme": "L",
+          "start": 1.45,
+          "end": 1.55
+        },
+        {
+          "viseme": "O",
+          "start": 1.55,
+          "end": 1.65
+        },
+        {
+          "viseme": "L",
+          "start": 1.65,
+          "end": 1.695
+        },
+        {
+          "viseme": "U",
+          "start": 1.695,
+          "end": 1.74
+        },
+        {
+          "viseme": "E",
+          "start": 1.74,
+          "end": 1.785
+        },
+        {
+          "viseme": "L",
+          "start": 1.785,
+          "end": 1.83
+        },
+        {
+          "viseme": "E",
+          "start": 1.83,
+          "end": 1.91
+        },
+        {
+          "viseme": "U",
+          "start": 1.91,
+          "end": 1.99
+        },
+        {
+          "viseme": "L",
+          "start": 1.99,
+          "end": 2.07
+        },
+        {
+          "viseme": "E",
+          "start": 2.07,
+          "end": 2.11
+        },
+        {
+          "viseme": "L",
+          "start": 2.11,
+          "end": 2.15
+        },
+        {
+          "viseme": "E",
+          "start": 2.15,
+          "end": 2.19
+        },
+        {
+          "viseme": "L",
+          "start": 2.19,
+          "end": 2.23
+        },
+        {
+          "viseme": "E",
+          "start": 2.23,
+          "end": 2.27
+        },
+        {
+          "viseme": "L",
+          "start": 2.27,
+          "end": 2.41
+        },
+        {
+          "viseme": "O",
+          "start": 2.41,
+          "end": 2.55
+        },
+        {
+          "viseme": "E",
+          "start": 2.55,
+          "end": 2.69
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.69,
+          "end": 2.766
+        },
+        {
+          "viseme": "L",
+          "start": 2.766,
+          "end": 2.842
+        },
+        {
+          "viseme": "E",
+          "start": 2.842,
+          "end": 2.918
+        },
+        {
+          "viseme": "L",
+          "start": 2.918,
+          "end": 2.994
+        },
+        {
+          "viseme": "E",
+          "start": 2.994,
+          "end": 3.07
+        }
+      ],
+      "segments": [
+        {
+          "text": "Bro, gravity is counting down to ruin your entire nose bridge.",
+          "start": 0.0,
+          "end": 3.12,
+          "global_start": 4.102,
+          "global_end": 7.222
+        }
+      ],
+      "words": [
+        {
+          "word": "Bro,",
+          "start": 0.0,
+          "end": 0.18,
+          "global_start": 4.102,
+          "global_end": 4.282
+        },
+        {
+          "word": "gravity",
+          "start": 0.46,
+          "end": 0.64,
+          "global_start": 4.562,
+          "global_end": 4.742
+        },
+        {
+          "word": "is",
+          "start": 0.64,
+          "end": 0.94,
+          "global_start": 4.742,
+          "global_end": 5.042
+        },
+        {
+          "word": "counting",
+          "start": 0.94,
+          "end": 1.16,
+          "global_start": 5.042,
+          "global_end": 5.262
+        },
+        {
+          "word": "down",
+          "start": 1.16,
+          "end": 1.5,
+          "global_start": 5.262,
+          "global_end": 5.602
+        },
+        {
+          "word": "to",
+          "start": 1.5,
+          "end": 1.7,
+          "global_start": 5.602,
+          "global_end": 5.802
+        },
+        {
+          "word": "ruin",
+          "start": 1.7,
+          "end": 1.88,
+          "global_start": 5.802,
+          "global_end": 5.982
+        },
+        {
+          "word": "your",
+          "start": 1.88,
+          "end": 2.12,
+          "global_start": 5.982,
+          "global_end": 6.222
+        },
+        {
+          "word": "entire",
+          "start": 2.12,
+          "end": 2.32,
+          "global_start": 6.222,
+          "global_end": 6.422
+        },
+        {
+          "word": "nose",
+          "start": 2.32,
+          "end": 2.74,
+          "global_start": 6.422,
+          "global_end": 6.842
+        },
+        {
+          "word": "bridge.",
+          "start": 2.74,
+          "end": 3.12,
+          "global_start": 6.842,
+          "global_end": 7.222
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "sam_sarcastic",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-phone-face-drop/scene_3.wav",
+      "start_sec": 7.792,
+      "end_sec": 10.336,
+      "duration_sec": 2.544,
+      "narration": "Oh no\u2014my pinky just clocked out!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.792,
+          "global_frame": 187
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.792,
+          "global_frame": 187
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.792,
+          "global_frame": 187
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "O",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "viseme": "L",
+          "start": 0.17,
+          "end": 0.27
+        },
+        {
+          "viseme": "O",
+          "start": 0.27,
+          "end": 0.37
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.61,
+          "end": 0.64
+        },
+        {
+          "viseme": "E",
+          "start": 0.64,
+          "end": 0.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.67,
+          "end": 0.77
+        },
+        {
+          "viseme": "E",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "viseme": "L",
+          "start": 0.87,
+          "end": 0.97
+        },
+        {
+          "viseme": "E",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "viseme": "U",
+          "start": 1.07,
+          "end": 1.17
+        },
+        {
+          "viseme": "L",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "viseme": "L",
+          "start": 1.27,
+          "end": 1.375
+        },
+        {
+          "viseme": "O",
+          "start": 1.375,
+          "end": 1.48
+        },
+        {
+          "viseme": "E",
+          "start": 1.48,
+          "end": 1.585
+        },
+        {
+          "viseme": "L",
+          "start": 1.585,
+          "end": 1.69
+        },
+        {
+          "viseme": "U",
+          "start": 1.69,
+          "end": 1.8
+        },
+        {
+          "viseme": "L",
+          "start": 1.8,
+          "end": 1.91
+        }
+      ],
+      "segments": [
+        {
+          "text": "Oh no, my pinky just clocked out.",
+          "start": 0.0,
+          "end": 1.96,
+          "global_start": 7.792,
+          "global_end": 9.752
+        }
+      ],
+      "words": [
+        {
+          "word": "Oh",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 7.792,
+          "global_end": 8.012
+        },
+        {
+          "word": "no,",
+          "start": 0.22,
+          "end": 0.42,
+          "global_start": 8.012,
+          "global_end": 8.212
+        },
+        {
+          "word": "my",
+          "start": 0.66,
+          "end": 0.72,
+          "global_start": 8.452,
+          "global_end": 8.512
+        },
+        {
+          "word": "pinky",
+          "start": 0.72,
+          "end": 1.12,
+          "global_start": 8.512,
+          "global_end": 8.912
+        },
+        {
+          "word": "just",
+          "start": 1.12,
+          "end": 1.32,
+          "global_start": 8.912,
+          "global_end": 9.112
+        },
+        {
+          "word": "clocked",
+          "start": 1.32,
+          "end": 1.74,
+          "global_start": 9.112,
+          "global_end": 9.532
+        },
+        {
+          "word": "out.",
+          "start": 1.74,
+          "end": 1.96,
+          "global_start": 9.532,
+          "global_end": 9.752
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "sam_sarcastic",
+      "voice": "am_michael",
+      "wav_path": "audio/dl-phone-face-drop/scene_4.wav",
+      "start_sec": 10.336,
+      "end_sec": 14.139,
+      "duration_sec": 3.803,
+      "narration": "Instant concrete brick to the forehead! Still unlocked it!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.336,
+          "global_frame": 248
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "stagger_ragdoll",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.336,
+          "global_frame": 248
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.336,
+          "global_frame": 248
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "L",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "viseme": "AI",
+          "start": 0.11,
+          "end": 0.19
+        },
+        {
+          "viseme": "L",
+          "start": 0.19,
+          "end": 0.27
+        },
+        {
+          "viseme": "O",
+          "start": 0.27,
+          "end": 0.342
+        },
+        {
+          "viseme": "L",
+          "start": 0.342,
+          "end": 0.414
+        },
+        {
+          "viseme": "E",
+          "start": 0.414,
+          "end": 0.486
+        },
+        {
+          "viseme": "L",
+          "start": 0.486,
+          "end": 0.558
+        },
+        {
+          "viseme": "E",
+          "start": 0.558,
+          "end": 0.63
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.63,
+          "end": 0.803
+        },
+        {
+          "viseme": "L",
+          "start": 0.803,
+          "end": 0.977
+        },
+        {
+          "viseme": "E",
+          "start": 0.977,
+          "end": 1.15
+        },
+        {
+          "viseme": "L",
+          "start": 1.15,
+          "end": 1.24
+        },
+        {
+          "viseme": "O",
+          "start": 1.24,
+          "end": 1.33
+        },
+        {
+          "viseme": "L",
+          "start": 1.33,
+          "end": 1.37
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.41
+        },
+        {
+          "viseme": "FV",
+          "start": 1.41,
+          "end": 1.466
+        },
+        {
+          "viseme": "O",
+          "start": 1.466,
+          "end": 1.522
+        },
+        {
+          "viseme": "L",
+          "start": 1.522,
+          "end": 1.578
+        },
+        {
+          "viseme": "E",
+          "start": 1.578,
+          "end": 1.634
+        },
+        {
+          "viseme": "L",
+          "start": 1.634,
+          "end": 1.69
+        },
+        {
+          "viseme": "L",
+          "start": 2.33,
+          "end": 2.397
+        },
+        {
+          "viseme": "E",
+          "start": 2.397,
+          "end": 2.463
+        },
+        {
+          "viseme": "L",
+          "start": 2.463,
+          "end": 2.53
+        },
+        {
+          "viseme": "U",
+          "start": 2.53,
+          "end": 2.598
+        },
+        {
+          "viseme": "L",
+          "start": 2.598,
+          "end": 2.666
+        },
+        {
+          "viseme": "O",
+          "start": 2.666,
+          "end": 2.734
+        },
+        {
+          "viseme": "E",
+          "start": 2.734,
+          "end": 2.802
+        },
+        {
+          "viseme": "L",
+          "start": 2.802,
+          "end": 2.87
+        },
+        {
+          "viseme": "E",
+          "start": 2.87,
+          "end": 3.08
+        },
+        {
+          "viseme": "L",
+          "start": 3.08,
+          "end": 3.29
+        }
+      ],
+      "segments": [
+        {
+          "text": "Instant concrete brick to the forehead, still unlocked it.",
+          "start": 0.0,
+          "end": 3.34,
+          "global_start": 10.336,
+          "global_end": 13.676
+        }
+      ],
+      "words": [
+        {
+          "word": "Instant",
+          "start": 0.0,
+          "end": 0.32,
+          "global_start": 10.336,
+          "global_end": 10.656
+        },
+        {
+          "word": "concrete",
+          "start": 0.32,
+          "end": 0.68,
+          "global_start": 10.656,
+          "global_end": 11.016
+        },
+        {
+          "word": "brick",
+          "start": 0.68,
+          "end": 1.2,
+          "global_start": 11.016,
+          "global_end": 11.536
+        },
+        {
+          "word": "to",
+          "start": 1.2,
+          "end": 1.38,
+          "global_start": 11.536,
+          "global_end": 11.716
+        },
+        {
+          "word": "the",
+          "start": 1.38,
+          "end": 1.46,
+          "global_start": 11.716,
+          "global_end": 11.796
+        },
+        {
+          "word": "forehead,",
+          "start": 1.46,
+          "end": 1.74,
+          "global_start": 11.796,
+          "global_end": 12.076
+        },
+        {
+          "word": "still",
+          "start": 2.38,
+          "end": 2.58,
+          "global_start": 12.716,
+          "global_end": 12.916
+        },
+        {
+          "word": "unlocked",
+          "start": 2.58,
+          "end": 2.92,
+          "global_start": 12.916,
+          "global_end": 13.256
+        },
+        {
+          "word": "it.",
+          "start": 2.92,
+          "end": 3.34,
+          "global_start": 13.256,
+          "global_end": 13.676
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "lang": "en",
+      "tts_backend": "silence",
+      "speaker": "sam_sarcastic",
+      "voice": "silence",
+      "wav_path": "audio/dl-phone-face-drop/scene_5.wav",
+      "start_sec": 14.139,
+      "end_sec": 15.939,
+      "duration_sec": 1.8,
+      "narration": "",
+      "inline_cues": [],
+      "visemes": [],
+      "segments": [],
+      "words": []
+    }
+  ]
+}

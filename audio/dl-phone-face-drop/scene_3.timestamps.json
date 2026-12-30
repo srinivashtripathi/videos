@@ -1,0 +1,182 @@
+{
+  "video_id": "dl-phone-face-drop",
+  "scene_id": "scene_3",
+  "scene_number": 3,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "voice": "am_michael",
+  "speed": 1.02,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-phone-face-drop/scene_3.wav",
+  "start_sec": 7.792,
+  "end_sec": 10.336,
+  "duration_sec": 2.544,
+  "narration": "Oh no\u2014my pinky just clocked out!",
+  "tagged_text": "[CAM:snap_reaction_cu] [PAUSE:0.30] [MOOD:shock] Oh no\u2014my pinky just clocked out!",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "snap_reaction_cu",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 7.792,
+      "global_frame": 187
+    },
+    {
+      "cue_type": "PAUSE",
+      "value": "0.30",
+      "char_offset": 0,
+      "pause_sec": 0.3,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 7.792,
+      "global_frame": 187
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "shock",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 7.792,
+      "global_frame": 187
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "O",
+      "start": 0.0,
+      "end": 0.17
+    },
+    {
+      "viseme": "L",
+      "start": 0.17,
+      "end": 0.27
+    },
+    {
+      "viseme": "O",
+      "start": 0.27,
+      "end": 0.37
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.61,
+      "end": 0.64
+    },
+    {
+      "viseme": "E",
+      "start": 0.64,
+      "end": 0.67
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.67,
+      "end": 0.77
+    },
+    {
+      "viseme": "E",
+      "start": 0.77,
+      "end": 0.87
+    },
+    {
+      "viseme": "L",
+      "start": 0.87,
+      "end": 0.97
+    },
+    {
+      "viseme": "E",
+      "start": 0.97,
+      "end": 1.07
+    },
+    {
+      "viseme": "U",
+      "start": 1.07,
+      "end": 1.17
+    },
+    {
+      "viseme": "L",
+      "start": 1.17,
+      "end": 1.27
+    },
+    {
+      "viseme": "L",
+      "start": 1.27,
+      "end": 1.375
+    },
+    {
+      "viseme": "O",
+      "start": 1.375,
+      "end": 1.48
+    },
+    {
+      "viseme": "E",
+      "start": 1.48,
+      "end": 1.585
+    },
+    {
+      "viseme": "L",
+      "start": 1.585,
+      "end": 1.69
+    },
+    {
+      "viseme": "U",
+      "start": 1.69,
+      "end": 1.8
+    },
+    {
+      "viseme": "L",
+      "start": 1.8,
+      "end": 1.91
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Oh no, my pinky just clocked out.",
+      "start": 0.0,
+      "end": 1.96
+    }
+  ],
+  "words": [
+    {
+      "word": "Oh",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "no,",
+      "start": 0.22,
+      "end": 0.42
+    },
+    {
+      "word": "my",
+      "start": 0.66,
+      "end": 0.72
+    },
+    {
+      "word": "pinky",
+      "start": 0.72,
+      "end": 1.12
+    },
+    {
+      "word": "just",
+      "start": 1.12,
+      "end": 1.32
+    },
+    {
+      "word": "clocked",
+      "start": 1.32,
+      "end": 1.74
+    },
+    {
+      "word": "out.",
+      "start": 1.74,
+      "end": 1.96
+    }
+  ]
+}

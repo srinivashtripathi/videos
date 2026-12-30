@@ -1,0 +1,2125 @@
+{
+  "video_id": "dl-phone-face-drop",
+  "niche_pack": "daily_life_comedy",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/dl-phone-face-drop/skill_plan.json",
+  "prosody_path": "audio/dl-phone-face-drop/prosody.json",
+  "cutaway_count": 0,
+  "continuity_validated": true,
+  "continuity_fixes": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Holding my phone over my face with one pinky is pure skill",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 4.102,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "DROPPING YOUR PHONE",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "O",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "E",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.13,
+          "end": 0.19
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.19,
+          "end": 0.31
+        },
+        {
+          "viseme": "E",
+          "start": 0.31,
+          "end": 0.43
+        },
+        {
+          "viseme": "FV",
+          "start": 0.43,
+          "end": 0.515
+        },
+        {
+          "viseme": "O",
+          "start": 0.515,
+          "end": 0.6
+        },
+        {
+          "viseme": "L",
+          "start": 0.6,
+          "end": 0.685
+        },
+        {
+          "viseme": "E",
+          "start": 0.685,
+          "end": 0.77
+        },
+        {
+          "viseme": "O",
+          "start": 0.77,
+          "end": 0.83
+        },
+        {
+          "viseme": "FV",
+          "start": 0.83,
+          "end": 0.89
+        },
+        {
+          "viseme": "E",
+          "start": 0.89,
+          "end": 0.95
+        },
+        {
+          "viseme": "L",
+          "start": 0.95,
+          "end": 1.01
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.01,
+          "end": 1.09
+        },
+        {
+          "viseme": "E",
+          "start": 1.09,
+          "end": 1.17
+        },
+        {
+          "viseme": "FV",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "viseme": "AI",
+          "start": 1.27,
+          "end": 1.37
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.47
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.47,
+          "end": 1.55
+        },
+        {
+          "viseme": "E",
+          "start": 1.55,
+          "end": 1.63
+        },
+        {
+          "viseme": "L",
+          "start": 1.63,
+          "end": 1.71
+        },
+        {
+          "viseme": "O",
+          "start": 1.71,
+          "end": 1.777
+        },
+        {
+          "viseme": "L",
+          "start": 1.777,
+          "end": 1.843
+        },
+        {
+          "viseme": "E",
+          "start": 1.843,
+          "end": 1.91
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.91,
+          "end": 2.05
+        },
+        {
+          "viseme": "E",
+          "start": 2.05,
+          "end": 2.19
+        },
+        {
+          "viseme": "L",
+          "start": 2.19,
+          "end": 2.33
+        },
+        {
+          "viseme": "E",
+          "start": 2.33,
+          "end": 2.47
+        },
+        {
+          "viseme": "E",
+          "start": 2.47,
+          "end": 2.81
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.81,
+          "end": 2.86
+        },
+        {
+          "viseme": "U",
+          "start": 2.86,
+          "end": 2.91
+        },
+        {
+          "viseme": "L",
+          "start": 2.91,
+          "end": 2.96
+        },
+        {
+          "viseme": "E",
+          "start": 2.96,
+          "end": 3.01
+        },
+        {
+          "viseme": "E",
+          "start": 3.01,
+          "end": 3.26
+        },
+        {
+          "viseme": "L",
+          "start": 3.26,
+          "end": 3.51
+        }
+      ],
+      "prosody_ref": "audio/dl-phone-face-drop/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone",
+          "alarm_clock"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "silhouette_hook",
+            "line_text": "Holding my phone over",
+            "display_text": "Holding my phone over my face with one pinky is pure skill.",
+            "start_frac": 0.0,
+            "end_frac": 0.298,
+            "duration_sec": 1.222,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone",
+              "alarm_clock"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "7:00",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone",
+              "alarm_clock"
+            ],
+            "action": "sneak_tiptoe",
+            "action_choreography": "sneak_tiptoe",
+            "mood_left": "smug",
+            "mood_right": "side_eye",
+            "speaker_mood": "smug",
+            "listener_mood": "side_eye",
+            "camera_mode": "wide_tiny_stage",
+            "camera_vantage": "vantage_wide_establishing",
+            "vocal_emotion": "sarcastic_deadpan",
+            "alarm_time": "7:00",
+            "explicit_camera_mode": "silhouette_enter",
+            "silhouette": true,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "none",
+            "has_second_char": false,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "HOLDING MY PHONE",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "calm_setup",
+            "rico_camera_mode": "wide_tiny_stage",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "silhouette_hook",
+            "line_text": "my face with one",
+            "display_text": "my face with one",
+            "start_frac": 0.298,
+            "end_frac": 0.551,
+            "duration_sec": 1.038,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "alarm_clock",
+            "exact_props": [
+              "phone",
+              "alarm_clock"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "7:00",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone",
+              "alarm_clock"
+            ],
+            "action": "sneak_tiptoe",
+            "action_choreography": "sneak_tiptoe",
+            "mood_left": "smug",
+            "mood_right": "side_eye",
+            "speaker_mood": "smug",
+            "listener_mood": "side_eye",
+            "camera_mode": "rack_focus_prop_to_face",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "sarcastic_deadpan",
+            "alarm_time": "7:00",
+            "explicit_camera_mode": "silhouette_enter",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "MY FACE",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "rack_focus_prop_to_face",
+            "view_angle": "side_profile",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "nightstand",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "silhouette_hook",
+            "line_text": "pinky is pure skill.",
+            "display_text": "pinky is pure skill.",
+            "start_frac": 0.551,
+            "end_frac": 1.0,
+            "duration_sec": 1.842,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone",
+              "alarm_clock"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "7:00",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone",
+              "alarm_clock"
+            ],
+            "action": "sneak_tiptoe",
+            "action_choreography": "sneak_tiptoe",
+            "mood_left": "confused",
+            "mood_right": "side_eye",
+            "speaker_mood": "confused",
+            "listener_mood": "side_eye",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "7:00",
+            "explicit_camera_mode": "silhouette_enter",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "PINKY IS PURE",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "confused_squint",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Holding my phone over my face with one pinky is pure skill. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Holding my phone over my face with one pinky is pure skill. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "dev_chaotic_friend",
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Bro, gravity is counting down to ruin your entire nose bridge",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 3.69,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "DROPPING YOUR PHONE",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.102,
+          "global_frame": 98
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.102,
+          "global_frame": 98
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "laugh_tears",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.102,
+          "global_frame": 98
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "O",
+          "start": 0.07,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.41,
+          "end": 0.446
+        },
+        {
+          "viseme": "AI",
+          "start": 0.446,
+          "end": 0.482
+        },
+        {
+          "viseme": "FV",
+          "start": 0.482,
+          "end": 0.518
+        },
+        {
+          "viseme": "E",
+          "start": 0.518,
+          "end": 0.554
+        },
+        {
+          "viseme": "L",
+          "start": 0.554,
+          "end": 0.59
+        },
+        {
+          "viseme": "E",
+          "start": 0.59,
+          "end": 0.89
+        },
+        {
+          "viseme": "U",
+          "start": 0.89,
+          "end": 0.945
+        },
+        {
+          "viseme": "L",
+          "start": 0.945,
+          "end": 1.0
+        },
+        {
+          "viseme": "E",
+          "start": 1.0,
+          "end": 1.055
+        },
+        {
+          "viseme": "L",
+          "start": 1.055,
+          "end": 1.11
+        },
+        {
+          "viseme": "L",
+          "start": 1.11,
+          "end": 1.223
+        },
+        {
+          "viseme": "U",
+          "start": 1.223,
+          "end": 1.337
+        },
+        {
+          "viseme": "L",
+          "start": 1.337,
+          "end": 1.45
+        },
+        {
+          "viseme": "L",
+          "start": 1.45,
+          "end": 1.55
+        },
+        {
+          "viseme": "O",
+          "start": 1.55,
+          "end": 1.65
+        },
+        {
+          "viseme": "L",
+          "start": 1.65,
+          "end": 1.695
+        },
+        {
+          "viseme": "U",
+          "start": 1.695,
+          "end": 1.74
+        },
+        {
+          "viseme": "E",
+          "start": 1.74,
+          "end": 1.785
+        },
+        {
+          "viseme": "L",
+          "start": 1.785,
+          "end": 1.83
+        },
+        {
+          "viseme": "E",
+          "start": 1.83,
+          "end": 1.91
+        },
+        {
+          "viseme": "U",
+          "start": 1.91,
+          "end": 1.99
+        },
+        {
+          "viseme": "L",
+          "start": 1.99,
+          "end": 2.07
+        },
+        {
+          "viseme": "E",
+          "start": 2.07,
+          "end": 2.11
+        },
+        {
+          "viseme": "L",
+          "start": 2.11,
+          "end": 2.15
+        },
+        {
+          "viseme": "E",
+          "start": 2.15,
+          "end": 2.19
+        },
+        {
+          "viseme": "L",
+          "start": 2.19,
+          "end": 2.23
+        },
+        {
+          "viseme": "E",
+          "start": 2.23,
+          "end": 2.27
+        },
+        {
+          "viseme": "L",
+          "start": 2.27,
+          "end": 2.41
+        },
+        {
+          "viseme": "O",
+          "start": 2.41,
+          "end": 2.55
+        },
+        {
+          "viseme": "E",
+          "start": 2.55,
+          "end": 2.69
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.69,
+          "end": 2.766
+        },
+        {
+          "viseme": "L",
+          "start": 2.766,
+          "end": 2.842
+        },
+        {
+          "viseme": "E",
+          "start": 2.842,
+          "end": 2.918
+        },
+        {
+          "viseme": "L",
+          "start": 2.918,
+          "end": 2.994
+        },
+        {
+          "viseme": "E",
+          "start": 2.994,
+          "end": 3.07
+        }
+      ],
+      "prosody_ref": "audio/dl-phone-face-drop/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "Bro, gravity is counting",
+            "display_text": "Bro, gravity is counting down to ruin your entire nose bridge.",
+            "start_frac": 0.0,
+            "end_frac": 0.372,
+            "duration_sec": 1.373,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "7:00",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "focused",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "7:00",
+            "explicit_camera_mode": "ots_speaker_r",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "whoosh_smear",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "dev_chaotic_friend",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "BRO GRAVITY IS",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "crescent_smear",
+            "smear_duration_frames": 3,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "down to ruin your",
+            "display_text": "down to ruin your",
+            "start_frac": 0.372,
+            "end_frac": 0.679,
+            "duration_sec": 1.133,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "7:00",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "focused",
+            "mood_right": "confused",
+            "speaker_mood": "confused",
+            "listener_mood": "focused",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "7:00",
+            "explicit_camera_mode": "ots_speaker_r",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "dev_chaotic_friend",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "DOWN RUIN",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "confused_squint",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "entire nose bridge.",
+            "display_text": "entire nose bridge.",
+            "start_frac": 0.679,
+            "end_frac": 1.0,
+            "duration_sec": 1.184,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "8:52",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "focused",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "focused",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "8:52",
+            "explicit_camera_mode": "ots_speaker_r",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "dev_chaotic_friend",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "ENTIRE NOSE BRIDGE",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "neutral_deadpan",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Bro, gravity is counting down to ruin your entire nose bridge. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Bro, gravity is counting down to ruin your entire nose bridge. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Oh no\u2014my pinky just clocked out!",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 2.544,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "DROPPING YOUR PHONE",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.792,
+          "global_frame": 187
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.792,
+          "global_frame": 187
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.792,
+          "global_frame": 187
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "O",
+          "start": 0.0,
+          "end": 0.17
+        },
+        {
+          "viseme": "L",
+          "start": 0.17,
+          "end": 0.27
+        },
+        {
+          "viseme": "O",
+          "start": 0.27,
+          "end": 0.37
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.61,
+          "end": 0.64
+        },
+        {
+          "viseme": "E",
+          "start": 0.64,
+          "end": 0.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.67,
+          "end": 0.77
+        },
+        {
+          "viseme": "E",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "viseme": "L",
+          "start": 0.87,
+          "end": 0.97
+        },
+        {
+          "viseme": "E",
+          "start": 0.97,
+          "end": 1.07
+        },
+        {
+          "viseme": "U",
+          "start": 1.07,
+          "end": 1.17
+        },
+        {
+          "viseme": "L",
+          "start": 1.17,
+          "end": 1.27
+        },
+        {
+          "viseme": "L",
+          "start": 1.27,
+          "end": 1.375
+        },
+        {
+          "viseme": "O",
+          "start": 1.375,
+          "end": 1.48
+        },
+        {
+          "viseme": "E",
+          "start": 1.48,
+          "end": 1.585
+        },
+        {
+          "viseme": "L",
+          "start": 1.585,
+          "end": 1.69
+        },
+        {
+          "viseme": "U",
+          "start": 1.69,
+          "end": 1.8
+        },
+        {
+          "viseme": "L",
+          "start": 1.8,
+          "end": 1.91
+        }
+      ],
+      "prosody_ref": "audio/dl-phone-face-drop/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "snap_cut_twist",
+            "line_text": "Oh no\u2014my pinky just clocked out!",
+            "display_text": "Oh no\u2014my pinky just clocked out!",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 2.544,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "8:52",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "jaw_drop_freeze",
+            "action_choreography": "jaw_drop_freeze",
+            "mood_left": "shock",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "shock",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "8:52",
+            "explicit_camera_mode": "snap_reaction_cu",
+            "silhouette": false,
+            "pause_after_sec": 0.3,
+            "dead_silence_s": 0.3,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "gasp_shock",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "OH NO MY",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Oh no\u2014my pinky just clocked out!. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Oh no\u2014my pinky just clocked out!. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Instant concrete brick to the forehead! Still unlocked it!",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 3.803,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "DROPPING YOUR PHONE",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.336,
+          "global_frame": 248
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "stagger_ragdoll",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.336,
+          "global_frame": 248
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.336,
+          "global_frame": 248
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "L",
+          "start": 0.03,
+          "end": 0.11
+        },
+        {
+          "viseme": "AI",
+          "start": 0.11,
+          "end": 0.19
+        },
+        {
+          "viseme": "L",
+          "start": 0.19,
+          "end": 0.27
+        },
+        {
+          "viseme": "O",
+          "start": 0.27,
+          "end": 0.342
+        },
+        {
+          "viseme": "L",
+          "start": 0.342,
+          "end": 0.414
+        },
+        {
+          "viseme": "E",
+          "start": 0.414,
+          "end": 0.486
+        },
+        {
+          "viseme": "L",
+          "start": 0.486,
+          "end": 0.558
+        },
+        {
+          "viseme": "E",
+          "start": 0.558,
+          "end": 0.63
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.63,
+          "end": 0.803
+        },
+        {
+          "viseme": "L",
+          "start": 0.803,
+          "end": 0.977
+        },
+        {
+          "viseme": "E",
+          "start": 0.977,
+          "end": 1.15
+        },
+        {
+          "viseme": "L",
+          "start": 1.15,
+          "end": 1.24
+        },
+        {
+          "viseme": "O",
+          "start": 1.24,
+          "end": 1.33
+        },
+        {
+          "viseme": "L",
+          "start": 1.33,
+          "end": 1.37
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.41
+        },
+        {
+          "viseme": "FV",
+          "start": 1.41,
+          "end": 1.466
+        },
+        {
+          "viseme": "O",
+          "start": 1.466,
+          "end": 1.522
+        },
+        {
+          "viseme": "L",
+          "start": 1.522,
+          "end": 1.578
+        },
+        {
+          "viseme": "E",
+          "start": 1.578,
+          "end": 1.634
+        },
+        {
+          "viseme": "L",
+          "start": 1.634,
+          "end": 1.69
+        },
+        {
+          "viseme": "L",
+          "start": 2.33,
+          "end": 2.397
+        },
+        {
+          "viseme": "E",
+          "start": 2.397,
+          "end": 2.463
+        },
+        {
+          "viseme": "L",
+          "start": 2.463,
+          "end": 2.53
+        },
+        {
+          "viseme": "U",
+          "start": 2.53,
+          "end": 2.598
+        },
+        {
+          "viseme": "L",
+          "start": 2.598,
+          "end": 2.666
+        },
+        {
+          "viseme": "O",
+          "start": 2.666,
+          "end": 2.734
+        },
+        {
+          "viseme": "E",
+          "start": 2.734,
+          "end": 2.802
+        },
+        {
+          "viseme": "L",
+          "start": 2.802,
+          "end": 2.87
+        },
+        {
+          "viseme": "E",
+          "start": 2.87,
+          "end": 3.08
+        },
+        {
+          "viseme": "L",
+          "start": 3.08,
+          "end": 3.29
+        }
+      ],
+      "prosody_ref": "audio/dl-phone-face-drop/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "Instant concrete brick",
+            "display_text": "Instant concrete brick to the forehead! Still unlocked it!",
+            "start_frac": 0.0,
+            "end_frac": 0.359,
+            "duration_sec": 1.365,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "8:52",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stagger_ragdoll",
+            "action_choreography": "stagger_ragdoll",
+            "mood_left": "panic",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "panic",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "worms_eye_looming",
+            "camera_vantage": "vantage_low_prop_worms_eye",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "8:52",
+            "explicit_camera_mode": "worms_eye_twist",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "cartoon_brawl",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "INSTANT CONCRETE BRICK",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "worms_eye_looming",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "collapsed_limb_pile",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "brawl_dust_cloud",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "to the forehead!",
+            "display_text": "to the forehead!",
+            "start_frac": 0.359,
+            "end_frac": 0.521,
+            "duration_sec": 0.616,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "8:52",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stagger_ragdoll",
+            "action_choreography": "stagger_ragdoll",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "shock",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "staring_cu_hold",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "8:52",
+            "explicit_camera_mode": "worms_eye_twist",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "cartoon_brawl",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "FOREHEAD!",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "staring_cu_hold",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "collapsed_limb_pile",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "brawl_dust_cloud",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "Still unlocked it!",
+            "display_text": "Still unlocked it!",
+            "start_frac": 0.713,
+            "end_frac": 1.0,
+            "duration_sec": 1.091,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "8:52",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stagger_ragdoll",
+            "action_choreography": "stagger_ragdoll",
+            "mood_left": "panic",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "panic",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "worms_eye_looming",
+            "camera_vantage": "vantage_low_prop_worms_eye",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "8:52",
+            "explicit_camera_mode": "worms_eye_twist",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "daily_struggles",
+            "sfx": "cartoon_brawl",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "STILL UNLOCKED IT!",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "worms_eye_looming",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "collapsed_limb_pile",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "brawl_dust_cloud",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Instant concrete brick to the forehead! Still unlocked it!. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK \u2014 Instant concrete brick to the forehead! Still unlocked it!. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 1.8,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "DROPPING YOUR PHONE",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [],
+      "prosody_ref": "audio/dl-phone-face-drop/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "bedroom_morning",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 4,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "staring_cu_punchline",
+            "line_text": "",
+            "display_text": "",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 1.8,
+            "room": "bedroom_morning",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": {
+              "alarm_clock": {
+                "displayTime": "8:52",
+                "anchor": "nightstand"
+              }
+            },
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "look_down_shock",
+            "action_choreography": "look_down_shock",
+            "mood_left": "blank_stare",
+            "mood_right": "smug",
+            "speaker_mood": "blank_stare",
+            "listener_mood": "smug",
+            "camera_mode": "staring_cu_hold",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "8:52",
+            "explicit_camera_mode": "staring_cu_hold",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 1.8,
+            "is_silent_beat": true,
+            "category": "daily_struggles",
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "dev_chaotic_friend",
+            "gaze_target": "other_speaker",
+            "speech_text": "",
+            "reaction_tag": "BONK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "hoodie_collar"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#f59e0b",
+            "left_tie": null,
+            "right_tie": "#f59e0b",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "staring_cu_punchline",
+            "rico_camera_mode": "staring_cu_hold",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "staring_soul",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "interior_olive",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Dropping Your Phone on Your Face at Night \u2014 REALITY CHECK. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ],
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "allow_fullscreen_explainer_cutaways": false,
+  "palette": "interior_olive",
+  "ambience_type": "morning_birds"
+}

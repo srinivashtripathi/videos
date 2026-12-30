@@ -1,0 +1,262 @@
+{
+  "video_id": "dl-phone-face-drop",
+  "scene_id": "scene_4",
+  "scene_number": 4,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "voice": "am_michael",
+  "speed": 1.02,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-phone-face-drop/scene_4.wav",
+  "start_sec": 10.336,
+  "end_sec": 14.139,
+  "duration_sec": 3.803,
+  "narration": "Instant concrete brick to the forehead! Still unlocked it!",
+  "tagged_text": "[CAM:worms_eye_twist] [ACTION:stagger_ragdoll] [MOOD:panic] Instant concrete brick to the forehead! Still unlocked it!",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "worms_eye_twist",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 10.336,
+      "global_frame": 248
+    },
+    {
+      "cue_type": "ACTION",
+      "value": "stagger_ragdoll",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 10.336,
+      "global_frame": 248
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "panic",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 10.336,
+      "global_frame": 248
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.03
+    },
+    {
+      "viseme": "L",
+      "start": 0.03,
+      "end": 0.11
+    },
+    {
+      "viseme": "AI",
+      "start": 0.11,
+      "end": 0.19
+    },
+    {
+      "viseme": "L",
+      "start": 0.19,
+      "end": 0.27
+    },
+    {
+      "viseme": "O",
+      "start": 0.27,
+      "end": 0.342
+    },
+    {
+      "viseme": "L",
+      "start": 0.342,
+      "end": 0.414
+    },
+    {
+      "viseme": "E",
+      "start": 0.414,
+      "end": 0.486
+    },
+    {
+      "viseme": "L",
+      "start": 0.486,
+      "end": 0.558
+    },
+    {
+      "viseme": "E",
+      "start": 0.558,
+      "end": 0.63
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.63,
+      "end": 0.803
+    },
+    {
+      "viseme": "L",
+      "start": 0.803,
+      "end": 0.977
+    },
+    {
+      "viseme": "E",
+      "start": 0.977,
+      "end": 1.15
+    },
+    {
+      "viseme": "L",
+      "start": 1.15,
+      "end": 1.24
+    },
+    {
+      "viseme": "O",
+      "start": 1.24,
+      "end": 1.33
+    },
+    {
+      "viseme": "L",
+      "start": 1.33,
+      "end": 1.37
+    },
+    {
+      "viseme": "E",
+      "start": 1.37,
+      "end": 1.41
+    },
+    {
+      "viseme": "FV",
+      "start": 1.41,
+      "end": 1.466
+    },
+    {
+      "viseme": "O",
+      "start": 1.466,
+      "end": 1.522
+    },
+    {
+      "viseme": "L",
+      "start": 1.522,
+      "end": 1.578
+    },
+    {
+      "viseme": "E",
+      "start": 1.578,
+      "end": 1.634
+    },
+    {
+      "viseme": "L",
+      "start": 1.634,
+      "end": 1.69
+    },
+    {
+      "viseme": "L",
+      "start": 2.33,
+      "end": 2.397
+    },
+    {
+      "viseme": "E",
+      "start": 2.397,
+      "end": 2.463
+    },
+    {
+      "viseme": "L",
+      "start": 2.463,
+      "end": 2.53
+    },
+    {
+      "viseme": "U",
+      "start": 2.53,
+      "end": 2.598
+    },
+    {
+      "viseme": "L",
+      "start": 2.598,
+      "end": 2.666
+    },
+    {
+      "viseme": "O",
+      "start": 2.666,
+      "end": 2.734
+    },
+    {
+      "viseme": "E",
+      "start": 2.734,
+      "end": 2.802
+    },
+    {
+      "viseme": "L",
+      "start": 2.802,
+      "end": 2.87
+    },
+    {
+      "viseme": "E",
+      "start": 2.87,
+      "end": 3.08
+    },
+    {
+      "viseme": "L",
+      "start": 3.08,
+      "end": 3.29
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Instant concrete brick to the forehead, still unlocked it.",
+      "start": 0.0,
+      "end": 3.34
+    }
+  ],
+  "words": [
+    {
+      "word": "Instant",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "word": "concrete",
+      "start": 0.32,
+      "end": 0.68
+    },
+    {
+      "word": "brick",
+      "start": 0.68,
+      "end": 1.2
+    },
+    {
+      "word": "to",
+      "start": 1.2,
+      "end": 1.38
+    },
+    {
+      "word": "the",
+      "start": 1.38,
+      "end": 1.46
+    },
+    {
+      "word": "forehead,",
+      "start": 1.46,
+      "end": 1.74
+    },
+    {
+      "word": "still",
+      "start": 2.38,
+      "end": 2.58
+    },
+    {
+      "word": "unlocked",
+      "start": 2.58,
+      "end": 2.92
+    },
+    {
+      "word": "it.",
+      "start": 2.92,
+      "end": 3.34
+    }
+  ]
+}
