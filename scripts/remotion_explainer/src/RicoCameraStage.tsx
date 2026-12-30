@@ -16,6 +16,7 @@ export interface RicoCameraStageProps {
   height: number;
   physicsEvents?: any[];
   prosodyFrames?: any[];
+  lipsyncTracks?: Record<string, Array<{ frame: number; shape: string; open?: number }>> | null;
   burnCaptions?: boolean;
   showSubscribePill?: boolean;
   watermarkText?: string;
@@ -366,6 +367,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
   height,
   physicsEvents = [],
   prosodyFrames = [],
+  lipsyncTracks = null,
   burnCaptions = false,
   showSubscribePill = false,
   watermarkText = '@sri1994-x5r',
@@ -911,6 +913,22 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
             const beatExtreme = String(activeBeat.extreme_pose || 'none');
             const leftExtreme = speaker === 'left' ? beatExtreme : (activeBeat.extreme_pose_left ? String(activeBeat.extreme_pose_left) : 'none');
             const rightExtreme = speaker === 'right' ? beatExtreme : (activeBeat.extreme_pose_right ? String(activeBeat.extreme_pose_right) : 'none');
+            const lookupMouthShape = (charId: string): string | undefined => {
+              if (!lipsyncTracks) return undefined;
+              const rows = lipsyncTracks[charId.toLowerCase()];
+              if (!Array.isArray(rows) || rows.length === 0) return 'X';
+              let shape = 'X';
+              for (let ri = 0; ri < rows.length; ri++) {
+                if (Number(rows[ri].frame ?? 0) <= frame) {
+                  shape = String(rows[ri].shape || 'X').toUpperCase();
+                } else {
+                  break;
+                }
+              }
+              return shape;
+            };
+            const mouthShapeL = isSpeakingL ? lookupMouthShape(leftId) : (lipsyncTracks ? 'X' : undefined);
+            const mouthShapeR = isSpeakingR ? lookupMouthShape(rightId) : (lipsyncTracks ? 'X' : undefined);
             return (
               <>
                 <RicoPuppet
@@ -926,6 +944,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                   silhouette={isSilActive && speaker === 'left'}
                   isSpeaking={isSpeakingL}
                   prosodyRms={isSpeakingL ? prosRms : 0}
+                  mouthShape={mouthShapeL}
                   gazeX={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (kfL ? kfL.eyeGaze[0] : (speaker === 'left' ? 0.65 : 0.85))}
                   gazeY={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (kfL ? kfL.eyeGaze[1] : (poseL.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? -0.35 : 0.05)))}
                   action={leftAction}
@@ -968,6 +987,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                     silhouette={isSilActive && speaker === 'right'}
                     isSpeaking={isSpeakingR}
                     prosodyRms={isSpeakingR ? prosRms : 0}
+                    mouthShape={mouthShapeR}
                     gazeX={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (kfR ? kfR.eyeGaze[0] : (speaker === 'right' ? -0.65 : -0.85))}
                     gazeY={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (kfR ? kfR.eyeGaze[1] : (poseR.lookDown ? 0.9 : (camMode === 'worms_eye_looming' ? 0.25 : 0.05)))}
                     action={rightAction}

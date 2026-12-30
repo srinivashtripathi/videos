@@ -14,14 +14,15 @@
       "height_scale": 1.0,
       "visible_on_stage": true,
       "colors": { "primary": "#ef4444", "secondary": "#1A1A18", "tie": null },
-      "voice": { "provider": "kokoro", "voice_id": "am_michael", "lang": "en-us", "speed": 1.02 },
+      "voice": { "provider": "kokoro", "voice_id": "am_michael", "lang": "en-us", "speed": 1.06 },
+      "voice_blend": { "am_fenrir": 0.45, "am_michael": 0.55 },
       "voice_by_lang": {
-        "en": { "kokoro": "am_michael", "edge": "en-US-GuyNeural", "speed": 1.02 },
+        "en": { "kokoro": "am_michael", "edge": "en-US-GuyNeural", "speed": 1.06, "voice_blend": { "am_fenrir": 0.45, "am_michael": 0.55 } },
         "hi": { "kokoro": "hm_omega", "edge": "hi-IN-MadhurNeural", "speed": 1.0 },
         "hinglish": { "edge": "en-IN-PrabhatNeural", "kokoro": "hm_omega", "speed": 1.03 }
       },
       "pitch_shift_semitones": 0.0,
-      "dsp_eq_presets": { "highpass_hz": 85, "presence_db": 1.8, "warmth_db": 0.5 }
+      "dsp_eq_presets": { "highpass_hz": 85, "presence_db": 2.4, "warmth_db": 0.6 }
     },
     "maya_spouse": {
       "cast_id": "maya_spouse",
@@ -34,14 +35,15 @@
       "height_scale": 0.96,
       "visible_on_stage": true,
       "colors": { "primary": "#2563eb", "secondary": "#F5F3E8", "tie": "#ec4899" },
-      "voice": { "provider": "kokoro", "voice_id": "af_bella", "lang": "en-us", "speed": 1.04 },
+      "voice": { "provider": "kokoro", "voice_id": "af_bella", "lang": "en-us", "speed": 1.08 },
+      "voice_blend": { "af_bella": 0.60, "af_sky": 0.40 },
       "voice_by_lang": {
-        "en": { "kokoro": "af_bella", "edge": "en-US-AriaNeural", "speed": 1.04 },
+        "en": { "kokoro": "af_bella", "edge": "en-US-AriaNeural", "speed": 1.08, "voice_blend": { "af_bella": 0.60, "af_sky": 0.40 } },
         "hi": { "kokoro": "hf_alpha", "edge": "hi-IN-SwaraNeural", "speed": 1.02 },
         "hinglish": { "edge": "en-IN-NeerjaNeural", "kokoro": "hf_alpha", "speed": 1.05 }
       },
-      "pitch_shift_semitones": 0.5,
-      "dsp_eq_presets": { "highpass_hz": 110, "presence_db": 2.4, "warmth_db": 0.0 }
+      "pitch_shift_semitones": 0.6,
+      "dsp_eq_presets": { "highpass_hz": 100, "presence_db": 2.8, "warmth_db": 0.2 }
     },
     "dev_chaotic_friend": {
       "cast_id": "dev_chaotic_friend",
@@ -54,14 +56,15 @@
       "height_scale": 1.02,
       "visible_on_stage": true,
       "colors": { "primary": "#f59e0b", "secondary": "#1A1A18", "tie": "#f59e0b" },
-      "voice": { "provider": "kokoro", "voice_id": "am_adam", "lang": "en-us", "speed": 1.1 },
+      "voice": { "provider": "kokoro", "voice_id": "am_puck", "lang": "en-us", "speed": 1.14 },
+      "voice_blend": { "am_puck": 0.65, "am_adam": 0.35 },
       "voice_by_lang": {
-        "en": { "kokoro": "am_adam", "edge": "en-US-AndrewNeural", "speed": 1.1 },
+        "en": { "kokoro": "am_puck", "edge": "en-US-AndrewNeural", "speed": 1.14, "voice_blend": { "am_puck": 0.65, "am_adam": 0.35 } },
         "hi": { "kokoro": "hm_psi", "edge": "hi-IN-MadhurNeural", "speed": 1.08 },
         "hinglish": { "edge": "hi-IN-MadhurNeural", "kokoro": "hm_psi", "speed": 1.1 }
       },
-      "pitch_shift_semitones": 1.2,
-      "dsp_eq_presets": { "highpass_hz": 95, "presence_db": 3.0, "warmth_db": -0.5 }
+      "pitch_shift_semitones": 1.4,
+      "dsp_eq_presets": { "highpass_hz": 95, "presence_db": 3.2, "warmth_db": -0.3 }
     },
     "vik_petty_rival": {
       "cast_id": "vik_petty_rival",
@@ -74,14 +77,15 @@
       "height_scale": 1.06,
       "visible_on_stage": true,
       "colors": { "primary": "#dc2626", "secondary": "#1e293b", "tie": "#dc2626" },
-      "voice": { "provider": "kokoro", "voice_id": "bm_george", "lang": "en-gb", "speed": 0.98 },
+      "voice": { "provider": "kokoro", "voice_id": "bm_george", "lang": "en-gb", "speed": 1.0 },
+      "voice_blend": { "bm_george": 0.70, "am_onyx": 0.30 },
       "voice_by_lang": {
-        "en": { "kokoro": "bm_george", "edge": "en-GB-RyanNeural", "speed": 0.98 },
+        "en": { "kokoro": "bm_george", "edge": "en-GB-RyanNeural", "speed": 1.0, "voice_blend": { "bm_george": 0.70, "am_onyx": 0.30 } },
         "hi": { "kokoro": "hm_omega", "edge": "hi-IN-MadhurNeural", "speed": 0.96 },
         "hinglish": { "edge": "en-IN-PrabhatNeural", "kokoro": "hm_omega", "speed": 0.98 }
       },
-      "pitch_shift_semitones": -0.8,
-      "dsp_eq_presets": { "highpass_hz": 75, "presence_db": 1.2, "warmth_db": 2.4 }
+      "pitch_shift_semitones": -1.0,
+      "dsp_eq_presets": { "highpass_hz": 85, "presence_db": 1.8, "warmth_db": 2.4 }
     },
     "pip_innocent": {
       "cast_id": "pip_innocent",
@@ -94,14 +98,15 @@
       "height_scale": 0.64,
       "visible_on_stage": true,
       "colors": { "primary": "#14b8a6", "secondary": "#1A1A18", "tie": "#14b8a6" },
-      "voice": { "provider": "kokoro", "voice_id": "af_heart", "lang": "en-us", "speed": 1.05 },
+      "voice": { "provider": "kokoro", "voice_id": "af_heart", "lang": "en-us", "speed": 1.1 },
+      "voice_blend": { "af_heart": 0.55, "af_nicole": 0.45 },
       "voice_by_lang": {
-        "en": { "kokoro": "af_heart", "edge": "en-US-JennyNeural", "speed": 1.05 },
+        "en": { "kokoro": "af_heart", "edge": "en-US-JennyNeural", "speed": 1.1, "voice_blend": { "af_heart": 0.55, "af_nicole": 0.45 } },
         "hi": { "kokoro": "hf_beta", "edge": "hi-IN-SwaraNeural", "speed": 1.04 },
         "hinglish": { "edge": "hi-IN-SwaraNeural", "kokoro": "hf_beta", "speed": 1.06 }
       },
-      "pitch_shift_semitones": 2.5,
-      "dsp_eq_presets": { "highpass_hz": 125, "presence_db": 2.6, "warmth_db": -0.8 }
+      "pitch_shift_semitones": 2.6,
+      "dsp_eq_presets": { "highpass_hz": 120, "presence_db": 2.8, "warmth_db": -0.6 }
     },
     "narrator_roast": {
       "cast_id": "narrator_roast",
@@ -114,14 +119,15 @@
       "height_scale": 1.0,
       "visible_on_stage": false,
       "colors": { "primary": "#334155", "secondary": "#1A1A18", "tie": null },
-      "voice": { "provider": "kokoro", "voice_id": "bm_lewis", "lang": "en-gb", "speed": 0.99 },
+      "voice": { "provider": "kokoro", "voice_id": "bm_lewis", "lang": "en-gb", "speed": 1.04 },
+      "voice_blend": { "bm_lewis": 0.60, "am_onyx": 0.40 },
       "voice_by_lang": {
-        "en": { "kokoro": "bm_lewis", "edge": "en-GB-ThomasNeural", "speed": 0.99 },
+        "en": { "kokoro": "bm_lewis", "edge": "en-GB-ThomasNeural", "speed": 1.04, "voice_blend": { "bm_lewis": 0.60, "am_onyx": 0.40 } },
         "hi": { "kokoro": "hm_psi", "edge": "hi-IN-MadhurNeural", "speed": 0.96 },
         "hinglish": { "edge": "en-IN-PrabhatNeural", "kokoro": "hm_omega", "speed": 0.99 }
       },
-      "pitch_shift_semitones": -1.5,
-      "dsp_eq_presets": { "highpass_hz": 65, "presence_db": 1.4, "warmth_db": 3.0 }
+      "pitch_shift_semitones": -1.4,
+      "dsp_eq_presets": { "highpass_hz": 85, "presence_db": 2.0, "warmth_db": 2.8 }
     }
   },
   "category_default_casts": {

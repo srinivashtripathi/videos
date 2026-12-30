@@ -212,6 +212,38 @@ def synth_rico_sfx(
         pulse = (0.5 + 0.5 * np.sin(2.0 * math.pi * 28.0 * t)) * gate
         return (0.24 * np.sin(2.0 * math.pi * 4120.0 * t) * pulse).astype(np.float32)
 
+    if key == "keyboard_clacks":
+        dur = 0.85
+        n = int(dur * sr)
+        out = np.zeros(n, dtype=np.float32)
+        for off in (0.04, 0.13, 0.21, 0.30, 0.38, 0.49, 0.57, 0.67, 0.76):
+            i0 = int(off * sr)
+            seg_n = min(n - i0, int(0.032 * sr))
+            if seg_n <= 8:
+                continue
+            tl = np.linspace(0.0, seg_n / sr, seg_n, endpoint=False, dtype=np.float32)
+            click = r.normal(0.0, 0.65, seg_n).astype(np.float32) * np.exp(-tl * 165.0)
+            body = 0.35 * np.sin(2.0 * math.pi * (950.0 + r.uniform(-180.0, 260.0)) * tl) * np.exp(-tl * 110.0)
+            out[i0 : i0 + seg_n] += click + body
+        return np.clip(out * 0.85, -1.0, 1.0).astype(np.float32)
+
+    if key == "alarm_beep_red":
+        dur = 0.72
+        n = int(dur * sr)
+        t = np.linspace(0.0, dur, n, endpoint=False, dtype=np.float32)
+        gate = ((t % 0.18) < 0.09).astype(np.float32)
+        beep = (0.48 * np.sin(2.0 * math.pi * 1180.0 * t) + 0.18 * np.sin(2.0 * math.pi * 2360.0 * t)) * gate
+        return np.clip(beep, -1.0, 1.0).astype(np.float32)
+
+    if key == "kettle_whistle":
+        dur = 0.90
+        n = int(dur * sr)
+        t = np.linspace(0.0, dur, n, endpoint=False, dtype=np.float32)
+        f = 1650.0 + 780.0 * (t / dur) + 32.0 * np.sin(2.0 * math.pi * 14.0 * t)
+        env = np.minimum(1.0, t / 0.12) * ((1.0 - t / dur) ** 0.55)
+        steam = r.normal(0.0, 0.14, n).astype(np.float32) * env
+        return np.clip(0.36 * np.sin(2.0 * math.pi * np.cumsum(f) / sr) * env + steam, -1.0, 1.0).astype(np.float32)
+
     # pop_blink default
     dur = 0.14
     n = int(dur * sr)
@@ -288,7 +320,17 @@ def collect_events_from_pipeline(
             sf_v = float(b.get("start_frac") or 0.0)
             ef_v = float(b.get("end_frac") or 1.0)
             b_start = cum_t + sf_v * dur
+            line_low = str(b.get("line_text") or "").lower()
+            is_tech_line = any(k in line_low for k in ("css", "laptop", "deploy", "main", "server", "rack", "kettle", "blinking", "red"))
             sfx_hint = str(b.get("sfx") or "").strip().lower()
+            if is_tech_line and sfx_hint in ("boing", "pop", "pop_blink", "deflate_squeak"):
+                sfx_hint = ""
+            if "css" in line_low or "pushing straight" in line_low:
+                sfx_events.append({"time_s": round(b_start + 0.12, 3), "sfx": "keyboard_clacks", "intensity": 0.76, "x_norm": 0.45})
+            if "blinking" in line_low or "bright red" in line_low or "server rack" in line_low:
+                sfx_events.append({"time_s": round(b_start + 0.08, 3), "sfx": "alarm_beep_red", "intensity": 0.74, "x_norm": 0.70})
+            if "kettle" in line_low or "screaming" in line_low:
+                sfx_events.append({"time_s": round(b_start + min(1.8, (ef_v - sf_v) * dur * 0.52), 3), "sfx": "kettle_whistle", "intensity": 0.68, "x_norm": 0.72})
             if sfx_hint and sfx_hint != "none":
                 sfx_off = 0.02 if str(b.get("rico_phase") or "") == "staring_cu_punchline" else (0.08 * max(0.2, (ef_v - sf_v) * dur))
                 sfx_events.append({

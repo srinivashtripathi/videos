@@ -264,31 +264,98 @@ def proportional_word_fallback(narration: str, duration_sec: float) -> list[dict
     return words
 
 
+_HAS_RUBBERBAND_CACHE: bool | None = None
+
+
+def ffmpeg_has_rubberband() -> bool:
+    global _HAS_RUBBERBAND_CACHE
+    if _HAS_RUBBERBAND_CACHE is not None:
+        return _HAS_RUBBERBAND_CACHE
+    try:
+        out = subprocess.run(["ffmpeg", "-filters"], capture_output=True, text=True, timeout=10).stdout or ""
+        _HAS_RUBBERBAND_CACHE = "rubberband" in out
+    except Exception:
+        _HAS_RUBBERBAND_CACHE = False
+    return _HAS_RUBBERBAND_CACHE
+
+
+def build_blended_kokoro_style(
+    kokoro: Any,
+    voice_blend: dict[str, float] | None,
+    fallback_voice: str,
+    available_voices: set[str],
+    voices_bin_cache: dict[str, np.ndarray] | None = None,
+) -> tuple[Any, str]:
+    """Return (style_vector_or_voice_name, label) blending weighted Kokoro voice DNA vectors."""
+    if not voice_blend or not isinstance(voice_blend, dict):
+        return fallback_voice, fallback_voice
+
+    valid_pairs: list[tuple[str, float]] = []
+    for vid, w in voice_blend.items():
+        v_key = str(vid).strip()
+        try:
+            wf = float(w)
+        except Exception:
+            continue
+        if wf > 0.0 and v_key in available_voices:
+            valid_pairs.append((v_key, wf))
+
+    if not valid_pairs:
+        return fallback_voice, fallback_voice
+    if len(valid_pairs) == 1:
+        return valid_pairs[0][0], valid_pairs[0][0]
+
+    total_w = sum(w for _, w in valid_pairs)
+    blended: np.ndarray | None = None
+    label_parts: list[str] = []
+    for v_key, wf in valid_pairs:
+        norm_w = wf / total_w
+        vec: np.ndarray | None = None
+        if voices_bin_cache is not None and v_key in voices_bin_cache:
+            vec = np.asarray(voices_bin_cache[v_key], dtype=np.float32)
+        else:
+            try:
+                vec = np.asarray(kokoro.get_voice_style(v_key), dtype=np.float32)
+            except Exception:
+                vec = None
+        if vec is None:
+            continue
+        blended = (vec * norm_w) if blended is None else (blended + vec * norm_w)
+        label_parts.append(f"{v_key}:{norm_w:.2f}")
+
+    if blended is None or not label_parts:
+        return fallback_voice, fallback_voice
+    return blended.astype(np.float32), "blend(" + "+".join(label_parts) + ")"
+
+
 def apply_character_dsp(
     wav_path: Path,
     pitch_shift_semitones: float,
     dsp_eq: dict[str, Any],
     sample_rate: int = 24000,
+    broadcast_rack: bool = True,
 ) -> tuple[np.ndarray, int]:
-    """Apply subtle per-character/emotion pitch shift, EQ, gain, and filters via FFmpeg."""
+    """Apply formant-friendly pitch shift, emotion EQ, and punchy Shorts broadcast vocal rack via FFmpeg."""
     has_pitch = abs(float(pitch_shift_semitones)) >= 0.08
-    highpass = int(dsp_eq.get("highpass_hz") or 80)
+    highpass = max(85 if broadcast_rack else 20, int(dsp_eq.get("highpass_hz") or 85))
     lowpass = int(dsp_eq.get("lowpass_hz") or 0)
-    presence = float(dsp_eq.get("presence_db") or 0.0)
+    presence = float(dsp_eq.get("presence_db") or (3.0 if broadcast_rack else 0.0))
+    if broadcast_rack and presence < 2.2 and lowpass <= 0:
+        presence = 3.0
     warmth = float(dsp_eq.get("warmth_db") or 0.0)
     gain_db = float(dsp_eq.get("gain_db") or 0.0)
     saturate = bool(dsp_eq.get("saturate"))
-    if not has_pitch and abs(presence) < 0.2 and abs(warmth) < 0.2 and lowpass <= 0 and abs(gain_db) < 0.2 and not saturate and highpass <= 85:
-        data, sr = sf.read(str(wav_path), dtype="float32")
-        return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
 
     filters: list[str] = []
     if has_pitch:
         factor = 2.0 ** (float(pitch_shift_semitones) / 12.0)
-        inv = max(0.5, min(2.0, 1.0 / factor))
-        filters.append(f"asetrate={int(round(sample_rate * factor))}")
-        filters.append(f"aresample={sample_rate}")
-        filters.append(f"atempo={inv:.4f}")
+        if ffmpeg_has_rubberband():
+            filters.append(f"rubberband=pitch={factor:.4f}:formant=preserved:transients=crisp")
+        else:
+            inv = max(0.5, min(2.0, 1.0 / factor))
+            filters.append(f"asetrate={int(round(sample_rate * factor))}")
+            filters.append(f"aresample={sample_rate}")
+            filters.append(f"atempo={inv:.4f}")
     if highpass > 20:
         filters.append(f"highpass=f={highpass}")
     if lowpass > 500:
@@ -297,10 +364,12 @@ def apply_character_dsp(
         filters.append(f"equalizer=f=220:t=q:w=1.0:g={warmth:.2f}")
     if abs(presence) >= 0.2:
         filters.append(f"equalizer=f=3200:t=q:w=1.2:g={presence:.2f}")
+    if broadcast_rack:
+        filters.append("acompressor=threshold=-18dB:ratio=3:attack=5:release=60:makeup=3")
     if abs(gain_db) >= 0.2:
         filters.append(f"volume={gain_db:+.2f}dB")
     if saturate:
-        filters.append("asoftclip=type=tanh:param=1.25")
+        filters.append("asoftclip=type=tanh:param=1.20")
 
     tmp_out = wav_path.with_suffix(".dsp.wav")
     try:
@@ -320,12 +389,50 @@ def apply_character_dsp(
         return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
     except Exception:
         tmp_out.unlink(missing_ok=True)
-        data, sr = sf.read(str(wav_path), dtype="float32")
-        return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
+        # Retry without rubberband in case build lacks librubberband at runtime
+        try:
+            fb_filters: list[str] = []
+            if has_pitch:
+                factor = 2.0 ** (float(pitch_shift_semitones) / 12.0)
+                inv = max(0.5, min(2.0, 1.0 / factor))
+                fb_filters.extend([
+                    f"asetrate={int(round(sample_rate * factor))}",
+                    f"aresample={sample_rate}",
+                    f"atempo={inv:.4f}",
+                ])
+            fb_filters.append(f"highpass=f={highpass}")
+            if abs(presence) >= 0.2:
+                fb_filters.append(f"equalizer=f=3200:t=q:w=1.2:g={presence:.2f}")
+            if broadcast_rack:
+                fb_filters.append("acompressor=threshold=-18dB:ratio=3:attack=5:release=60:makeup=3")
+            subprocess.run(
+                [
+                    "ffmpeg", "-y", "-nostdin", "-loglevel", "error",
+                    "-i", str(wav_path),
+                    "-af", ",".join(fb_filters),
+                    "-ar", str(sample_rate), "-ac", "1",
+                    str(tmp_out),
+                ],
+                check=True,
+                capture_output=True,
+            )
+            data, sr = sf.read(str(tmp_out), dtype="float32")
+            tmp_out.unlink(missing_ok=True)
+            return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
+        except Exception:
+            tmp_out.unlink(missing_ok=True)
+            data, sr = sf.read(str(wav_path), dtype="float32")
+            return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
 
 
-def synthesize_edge_tts_chunk(text: str, edge_voice: str, speed: float, out_wav: Path) -> bool:
-    """Synthesize a line chunk via edge-tts (zero API key, online). Returns False on failure/offline."""
+def synthesize_edge_tts_chunk(
+    text: str,
+    edge_voice: str,
+    speed: float,
+    out_wav: Path,
+    pitch_hz_shift_st: float = 0.0,
+) -> bool:
+    """Synthesize a line chunk via edge-tts with expressive rate & pitch (online). Returns False offline."""
     try:
         import asyncio
         import edge_tts  # type: ignore
@@ -333,11 +440,13 @@ def synthesize_edge_tts_chunk(text: str, edge_voice: str, speed: float, out_wav:
         return False
 
     tmp_mp3 = out_wav.with_suffix(".edge.mp3")
-    rate_pct = int(round((float(speed) - 1.0) * 100))
+    rate_pct = max(-35, min(45, int(round((float(speed) - 1.0) * 100))))
     rate_str = f"{rate_pct:+d}%"
+    pitch_hz = max(-28, min(32, int(round(float(pitch_hz_shift_st) * 7.5))))
+    pitch_str = f"{pitch_hz:+d}Hz"
 
     async def _run() -> None:
-        comm = edge_tts.Communicate(text=text, voice=edge_voice, rate=rate_str)
+        comm = edge_tts.Communicate(text=text, voice=edge_voice, rate=rate_str, pitch=pitch_str)
         await comm.save(str(tmp_mp3))
 
     try:
@@ -764,9 +873,18 @@ def main() -> int:
 
     kokoro = Kokoro(str(MODEL_PATH), str(VOICES_PATH))
     available_voices = set(kokoro.get_voices())
+    voices_bin_cache: dict[str, np.ndarray] = {}
+    try:
+        loaded_vb = np.load(str(VOICES_PATH))
+        for k in loaded_vb.files:
+            voices_bin_cache[str(k)] = np.asarray(loaded_vb[k], dtype=np.float32)
+    except Exception:
+        voices_bin_cache = {}
     if args.voice not in available_voices:
         print(f"Unknown Kokoro voice '{args.voice}'. Available voices: {sorted(available_voices)}", file=sys.stderr)
         return 1
+
+    from lipsync_rhubarb import analyze_line_lipsync, build_episode_lipsync_tracks
 
     whisper_model_name = args.whisper_model or ("base.en" if norm_lang == "en" else "base")
     whisper_model = None
@@ -785,11 +903,29 @@ def main() -> int:
     prosody_all_frames: list[dict[str, Any]] = []
     voices_used: set[str] = set()
     backends_used: set[str] = set()
+    known_char_ids: set[str] = set()
 
     for idx, scene in enumerate(scenes, start=1):
         scene_id = str(scene.get("scene_id") or f"scene_{idx}").strip()
         scene_number = parse_scene_number(scene, idx)
         tagged_text, spoken_text, raw_cues = parse_scene_text_and_cues(scene)
+        speaker_raw = str(scene.get("speaker_id") or scene.get("speaker") or "lead").strip().lower()
+        char_prof = (
+            get_character_voice_profile(speaker_raw, norm_lang, pack_data, root=root)
+            if get_character_voice_profile
+            else {"cast_id": speaker_raw, "kokoro_voice": args.voice, "voice_blend": {}, "edge_voice": "en-IN-PrabhatNeural", "speed": args.speed, "pitch_shift_semitones": 0.0, "dsp_eq_presets": {}}
+        )
+        canonical_speaker_id = str(char_prof.get("cast_id") or speaker_raw).strip().lower()
+        listener_raw = str(scene.get("listener_id") or "").strip().lower()
+        if listener_raw and get_character_voice_profile:
+            l_prof = get_character_voice_profile(listener_raw, norm_lang, pack_data, root=root)
+            canonical_listener_id = str(l_prof.get("cast_id") or listener_raw).strip().lower()
+        else:
+            canonical_listener_id = listener_raw
+        known_char_ids.add(canonical_speaker_id)
+        if canonical_listener_id:
+            known_char_ids.add(canonical_listener_id)
+
         is_silent_beat = not spoken_text
         if is_silent_beat:
             sil_dur = max(0.8, min(5.0, float(scene.get("estimated_duration_sec") or scene.get("dead_silence_s") or 2.2)))
@@ -808,7 +944,9 @@ def main() -> int:
                 "scene_number": scene_number,
                 "lang": norm_lang,
                 "tts_backend": "silence",
-                "speaker": str(scene.get("speaker") or "lead").strip().lower(),
+                "speaker": speaker_raw,
+                "speaker_id": canonical_speaker_id,
+                "listener_id": canonical_listener_id,
                 "voice": "silence",
                 "speed": 1.0,
                 "pitch_shift_semitones": 0.0,
@@ -821,6 +959,8 @@ def main() -> int:
                 "tagged_text": tagged_text,
                 "inline_cues": [],
                 "visemes": [],
+                "lipsync_engine": "silence",
+                "rhubarb_cues": [{"start": 0.0, "end": round(duration_sec, 4), "value": "X"}],
                 "alignment_skipped": True,
                 "segments": [],
                 "words": [],
@@ -831,7 +971,9 @@ def main() -> int:
                 "scene_number": scene_number,
                 "lang": norm_lang,
                 "tts_backend": "silence",
-                "speaker": per_scene_payload["speaker"],
+                "speaker": speaker_raw,
+                "speaker_id": canonical_speaker_id,
+                "listener_id": canonical_listener_id,
                 "voice": "silence",
                 "wav_path": rel_wav_path,
                 "start_sec": start_sec,
@@ -840,6 +982,8 @@ def main() -> int:
                 "narration": "",
                 "inline_cues": [],
                 "visemes": [],
+                "lipsync_engine": "silence",
+                "rhubarb_cues": [{"start": 0.0, "end": round(duration_sec, 4), "value": "X"}],
                 "segments": [],
                 "words": [],
             })
@@ -850,15 +994,14 @@ def main() -> int:
             prosody_all_frames.extend(prosody_scenes[scene_id])
             continue
 
-        speaker = str(scene.get("speaker") or "lead").strip().lower()
-        char_prof = (
-            get_character_voice_profile(speaker, norm_lang, pack_data, root=root)
-            if get_character_voice_profile
-            else {"kokoro_voice": args.voice, "edge_voice": "en-IN-PrabhatNeural", "speed": args.speed, "pitch_shift_semitones": 0.0, "dsp_eq_presets": {}}
-        )
+        speaker = speaker_raw
         scene_kokoro_voice = str(char_prof.get("kokoro_voice") or args.voice)
         if scene_kokoro_voice not in available_voices:
             scene_kokoro_voice = resolve_voice_for_scene(scene, args.voice, available_voices)
+        voice_blend = dict(char_prof.get("voice_blend") or {}) if norm_lang == "en" else {}
+        blended_style, blended_label = build_blended_kokoro_style(
+            kokoro, voice_blend, scene_kokoro_voice, available_voices, voices_bin_cache=voices_bin_cache
+        )
         edge_voice = str(char_prof.get("edge_voice") or ("hi-IN-MadhurNeural" if norm_lang == "hi" else "en-IN-PrabhatNeural"))
         char_speed = float(char_prof.get("speed") or args.speed) * float(args.speed)
         pitch_shift = float(char_prof.get("pitch_shift_semitones") or 0.0)
@@ -884,26 +1027,34 @@ def main() -> int:
             dsp_eq["saturate"] = True
         elif vocal_emo == "whisper_sneak":
             char_speed *= 0.94
-            dsp_eq["highpass_hz"] = max(int(dsp_eq.get("highpass_hz") or 80), 240)
+            dsp_eq["highpass_hz"] = max(int(dsp_eq.get("highpass_hz") or 85), 240)
             dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) - 2.5
         elif vocal_emo == "sarcastic_deadpan":
-            char_speed *= 0.96
+            char_speed *= 0.97
+            pitch_shift -= 0.5
         elif vocal_emo == "smug_casual":
-            char_speed *= 0.98
-            pitch_shift += 0.3
+            char_speed *= 1.08
+            pitch_shift += 0.8
 
         use_edge = (args.tts_backend == "edge") or (args.tts_backend == "auto" and norm_lang == "hinglish")
         chunks = split_by_pause_segments(tagged_text) or [(spoken_text, 0.0)]
         wave_parts: list[np.ndarray] = []
-        used_voice_label = scene_kokoro_voice
+        used_voice_label = blended_label
         used_backend = "kokoro"
 
         for ci, (chunk_text, pause_after) in enumerate(chunks):
+            # Short-sentence punchline cadence padding (<=4 words) so 2-word punchlines finish cleanly
+            word_count = len([w for w in chunk_text.split() if w.strip()])
+            tts_text = chunk_text
+            is_short_punch = word_count <= 4
+            if is_short_punch and not tts_text.endswith((".", "!", "?", "...")):
+                tts_text = tts_text + "!"
+
             chunk_samples: np.ndarray | None = None
             chunk_sr = 24000
             if use_edge:
                 tmp_ewav = audio_dir / f"{scene_id}.chunk_{ci}.wav"
-                if synthesize_edge_tts_chunk(chunk_text, edge_voice, char_speed, tmp_ewav):
+                if synthesize_edge_tts_chunk(tts_text, edge_voice, char_speed, tmp_ewav, pitch_hz_shift_st=pitch_shift):
                     data_e, sr_e = sf.read(str(tmp_ewav), dtype="float32")
                     chunk_samples = np.asarray(data_e, dtype=np.float32).reshape(-1)
                     chunk_sr = int(sr_e)
@@ -914,24 +1065,36 @@ def main() -> int:
                     tmp_ewav.unlink(missing_ok=True)
             if chunk_samples is None:
                 k_lang = "hi" if (norm_lang == "hi" and scene_kokoro_voice.startswith("h")) else ("en-gb" if scene_kokoro_voice.startswith("b") else kokoro_lang)
+                voice_arg: Any = blended_style
+                lbl_arg = blended_label
                 # Guard: if Devanagari passed into English Kokoro voice, fall back cleanly to Hindi Kokoro voice
-                if any("\u0900" <= ch <= "\u097F" for ch in chunk_text) and not scene_kokoro_voice.startswith("h"):
+                if any("\u0900" <= ch <= "\u097F" for ch in tts_text) and not scene_kokoro_voice.startswith("h"):
                     for hv in ("hm_omega", "hm_psi", "hf_alpha", "hf_beta"):
                         if hv in available_voices:
                             scene_kokoro_voice = hv
+                            voice_arg = hv
+                            lbl_arg = hv
                             k_lang = "hi"
                             break
                 try:
-                    samples, sample_rate = kokoro.create(chunk_text, voice=scene_kokoro_voice, speed=char_speed, lang=k_lang)
+                    samples, sample_rate = kokoro.create(tts_text, voice=voice_arg, speed=char_speed, lang=k_lang)
                 except Exception:
-                    samples, sample_rate = kokoro.create(chunk_text, voice=args.voice, speed=args.speed, lang="en-us")
+                    try:
+                        samples, sample_rate = kokoro.create(tts_text, voice=scene_kokoro_voice, speed=char_speed, lang=k_lang)
+                        lbl_arg = scene_kokoro_voice
+                    except Exception:
+                        samples, sample_rate = kokoro.create(tts_text, voice=args.voice, speed=args.speed, lang="en-us")
+                        lbl_arg = args.voice
                 chunk_samples = np.asarray(samples, dtype=np.float32).reshape(-1)
                 chunk_sr = int(sample_rate)
-                used_voice_label = scene_kokoro_voice
+                used_voice_label = lbl_arg
                 used_backend = "kokoro"
 
             sample_rate_seen = chunk_sr
             wave_parts.append(chunk_samples)
+            if is_short_punch:
+                # Extra breathing room after snappy 2-4 word punchlines so they never sound clipped
+                wave_parts.append(np.zeros(int(round(0.24 * sample_rate_seen)), dtype=np.float32))
             if pause_after > 0.0:
                 wave_parts.append(np.zeros(int(round(pause_after * sample_rate_seen)), dtype=np.float32))
 
@@ -941,12 +1104,21 @@ def main() -> int:
 
         raw_wav_path = audio_dir / f"{scene_id}.raw.wav"
         sf.write(str(raw_wav_path), np.clip(merged, -1.0, 1.0), sample_rate_seen, subtype="PCM_16")
-        dsp_samples, sample_rate_seen = apply_character_dsp(raw_wav_path, pitch_shift, dsp_eq, sample_rate_seen)
+        dsp_samples, sample_rate_seen = apply_character_dsp(
+            raw_wav_path,
+            pitch_shift,
+            dsp_eq,
+            sample_rate_seen,
+            broadcast_rack=True,
+        )
         raw_wav_path.unlink(missing_ok=True)
         padded_samples = pad_to_exact_ms_with_tail(dsp_samples, sample_rate_seen)
 
         wav_path = audio_dir / f"{scene_id}.wav"
         sf.write(str(wav_path), padded_samples, sample_rate_seen, subtype="PCM_16")
+
+        # Run frame-accurate Rhubarb Lip Sync on this exact individual speaker line WAV before stitching!
+        rhubarb_cues, lipsync_engine = analyze_line_lipsync(wav_path, spoken_text, lang=norm_lang, auto_download=True)
 
         duration_sec = measure_wav_duration(wav_path)
         start_sec = round(timeline_offset, 3)
@@ -977,9 +1149,11 @@ def main() -> int:
             "lang": norm_lang,
             "tts_backend": used_backend,
             "speaker": speaker,
+            "speaker_id": canonical_speaker_id,
+            "listener_id": canonical_listener_id,
             "voice": used_voice_label,
             "speed": round(char_speed, 3),
-            "pitch_shift_semitones": pitch_shift,
+            "pitch_shift_semitones": round(pitch_shift, 2),
             "sample_rate": sample_rate_seen,
             "wav_path": rel_wav_path,
             "start_sec": start_sec,
@@ -989,6 +1163,8 @@ def main() -> int:
             "tagged_text": tagged_text,
             "inline_cues": mapped_cues,
             "visemes": visemes,
+            "lipsync_engine": lipsync_engine,
+            "rhubarb_cues": rhubarb_cues,
             "alignment_skipped": bool(args.skip_align),
             "segments": local_segments,
             "words": local_words,
@@ -1022,6 +1198,8 @@ def main() -> int:
             "lang": norm_lang,
             "tts_backend": used_backend,
             "speaker": speaker,
+            "speaker_id": canonical_speaker_id,
+            "listener_id": canonical_listener_id,
             "voice": used_voice_label,
             "wav_path": rel_wav_path,
             "start_sec": start_sec,
@@ -1030,9 +1208,22 @@ def main() -> int:
             "narration": spoken_text,
             "inline_cues": mapped_cues,
             "visemes": visemes,
+            "lipsync_engine": lipsync_engine,
+            "rhubarb_cues": rhubarb_cues,
             "segments": aggregate_segments,
             "words": aggregate_words,
         })
+
+    # Export frame-accurate per-character Rhubarb lip-sync tracks (24fps, -0.042s lead, exclusive speaker!)
+    lipsync_payload = build_episode_lipsync_tracks(
+        scene_records,
+        total_duration_s=timeline_offset,
+        fps=VIDEO_FPS,
+        visual_lead_s=0.042,
+        known_characters=sorted(known_char_ids),
+    )
+    lipsync_path = audio_dir / "lipsync_tracks.json"
+    lipsync_path.write_text(json.dumps(lipsync_payload, indent=2) + "\n", encoding="utf-8")
 
     prosody_path = audio_dir / "prosody.json"
     prosody_payload = {
@@ -1066,6 +1257,8 @@ def main() -> int:
         "whisper_model": whisper_model_name,
         "voice": args.voice,
         "voices_used": sorted(voices_used),
+        "lipsync_engines_used": lipsync_payload.get("engines_used") or [],
+        "lipsync_path": f"audio/{args.video_id}/lipsync_tracks.json",
         "speed": args.speed,
         "sample_rate": sample_rate_seen,
         "word_time_base": "scene_relative",
@@ -1085,6 +1278,9 @@ def main() -> int:
                 "lang": norm_lang,
                 "tts_backends_used": sorted(backends_used),
                 "voices_used": sorted(voices_used),
+                "lipsync_engines_used": lipsync_payload.get("engines_used") or [],
+                "lipsync_unique_shapes": lipsync_payload.get("unique_shapes") or [],
+                "lipsync_path": str(lipsync_path),
                 "whisper_model": whisper_model_name,
                 "scenes": len(scene_records),
                 "total_duration_sec": timestamps_payload["total_duration_sec"],

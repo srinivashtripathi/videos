@@ -88,6 +88,31 @@ async function main() {
   const physicsEventsDoc = loadOptionalJson(shot.physics_events, shot.physics_events_path);
   const prosodyDoc = loadOptionalJson(shot.prosody, shot.prosody_path);
   const skillPlanDoc = loadOptionalJson(shot.skill_plan, shot.skill_plan_path);
+  const lipsyncDoc = loadOptionalJson(shot.lipsync_tracks, shot.lipsync_tracks_path);
+
+  const sceneStartFrameOffset = Math.max(0, Math.round(Number(shot.scene_start_sec || 0) * fps));
+  let sceneLipsyncTracks = null;
+  if (lipsyncDoc?.characters && typeof lipsyncDoc.characters === 'object') {
+    sceneLipsyncTracks = {};
+    for (const [cid, rows] of Object.entries(lipsyncDoc.characters)) {
+      if (!Array.isArray(rows)) continue;
+      let initialShape = 'X';
+      const localRows = [];
+      for (const r of rows) {
+        const gf = Number(r?.frame ?? 0);
+        const lf = gf - sceneStartFrameOffset;
+        if (lf <= 0) {
+          initialShape = String(r?.shape || 'X').toUpperCase();
+        } else if (lf < durationInFrames) {
+          localRows.push({ frame: lf, shape: String(r?.shape || 'X').toUpperCase(), open: Number(r?.open ?? 0) });
+        }
+      }
+      sceneLipsyncTracks[String(cid).toLowerCase()] = [
+        { frame: 0, shape: initialShape, open: initialShape === 'X' ? 0 : 0.4 },
+        ...localRows,
+      ];
+    }
+  }
 
   const scenePhysicsFrames = Array.isArray(shot.physics_frames)
     ? shot.physics_frames
@@ -123,6 +148,7 @@ async function main() {
     physicsFrames: scenePhysicsFrames,
     physicsEvents: scenePhysicsEvents,
     prosodyFrames: sceneProsodyFrames,
+    lipsyncTracks: sceneLipsyncTracks,
     skillTokens: shot.skill_tokens || skillPlanDoc?.skill_tokens || null,
     styleProfile,
     rendererBackend: isRico25d ? 'rico_25d_puppet' : (shot.renderer_backend || 'three_3d_toon'),

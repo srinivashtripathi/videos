@@ -131,6 +131,7 @@ def get_character_voice_profile(
         "colors": dict(char.get("colors") or {}),
         "lang": norm_lang,
         "kokoro_voice": v_entry.get("kokoro") or v_entry.get("voice_id") or "am_michael",
+        "voice_blend": dict(v_entry.get("voice_blend") or char.get("voice_blend") or {}) if norm_lang == "en" else {},
         "edge_voice": v_entry.get("edge") or ("hi-IN-MadhurNeural" if norm_lang == "hi" else "en-IN-PrabhatNeural"),
         "speed": float(v_entry.get("speed") or 1.0),
         "pitch_shift_semitones": float(char.get("pitch_shift_semitones") or 0.0),

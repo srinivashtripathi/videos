@@ -168,8 +168,9 @@ def run_rico_visual_audio_qc(
     duration_s = probe["duration_s"]
     expected_w, expected_h = (1920, 1080) if target_aspect == "16:9" else (1080, 1920)
 
-    # 1. Sample 8 evenly spaced frames for white-void & motion-freeze audits
+    # 1. Sample 8 evenly spaced frames for white-void, brightness, & motion-freeze audits
     white_ratios: list[float] = []
+    luma_means: list[float] = []
     frame_arrays: list[np.ndarray] = []
     with tempfile.TemporaryDirectory() as td:
         for i in range(8):
@@ -186,9 +187,12 @@ def run_rico_visual_audio_qc(
             arr = np.asarray(Image.open(frame_png).convert("RGB"), dtype=np.float32)
             pure_white_mask = (arr[:, :, 0] > 245) & (arr[:, :, 1] > 245) & (arr[:, :, 2] > 245)
             white_ratios.append(float(np.mean(pure_white_mask)))
+            luma = 0.299 * arr[:, :, 0] + 0.587 * arr[:, :, 1] + 0.114 * arr[:, :, 2]
+            luma_means.append(float(np.mean(luma)))
             frame_arrays.append(arr)
 
     white_pixel_ratio = round(float(np.mean(white_ratios)) if white_ratios else 1.0, 4)
+    mean_luma = round(float(np.mean(luma_means)) if luma_means else 0.0, 2)
 
     # Exclude final staring close-up hold (last frame pair) from motion threshold
     diffs = [
@@ -307,15 +311,99 @@ def run_rico_visual_audio_qc(
     originality_passed = bool(orig_res.get("originality_passed", True))
     max_prior_similarity = float(orig_res.get("max_prior_similarity", 0.0))
 
+    # 4B. Rhubarb Lip-Sync hard QC gate
+    lipsync_path = REPO_ROOT / "audio" / video_id / "lipsync_tracks.json"
+    ts_json_path = REPO_ROOT / "audio" / video_id / "timestamps.json"
+    speaking_duration_s = 0.0
+    if ts_json_path.is_file():
+        try:
+            ts_doc = json.loads(ts_json_path.read_text(encoding="utf-8"))
+            for sc in ts_doc.get("scenes") or []:
+                nar = str(sc.get("narration") or "").strip()
+                tb = str(sc.get("tts_backend") or "").lower()
+                if nar and tb != "silence":
+                    sd = float(sc.get("duration_sec") or 0.0)
+                    if sd <= 0.0:
+                        sd = max(0.0, float(sc.get("end_sec") or 0.0) - float(sc.get("start_sec") or 0.0))
+                    speaking_duration_s += sd
+        except Exception:
+            speaking_duration_s = 0.0
+
+    lipsync_details: dict[str, Any] = {
+        "exists": lipsync_path.is_file(),
+        "unique_shapes": [],
+        "unique_shapes_count": 0,
+        "shape_changes": 0,
+        "speaking_duration_s": round(speaking_duration_s, 3),
+        "changes_per_speaking_sec": 0.0,
+        "dual_speaker_frames": 0,
+        "engines_used": [],
+    }
+    lipsync_active_ok = False
+    if lipsync_path.is_file():
+        try:
+            ls_doc = json.loads(lipsync_path.read_text(encoding="utf-8"))
+            chars_map = ls_doc.get("characters") if isinstance(ls_doc.get("characters"), dict) else {}
+            total_f = max(1, int(ls_doc.get("total_frames") or math.ceil(duration_s * 24.0)))
+            uniq_sh: set[str] = set()
+            total_changes = 0
+            dense_by_char: dict[str, list[str]] = {}
+            for cid, rows in chars_map.items():
+                if not isinstance(rows, list):
+                    continue
+                sorted_rows = sorted(rows, key=lambda r: int(r.get("frame", 0)))
+                arr = ["X"] * total_f
+                prev_s: str | None = None
+                for idx_r, r in enumerate(sorted_rows):
+                    f0 = max(0, int(r.get("frame", 0)))
+                    f1 = total_f if idx_r + 1 >= len(sorted_rows) else max(f0, min(total_f, int(sorted_rows[idx_r + 1].get("frame", total_f))))
+                    sh = str(r.get("shape") or "X").upper()
+                    uniq_sh.add(sh)
+                    if prev_s is not None and sh != prev_s:
+                        total_changes += 1
+                    prev_s = sh
+                    for fi in range(f0, min(total_f, f1)):
+                        arr[fi] = sh
+                dense_by_char[str(cid)] = arr
+
+            dual_frames = 0
+            cids = list(dense_by_char.keys())
+            for fi in range(total_f):
+                active_cnt = sum(1 for cid in cids if dense_by_char[cid][fi] != "X")
+                if active_cnt > 1:
+                    dual_frames += 1
+
+            eff_speak_s = speaking_duration_s if speaking_duration_s > 0.1 else max(0.5, duration_s * 0.6)
+            cps = total_changes / eff_speak_s
+            lipsync_details = {
+                "exists": True,
+                "unique_shapes": sorted(uniq_sh),
+                "unique_shapes_count": len(uniq_sh),
+                "shape_changes": total_changes,
+                "speaking_duration_s": round(speaking_duration_s, 3),
+                "changes_per_speaking_sec": round(cps, 2),
+                "dual_speaker_frames": dual_frames,
+                "engines_used": list(ls_doc.get("engines_used") or []),
+            }
+            lipsync_active_ok = bool(
+                len(uniq_sh) >= 4
+                and cps >= 3.0
+                and dual_frames == 0
+            )
+        except Exception as exc:
+            lipsync_details["error"] = str(exc)
+
     # 5. Hard gate evaluations
     backend_val = str(render_meta.get("renderer_backend") or render_meta.get("backend") or "")
     backend_ok = backend_val in ("rico_25d_puppet", "blender_gp_3d2d")
+    blender_gp_ok = backend_val == "blender_gp_3d2d"
     res_ok = probe["width"] == expected_w and probe["height"] == expected_h
     fps_ok = 23.0 <= probe["fps"] <= 25.0
     pix_ok = probe["pix_fmt"] == "yuv420p"
     dur_diff = abs(duration_s - expected_audio_duration_s) if expected_audio_duration_s > 0 else 0.0
     duration_sync_ok = dur_diff <= 0.60
     white_void_ok = white_pixel_ratio < 0.25
+    brightness_and_palette_ok = bool(105.0 <= mean_luma <= 228.0 and white_pixel_ratio < 0.25)
     motion_ok = mean_frame_motion >= 2.5
 
     all_passed = bool(
@@ -327,6 +415,8 @@ def run_rico_visual_audio_qc(
         and audio_audible
         and duration_sync_ok
         and white_void_ok
+        and brightness_and_palette_ok
+        and lipsync_active_ok
         and motion_ok
         and purity_ok
         and no_spoken_subscribe_cta
@@ -339,10 +429,15 @@ def run_rico_visual_audio_qc(
         "video_id": video_id,
         "style_profile": "rico_authentic_25d",
         "renderer_backend": backend_val,
+        "blender_gp_ok": blender_gp_ok,
         "target_resolution": f"{expected_w}x{expected_h}",
         "passed": all_passed,
         "qc_passed": all_passed,
         "white_pixel_ratio": white_pixel_ratio,
+        "mean_luma": mean_luma,
+        "brightness_and_palette_ok": brightness_and_palette_ok,
+        "lipsync_active_ok": lipsync_active_ok,
+        "lipsync_details": lipsync_details,
         "mean_frame_motion": mean_frame_motion,
         "duration_s": duration_s,
         "expected_audio_duration_s": round(expected_audio_duration_s, 3),
@@ -362,6 +457,7 @@ def run_rico_visual_audio_qc(
         "banned_placeholders_found": banned_found,
         "checks": {
             "rico_backend_check": backend_ok,
+            "blender_gp_ok": blender_gp_ok,
             "resolution_and_aspect": res_ok,
             "fps_24": fps_ok,
             "pix_fmt_yuv420p": pix_ok,
@@ -369,6 +465,8 @@ def run_rico_visual_audio_qc(
             "audio_audible": audio_audible,
             "duration_sync_check": duration_sync_ok,
             "white_void_check": white_void_ok,
+            "brightness_and_palette_ok": brightness_and_palette_ok,
+            "lipsync_active_ok": lipsync_active_ok,
             "motion_freeze_check": motion_ok,
             "purity_no_banned_placeholders": purity_ok,
             "no_spoken_subscribe_cta": no_spoken_subscribe_cta,
@@ -430,6 +528,7 @@ def _render_with_blender_gp(
 
     env = os.environ.copy()
     env["LIBGL_ALWAYS_SOFTWARE"] = "1"
+    lipsync_json = REPO_ROOT / "audio" / video_id / "lipsync_tracks.json"
     cmd = [
         xvfb_bin, "-a", blender_bin, "-b", "--python-exit-code", "1", "--python", str(gp_script), "--",
         "--shot-json", str(shots_json),
@@ -437,6 +536,7 @@ def _render_with_blender_gp(
         "--physics-track", str(physics_track_path),
         "--physics-events", str(physics_events_path),
         "--prosody-json", str(prosody_path),
+        "--lipsync-json", str(lipsync_json),
         "--out-mp4", str(raw_mp4),
         "--meta-out", str(meta_out),
         "--aspect", aspect,
@@ -512,6 +612,8 @@ def _render_with_remotion_4angle(
             "physics_track_path": str(physics_track_path),
             "physics_events_path": str(physics_events_path),
             "prosody_path": str(prosody_path),
+            "lipsync_tracks_path": str(REPO_ROOT / "audio" / video_id / "lipsync_tracks.json"),
+            "scene_start_sec": float(sc_ts.get("start_sec") or 0.0),
             "skill_plan_path": str(skill_plan_path),
             "burn_captions": bool(burn_captions),
             "show_subscribe_pill": bool(show_subscribe_pill),
@@ -778,6 +880,10 @@ def run_rico_25d_pipeline(
         "auto_retry_used": retry_used,
         "fallback_reason": fallback_reason,
         "white_pixel_ratio": qc_report.get("white_pixel_ratio"),
+        "mean_luma": qc_report.get("mean_luma"),
+        "brightness_and_palette_ok": qc_report.get("brightness_and_palette_ok"),
+        "lipsync_active_ok": qc_report.get("lipsync_active_ok"),
+        "blender_gp_ok": qc_report.get("blender_gp_ok"),
         "mean_frame_motion": qc_report.get("mean_frame_motion"),
         "duration_s": qc_report.get("duration_s"),
         "duration_diff_s": qc_report.get("duration_diff_s"),

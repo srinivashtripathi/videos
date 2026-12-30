@@ -40,6 +40,7 @@ export interface ExplainerProps {
   physicsFrames?: any[] | null;
   physicsEvents?: any[] | null;
   prosodyFrames?: any[] | null;
+  lipsyncTracks?: Record<string, Array<{ frame: number; shape: string; open?: number }>> | null;
   skillTokens?: Record<string, any> | null;
   styleProfile?: string;
   rendererBackend?: string;
@@ -111,6 +112,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   physicsFrames = null,
   physicsEvents = null,
   prosodyFrames = null,
+  lipsyncTracks = null,
   skillTokens = null,
   styleProfile = '',
   rendererBackend = '',
@@ -161,6 +163,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
           height={height}
           physicsEvents={physicsEvents || undefined}
           prosodyFrames={prosodyFrames || undefined}
+          lipsyncTracks={lipsyncTracks}
           burnCaptions={Boolean(burnCaptions)}
           showSubscribePill={Boolean(showSubscribePill)}
           watermarkText={watermarkText}

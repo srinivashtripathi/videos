@@ -50,6 +50,7 @@ export interface RicoPuppetProps {
   silhouette?: boolean;
   isSpeaking?: boolean;
   prosodyRms?: number;
+  mouthShape?: string;
   gazeX?: number;
   gazeY?: number;
   action?: string;
@@ -481,6 +482,7 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   silhouette = false,
   isSpeaking = false,
   prosodyRms = 0,
+  mouthShape,
   gazeX = 0,
   gazeY = 0,
   action = 'idle',
@@ -996,32 +998,109 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
                   <path d="M -18 -18 Q 0 -12 18 -18" stroke={INK} strokeWidth={3.4} fill="none" strokeLinecap="round" />
                 </>
               ) : !silhouette ? (
-                /* Preston Blair viseme mouth (with trembling double-inked jaw on hyper_detailed_shock_face!) */
-                isHyperShock ? (
-                  <g transform={`translate(${(isSide ? 18 : is3Q ? 8 : 0) + Math.sin(t * 48) * 2.2}, -16)`}>
-                    <ellipse cx={0} cy={0} rx={17} ry={21} fill="#361414" stroke={INK} strokeWidth={4.2} />
-                    <ellipse cx={0} cy={0} rx={21} ry={25} fill="none" stroke={INK} strokeWidth={2.0} opacity={0.65} />
-                    <rect x={-11} y={-17} width={22} height={6} fill="#F5F3E8" />
-                    <ellipse cx={0} cy={10} rx={10} ry={5} fill="#A34040" />
-                  </g>
-                ) : isShock || expr === 'dread_horror' ? (
-                  <g transform={`translate(${isSide ? 18 : is3Q ? 8 : 0}, -18)`}>
-                    <ellipse cx={0} cy={0} rx={15} ry={18 * Math.max(0.65, mouthOpen)} fill="#451A1A" stroke={INK} strokeWidth={3.6} />
-                    <ellipse cx={0} cy={8} rx={9} ry={5} fill="#A34040" />
-                  </g>
-                ) : isLaugh || mouthOpen > 0.42 ? (
-                  <g transform={`translate(${isSide ? 16 : is3Q ? 8 : 0}, -20)`}>
-                    <path d={`M -20 -4 L 20 -4 Q 20 ${16 + mouthOpen * 12} 0 ${16 + mouthOpen * 12} Q -20 ${16 + mouthOpen * 12} -20 -4 Z`} fill="#451A1A" stroke={INK} strokeWidth={3.4} />
-                    <rect x={-16} y={-3} width={32} height={6} fill="#F5F3E8" />
-                    <ellipse cx={0} cy={8 + mouthOpen * 5} rx={10} ry={4.5} fill="#A34040" />
-                  </g>
-                ) : isSmug ? (
-                  <path d={`M ${-10 + (isSide ? 18 : is3Q ? 8 : 0)} -18 Q ${6 + (isSide ? 18 : is3Q ? 8 : 0)} -12 ${18 + (isSide ? 18 : is3Q ? 8 : 0)} -24`} stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />
-                ) : isSad ? (
-                  <path d={`M ${-14 + (isSide ? 18 : is3Q ? 8 : 0)} -12 Q ${0 + (isSide ? 18 : is3Q ? 8 : 0)} -24 ${14 + (isSide ? 18 : is3Q ? 8 : 0)} -12`} stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />
-                ) : (
-                  <line x1={-12 + (isSide ? 18 : is3Q ? 8 : 0)} y1={-18} x2={12 + (isSide ? 18 : is3Q ? 8 : 0)} y2={-18} stroke={INK} strokeWidth={3.6} strokeLinecap="round" />
-                )
+                /* 9-shape Rhubarb lip-sync mouth controller (with fallback to expression/RMS when mouthShape omitted) */
+                (() => {
+                  const mx = isSide ? 18 : is3Q ? 8 : 0;
+                  const ms = String(mouthShape || '').toUpperCase();
+                  if (isHyperShock) {
+                    return (
+                      <g transform={`translate(${mx + Math.sin(t * 48) * 2.2}, -16)`}>
+                        <ellipse cx={0} cy={0} rx={17} ry={21} fill="#361414" stroke={INK} strokeWidth={4.2} />
+                        <ellipse cx={0} cy={0} rx={21} ry={25} fill="none" stroke={INK} strokeWidth={2.0} opacity={0.65} />
+                        <rect x={-11} y={-17} width={22} height={6} fill="#F5F3E8" />
+                        <ellipse cx={0} cy={10} rx={10} ry={5} fill="#A34040" />
+                      </g>
+                    );
+                  }
+                  if (ms && ms !== 'X') {
+                    if (ms === 'A') {
+                      return <line x1={mx - 15} y1={-18} x2={mx + 15} y2={-18} stroke={INK} strokeWidth={4.6} strokeLinecap="round" />;
+                    }
+                    if (ms === 'B') {
+                      return (
+                        <g transform={`translate(${mx}, -19)`}>
+                          <rect x={-18} y={-6} width={36} height={12} rx={5} fill="#451A1A" stroke={INK} strokeWidth={3.2} />
+                          <rect x={-15} y={-4.5} width={30} height={5} rx={1} fill="#F5F3E8" />
+                        </g>
+                      );
+                    }
+                    if (ms === 'C') {
+                      return (
+                        <g transform={`translate(${mx}, -18)`}>
+                          <ellipse cx={0} cy={0} rx={17} ry={11} fill="#451A1A" stroke={INK} strokeWidth={3.4} />
+                          <rect x={-13} y={-9} width={26} height={5} rx={1} fill="#F5F3E8" />
+                          <ellipse cx={0} cy={6} rx={9} ry={4} fill="#A34040" />
+                        </g>
+                      );
+                    }
+                    if (ms === 'D') {
+                      return (
+                        <g transform={`translate(${mx}, -17)`}>
+                          <ellipse cx={0} cy={0} rx={19} ry={17} fill="#451A1A" stroke={INK} strokeWidth={3.6} />
+                          <rect x={-14} y={-14} width={28} height={6} rx={1} fill="#F5F3E8" />
+                          <ellipse cx={0} cy={9} rx={11} ry={5.5} fill="#A34040" />
+                        </g>
+                      );
+                    }
+                    if (ms === 'E') {
+                      return (
+                        <g transform={`translate(${mx}, -18)`}>
+                          <ellipse cx={0} cy={0} rx={12} ry={13} fill="#451A1A" stroke={INK} strokeWidth={3.4} />
+                          <ellipse cx={0} cy={7} rx={7} ry={4} fill="#A34040" />
+                        </g>
+                      );
+                    }
+                    if (ms === 'F') {
+                      return (
+                        <g transform={`translate(${mx}, -18)`}>
+                          <ellipse cx={0} cy={0} rx={7.5} ry={9.5} fill="#451A1A" stroke={INK} strokeWidth={3.3} />
+                        </g>
+                      );
+                    }
+                    if (ms === 'G') {
+                      return (
+                        <g transform={`translate(${mx}, -18)`}>
+                          <path d="M -16 -5 L 16 -5 Q 16 7 0 7 Q -16 7 -16 -5 Z" fill="#451A1A" stroke={INK} strokeWidth={3.2} />
+                          <rect x={-13} y={-4} width={26} height={6} rx={1} fill="#F5F3E8" />
+                          <line x1={-15} y1={4} x2={15} y2={4} stroke="#E4B8A8" strokeWidth={2.6} strokeLinecap="round" />
+                        </g>
+                      );
+                    }
+                    if (ms === 'H') {
+                      return (
+                        <g transform={`translate(${mx}, -18)`}>
+                          <ellipse cx={0} cy={0} rx={16} ry={12} fill="#451A1A" stroke={INK} strokeWidth={3.4} />
+                          <rect x={-12} y={-10} width={24} height={5} rx={1} fill="#F5F3E8" />
+                          <path d="M -7 7 Q 0 -3 8 6 Z" fill="#C96464" stroke={INK} strokeWidth={1.6} />
+                        </g>
+                      );
+                    }
+                  }
+                  if (isShock || expr === 'dread_horror') {
+                    return (
+                      <g transform={`translate(${mx}, -18)`}>
+                        <ellipse cx={0} cy={0} rx={15} ry={18 * Math.max(0.65, ms === 'X' && !isSpeaking ? 0.85 : mouthOpen)} fill="#451A1A" stroke={INK} strokeWidth={3.6} />
+                        <ellipse cx={0} cy={8} rx={9} ry={5} fill="#A34040" />
+                      </g>
+                    );
+                  }
+                  if (isLaugh || (!ms && mouthOpen > 0.42)) {
+                    return (
+                      <g transform={`translate(${mx}, -20)`}>
+                        <path d={`M -20 -4 L 20 -4 Q 20 ${16 + mouthOpen * 12} 0 ${16 + mouthOpen * 12} Q -20 ${16 + mouthOpen * 12} -20 -4 Z`} fill="#451A1A" stroke={INK} strokeWidth={3.4} />
+                        <rect x={-16} y={-3} width={32} height={6} fill="#F5F3E8" />
+                        <ellipse cx={0} cy={8 + mouthOpen * 5} rx={10} ry={4.5} fill="#A34040" />
+                      </g>
+                    );
+                  }
+                  if (isSmug) {
+                    return <path d={`M ${-10 + mx} -18 Q ${6 + mx} -12 ${18 + mx} -24`} stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />;
+                  }
+                  if (isSad) {
+                    return <path d={`M ${-14 + mx} -12 Q ${mx} -24 ${14 + mx} -12`} stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />;
+                  }
+                  return <line x1={-12 + mx} y1={-18} x2={12 + mx} y2={-18} stroke={INK} strokeWidth={3.6} strokeLinecap="round" />;
+                })()
               ) : null}
 
               {/* Tears on crying_bawl only */}

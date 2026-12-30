@@ -149,6 +149,16 @@ jobs:
           curl -fL -o "$HOME/.cache/kokoro-onnx/kokoro-v1.0.onnx" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           curl -fL -o "$HOME/.cache/kokoro-onnx/voices-v1.0.bin" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 
+      - name: Cache Rhubarb Lip Sync v1.14.0
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/rhubarb
+          key: rhubarb-linux-1.14.0
+
+      - name: Install Rhubarb Lip Sync v1.14.0 (CPU-only)
+        run: |
+          python3 scripts/lipsync_rhubarb.py --install || echo "Rhubarb download skipped; RMS+phoneme fallback active"
+
       - name: Scan viral documentary radar (optional YouTube API with queue fallback)
         id: viral
         env:
