@@ -1,0 +1,302 @@
+{
+  "video_id": "dl-unmuted-mic",
+  "scene_id": "scene_4",
+  "scene_number": 4,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "speaker_id": "sam_sarcastic",
+  "listener_id": "vik_petty_rival",
+  "voice": "blend(am_fenrir:0.45+am_michael:0.55)",
+  "speed": 1.06,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-unmuted-mic/scene_4.wav",
+  "start_sec": 10.164,
+  "end_sec": 12.858,
+  "duration_sec": 2.694,
+  "narration": "Packing my bags for Antarctica right now!",
+  "tagged_text": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Packing my bags for Antarctica right now!",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "worms_eye_twist",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 10.164,
+      "global_frame": 244
+    },
+    {
+      "cue_type": "ACTION",
+      "value": "sprint_blur",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 10.164,
+      "global_frame": 244
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "panic",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 10.164,
+      "global_frame": 244
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "MBP",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "AI",
+      "start": 0.005,
+      "end": 0.06
+    },
+    {
+      "viseme": "E",
+      "start": 0.06,
+      "end": 0.115
+    },
+    {
+      "viseme": "L",
+      "start": 0.115,
+      "end": 0.17
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.17,
+      "end": 0.26
+    },
+    {
+      "viseme": "E",
+      "start": 0.26,
+      "end": 0.35
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.35,
+      "end": 0.5
+    },
+    {
+      "viseme": "AI",
+      "start": 0.5,
+      "end": 0.65
+    },
+    {
+      "viseme": "FV",
+      "start": 0.65,
+      "end": 0.77
+    },
+    {
+      "viseme": "O",
+      "start": 0.77,
+      "end": 0.89
+    },
+    {
+      "viseme": "L",
+      "start": 0.89,
+      "end": 1.01
+    },
+    {
+      "viseme": "AI",
+      "start": 1.01,
+      "end": 1.034
+    },
+    {
+      "viseme": "L",
+      "start": 1.034,
+      "end": 1.058
+    },
+    {
+      "viseme": "AI",
+      "start": 1.058,
+      "end": 1.082
+    },
+    {
+      "viseme": "L",
+      "start": 1.082,
+      "end": 1.106
+    },
+    {
+      "viseme": "E",
+      "start": 1.106,
+      "end": 1.13
+    },
+    {
+      "viseme": "L",
+      "start": 1.13,
+      "end": 1.37
+    },
+    {
+      "viseme": "E",
+      "start": 1.37,
+      "end": 1.61
+    },
+    {
+      "viseme": "L",
+      "start": 1.61,
+      "end": 1.85
+    },
+    {
+      "viseme": "L",
+      "start": 1.85,
+      "end": 2.01
+    },
+    {
+      "viseme": "U",
+      "start": 2.01,
+      "end": 2.17
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.03,
+      "value": "A"
+    },
+    {
+      "start": 0.03,
+      "end": 0.11,
+      "value": "C"
+    },
+    {
+      "start": 0.11,
+      "end": 0.32,
+      "value": "B"
+    },
+    {
+      "start": 0.32,
+      "end": 0.34,
+      "value": "A"
+    },
+    {
+      "start": 0.34,
+      "end": 0.41,
+      "value": "C"
+    },
+    {
+      "start": 0.41,
+      "end": 0.48,
+      "value": "A"
+    },
+    {
+      "start": 0.48,
+      "end": 0.82,
+      "value": "C"
+    },
+    {
+      "start": 0.82,
+      "end": 0.96,
+      "value": "B"
+    },
+    {
+      "start": 0.96,
+      "end": 1.03,
+      "value": "G"
+    },
+    {
+      "start": 1.03,
+      "end": 1.1,
+      "value": "E"
+    },
+    {
+      "start": 1.1,
+      "end": 1.17,
+      "value": "C"
+    },
+    {
+      "start": 1.17,
+      "end": 1.24,
+      "value": "B"
+    },
+    {
+      "start": 1.24,
+      "end": 1.38,
+      "value": "D"
+    },
+    {
+      "start": 1.38,
+      "end": 1.52,
+      "value": "B"
+    },
+    {
+      "start": 1.52,
+      "end": 1.8,
+      "value": "C"
+    },
+    {
+      "start": 1.8,
+      "end": 1.87,
+      "value": "B"
+    },
+    {
+      "start": 1.87,
+      "end": 2.29,
+      "value": "C"
+    },
+    {
+      "start": 2.29,
+      "end": 2.36,
+      "value": "E"
+    },
+    {
+      "start": 2.36,
+      "end": 2.69,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Packing my bags for Antarctica right now.",
+      "start": 0.0,
+      "end": 2.22
+    }
+  ],
+  "words": [
+    {
+      "word": "Packing",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "my",
+      "start": 0.22,
+      "end": 0.4
+    },
+    {
+      "word": "bags",
+      "start": 0.4,
+      "end": 0.7
+    },
+    {
+      "word": "for",
+      "start": 0.7,
+      "end": 1.06
+    },
+    {
+      "word": "Antarctica",
+      "start": 1.06,
+      "end": 1.18
+    },
+    {
+      "word": "right",
+      "start": 1.18,
+      "end": 1.9
+    },
+    {
+      "word": "now.",
+      "start": 1.9,
+      "end": 2.22
+    }
+  ]
+}

@@ -1,0 +1,1916 @@
+{
+  "video_id": "dl-unmuted-mic",
+  "niche_pack": "daily_life_comedy",
+  "lang": "en",
+  "choreography_id": "",
+  "furniture_parent": "",
+  "allow_dust_fight": true,
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/dl-unmuted-mic/skill_plan.json",
+  "prosody_path": "audio/dl-unmuted-mic/prosody.json",
+  "cutaway_count": 0,
+  "continuity_validated": true,
+  "continuity_fixes": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Who built this forty-slide snooze fest? Pure comedic tragedy",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 4.08,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "ROASTING THE MEETING",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "O",
+          "start": 0.01,
+          "end": 0.07
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.07,
+          "end": 0.115
+        },
+        {
+          "viseme": "U",
+          "start": 0.115,
+          "end": 0.16
+        },
+        {
+          "viseme": "E",
+          "start": 0.16,
+          "end": 0.205
+        },
+        {
+          "viseme": "L",
+          "start": 0.205,
+          "end": 0.25
+        },
+        {
+          "viseme": "L",
+          "start": 0.25,
+          "end": 0.35
+        },
+        {
+          "viseme": "E",
+          "start": 0.35,
+          "end": 0.45
+        },
+        {
+          "viseme": "Rest",
+          "start": 0.45,
+          "end": 0.73
+        },
+        {
+          "viseme": "L",
+          "start": 0.73,
+          "end": 0.85
+        },
+        {
+          "viseme": "E",
+          "start": 0.85,
+          "end": 0.97
+        },
+        {
+          "viseme": "L",
+          "start": 0.97,
+          "end": 1.09
+        },
+        {
+          "viseme": "E",
+          "start": 1.09,
+          "end": 1.21
+        },
+        {
+          "viseme": "L",
+          "start": 1.21,
+          "end": 1.357
+        },
+        {
+          "viseme": "U",
+          "start": 1.357,
+          "end": 1.503
+        },
+        {
+          "viseme": "E",
+          "start": 1.503,
+          "end": 1.65
+        },
+        {
+          "viseme": "FV",
+          "start": 1.65,
+          "end": 1.723
+        },
+        {
+          "viseme": "E",
+          "start": 1.723,
+          "end": 1.797
+        },
+        {
+          "viseme": "L",
+          "start": 1.797,
+          "end": 1.87
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.21,
+          "end": 2.285
+        },
+        {
+          "viseme": "U",
+          "start": 2.285,
+          "end": 2.36
+        },
+        {
+          "viseme": "L",
+          "start": 2.36,
+          "end": 2.435
+        },
+        {
+          "viseme": "E",
+          "start": 2.435,
+          "end": 2.51
+        },
+        {
+          "viseme": "O",
+          "start": 2.51,
+          "end": 2.574
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.574,
+          "end": 2.638
+        },
+        {
+          "viseme": "E",
+          "start": 2.638,
+          "end": 2.702
+        },
+        {
+          "viseme": "L",
+          "start": 2.702,
+          "end": 2.766
+        },
+        {
+          "viseme": "E",
+          "start": 2.766,
+          "end": 2.83
+        },
+        {
+          "viseme": "L",
+          "start": 2.83,
+          "end": 2.942
+        },
+        {
+          "viseme": "AI",
+          "start": 2.942,
+          "end": 3.054
+        },
+        {
+          "viseme": "E",
+          "start": 3.054,
+          "end": 3.166
+        },
+        {
+          "viseme": "L",
+          "start": 3.166,
+          "end": 3.278
+        },
+        {
+          "viseme": "E",
+          "start": 3.278,
+          "end": 3.39
+        }
+      ],
+      "prosody_ref": "audio/dl-unmuted-mic/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop",
+          "coffee_mug"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "silhouette_hook",
+            "line_text": "Who built this",
+            "display_text": "Who built this forty-slide snooze fest? Pure comedic tragedy.",
+            "start_frac": 0.0,
+            "end_frac": 0.145,
+            "duration_sec": 0.592,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop",
+              "coffee_mug"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "coffee_mug"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "smug",
+            "mood_right": "side_eye",
+            "speaker_mood": "smug",
+            "listener_mood": "side_eye",
+            "camera_mode": "wide_tiny_stage",
+            "camera_vantage": "vantage_wide_establishing",
+            "vocal_emotion": "sarcastic_deadpan",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "silhouette_enter",
+            "silhouette": true,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "none",
+            "has_second_char": false,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "vik_petty_rival",
+            "gaze_target": "other_speaker",
+            "speech_text": "WHO BUILT",
+            "reaction_tag": "LIVE!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "calm_setup",
+            "rico_camera_mode": "wide_tiny_stage",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "smug_scheming",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "silhouette_hook",
+            "line_text": "forty-slide snooze fest?",
+            "display_text": "forty-slide snooze fest?",
+            "start_frac": 0.145,
+            "end_frac": 0.494,
+            "duration_sec": 1.424,
+            "room": "office_cubicle",
+            "lighting": "morning_gold",
+            "prop": "coffee_mug",
+            "exact_props": [
+              "laptop",
+              "coffee_mug"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "coffee_mug"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "smug",
+            "mood_right": "side_eye",
+            "speaker_mood": "smug",
+            "listener_mood": "side_eye",
+            "camera_mode": "rack_focus_prop_to_face",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "sarcastic_deadpan",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "silhouette_enter",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "alarm",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "vik_petty_rival",
+            "gaze_target": "other_speaker",
+            "speech_text": "FORTY SLIDE SNOOZE",
+            "reaction_tag": "WAKE UP!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "rack_focus_prop_to_face",
+            "view_angle": "side_profile",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "smug_scheming",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "silhouette_hook",
+            "line_text": "Pure comedic tragedy.",
+            "display_text": "Pure comedic tragedy.",
+            "start_frac": 0.494,
+            "end_frac": 1.0,
+            "duration_sec": 2.064,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "coffee_mug",
+            "exact_props": [
+              "laptop",
+              "coffee_mug"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "coffee_mug"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "confused",
+            "mood_right": "side_eye",
+            "speaker_mood": "confused",
+            "listener_mood": "side_eye",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "silhouette_enter",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "pop",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "vik_petty_rival",
+            "gaze_target": "other_speaker",
+            "speech_text": "PURE COMEDIC TRAGEDY",
+            "reaction_tag": "LIVE!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "confused_squint",
+            "expression_right": "side_eye_suspicious",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Who built this forty-slide snooze fest? Pure comedic tragedy. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Who built this forty-slide snooze fest? Pure comedic tragedy. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "vik_petty_rival",
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Thanks for sharing that with the entire boardroom, Sam",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 3.454,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "ROASTING THE MEETING",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.08,
+          "global_frame": 98
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.08,
+          "global_frame": 98
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "evil_scheme",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 4.08,
+          "global_frame": 98
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.017,
+          "end": 0.083
+        },
+        {
+          "viseme": "L",
+          "start": 0.083,
+          "end": 0.15
+        },
+        {
+          "viseme": "FV",
+          "start": 0.15,
+          "end": 0.223
+        },
+        {
+          "viseme": "O",
+          "start": 0.223,
+          "end": 0.297
+        },
+        {
+          "viseme": "L",
+          "start": 0.297,
+          "end": 0.37
+        },
+        {
+          "viseme": "L",
+          "start": 0.37,
+          "end": 0.434
+        },
+        {
+          "viseme": "AI",
+          "start": 0.434,
+          "end": 0.498
+        },
+        {
+          "viseme": "L",
+          "start": 0.498,
+          "end": 0.562
+        },
+        {
+          "viseme": "E",
+          "start": 0.562,
+          "end": 0.626
+        },
+        {
+          "viseme": "L",
+          "start": 0.626,
+          "end": 0.69
+        },
+        {
+          "viseme": "L",
+          "start": 0.69,
+          "end": 0.823
+        },
+        {
+          "viseme": "AI",
+          "start": 0.823,
+          "end": 0.957
+        },
+        {
+          "viseme": "L",
+          "start": 0.957,
+          "end": 1.09
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.09,
+          "end": 1.15
+        },
+        {
+          "viseme": "E",
+          "start": 1.15,
+          "end": 1.21
+        },
+        {
+          "viseme": "L",
+          "start": 1.21,
+          "end": 1.27
+        },
+        {
+          "viseme": "L",
+          "start": 1.27,
+          "end": 1.36
+        },
+        {
+          "viseme": "E",
+          "start": 1.36,
+          "end": 1.45
+        },
+        {
+          "viseme": "E",
+          "start": 1.45,
+          "end": 1.51
+        },
+        {
+          "viseme": "L",
+          "start": 1.51,
+          "end": 1.57
+        },
+        {
+          "viseme": "E",
+          "start": 1.57,
+          "end": 1.63
+        },
+        {
+          "viseme": "L",
+          "start": 1.63,
+          "end": 1.69
+        },
+        {
+          "viseme": "E",
+          "start": 1.69,
+          "end": 1.75
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.75,
+          "end": 1.894
+        },
+        {
+          "viseme": "O",
+          "start": 1.894,
+          "end": 2.038
+        },
+        {
+          "viseme": "AI",
+          "start": 2.038,
+          "end": 2.182
+        },
+        {
+          "viseme": "L",
+          "start": 2.182,
+          "end": 2.326
+        },
+        {
+          "viseme": "U",
+          "start": 2.326,
+          "end": 2.47
+        },
+        {
+          "viseme": "AI",
+          "start": 2.73,
+          "end": 2.83
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.83,
+          "end": 2.93
+        }
+      ],
+      "prosody_ref": "audio/dl-unmuted-mic/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop",
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "Thanks for sharing",
+            "display_text": "Thanks for sharing that with the entire boardroom, Sam.",
+            "start_frac": 0.0,
+            "end_frac": 0.248,
+            "duration_sec": 0.857,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop",
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "phone"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "confused",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "confused",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "ots_speaker_r",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "whoosh_smear",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "vik_petty_rival",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "THANKS SHARING",
+            "reaction_tag": "LIVE!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "confused_squint",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "crescent_smear",
+            "smear_duration_frames": 3,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "that with the",
+            "display_text": "that with the",
+            "start_frac": 0.248,
+            "end_frac": 0.503,
+            "duration_sec": 0.881,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "phone",
+            "exact_props": [
+              "laptop",
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "phone"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "confused",
+            "mood_right": "confused",
+            "speaker_mood": "confused",
+            "listener_mood": "confused",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "ots_speaker_r",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "vik_petty_rival",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "THAT WITH THE",
+            "reaction_tag": "LIVE!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "confused_squint",
+            "expression_right": "confused_squint",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "entire boardroom, Sam.",
+            "display_text": "entire boardroom, Sam.",
+            "start_frac": 0.503,
+            "end_frac": 1.0,
+            "duration_sec": 1.717,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "phone",
+            "exact_props": [
+              "laptop",
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "phone"
+            ],
+            "action": "point_roast",
+            "action_choreography": "point_roast",
+            "mood_left": "confused",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "confused",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "angry_shout",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "ots_speaker_r",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "vik_petty_rival",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "ENTIRE BOARDROOM SAM",
+            "reaction_tag": "LIVE!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "tiny_tremble_shadow",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "dread_horror",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "impact_stars",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Thanks for sharing that with the entire boardroom, Sam. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Thanks for sharing that with the entire boardroom, Sam. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Wait\u2014the mic light is glowing bright green?!",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 2.63,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "ROASTING THE MEETING",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.534,
+          "global_frame": 181
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.534,
+          "global_frame": 181
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 7.534,
+          "global_frame": 181
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.015,
+          "end": 0.08
+        },
+        {
+          "viseme": "E",
+          "start": 0.08,
+          "end": 0.145
+        },
+        {
+          "viseme": "L",
+          "start": 0.145,
+          "end": 0.21
+        },
+        {
+          "viseme": "L",
+          "start": 0.21,
+          "end": 0.28
+        },
+        {
+          "viseme": "E",
+          "start": 0.28,
+          "end": 0.35
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.35,
+          "end": 0.438
+        },
+        {
+          "viseme": "E",
+          "start": 0.438,
+          "end": 0.526
+        },
+        {
+          "viseme": "L",
+          "start": 0.526,
+          "end": 0.614
+        },
+        {
+          "viseme": "E",
+          "start": 0.614,
+          "end": 0.702
+        },
+        {
+          "viseme": "L",
+          "start": 0.702,
+          "end": 0.79
+        },
+        {
+          "viseme": "E",
+          "start": 0.79,
+          "end": 1.01
+        },
+        {
+          "viseme": "L",
+          "start": 1.01,
+          "end": 1.065
+        },
+        {
+          "viseme": "U",
+          "start": 1.065,
+          "end": 1.12
+        },
+        {
+          "viseme": "E",
+          "start": 1.12,
+          "end": 1.175
+        },
+        {
+          "viseme": "L",
+          "start": 1.175,
+          "end": 1.23
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.23,
+          "end": 1.33
+        },
+        {
+          "viseme": "L",
+          "start": 1.33,
+          "end": 1.43
+        },
+        {
+          "viseme": "E",
+          "start": 1.43,
+          "end": 1.53
+        },
+        {
+          "viseme": "L",
+          "start": 1.53,
+          "end": 1.63
+        },
+        {
+          "viseme": "L",
+          "start": 1.63,
+          "end": 1.73
+        },
+        {
+          "viseme": "E",
+          "start": 1.73,
+          "end": 1.83
+        },
+        {
+          "viseme": "L",
+          "start": 1.83,
+          "end": 1.93
+        }
+      ],
+      "prosody_ref": "audio/dl-unmuted-mic/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop",
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "snap_cut_twist",
+            "line_text": "Wait\u2014the mic light is glowing bright green?!",
+            "display_text": "Wait\u2014the mic light is glowing bright green?!",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 2.63,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop",
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "phone"
+            ],
+            "action": "jaw_drop_freeze",
+            "action_choreography": "jaw_drop_freeze",
+            "mood_left": "shock",
+            "mood_right": "smug",
+            "speaker_mood": "shock",
+            "listener_mood": "smug",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "snap_reaction_cu",
+            "silhouette": false,
+            "pause_after_sec": 0.3,
+            "dead_silence_s": 0.3,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "gasp_shock",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "vik_petty_rival",
+            "gaze_target": "other_speaker",
+            "speech_text": "WAIT MIC LIGHT",
+            "reaction_tag": "LIVE!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Wait\u2014the mic light is glowing bright green?!. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Wait\u2014the mic light is glowing bright green?!. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Packing my bags for Antarctica right now!",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 2.694,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "ROASTING THE MEETING",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.164,
+          "global_frame": 244
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "sprint_blur",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.164,
+          "global_frame": 244
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.164,
+          "global_frame": 244
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
+          "start": 0.005,
+          "end": 0.06
+        },
+        {
+          "viseme": "E",
+          "start": 0.06,
+          "end": 0.115
+        },
+        {
+          "viseme": "L",
+          "start": 0.115,
+          "end": 0.17
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.17,
+          "end": 0.26
+        },
+        {
+          "viseme": "E",
+          "start": 0.26,
+          "end": 0.35
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.35,
+          "end": 0.5
+        },
+        {
+          "viseme": "AI",
+          "start": 0.5,
+          "end": 0.65
+        },
+        {
+          "viseme": "FV",
+          "start": 0.65,
+          "end": 0.77
+        },
+        {
+          "viseme": "O",
+          "start": 0.77,
+          "end": 0.89
+        },
+        {
+          "viseme": "L",
+          "start": 0.89,
+          "end": 1.01
+        },
+        {
+          "viseme": "AI",
+          "start": 1.01,
+          "end": 1.034
+        },
+        {
+          "viseme": "L",
+          "start": 1.034,
+          "end": 1.058
+        },
+        {
+          "viseme": "AI",
+          "start": 1.058,
+          "end": 1.082
+        },
+        {
+          "viseme": "L",
+          "start": 1.082,
+          "end": 1.106
+        },
+        {
+          "viseme": "E",
+          "start": 1.106,
+          "end": 1.13
+        },
+        {
+          "viseme": "L",
+          "start": 1.13,
+          "end": 1.37
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.61
+        },
+        {
+          "viseme": "L",
+          "start": 1.61,
+          "end": 1.85
+        },
+        {
+          "viseme": "L",
+          "start": 1.85,
+          "end": 2.01
+        },
+        {
+          "viseme": "U",
+          "start": 2.01,
+          "end": 2.17
+        }
+      ],
+      "prosody_ref": "audio/dl-unmuted-mic/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop",
+          "wallet"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "Packing my bags for Antarctica right now!",
+            "display_text": "Packing my bags for Antarctica right now!",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 2.694,
+            "room": "office_cubicle",
+            "lighting": "kitchen_warm",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop",
+              "wallet"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "wallet"
+            ],
+            "action": "sprint_blur",
+            "action_choreography": "sprint_blur",
+            "mood_left": "panic",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "panic",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "worms_eye_looming",
+            "camera_vantage": "vantage_low_prop_worms_eye",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "worms_eye_twist",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "social_awkwardness",
+            "sfx": "dread_horn",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "vik_petty_rival",
+            "gaze_target": "other_speaker",
+            "speech_text": "PACKING MY BAGS",
+            "reaction_tag": "HOT!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "worms_eye_looming",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Packing my bags for Antarctica right now!. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK \u2014 Packing my bags for Antarctica right now!. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "speaker": "sam_sarcastic",
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "sam_sarcastic",
+          "role": "Sleep-Deprived Everyman",
+          "wardrobe": "Backward cap and subtle hoodie collar",
+          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 1.8,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "ROASTING THE MEETING",
+        "REALITY CHECK"
+      ],
+      "inline_cues": [],
+      "visemes": [],
+      "prosody_ref": "audio/dl-unmuted-mic/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "daily_life_comedy",
+        "lang": "en",
+        "primary_room": "office_cubicle",
+        "primary_prop": "laptop",
+        "props_in_scene": [
+          "laptop",
+          "wallet"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 4,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "staring_cu_punchline",
+            "line_text": "",
+            "display_text": "",
+            "start_frac": 0.0,
+            "end_frac": 1.0,
+            "duration_sec": 1.8,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "laptop",
+            "exact_props": [
+              "laptop",
+              "wallet"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "laptop",
+              "wallet"
+            ],
+            "action": "look_down_shock",
+            "action_choreography": "look_down_shock",
+            "mood_left": "blank_stare",
+            "mood_right": "smug",
+            "speaker_mood": "blank_stare",
+            "listener_mood": "smug",
+            "camera_mode": "staring_cu_hold",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "dining_table",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": "staring_cu_hold",
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 1.8,
+            "is_silent_beat": true,
+            "category": "social_awkwardness",
+            "sfx": "vine_boom",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "vik_petty_rival",
+            "gaze_target": "other_speaker",
+            "speech_text": "",
+            "reaction_tag": "LIVE!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "necktie",
+              "sunglasses",
+              "suit_jacket"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#dc2626",
+            "left_tie": null,
+            "right_tie": "#dc2626",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "staring_cu_punchline",
+            "rico_camera_mode": "staring_cu_hold",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "none",
+            "prop_anchor": "table",
+            "palette": "gym_muted",
+            "expression_left": "staring_soul",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          }
+        ],
+        "style_profile": "rico_authentic_25d",
+        "renderer_backend": "rico_25d_puppet",
+        "palette": "gym_muted",
+        "ambience_type": "room_tone"
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Roasting the Meeting While Unmuted \u2014 REALITY CHECK. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Roasting the Meeting While Unmuted \u2014 REALITY CHECK. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ],
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "allow_fullscreen_explainer_cutaways": false,
+  "palette": "gym_muted",
+  "ambience_type": "morning_birds"
+}

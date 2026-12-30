@@ -1,0 +1,392 @@
+{
+  "video_id": "dl-unmuted-mic",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "sam_sarcastic",
+  "speaker_id": "sam_sarcastic",
+  "listener_id": "vik_petty_rival",
+  "voice": "blend(am_fenrir:0.45+am_michael:0.55)",
+  "speed": 1.06,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-unmuted-mic/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 4.08,
+  "duration_sec": 4.08,
+  "narration": "Who built this forty-slide snooze fest? Pure comedic tragedy.",
+  "tagged_text": "[CAM:silhouette_enter] [SILHOUETTE:true] [MOOD:smug] Who built this forty-slide snooze fest? Pure comedic tragedy.",
+  "inline_cues": [
+    {
+      "cue_type": "CAM",
+      "value": "silhouette_enter",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 0.0,
+      "global_frame": 0
+    },
+    {
+      "cue_type": "SILHOUETTE",
+      "value": "true",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 0.0,
+      "global_frame": 0
+    },
+    {
+      "cue_type": "MOOD",
+      "value": "smug",
+      "char_offset": 0,
+      "pause_sec": 0.0,
+      "trigger_time_s": 0.0,
+      "trigger_frame": 0,
+      "global_time_s": 0.0,
+      "global_frame": 0
+    }
+  ],
+  "visemes": [
+    {
+      "viseme": "WQ",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "O",
+      "start": 0.01,
+      "end": 0.07
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.07,
+      "end": 0.115
+    },
+    {
+      "viseme": "U",
+      "start": 0.115,
+      "end": 0.16
+    },
+    {
+      "viseme": "E",
+      "start": 0.16,
+      "end": 0.205
+    },
+    {
+      "viseme": "L",
+      "start": 0.205,
+      "end": 0.25
+    },
+    {
+      "viseme": "L",
+      "start": 0.25,
+      "end": 0.35
+    },
+    {
+      "viseme": "E",
+      "start": 0.35,
+      "end": 0.45
+    },
+    {
+      "viseme": "Rest",
+      "start": 0.45,
+      "end": 0.73
+    },
+    {
+      "viseme": "L",
+      "start": 0.73,
+      "end": 0.85
+    },
+    {
+      "viseme": "E",
+      "start": 0.85,
+      "end": 0.97
+    },
+    {
+      "viseme": "L",
+      "start": 0.97,
+      "end": 1.09
+    },
+    {
+      "viseme": "E",
+      "start": 1.09,
+      "end": 1.21
+    },
+    {
+      "viseme": "L",
+      "start": 1.21,
+      "end": 1.357
+    },
+    {
+      "viseme": "U",
+      "start": 1.357,
+      "end": 1.503
+    },
+    {
+      "viseme": "E",
+      "start": 1.503,
+      "end": 1.65
+    },
+    {
+      "viseme": "FV",
+      "start": 1.65,
+      "end": 1.723
+    },
+    {
+      "viseme": "E",
+      "start": 1.723,
+      "end": 1.797
+    },
+    {
+      "viseme": "L",
+      "start": 1.797,
+      "end": 1.87
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.21,
+      "end": 2.285
+    },
+    {
+      "viseme": "U",
+      "start": 2.285,
+      "end": 2.36
+    },
+    {
+      "viseme": "L",
+      "start": 2.36,
+      "end": 2.435
+    },
+    {
+      "viseme": "E",
+      "start": 2.435,
+      "end": 2.51
+    },
+    {
+      "viseme": "O",
+      "start": 2.51,
+      "end": 2.574
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.574,
+      "end": 2.638
+    },
+    {
+      "viseme": "E",
+      "start": 2.638,
+      "end": 2.702
+    },
+    {
+      "viseme": "L",
+      "start": 2.702,
+      "end": 2.766
+    },
+    {
+      "viseme": "E",
+      "start": 2.766,
+      "end": 2.83
+    },
+    {
+      "viseme": "L",
+      "start": 2.83,
+      "end": 2.942
+    },
+    {
+      "viseme": "AI",
+      "start": 2.942,
+      "end": 3.054
+    },
+    {
+      "viseme": "E",
+      "start": 3.054,
+      "end": 3.166
+    },
+    {
+      "viseme": "L",
+      "start": 3.166,
+      "end": 3.278
+    },
+    {
+      "viseme": "E",
+      "start": 3.278,
+      "end": 3.39
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.01,
+      "value": "X"
+    },
+    {
+      "start": 0.01,
+      "end": 0.08,
+      "value": "F"
+    },
+    {
+      "start": 0.08,
+      "end": 0.14,
+      "value": "A"
+    },
+    {
+      "start": 0.14,
+      "end": 0.59,
+      "value": "B"
+    },
+    {
+      "start": 0.59,
+      "end": 0.73,
+      "value": "G"
+    },
+    {
+      "start": 0.73,
+      "end": 0.8,
+      "value": "E"
+    },
+    {
+      "start": 0.8,
+      "end": 1.01,
+      "value": "B"
+    },
+    {
+      "start": 1.01,
+      "end": 1.15,
+      "value": "H"
+    },
+    {
+      "start": 1.15,
+      "end": 1.22,
+      "value": "C"
+    },
+    {
+      "start": 1.22,
+      "end": 1.29,
+      "value": "B"
+    },
+    {
+      "start": 1.29,
+      "end": 1.71,
+      "value": "F"
+    },
+    {
+      "start": 1.71,
+      "end": 1.78,
+      "value": "G"
+    },
+    {
+      "start": 1.78,
+      "end": 1.92,
+      "value": "C"
+    },
+    {
+      "start": 1.92,
+      "end": 2.3,
+      "value": "B"
+    },
+    {
+      "start": 2.3,
+      "end": 2.42,
+      "value": "A"
+    },
+    {
+      "start": 2.42,
+      "end": 2.6,
+      "value": "F"
+    },
+    {
+      "start": 2.6,
+      "end": 2.81,
+      "value": "B"
+    },
+    {
+      "start": 2.81,
+      "end": 2.89,
+      "value": "A"
+    },
+    {
+      "start": 2.89,
+      "end": 3.29,
+      "value": "B"
+    },
+    {
+      "start": 3.29,
+      "end": 3.43,
+      "value": "C"
+    },
+    {
+      "start": 3.43,
+      "end": 3.78,
+      "value": "B"
+    },
+    {
+      "start": 3.78,
+      "end": 4.08,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "who built this 40-slide snooze-fest, pure comedic tragedy.",
+      "start": 0.0,
+      "end": 3.44
+    }
+  ],
+  "words": [
+    {
+      "word": "who",
+      "start": 0.0,
+      "end": 0.12
+    },
+    {
+      "word": "built",
+      "start": 0.12,
+      "end": 0.3
+    },
+    {
+      "word": "this",
+      "start": 0.3,
+      "end": 0.5
+    },
+    {
+      "word": "40",
+      "start": 0.5,
+      "end": 0.78
+    },
+    {
+      "word": "-slide",
+      "start": 0.78,
+      "end": 1.26
+    },
+    {
+      "word": "snooze",
+      "start": 1.26,
+      "end": 1.7
+    },
+    {
+      "word": "-fest,",
+      "start": 1.7,
+      "end": 1.92
+    },
+    {
+      "word": "pure",
+      "start": 2.26,
+      "end": 2.56
+    },
+    {
+      "word": "comedic",
+      "start": 2.56,
+      "end": 2.88
+    },
+    {
+      "word": "tragedy.",
+      "start": 2.88,
+      "end": 3.44
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "video_id": "dl-unmuted-mic",
+  "scene_id": "scene_5",
+  "scene_number": 5,
+  "lang": "en",
+  "tts_backend": "silence",
+  "speaker": "sam_sarcastic",
+  "speaker_id": "sam_sarcastic",
+  "listener_id": "vik_petty_rival",
+  "voice": "silence",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/dl-unmuted-mic/scene_5.wav",
+  "start_sec": 12.858,
+  "end_sec": 14.658,
+  "duration_sec": 1.8,
+  "narration": "",
+  "tagged_text": "",
+  "inline_cues": [],
+  "visemes": [],
+  "lipsync_engine": "silence",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": true,
+  "segments": [],
+  "words": []
+}

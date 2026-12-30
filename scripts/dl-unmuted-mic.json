@@ -1,0 +1,354 @@
+{
+  "video_id": "dl-unmuted-mic",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "rico_25d_puppet",
+  "choreography_id": "",
+  "furniture_parent": "",
+  "allow_brawl_cloud": true,
+  "lang": "en",
+  "topic": "Talking While Thinking Your Mic Was Muted",
+  "category": "social_awkwardness",
+  "target_duration_sec": 22,
+  "created_at": "2026-12-30T18:44:22.379Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    {
+      "cast_id": "sam_sarcastic",
+      "role": "Sleep-Deprived Everyman",
+      "wardrobe": "Backward cap and subtle hoodie collar",
+      "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink"
+    },
+    {
+      "cast_id": "maya_spouse",
+      "role": "Zero-Patience Partner",
+      "wardrobe": "Ponytail bow and crisp collar",
+      "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "beat_role": "silhouette_hook",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "vik_petty_rival",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "smug",
+      "listener_mood": "side_eye",
+      "action_choreography": "point_roast",
+      "camera_mode": "silhouette_enter",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": true,
+      "dead_silence_s": 0,
+      "room": "office_cubicle",
+      "prop": "laptop",
+      "exact_props": [
+        "laptop",
+        "coffee_mug"
+      ],
+      "prop_state": null,
+      "title": "Roasting the Meeting While Unmuted",
+      "tagged_text": "[CAM:silhouette_enter] [SILHOUETTE:true] [MOOD:smug] Who built this forty-slide snooze fest? Pure comedic tragedy.",
+      "spoken_text": "Who built this forty-slide snooze fest? Pure comedic tragedy.",
+      "display_text": "Who built this forty-slide snooze fest? Pure comedic tragedy.",
+      "narration": "Who built this forty-slide snooze fest? Pure comedic tragedy.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "silhouette_enter",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "SILHOUETTE",
+          "value": "true",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "beat_role": "banter_escalation",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "vik_petty_rival",
+      "listener_id": "sam_sarcastic",
+      "speaker": "vik_petty_rival",
+      "speaker_mood": "evil_scheme",
+      "listener_mood": "confused",
+      "action_choreography": "point_roast",
+      "camera_mode": "ots_speaker_r",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "office_cubicle",
+      "prop": "laptop",
+      "exact_props": [
+        "laptop",
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "Roasting the Meeting While Unmuted",
+      "tagged_text": "[CAM:ots_speaker_r] [ACTION:point_roast] [MOOD:evil_scheme] Thanks for sharing that with the entire boardroom, Sam.",
+      "spoken_text": "Thanks for sharing that with the entire boardroom, Sam.",
+      "display_text": "Thanks for sharing that with the entire boardroom, Sam.",
+      "narration": "Thanks for sharing that with the entire boardroom, Sam.",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "ots_speaker_r",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "point_roast",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "evil_scheme",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "beat_role": "snap_cut_twist",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "vik_petty_rival",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "shock",
+      "listener_mood": "smug",
+      "action_choreography": "jaw_drop_freeze",
+      "camera_mode": "snap_reaction_cu",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "office_cubicle",
+      "prop": "laptop",
+      "exact_props": [
+        "laptop",
+        "phone"
+      ],
+      "prop_state": null,
+      "title": "Roasting the Meeting While Unmuted",
+      "tagged_text": "[CAM:snap_reaction_cu] [PAUSE:0.30] [MOOD:shock] Wait—the mic light is glowing bright green?!",
+      "spoken_text": "Wait—the mic light is glowing bright green?!",
+      "display_text": "Wait—the mic light is glowing bright green?!",
+      "narration": "Wait—the mic light is glowing bright green?!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "snap_reaction_cu",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 0,
+          "pause_sec": 0.3
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "shock",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "beat_role": "worms_eye_payoff",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "vik_petty_rival",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "panic",
+      "listener_mood": "laugh_tears",
+      "action_choreography": "sprint_blur",
+      "camera_mode": "worms_eye_twist",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 0,
+      "room": "office_cubicle",
+      "prop": "laptop",
+      "exact_props": [
+        "laptop",
+        "wallet"
+      ],
+      "prop_state": null,
+      "title": "Roasting the Meeting While Unmuted",
+      "tagged_text": "[CAM:worms_eye_twist] [ACTION:sprint_blur] [MOOD:panic] Packing my bags for Antarctica right now!",
+      "spoken_text": "Packing my bags for Antarctica right now!",
+      "display_text": "Packing my bags for Antarctica right now!",
+      "narration": "Packing my bags for Antarctica right now!",
+      "inline_cues": [
+        {
+          "cue_type": "CAM",
+          "value": "worms_eye_twist",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "ACTION",
+          "value": "sprint_blur",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0
+        }
+      ],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 5.1,
+      "lang": "en",
+      "voice_id": "am_michael"
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "beat_role": "staring_cu_punchline",
+      "choreography_id": "",
+      "furniture_parent": "",
+      "allow_brawl_cloud": true,
+      "speaker_id": "sam_sarcastic",
+      "listener_id": "vik_petty_rival",
+      "speaker": "sam_sarcastic",
+      "speaker_mood": "blank_stare",
+      "listener_mood": "smug",
+      "action_choreography": "look_down_shock",
+      "camera_mode": "staring_cu_hold",
+      "camera_vantage": "",
+      "vocal_emotion": "",
+      "alarm_time": "",
+      "silhouette": false,
+      "dead_silence_s": 1.8,
+      "room": "office_cubicle",
+      "prop": "laptop",
+      "exact_props": [
+        "laptop",
+        "wallet"
+      ],
+      "prop_state": null,
+      "title": "Roasting the Meeting While Unmuted",
+      "tagged_text": "",
+      "spoken_text": "",
+      "display_text": "",
+      "narration": "",
+      "inline_cues": [],
+      "citations": [
+        {
+          "claim": "Comedy beat",
+          "source": "Daily Life Stickman Comedy Writers Room",
+          "date_or_metric": "REALITY CHECK"
+        }
+      ],
+      "verification_flag": "verified",
+      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
+      "neutrality_status": "not_applicable",
+      "estimated_duration_sec": 1.8,
+      "lang": "en",
+      "voice_id": "am_michael"
+    }
+  ],
+  "originality": {
+    "video_id": "dl-unmuted-mic",
+    "originality_passed": true,
+    "max_prior_similarity": 0,
+    "most_similar_video_id": "",
+    "threshold": 0.3,
+    "compared_scripts": 42,
+    "banned_plot_hits": [],
+    "third_party_brand_hits": [],
+    "reasons": []
+  }
+}

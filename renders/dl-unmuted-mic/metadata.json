@@ -1,0 +1,154 @@
+{
+  "video_id": "dl-unmuted-mic",
+  "niche_pack": "daily_life_comedy",
+  "style_profile": "rico_authentic_25d",
+  "renderer_backend": "blender_gp_3d2d",
+  "lang": "en",
+  "topic": "Talking While Thinking Your Mic Was Muted",
+  "category": "social_awkwardness",
+  "category_label": "Social Awkwardness",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 22,
+  "generation_source": "niche_pack_seed:daily_life_comedy:en",
+  "created_at": "2026-12-30T18:44:22.379Z",
+  "updated_at": "2026-12-30T18:44:22.379Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "seo": {
+    "title": "Roasting the Meeting While Unmuted #Shorts",
+    "description": "Who built this forty-slide snooze fest? Pure comedic tragedy.\n\n\u2022 Roasting the Meeting While Unmuted\n\u2022 Roasting the Meeting While Unmuted\n\u2022 Roasting the Meeting While Unmuted\n\nSubscribe to Daily Stickman Comedy for daily comedy Shorts!\n\n#Shorts #StickmanComedy #Relatable #FunnyShorts #DailyLife #Stickman3D #Talking",
+    "hashtags": [
+      "#Shorts",
+      "#StickmanComedy",
+      "#Relatable",
+      "#FunnyShorts",
+      "#DailyLife",
+      "#Stickman3D",
+      "#Talking"
+    ],
+    "tags": [
+      "stickman comedy",
+      "daily life fails",
+      "relatable shorts",
+      "funny stick figure",
+      "3d stickman animation",
+      "shorts",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "stickman animation",
+      "comedy shorts",
+      "talking while thinking your mic was muted",
+      "talking while thinking",
+      "talking while comedy"
+    ],
+    "categoryId": "23",
+    "pinned_comment": "Which daily disaster has personally victimized you this week? Comment below! \ud83d\ude02\ud83d\udc47",
+    "thumbnail_hook": "TALKING WHILE THINKING",
+    "retention_audit": {
+      "score": 40,
+      "has_hook": false,
+      "has_rehook": false,
+      "has_cta": false,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Add a brief subscribe/comment loop CTA in the final scene"
+      ]
+    },
+    "niche_pack": "daily_life_comedy",
+    "lang": "en"
+  },
+  "title": "Roasting the Meeting While Unmuted",
+  "description": "You roasted the forty-slide deck. The mic icon was bright green.\n\n#Shorts #StickmanComedy #Relatable #FunnyShorts #DailyLife #Stickman3D",
+  "tags": [
+    "Shorts",
+    "YouTube Shorts",
+    "stickman comedy",
+    "daily life fails",
+    "relatable shorts",
+    "funny stick figure",
+    "3d stickman animation"
+  ],
+  "hashtags": [
+    "#Shorts",
+    "#StickmanComedy",
+    "#Relatable",
+    "#FunnyShorts",
+    "#DailyLife",
+    "#Stickman3D"
+  ],
+  "categoryId": "23",
+  "citations_summary": {
+    "total_citations": 5,
+    "verified_scenes": 5,
+    "flagged_scenes": 0,
+    "unique_sources": [
+      "Daily Life Stickman Comedy Writers Room"
+    ],
+    "citations": [
+      {
+        "scene_id": "scene_1",
+        "claim": "Comedy beat",
+        "source": "Daily Life Stickman Comedy Writers Room",
+        "date_or_metric": "REALITY CHECK"
+      },
+      {
+        "scene_id": "scene_2",
+        "claim": "Comedy beat",
+        "source": "Daily Life Stickman Comedy Writers Room",
+        "date_or_metric": "REALITY CHECK"
+      },
+      {
+        "scene_id": "scene_3",
+        "claim": "Comedy beat",
+        "source": "Daily Life Stickman Comedy Writers Room",
+        "date_or_metric": "REALITY CHECK"
+      },
+      {
+        "scene_id": "scene_4",
+        "claim": "Comedy beat",
+        "source": "Daily Life Stickman Comedy Writers Room",
+        "date_or_metric": "REALITY CHECK"
+      },
+      {
+        "scene_id": "scene_5",
+        "claim": "Comedy beat",
+        "source": "Daily Life Stickman Comedy Writers Room",
+        "date_or_metric": "REALITY CHECK"
+      }
+    ]
+  },
+  "paths": {
+    "script": "scripts/dl-unmuted-mic.json",
+    "script_json": "scripts/dl-unmuted-mic.json",
+    "metadata_json": "renders/dl-unmuted-mic/metadata.json"
+  },
+  "originality_passed": true,
+  "max_prior_similarity": 0,
+  "blender_status": "ok",
+  "qc_passed": true,
+  "no_third_party_branding": true,
+  "visual_critic_score": 9.86,
+  "duration_s": 14.75,
+  "final_mp4": "/home/runner/work/videos/videos/renders/dl-unmuted-mic/final.mp4",
+  "preview_frames": [
+    "/home/runner/work/videos/videos/renders/dl-unmuted-mic/preview_frame_1.png",
+    "/home/runner/work/videos/videos/renders/dl-unmuted-mic/preview_frame_2.png",
+    "/home/runner/work/videos/videos/renders/dl-unmuted-mic/preview_frame_3.png",
+    "/home/runner/work/videos/videos/renders/dl-unmuted-mic/preview_frame_4.png"
+  ],
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "6tAFBqYrG9o",
+  "youtube_url": "https://www.youtube.com/watch?v=6tAFBqYrG9o",
+  "published_at": "2026-12-30T18:48:34Z",
+  "auto_approved_by_qc": true
+}
