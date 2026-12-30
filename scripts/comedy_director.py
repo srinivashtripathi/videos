@@ -99,6 +99,10 @@ PROPS = [
 ]
 
 ACTIONS = [
+    "sleep_in_bed",
+    "spring_out_of_bed",
+    "slam_prop",
+    "stumble_recoil",
     "sneak_grab_across",
     "stuff_cheeks_smug",
     "look_down_shock",
@@ -541,6 +545,9 @@ def build_deterministic_comedy_blueprint(
             "speaker_mood": ml if active_side == "left" else mr,
             "listener_mood": mr if active_side == "left" else ml,
             "camera_mode": cam,
+            "camera_vantage": str(scene.get("camera_vantage") or ""),
+            "vocal_emotion": str(scene.get("vocal_emotion") or ""),
+            "alarm_time": str(scene.get("alarm_time") or ""),
             "explicit_camera_mode": scene_camera if scene_camera else None,
             "silhouette": beat_silhouette,
             "pause_after_sec": pause_after_s,
@@ -989,18 +996,59 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
                 expr_r = "evil_looming"
                 expr_l = "dread_horror"
 
-        # Populate 4-angle turn rig, extreme comic poses & strict prop_anchor for hybrid engines
+        # Assign distinct multi-angle camera_vantage per beat (changes full room layout & perspective!)
+        explicit_vantage = str(b.get("camera_vantage") or "").strip()
+        valid_vantages = (
+            "vantage_wide_establishing",
+            "vantage_side_action",
+            "vantage_low_prop_worms_eye",
+            "vantage_ots_doorway",
+            "vantage_closeup_reaction",
+        )
+        if explicit_vantage in valid_vantages:
+            vantage = explicit_vantage
+        elif cam in ("staring_cu_hold", "snap_reaction_cu"):
+            vantage = "vantage_closeup_reaction"
+        elif cam == "worms_eye_looming":
+            vantage = "vantage_low_prop_worms_eye"
+        elif cam == "crowd_silhouette_ots":
+            vantage = "vantage_ots_doorway"
+        elif cam in ("rack_focus_prop_to_face", "overhead_pov") or str(b.get("action") or "") in ("sleep_in_bed", "slam_prop", "sprint_blur", "sneak_grab_across"):
+            vantage = "vantage_side_action"
+        else:
+            vantage = "vantage_wide_establishing"
+
+        # Assign vocal_emotion dynamically for Step B voice acting modulation
+        explicit_emo = str(b.get("vocal_emotion") or "").strip().lower()
+        act_low = str(b.get("action") or "").lower()
+        if explicit_emo:
+            vocal_emo = explicit_emo
+        elif act_low == "sleep_in_bed" or "sleep" in str(b.get("mood_left") or ""):
+            vocal_emo = "sleepy_mumble"
+        elif phase in ("snap_cut_twist", "abrupt_chaos_twist") or b.get("speaker_mood") in ("panic", "shock"):
+            vocal_emo = "frantic_panic" if b.get("speaker_mood") != "evil_scheme" else "angry_shout"
+        elif b.get("speaker_mood") == "smug":
+            vocal_emo = "sarcastic_deadpan"
+        elif act_low == "sneak_grab_across":
+            vocal_emo = "whisper_sneak"
+        else:
+            vocal_emo = "smug_casual"
+
+        # Readable digital alarm clock progression on bedroom_morning beats
+        alarm_time = str(b.get("alarm_time") or "").strip()
+        if not alarm_time and room == "bedroom_morning":
+            alarm_time = "8:52" if (phase in ("snap_cut_twist", "abrupt_chaos_twist", "staring_cu_punchline") or frac >= 0.45) else "7:00"
+
+        # Populate 4-angle turn rig — NEVER flip midground dialogue character into back_ots away from partner!
         if cam in ("staring_cu_hold", "snap_reaction_cu"):
             view_l, view_r = "front", "front"
-        elif cam == "crowd_silhouette_ots":
-            view_l = "back_ots" if b.get("speaker") == "right" else "three_quarter"
-            view_r = "back_ots" if b.get("speaker") == "left" else "three_quarter"
+        elif vantage == "vantage_side_action":
+            view_l, view_r = "side_profile", "three_quarter"
         elif cam == "worms_eye_looming":
-            view_l, view_r = "three_quarter", "front"
+            view_l, view_r = "three_quarter", "three_quarter"
         else:
             view_l, view_r = "three_quarter", "three_quarter"
 
-        act_low = str(b.get("action") or "").lower()
         if phase == "snap_cut_twist":
             extreme_pose = "hyper_detailed_shock_face"
         elif act_low == "stuff_cheeks_smug" and phase == "abrupt_chaos_twist":
@@ -1017,11 +1065,21 @@ def direct_rico_episode(shots_payload: dict[str, Any]) -> dict[str, Any]:
             extreme_pose = "none"
 
         room_has_table = room in ("dining_table", "coffee_shop", "kitchen_chaos", "office_cubicle", "cinema_booth", "bank_counter")
-        prop_anchor = "table" if room_has_table else ("hand_right" if act_low in ("carry_heavy_stack", "stuff_cheeks_smug") else "physics_arc")
+        prop_anchor = "nightstand" if (room == "bedroom_morning" and b.get("prop") == "alarm_clock") else ("table" if room_has_table else ("hand_right" if act_low in ("carry_heavy_stack", "stuff_cheeks_smug") else "physics_arc"))
 
         b["rico_phase"] = phase
         b["rico_camera_mode"] = cam
         b["camera_mode"] = cam
+        b["camera_vantage"] = vantage
+        b["vocal_emotion"] = vocal_emo
+        if alarm_time:
+            b["alarm_time"] = alarm_time
+            ps = dict(b.get("prop_state") or {}) if isinstance(b.get("prop_state"), dict) else {}
+            ac_state = dict(ps.get("alarm_clock") or {}) if isinstance(ps.get("alarm_clock"), dict) else {}
+            ac_state["displayTime"] = alarm_time
+            ac_state["anchor"] = "nightstand"
+            ps["alarm_clock"] = ac_state
+            b["prop_state"] = ps
         b["view_angle"] = view_r if b.get("speaker") == "right" else view_l
         b["view_angle_left"] = view_l
         b["view_angle_right"] = view_r

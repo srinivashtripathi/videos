@@ -270,29 +270,37 @@ def apply_character_dsp(
     dsp_eq: dict[str, Any],
     sample_rate: int = 24000,
 ) -> tuple[np.ndarray, int]:
-    """Apply subtle per-character pitch shift & EQ via FFmpeg so shared neural voices stay distinct."""
+    """Apply subtle per-character/emotion pitch shift, EQ, gain, and filters via FFmpeg."""
     has_pitch = abs(float(pitch_shift_semitones)) >= 0.08
     highpass = int(dsp_eq.get("highpass_hz") or 80)
+    lowpass = int(dsp_eq.get("lowpass_hz") or 0)
     presence = float(dsp_eq.get("presence_db") or 0.0)
     warmth = float(dsp_eq.get("warmth_db") or 0.0)
-    if not has_pitch and abs(presence) < 0.2 and abs(warmth) < 0.2:
+    gain_db = float(dsp_eq.get("gain_db") or 0.0)
+    saturate = bool(dsp_eq.get("saturate"))
+    if not has_pitch and abs(presence) < 0.2 and abs(warmth) < 0.2 and lowpass <= 0 and abs(gain_db) < 0.2 and not saturate and highpass <= 85:
         data, sr = sf.read(str(wav_path), dtype="float32")
         return np.asarray(data, dtype=np.float32).reshape(-1), int(sr)
 
     filters: list[str] = []
     if has_pitch:
         factor = 2.0 ** (float(pitch_shift_semitones) / 12.0)
-        # Keep tempo constant via chained atempo (0.5..2.0 safe range)
         inv = max(0.5, min(2.0, 1.0 / factor))
         filters.append(f"asetrate={int(round(sample_rate * factor))}")
         filters.append(f"aresample={sample_rate}")
         filters.append(f"atempo={inv:.4f}")
     if highpass > 20:
         filters.append(f"highpass=f={highpass}")
+    if lowpass > 500:
+        filters.append(f"lowpass=f={lowpass}")
     if abs(warmth) >= 0.2:
         filters.append(f"equalizer=f=220:t=q:w=1.0:g={warmth:.2f}")
     if abs(presence) >= 0.2:
         filters.append(f"equalizer=f=3200:t=q:w=1.2:g={presence:.2f}")
+    if abs(gain_db) >= 0.2:
+        filters.append(f"volume={gain_db:+.2f}dB")
+    if saturate:
+        filters.append("asoftclip=type=tanh:param=1.25")
 
     tmp_out = wav_path.with_suffix(".dsp.wav")
     try:
@@ -854,7 +862,26 @@ def main() -> int:
         edge_voice = str(char_prof.get("edge_voice") or ("hi-IN-MadhurNeural" if norm_lang == "hi" else "en-IN-PrabhatNeural"))
         char_speed = float(char_prof.get("speed") or args.speed) * float(args.speed)
         pitch_shift = float(char_prof.get("pitch_shift_semitones") or 0.0)
-        dsp_eq = char_prof.get("dsp_eq_presets") or {}
+        dsp_eq = dict(char_prof.get("dsp_eq_presets") or {})
+
+        vocal_emo = str(scene.get("vocal_emotion") or "").strip().lower()
+        if vocal_emo == "sleepy_mumble":
+            char_speed *= 0.88
+            pitch_shift -= 1.0
+            dsp_eq["lowpass_hz"] = 3500
+            dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) - 1.5
+        elif vocal_emo in ("frantic_panic", "angry_shout"):
+            char_speed *= 1.16
+            pitch_shift += 1.6
+            dsp_eq["presence_db"] = float(dsp_eq.get("presence_db") or 0.0) + 3.5
+            dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) + 2.5
+            dsp_eq["saturate"] = True
+        elif vocal_emo == "whisper_sneak":
+            char_speed *= 0.94
+            dsp_eq["highpass_hz"] = max(int(dsp_eq.get("highpass_hz") or 80), 240)
+            dsp_eq["gain_db"] = float(dsp_eq.get("gain_db") or 0.0) - 2.5
+        elif vocal_emo == "sarcastic_deadpan":
+            char_speed *= 0.96
 
         use_edge = (args.tts_backend == "edge") or (args.tts_backend == "auto" and norm_lang == "hinglish")
         chunks = split_by_pause_segments(tagged_text) or [(spoken_text, 0.0)]

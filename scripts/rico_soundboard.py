@@ -353,13 +353,20 @@ def mix_rico_soundtrack(
     left += amb
     right += amb
 
-    # 2. Constant-power stereo-panned Rico SFX
+    # 2. Constant-power stereo-panned Rico SFX (deduplicated within 0.45s per SFX name to prevent double-thumps!)
     rng = np.random.default_rng(42)
-    for ev in sfx_events:
+    last_fired_by_sfx: dict[str, float] = {}
+    ordered_events = sorted(sfx_events, key=lambda e: float(e.get("time_s") or 0.0))
+    for ev in ordered_events:
         ts = float(ev.get("time_s") or 0.0)
         if ts < 0.0 or ts >= total_duration_s - 0.05:
             continue
-        mono = synth_rico_sfx(str(ev.get("sfx") or "pop_blink"), sr=sr, rng=rng)
+        sfx_key = str(ev.get("sfx") or "pop_blink").strip().lower()
+        prev_t = last_fired_by_sfx.get(sfx_key, -999.0)
+        if (ts - prev_t) < 0.45:
+            continue
+        last_fired_by_sfx[sfx_key] = ts
+        mono = synth_rico_sfx(sfx_key, sr=sr, rng=rng)
         gain = max(0.15, min(1.0, float(ev.get("intensity") or 0.72))) * 0.52
         x_norm = max(0.0, min(1.0, float(ev.get("x_norm") or 0.5)))
         pan_ang = x_norm * (math.pi * 0.5)

@@ -178,22 +178,26 @@ export const RicoSlapstickOverlay: React.FC<RicoSlapstickOverlayProps> = ({
 
   if (kind === 'shock_speed_lines') {
     const cx = width * 0.5;
-    const cy = height * 0.46;
+    const cy = height * 0.45;
+    const baseR = Math.max(width, height) * 0.44;
+    const outerR = Math.max(width, height) * 0.85;
     return (
-      <g opacity={0.28}>
-        {Array.from({ length: 16 }).map((_, i) => {
-          const a = (i / 16) * Math.PI * 2 + (f2 % 2) * 0.08;
-          const r0 = Math.min(width, height) * 0.28;
-          const r1 = Math.max(width, height) * 0.78;
+      <g opacity={0.55}>
+        {Array.from({ length: 24 }).map((_, i) => {
+          const a = (i / 24) * Math.PI * 2 + (f2 % 2) * 0.04;
+          const rStart = baseR + ((i % 3) * 0.04) * Math.max(width, height);
+          const halfSpread = (i % 2 === 0 ? 0.011 : 0.006);
+          const xTip = cx + Math.cos(a) * rStart;
+          const yTip = cy + Math.sin(a) * rStart;
+          const xO1 = cx + Math.cos(a - halfSpread) * outerR;
+          const yO1 = cy + Math.sin(a - halfSpread) * outerR;
+          const xO2 = cx + Math.cos(a + halfSpread) * outerR;
+          const yO2 = cy + Math.sin(a + halfSpread) * outerR;
           return (
-            <line
+            <polygon
               key={i}
-              x1={cx + Math.cos(a) * r0}
-              y1={cy + Math.sin(a) * r0}
-              x2={cx + Math.cos(a) * r1}
-              y2={cy + Math.sin(a) * r1}
-              stroke={INK}
-              strokeWidth={i % 2 === 0 ? 4.2 : 2.2}
+              points={`${xTip.toFixed(1)},${yTip.toFixed(1)} ${xO1.toFixed(1)},${yO1.toFixed(1)} ${xO2.toFixed(1)},${yO2.toFixed(1)}`}
+              fill={INK}
             />
           );
         })}

@@ -214,31 +214,45 @@ def run_rico_visual_audio_qc(
     mean_volume_db = float(mean_vol_m.group(1)) if mean_vol_m else -99.0
     audio_audible = bool(probe["has_audio"] and mean_volume_db > -55.0)
 
-    # 4. Banned placeholder purity check + no spoken subscribe CTA + camera zoom variety check
+    # 4. Banned placeholder purity check + no spoken subscribe CTA + camera zoom variety + no_third_party_branding + originality_guard
     shots_text = shots_json.read_text(encoding="utf-8").lower() if shots_json.is_file() else ""
     banned_found = [pat for pat in BANNED_PLACEHOLDER_PATTERNS if pat in shots_text]
     purity_ok = len(banned_found) == 0
 
     shots_parsed = json.loads(shots_json.read_text(encoding="utf-8")) if shots_json.is_file() else {}
     spoken_blobs: list[str] = []
+    dialogue_blobs: list[str] = []
     cam_modes_used: list[str] = []
+    vantages_used: list[str] = []
     long_smears: list[dict[str, Any]] = []
     for sh in shots_parsed.get("shots") or []:
         cb = sh.get("comedy_blueprint") if isinstance(sh.get("comedy_blueprint"), dict) else {}
         for b in cb.get("beats") or []:
             spoken_blobs.append(str(b.get("line_text") or "").lower())
+            for fld in ("line_text", "spoken_text", "display_text", "speech_text", "reaction_tag"):
+                val = str(b.get(fld) or "").strip()
+                if val:
+                    dialogue_blobs.append(val)
             cam_m = str(b.get("rico_camera_mode") or b.get("camera_mode") or "").lower()
             if cam_m:
                 cam_modes_used.append(cam_m)
+            vant = str(b.get("camera_vantage") or "").strip()
+            if vant:
+                vantages_used.append(vant)
             smear_f = int(b.get("smear_duration_frames") or 0)
             if smear_f > 4:
                 long_smears.append({"scene_id": sh.get("scene_id"), "beat_idx": b.get("beat_idx"), "smear_duration_frames": smear_f})
 
+    if not vantages_used and isinstance(render_meta.get("vantages"), list):
+        vantages_used = [str(v) for v in render_meta["vantages"]]
+
     script_json_path = REPO_ROOT / "scripts" / f"{video_id}.json"
+    script_doc: dict[str, Any] = {}
     if script_json_path.is_file():
-        s_doc = json.loads(script_json_path.read_text(encoding="utf-8"))
-        for sc in s_doc.get("scenes") or []:
+        script_doc = json.loads(script_json_path.read_text(encoding="utf-8"))
+        for sc in script_doc.get("scenes") or []:
             spoken_blobs.append(str(sc.get("spoken_text") or sc.get("narration") or "").lower())
+            dialogue_blobs.append(str(sc.get("spoken_text") or sc.get("narration") or ""))
 
     cta_hits = [
         txt for txt in spoken_blobs
@@ -247,6 +261,51 @@ def run_rico_visual_audio_qc(
     no_spoken_subscribe_cta = len(cta_hits) == 0
     has_closeup = any(c in ("staring_cu_hold", "snap_reaction_cu") for c in cam_modes_used)
     camera_zoom_variety_ok = bool(has_closeup and len(long_smears) == 0)
+
+    # Hard QC gate: no_third_party_branding (fails immediately if "rico" appears in user-facing config/metadata/SRT/dialogue)
+    brand_hits: list[str] = []
+    cfg_path = REPO_ROOT / "channel-config.json"
+    if cfg_path.is_file():
+        cfg_doc = json.loads(cfg_path.read_text(encoding="utf-8"))
+        for ck in ("channel_handle", "handle", "diegetic_watermark", "watermark_text"):
+            cv = str(cfg_doc.get(ck) or "")
+            if "rico" in cv.lower():
+                brand_hits.append(f"channel-config.{ck}={cv}")
+    meta_file = REPO_ROOT / "renders" / video_id / "metadata.json"
+    if meta_file.is_file():
+        md = json.loads(meta_file.read_text(encoding="utf-8"))
+        seo_d = md.get("seo") if isinstance(md.get("seo"), dict) else {}
+        for fld, val in (
+            ("metadata.title", md.get("title")),
+            ("metadata.description", md.get("description")),
+            ("metadata.tags", " ".join(str(x) for x in (md.get("tags") or []))),
+            ("metadata.hashtags", " ".join(str(x) for x in (md.get("hashtags") or []))),
+            ("seo.title", seo_d.get("title")),
+            ("seo.description", seo_d.get("description")),
+            ("seo.tags", " ".join(str(x) for x in (seo_d.get("tags") or []))),
+            ("seo.hashtags", " ".join(str(x) for x in (seo_d.get("hashtags") or []))),
+        ):
+            sval = str(val or "")
+            if "rico" in sval.lower():
+                brand_hits.append(f"{fld}={sval[:60]}")
+    srt_file = REPO_ROOT / "renders" / video_id / "captions.srt"
+    if srt_file.is_file():
+        srt_txt = srt_file.read_text(encoding="utf-8")
+        if "rico" in srt_txt.lower():
+            brand_hits.append("captions.srt contains 'rico'")
+    for d_txt in dialogue_blobs:
+        if "rico" in d_txt.lower():
+            brand_hits.append(f"dialogue={d_txt[:60]}")
+    no_third_party_branding = len(brand_hits) == 0
+
+    # Originality guard check
+    from originality_guard import check_script_originality
+    orig_res = check_script_originality(video_id, script_doc, root=REPO_ROOT) if script_doc else {
+        "originality_passed": True,
+        "max_prior_similarity": 0.0,
+    }
+    originality_passed = bool(orig_res.get("originality_passed", True))
+    max_prior_similarity = float(orig_res.get("max_prior_similarity", 0.0))
 
     # 5. Hard gate evaluations
     backend_val = str(render_meta.get("renderer_backend") or render_meta.get("backend") or "")
@@ -257,7 +316,7 @@ def run_rico_visual_audio_qc(
     dur_diff = abs(duration_s - expected_audio_duration_s) if expected_audio_duration_s > 0 else 0.0
     duration_sync_ok = dur_diff <= 0.60
     white_void_ok = white_pixel_ratio < 0.25
-    motion_ok = mean_frame_motion >= 1.5
+    motion_ok = mean_frame_motion >= 2.5
 
     all_passed = bool(
         backend_ok
@@ -272,6 +331,8 @@ def run_rico_visual_audio_qc(
         and purity_ok
         and no_spoken_subscribe_cta
         and camera_zoom_variety_ok
+        and no_third_party_branding
+        and originality_passed
     )
 
     qc_report: dict[str, Any] = {
@@ -290,6 +351,12 @@ def run_rico_visual_audio_qc(
         "mean_volume_db": mean_volume_db,
         "no_spoken_subscribe_cta": no_spoken_subscribe_cta,
         "camera_zoom_variety_ok": camera_zoom_variety_ok,
+        "no_third_party_branding": no_third_party_branding,
+        "third_party_brand_hits": brand_hits,
+        "originality_passed": originality_passed,
+        "max_prior_similarity": max_prior_similarity,
+        "originality_details": orig_res,
+        "vantages": sorted(set(vantages_used)),
         "camera_modes_used": sorted(set(cam_modes_used)),
         "long_smears_found": long_smears,
         "banned_placeholders_found": banned_found,
@@ -306,6 +373,8 @@ def run_rico_visual_audio_qc(
             "purity_no_banned_placeholders": purity_ok,
             "no_spoken_subscribe_cta": no_spoken_subscribe_cta,
             "camera_zoom_variety_ok": camera_zoom_variety_ok,
+            "no_third_party_branding": no_third_party_branding,
+            "originality_passed": originality_passed,
         },
         "final": {
             **probe,
@@ -353,6 +422,12 @@ def _render_with_blender_gp(
     gp_script = REPO_ROOT / "scripts" / "blender_rico_3d2d.py"
     cast_json = REPO_ROOT / "cast" / "characters.json"
 
+    cfg_path = REPO_ROOT / "channel-config.json"
+    cfg_doc = json.loads(cfg_path.read_text(encoding="utf-8")) if cfg_path.is_file() else {}
+    watermark = "" if cfg_doc.get("show_watermark") is False else str(
+        cfg_doc.get("diegetic_watermark") or cfg_doc.get("channel_handle") or cfg_doc.get("handle") or "@sri1994-x5r"
+    )
+
     env = os.environ.copy()
     env["LIBGL_ALWAYS_SOFTWARE"] = "1"
     cmd = [
@@ -366,6 +441,7 @@ def _render_with_blender_gp(
         "--meta-out", str(meta_out),
         "--aspect", aspect,
         "--fps", "24",
+        "--watermark", watermark,
         "--frame-step", "2",
     ]
     proc = subprocess.run(cmd, capture_output=True, text=True, env=env, timeout=420)
@@ -523,6 +599,7 @@ def run_rico_25d_pipeline(
 
     chosen_meta: dict[str, Any] = {}
     fallback_reason = ""
+    blender_status = "ok" if has_blender else "missing_blender_or_xvfb"
     qc_report: dict[str, Any] = {}
     critic_res: dict[str, Any] = {}
     previews: list[str] = []
@@ -548,6 +625,7 @@ def run_rico_25d_pipeline(
                         work_dir=work_dir,
                         aspect=aspect,
                     )
+                    blender_status = "ok"
                 else:
                     stitched_video, chosen_meta, total_vid_dur = _render_with_remotion_4angle(
                         video_id=video_id,
@@ -568,6 +646,8 @@ def run_rico_25d_pipeline(
                     )
             except Exception as exc:
                 fallback_reason = f"{eng}_error: {str(exc)[:300]}"
+                if eng == "blender_gp":
+                    blender_status = f"error: {str(exc)[:240]}"
                 if attempt_idx < len(attempts) - 1:
                     retry_used = True
                     continue
@@ -614,17 +694,21 @@ def run_rico_25d_pipeline(
             )
             qc_report["visual_critic"] = critic_res
             qc_report["checks"]["visual_critic_check"] = bool(critic_res.get("passed"))
+            qc_report["blender_status"] = blender_status
             qc_report["fallback_reason"] = fallback_reason
             qc_report["auto_retry_used"] = retry_used
 
             if float(critic_res.get("critic_score") or 0.0) >= 7.5 or attempt_idx >= len(attempts) - 1:
                 break
             fallback_reason = f"{eng}_critic_low:{critic_res.get('critic_score')}({critic_res.get('issues')})"
+            if eng == "blender_gp":
+                blender_status = f"critic_low:{critic_res.get('critic_score')}"
             retry_used = True
 
     final_ok = bool(qc_report.get("qc_passed") and critic_res.get("passed"))
     qc_report["passed"] = final_ok
     qc_report["qc_passed"] = final_ok
+    qc_report["blender_status"] = blender_status
     qc_report["preview_frames"] = previews
     (renders_dir / "qc_report.json").write_text(json.dumps(qc_report, indent=2) + "\n", encoding="utf-8")
 
@@ -662,9 +746,12 @@ def run_rico_25d_pipeline(
         "video_id": video_id,
         "style_profile": "rico_authentic_25d",
         "renderer_backend": backend_used,
+        "blender_status": blender_status,
         "niche_pack": niche_pack,
         "lang": lang,
         "qc_passed": final_ok,
+        "no_third_party_branding": qc_report.get("no_third_party_branding"),
+        "originality_passed": qc_report.get("originality_passed"),
         "visual_critic_score": critic_res.get("critic_score"),
         "approval_status": "pending_human_approval",
         "published": False,
@@ -678,6 +765,11 @@ def run_rico_25d_pipeline(
         "video_id": video_id,
         "style_profile": "rico_authentic_25d",
         "renderer_backend": backend_used,
+        "blender_status": blender_status,
+        "vantages": qc_report.get("vantages"),
+        "no_third_party_branding": qc_report.get("no_third_party_branding"),
+        "originality_passed": qc_report.get("originality_passed"),
+        "max_prior_similarity": qc_report.get("max_prior_similarity"),
         "aspect_ratio": aspect,
         "resolution": f"{target_w}x{target_h}",
         "qc_passed": final_ok,

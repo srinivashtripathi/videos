@@ -128,7 +128,9 @@ async function main() {
     rendererBackend: isRico25d ? 'rico_25d_puppet' : (shot.renderer_backend || 'three_3d_toon'),
     burnCaptions: Boolean(shot.burn_captions ?? channelCfg.burn_captions ?? false),
     showSubscribePill: Boolean(shot.show_subscribe_pill ?? channelCfg.show_subscribe_pill ?? false),
-    watermarkText: String(shot.watermark_text || channelCfg.diegetic_watermark || '@dailyrico2d'),
+    watermarkText: (channelCfg.show_watermark === false || shot.show_watermark === false)
+      ? ''
+      : String(shot.watermark_text || channelCfg.diegetic_watermark || channelCfg.channel_handle || channelCfg.handle || '@sri1994-x5r'),
     castRegistry: castDoc.characters || null,
     force2d,
     isFinalScene: Boolean(shot.is_final_scene || shot.comedy_blueprint?.is_last_scene),

@@ -78,6 +78,10 @@ export interface RicoPoseMetrics {
   reachArmOverTable: boolean;
   cheekPuff: boolean;
   lookDown: boolean;
+  scaleXMult: number;
+  scaleYMult: number;
+  rotOffsetDeg: number;
+  moveOffsetX: number;
 }
 
 const INK = '#1A1A18';
@@ -239,8 +243,8 @@ export function computeRicoPose(opts: {
   const isSkinny = morph === 'skinny_bean';
   const isDeflated = morph === 'deflated_noodle';
 
-  const chestW = isBuff ? 60 : isSkinny ? 20 : isDeflated ? 18 : 26;
-  const waistW = isBuff ? 18 : isSkinny ? 17 : isDeflated ? 27 : 24;
+  const chestW = isBuff ? 60 : isSkinny ? 24 : isDeflated ? 20 : 28;
+  const waistW = isBuff ? 22 : isSkinny ? 22 : isDeflated ? 28 : 26;
   const torsoH = isDeflated ? 58 : 74;
 
   // Asymmetric 3/4 default stance — NO symmetrical jazz hands!
@@ -248,6 +252,10 @@ export function computeRicoPose(opts: {
   let bobY = breath * 2.2;
   let headTilt = opts.isSpeaking ? -3 + breath * 1.8 : 2 - breath * 1.2;
   let scaleMult = 1.0;
+  let scaleXMult = 1.0;
+  let scaleYMult = 1.0;
+  let rotOffsetDeg = 0;
+  let moveOffsetX = 0;
   let armL: [number, number] = [-26, 66 + breath * 2];
   let armR: [number, number] = opts.isSpeaking ? [58 + Math.sin(t * 7.5) * 6, 36 + Math.cos(t * 7.5) * 4] : [30, 62 - breath * 2];
   let legL: [number, number] = [-18, 128];
@@ -256,7 +264,70 @@ export function computeRicoPose(opts: {
   let cheekPuff = Boolean(opts.cheekPuffProp);
   let lookDown = false;
 
-  if (actLow.includes('sneak_grab_across')) {
+  if (actLow.includes('sleep_in_bed')) {
+    // Lying horizontally in bed while long arm snakes out to smack snooze button!
+    rotOffsetDeg = -84;
+    bobY = 26 + breath * 2.0;
+    torsoLean = 6;
+    headTilt = 14 + Math.sin(t * 4) * 3;
+    const reachPulse = Math.max(0, Math.sin(t * 3.8));
+    armL = [-20, 56];
+    armR = [68 + reachPulse * 48, -10 - reachPulse * 18];
+    legL = [-14, 118];
+    legR = [14, 118];
+  } else if (actLow.includes('spring_out_of_bed')) {
+    // Explosive upward squash-and-stretch jump (0.72 -> 1.32 -> 1.0)!
+    const uJump = Math.max(0, Math.min(1, (opts.frame % 36) / 18));
+    if (uJump < 0.22) {
+      scaleYMult = 0.72;
+      scaleXMult = 1 / Math.sqrt(0.72);
+      bobY = 22;
+    } else if (uJump < 0.65) {
+      scaleYMult = 1.32;
+      scaleXMult = 1 / Math.sqrt(1.32);
+      bobY = -68 * Math.sin(((uJump - 0.22) / 0.43) * Math.PI);
+    } else {
+      scaleYMult = 1.0;
+      scaleXMult = 1.0;
+      bobY = Math.sin(t * 9) * 5;
+    }
+    torsoLean = -10;
+    headTilt = -6;
+    armL = [-54, -18];
+    armR = [58, -28];
+    legL = [-26, 120];
+    legR = [28, 110];
+  } else if (actLow.includes('slam_prop')) {
+    // 3-frame wind-up anticipation back -> fast downward slam onto nightstand/table
+    const slamPhase = Math.max(0, Math.min(1, (opts.frame % 24) / 12));
+    if (slamPhase < 0.25) {
+      torsoLean = -16;
+      armR = [-22, -46];
+      headTilt = -8;
+    } else if (slamPhase < 0.5) {
+      torsoLean = 22;
+      armR = [110, 48];
+      headTilt = 10;
+      scaleYMult = 0.90;
+      scaleXMult = 1 / Math.sqrt(0.90);
+    } else {
+      torsoLean = 12;
+      armR = [98, 44];
+      headTilt = 4;
+    }
+    armL = [-28, 60];
+    reachArmOverTable = true;
+  } else if (actLow.includes('stumble_recoil')) {
+    // Physical knockback sliding feet backward with lean
+    const rec = Math.min(1, Math.max(0, (opts.frame % 36) / 16));
+    moveOffsetX = -38 * Math.sin(rec * Math.PI * 0.5);
+    torsoLean = -20 + Math.sin(t * 14) * 4;
+    bobY = 6 + Math.abs(Math.sin(t * 12)) * 5;
+    armL = [-58, 18];
+    armR = [44, 6];
+    legL = [-34, 126];
+    legR = [16, 128];
+  } else if (actLow.includes('sneak_grab_across')) {
     const reachWave = Math.sin(t * 7.0) * 6;
     torsoLean = 14;
     bobY = 3 + Math.abs(breath) * 1.5;
@@ -301,7 +372,6 @@ export function computeRicoPose(opts: {
     headTilt = -5;
     reachArmOverTable = true;
   } else if (actLow.includes('shock') || actLow.includes('jump') || actLow.includes('panic') || actLow.includes('launch')) {
-    // Asymmetric startled recoil (not mirrored jazz hands)
     bobY = -Math.abs(Math.sin(t * 8.5)) * 12;
     torsoLean = -8;
     armL = [-54, 16 + Math.sin(t * 14) * 5];
@@ -330,7 +400,6 @@ export function computeRicoPose(opts: {
     headTilt = -7;
     reachArmOverTable = true;
   } else if (!opts.isSpeaking && (expr === 'smug_scheming' || expr === 'evil_looming')) {
-    // Active smug listener leans back subtly with asymmetric arm resting
     torsoLean = -6;
     headTilt = -5;
     armL = [-26, 68];
@@ -358,6 +427,10 @@ export function computeRicoPose(opts: {
     reachArmOverTable,
     cheekPuff,
     lookDown,
+    scaleXMult,
+    scaleYMult,
+    rotOffsetDeg,
+    moveOffsetX,
   };
 }
 
@@ -442,7 +515,7 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
     cheekPuffProp: cheekPuffProp || exPose === 'puffy_cheek_snatch',
   });
 
-  const { torsoLean, bobY, headTilt, scaleMult, chestW, waistW, torsoH, armL, armR, legL, legR, reachArmOverTable, cheekPuff, lookDown } = pose;
+  const { torsoLean, bobY, headTilt, scaleMult, chestW, waistW, torsoH, armL, armR, legL, legR, reachArmOverTable, cheekPuff, lookDown, scaleXMult, scaleYMult, rotOffsetDeg, moveOffsetX } = pose;
   const isBuff = morph === 'absurdly_buff_upper';
   const isBackOts = view === 'back_ots';
   const isSide = view === 'side_profile';
@@ -498,14 +571,14 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
         [-chestW * 0.72, 26],
       ]
     : [
-        [-chestW * 0.85, -4],
+        [-chestW * 0.88, -4],
         [0, -10],
-        [chestW * 0.85, -4],
-        [waistW, torsoH * 0.55],
-        [waistW * 0.78, torsoH],
+        [chestW * 0.88, -4],
+        [waistW * 1.04, torsoH * 0.48],
+        [waistW * 0.96, torsoH],
         [0, torsoH + 9],
-        [-waistW * 0.78, torsoH],
-        [-waistW, torsoH * 0.55],
+        [-waistW * 0.96, torsoH],
+        [-waistW * 1.04, torsoH * 0.48],
       ];
 
   const headRx = isBuff ? 46 : 48;
@@ -554,13 +627,37 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   const handFill = silhouette ? '#191A18' : '#F5F3E8';
   const shoeFill = silhouette ? '#191A18' : '#262623';
   const s = heightScale * scaleMult * tinyScale;
+  const sx = facing * s * scaleXMult;
+  const sy = s * scaleYMult;
+  const footCenter = (legL[0] + legR[0]) * 0.5;
+  const footY = Math.max(legL[1], legR[1]) + 4;
 
+  // Smooth curved cartoon mitten/4-finger palm (replaces spiky cactus-glove fingers!)
   const renderHand = (hx: number, hy: number, keyName: string) => (
     <g key={keyName} transform={`translate(${hx}, ${hy})`}>
-      <circle cx={0} cy={0} r={10} fill={handFill} stroke={INK} strokeWidth={3.2} />
-      {[-7, -2, 3, 7].map((fx, fi) => (
-        <line key={fi} x1={fx} y1={-4} x2={fx + (fi - 1.5) * 1.4} y2={-13} stroke={INK} strokeWidth={2.6} strokeLinecap="round" />
-      ))}
+      {/* Rounded palm mitten */}
+      <path
+        d="M -9 4 C -12 -6, -7 -13, 0 -13 C 8 -13, 12 -6, 10 4 C 8 10, -7 10, -9 4 Z"
+        fill={handFill}
+        stroke={INK}
+        strokeWidth={3.1}
+        strokeLinejoin="round"
+      />
+      {/* Natural soft thumb curve */}
+      <path
+        d="M -8 2 C -15 0, -16 -6, -10 -7"
+        fill={handFill}
+        stroke={INK}
+        strokeWidth={2.7}
+        strokeLinecap="round"
+      />
+      {/* Subtle inner finger-crease lines (clean, never spiky) */}
+      {!silhouette ? (
+        <>
+          <line x1={-3} y1={-11} x2={-2.5} y2={-4} stroke={INK} strokeWidth={1.8} strokeLinecap="round" opacity={0.62} />
+          <line x1={2.5} y1={-11} x2={2.5} y2={-4} stroke={INK} strokeWidth={1.8} strokeLinecap="round" opacity={0.62} />
+        </>
+      ) : null}
     </g>
   );
 
@@ -568,30 +665,19 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   if (layerMode === 'reaching_arm_only') {
     if (!reachArmOverTable && exPose !== 'looming_hand_into_lens') return null;
     return (
-      <g transform={`translate(${(x + trembleX).toFixed(1)}, ${(y + bobY).toFixed(1)}) scale(${(facing * s).toFixed(3)}, ${s.toFixed(3)})`}>
+      <g transform={`translate(${(x + trembleX + moveOffsetX * facing).toFixed(1)}, ${(y + bobY).toFixed(1)}) rotate(${rotOffsetDeg.toFixed(1)}, 0, 62) scale(${sx.toFixed(3)}, ${sy.toFixed(3)})`}>
         {exPose === 'looming_hand_into_lens' ? (
-          <g transform={`translate(${(armR[0] * 0.4 + 28).toFixed(1)}, 22) scale(2.85)`}>
-            <circle cx={0} cy={0} r={14} fill={handFill} stroke={INK} strokeWidth={3.0} />
-            {[-9, -3, 3, 9].map((fx, fi) => (
-              <path
-                key={fi}
-                d={`M ${fx} -8 Q ${fx + (fi - 1.5) * 2.5} -24 ${fx + (fi - 1.5) * 3.2} -30`}
-                fill="none"
-                stroke={handFill}
-                strokeWidth={8.5}
-                strokeLinecap="round"
-              />
-            ))}
-            {[-9, -3, 3, 9].map((fx, fi) => (
-              <path
-                key={`i-${fi}`}
-                d={`M ${fx} -8 Q ${fx + (fi - 1.5) * 2.5} -24 ${fx + (fi - 1.5) * 3.2} -30`}
-                fill="none"
-                stroke={INK}
-                strokeWidth={2.8}
-                strokeLinecap="round"
-              />
-            ))}
+          <g transform={`translate(${(armR[0] * 0.4 + 28).toFixed(1)}, 22) scale(2.65)`}>
+            <path
+              d="M -12 8 C -16 -8, -10 -18, 0 -18 C 12 -18, 17 -8, 13 8 C 10 15, -10 15, -12 8 Z"
+              fill={handFill}
+              stroke={INK}
+              strokeWidth={3.0}
+              strokeLinejoin="round"
+            />
+            <path d="M -11 4 C -20 2, -22 -8, -14 -10" fill={handFill} stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
+            <line x1={-4} y1={-15} x2={-3} y2={-5} stroke={INK} strokeWidth={1.9} strokeLinecap="round" opacity={0.65} />
+            <line x1={3.5} y1={-15} x2={3.5} y2={-5} stroke={INK} strokeWidth={1.9} strokeLinecap="round" opacity={0.65} />
           </g>
         ) : (
           <g transform={`rotate(${torsoLean.toFixed(1)}, 0, 62)`}>
@@ -607,7 +693,7 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
   const drawRightArmHere = layerMode === 'full' || !reachArmOverTable;
 
   return (
-    <g transform={`translate(${(x + trembleX).toFixed(1)}, ${(y + bobY).toFixed(1)}) scale(${(facing * s).toFixed(3)}, ${s.toFixed(3)})`}>
+    <g transform={`translate(${(x + trembleX + moveOffsetX * facing).toFixed(1)}, ${(y + bobY).toFixed(1)}) rotate(${rotOffsetDeg.toFixed(1)}, 0, 62) scale(${sx.toFixed(3)}, ${sy.toFixed(3)})`}>
       <defs>
         {/* 100% opaque radial airbrush shading */}
         <radialGradient id={gradId} cx="36%" cy="32%" r="72%">
@@ -626,8 +712,10 @@ export const RicoPuppet: React.FC<RicoPuppetProps> = ({
         <polygon points="-220,136 160,136 90,-190 -40,-190" fill="rgba(26,26,24,0.34)" />
       ) : null}
 
-      {/* Soft grounded elliptical contact shadow */}
-      <ellipse cx={0} cy={134 - bobY} rx={isBuff ? 58 : 42} ry={10} fill="rgba(26,26,24,0.28)" />
+      {/* Soft grounded elliptical contact shadow anchored directly under both shoes */}
+      {rotOffsetDeg === 0 ? (
+        <ellipse cx={footCenter} cy={footY + 2} rx={isBuff ? 58 : 44} ry={9.5} fill="rgba(26,26,24,0.28)" />
+      ) : null}
 
       {/* Back/front curved cubic-Bezier wire legs */}
       <path d={legLPath} fill={limbColor} />

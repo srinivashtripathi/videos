@@ -1171,17 +1171,18 @@ async function generateWithQwen(apiKey, { topic, category, hook, sourceNotes, nu
     : '';
   const systemPrompt = isDailyComedy
     ? (
-      'You are an elite viral Rico-style 3D stickman comedy writer creating punchy 30-45 second 9:16 YouTube Shorts about hilariously relatable daily-life moments. ' +
+      'You are an elite viral 2.5D hand-inked stickman comedy writer creating punchy 18-30 second 9:16 YouTube Shorts about 100% original, hilariously relatable daily-life moments. ' +
       skillRulesBlock +
       'Produce ONLY valid JSON (no markdown code fences, no <think> blocks). ' +
+      'ORIGINALITY: Invent a completely fresh everyday premise with distinct banter and physical twists. NEVER copy viral plots (no snail+chef+salt, no 12 tickets Avengers, no deflating bodybuilder in park, no cherries sweet dreams) and NEVER mention third-party channel names. ' +
       'BAN SPLITTING A SINGLE MONOLOGUE ACROSS VOICES. Write genuine rapid 2-character banter (each line 6-14 words max) strictly between speaker_id and listener_id from cast/characters.json (sam_sarcastic, maya_spouse, dev_chaotic_friend, vik_petty_rival). ' +
       'HARD BAN: NEVER write "subscribe", "like and subscribe", "follow", or "like and follow" inside any spoken narration line! ' +
-      'PURE RICO ENDING: Beat N-1 delivers the comedic punchline/betrayal (worms_eye_looming or brawl_cloud). Beat N (final 1.6-2.2s) MUST be a SILENT staring_cu_hold beat (narration="") with dead silence + vine_boom. ' +
+      'SIGNATURE SILENT ENDING: Beat N-1 delivers the comedic punchline/betrayal (worms_eye_looming or brawl_cloud). Beat N (final 1.6-2.2s) MUST be a SILENT staring_cu_hold beat (narration="") with dead silence + vine_boom. ' +
       'Use ONLY props directly tied to this topic inside exact_props (e.g., grocery_bag_stack, orange_fruit, front_stairs, fries_tray, burger_box, alarm_clock, coffee_mug, phone, wallet, power_drill, sofa, frying_pan, salt_shaker, sandwich, hot_sauce). NEVER drop unrelated props like bananas or laptops unless the story is about them. ' +
-      'Embed inline cues inside narration using: [ACTION:sneak_grab_across|stuff_cheeks_smug|look_down_shock|lean_into_lens|carry_heavy_stack|snap_and_launch|point_roast|stagger_ragdoll|sprint_blur], [MOOD:smug|shock|panic|laugh_tears|side_eye|evil_scheme|deadpan|blank_stare], [CAM:wide_tiny_stage|rack_focus_prop_to_face|crowd_silhouette_ots|overhead_pov|worms_eye_looming|staring_cu_hold|snap_reaction_cu], [PAUSE:0.30]. ' +
+      'Embed inline cues inside narration using: [ACTION:sleep_in_bed|spring_out_of_bed|slam_prop|stumble_recoil|sneak_grab_across|stuff_cheeks_smug|look_down_shock|lean_into_lens|carry_heavy_stack|snap_and_launch|point_roast|stagger_ragdoll|sprint_blur], [MOOD:smug|shock|panic|laugh_tears|side_eye|evil_scheme|deadpan|blank_stare], [CAM:wide_tiny_stage|rack_focus_prop_to_face|crowd_silhouette_ots|overhead_pov|worms_eye_looming|staring_cu_hold|snap_reaction_cu], [PAUSE:0.30]. ' +
       'JSON keys required: ' +
       `character_cast (array of 2 objects: {cast_id, role, wardrobe, appearance}), ` +
-      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, beat_role: "calm_setup|escalation_bait|snap_cut_twist|abrupt_chaos_twist|staring_cu_punchline", speaker_id, listener_id, speaker (same as speaker_id), speaker_mood, listener_mood, action_choreography, camera_mode, silhouette (bool), exact_props (string[]), title (3-5 words), narration (spoken line or "" for silent finale), citations: [{claim: "comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short badge <=20 chars"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type, camera_movement, visual_focus}, lighting_mood: "muted olive or warm parchment 2.5D lighting"}}), ` +
+      `scenes (array of EXACTLY ${numScenes} objects: {scene_id: "scene_1".."scene_${numScenes}", scene_number: 1..${numScenes}, beat_role: "calm_setup|escalation_bait|snap_cut_twist|abrupt_chaos_twist|staring_cu_punchline", speaker_id, listener_id, speaker (same as speaker_id), speaker_mood, listener_mood, vocal_emotion: "sleepy_mumble|smug_casual|sarcastic_deadpan|frantic_panic|angry_shout|whisper_sneak", camera_vantage: "vantage_wide_establishing|vantage_side_action|vantage_low_prop_worms_eye|vantage_ots_doorway|vantage_closeup_reaction", action_choreography, camera_mode, silhouette (bool), exact_props (string[]), title (3-5 words), narration (spoken line or "" for silent finale), citations: [{claim: "comedy beat", source: "Daily Stickman Comedy Lab", date_or_metric: "short badge <=20 chars"}], estimated_duration_sec: ${perSceneSec}, visual_direction: {shot_type, camera_movement, visual_focus}, lighting_mood: "muted olive or warm parchment 2.5D lighting"}}), ` +
       `seo ({title (<=68 chars), description (2-line hook, comment prompt), tags (8-12 search phrases), hashtags (6-8 tags including #Shorts, #StickmanComedy, #Relatable; NO spam), categoryId: "23"}).`
     )
     : isSarcasm
@@ -1551,12 +1552,15 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
       listener_mood: listenerMood,
       action_choreography: actionChoreo,
       camera_mode: cameraMode,
+      camera_vantage: b.camera_vantage || '',
+      vocal_emotion: b.vocal_emotion || '',
+      alarm_time: b.alarm_time || '',
       silhouette,
       dead_silence_s: Number(b.dead_silence_s || (isSilent ? 1.8 : 0)),
       room: b.room || pack.default_room,
       prop: exactProps[0],
       exact_props: exactProps,
-      prop_state: b.prop_state || null,
+      prop_state: b.prop_state || (b.alarm_time ? { alarm_clock: { displayTime: b.alarm_time, anchor: 'nightstand' } } : null),
       title: String(resolvedTitle).slice(0, 48),
       tagged_text: parsed.tagged_text,
       spoken_text: parsed.spoken_text,
@@ -1831,9 +1835,37 @@ async function main() {
   };
   saveJson(metadataPath, metadataPayload);
 
-  // Create or update queue entry in topics/queue.json (skip mutating queue for smoke_* test runs)
+  // Run anti-copyright originality guard (3-gram Jaccard similarity + banned plots + third-party brand check)
+  let originality = { originality_passed: true, max_prior_similarity: 0, reasons: [] };
+  try {
+    const out = execFileSync('python3', [path.join(ROOT, 'scripts', 'originality_guard.py'), '--video-id', videoId, '--json'], {
+      cwd: ROOT,
+      encoding: 'utf-8',
+      stdio: ['ignore', 'pipe', 'pipe'],
+    });
+    originality = JSON.parse(out);
+  } catch (err) {
+    const stdout = String(err?.stdout || '').trim();
+    if (stdout) {
+      try {
+        originality = JSON.parse(stdout);
+      } catch {
+        originality = { originality_passed: false, max_prior_similarity: 1, reasons: [stdout.slice(0, 200)] };
+      }
+    }
+    if (!videoId.startsWith('verify_') && !videoId.startsWith('smoke_')) {
+      console.error(`Originality guard warning for ${videoId}: ${(originality.reasons || []).join('; ')}`);
+    }
+  }
+  scriptPayload.originality = originality;
+  saveJson(scriptPath, scriptPayload);
+  metadataPayload.originality_passed = Boolean(originality.originality_passed);
+  metadataPayload.max_prior_similarity = Number(originality.max_prior_similarity || 0);
+  saveJson(metadataPath, metadataPayload);
+
+  // Create or update queue entry in topics/queue.json (skip mutating queue for smoke_* / verify_* test runs)
   const queueStatus = verification_summary.requires_human_review ? 'needs_human_review' : 'script_verified';
-  if (!videoId.startsWith('smoke_')) {
+  if (!videoId.startsWith('smoke_') && !videoId.startsWith('verify_')) {
     const existingIdx = queueData.topics.findIndex((t) => t.video_id === videoId);
     if (existingIdx >= 0) {
       queueData.topics[existingIdx] = {

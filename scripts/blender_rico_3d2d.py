@@ -95,7 +95,7 @@ def parse_cli_args() -> argparse.Namespace:
     parser.add_argument("--meta-out", default="")
     parser.add_argument("--aspect", default="9:16", choices=["9:16", "16:9"])
     parser.add_argument("--fps", type=int, default=24)
-    parser.add_argument("--watermark", default="@dailyrico2d")
+    parser.add_argument("--watermark", default="@sri1994-x5r")
     parser.add_argument("--frame-step", type=int, default=1)
     return parser.parse_args(argv)
 
@@ -518,9 +518,17 @@ class RicoCharacter3D:
         mouth_open: float,
         silhouette: bool,
         blink: bool,
+        beat_f0: int = 1,
+        beat_f1: int = 24,
+        base_z: float = 0.0,
     ) -> None:
-        # 1. Silhouette material toggle
-        if silhouette:
+        local_f = max(0, frame - beat_f0)
+        beat_len = max(2, beat_f1 - beat_f0)
+        u = max(0.0, min(1.0, local_f / float(beat_len)))
+
+        # 1. Silhouette material toggle + animated walk-in over frames 0..18!
+        sil_active = bool(silhouette) and local_f < 18
+        if sil_active:
             self.mat_head.diffuse_color = (0.02, 0.02, 0.02, 1.0)
             self.mat_torso.diffuse_color = (0.02, 0.02, 0.02, 1.0)
         else:
@@ -538,14 +546,12 @@ class RicoCharacter3D:
         self.sk_puff.value = 1.0 if puff_on else 0.0
         self.sk_puff.keyframe_insert(data_path="value", frame=frame)
 
-        # 4. Head turn angle (true 3D turn!)
+        # 4. Head turn angle (true 3D turn — NEVER flip midground away from partner!)
         yaw = 0.0
         if view_angle == "three_quarter":
-            yaw = math.radians(-28.0 if self.facing_sign > 0 else 28.0)
+            yaw = math.radians(-26.0 if self.facing_sign > 0 else 26.0)
         elif view_angle == "side_profile":
-            yaw = math.radians(-68.0 if self.facing_sign > 0 else 68.0)
-        elif view_angle == "back_ots":
-            yaw = math.radians(175.0)
+            yaw = math.radians(-62.0 if self.facing_sign > 0 else 62.0)
         pitch = 0.0
         if action == "look_down_shock":
             pitch = math.radians(-16.0)
@@ -605,36 +611,90 @@ class RicoCharacter3D:
         self.mouth.scale = (1.35, 0.42, mz)
         self.mouth.keyframe_insert(data_path="scale", frame=frame)
 
-        # 8. Expressive arm poses (true 3D arm reach across the dining table!)
-        if action == "sneak_grab_across" or extreme_pose == "puffy_cheek_snatch":
-            # Stretch right/left arm straight across table toward fries tray at X = -0.35
+        # 8. Continuous physical trajectories & expressive rubber-hose arms!
+        rx = self.x_pos
+        ry = 0.0
+        rz = base_z
+        sx = sy = sz = self.height_scale
+        rot_x = rot_y = rot_z = 0.0
+        sil_dx = (1.0 - min(1.0, local_f / 18.0)) * (-0.36 * self.facing_sign) if silhouette else 0.0
+
+        if action == "sleep_in_bed":
+            # Lying cleanly ON TOP of the mattress (head on pillow, full body inside 9:16 frame!)
+            rx = 0.08 + sil_dx * 0.25
+            ry = 0.22
+            rz = 0.68
+            rot_y = math.radians(-82.0 * self.facing_sign)
+            reach = 0.35 + 0.35 * max(0.0, math.sin(u * math.pi * 2.5))
+            pts = [(0.16, -0.02, 0.88), (0.34, -0.18, 0.96), (0.28 + reach, -0.22, 0.72)]
+            update_curve_points(self.arm_r, pts, frame)
+            self.hand_r.location = pts[-1]
+        elif action == "spring_out_of_bed":
+            # Explosive squash-and-stretch upward launch (0.72 -> 1.32 -> 1.0)!
+            ry = -0.28
+            if u < 0.20:
+                k = 0.72
+            elif u < 0.65:
+                k = 1.32
+                rz = base_z + math.sin(((u - 0.20) / 0.45) * math.pi) * 0.55
+            else:
+                k = 1.0
+            sx = sy = self.height_scale / math.sqrt(k)
+            sz = self.height_scale * k
+            rot_y = math.radians(-8.0 * self.facing_sign)
+            pts = [(0.17, -0.02, 0.92), (0.34, -0.12, 1.18), (0.42, -0.18, 1.38)]
+            update_curve_points(self.arm_r, pts, frame)
+            self.hand_r.location = pts[-1]
+        elif action == "slam_prop":
+            # Wind-up anticipation -> fast downward slam toward nightstand/table!
+            if u < 0.25:
+                rot_y = math.radians(-14.0 * self.facing_sign)
+                pts = [(0.16, -0.04, 0.92), (0.04, -0.10, 1.24), (-0.08, -0.14, 1.48)]
+            else:
+                rot_y = math.radians(16.0 * self.facing_sign)
+                pts = [(0.16, -0.04, 0.90), (0.42, -0.26, 0.88), (0.62, -0.24, 0.68)]
+            update_curve_points(self.arm_r, pts, frame)
+            self.hand_r.location = pts[-1]
+        elif action == "stumble_recoil":
+            # Knockback sliding feet backward with lean
+            rx = self.x_pos + (-0.34 * self.facing_sign * math.sin(min(1.0, u * 1.4) * math.pi * 0.5))
+            rot_y = math.radians(-18.0 * self.facing_sign)
+            pts = [(0.16, -0.02, 0.90), (0.38, -0.18, 1.02), (0.44, -0.24, 0.92)]
+            update_curve_points(self.arm_r, pts, frame)
+            self.hand_r.location = pts[-1]
+        elif action == "sneak_grab_across" or extreme_pose == "puffy_cheek_snatch":
             reach_x = -self.x_pos - 0.35 if self.facing_sign < 0 else 0.35 - self.x_pos
-            self.root.rotation_euler = Euler((0.0, math.radians(8.0 * self.facing_sign), 0.0))
+            rot_y = math.radians(8.0 * self.facing_sign)
             pts = [(self.facing_sign * 0.16, -0.02, 0.88), (reach_x * 0.55, -0.36, 0.84), (reach_x, -0.30, 0.74)]
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         elif action == "stuff_cheeks_smug":
-            self.root.rotation_euler = Euler((0.0, math.radians(-4.0 * self.facing_sign), 0.0))
+            rot_y = math.radians(-4.0 * self.facing_sign)
             pts = [(0.16, -0.04, 0.88), (0.28, -0.26, 0.96), (0.14, -0.32, 1.14)]
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         elif action == "look_down_shock":
-            self.root.rotation_euler = Euler((math.radians(-6.0), 0.0, 0.0))
+            rot_x = math.radians(-6.0)
             pts = [(0.16, -0.02, 0.88), (0.28, -0.18, 0.78), (0.22, -0.28, 0.68)]
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         elif action == "point_roast":
-            self.root.rotation_euler = Euler((0.0, math.radians(4.0 * self.facing_sign), 0.0))
+            rot_y = math.radians(4.0 * self.facing_sign)
             pts = [(0.17, -0.02, 0.90), (0.34, -0.22, 0.86), (0.50, -0.32, 0.78)]
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
         else:
-            self.root.rotation_euler = Euler((0.0, 0.0, 0.0))
+            rx = self.x_pos + sil_dx
             pts = [(0.17, 0.0, 0.90), (0.26, -0.10, 0.74), (0.28, -0.20, 0.62)]
             update_curve_points(self.arm_r, pts, frame)
             self.hand_r.location = pts[-1]
 
+        self.root.location = (rx, ry, rz)
+        self.root.rotation_euler = Euler((rot_x, rot_y, rot_z))
+        self.root.scale = (sx, sy, sz)
+        self.root.keyframe_insert(data_path="location", frame=frame)
         self.root.keyframe_insert(data_path="rotation_euler", frame=frame)
+        self.root.keyframe_insert(data_path="scale", frame=frame)
         self.hand_r.keyframe_insert(data_path="location", frame=frame)
 
     def finalize_stepped_12fps(self) -> None:
@@ -652,7 +712,9 @@ def build_room_and_props(
     watermark: str,
     stage_col: bpy.types.Collection,
     env_col: bpy.types.Collection,
+    needed_props: set[str] | None = None,
 ) -> dict[str, Any]:
+    needed = set(p.lower() for p in (needed_props or set()))
     pal = PALETTES.get(palette_key, PALETTES["interior_olive"])
     mat_wall = make_mat("Env_Wall", pal["wall"])
     mat_floor = make_mat("Env_Floor", pal["floor"])
@@ -662,42 +724,128 @@ def build_room_and_props(
     mat_canvas = make_mat("Env_Canvas", "#ECE7CF")
     mat_sil = make_mat("Env_Sil", "#161816")
 
-    # Floor & tall back wall (covers steep 16mm worm's-eye upward angle with zero black void!)
-    add_box("Floor_Plane", (16.0, 16.0, 0.08), (0.0, 0.0, -0.04), mat_floor, env_col)
-    add_box("Back_Wall", (16.0, 0.20, 10.5), (0.0, 1.35, 5.1), mat_wall, env_col)
-    add_box("Baseboard", (16.0, 0.24, 0.16), (0.0, 1.33, 0.08), mat_trim, env_col)
-    # Match world background to muted wall color so steep angles never hit pure black void
+    # Floor & enclosed tall walls (cover steep 16mm worm's-eye & swung side vantages with zero void!)
+    add_box("Floor_Plane", (18.0, 18.0, 0.08), (0.0, 0.0, -0.04), mat_floor, env_col)
+    add_box("Back_Wall", (18.0, 0.20, 10.5), (0.0, 1.55, 5.1), mat_wall, env_col)
+    add_box("Left_Wall", (0.20, 12.0, 10.5), (-3.8, -1.5, 5.1), mat_wall, env_col)
+    add_box("Right_Wall", (0.20, 12.0, 10.5), (3.8, -1.5, 5.1), mat_wall, env_col)
+    add_box("Baseboard", (18.0, 0.24, 0.16), (0.0, 1.43, 0.08), mat_trim, env_col)
     if bpy.context.scene.world is None:
         bpy.context.scene.world = bpy.data.worlds.new("Rico_World")
     bpy.context.scene.world.color = hex_to_linear_rgba(pal["wall"])[:3]
 
-    # Hand-inked window with mullions
-    add_box("Window_Glass", (1.65, 0.06, 1.15), (-1.10, 1.24, 2.05), mat_win, stage_col)
-    add_box("Window_MullionV", (0.05, 0.09, 1.18), (-1.10, 1.21, 2.05), mat_trim, stage_col)
-    add_box("Window_MullionH", (1.68, 0.09, 0.05), (-1.10, 1.21, 2.05), mat_trim, stage_col)
-    add_box("Window_Sill", (1.82, 0.16, 0.07), (-1.10, 1.20, 1.46), mat_trim, stage_col)
-
-    # Wall frame + minimalist plate/hills doodle
-    add_box("Wall_Frame", (1.28, 0.08, 0.96), (1.15, 1.24, 2.00), mat_frame, stage_col)
-    add_box("Wall_Canvas", (1.06, 0.09, 0.76), (1.15, 1.22, 2.00), mat_canvas, stage_col)
-    add_uv_sphere("Frame_Doodle_Plate", 0.24, (1.15, 1.17, 1.92), (1.0, 0.2, 0.35), make_mat("Doodle_Gold", "#C99642"), stage_col)
-
-    # Diegetic 22%-opacity watermark on upper wall above window
+    # Diegetic 22%-opacity watermark on upper back wall (skip if empty / disabled!)
     if watermark:
         tcurve = bpy.data.curves.new(name="Watermark_Data", type="FONT")
         tcurve.body = watermark
         tcurve.size = 0.24
         tcurve.align_x = "CENTER"
         tobj = bpy.data.objects.new("Watermark_Text", tcurve)
-        tobj.location = (0.0, 1.22, 2.95)
+        tobj.location = (0.0, 1.40, 2.95)
         tobj.rotation_euler = Euler((math.radians(90), 0.0, 0.0))
         tobj.data.materials.append(make_mat("Watermark_Mat", "#525447"))
         env_col.objects.link(tobj)
 
-    # Real 3D wooden dining table occluding character lower bodies!
+    is_outdoor = room in ("front_door_porch", "street_sidewalk", "outdoor_park", "bus_stop_rain")
+    is_bedroom = room == "bedroom_morning"
     show_table = room in TABLE_ROOMS
-    table_top_z = 0.68
-    if show_table:
+
+    env_objs: dict[str, Any] = {
+        "fries_bars": [],
+        "pillow": None,
+        "duvet": None,
+        "alarm_text_700": None,
+        "alarm_text_852": None,
+        "alarm_body": None,
+    }
+
+    if is_outdoor:
+        mat_trunk = make_mat("Tree_Trunk", "#6B4E37")
+        mat_leaf = make_mat("Tree_Leaf", "#6E8260")
+        for tx in (-2.0, 2.1):
+            add_cylinder(f"TreeTrunk_{tx}", 0.14, 1.8, (tx, 0.85, 0.9), mat_trunk, stage_col)
+            add_uv_sphere(f"TreeCanopy_{tx}", 0.88, (tx, 0.85, 2.2), (1.2, 0.95, 0.85), mat_leaf, stage_col)
+        if room == "front_door_porch":
+            add_box("Porch_Door", (1.25, 0.10, 2.25), (0.0, 1.42, 1.12), mat_frame, stage_col)
+            add_box("Porch_Step1", (1.75, 0.65, 0.18), (0.0, 1.05, 0.09), make_mat("Step_Mat", "#A4A394"), stage_col)
+        else:
+            add_box("Park_Bench_Seat", (1.85, 0.45, 0.09), (0.0, 0.45, 0.48), mat_frame, stage_col)
+            add_box("Park_Bench_Back", (1.85, 0.09, 0.42), (0.0, 0.66, 0.78), mat_frame, stage_col)
+    else:
+        # Angled morning window with mullions on back wall
+        add_box("Window_Glass", (1.55, 0.06, 1.15), (-1.20, 1.44, 2.05), mat_win, stage_col)
+        add_box("Window_MullionV", (0.05, 0.09, 1.18), (-1.20, 1.41, 2.05), mat_trim, stage_col)
+        add_box("Window_MullionH", (1.58, 0.09, 0.05), (-1.20, 1.41, 2.05), mat_trim, stage_col)
+        add_box("Window_Sill", (1.72, 0.16, 0.07), (-1.20, 1.40, 1.46), mat_trim, stage_col)
+
+        # Bedroom opposite-wall doorway (visible on vantage_ots_doorway & vantage_side_action!)
+        door_mat = make_mat("Door_Wood", "#6B4F39")
+        add_box("Door_Frame", (1.12, 0.10, 2.25), (1.85, 1.43, 1.12), door_mat, stage_col)
+        add_box("Door_Panel", (0.94, 0.12, 2.12), (1.85, 1.41, 1.06), make_mat("Door_Inner", "#8B6C52"), stage_col)
+        add_uv_sphere("Door_Knob", 0.05, (1.48, 1.32, 1.00), (1.0, 1.0, 1.0), make_mat("Knob_Brass", "#C9A84C"), stage_col)
+
+    if is_bedroom:
+        # Real 3D Bed + Headboard + Mattress + Pillow + Draped Duvet + Nightstand + Readable Digital Alarm Clock!
+        mat_wood = make_mat("Bed_Wood", "#6E4B35")
+        mat_mattress = make_mat("Bed_Mattress", "#EAE5CF")
+        mat_duvet = make_mat("Bed_Duvet", "#687A86")
+        mat_pillow = make_mat("Bed_Pillow", "#F5F3E8")
+        add_box("Bed_Headboard", (0.14, 1.05, 1.15), (-1.45, 0.52, 0.58), mat_wood, stage_col)
+        add_box("Bed_Frame", (1.88, 1.00, 0.24), (-0.56, 0.52, 0.16), mat_wood, stage_col)
+        add_box("Bed_Mattress", (1.80, 0.94, 0.18), (-0.56, 0.52, 0.36), mat_mattress, stage_col)
+        pillow = add_uv_sphere("Bed_Pillow", 0.22, (-1.12, 0.52, 0.52), (1.05, 1.45, 0.42), mat_pillow, stage_col)
+        duvet = add_box("Bed_Duvet", (1.12, 0.98, 0.11), (-0.22, 0.52, 0.49), mat_duvet, stage_col)
+        env_objs["pillow"] = pillow
+        env_objs["duvet"] = duvet
+
+        # Bedside nightstand positioned cleanly to the right of Maya so zero clipping!
+        add_box("Nightstand", (0.62, 0.52, 0.62), (1.02, 0.40, 0.31), mat_wood, stage_col)
+        add_box("Nightstand_Drawer", (0.50, 0.05, 0.22), (1.02, 0.12, 0.40), make_mat("Drawer_Dark", "#543827"), stage_col)
+        add_uv_sphere("Nightstand_Knob", 0.032, (1.02, 0.08, 0.40), (1.0, 0.8, 1.0), make_mat("Knob_Brass", "#C9A84C"), stage_col)
+
+        alarm_body = add_box("Alarm_Clock_Body", (0.38, 0.18, 0.22), (0.94, 0.28, 0.73), make_mat("Alarm_Red", "#8E4B4B"), stage_col)
+        add_box("Alarm_Clock_Face", (0.32, 0.02, 0.15), (0.94, 0.185, 0.73), make_mat("Alarm_Face", "#1A1C19"), stage_col)
+        add_uv_sphere("Alarm_Bell_L", 0.058, (0.80, 0.28, 0.87), (1.0, 0.7, 0.8), make_mat("Knob_Brass", "#C9A84C"), stage_col)
+        add_uv_sphere("Alarm_Bell_R", 0.058, (1.08, 0.28, 0.87), (1.0, 0.7, 0.8), make_mat("Knob_Brass", "#C9A84C"), stage_col)
+        env_objs["alarm_body"] = alarm_body
+
+        # Two crisp 3D LED clock text meshes toggled cleanly between 7:00 and 8:52!
+        for key, label, col_hx in (("alarm_text_700", "7:00", "#A9D69A"), ("alarm_text_852", "8:52", "#E06055")):
+            tc = bpy.data.curves.new(name=f"AlarmText_{key}", type="FONT")
+            tc.body = label
+            tc.size = 0.105
+            tc.align_x = "CENTER"
+            tc.align_y = "CENTER"
+            to = bpy.data.objects.new(f"AlarmTextObj_{key}", tc)
+            to.location = (0.94, 0.168, 0.73)
+            to.rotation_euler = Euler((math.radians(90), 0.0, 0.0))
+            to.data.materials.append(make_mat(f"AlarmLED_{key}", col_hx))
+            env_col.objects.link(to)
+            env_objs[key] = to
+
+        if "phone" in needed or True:
+            add_box("Bedside_Phone", (0.11, 0.20, 0.025), (1.22, 0.36, 0.635), make_mat("Phone_Body", "#2A2A26"), stage_col)
+    elif room == "living_room_couch":
+        mat_couch = make_mat("Couch_Fabric", "#7B6A58")
+        add_box("Couch_Base", (2.25, 0.85, 0.42), (0.0, 0.35, 0.21), mat_couch, stage_col)
+        add_box("Couch_Back", (2.25, 0.24, 0.56), (0.0, 0.66, 0.66), mat_couch, stage_col)
+        add_box("Coffee_Table", (1.35, 0.62, 0.08), (0.0, -0.58, 0.34), make_mat("Table_Top", pal["table_top"]), stage_col)
+        add_box("Wall_TV", (1.45, 0.06, 0.84), (1.05, 1.42, 1.98), make_mat("TV_Bezel", "#2D3236"), stage_col)
+    elif room == "office_cubicle":
+        add_box("Cubicle_Desk", (2.35, 0.82, 0.08), (0.0, -0.32, 0.68), make_mat("Table_Top", pal["table_top"]), stage_col)
+        add_box("Office_Monitor", (0.68, 0.08, 0.44), (0.0, -0.05, 1.02), make_mat("Monitor_Mat", "#363A3D"), stage_col)
+    elif room == "gym_floor":
+        add_box("Gym_Bench", (1.45, 0.48, 0.42), (0.0, 0.22, 0.21), make_mat("Bench_Mat", "#3E4140"), stage_col)
+        add_cylinder("Gym_Barbell", 0.03, 2.2, (0.0, 0.22, 1.12), make_mat("Bar_Metal", "#909494"), stage_col, rot=(0.0, math.radians(90), 0.0))
+        for px in (-1.0, 1.0):
+            add_cylinder(f"Gym_Plate_{px}", 0.24, 0.07, (px, 0.22, 1.12), make_mat("Plate_Dark", "#262826"), stage_col, rot=(0.0, math.radians(90), 0.0))
+    elif show_table:
+        # Dining/kitchen table + framed wall art + chairs
+        add_box("Wall_Frame", (1.28, 0.08, 0.96), (1.15, 1.44, 2.00), mat_frame, stage_col)
+        add_box("Wall_Canvas", (1.06, 0.09, 0.76), (1.15, 1.42, 2.00), mat_canvas, stage_col)
+        add_uv_sphere("Frame_Doodle_Plate", 0.24, (1.15, 1.37, 1.92), (1.0, 0.2, 0.35), make_mat("Doodle_Gold", "#C99642"), stage_col)
+
+        table_top_z = 0.68
         mat_tt = make_mat("Table_Top", pal["table_top"])
         mat_tl = make_mat("Table_Leg", pal["table_leg"])
         add_box("Table_Top", (2.35, 0.82, 0.075), (0.0, -0.34, table_top_z - 0.037), mat_tt, stage_col)
@@ -705,40 +853,26 @@ def build_room_and_props(
         for lx in (-0.98, 0.98):
             for ly in (-0.64, -0.04):
                 add_box(f"Table_Leg_{lx}_{ly}", (0.09, 0.09, table_top_z - 0.08), (lx, ly, (table_top_z - 0.08) * 0.5), mat_tl, stage_col)
-
-        # Chair backs behind characters
         for cx in (-0.62, 0.62):
             add_box(f"Chair_Back_{cx}", (0.48, 0.06, 0.16), (cx, 0.28, 0.96), mat_tl, stage_col)
             for ox in (-0.19, 0.19):
                 add_box(f"Chair_Post_{cx}_{ox}", (0.06, 0.06, 0.90), (cx + ox, 0.28, 0.45), mat_tl, stage_col)
 
-    # Real 3D dark foreground silhouette framing heads at bottom corners
-    sil_l = add_uv_sphere("FG_Sil_L", 0.34, (-0.82, -2.15, 0.15), (0.95, 0.8, 1.35), mat_sil, env_col)
-    sil_r = add_uv_sphere("FG_Sil_R", 0.34, (0.98, -2.20, 0.12), (0.95, 0.8, 1.35), mat_sil, env_col)
+        if "fries_tray" in needed:
+            tray_mat = make_mat("Prop_TrayRed", "#9E4742")
+            fry_mat = make_mat("Prop_FryGold", "#D6B24C")
+            add_box("Fries_Tray", (0.36, 0.24, 0.11), (-0.34, -0.32, table_top_z + 0.055), tray_mat, stage_col)
+            for i in range(7):
+                fx = -0.34 + (i - 3) * 0.044
+                fb = add_box(f"Fry_Bar_{i}", (0.032, 0.032, 0.22), (fx, -0.32, table_top_z + 0.17), fry_mat, stage_col, rot=(0.0, math.radians((i - 3) * 6), 0.0))
+                env_objs["fries_bars"].append(fb)
+        if "burger_box" in needed:
+            add_box("Burger_Box", (0.34, 0.28, 0.16), (0.30, -0.32, table_top_z + 0.08), make_mat("Prop_BurgerBox", "#C99642"), stage_col)
 
-    # Fries tray + individual state-driven 3D fry bars!
-    prop_y = -0.32 if show_table else -0.15
-    prop_z = table_top_z if show_table else 0.0
-    tray_mat = make_mat("Prop_TrayRed", "#9E4742")
-    fry_mat = make_mat("Prop_FryGold", "#D6B24C")
-    box_mat = make_mat("Prop_BurgerBox", "#C99642")
-
-    fries_tray = add_box("Fries_Tray", (0.36, 0.24, 0.11), (-0.34, prop_y, prop_z + 0.055), tray_mat, stage_col)
-    fries_bars: list[bpy.types.Object] = []
-    for i in range(7):
-        fx = -0.34 + (i - 3) * 0.044
-        fb = add_box(f"Fry_Bar_{i}", (0.032, 0.032, 0.22), (fx, prop_y, prop_z + 0.17), fry_mat, stage_col, rot=(0.0, math.radians((i - 3) * 6), 0.0))
-        fries_bars.append(fb)
-
-    burger_box = add_box("Burger_Box", (0.34, 0.28, 0.16), (0.30, prop_y, prop_z + 0.08), box_mat, stage_col)
-
-    return {
-        "fries_tray": fries_tray,
-        "fries_bars": fries_bars,
-        "burger_box": burger_box,
-        "fg_sil_l": sil_l,
-        "fg_sil_r": sil_r,
-    }
+    # Dark foreground silhouette framing heads at bottom corners
+    env_objs["fg_sil_l"] = add_uv_sphere("FG_Sil_L", 0.34, (-0.82, -2.15, 0.15), (0.95, 0.8, 1.35), mat_sil, env_col)
+    env_objs["fg_sil_r"] = add_uv_sphere("FG_Sil_R", 0.34, (0.98, -2.20, 0.12), (0.95, 0.8, 1.35), mat_sil, env_col)
+    return env_objs
 
 
 def aim_camera(cam: bpy.types.Object, target: tuple[float, float, float]) -> None:
@@ -805,7 +939,13 @@ def main() -> int:
 
     first_room = str((timeline_beats[0].get("room") if timeline_beats else None) or "dining_table")
     first_pal = str(shots_data.get("palette") or "interior_olive")
-    env = build_room_and_props(first_room, first_pal, args.watermark, stage_col, env_col)
+    needed_props: set[str] = set()
+    for tb in timeline_beats:
+        for pn in (tb.get("exact_props") or []):
+            needed_props.add(str(pn).lower())
+        if tb.get("prop"):
+            needed_props.add(str(tb.get("prop")).lower())
+    env = build_room_and_props(first_room, first_pal, args.watermark, stage_col, env_col, needed_props=needed_props)
 
     # Create cast characters (left & right anchored consistently!)
     left_id = "sam_sarcastic"
@@ -829,7 +969,7 @@ def main() -> int:
         stage_col,
     )
     char_r = RicoCharacter3D(
-        "Maya", 0.62, -1.0,
+        "Maya", 0.50, -1.0,
         str((r_meta.get("colors") or {}).get("primary") or "#58636D"),
         list(r_meta.get("accessories") or ["glasses", "ponytail_bow"]),
         float(r_meta.get("height_scale") or 0.96),
@@ -846,10 +986,25 @@ def main() -> int:
     # Attach global Grease Pencil Line Art + 8fps Noise boil!
     build_grease_pencil_lineart(scene, stage_col, cam_obj)
 
-    # Keyframe beats + 12fps stepped acting + mouth lip-sync + camera presets
+    vantages_rendered: set[str] = set()
+    # Keyframe beats + 12fps stepped acting + mouth lip-sync + multi-vantage 3D cameras
     for b in timeline_beats:
         f0, f1 = int(b["_f0"]), int(b["_f1"])
         cam_mode = str(b.get("rico_camera_mode") or b.get("camera_mode") or "wide_tiny_stage")
+        vantage = str(b.get("camera_vantage") or "")
+        if not vantage:
+            if cam_mode in ("staring_cu_hold", "snap_reaction_cu"):
+                vantage = "vantage_closeup_reaction"
+            elif cam_mode == "worms_eye_looming":
+                vantage = "vantage_low_prop_worms_eye"
+            elif cam_mode == "crowd_silhouette_ots":
+                vantage = "vantage_ots_doorway"
+            elif cam_mode == "rack_focus_prop_to_face":
+                vantage = "vantage_side_action"
+            else:
+                vantage = "vantage_wide_establishing"
+        vantages_rendered.add(vantage)
+
         speaker = "right" if b.get("speaker") == "right" else "left"
         target_char = char_r if speaker == "right" else char_l
         other_char = char_l if speaker == "right" else char_r
@@ -865,59 +1020,95 @@ def main() -> int:
         sil_r = bool(b.get("silhouette")) and speaker == "right"
         speaking_text = bool(str(b.get("line_text") or "").strip())
 
-        # State-driven 3D fries_tray visibility (full=7, half=3, empty=0!)
-        ps = b.get("prop_state") or {}
-        ft = ps.get("fries_tray") if isinstance(ps, dict) else None
-        fill = ft.get("fillLevel") if isinstance(ft, dict) else ft
-        if fill not in ("full", "half", "empty"):
-            fill = "empty" if cam_mode in ("snap_reaction_cu", "worms_eye_looming", "staring_cu_hold") else ("half" if cam_mode == "rack_focus_prop_to_face" else "full")
-        keep_n = 7 if fill == "full" else (3 if fill == "half" else 0)
-        for fi, fbar in enumerate(env["fries_bars"]):
-            fbar.scale = (0.032, 0.032, 0.22) if fi < keep_n else (0.0001, 0.0001, 0.0001)
-            fbar.keyframe_insert(data_path="scale", frame=f0)
+        # State-driven 3D fries_tray visibility (only when fries_tray exists)
+        if env["fries_bars"]:
+            ps = b.get("prop_state") or {}
+            ft = ps.get("fries_tray") if isinstance(ps, dict) else None
+            fill = ft.get("fillLevel") if isinstance(ft, dict) else ft
+            if fill not in ("full", "half", "empty"):
+                fill = "empty" if cam_mode in ("snap_reaction_cu", "worms_eye_looming", "staring_cu_hold") else ("half" if cam_mode == "rack_focus_prop_to_face" else "full")
+            keep_n = 7 if fill == "full" else (3 if fill == "half" else 0)
+            for fi, fbar in enumerate(env["fries_bars"]):
+                fbar.scale = (0.032, 0.032, 0.22) if fi < keep_n else (0.0001, 0.0001, 0.0001)
+                fbar.keyframe_insert(data_path="scale", frame=f0)
 
-        # Camera presets with real 3D lenses & DoF
+        # Toggle bedroom alarm LED display between 7:00 and 8:52
+        if env.get("alarm_text_700") and env.get("alarm_text_852"):
+            alarm_t = str(b.get("alarm_time") or "7:00")
+            is_late = alarm_t.startswith("8") or alarm_t.startswith("9")
+            env["alarm_text_700"].scale = (0.0001, 0.0001, 0.0001) if is_late else (1.0, 1.0, 1.0)
+            env["alarm_text_852"].scale = (1.0, 1.0, 1.0) if is_late else (0.0001, 0.0001, 0.0001)
+            env["alarm_text_700"].keyframe_insert(data_path="scale", frame=f0)
+            env["alarm_text_852"].keyframe_insert(data_path="scale", frame=f0)
+
+        # Animate bedroom pillow & duvet toss behind/aside on spring_out_of_bed so faces are 100% clear!
+        if env.get("pillow") and env.get("duvet"):
+            if act == "spring_out_of_bed":
+                env["pillow"].location = (-1.32, 0.78, 1.02)
+                env["pillow"].rotation_euler = Euler((0.0, math.radians(-32), 0.0))
+                env["duvet"].location = (-0.95, 0.85, 0.68)
+                env["duvet"].rotation_euler = Euler((0.0, math.radians(-18), 0.0))
+            else:
+                env["pillow"].location = (-1.12, 0.52, 0.52)
+                env["pillow"].rotation_euler = Euler((0.0, 0.0, 0.0))
+                env["duvet"].location = (-0.22, 0.52, 0.49)
+                env["duvet"].rotation_euler = Euler((0.0, 0.0, 0.0))
+            for bo in (env["pillow"], env["duvet"]):
+                bo.keyframe_insert(data_path="location", frame=f0)
+                bo.keyframe_insert(data_path="rotation_euler", frame=f0)
+
+        # True 3D Multi-Vantage Camera Rig (switches actual room perspective & visible walls!)
         cam_data.dof.use_dof = False
-        if cam_mode == "wide_tiny_stage":
-            cam_obj.location = (0.0, -4.55, 1.35)
-            cam_data.lens = 35.0
-            aim_camera(cam_obj, (0.0, 0.0, 1.08))
-        elif cam_mode == "rack_focus_prop_to_face":
-            cam_obj.location = (0.28, -3.55, 1.24)
+        if vantage == "vantage_side_action":
+            cam_obj.location = (-2.05, -3.55, 1.24)
+            cam_data.lens = 30.0
+            aim_camera(cam_obj, (0.28, 0.16, 0.90))
+        elif vantage == "vantage_low_prop_worms_eye":
+            # Ultra-wide 16mm right behind foreground hero prop looking steeply UP (both faces & 8:52 visible!)
+            if env.get("alarm_body"):
+                cam_obj.location = (0.48, -2.55, 0.52)
+                cam_data.lens = 18.0
+                aim_camera(cam_obj, (0.05, 0.12, 1.06))
+            else:
+                cam_obj.location = (other_char.x_pos * 0.65, -2.15, 0.24)
+                cam_data.lens = 16.0
+                aim_camera(cam_obj, (target_char.x_pos * 0.45, 0.0, 1.25))
+        elif vantage == "vantage_ots_doorway":
+            # Over-the-shoulder aimed toward opposite doorway wall!
+            cam_obj.location = (-1.45 if speaker == "right" else 1.45, -3.15, 1.26)
             cam_data.lens = 42.0
-            aim_camera(cam_obj, (0.0, 0.0, 1.06))
-            cam_data.dof.use_dof = True
-            cam_data.dof.aperture_fstop = 1.2
-            cam_data.dof.focus_distance = 1.25
-            cam_data.dof.keyframe_insert(data_path="focus_distance", frame=f0)
-            cam_data.dof.focus_distance = 3.70
-            cam_data.dof.keyframe_insert(data_path="focus_distance", frame=min(f1, f0 + 8))
-        elif cam_mode == "crowd_silhouette_ots":
-            cam_obj.location = (-0.95 if speaker == "right" else 0.95, -3.30, 1.25)
-            cam_data.lens = 45.0
-            aim_camera(cam_obj, (target_char.x_pos, 0.0, 1.18))
-        elif cam_mode == "overhead_pov":
-            cam_obj.location = (0.0, -2.10, 3.35)
-            cam_data.lens = 32.0
-            aim_camera(cam_obj, (0.0, -0.15, 0.72))
-        elif cam_mode == "snap_reaction_cu":
-            cam_obj.location = (target_char.x_pos + 0.08, -2.65, 1.28)
-            cam_data.lens = 68.0
-            aim_camera(cam_obj, (target_char.x_pos, 0.0, 1.22))
-        elif cam_mode == "worms_eye_looming":
-            # Killer 99% Rico shot: ultra-wide 16mm low angle looking steeply UP behind victim shoulder!
-            cam_obj.location = (other_char.x_pos * 0.65, -2.15, 0.24)
-            cam_data.lens = 16.0
-            aim_camera(cam_obj, (target_char.x_pos * 0.45, 0.0, 1.25))
-        elif cam_mode == "staring_cu_hold":
-            # Dead-center 85mm telephoto portrait hold filling ~70% of vertical frame cleanly!
-            cam_obj.location = (target_char.x_pos, -3.15, 1.28)
-            cam_data.lens = 85.0
-            aim_camera(cam_obj, (target_char.x_pos, 0.0, 1.26))
+            aim_camera(cam_obj, (target_char.x_pos + 0.22, 0.50, 1.15))
+        elif vantage == "vantage_closeup_reaction":
+            # Dead-center 82mm telephoto portrait hold!
+            cam_obj.location = (target_char.x_pos, -3.45, 1.30)
+            cam_data.lens = 82.0
+            aim_camera(cam_obj, (target_char.x_pos, -0.38, 1.28))
+        elif cam_mode == "rack_focus_prop_to_face":
+            if env.get("alarm_body"):
+                cam_obj.location = (-0.05, -6.05, 1.44)
+                cam_data.lens = 24.0
+                aim_camera(cam_obj, (-0.05, 0.18, 0.96))
+                cam_data.dof.use_dof = True
+                cam_data.dof.aperture_fstop = 2.0
+                cam_data.dof.focus_distance = 5.6
+                cam_data.dof.keyframe_insert(data_path="focus_distance", frame=f0)
+                cam_data.dof.focus_distance = 6.2
+                cam_data.dof.keyframe_insert(data_path="focus_distance", frame=min(f1, f0 + 8))
+            else:
+                cam_obj.location = (0.28, -3.75, 1.24)
+                cam_data.lens = 40.0
+                aim_camera(cam_obj, (0.0, 0.0, 1.06))
+                cam_data.dof.use_dof = True
+                cam_data.dof.aperture_fstop = 1.2
+                cam_data.dof.focus_distance = 1.25
+                cam_data.dof.keyframe_insert(data_path="focus_distance", frame=f0)
+                cam_data.dof.focus_distance = 3.85
+                cam_data.dof.keyframe_insert(data_path="focus_distance", frame=min(f1, f0 + 8))
         else:
-            cam_obj.location = (0.0, -4.40, 1.32)
-            cam_data.lens = 35.0
-            aim_camera(cam_obj, (0.0, 0.0, 1.10))
+            # vantage_wide_establishing: full bed + BOTH characters + nightstand + full 7:00 clock fit cleanly in 9:16!
+            cam_obj.location = (-0.05, -6.35, 1.48)
+            cam_data.lens = 24.0
+            aim_camera(cam_obj, (-0.05, 0.18, 0.96))
 
         cam_obj.keyframe_insert(data_path="location", frame=f0)
         cam_obj.keyframe_insert(data_path="rotation_euler", frame=f0)
@@ -941,6 +1132,8 @@ def main() -> int:
                 mouth_open=rms,
                 silhouette=sil_l,
                 blink=(is_blink_now and speaker == "left"),
+                beat_f0=f0,
+                beat_f1=f1,
             )
             char_r.keyframe_state(
                 ff,
@@ -953,6 +1146,8 @@ def main() -> int:
                 mouth_open=rms,
                 silhouette=sil_r,
                 blink=(is_blink_now and speaker == "right"),
+                beat_f0=f0,
+                beat_f1=f1,
             )
 
     # Hard cuts between camera angles (CONSTANT interpolation)
@@ -962,6 +1157,9 @@ def main() -> int:
     char_r.finalize_stepped_12fps()
     for fbar in env["fries_bars"]:
         set_keyframe_interp_constant(fbar)
+    for k_obj in ("alarm_text_700", "alarm_text_852", "pillow", "duvet"):
+        if env.get(k_obj):
+            set_keyframe_interp_constant(env[k_obj])
 
     # Render PNG sequence to temp dir, then crisp Lanczos + gentle unsharp encode to 1080x1920!
     out_mp4 = Path(args.out_mp4)
@@ -1009,6 +1207,7 @@ def main() -> int:
         "total_frames": total_frames,
         "frame_step": int(args.frame_step),
         "beats_count": len(timeline_beats),
+        "vantages": sorted(vantages_rendered),
         "physics_events_count": len(physics_events),
         "duration_s": round(total_frames / float(fps), 3),
     }

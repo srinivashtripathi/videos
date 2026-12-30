@@ -108,13 +108,27 @@ function renderHandInkedProp(
   cx: number,
   cy: number,
   scale = 1.0,
-  options?: { fillLevel?: 'full' | 'half' | 'empty'; onTable?: boolean },
+  options?: { fillLevel?: 'full' | 'half' | 'empty'; onTable?: boolean; displayTime?: string },
 ): React.ReactNode {
   const k = String(propName || '').toLowerCase();
   const fillLevel = options?.fillLevel || 'full';
   const onTable = Boolean(options?.onTable);
+  const displayTime = String(options?.displayTime || '7:00');
 
-  const shadowRx = k === 'fries_tray' ? 40 : k === 'burger_box' ? 36 : k === 'hot_sauce' ? 14 : 28;
+  const known = new Set([
+    'fries_tray',
+    'burger_box',
+    'hot_sauce',
+    'grocery_bag_stack',
+    'grocery_bag',
+    'orange_fruit',
+    'alarm_clock',
+    'coffee_mug',
+    'phone',
+  ]);
+  if (!known.has(k)) return null;
+
+  const shadowRx = k === 'fries_tray' ? 40 : k === 'burger_box' ? 36 : k === 'hot_sauce' ? 14 : k === 'alarm_clock' ? 34 : 28;
   const shadow = onTable ? (
     <ellipse cx={0} cy={22} rx={shadowRx} ry={6.5} fill="rgba(26,26,24,0.28)" />
   ) : null;
@@ -199,10 +213,22 @@ function renderHandInkedProp(
         </>
       ) : k === 'alarm_clock' ? (
         <>
-          <circle cx={0} cy={-2} r={24} fill="#8E4B4B" stroke={INK} strokeWidth={3.4} />
-          <circle cx={0} cy={-2} r={18} fill="#F2EFE0" stroke={INK} strokeWidth={2.6} />
-          <line x1={0} y1={-2} x2={0} y2={-14} stroke={INK} strokeWidth={3.0} strokeLinecap="round" />
-          <line x1={0} y1={-2} x2={10} y2={0} stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
+          {/* Classic hand-inked digital/twin-bell alarm clock showing exact readable time! */}
+          <rect x={-36} y={-16} width={72} height={38} rx={7} fill="#8E4B4B" stroke={INK} strokeWidth={3.6} />
+          <circle cx={-20} cy={-22} r={9} fill="#C9A84C" stroke={INK} strokeWidth={2.8} />
+          <circle cx={20} cy={-22} r={9} fill="#C9A84C" stroke={INK} strokeWidth={2.8} />
+          <rect x={-29} y={-9} width={58} height={24} rx={3} fill="#1E201C" stroke={INK} strokeWidth={2.4} />
+          <text
+            x={0}
+            y={9}
+            textAnchor="middle"
+            fontSize={18}
+            fontWeight={900}
+            fill={displayTime.startsWith('8') || displayTime.startsWith('9') ? '#E06055' : '#A9D69A'}
+            fontFamily="monospace"
+          >
+            {displayTime}
+          </text>
         </>
       ) : k === 'coffee_mug' ? (
         <>
@@ -215,9 +241,7 @@ function renderHandInkedProp(
           <rect x={-13} y={-28} width={26} height={50} rx={5} fill="#2A2A26" stroke={INK} strokeWidth={3.2} />
           <rect x={-9} y={-22} width={18} height={36} rx={2} fill="#8DA3AE" />
         </>
-      ) : (
-        <rect x={-18} y={-14} width={36} height={34} rx={5} fill="#B8B49E" stroke={INK} strokeWidth={3.2} />
-      )}
+      ) : null}
     </g>
   );
 }
@@ -343,7 +367,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
   prosodyFrames = [],
   burnCaptions = false,
   showSubscribePill = false,
-  watermarkText = '@dailyrico2d',
+  watermarkText = '@sri1994-x5r',
   castRegistry = null,
   isFinalScene = false,
   lang = 'en',
@@ -371,8 +395,30 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
   const palKey = String(activeBeat.palette || (blueprint as any).palette || 'interior_olive');
   const pal = PALETTES[palKey] || PALETTES.interior_olive;
   const camMode = String(activeBeat.rico_camera_mode || activeBeat.camera_mode || 'wide_tiny_stage');
+  const vantage = String(activeBeat.camera_vantage || (
+    camMode === 'staring_cu_hold' || camMode === 'snap_reaction_cu'
+      ? 'vantage_closeup_reaction'
+      : camMode === 'worms_eye_looming'
+        ? 'vantage_low_prop_worms_eye'
+        : camMode === 'crowd_silhouette_ots'
+          ? 'vantage_ots_doorway'
+          : camMode === 'rack_focus_prop_to_face'
+            ? 'vantage_side_action'
+            : 'vantage_wide_establishing'
+  ));
   const speaker: 'left' | 'right' = activeBeat.speaker === 'right' ? 'right' : 'left';
   const room = String(activeBeat.room || blueprint.primary_room || 'dining_table');
+  const rawAlarmObj = (activeBeat.prop_state || {})?.alarm_clock;
+  const alarmTime = String(
+    activeBeat.alarm_time ||
+    (typeof rawAlarmObj === 'object' && rawAlarmObj ? rawAlarmObj.displayTime : '') ||
+    (activeBeat.rico_phase === 'snap_cut_twist' || activeBeat.rico_phase === 'abrupt_chaos_twist' || activeBeat.rico_phase === 'staring_cu_punchline' ? '8:52' : '7:00')
+  );
+
+  // Silhouette opening beat creeps/walks forward into key light over frames 0..18!
+  const isSilActive = Boolean(activeBeat.silhouette) && localBeatFrame < 22;
+  const silProgress = Math.max(0, Math.min(1, localBeatFrame / 18));
+  const silEnterDx = Boolean(activeBeat.silhouette) ? (1 - silProgress) * -90 : 0;
 
   // Physics hitstop + damped impact camera shake
   let shakeX = 0;
@@ -405,9 +451,10 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
 
   const floorY = height * 0.67;
   const tableSurfaceY = floorY - 68;
-  const baseLeftX = width * 0.33;
-  const baseRightX = width * 0.67;
-  const charY = floorY - 134;
+  const isBedRoom = room === 'bedroom_morning';
+  const baseLeftX = (vantage === 'vantage_side_action' ? width * 0.28 : width * 0.33) + (speaker === 'left' ? silEnterDx : 0);
+  const baseRightX = (vantage === 'vantage_ots_doorway' ? width * 0.62 : width * 0.67) + (speaker === 'right' ? silEnterDx : 0);
+  const charY = floorY - 134 - (isBedRoom && activeBeat.action === 'sleep_in_bed' ? 42 : 0);
 
   const exprL = String(activeBeat.expression_left || activeBeat.mood_left || 'neutral_deadpan');
   const exprR = String(activeBeat.expression_right || activeBeat.mood_right || 'smug_scheming');
@@ -588,41 +635,145 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
 
           {isOutdoor ? (
             <>
-              <ellipse cx={width * 0.22} cy={floorY} rx={170} ry={66} fill={pal.accent} stroke={INK} strokeWidth={3.2} opacity={0.78} />
-              <ellipse cx={width * 0.78} cy={floorY} rx={190} ry={74} fill={pal.accent} stroke={INK} strokeWidth={3.2} opacity={0.78} />
+              {/* Layered puffy sage trees + textured sidewalk/path */}
+              <rect x={-120} y={floorY - 16} width={width + 240} height={16} fill="#9C9A86" stroke={INK} strokeWidth={2.2} />
+              <g>
+                <rect x={width * 0.14} y={floorY - 210} width={22} height={210} fill="#6F5139" stroke={INK} strokeWidth={3.2} />
+                <ellipse cx={width * 0.15} cy={floorY - 245} rx={88} ry={66} fill="#7B8E6C" stroke={INK} strokeWidth={3.8} />
+                <ellipse cx={width * 0.84} cy={floorY - 230} rx={96} ry={70} fill="#6E8260" stroke={INK} strokeWidth={3.8} />
+                <rect x={width * 0.83} y={floorY - 195} width={22} height={195} fill="#6F5139" stroke={INK} strokeWidth={3.2} />
+              </g>
               {room === 'front_door_porch' ? (
                 <g transform={`translate(${width * 0.5}, ${floorY})`}>
                   <path d={wobbleRectPath(-72, -222, 144, 222, 3)} fill="#7D4A35" stroke={INK} strokeWidth={4} />
                   <path d={wobbleRectPath(-95, -22, 190, 22, 5)} fill="#B6B5A7" stroke={INK} strokeWidth={3.4} />
                   <path d={wobbleRectPath(-110, 0, 220, 20, 7)} fill="#9FA091" stroke={INK} strokeWidth={3.4} />
                 </g>
+              ) : (
+                <g transform={`translate(${width * 0.5}, ${floorY})`}>
+                  {/* Park bench */}
+                  <rect x={-110} y={-68} width={220} height={18} rx={3} fill="#8C6245" stroke={INK} strokeWidth={3.2} />
+                  <rect x={-110} y={-40} width={220} height={14} rx={3} fill="#7A5238" stroke={INK} strokeWidth={3.2} />
+                  <rect x={-96} y={-68} width={14} height={68} fill="#464540" stroke={INK} strokeWidth={2.8} />
+                  <rect x={82} y={-68} width={14} height={68} fill="#464540" stroke={INK} strokeWidth={2.8} />
+                </g>
+              )}
+            </>
+          ) : vantage === 'vantage_ots_doorway' ? (
+            <>
+              {/* Opposite wall perspective: bedroom/room doorway with hallway light! */}
+              <path d={wobbleRectPath(width * 0.34, height * 0.16, width * 0.32, floorY - height * 0.16, 21)} fill="#6B523E" stroke={INK} strokeWidth={4.4} />
+              <path d={wobbleRectPath(width * 0.365, height * 0.175, width * 0.27, floorY - height * 0.175, 23)} fill="#C7C2A8" stroke={INK} strokeWidth={3.2} />
+              <circle cx={width * 0.60} cy={floorY - 125} r={8} fill="#C9A84C" stroke={INK} strokeWidth={2.4} />
+              {/* Coat hook / light switch beside door */}
+              <rect x={width * 0.23} y={floorY - 145} width={22} height={36} rx={3} fill="#E6E1CA" stroke={INK} strokeWidth={2.6} />
+              <rect x={width * 0.72} y={height * 0.24} width={width * 0.16} height={18} rx={4} fill="#8B6F52" stroke={INK} strokeWidth={3.0} />
+            </>
+          ) : isBedRoom ? (
+            <>
+              {/* BEDROOM MORNING: angled window + morning sun shaft + headboard + bed/mattress + duvet + pillow + nightstand */}
+              <g>
+                <path d={wobbleRectPath(vantage === 'vantage_side_action' ? width * 0.56 : width * 0.10, height * 0.20, width * 0.30, height * 0.17, 11)} fill="#C9DCE0" stroke={INK} strokeWidth={4.2} />
+                <line x1={(vantage === 'vantage_side_action' ? width * 0.71 : width * 0.25)} y1={height * 0.20} x2={(vantage === 'vantage_side_action' ? width * 0.71 : width * 0.25)} y2={height * 0.37} stroke={INK} strokeWidth={3.2} />
+                <line x1={(vantage === 'vantage_side_action' ? width * 0.56 : width * 0.10)} y1={height * 0.285} x2={(vantage === 'vantage_side_action' ? width * 0.86 : width * 0.40)} y2={height * 0.285} stroke={INK} strokeWidth={2.8} />
+                <path d={wobbleRectPath((vantage === 'vantage_side_action' ? width * 0.54 : width * 0.08), height * 0.368, width * 0.34, 12, 13)} fill="#9A9682" stroke={INK} strokeWidth={3.0} />
+              </g>
+              <polygon
+                points={`${vantage === 'vantage_side_action' ? width * 0.56 : width * 0.10},${height * 0.21} ${vantage === 'vantage_side_action' ? width * 0.86 : width * 0.40},${height * 0.21} ${width * 0.92},${floorY} ${width * 0.26},${floorY}`}
+                fill="url(#rico-sunshaft)"
+                pointerEvents="none"
+              />
+              {/* Doorway tucked on opposite side for spatial continuity */}
+              {vantage !== 'vantage_low_prop_worms_eye' ? (
+                <path d={wobbleRectPath(vantage === 'vantage_side_action' ? width * 0.06 : width * 0.76, height * 0.26, width * 0.18, floorY - height * 0.26, 29)} fill="#7A5B44" stroke={INK} strokeWidth={3.8} />
               ) : null}
+              {/* Bed headboard, mattress, pillow & crumpled duvet */}
+              <g>
+                {/* Headboard */}
+                <path d={wobbleRectPath(width * 0.12, floorY - 190, 26, 190, 31)} fill="#6C4B36" stroke={INK} strokeWidth={3.8} />
+                {/* Mattress + wooden frame */}
+                <path d={wobbleRectPath(width * 0.14, floorY - 96, width * 0.48, 52, 33)} fill="#EAE5CF" stroke={INK} strokeWidth={3.8} />
+                <path d={wobbleRectPath(width * 0.14, floorY - 46, width * 0.48, 34, 35)} fill="#7B553A" stroke={INK} strokeWidth={3.8} />
+                {/* Pillow (launches on spring_out_of_bed!) */}
+                <ellipse
+                  cx={width * 0.21}
+                  cy={floorY - 110 - (activeBeat.action === 'spring_out_of_bed' ? Math.sin(Math.min(1, localBeatFrame / 18) * Math.PI) * 145 : 0)}
+                  rx={48}
+                  ry={22}
+                  fill="#F5F3E8"
+                  stroke={INK}
+                  strokeWidth={3.4}
+                  transform={activeBeat.action === 'spring_out_of_bed' ? `rotate(-24, ${width * 0.21}, ${floorY - 160})` : undefined}
+                />
+                {/* Crumpled duvet blanket */}
+                <path
+                  d={activeBeat.action === 'spring_out_of_bed'
+                    ? `M ${width * 0.26} ${floorY - 175} Q ${width * 0.46} ${floorY - 240} ${width * 0.62} ${floorY - 150} L ${width * 0.60} ${floorY - 82} Q ${width * 0.42} ${floorY - 102} ${width * 0.26} ${floorY - 90} Z`
+                    : `M ${width * 0.24} ${floorY - 92} Q ${width * 0.42} ${floorY - 118} ${width * 0.62} ${floorY - 90} L ${width * 0.62} ${floorY - 48} L ${width * 0.24} ${floorY - 48} Z`}
+                  fill="#6E7F8A"
+                  stroke={INK}
+                  strokeWidth={3.6}
+                  strokeLinejoin="round"
+                />
+                {/* Bedside Nightstand */}
+                <path d={wobbleRectPath(width * 0.64, floorY - 112, 132, 112, 37)} fill="#7D563B" stroke={INK} strokeWidth={3.8} />
+                <rect x={width * 0.655} y={floorY - 96} width={100} height={36} rx={3} fill="#66452E" stroke={INK} strokeWidth={2.6} />
+                <circle cx={width * 0.705} cy={floorY - 78} r={5} fill="#C9A84C" stroke={INK} strokeWidth={1.8} />
+              </g>
+            </>
+          ) : room === 'living_room_couch' ? (
+            <>
+              {/* LIVING ROOM: couch cushions, coffee table, TV glow, wall thermostat */}
+              <rect x={width * 0.14} y={height * 0.22} width={width * 0.34} height={height * 0.14} rx={6} fill="#394047" stroke={INK} strokeWidth={4.2} />
+              <rect x={width * 0.16} y={height * 0.235} width={width * 0.30} height={height * 0.11} rx={3} fill="#697C87" />
+              <rect x={width * 0.72} y={height * 0.28} width={54} height={74} rx={6} fill="#DFDAC2" stroke={INK} strokeWidth={3.2} />
+              <circle cx={width * 0.72 + 27} cy={height * 0.28 + 37} r={16} fill="#A7B5B8" stroke={INK} strokeWidth={2.2} />
+              {/* Couch */}
+              <rect x={width * 0.18} y={floorY - 148} width={width * 0.64} height={82} rx={16} fill="#7B6A58" stroke={INK} strokeWidth={4.0} />
+              <rect x={width * 0.16} y={floorY - 90} width={width * 0.68} height={58} rx={10} fill="#8C7A65" stroke={INK} strokeWidth={3.8} />
+              <line x1={width * 0.50} y1={floorY - 146} x2={width * 0.50} y2={floorY - 34} stroke={INK} strokeWidth={2.8} />
+              {/* Low coffee table */}
+              <rect x={width * 0.28} y={floorY - 40} width={width * 0.44} height={16} rx={3} fill="#6C4B36" stroke={INK} strokeWidth={3.4} />
+            </>
+          ) : room === 'office_cubicle' ? (
+            <>
+              {/* OFFICE CUBICLE: divider, wall clock, monitor, desk */}
+              <rect x={width * 0.08} y={height * 0.28} width={width * 0.84} height={floorY - height * 0.28} fill="#B3B1A1" stroke={INK} strokeWidth={3.8} />
+              <circle cx={width * 0.50} cy={height * 0.20} r={34} fill="#F2EFE0" stroke={INK} strokeWidth={3.6} />
+              <line x1={width * 0.50} y1={height * 0.20} x2={width * 0.50} y2={height * 0.20 - 19} stroke={INK} strokeWidth={3.2} strokeLinecap="round" />
+              <line x1={width * 0.50} y1={height * 0.20} x2={width * 0.50 + 16} y2={height * 0.20 + 6} stroke={INK} strokeWidth={2.8} strokeLinecap="round" />
+              <rect x={width * 0.36} y={floorY - 178} width={140} height={92} rx={5} fill="#36393A" stroke={INK} strokeWidth={3.6} />
+              <rect x={width * 0.37} y={floorY - 168} width={120} height={72} rx={2} fill="#90A9B5" />
+            </>
+          ) : room === 'gym_floor' ? (
+            <>
+              {/* GYM FLOOR: wall mirror, dumbbell rack, weight bench + barbell */}
+              <rect x={width * 0.14} y={height * 0.18} width={width * 0.72} height={height * 0.26} rx={4} fill="#C6D4D6" stroke={INK} strokeWidth={4.0} />
+              <line x1={width * 0.38} y1={height * 0.18} x2={width * 0.38} y2={height * 0.44} stroke={INK} strokeWidth={2.4} opacity={0.45} />
+              <rect x={width * 0.24} y={floorY - 84} width={width * 0.52} height={24} rx={4} fill="#3E4140" stroke={INK} strokeWidth={3.6} />
+              <line x1={width * 0.18} y1={floorY - 175} x2={width * 0.82} y2={floorY - 175} stroke={INK} strokeWidth={7} strokeLinecap="round" />
+              <circle cx={width * 0.21} cy={floorY - 175} r={34} fill="#2A2B28" stroke={INK} strokeWidth={3.2} />
+              <circle cx={width * 0.79} cy={floorY - 175} r={34} fill="#2A2B28" stroke={INK} strokeWidth={3.2} />
             </>
           ) : (
             <>
-              {/* Hand-inked window panes */}
+              {/* DINING / KITCHEN / INTERIOR: hand-inked window panes + sun shaft + framed doodle + chairs */}
               <g>
                 <path d={wobbleRectPath(width * 0.12, height * 0.22, width * 0.34, height * 0.17, 11)} fill="#C9D8DC" stroke={INK} strokeWidth={4.2} />
                 <line x1={width * 0.29} y1={height * 0.22} x2={width * 0.29} y2={height * 0.39} stroke={INK} strokeWidth={3.2} />
                 <line x1={width * 0.12} y1={height * 0.305} x2={width * 0.46} y2={height * 0.305} stroke={INK} strokeWidth={2.8} />
-                {/* Window sill */}
                 <path d={wobbleRectPath(width * 0.10, height * 0.388, width * 0.38, 12, 13)} fill="#9A9682" stroke={INK} strokeWidth={3.0} />
               </g>
-
-              {/* Soft diagonal warm sunlight shaft (14% opacity) streaming from window */}
               <polygon
                 points={`${width * 0.12},${height * 0.23} ${width * 0.46},${height * 0.23} ${width * 0.88},${floorY} ${width * 0.38},${floorY}`}
                 fill="url(#rico-sunshaft)"
                 pointerEvents="none"
               />
-
-              {/* Hand-inked wall frame with minimalist landscape/food doodle */}
               <g>
                 <path d={wobbleRectPath(width * 0.60, height * 0.24, width * 0.26, height * 0.14, 17)} fill="#87664C" stroke={INK} strokeWidth={3.8} />
                 <path d={wobbleRectPath(width * 0.62, height * 0.254, width * 0.22, height * 0.112, 19)} fill="#E9E4CE" stroke={INK} strokeWidth={2.4} />
                 {room === 'dining_table' || room === 'coffee_shop' || room === 'kitchen_chaos' ? (
                   <g transform={`translate(${width * 0.73}, ${height * 0.312})`}>
-                    {/* Minimalist plate & food doodle */}
                     <ellipse cx={0} cy={8} rx={28} ry={8} fill="#D9D5C2" stroke={INK} strokeWidth={2.2} />
                     <path d="M -14 4 Q -6 -16 6 -16 Q 16 -14 14 4 Z" fill="#C99642" stroke={INK} strokeWidth={2.0} />
                     <circle cx={-4} cy={-6} r={2} fill={INK} />
@@ -630,14 +781,11 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                   </g>
                 ) : (
                   <g transform={`translate(${width * 0.62}, ${height * 0.254})`}>
-                    {/* Minimalist hills & sun doodle */}
                     <circle cx={width * 0.16} cy={height * 0.032} r={10} fill="#D6B24C" stroke={INK} strokeWidth={1.8} />
                     <path d={`M 0 ${height * 0.095} Q ${width * 0.07} ${height * 0.045} ${width * 0.13} ${height * 0.095} Q ${width * 0.18} ${height * 0.058} ${width * 0.22} ${height * 0.095}`} fill="#9DA38A" stroke={INK} strokeWidth={2.0} />
                   </g>
                 )}
               </g>
-
-              {/* Subtle horizontal chair backs behind seated characters */}
               {showTable ? (
                 <>
                   <g opacity={0.92}>
@@ -655,20 +803,22 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
             </>
           )}
 
-          {/* 22%-opacity diegetic background watermark (clean open wall space above window) */}
-          <text
-            x={width * 0.5}
-            y={height * 0.175}
-            textAnchor="middle"
-            fontSize={26}
-            fontWeight={800}
-            letterSpacing={2}
-            fill={INK}
-            opacity={0.22}
-            fontFamily="'Inter', sans-serif"
-          >
-            {watermarkText}
-          </text>
+          {/* 22%-opacity diegetic background watermark (hidden cleanly if show_watermark=false) */}
+          {watermarkText ? (
+            <text
+              x={width * 0.5}
+              y={height * 0.145}
+              textAnchor="middle"
+              fontSize={26}
+              fontWeight={800}
+              letterSpacing={2}
+              fill={INK}
+              opacity={0.22}
+              fontFamily="'Inter', sans-serif"
+            >
+              {watermarkText}
+            </text>
+          ) : null}
         </svg>
 
         {/* PLANE 2: Strict 3-sub-layer Z-ordering (2A behind table -> 2B wooden table -> 2C props + reaching arm!) */}
@@ -694,7 +844,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                   bodyMorph={morphL}
                   accentColor={String(activeBeat.left_color || '#58636D')}
                   accessories={activeBeat.left_accessories || ['baseball_cap', 'hoodie_collar']}
-                  silhouette={Boolean(activeBeat.silhouette) && speaker === 'left'}
+                  silhouette={isSilActive && speaker === 'left'}
                   isSpeaking={isSpeakingL}
                   prosodyRms={isSpeakingL ? prosRms : 0}
                   gazeX={camMode === 'staring_cu_hold' && speaker === 'left' ? 0 : (speaker === 'left' ? 0.65 : 0.85)}
@@ -720,7 +870,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                     bodyMorph={morphR}
                     accentColor={String(activeBeat.right_color || '#8E6B6B')}
                     accessories={activeBeat.right_accessories || ['glasses']}
-                    silhouette={false}
+                    silhouette={isSilActive && speaker === 'right'}
                     isSpeaking={isSpeakingR}
                     prosodyRms={isSpeakingR ? prosRms : 0}
                     gazeX={camMode === 'staring_cu_hold' && speaker === 'right' ? 0 : (speaker === 'right' ? -0.65 : -0.85)}
@@ -760,18 +910,26 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
                   </g>
                 ) : null}
 
-                {/* SUB-LAYER 2C: Tabletop props anchored solidly to tableSurfaceY + reaching arms OVER table! */}
+                {/* SUB-LAYER 2C: Tabletop/nightstand props anchored solidly with contact shadows */}
                 {allowedProps.map((pName, idx) => {
                   if (pName === 'front_stairs') return null;
                   const totalP = Math.max(1, allowedProps.length);
                   const spread = totalP === 1 ? 0 : (idx - (totalP - 1) / 2) * 116;
-                  const px = showTable ? width * 0.5 + spread : width * 0.5 + spread * 0.7;
-                  const py = showTable ? tableSurfaceY - 18 : floorY - 22;
+                  let px = showTable ? width * 0.5 + spread : width * 0.5 + spread * 0.7;
+                  let py = showTable ? tableSurfaceY - 18 : floorY - 22;
+                  let pScale = 0.96;
+                  if (isBedRoom && (pName === 'alarm_clock' || pName === 'phone')) {
+                    px = width * 0.64 + (pName === 'alarm_clock' ? 50 : 104);
+                    py = floorY - 128;
+                    pScale = pName === 'alarm_clock' ? 0.94 : 0.72;
+                  }
+                  const slamBounce = (pName === 'alarm_clock' && activeAction === 'slam_prop') ? Math.abs(Math.sin(frame * 0.9)) * -14 : 0;
                   return (
                     <React.Fragment key={`${pName}-${idx}`}>
-                      {renderHandInkedProp(pName, px, py, 0.96, {
+                      {renderHandInkedProp(pName, px, py + slamBounce, pScale, {
                         fillLevel: pName === 'fries_tray' ? friesFill : 'full',
-                        onTable: showTable,
+                        onTable: showTable || (isBedRoom && (pName === 'alarm_clock' || pName === 'phone')),
+                        displayTime: alarmTime,
                       })}
                     </React.Fragment>
                   );
@@ -872,6 +1030,7 @@ export const RicoCameraStage: React.FC<RicoCameraStageProps> = ({
         {camMode === 'rack_focus_prop_to_face' && allowedProps[0] ? (
           renderHandInkedProp(allowedProps[0], width * 0.24, height * 0.80, 1.85, {
             fillLevel: allowedProps[0] === 'fries_tray' ? friesFill : 'full',
+            displayTime: alarmTime,
           })
         ) : null}
       </svg>
