@@ -10,7 +10,7 @@
   "furniture_parent": "",
   "allow_dust_fight": true,
   "aspect_ratio": "9:16",
-  "generator": "nvidia:qwen/qwen4-35b-a3b",
+  "generator": "deterministic_photographic_director",
   "photorealism_validated": true,
   "skill_plan_path": "shots/dai-en-stealing-one-fry-turns-into-war/skill_plan.json",
   "prosody_path": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
@@ -24,7 +24,7 @@
       "speaker": "sam_sarcastic",
       "camera_angle": "wide establishing",
       "lens_mm": 24,
-      "lighting": "Cool overhead fluorescent tube with visible flicker falloff, mixed with overcast grey daylight spilling through a rain-streaked storefront window; soft shadow pooling under the laminate booth table, dust motes drifting in the light shaft",
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
       "character_cast": [
         {
           "cast_id": "sam_sarcastic",
@@ -38,11 +38,11 @@
           "role": "Zero-Patience Partner",
           "wardrobe": "Ponytail bow and crisp collar",
           "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
-          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
         }
       ],
-      "environment": "Small 1980s diner interior: cracked red vinyl booth, chipped terrazzo and limestone floor tile, oxidized bronze napkin dispenser greened at the seams, scuffed melamine tabletop with ring stains, wax-paper fry basket, dented stainless ketchup bottle, laminated menu with curled corners, rain-slicked street and passing headlights blurred beyond the glass",
-      "motion_prompt": "Vertical 9:16 framing. Slow 15-degree dolly push toward the booth as Sam extends the fry basket across the table; Maya's ponytail bow shifts slightly as her head turns. Handheld micro-jitter, natural breathing motion, steam rising from a coffee cup.",
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Babe, you sure you don't want fries?",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
       "duration_sec": 2.011,
       "rig_type": "geopolitical_globe",
       "key_labels": [
@@ -124,31 +124,31 @@
         {
           "viseme": "WQ",
           "start": 0.87,
-          "end": 0.91
+          "end": 0.917
         },
         {
           "viseme": "AI",
-          "start": 0.91,
-          "end": 0.95
+          "start": 0.917,
+          "end": 0.963
         },
         {
           "viseme": "L",
-          "start": 0.95,
-          "end": 0.99
+          "start": 0.963,
+          "end": 1.01
         },
         {
           "viseme": "FV",
-          "start": 0.99,
-          "end": 1.083
+          "start": 1.01,
+          "end": 1.097
         },
         {
           "viseme": "L",
-          "start": 1.083,
-          "end": 1.177
+          "start": 1.097,
+          "end": 1.183
         },
         {
           "viseme": "E",
-          "start": 1.177,
+          "start": 1.183,
           "end": 1.27
         }
       ],
@@ -295,7 +295,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photoreal documentary still, 9:16 vertical, charcoal-ink characters composited into a real diner with physically accurate shadows, real fabric weave, natural skin pores, grease sheen on the fries, condensation on the window, shallow atmospheric haze, 24mm perspective with mild edge stretch, subtle atmospheric dust motes",
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Babe, you sure you don't want fries?. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Babe, you sure you don't want fries?. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -312,7 +312,7 @@
       "speaker": "maya_spouse",
       "camera_angle": "over-the-shoulder",
       "lens_mm": 50,
-      "lighting": "Key from the rain-streaked window on Maya's left cheek, cool fluorescent rim on her collar, warm bounce from the ketchup bottle and wooden table edge; soft nose shadow, natural falloff into the booth's dark vinyl",
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
       "character_cast": [
         {
           "cast_id": "maya_spouse",
@@ -320,17 +320,10 @@
           "wardrobe": "Ponytail bow and crisp collar",
           "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
           "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
-        },
-        {
-          "cast_id": "sam_sarcastic",
-          "role": "Sleep-Deprived Everyman",
-          "wardrobe": "Backward cap and subtle hoodie collar",
-          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
-          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
         }
       ],
-      "environment": "Booth interior close-in: peeling red vinyl backrest with hairline cracks, salt shaker with crystallized grains, torn paper napkin dispenser in oxidized bronze, scattered single fries on wax paper, faint water rings and knife scars in the tabletop",
-      "motion_prompt": "Vertical 9:16 framing. Locked off over Sam's shoulder with a subtle 5% push-in as Maya raises her palm and holds the side-eye; slight head tilt, blink, and a single fry dropping back onto the wax paper.",
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 I'm totally full! Leave me out",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
       "duration_sec": 1.99,
       "rig_type": "geopolitical_globe",
       "key_labels": [
@@ -392,31 +385,31 @@
         {
           "viseme": "L",
           "start": 0.97,
-          "end": 1.005
+          "end": 1.0
         },
         {
           "viseme": "E",
-          "start": 1.005,
-          "end": 1.04
+          "start": 1.0,
+          "end": 1.03
         },
         {
           "viseme": "FV",
-          "start": 1.04,
-          "end": 1.075
+          "start": 1.03,
+          "end": 1.06
         },
         {
           "viseme": "E",
-          "start": 1.075,
-          "end": 1.11
+          "start": 1.06,
+          "end": 1.09
         },
         {
           "viseme": "MBP",
-          "start": 1.11,
-          "end": 1.19
+          "start": 1.09,
+          "end": 1.18
         },
         {
           "viseme": "E",
-          "start": 1.19,
+          "start": 1.18,
           "end": 1.27
         },
         {
@@ -579,7 +572,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photoreal documentary close framing, 9:16 vertical, 50mm compression, real skin pore detail on the inked face, fabric weave on the collar, dust in the air, physically accurate window shadow across the table, muted diner color palette",
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 I'm totally full! Leave me out. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 I'm totally full! Leave me out. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -596,7 +589,7 @@
       "speaker": "sam_sarcastic",
       "camera_angle": "macro/insert detail",
       "lens_mm": 85,
-      "lighting": "Hard overhead fluorescent pinpoint raking across the tray, creating crisp micro-shadows from each grease ridge; cool window fill from camera left, specular glints on the empty wax paper oil stains",
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
       "character_cast": [
         {
           "cast_id": "sam_sarcastic",
@@ -604,10 +597,17 @@
           "wardrobe": "Backward cap and subtle hoodie collar",
           "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
           "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        },
+        {
+          "cast_id": "maya_spouse",
+          "role": "Zero-Patience Partner",
+          "wardrobe": "Ponytail bow and crisp collar",
+          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
         }
       ],
-      "environment": "Red plastic fry basket lined with greased wax paper, absolutely empty except for two orphan fries and salt grains; scattered ketchup specks, crumb debris, oxidized bronze tray edge with pitting, laminated table surface scuffed and ring-stained",
-      "motion_prompt": "Vertical 9:16 framing. Fast snap push-in onto the empty basket with a slight handheld shake, then a tiny tilt up to catch Sam's shocked eyes; salt grain falls in slow drift.",
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Wait\u2014why is my entire tray empty?!",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
       "duration_sec": 2.288,
       "rig_type": "geopolitical_globe",
       "key_labels": [
@@ -704,22 +704,22 @@
         {
           "viseme": "E",
           "start": 1.33,
-          "end": 1.405
+          "end": 1.41
         },
         {
           "viseme": "MBP",
-          "start": 1.405,
-          "end": 1.48
+          "start": 1.41,
+          "end": 1.49
         },
         {
           "viseme": "L",
-          "start": 1.48,
-          "end": 1.555
+          "start": 1.49,
+          "end": 1.57
         },
         {
           "viseme": "E",
-          "start": 1.555,
-          "end": 1.63
+          "start": 1.57,
+          "end": 1.65
         }
       ],
       "prosody_ref": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
@@ -865,7 +865,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photoreal macro insert, 9:16 vertical, 85mm with shallow depth of field, real grease texture and paper fiber detail, salt crystal refraction, dust particles in the beam, physically accurate contact shadows under the basket, natural skin pores, authentic fabric weave",
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Wait\u2014why is my entire tray empty?!. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Wait\u2014why is my entire tray empty?!. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -882,7 +882,7 @@
       "speaker": "maya_spouse",
       "camera_angle": "low-angle heroic",
       "lens_mm": 35,
-      "lighting": "Underlit by the flickering fluorescent panel above the booth, cool top-down spill with warm bounce from the table; deep shadow under the jaw, dust visible in the light cone, faint window rim on the ponytail bow",
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
       "character_cast": [
         {
           "cast_id": "maya_spouse",
@@ -890,17 +890,10 @@
           "wardrobe": "Ponytail bow and crisp collar",
           "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
           "posture": "holding a brass pocket barometer steady against coastal wind gusts"
-        },
-        {
-          "cast_id": "sam_sarcastic",
-          "role": "Sleep-Deprived Everyman",
-          "wardrobe": "Backward cap and subtle hoodie collar",
-          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
-          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
         }
       ],
-      "environment": "Looking up past the booth table: exposed fluorescent diffuser with dead fly-shadow, water-stained ceiling tile, oxidized bronze light trim, rain running down the window behind, scattered fry crumbs on the table edge in the foreground",
-      "motion_prompt": "Vertical 9:16 framing. Slow low-angle crane rise as Maya lifts the lone fry and Sam's head slumps into frame; subtle handheld sway, ceiling flicker pulse, fry steam curling upward.",
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Our fries taste better when they're yours",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
       "duration_sec": 2.395,
       "rig_type": "geopolitical_globe",
       "key_labels": [
@@ -1168,7 +1161,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photoreal low-angle documentary frame, 9:16 vertical, 35mm with natural perspective stretch, real ceiling tile texture, ink-on-paper grain on faces, physically accurate shadow direction, muted diner palette with warm skin bounce, natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Our fries taste better when they're yours. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Our fries taste better when they're yours. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -1183,9 +1176,9 @@
       "scene_id": "scene_5",
       "scene_number": 5,
       "speaker": "sam_sarcastic",
-      "camera_angle": "Dutch/high-angle overview",
-      "lens_mm": 24,
-      "lighting": "Overhead fluorescent pool isolating the booth, surrounding floor falling into cool shadow; overcast window daylight raking across the limestone tile, long accurate shadows from both figures and the table legs",
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
       "character_cast": [
         {
           "cast_id": "sam_sarcastic",
@@ -1199,11 +1192,11 @@
           "role": "Zero-Patience Partner",
           "wardrobe": "Ponytail bow and crisp collar",
           "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
-          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
         }
       ],
-      "environment": "Full booth from above: greased wax paper, two empty fry baskets, ketchup bottle tipped on its side, salt shaker, crumb trail across the scuffed melamine table, oxidized bronze napkin holder, chipped limestone floor with mopped streaks, rain-shadow patterns from the window",
-      "motion_prompt": "Vertical 9:16 framing. Slow rotating Dutch tilt from 8 to 14 degrees while drifting upward, both figures frozen in a silent standoff; crumbs settle, dust drifts through the fluorescent cone.",
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
       "duration_sec": 1.8,
       "rig_type": "geopolitical_globe",
       "key_labels": [
@@ -1352,7 +1345,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photoreal overhead documentary frame, 9:16 vertical, 24mm with real floor and table texture, natural skin pores on the inked faces, physically accurate multi-source shadows, muted greys and warm skin tones, atmospheric dust, authentic fabric weave",
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",

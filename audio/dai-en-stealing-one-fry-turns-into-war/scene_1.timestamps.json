@@ -92,31 +92,31 @@
     {
       "viseme": "WQ",
       "start": 0.87,
-      "end": 0.91
+      "end": 0.917
     },
     {
       "viseme": "AI",
-      "start": 0.91,
-      "end": 0.95
+      "start": 0.917,
+      "end": 0.963
     },
     {
       "viseme": "L",
-      "start": 0.95,
-      "end": 0.99
+      "start": 0.963,
+      "end": 1.01
     },
     {
       "viseme": "FV",
-      "start": 0.99,
-      "end": 1.083
+      "start": 1.01,
+      "end": 1.097
     },
     {
       "viseme": "L",
-      "start": 1.083,
-      "end": 1.177
+      "start": 1.097,
+      "end": 1.183
     },
     {
       "viseme": "E",
-      "start": 1.177,
+      "start": 1.183,
       "end": 1.27
     }
   ],
@@ -196,7 +196,7 @@
   "alignment_skipped": false,
   "segments": [
     {
-      "text": "Babe, you sure you don't want fries.",
+      "text": "Babe, you sure you don't want fries?",
       "start": 0.0,
       "end": 1.32
     }
@@ -230,11 +230,11 @@
     {
       "word": "want",
       "start": 0.92,
-      "end": 1.04
+      "end": 1.06
     },
     {
-      "word": "fries.",
-      "start": 1.04,
+      "word": "fries?",
+      "start": 1.06,
       "end": 1.32
     }
   ]

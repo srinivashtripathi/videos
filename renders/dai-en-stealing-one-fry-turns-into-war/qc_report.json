@@ -7,7 +7,7 @@
   "passed": false,
   "qc_passed": false,
   "white_pixel_ratio": 0.0,
-  "mean_luma": 130.26,
+  "mean_luma": 130.27,
   "brightness_and_palette_ok": true,
   "lipsync_active_ok": true,
   "lipsync_details": {
@@ -32,7 +32,7 @@
       "rhubarb:1.14.0"
     ]
   },
-  "mean_frame_motion": 17.499,
+  "mean_frame_motion": 17.493,
   "duration_s": 10.583,
   "expected_audio_duration_s": 10.484,
   "duration_diff_s": 0.099,
@@ -143,11 +143,11 @@
     },
     "metrics": {
       "white_pixel_ratio": 0.0,
-      "max_neon_pixel_ratio": 0.0035,
-      "mean_ink_edge_density": 0.0378,
+      "max_neon_pixel_ratio": 0.0036,
+      "mean_ink_edge_density": 0.0377,
       "closeup_center_lum_std": 56.79,
-      "closeup_center_dark_ratio": 0.1488,
-      "mean_abs_diff": 40.168,
+      "closeup_center_dark_ratio": 0.1484,
+      "mean_abs_diff": 40.176,
       "frames_evaluated": 4
     },
     "deterministic_score": 9.47,
