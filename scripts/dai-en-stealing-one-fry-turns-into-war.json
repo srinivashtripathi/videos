@@ -10,7 +10,7 @@
   "topic": "Stealing One Fry Turns Into War",
   "category": "married_life",
   "target_duration_sec": 22,
-  "created_at": "2026-12-31T12:58:39.683Z",
+  "created_at": "2026-12-31T22:35:17.026Z",
   "neutrality_required": false,
   "verification_summary": {
     "total_scenes": 5,
@@ -21,288 +21,245 @@
   "character_cast": [
     {
       "cast_id": "sam_sarcastic",
-      "role": "Sleep-Deprived Everyman",
-      "wardrobe": "Backward cap and subtle hoodie collar",
-      "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink"
+      "role": "husband_fry_thief",
+      "wardrobe": "rumpled grey hoodie, boxy sleep shorts, one mismatched sock",
+      "appearance": "thin ink-line stickman, circle head, dot eyes with heavy sarcastic lids, tiny cowlick, 2.5D paper-shadow shading"
     },
     {
       "cast_id": "maya_spouse",
-      "role": "Zero-Patience Partner",
-      "wardrobe": "Ponytail bow and crisp collar",
-      "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink"
+      "role": "wife_fry_regulator",
+      "wardrobe": "mustard house tee, rolled sweatpants, scrunchie on wrist",
+      "appearance": "slender ink-line stickman, round head with blunt-cut hair strokes, sharp arched brows, 2.5D layered shadow depth"
     }
   ],
   "scenes": [
     {
       "scene_id": "scene_1",
       "scene_number": 1,
-      "beat_role": "calm_setup",
+      "title": "One Fry Heist",
+      "narration": "One fry. That's all I'm taking from your tray.",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "hook 0-3s"
+        }
+      ],
+      "estimated_duration_sec": 4.4,
+      "visual_direction": {
+        "shot_type": "medium two-shot, side profile, sofa occupying lower third",
+        "camera_movement": "slow 8% lateral dolly right with subtle paper-parallax on background wall layer",
+        "visual_focus": "the single fry pinched between Sam's fingers, rack-focus hint toward Maya's entering frame edge"
+      },
+      "lighting_mood": "warm parchment 2.5D lighting, soft lamp key from frame left, muted olive shadows pooling under the sofa",
+      "lang": "en",
+      "speaker": "lead",
       "choreography_id": "",
       "furniture_parent": "",
       "allow_brawl_cloud": true,
-      "speaker_id": "sam_sarcastic",
-      "listener_id": "maya_spouse",
-      "speaker": "sam_sarcastic",
-      "speaker_mood": "smug",
-      "listener_mood": "side_eye",
-      "action_choreography": "point_roast",
-      "camera_mode": "wide_tiny_stage",
-      "camera_vantage": "",
-      "vocal_emotion": "",
-      "alarm_time": "",
-      "silhouette": false,
-      "dead_silence_s": 0,
-      "room": "dining_table",
-      "prop": "fries_tray",
-      "exact_props": [
-        "fries_tray",
-        "burger_box"
-      ],
-      "prop_state": {
-        "fries_tray": {
-          "fillLevel": "full",
-          "anchor": "table"
-        }
-      },
-      "title": "Stealing One Fry Turns Into War",
-      "tagged_text": "Babe, you sure you don't want fries?",
-      "spoken_text": "Babe, you sure you don't want fries?",
-      "display_text": "Babe, you sure you don't want fries?",
-      "narration": "Babe, you sure you don't want fries?",
-      "inline_cues": [],
-      "citations": [
+      "voice_id": "am_michael",
+      "tagged_text": "[ACTION:sneak_grab_across][MOOD:smug] One fry. That's all I'm taking from your tray. [PAUSE:0.30]",
+      "spoken_text": "One fry. That's all I'm taking from your tray.",
+      "display_text": "One fry. That's all I'm taking from your tray.",
+      "inline_cues": [
         {
-          "claim": "Comedy beat",
-          "source": "Daily Life Stickman Comedy Writers Room",
-          "date_or_metric": "REALITY CHECK"
+          "cue_type": "ACTION",
+          "value": "sneak_grab_across",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 47,
+          "pause_sec": 0.3
         }
       ],
       "verification_flag": "verified",
-      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
-      "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 5.1,
-      "lang": "en",
-      "voice_id": "am_michael"
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
     },
     {
       "scene_id": "scene_2",
       "scene_number": 2,
-      "beat_role": "escalation_bait",
+      "title": "Legally Mine Fry",
+      "narration": "That fry was salted, counted, and legally mine, Sam.",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "banter turn 4s"
+        }
+      ],
+      "estimated_duration_sec": 4.4,
+      "visual_direction": {
+        "shot_type": "tight closeup on Maya's face with Sam's frozen hand soft in foreground",
+        "camera_movement": "two-frame whip-pan snap then dead-still hold, background layer offsetting for depth",
+        "visual_focus": "Maya's arched brow and pointing finger, fry suspended in the negative space between them"
+      },
+      "lighting_mood": "warm parchment 2.5D lighting with a cool muted olive rim on Maya's shoulder, flat low-contrast room fill",
+      "lang": "en",
+      "speaker": "buddy",
       "choreography_id": "",
       "furniture_parent": "",
       "allow_brawl_cloud": true,
-      "speaker_id": "maya_spouse",
-      "listener_id": "sam_sarcastic",
-      "speaker": "maya_spouse",
-      "speaker_mood": "smug",
-      "listener_mood": "focused",
-      "action_choreography": "sneak_grab_across",
-      "camera_mode": "rack_focus_prop_to_face",
-      "camera_vantage": "",
-      "vocal_emotion": "",
-      "alarm_time": "",
-      "silhouette": false,
-      "dead_silence_s": 0,
-      "room": "dining_table",
-      "prop": "fries_tray",
-      "exact_props": [
-        "fries_tray",
-        "burger_box",
-        "hot_sauce"
-      ],
-      "prop_state": {
-        "fries_tray": {
-          "fillLevel": "half",
-          "anchor": "table"
-        },
-        "hot_sauce": {
-          "anchor": "table"
-        }
-      },
-      "title": "Stealing One Fry Turns Into War",
-      "tagged_text": "I'm totally full! Leave me out.",
-      "spoken_text": "I'm totally full! Leave me out.",
-      "display_text": "I'm totally full! Leave me out.",
-      "narration": "I'm totally full! Leave me out.",
-      "inline_cues": [],
-      "citations": [
+      "voice_id": "af_bella",
+      "tagged_text": "[MOOD:deadpan] That fry was salted, counted, and legally mine, Sam.",
+      "spoken_text": "That fry was salted, counted, and legally mine, Sam.",
+      "display_text": "That fry was salted, counted, and legally mine, Sam.",
+      "inline_cues": [
         {
-          "claim": "Comedy beat",
-          "source": "Daily Life Stickman Comedy Writers Room",
-          "date_or_metric": "REALITY CHECK"
+          "cue_type": "MOOD",
+          "value": "deadpan",
+          "char_offset": 0,
+          "pause_sec": 0
         }
       ],
       "verification_flag": "verified",
-      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
-      "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 5.1,
-      "lang": "en",
-      "voice_id": "am_michael"
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
     },
     {
       "scene_id": "scene_3",
       "scene_number": 3,
-      "beat_role": "snap_cut_twist",
+      "title": "Salted And Confident",
+      "narration": "I added extra salt. I improved your property, honestly.",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "twist setup 9s"
+        }
+      ],
+      "estimated_duration_sec": 4.4,
+      "visual_direction": {
+        "shot_type": "low-angle hero shot from armrest height, salt_shaker huge in foreground",
+        "camera_movement": "fast 15% push-in with a single-frame shake on the salt_shaker slam",
+        "visual_focus": "salt particles bursting off the raised fry, backlit into white specks against the olive wall"
+      },
+      "lighting_mood": "warm parchment 2.5D lighting with a hard back-kick that ignites the salt dust, muted olive floor gradient",
+      "lang": "en",
+      "speaker": "lead",
       "choreography_id": "",
       "furniture_parent": "",
       "allow_brawl_cloud": true,
-      "speaker_id": "sam_sarcastic",
-      "listener_id": "maya_spouse",
-      "speaker": "sam_sarcastic",
-      "speaker_mood": "shock",
-      "listener_mood": "smug",
-      "action_choreography": "look_down_shock",
-      "camera_mode": "snap_reaction_cu",
-      "camera_vantage": "",
-      "vocal_emotion": "",
-      "alarm_time": "",
-      "silhouette": false,
-      "dead_silence_s": 0,
-      "room": "dining_table",
-      "prop": "fries_tray",
-      "exact_props": [
-        "fries_tray",
-        "burger_box"
-      ],
-      "prop_state": {
-        "fries_tray": {
-          "fillLevel": "empty",
-          "anchor": "table"
-        }
-      },
-      "title": "Stealing One Fry Turns Into War",
-      "tagged_text": "Wait—why is my entire tray empty?!",
-      "spoken_text": "Wait—why is my entire tray empty?!",
-      "display_text": "Wait—why is my entire tray empty?!",
-      "narration": "Wait—why is my entire tray empty?!",
-      "inline_cues": [],
-      "citations": [
+      "voice_id": "am_michael",
+      "tagged_text": "[ACTION:slam_prop][MOOD:smug] I added extra salt. I improved your property, honestly.",
+      "spoken_text": "I added extra salt. I improved your property, honestly.",
+      "display_text": "I added extra salt. I improved your property, honestly.",
+      "inline_cues": [
         {
-          "claim": "Comedy beat",
-          "source": "Daily Life Stickman Comedy Writers Room",
-          "date_or_metric": "REALITY CHECK"
+          "cue_type": "ACTION",
+          "value": "slam_prop",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0
         }
       ],
       "verification_flag": "verified",
-      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
-      "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 5.1,
-      "lang": "en",
-      "voice_id": "am_michael"
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
     },
     {
       "scene_id": "scene_4",
       "scene_number": 4,
-      "beat_role": "abrupt_chaos_twist",
+      "title": "Tray Becomes War",
+      "narration": "That was my last fry! Now the whole tray is war!",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "peak chaos 14s"
+        }
+      ],
+      "estimated_duration_sec": 4.4,
+      "visual_direction": {
+        "shot_type": "wide chaotic silhouette two-shot swallowed by a brawl_cloud of flying fries",
+        "camera_movement": "triple shake burst then rapid 20% pull-back revealing the full debris field",
+        "visual_focus": "the brawl_cloud silhouette with individual fries streaking past lens in parallax layers"
+      },
+      "lighting_mood": "muted olive 2.5D lighting, dust-choked backlight blooming through the brawl_cloud, deep parchment rim glow",
+      "lang": "en",
+      "speaker": "buddy",
       "choreography_id": "",
       "furniture_parent": "",
       "allow_brawl_cloud": true,
-      "speaker_id": "maya_spouse",
-      "listener_id": "sam_sarcastic",
-      "speaker": "maya_spouse",
-      "speaker_mood": "evil_scheme",
-      "listener_mood": "panic",
-      "action_choreography": "stuff_cheeks_smug",
-      "camera_mode": "worms_eye_looming",
-      "camera_vantage": "",
-      "vocal_emotion": "",
-      "alarm_time": "",
-      "silhouette": false,
-      "dead_silence_s": 0,
-      "room": "dining_table",
-      "prop": "fries_tray",
-      "exact_props": [
-        "fries_tray",
-        "burger_box"
-      ],
-      "prop_state": {
-        "fries_tray": {
-          "fillLevel": "empty",
-          "anchor": "table"
-        }
-      },
-      "title": "Stealing One Fry Turns Into War",
-      "tagged_text": "Our fries taste better when they're yours.",
-      "spoken_text": "Our fries taste better when they're yours.",
-      "display_text": "Our fries taste better when they're yours.",
-      "narration": "Our fries taste better when they're yours.",
-      "inline_cues": [],
-      "citations": [
+      "voice_id": "af_bella",
+      "tagged_text": "[ACTION:snap_and_launch][MOOD:panic] That was my last fry! Now the whole tray is war!",
+      "spoken_text": "That was my last fry! Now the whole tray is war!",
+      "display_text": "That was my last fry! Now the whole tray is war!",
+      "inline_cues": [
         {
-          "claim": "Comedy beat",
-          "source": "Daily Life Stickman Comedy Writers Room",
-          "date_or_metric": "REALITY CHECK"
+          "cue_type": "ACTION",
+          "value": "snap_and_launch",
+          "char_offset": 0,
+          "pause_sec": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0
         }
       ],
       "verification_flag": "verified",
-      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
-      "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 5.1,
-      "lang": "en",
-      "voice_id": "am_michael"
+      "review_notes": "Comedy fiction beat (no factual documentary claim review required).",
+      "neutrality_status": "not_applicable"
     },
     {
       "scene_id": "scene_5",
       "scene_number": 5,
-      "beat_role": "staring_cu_punchline",
+      "title": "Empty Tray Stare",
+      "narration": "",
+      "citations": [
+        {
+          "claim": "comedy beat",
+          "source": "Daily Stickman Comedy Lab",
+          "date_or_metric": "silent hold 20s"
+        }
+      ],
+      "estimated_duration_sec": 4.4,
+      "visual_direction": {
+        "shot_type": "extreme closeup on Sam's blank face, tipped empty fries_tray blurred at frame bottom",
+        "camera_movement": "absolute locked-off hold, only paper-grain shimmer and one slow blink",
+        "visual_focus": "Sam's dead dot-eyes and the single fry plastered to his forehead"
+      },
+      "lighting_mood": "muted olive 2.5D lighting, single flat parchment key, shadows crushed to silence for the dead-air punchline",
+      "lang": "en",
+      "speaker": "lead",
       "choreography_id": "",
       "furniture_parent": "",
       "allow_brawl_cloud": true,
-      "speaker_id": "sam_sarcastic",
-      "listener_id": "maya_spouse",
-      "speaker": "sam_sarcastic",
-      "speaker_mood": "blank_stare",
-      "listener_mood": "smug",
-      "action_choreography": "look_down_shock",
-      "camera_mode": "staring_cu_hold",
-      "camera_vantage": "",
-      "vocal_emotion": "",
-      "alarm_time": "",
-      "silhouette": false,
-      "dead_silence_s": 1.8,
-      "room": "dining_table",
-      "prop": "fries_tray",
-      "exact_props": [
-        "fries_tray"
-      ],
-      "prop_state": {
-        "fries_tray": {
-          "fillLevel": "empty",
-          "anchor": "table"
-        }
-      },
-      "title": "Stealing One Fry Turns Into War",
+      "voice_id": "am_michael",
       "tagged_text": "",
       "spoken_text": "",
       "display_text": "",
-      "narration": "",
       "inline_cues": [],
-      "citations": [
-        {
-          "claim": "Comedy beat",
-          "source": "Daily Life Stickman Comedy Writers Room",
-          "date_or_metric": "REALITY CHECK"
-        }
-      ],
       "verification_flag": "verified",
-      "review_notes": "Seeded pack comedy script (fiction/satire — no factual claims requiring hold).",
-      "neutrality_status": "not_applicable",
-      "estimated_duration_sec": 1.8,
-      "lang": "en",
-      "voice_id": "am_michael"
+      "review_notes": "Intentional silent Rico visual-acting hold beat (verified comedy staging).",
+      "neutrality_status": "not_applicable"
     }
   ],
   "originality": {
     "video_id": "dai-en-stealing-one-fry-turns-into-war",
-    "originality_passed": false,
-    "max_prior_similarity": 0.8478,
+    "originality_passed": true,
+    "max_prior_similarity": 0.0421,
     "most_similar_video_id": "dl-what-for-dinner",
     "threshold": 0.3,
     "compared_scripts": 43,
     "banned_plot_hits": [],
     "third_party_brand_hits": [],
-    "reasons": [
-      "3-gram Jaccard similarity 0.8478 >= 0.30 (closest: dl-what-for-dinner)"
-    ]
+    "reasons": []
   }
 }

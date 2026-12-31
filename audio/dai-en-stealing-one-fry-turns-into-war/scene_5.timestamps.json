@@ -4,17 +4,17 @@
   "scene_number": 5,
   "lang": "en",
   "tts_backend": "silence",
-  "speaker": "sam_sarcastic",
+  "speaker": "lead",
   "speaker_id": "sam_sarcastic",
-  "listener_id": "maya_spouse",
+  "listener_id": "",
   "voice": "silence",
   "speed": 1.0,
   "pitch_shift_semitones": 0.0,
   "sample_rate": 24000,
   "wav_path": "audio/dai-en-stealing-one-fry-turns-into-war/scene_5.wav",
-  "start_sec": 8.684,
-  "end_sec": 10.484,
-  "duration_sec": 1.8,
+  "start_sec": 13.485,
+  "end_sec": 17.885,
+  "duration_sec": 4.4,
   "narration": "",
   "tagged_text": "",
   "inline_cues": [],
@@ -23,7 +23,7 @@
   "rhubarb_cues": [
     {
       "start": 0.0,
-      "end": 1.8,
+      "end": 4.4,
       "value": "X"
     }
   ],

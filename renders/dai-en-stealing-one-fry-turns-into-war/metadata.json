@@ -9,12 +9,12 @@
   "category_label": "Married Life Comedy",
   "aspect_ratio": "9:16",
   "target_duration_sec": 22,
-  "generation_source": "niche_pack_seed:daily_life_comedy:en",
-  "created_at": "2026-12-31T12:58:39.683Z",
-  "updated_at": "2026-12-31T12:58:39.683Z",
-  "approval_status": "pending_human_approval",
-  "ready_for_upload": false,
-  "published": false,
+  "generation_source": "nvidia:qwen/qwen4-35b-a3b",
+  "created_at": "2026-12-31T22:35:17.026Z",
+  "updated_at": "2026-12-31T22:35:17.026Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
   "neutrality_required": false,
   "verification_summary": {
     "total_scenes": 5,
@@ -23,8 +23,8 @@
     "requires_human_review": false
   },
   "seo": {
-    "title": "Stealing One Fry Turns Into War #Shorts",
-    "description": "Babe, you sure you don't want fries?\n\n\u2022 Stealing One Fry Turns Into War\n\u2022 Stealing One Fry Turns Into War\n\u2022 Stealing One Fry Turns Into War\n\nSubscribe to Daily Stickman Comedy for daily comedy Shorts!\n\n#Shorts #StickmanComedy #Relatable #FunnyShorts #DailyLife #Stickman3D #Stealing",
+    "title": "Stealing One Fry Turns Into Full War | Stickman Married Life Comedy",
+    "description": "One fry. That's all I'm taking from your tray.\n\n\u2022 One Fry Heist\n\u2022 Legally Mine Fry\n\u2022 Salted And Confident\n\nSubscribe to Daily Stickman Comedy for daily comedy Shorts!\n\n#Shorts #StickmanComedy #Relatable #FunnyShorts #DailyLife #Stickman3D #Stealing",
     "hashtags": [
       "#Shorts",
       "#StickmanComedy",
@@ -67,24 +67,32 @@
     "niche_pack": "daily_life_comedy",
     "lang": "en"
   },
-  "title": "Stealing One Fry Turns Into War",
-  "description": "She said she wasn't hungry. Then she smelled the fries.\n\n#Shorts #StickmanComedy #Relatable #FunnyShorts #DailyLife #Stickman3D",
+  "title": "Stealing One Fry Turns Into Full War | Stickman Married Life Comedy",
+  "description": "He took one fry. She called it theft of national scale. 22 seconds of hand-inked marital chaos.\nComment the fry crime your partner would actually start a war over.",
   "tags": [
     "Shorts",
     "YouTube Shorts",
     "stickman comedy",
-    "daily life fails",
-    "relatable shorts",
-    "funny stick figure",
-    "3d stickman animation"
+    "married life comedy",
+    "one fry war",
+    "fries stealing prank",
+    "hand drawn animation shorts",
+    "2.5D stickman animation",
+    "relatable couple moments",
+    "husband wife banter",
+    "animated comedy shorts",
+    "food theft funny",
+    "daily life comedy animation",
+    "vine boom stickman"
   ],
   "hashtags": [
     "#Shorts",
     "#StickmanComedy",
     "#Relatable",
-    "#FunnyShorts",
-    "#DailyLife",
-    "#Stickman3D"
+    "#MarriedLife",
+    "#HandDrawn",
+    "#AnimationComedy",
+    "#Fries"
   ],
   "categoryId": "23",
   "citations_summary": {
@@ -92,38 +100,38 @@
     "verified_scenes": 5,
     "flagged_scenes": 0,
     "unique_sources": [
-      "Daily Life Stickman Comedy Writers Room"
+      "Daily Stickman Comedy Lab"
     ],
     "citations": [
       {
         "scene_id": "scene_1",
-        "claim": "Comedy beat",
-        "source": "Daily Life Stickman Comedy Writers Room",
-        "date_or_metric": "REALITY CHECK"
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "hook 0-3s"
       },
       {
         "scene_id": "scene_2",
-        "claim": "Comedy beat",
-        "source": "Daily Life Stickman Comedy Writers Room",
-        "date_or_metric": "REALITY CHECK"
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "banter turn 4s"
       },
       {
         "scene_id": "scene_3",
-        "claim": "Comedy beat",
-        "source": "Daily Life Stickman Comedy Writers Room",
-        "date_or_metric": "REALITY CHECK"
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "twist setup 9s"
       },
       {
         "scene_id": "scene_4",
-        "claim": "Comedy beat",
-        "source": "Daily Life Stickman Comedy Writers Room",
-        "date_or_metric": "REALITY CHECK"
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "peak chaos 14s"
       },
       {
         "scene_id": "scene_5",
-        "claim": "Comedy beat",
-        "source": "Daily Life Stickman Comedy Writers Room",
-        "date_or_metric": "REALITY CHECK"
+        "claim": "comedy beat",
+        "source": "Daily Stickman Comedy Lab",
+        "date_or_metric": "silent hold 20s"
       }
     ]
   },
@@ -132,18 +140,23 @@
     "script_json": "scripts/dai-en-stealing-one-fry-turns-into-war.json",
     "metadata_json": "renders/dai-en-stealing-one-fry-turns-into-war/metadata.json"
   },
-  "originality_passed": false,
-  "max_prior_similarity": 0.8478,
+  "originality_passed": true,
+  "max_prior_similarity": 0.0421,
   "blender_status": "ok",
-  "qc_passed": false,
+  "qc_passed": true,
   "no_third_party_branding": true,
-  "visual_critic_score": 9.47,
-  "duration_s": 10.583,
+  "visual_critic_score": 9.45,
+  "duration_s": 18.0,
   "final_mp4": "/home/runner/work/videos/videos/renders/dai-en-stealing-one-fry-turns-into-war/final.mp4",
   "preview_frames": [
     "/home/runner/work/videos/videos/renders/dai-en-stealing-one-fry-turns-into-war/preview_frame_1.png",
     "/home/runner/work/videos/videos/renders/dai-en-stealing-one-fry-turns-into-war/preview_frame_2.png",
     "/home/runner/work/videos/videos/renders/dai-en-stealing-one-fry-turns-into-war/preview_frame_3.png",
     "/home/runner/work/videos/videos/renders/dai-en-stealing-one-fry-turns-into-war/preview_frame_4.png"
-  ]
+  ],
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "KhFAPNh4_JY",
+  "youtube_url": "https://www.youtube.com/watch?v=KhFAPNh4_JY",
+  "published_at": "2026-12-31T22:39:41Z",
+  "auto_approved_by_qc": true
 }

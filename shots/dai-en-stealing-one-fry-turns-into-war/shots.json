@@ -10,146 +10,212 @@
   "furniture_parent": "",
   "allow_dust_fight": true,
   "aspect_ratio": "9:16",
-  "generator": "deterministic_photographic_director",
+  "generator": "nvidia:qwen/qwen4-35b-a3b",
   "photorealism_validated": true,
   "skill_plan_path": "shots/dai-en-stealing-one-fry-turns-into-war/skill_plan.json",
   "prosody_path": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
   "cutaway_count": 0,
   "continuity_validated": true,
-  "continuity_fixes": 0,
+  "continuity_fixes": 1,
   "shots": [
     {
       "scene_id": "scene_1",
       "scene_number": 1,
-      "speaker": "sam_sarcastic",
+      "speaker": "lead",
       "camera_angle": "wide establishing",
       "lens_mm": 24,
-      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "lighting": "Single overhead range-hood bulb at 2900K as key, falling off fast into the corners; cold 6500K spill from a half-open refrigerator on frame left; faint sodium streetlamp through a rain-fogged window as rim. Practicals left visible, exposure set for the tray, background two stops down.",
       "character_cast": [
         {
           "cast_id": "sam_sarcastic",
-          "role": "Sleep-Deprived Everyman",
-          "wardrobe": "Backward cap and subtle hoodie collar",
-          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "role": "husband_fry_thief",
+          "wardrobe": "rumpled grey hoodie, boxy sleep shorts, one mismatched sock",
+          "appearance": "thin ink-line stickman, circle head, dot eyes with heavy sarcastic lids, tiny cowlick, 2.5D paper-shadow shading, natural skin pores, candid expression",
           "posture": "holding a brass pocket barometer steady against coastal wind gusts"
         },
         {
           "cast_id": "maya_spouse",
-          "role": "Zero-Patience Partner",
-          "wardrobe": "Ponytail bow and crisp collar",
-          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "role": "wife_fry_regulator",
+          "wardrobe": "mustard house tee, rolled sweatpants, scrunchie on wrist",
+          "appearance": "slender ink-line stickman, round head with blunt-cut hair strokes, sharp arched brows, 2.5D layered shadow depth, natural skin pores, candid expression",
           "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
         }
       ],
-      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Babe, you sure you don't want fries?",
-      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
-      "duration_sec": 2.011,
-      "rig_type": "geopolitical_globe",
+      "environment": "Small rented apartment kitchen at 11pm, vertical 9:16 framing. Swelling-edge laminate tabletop with a decade of ring stains, grease-flecked parchment liner under the tray, cracked vinyl linoleum, a chipped mug drying rack, dust motes hanging in the bulb cone, faint steam on the cold wall.",
+      "motion_prompt": "Locked-off wide with a barely perceptible 4% dolly-in over 3 seconds. sam_sarcastic's flat paper arm slides across the table toward the tray; his head tilts a few degrees toward camera on the beat of the line. maya_spouse stays still, eyes tracking. Real dust drifts through the bulb cone; steam curls once off the fry basket.",
+      "duration_sec": 3.058,
+      "rig_type": "science_atom_wave",
       "key_labels": [
-        "STEALING ONE FRY",
-        "REALITY CHECK"
+        "ONE FRY HEIST",
+        "HOOK 0-3S"
       ],
-      "inline_cues": [],
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "sneak_grab_across",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 0.0,
+          "global_frame": 0
+        },
+        {
+          "cue_type": "PAUSE",
+          "value": "0.30",
+          "char_offset": 47,
+          "pause_sec": 0.3,
+          "trigger_time_s": 1.98,
+          "trigger_frame": 48,
+          "global_time_s": 1.98,
+          "global_frame": 48
+        }
+      ],
       "visemes": [
         {
-          "viseme": "MBP",
+          "viseme": "O",
           "start": 0.0,
           "end": 0.02
         },
         {
-          "viseme": "AI",
+          "viseme": "L",
           "start": 0.0,
-          "end": 0.02
-        },
-        {
-          "viseme": "MBP",
-          "start": 0.02,
-          "end": 0.055
+          "end": 0.043
         },
         {
           "viseme": "E",
-          "start": 0.055,
+          "start": 0.043,
           "end": 0.09
         },
         {
-          "viseme": "E",
-          "start": 0.31,
-          "end": 0.34
-        },
-        {
-          "viseme": "U",
-          "start": 0.34,
-          "end": 0.37
-        },
-        {
-          "viseme": "U",
-          "start": 0.37,
-          "end": 0.43
+          "viseme": "FV",
+          "start": 0.09,
+          "end": 0.19
         },
         {
           "viseme": "L",
-          "start": 0.43,
-          "end": 0.49
+          "start": 0.19,
+          "end": 0.29
         },
         {
           "viseme": "E",
-          "start": 0.49,
-          "end": 0.55
-        },
-        {
-          "viseme": "E",
-          "start": 0.55,
-          "end": 0.62
-        },
-        {
-          "viseme": "U",
-          "start": 0.62,
-          "end": 0.69
+          "start": 0.29,
+          "end": 0.39
         },
         {
           "viseme": "L",
-          "start": 0.69,
-          "end": 0.75
-        },
-        {
-          "viseme": "O",
-          "start": 0.75,
-          "end": 0.81
-        },
-        {
-          "viseme": "L",
-          "start": 0.81,
-          "end": 0.87
-        },
-        {
-          "viseme": "WQ",
-          "start": 0.87,
-          "end": 0.917
+          "start": 0.73,
+          "end": 0.803
         },
         {
           "viseme": "AI",
-          "start": 0.917,
-          "end": 0.963
+          "start": 0.803,
+          "end": 0.877
         },
         {
           "viseme": "L",
-          "start": 0.963,
-          "end": 1.01
+          "start": 0.877,
+          "end": 0.95
         },
         {
-          "viseme": "FV",
-          "start": 1.01,
-          "end": 1.097
+          "viseme": "AI",
+          "start": 0.95,
+          "end": 1.0
         },
         {
           "viseme": "L",
-          "start": 1.097,
-          "end": 1.183
+          "start": 1.0,
+          "end": 1.05
         },
         {
           "viseme": "E",
-          "start": 1.183,
+          "start": 1.05,
+          "end": 1.16
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.16,
           "end": 1.27
+        },
+        {
+          "viseme": "L",
+          "start": 1.27,
+          "end": 1.325
+        },
+        {
+          "viseme": "AI",
+          "start": 1.325,
+          "end": 1.38
+        },
+        {
+          "viseme": "E",
+          "start": 1.38,
+          "end": 1.435
+        },
+        {
+          "viseme": "L",
+          "start": 1.435,
+          "end": 1.49
+        },
+        {
+          "viseme": "FV",
+          "start": 1.49,
+          "end": 1.57
+        },
+        {
+          "viseme": "L",
+          "start": 1.57,
+          "end": 1.65
+        },
+        {
+          "viseme": "O",
+          "start": 1.65,
+          "end": 1.73
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.73,
+          "end": 1.81
+        },
+        {
+          "viseme": "E",
+          "start": 1.81,
+          "end": 1.85
+        },
+        {
+          "viseme": "U",
+          "start": 1.85,
+          "end": 1.89
+        },
+        {
+          "viseme": "L",
+          "start": 1.89,
+          "end": 1.93
+        },
+        {
+          "viseme": "L",
+          "start": 1.93,
+          "end": 2.023
+        },
+        {
+          "viseme": "AI",
+          "start": 2.023,
+          "end": 2.117
+        },
+        {
+          "viseme": "E",
+          "start": 2.117,
+          "end": 2.21
         }
       ],
       "prosody_ref": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
@@ -176,11 +242,10 @@
         "music_mood": "bright_comedy",
         "niche_pack": "daily_life_comedy",
         "lang": "en",
-        "primary_room": "dining_table",
-        "primary_prop": "fries_tray",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
         "props_in_scene": [
-          "fries_tray",
-          "burger_box"
+          "phone"
         ],
         "is_first_scene": true,
         "is_last_scene": false,
@@ -206,55 +271,48 @@
         "beats": [
           {
             "beat_idx": 0,
-            "beat_role": "calm_setup",
-            "line_text": "Babe, you sure you don't want fries?",
-            "display_text": "Babe, you sure you don't want fries?",
+            "beat_role": "silhouette_hook",
+            "line_text": "One fry. That's",
+            "display_text": "One fry. That's all I'm taking from your tray.",
             "start_frac": 0.0,
-            "end_frac": 1.0,
-            "duration_sec": 2.011,
-            "room": "dining_table",
+            "end_frac": 0.442,
+            "duration_sec": 1.352,
+            "room": "living_room_couch",
             "lighting": "cozy_lamp",
-            "prop": "fries_tray",
+            "prop": "phone",
             "exact_props": [
-              "fries_tray",
-              "burger_box"
+              "phone"
             ],
-            "prop_state": {
-              "fries_tray": {
-                "fillLevel": "full",
-                "anchor": "table"
-              }
-            },
+            "prop_state": null,
             "props_in_scene": [
-              "fries_tray",
-              "burger_box"
+              "phone"
             ],
-            "action": "point_roast",
-            "action_choreography": "point_roast",
+            "action": "sneak_grab_across",
+            "action_choreography": "sneak_grab_across",
             "mood_left": "smug",
-            "mood_right": "side_eye",
+            "mood_right": "smug",
             "speaker_mood": "smug",
-            "listener_mood": "side_eye",
+            "listener_mood": "smug",
             "camera_mode": "wide_tiny_stage",
-            "camera_vantage": "vantage_wide_establishing",
+            "camera_vantage": "vantage_side_action",
             "vocal_emotion": "sarcastic_deadpan",
             "alarm_time": "",
             "choreography_id": "",
-            "furniture_parent": "dining_table",
+            "furniture_parent": "",
             "allow_dust_fight": true,
-            "explicit_camera_mode": "wide_tiny_stage",
-            "silhouette": false,
+            "explicit_camera_mode": null,
+            "silhouette": true,
             "pause_after_sec": 0.0,
             "dead_silence_s": 0.0,
             "is_silent_beat": false,
             "category": "married_life",
-            "sfx": "none",
-            "has_second_char": true,
+            "sfx": "whoosh_smear",
+            "has_second_char": false,
             "speaker": "left",
             "speaker_id": "sam_sarcastic",
             "listener_id": "maya_spouse",
             "gaze_target": "other_speaker",
-            "speech_text": "BABE SURE DON'T",
+            "speech_text": "FRY THAT'S",
             "reaction_tag": "WAIT...",
             "left_accessories": [
               "backward_cap",
@@ -274,14 +332,170 @@
             },
             "rico_phase": "calm_setup",
             "rico_camera_mode": "wide_tiny_stage",
+            "view_angle": "side_profile",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "puffy_cheek_snatch",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "smug_scheming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "silhouette_hook",
+            "line_text": "all I'm taking",
+            "display_text": "all I'm taking",
+            "start_frac": 0.442,
+            "end_frac": 0.681,
+            "duration_sec": 0.731,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "shock",
+            "listener_mood": "laugh_tears",
+            "camera_mode": "rack_focus_prop_to_face",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.3,
+            "dead_silence_s": 0.3,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "ALL I'M TAKING",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "rack_focus_prop_to_face",
+            "view_angle": "side_profile",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "laugh_hard",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "silhouette_hook",
+            "line_text": "from your tray.",
+            "display_text": "from your tray.",
+            "start_frac": 0.681,
+            "end_frac": 1.0,
+            "duration_sec": 0.976,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "facepalm_cringe",
+            "listener_mood": "deadpan",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.3,
+            "dead_silence_s": 0.3,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "TRAY",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
             "view_angle": "three_quarter",
             "view_angle_left": "three_quarter",
             "view_angle_right": "three_quarter",
             "extreme_pose": "none",
-            "prop_anchor": "table",
+            "prop_anchor": "physics_arc",
             "palette": "interior_olive",
-            "expression_left": "smug_scheming",
-            "expression_right": "side_eye_suspicious",
+            "expression_left": "embarrassed_sweat",
+            "expression_right": "neutral_deadpan",
             "body_morph_left": "skinny_bean",
             "body_morph_right": "skinny_bean",
             "morph_target": "skinny_bean",
@@ -295,7 +509,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Babe, you sure you don't want fries?. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Babe, you sure you don't want fries?. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "visual_prompt": "Photoreal documentary capture, vertical 9:16, shot on full-frame with a 24mm at f/2.8, ISO 1600, shallow but readable depth. Flat ink-line paper puppets standing in real depth as physical cut-outs with visible paper fiber edges and cast shadows on the laminate. Visible salt crystals on the fries, oil congealing at the parchment creases, honest skin-pore-level grain in the paper texture, natural falloff shadows, slight sensor noise in the shadow corners, white balance drifting warm-to-cool across the frame., authentic fabric weave, subtle atmospheric dust motes",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -309,118 +523,184 @@
     {
       "scene_id": "scene_2",
       "scene_number": 2,
-      "speaker": "maya_spouse",
+      "speaker": "buddy",
       "camera_angle": "over-the-shoulder",
-      "lens_mm": 50,
-      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "lens_mm": 35,
+      "lighting": "Overhead tungsten key raking across maya_spouse's face from above, carving a hard brow shadow; refrigerator fill from camera left at low intensity; negative fill on the shadow side using the open fridge door as a bounce blocker. Practical bulb slightly clipped in the top of frame.",
       "character_cast": [
         {
           "cast_id": "maya_spouse",
-          "role": "Zero-Patience Partner",
-          "wardrobe": "Ponytail bow and crisp collar",
-          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "role": "wife_fry_regulator",
+          "wardrobe": "mustard house tee, rolled sweatpants, scrunchie on wrist",
+          "appearance": "slender ink-line stickman, round head with blunt-cut hair strokes, sharp arched brows, 2.5D layered shadow depth, natural skin pores, candid expression",
           "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
         }
       ],
-      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 I'm totally full! Leave me out",
-      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
-      "duration_sec": 1.99,
-      "rig_type": "geopolitical_globe",
+      "environment": "Same kitchen table, tighter vertical 9:16 crop. Background falls into a dim hallway with a flickering exit-sign-free wall, a scuffed baseboard, a hanging coat with frayed cuffs, and a wall clock with a warped acrylic face. Laminate grain and parchment grease spots readable in the mid-ground.",
+      "motion_prompt": "Handheld over-the-shoulder with a slow 15cm arc left to right over 3.6 seconds, small operator breathing. maya_spouse lifts the single salted fry into frame as she delivers the line, chin dropping on the word 'legally'. sam_sarcastic's shoulder dips in a laugh off-frame. Focus holds on her brows throughout.",
+      "duration_sec": 3.611,
+      "rig_type": "science_atom_wave",
       "key_labels": [
-        "STEALING ONE FRY",
-        "REALITY CHECK"
+        "LEGALLY MINE FRY",
+        "BANTER TURN 4S"
       ],
-      "inline_cues": [],
+      "inline_cues": [
+        {
+          "cue_type": "MOOD",
+          "value": "deadpan",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 3.058,
+          "global_frame": 73
+        }
+      ],
       "visemes": [
         {
-          "viseme": "E",
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "AI",
           "start": 0.0,
           "end": 0.03
         },
         {
-          "viseme": "MBP",
+          "viseme": "L",
           "start": 0.03,
-          "end": 0.11
+          "end": 0.07
+        },
+        {
+          "viseme": "FV",
+          "start": 0.07,
+          "end": 0.13
         },
         {
           "viseme": "L",
-          "start": 0.11,
-          "end": 0.154
+          "start": 0.13,
+          "end": 0.19
         },
         {
-          "viseme": "O",
-          "start": 0.154,
-          "end": 0.198
+          "viseme": "E",
+          "start": 0.19,
+          "end": 0.25
         },
         {
-          "viseme": "L",
-          "start": 0.198,
-          "end": 0.242
+          "viseme": "WQ",
+          "start": 0.25,
+          "end": 0.37
         },
         {
           "viseme": "AI",
-          "start": 0.242,
-          "end": 0.286
+          "start": 0.37,
+          "end": 0.49
+        },
+        {
+          "viseme": "AI",
+          "start": 0.49,
+          "end": 0.605
         },
         {
           "viseme": "L",
-          "start": 0.286,
-          "end": 0.33
+          "start": 0.605,
+          "end": 0.72
         },
         {
-          "viseme": "FV",
-          "start": 0.33,
-          "end": 0.437
+          "viseme": "E",
+          "start": 0.72,
+          "end": 0.835
+        },
+        {
+          "viseme": "L",
+          "start": 0.835,
+          "end": 0.95
         },
         {
           "viseme": "U",
-          "start": 0.437,
-          "end": 0.543
+          "start": 1.19,
+          "end": 1.28
         },
         {
           "viseme": "L",
-          "start": 0.543,
-          "end": 0.65
+          "start": 1.28,
+          "end": 1.37
+        },
+        {
+          "viseme": "E",
+          "start": 1.37,
+          "end": 1.46
         },
         {
           "viseme": "L",
-          "start": 0.97,
-          "end": 1.0
+          "start": 1.46,
+          "end": 1.55
+        },
+        {
+          "viseme": "AI",
+          "start": 1.91,
+          "end": 1.97
+        },
+        {
+          "viseme": "L",
+          "start": 1.97,
+          "end": 2.03
+        },
+        {
+          "viseme": "L",
+          "start": 2.03,
+          "end": 2.074
         },
         {
           "viseme": "E",
-          "start": 1.0,
-          "end": 1.03
+          "start": 2.074,
+          "end": 2.118
         },
         {
-          "viseme": "FV",
-          "start": 1.03,
-          "end": 1.06
+          "viseme": "AI",
+          "start": 2.118,
+          "end": 2.162
+        },
+        {
+          "viseme": "L",
+          "start": 2.162,
+          "end": 2.206
         },
         {
           "viseme": "E",
-          "start": 1.06,
-          "end": 1.09
+          "start": 2.206,
+          "end": 2.25
         },
         {
           "viseme": "MBP",
-          "start": 1.09,
-          "end": 1.18
+          "start": 2.25,
+          "end": 2.34
         },
         {
           "viseme": "E",
-          "start": 1.18,
-          "end": 1.27
-        },
-        {
-          "viseme": "U",
-          "start": 1.27,
-          "end": 1.39
+          "start": 2.34,
+          "end": 2.43
         },
         {
           "viseme": "L",
-          "start": 1.39,
-          "end": 1.51
+          "start": 2.43,
+          "end": 2.52
+        },
+        {
+          "viseme": "E",
+          "start": 2.52,
+          "end": 2.61
+        },
+        {
+          "viseme": "AI",
+          "start": 2.99,
+          "end": 3.01
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.01,
+          "end": 3.03
         }
       ],
       "prosody_ref": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
@@ -447,12 +727,10 @@
         "music_mood": "bright_comedy",
         "niche_pack": "daily_life_comedy",
         "lang": "en",
-        "primary_room": "dining_table",
-        "primary_prop": "fries_tray",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
         "props_in_scene": [
-          "fries_tray",
-          "burger_box",
-          "hot_sauce"
+          "phone"
         ],
         "is_first_scene": false,
         "is_last_scene": false,
@@ -478,48 +756,36 @@
         "beats": [
           {
             "beat_idx": 0,
-            "beat_role": "escalation_bait",
-            "line_text": "I'm totally full! Leave me out.",
-            "display_text": "I'm totally full! Leave me out.",
+            "beat_role": "banter_escalation",
+            "line_text": "That fry was",
+            "display_text": "That fry was salted, counted, and legally mine, Sam.",
             "start_frac": 0.0,
-            "end_frac": 1.0,
-            "duration_sec": 1.99,
-            "room": "dining_table",
+            "end_frac": 0.177,
+            "duration_sec": 0.639,
+            "room": "living_room_couch",
             "lighting": "cozy_lamp",
-            "prop": "fries_tray",
+            "prop": "phone",
             "exact_props": [
-              "fries_tray",
-              "burger_box",
-              "hot_sauce"
+              "phone"
             ],
-            "prop_state": {
-              "fries_tray": {
-                "fillLevel": "half",
-                "anchor": "table"
-              },
-              "hot_sauce": {
-                "anchor": "table"
-              }
-            },
+            "prop_state": null,
             "props_in_scene": [
-              "fries_tray",
-              "burger_box",
-              "hot_sauce"
+              "phone"
             ],
-            "action": "sneak_grab_across",
-            "action_choreography": "sneak_grab_across",
-            "mood_left": "focused",
-            "mood_right": "smug",
-            "speaker_mood": "smug",
-            "listener_mood": "focused",
-            "camera_mode": "rack_focus_prop_to_face",
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "shock",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "shock",
+            "camera_mode": "overhead_pov",
             "camera_vantage": "vantage_side_action",
-            "vocal_emotion": "sarcastic_deadpan",
+            "vocal_emotion": "smug_casual",
             "alarm_time": "",
             "choreography_id": "",
-            "furniture_parent": "dining_table",
+            "furniture_parent": "",
             "allow_dust_fight": true,
-            "explicit_camera_mode": "rack_focus_prop_to_face",
+            "explicit_camera_mode": null,
             "silhouette": false,
             "pause_after_sec": 0.0,
             "dead_silence_s": 0.0,
@@ -531,7 +797,7 @@
             "speaker_id": "maya_spouse",
             "listener_id": "sam_sarcastic",
             "gaze_target": "other_speaker",
-            "speech_text": "I'M TOTALLY FULL!",
+            "speech_text": "FRY WAS",
             "reaction_tag": "WAIT...",
             "left_accessories": [
               "backward_cap",
@@ -550,20 +816,176 @@
               "enabled": false
             },
             "rico_phase": "escalation_bait",
-            "rico_camera_mode": "rack_focus_prop_to_face",
+            "rico_camera_mode": "overhead_pov",
             "view_angle": "three_quarter",
             "view_angle_left": "side_profile",
             "view_angle_right": "three_quarter",
-            "extreme_pose": "puffy_cheek_snatch",
-            "prop_anchor": "table",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
             "palette": "interior_olive",
-            "expression_left": "neutral_deadpan",
-            "expression_right": "smug_scheming",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "neutral_deadpan",
             "body_morph_left": "skinny_bean",
             "body_morph_right": "skinny_bean",
             "morph_target": "skinny_bean",
             "slapstick_vfx": "crescent_smear",
             "smear_duration_frames": 3,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "salted, counted, and",
+            "display_text": "salted, counted, and",
+            "start_frac": 0.177,
+            "end_frac": 0.682,
+            "duration_sec": 1.824,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "confused",
+            "speaker_mood": "confused",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "SALTED COUNTED",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "embarrassed_sweat",
+            "expression_right": "confused_squint",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "legally mine, Sam.",
+            "display_text": "legally mine, Sam.",
+            "start_frac": 0.682,
+            "end_frac": 1.0,
+            "duration_sec": 1.148,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "angry_rage",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "smug_casual",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "LEGALLY MINE SAM",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "escalation_bait",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "three_quarter",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "angry_rage",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "none",
+            "smear_duration_frames": 0,
             "morph_pop_frames": 0
           }
         ],
@@ -572,7 +994,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 I'm totally full! Leave me out. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 I'm totally full! Leave me out. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "visual_prompt": "Photoreal documentary capture, vertical 9:16, 35mm at f/2.0, ISO 2000, shallow depth with the hallway melting into soft bokeh. Real paper fiber texture on the cut-out figures, visible ink bleed at line joints, natural skin-pore-level micro detail in the printed surfaces, tungsten warmth against cool fridge fill, physically accurate contact shadows under the tray, fine grain, no clean digital sharpness., authentic fabric weave, subtle atmospheric dust motes",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -586,140 +1008,201 @@
     {
       "scene_id": "scene_3",
       "scene_number": 3,
-      "speaker": "sam_sarcastic",
+      "speaker": "lead",
       "camera_angle": "macro/insert detail",
       "lens_mm": 85,
-      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "lighting": "Hard low side key from a bare counter bulb at 2700K, grazing across the salt shaker lid to make each grain cast a millimetre shadow; single white card bounce from below to lift the shadow side; background left fully unlit so the frame reads as a pool of light on the tray.",
       "character_cast": [
         {
           "cast_id": "sam_sarcastic",
-          "role": "Sleep-Deprived Everyman",
-          "wardrobe": "Backward cap and subtle hoodie collar",
-          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "role": "husband_fry_thief",
+          "wardrobe": "rumpled grey hoodie, boxy sleep shorts, one mismatched sock",
+          "appearance": "thin ink-line stickman, circle head, dot eyes with heavy sarcastic lids, tiny cowlick, 2.5D paper-shadow shading, natural skin pores, candid expression",
           "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
         },
         {
           "cast_id": "maya_spouse",
-          "role": "Zero-Patience Partner",
-          "wardrobe": "Ponytail bow and crisp collar",
-          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "role": "wife_fry_regulator",
+          "wardrobe": "mustard house tee, rolled sweatpants, scrunchie on wrist",
+          "appearance": "slender ink-line stickman, round head with blunt-cut hair strokes, sharp arched brows, 2.5D layered shadow depth, natural skin pores, candid expression",
           "posture": "holding a brass pocket barometer steady against coastal wind gusts"
         }
       ],
-      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Wait\u2014why is my entire tray empty?!",
-      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
-      "duration_sec": 2.288,
-      "rig_type": "geopolitical_globe",
+      "environment": "Extreme close vertical 9:16 insert on the tray surface. Individual fries with blistered skin, oil pooling in the parchment fibers, salt crystals tumbling in slow fall, laminate particle board visible where the veneer has lifted, airborne dust and salt catching the raking light.",
+      "motion_prompt": "Static macro with a 6cm rack of focus from the falling salt grains to sam_sarcastic's dot eye entering the bottom of frame. Salt pours in real gravity, grains bouncing off the fry skin and scattering. One grain lands on the paper hand and stays. Slight handheld float, no zoom.",
+      "duration_sec": 3.76,
+      "rig_type": "science_atom_wave",
       "key_labels": [
-        "STEALING ONE FRY",
-        "REALITY CHECK"
+        "SALTED AND CONFIDENT",
+        "TWIST SETUP 9S"
       ],
-      "inline_cues": [],
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "slam_prop",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 6.669,
+          "global_frame": 160
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "smug",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 6.669,
+          "global_frame": 160
+        }
+      ],
       "visemes": [
         {
-          "viseme": "WQ",
+          "viseme": "E",
           "start": 0.0,
-          "end": 0.02
+          "end": 0.05
         },
         {
           "viseme": "AI",
-          "start": 0.0,
-          "end": 0.04
-        },
-        {
-          "viseme": "E",
-          "start": 0.04,
-          "end": 0.085
+          "start": 0.05,
+          "end": 0.125
         },
         {
           "viseme": "L",
-          "start": 0.085,
-          "end": 0.13
-        },
-        {
-          "viseme": "WQ",
-          "start": 0.25,
-          "end": 0.34
+          "start": 0.125,
+          "end": 0.2
         },
         {
           "viseme": "E",
-          "start": 0.34,
+          "start": 0.2,
+          "end": 0.275
+        },
+        {
+          "viseme": "L",
+          "start": 0.275,
+          "end": 0.35
+        },
+        {
+          "viseme": "E",
+          "start": 0.35,
           "end": 0.43
         },
         {
-          "viseme": "E",
+          "viseme": "L",
           "start": 0.43,
-          "end": 0.59
-        },
-        {
-          "viseme": "MBP",
-          "start": 0.59,
-          "end": 0.65
-        },
-        {
-          "viseme": "E",
-          "start": 0.65,
-          "end": 0.71
-        },
-        {
-          "viseme": "E",
-          "start": 0.71,
-          "end": 0.766
-        },
-        {
-          "viseme": "L",
-          "start": 0.766,
-          "end": 0.822
-        },
-        {
-          "viseme": "E",
-          "start": 0.822,
-          "end": 0.878
-        },
-        {
-          "viseme": "L",
-          "start": 0.878,
-          "end": 0.934
-        },
-        {
-          "viseme": "E",
-          "start": 0.934,
-          "end": 0.99
-        },
-        {
-          "viseme": "L",
-          "start": 0.99,
-          "end": 1.103
+          "end": 0.51
         },
         {
           "viseme": "AI",
-          "start": 1.103,
-          "end": 1.217
+          "start": 0.51,
+          "end": 0.59
         },
         {
-          "viseme": "E",
-          "start": 1.217,
-          "end": 1.33
-        },
-        {
-          "viseme": "E",
-          "start": 1.33,
-          "end": 1.41
-        },
-        {
-          "viseme": "MBP",
-          "start": 1.41,
-          "end": 1.49
+          "viseme": "AI",
+          "start": 0.59,
+          "end": 0.87
         },
         {
           "viseme": "L",
-          "start": 1.49,
-          "end": 1.57
+          "start": 0.87,
+          "end": 1.15
         },
         {
           "viseme": "E",
           "start": 1.57,
-          "end": 1.65
+          "end": 1.69
+        },
+        {
+          "viseme": "E",
+          "start": 1.69,
+          "end": 1.738
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.738,
+          "end": 1.786
+        },
+        {
+          "viseme": "L",
+          "start": 1.786,
+          "end": 1.834
+        },
+        {
+          "viseme": "O",
+          "start": 1.834,
+          "end": 1.882
+        },
+        {
+          "viseme": "FV",
+          "start": 1.882,
+          "end": 1.93
+        },
+        {
+          "viseme": "E",
+          "start": 1.93,
+          "end": 2.05
+        },
+        {
+          "viseme": "U",
+          "start": 2.05,
+          "end": 2.17
+        },
+        {
+          "viseme": "L",
+          "start": 2.17,
+          "end": 2.29
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.29,
+          "end": 2.37
+        },
+        {
+          "viseme": "L",
+          "start": 2.37,
+          "end": 2.45
+        },
+        {
+          "viseme": "O",
+          "start": 2.45,
+          "end": 2.53
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.53,
+          "end": 2.61
+        },
+        {
+          "viseme": "E",
+          "start": 2.61,
+          "end": 2.69
+        },
+        {
+          "viseme": "O",
+          "start": 2.69,
+          "end": 2.766
+        },
+        {
+          "viseme": "L",
+          "start": 2.766,
+          "end": 2.842
+        },
+        {
+          "viseme": "E",
+          "start": 2.842,
+          "end": 2.918
+        },
+        {
+          "viseme": "L",
+          "start": 2.918,
+          "end": 2.994
+        },
+        {
+          "viseme": "E",
+          "start": 2.994,
+          "end": 3.07
         }
       ],
       "prosody_ref": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
@@ -746,11 +1229,10 @@
         "music_mood": "bright_comedy",
         "niche_pack": "daily_life_comedy",
         "lang": "en",
-        "primary_room": "dining_table",
-        "primary_prop": "fries_tray",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
         "props_in_scene": [
-          "fries_tray",
-          "burger_box"
+          "phone"
         ],
         "is_first_scene": false,
         "is_last_scene": false,
@@ -776,46 +1258,39 @@
         "beats": [
           {
             "beat_idx": 0,
-            "beat_role": "snap_cut_twist",
-            "line_text": "Wait\u2014why is my entire tray empty?!",
-            "display_text": "Wait\u2014why is my entire tray empty?!",
+            "beat_role": "banter_escalation",
+            "line_text": "I added extra",
+            "display_text": "I added extra salt. I improved your property, honestly.",
             "start_frac": 0.0,
-            "end_frac": 1.0,
-            "duration_sec": 2.288,
-            "room": "dining_table",
+            "end_frac": 0.205,
+            "duration_sec": 0.771,
+            "room": "living_room_couch",
             "lighting": "cozy_lamp",
-            "prop": "fries_tray",
+            "prop": "phone",
             "exact_props": [
-              "fries_tray",
-              "burger_box"
+              "phone"
             ],
-            "prop_state": {
-              "fries_tray": {
-                "fillLevel": "empty",
-                "anchor": "table"
-              }
-            },
+            "prop_state": null,
             "props_in_scene": [
-              "fries_tray",
-              "burger_box"
+              "phone"
             ],
-            "action": "look_down_shock",
-            "action_choreography": "look_down_shock",
-            "mood_left": "shock",
-            "mood_right": "smug",
-            "speaker_mood": "shock",
-            "listener_mood": "smug",
+            "action": "slam_prop",
+            "action_choreography": "slam_prop",
+            "mood_left": "smug",
+            "mood_right": "deadpan",
+            "speaker_mood": "smug",
+            "listener_mood": "deadpan",
             "camera_mode": "snap_reaction_cu",
             "camera_vantage": "vantage_closeup_reaction",
-            "vocal_emotion": "frantic_panic",
+            "vocal_emotion": "sarcastic_deadpan",
             "alarm_time": "",
             "choreography_id": "",
-            "furniture_parent": "dining_table",
+            "furniture_parent": "",
             "allow_dust_fight": true,
-            "explicit_camera_mode": "snap_reaction_cu",
+            "explicit_camera_mode": null,
             "silhouette": false,
             "pause_after_sec": 0.0,
-            "dead_silence_s": 0.25,
+            "dead_silence_s": 0.0,
             "is_silent_beat": false,
             "category": "married_life",
             "sfx": "gasp_shock",
@@ -824,7 +1299,7 @@
             "speaker_id": "sam_sarcastic",
             "listener_id": "maya_spouse",
             "gaze_target": "other_speaker",
-            "speech_text": "WAIT WHY IS",
+            "speech_text": "ADDED EXTRA",
             "reaction_tag": "OOF.",
             "left_accessories": [
               "backward_cap",
@@ -842,20 +1317,176 @@
             "cutaway": {
               "enabled": false
             },
-            "rico_phase": "snap_cut_twist",
+            "rico_phase": "escalation_bait",
             "rico_camera_mode": "snap_reaction_cu",
             "view_angle": "front",
             "view_angle_left": "front",
             "view_angle_right": "front",
-            "extreme_pose": "hyper_detailed_shock_face",
-            "prop_anchor": "table",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
             "palette": "interior_olive",
-            "expression_left": "wide_eyed_shock",
-            "expression_right": "smug_scheming",
+            "expression_left": "smug_scheming",
+            "expression_right": "neutral_deadpan",
             "body_morph_left": "skinny_bean",
             "body_morph_right": "skinny_bean",
             "morph_target": "skinny_bean",
-            "slapstick_vfx": "shock_speed_lines",
+            "slapstick_vfx": "crescent_smear",
+            "smear_duration_frames": 3,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "salt. I improved",
+            "display_text": "salt. I improved",
+            "start_frac": 0.205,
+            "end_frac": 0.635,
+            "duration_sec": 1.617,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "angry_rage",
+            "listener_mood": "evil_scheme",
+            "camera_mode": "crowd_silhouette_ots",
+            "camera_vantage": "vantage_ots_doorway",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "SALT IMPROVED",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "crowd_silhouette_ots",
+            "view_angle": "three_quarter",
+            "view_angle_left": "three_quarter",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "impact_stars",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "your property, honestly.",
+            "display_text": "your property, honestly.",
+            "start_frac": 0.635,
+            "end_frac": 1.0,
+            "duration_sec": 1.372,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "focused",
+            "listener_mood": "smug",
+            "camera_mode": "overhead_pov",
+            "camera_vantage": "vantage_side_action",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.2,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "left",
+            "speaker_id": "sam_sarcastic",
+            "listener_id": "maya_spouse",
+            "gaze_target": "other_speaker",
+            "speech_text": "PROPERTY HONESTLY",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "abrupt_chaos_twist",
+            "rico_camera_mode": "overhead_pov",
+            "view_angle": "side_profile",
+            "view_angle_left": "side_profile",
+            "view_angle_right": "three_quarter",
+            "extreme_pose": "none",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "wide_eyed_shock",
+            "expression_right": "evil_looming",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "impact_stars",
             "smear_duration_frames": 0,
             "morph_pop_frames": 0
           }
@@ -865,7 +1496,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Wait\u2014why is my entire tray empty?!. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Wait\u2014why is my entire tray empty?!. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "visual_prompt": "Photoreal documentary macro capture, vertical 9:16, 85mm at f/4 with slight focus breathing, ISO 800, crisp focal plane falling to creamy falloff. Real salt crystal geometry with light refraction, oil viscosity readable on fry skin, paper fiber and ink bleed in extreme close, physically accurate micro shadows under each grain, natural tungsten color temperature, visible sensor grain in the unlit background., natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -879,143 +1510,189 @@
     {
       "scene_id": "scene_4",
       "scene_number": 4,
-      "speaker": "maya_spouse",
-      "camera_angle": "low-angle heroic",
-      "lens_mm": 35,
-      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "speaker": "buddy",
+      "camera_angle": "Dutch/high-angle overview",
+      "lens_mm": 24,
+      "lighting": "Overhead bulb now swinging slightly, throwing a moving shadow across the whole table; both figures lit from directly above so eye sockets darken; cold fridge spill retained on the left edge for separation. One beat of exposure lift as the tray is shoved.",
       "character_cast": [
         {
           "cast_id": "maya_spouse",
-          "role": "Zero-Patience Partner",
-          "wardrobe": "Ponytail bow and crisp collar",
-          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "role": "wife_fry_regulator",
+          "wardrobe": "mustard house tee, rolled sweatpants, scrunchie on wrist",
+          "appearance": "slender ink-line stickman, round head with blunt-cut hair strokes, sharp arched brows, 2.5D layered shadow depth, natural skin pores, candid expression",
           "posture": "holding a brass pocket barometer steady against coastal wind gusts"
         }
       ],
-      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Our fries taste better when they're yours",
-      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
-      "duration_sec": 2.395,
+      "environment": "High-angle tilted vertical 9:16 overview of the whole table. Scattered fries across grease-spotted parchment, salt ribbon, crumpled napkin, the drying rack mug knocked askew, cracked vinyl linoleum tiles, dust kicked into the bulb cone, hallway darkness beyond the table edge.",
+      "motion_prompt": "Fast 12-degree Dutch tilt settling from level to canted, combined with a 30cm crane rise over 3 seconds. Both paper figures lunge from opposite sides; the tray tips in real arc and fries scatter with weight. Camera shake on the impact beat, then a hard settle. Dust bursts upward through the swinging bulb light.",
+      "duration_sec": 3.056,
       "rig_type": "geopolitical_globe",
       "key_labels": [
-        "STEALING ONE FRY",
-        "REALITY CHECK"
+        "TRAY BECOMES WAR",
+        "PEAK CHAOS 14S"
       ],
-      "inline_cues": [],
+      "inline_cues": [
+        {
+          "cue_type": "ACTION",
+          "value": "snap_and_launch",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.429,
+          "global_frame": 250
+        },
+        {
+          "cue_type": "MOOD",
+          "value": "panic",
+          "char_offset": 0,
+          "pause_sec": 0.0,
+          "trigger_time_s": 0.0,
+          "trigger_frame": 0,
+          "global_time_s": 10.429,
+          "global_frame": 250
+        }
+      ],
       "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.02
+        },
         {
           "viseme": "AI",
           "start": 0.0,
-          "end": 0.03
-        },
-        {
-          "viseme": "FV",
-          "start": 0.03,
-          "end": 0.097
+          "end": 0.02
         },
         {
           "viseme": "L",
-          "start": 0.097,
-          "end": 0.163
-        },
-        {
-          "viseme": "E",
-          "start": 0.163,
-          "end": 0.23
-        },
-        {
-          "viseme": "L",
-          "start": 0.23,
-          "end": 0.325
-        },
-        {
-          "viseme": "AI",
-          "start": 0.325,
-          "end": 0.42
-        },
-        {
-          "viseme": "L",
-          "start": 0.42,
-          "end": 0.515
-        },
-        {
-          "viseme": "E",
-          "start": 0.515,
-          "end": 0.61
-        },
-        {
-          "viseme": "MBP",
-          "start": 0.61,
-          "end": 0.686
-        },
-        {
-          "viseme": "E",
-          "start": 0.686,
-          "end": 0.762
-        },
-        {
-          "viseme": "L",
-          "start": 0.762,
-          "end": 0.838
-        },
-        {
-          "viseme": "E",
-          "start": 0.838,
-          "end": 0.914
-        },
-        {
-          "viseme": "L",
-          "start": 0.914,
-          "end": 0.99
+          "start": 0.017,
+          "end": 0.05
         },
         {
           "viseme": "WQ",
-          "start": 0.99,
-          "end": 1.07
+          "start": 0.05,
+          "end": 0.1
+        },
+        {
+          "viseme": "AI",
+          "start": 0.1,
+          "end": 0.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.15,
+          "end": 0.23
         },
         {
           "viseme": "E",
-          "start": 1.07,
-          "end": 1.15
+          "start": 0.23,
+          "end": 0.31
         },
         {
           "viseme": "L",
-          "start": 1.15,
-          "end": 1.23
+          "start": 0.31,
+          "end": 0.39
+        },
+        {
+          "viseme": "AI",
+          "start": 0.39,
+          "end": 0.47
         },
         {
           "viseme": "L",
-          "start": 1.23,
-          "end": 1.27
+          "start": 0.47,
+          "end": 0.55
         },
         {
-          "viseme": "E",
-          "start": 1.27,
-          "end": 1.31
+          "viseme": "FV",
+          "start": 0.55,
+          "end": 0.65
         },
         {
           "viseme": "L",
-          "start": 1.31,
-          "end": 1.35
+          "start": 0.65,
+          "end": 0.75
         },
         {
           "viseme": "E",
-          "start": 1.35,
-          "end": 1.39
+          "start": 0.75,
+          "end": 0.85
         },
         {
-          "viseme": "E",
-          "start": 1.39,
-          "end": 1.483
+          "viseme": "L",
+          "start": 1.29,
+          "end": 1.38
         },
         {
           "viseme": "U",
-          "start": 1.483,
-          "end": 1.577
+          "start": 1.38,
+          "end": 1.47
         },
         {
           "viseme": "L",
-          "start": 1.577,
-          "end": 1.67
+          "start": 1.47,
+          "end": 1.54
+        },
+        {
+          "viseme": "E",
+          "start": 1.54,
+          "end": 1.61
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.61,
+          "end": 1.645
+        },
+        {
+          "viseme": "O",
+          "start": 1.645,
+          "end": 1.68
+        },
+        {
+          "viseme": "L",
+          "start": 1.68,
+          "end": 1.715
+        },
+        {
+          "viseme": "E",
+          "start": 1.715,
+          "end": 1.75
+        },
+        {
+          "viseme": "L",
+          "start": 1.75,
+          "end": 1.843
+        },
+        {
+          "viseme": "AI",
+          "start": 1.843,
+          "end": 1.937
+        },
+        {
+          "viseme": "E",
+          "start": 1.937,
+          "end": 2.03
+        },
+        {
+          "viseme": "E",
+          "start": 2.03,
+          "end": 2.25
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.25,
+          "end": 2.323
+        },
+        {
+          "viseme": "AI",
+          "start": 2.323,
+          "end": 2.397
+        },
+        {
+          "viseme": "L",
+          "start": 2.397,
+          "end": 2.47
         }
       ],
       "prosody_ref": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
@@ -1042,11 +1719,10 @@
         "music_mood": "bright_comedy",
         "niche_pack": "daily_life_comedy",
         "lang": "en",
-        "primary_room": "dining_table",
-        "primary_prop": "fries_tray",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
         "props_in_scene": [
-          "fries_tray",
-          "burger_box"
+          "phone"
         ],
         "is_first_scene": false,
         "is_last_scene": false,
@@ -1072,55 +1748,48 @@
         "beats": [
           {
             "beat_idx": 0,
-            "beat_role": "abrupt_chaos_twist",
-            "line_text": "Our fries taste better when they're yours.",
-            "display_text": "Our fries taste better when they're yours.",
+            "beat_role": "snap_cut_twist",
+            "line_text": "That was my last",
+            "display_text": "That was my last fry! Now the whole tray is war!",
             "start_frac": 0.0,
-            "end_frac": 1.0,
-            "duration_sec": 2.395,
-            "room": "dining_table",
+            "end_frac": 0.238,
+            "duration_sec": 0.727,
+            "room": "living_room_couch",
             "lighting": "cozy_lamp",
-            "prop": "fries_tray",
+            "prop": "phone",
             "exact_props": [
-              "fries_tray",
-              "burger_box"
+              "phone"
             ],
-            "prop_state": {
-              "fries_tray": {
-                "fillLevel": "empty",
-                "anchor": "table"
-              }
-            },
+            "prop_state": null,
             "props_in_scene": [
-              "fries_tray",
-              "burger_box"
+              "phone"
             ],
-            "action": "stuff_cheeks_smug",
-            "action_choreography": "stuff_cheeks_smug",
-            "mood_left": "panic",
-            "mood_right": "evil_scheme",
-            "speaker_mood": "evil_scheme",
-            "listener_mood": "panic",
-            "camera_mode": "worms_eye_looming",
-            "camera_vantage": "vantage_low_prop_worms_eye",
-            "vocal_emotion": "angry_shout",
+            "action": "snap_and_launch",
+            "action_choreography": "snap_and_launch",
+            "mood_left": "angry_rage",
+            "mood_right": "panic",
+            "speaker_mood": "panic",
+            "listener_mood": "angry_rage",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "frantic_panic",
             "alarm_time": "",
             "choreography_id": "",
-            "furniture_parent": "dining_table",
+            "furniture_parent": "",
             "allow_dust_fight": true,
-            "explicit_camera_mode": "worms_eye_looming",
+            "explicit_camera_mode": null,
             "silhouette": false,
             "pause_after_sec": 0.0,
-            "dead_silence_s": 0.2,
+            "dead_silence_s": 0.25,
             "is_silent_beat": false,
             "category": "married_life",
-            "sfx": "dread_horn",
+            "sfx": "gasp_shock",
             "has_second_char": true,
             "speaker": "right",
             "speaker_id": "maya_spouse",
             "listener_id": "sam_sarcastic",
-            "gaze_target": "other_speaker",
-            "speech_text": "OUR FRIES TASTE",
+            "gaze_target": "active_prop",
+            "speech_text": "WAS MY LAST",
             "reaction_tag": "WAIT...",
             "left_accessories": [
               "backward_cap",
@@ -1138,20 +1807,176 @@
             "cutaway": {
               "enabled": false
             },
-            "rico_phase": "abrupt_chaos_twist",
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "wide_eyed_shock",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "snap_cut_twist",
+            "line_text": "fry! Now the whole",
+            "display_text": "fry! Now the whole",
+            "start_frac": 0.238,
+            "end_frac": 0.714,
+            "duration_sec": 1.455,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "smug",
+            "listener_mood": "focused",
+            "camera_mode": "worms_eye_looming",
+            "camera_vantage": "vantage_low_prop_worms_eye",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.25,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "dread_horn",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "FRY! NOW WHOLE",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
             "rico_camera_mode": "worms_eye_looming",
             "view_angle": "three_quarter",
             "view_angle_left": "three_quarter",
             "view_angle_right": "three_quarter",
-            "extreme_pose": "none",
-            "prop_anchor": "table",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
             "palette": "interior_olive",
-            "expression_left": "dread_horror",
-            "expression_right": "evil_looming",
+            "expression_left": "smug_scheming",
+            "expression_right": "wide_eyed_shock",
             "body_morph_left": "skinny_bean",
             "body_morph_right": "skinny_bean",
             "morph_target": "skinny_bean",
-            "slapstick_vfx": "none",
+            "slapstick_vfx": "shock_speed_lines",
+            "smear_duration_frames": 0,
+            "morph_pop_frames": 0
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "snap_cut_twist",
+            "line_text": "tray is war!",
+            "display_text": "tray is war!",
+            "start_frac": 0.714,
+            "end_frac": 1.0,
+            "duration_sec": 0.874,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "shock",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "vantage_closeup_reaction",
+            "vocal_emotion": "frantic_panic",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.25,
+            "is_silent_beat": false,
+            "category": "married_life",
+            "sfx": "gasp_shock",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "maya_spouse",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "TRAY IS WAR!",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "baseball_cap"
+            ],
+            "right_accessories": [
+              "ponytail_bow",
+              "glasses"
+            ],
+            "left_color": "#ef4444",
+            "right_color": "#2563eb",
+            "left_tie": null,
+            "right_tie": "#ec4899",
+            "cutaway": {
+              "enabled": false
+            },
+            "rico_phase": "snap_cut_twist",
+            "rico_camera_mode": "snap_reaction_cu",
+            "view_angle": "front",
+            "view_angle_left": "front",
+            "view_angle_right": "front",
+            "extreme_pose": "hyper_detailed_shock_face",
+            "prop_anchor": "physics_arc",
+            "palette": "interior_olive",
+            "expression_left": "smug_scheming",
+            "expression_right": "wide_eyed_shock",
+            "body_morph_left": "skinny_bean",
+            "body_morph_right": "skinny_bean",
+            "morph_target": "skinny_bean",
+            "slapstick_vfx": "shock_speed_lines",
             "smear_duration_frames": 0,
             "morph_pop_frames": 0
           }
@@ -1161,7 +1986,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Our fries taste better when they're yours. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK \u2014 Our fries taste better when they're yours. Subjects: Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "visual_prompt": "Photoreal documentary capture, vertical 9:16, 24mm at f/2.8, ISO 3200, deep-ish focus holding the whole table plane. Physical paper cut-outs casting real moving shadows on the laminate as the bulb swings, visible paper thickness at the edges, oil and salt behaving with real mass, honest grain in the lifted shadows, tungsten warmth against cold fridge fill, slight rolling-shutter warp on the fast tilt., natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
@@ -1175,33 +2000,33 @@
     {
       "scene_id": "scene_5",
       "scene_number": 5,
-      "speaker": "sam_sarcastic",
+      "speaker": "lead",
       "camera_angle": "tracking dolly",
-      "lens_mm": 35,
-      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "lens_mm": 50,
+      "lighting": "Bulb now still and dimmed to a low amber; a single cold practical from the refrigerator left open on a door switch as the only other source, laying a thin blue rectangle across the empty tray. Deep shadow retention, no fill, exposure biased to protect the highlight on the melamine chip.",
       "character_cast": [
         {
           "cast_id": "sam_sarcastic",
-          "role": "Sleep-Deprived Everyman",
-          "wardrobe": "Backward cap and subtle hoodie collar",
-          "appearance": "Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression",
+          "role": "husband_fry_thief",
+          "wardrobe": "rumpled grey hoodie, boxy sleep shorts, one mismatched sock",
+          "appearance": "thin ink-line stickman, circle head, dot eyes with heavy sarcastic lids, tiny cowlick, 2.5D paper-shadow shading, natural skin pores, candid expression",
           "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
         },
         {
           "cast_id": "maya_spouse",
-          "role": "Zero-Patience Partner",
-          "wardrobe": "Ponytail bow and crisp collar",
-          "appearance": "Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression",
+          "role": "wife_fry_regulator",
+          "wardrobe": "mustard house tee, rolled sweatpants, scrunchie on wrist",
+          "appearance": "slender ink-line stickman, round head with blunt-cut hair strokes, sharp arched brows, 2.5D layered shadow depth, natural skin pores, candid expression",
           "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
         }
       ],
-      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK",
-      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
-      "duration_sec": 1.8,
-      "rig_type": "geopolitical_globe",
+      "environment": "Quiet aftermath, vertical 9:16. Scattered fries on the floor tiles, crumpled napkin, dust settling slowly through the amber cone, rain streaks on the fogged window, hallway dark. The table surface reads worn and sticky, veneer lifted at one corner.",
+      "motion_prompt": "Slow 50mm dolly push from a medium two-shot to a tight hold on the empty tray, 20cm of travel over 4.4 seconds, no dialogue, no character movement except sam_sarcastic's single blink and one settling dust mote. Camera comes to a complete stop on the final beat and holds dead still.",
+      "duration_sec": 4.4,
+      "rig_type": "science_atom_wave",
       "key_labels": [
-        "STEALING ONE FRY",
-        "REALITY CHECK"
+        "EMPTY TRAY STARE",
+        "SILENT HOLD 20S"
       ],
       "inline_cues": [],
       "visemes": [],
@@ -1229,10 +2054,10 @@
         "music_mood": "bright_comedy",
         "niche_pack": "daily_life_comedy",
         "lang": "en",
-        "primary_room": "dining_table",
-        "primary_prop": "fries_tray",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
         "props_in_scene": [
-          "fries_tray"
+          "phone"
         ],
         "is_first_scene": false,
         "is_last_scene": true,
@@ -1258,41 +2083,36 @@
         "beats": [
           {
             "beat_idx": 0,
-            "beat_role": "staring_cu_punchline",
+            "beat_role": "worms_eye_payoff",
             "line_text": "",
             "display_text": "",
             "start_frac": 0.0,
             "end_frac": 1.0,
-            "duration_sec": 1.8,
-            "room": "dining_table",
+            "duration_sec": 4.4,
+            "room": "living_room_couch",
             "lighting": "cozy_lamp",
-            "prop": "fries_tray",
+            "prop": "phone",
             "exact_props": [
-              "fries_tray"
+              "phone"
             ],
-            "prop_state": {
-              "fries_tray": {
-                "fillLevel": "empty",
-                "anchor": "table"
-              }
-            },
+            "prop_state": null,
             "props_in_scene": [
-              "fries_tray"
+              "phone"
             ],
-            "action": "look_down_shock",
-            "action_choreography": "look_down_shock",
-            "mood_left": "blank_stare",
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "focused",
             "mood_right": "smug",
-            "speaker_mood": "blank_stare",
+            "speaker_mood": "focused",
             "listener_mood": "smug",
             "camera_mode": "staring_cu_hold",
             "camera_vantage": "vantage_closeup_reaction",
             "vocal_emotion": "smug_casual",
             "alarm_time": "",
             "choreography_id": "",
-            "furniture_parent": "dining_table",
+            "furniture_parent": "",
             "allow_dust_fight": true,
-            "explicit_camera_mode": "staring_cu_hold",
+            "explicit_camera_mode": null,
             "silhouette": false,
             "pause_after_sec": 0.0,
             "dead_silence_s": 1.8,
@@ -1328,7 +2148,7 @@
             "view_angle_left": "front",
             "view_angle_right": "front",
             "extreme_pose": "none",
-            "prop_anchor": "table",
+            "prop_anchor": "physics_arc",
             "palette": "interior_olive",
             "expression_left": "staring_soul",
             "expression_right": "smug_scheming",
@@ -1345,7 +2165,7 @@
         "palette": "interior_olive",
         "ambience_type": "room_tone"
       },
-      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Stealing One Fry Turns Into War \u2014 REALITY CHECK. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Stealing One Fry Turns Into War \u2014 REALITY CHECK. Subjects: Sleep-Deprived Everyman wearing Backward cap and subtle hoodie collar (Egg/pear hand-inked head, protruding C-ears, 3-bump nose, giant almond eyes, charcoal ink, natural skin pores, candid expression, sketching terrain strata into a rain-speckled waterproof field journal); Zero-Patience Partner wearing Ponytail bow and crisp collar (Egg/pear hand-inked head, sharp side-eye almond eyes, ponytail bow, charcoal ink, natural skin pores, candid expression, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "visual_prompt": "Photoreal documentary capture, vertical 9:16, 50mm at f/1.8, ISO 2500, shallow focus with the tray edge sharp and both figures soft. Real paper fiber and ink bleed at close range, grease ghost ring readable on the melamine, salt drift with individual crystal separation, physically accurate long shadows from the low amber bulb, natural grain, slight vignette from the fast prime, honest low-light noise., natural skin pores, authentic fabric weave, subtle atmospheric dust motes",
       "negative_constraints": [
         "synthetic glossy surfaces",
         "airbrushed or waxy skin textures",
