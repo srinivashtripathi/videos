@@ -1,0 +1,88 @@
+{
+  "pack_id": "fable_twist_50s",
+  "display_name": "Millbrook Real-World Physics Fables",
+  "world_name": "Millbrook",
+  "channel_handle": "@sri1994-x5r",
+  "style_profile": "fable_3d_diorama",
+  "renderer_backend": "blender_fable_diorama",
+  "physics_bank_path": "niches/packs/physics_fable_bank.json",
+  "youtube_category_id": "27",
+  "target_duration_sec": 50,
+  "duration_range_s": [44, 58],
+  "categories": {
+    "thermodynamics": { "label": "Thermodynamics Fables", "neutralityRequired": false, "youtubeCategoryId": "27" },
+    "fluids": { "label": "Fluid Pressure & Flow Fables", "neutralityRequired": false, "youtubeCategoryId": "27" },
+    "mechanics": { "label": "Mechanics & Leverage Fables", "neutralityRequired": false, "youtubeCategoryId": "27" },
+    "optics_waves": { "label": "Optics, Sound & Wave Fables", "neutralityRequired": false, "youtubeCategoryId": "27" },
+    "materials_inertia": { "label": "Materials & Inertia Fables", "neutralityRequired": false, "youtubeCategoryId": "27" }
+  },
+  "rooms": [
+    "market_square",
+    "foundry_workshop",
+    "town_hall_courtyard",
+    "harbor_lighthouse",
+    "stone_bridge_river",
+    "hillside_orchard_mill",
+    "granary_rail_depot"
+  ],
+  "props": [
+    "wool_blanket",
+    "ice_block",
+    "copper_spoon",
+    "oak_barrel",
+    "thin_pipe",
+    "siphon_hose",
+    "lever_beam",
+    "sand_bucket",
+    "pendulum_clock",
+    "wooden_logs",
+    "cannonball",
+    "marble",
+    "convex_mirror",
+    "wire_cage",
+    "water_cup",
+    "egg_basket",
+    "hemp_rope",
+    "iron_skillet"
+  ],
+  "preferred_cutaway_archetypes": [
+    "diagram_breakdown",
+    "manim_chart_gag",
+    "papercut_diorama",
+    "split_reality_vs_expectation"
+  ],
+  "cutaway_modes": [
+    "fluid_pressure",
+    "thermal_transfer",
+    "torque_lever",
+    "wave_resonance",
+    "optics_ray",
+    "buoyancy_density",
+    "inertia_friction"
+  ],
+  "cast_overrides": {
+    "sam_sarcastic": {
+      "display_name": "Mara",
+      "role": "quiet clever townsfolk protagonist",
+      "colors": { "primary": "#3B5B6E", "secondary": "#D9D2C1" },
+      "accessories": ["scarf"]
+    },
+    "vik_petty_rival": {
+      "display_name": "Brant",
+      "role": "boastful town rival",
+      "colors": { "primary": "#7B3A35", "secondary": "#C9A84C" },
+      "accessories": ["vest_trim"]
+    },
+    "narrator_roast": {
+      "display_name": "Millbrook Storyteller",
+      "role": "warm crisp fable narrator",
+      "visible_on_stage": false
+    }
+  },
+  "seo_policy": {
+    "brand_handle": "@sri1994-x5r",
+    "default_hashtags": ["#Physics", "#ScienceStories", "#Fable", "#HowItWorks", "#Millbrook", "#Shorts"],
+    "default_tags": ["physics fable", "real world physics", "science story", "millbrook fables", "everyday physics", "Shorts"]
+  },
+  "seed_topics": []
+}

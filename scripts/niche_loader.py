@@ -83,6 +83,37 @@ def load_niche_pack(pack_id: str | None = None, root: Path = REPO_ROOT) -> dict[
             f"Unknown niche pack '{resolved}' (missing {pack_path}). Available packs: {available}"
         )
     pack = _load_json(pack_path, {})
+    bank_rel = pack.get("physics_bank_path")
+    if bank_rel:
+        bank_path = root / str(bank_rel)
+        bank_doc = _load_json(bank_path, {}) or {}
+        fables = list(bank_doc.get("fables") or [])
+        pack["physics_fables"] = fables
+        pack["physics_domains"] = list(bank_doc.get("domains") or [])
+        pack["rotation_order"] = list(bank_doc.get("rotation_order") or [])
+        if not pack.get("seed_topics"):
+            pack["seed_topics"] = [
+                {
+                    "id": f["id"],
+                    "topic_id": f["id"],
+                    "category": f["domain"],
+                    "domain": f["domain"],
+                    "title_en": f["title"],
+                    "hook": f["hook_action"],
+                    "real_principle": f["real_principle"],
+                    "simplified_for_story": f["simplified_for_story"],
+                    "sources": f["sources"],
+                    "district": f["district"],
+                    "time_of_day": f["time_of_day"],
+                    "cutaway_mode": f["cutaway_mode"],
+                    "cutaway_labels": f["cutaway_labels"],
+                    "protagonist_role": f["protagonist_role"],
+                    "rival_role": f["rival_role"],
+                    "ironic_ending_sign": f["ironic_ending_sign"],
+                    "story_beats": f["story_beats"],
+                }
+                for f in fables
+            ]
     base_cast = load_cast_registry(root=root)
     merged_cast = merge_cast_overrides(base_cast, pack)
     out = copy.deepcopy(pack)

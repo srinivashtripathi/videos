@@ -8,6 +8,7 @@ import { VisualBlueprint } from './dynamicVisuals';
 import { DailyComedyScene } from './DailyComedyScene';
 import { ThreeDailyStage } from './ThreeDailyStage';
 import { RicoCameraStage } from './RicoCameraStage';
+import { FableCutawayStage } from './FableCutawayStage';
 import { ComedyBlueprint } from './dailyComedyRooms';
 
 export interface WordTiming {
@@ -37,6 +38,7 @@ export interface ExplainerProps {
   customSvg?: string;
   visualBlueprint?: VisualBlueprint | null;
   comedyBlueprint?: ComedyBlueprint | null;
+  fableCutaway?: { mode: string; title: string; principle: string; labels: string[]; simplified_note?: string } | null;
   physicsFrames?: any[] | null;
   physicsEvents?: any[] | null;
   prosodyFrames?: any[] | null;
@@ -109,6 +111,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   customSvg = '',
   visualBlueprint = null,
   comedyBlueprint = null,
+  fableCutaway = null,
   physicsFrames = null,
   physicsEvents = null,
   prosodyFrames = null,
@@ -143,9 +146,30 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   const titleFont = isPortrait ? 23 : 28;
   const captionFont = isPortrait ? 24 : 26;
 
-  // Primary path: Authentic 95% Rico 2.5D hand-inked puppet comedy engine (clean-screen defaults!)
+  // Millbrook 2D Animated Physics Cross-Section Cutaway renderer
   const resolvedStyle = String(styleProfile || (comedyBlueprint as any)?.style_profile || '');
   const resolvedBackend = String(rendererBackend || (comedyBlueprint as any)?.renderer_backend || '');
+  if (resolvedStyle === 'fable_cutaway_2d' || resolvedBackend === 'fable_cutaway_2d' || fableCutaway) {
+    return (
+      <AbsoluteFill style={{ backgroundColor: '#F5EBD0', fontFamily: "'Inter', 'Noto Sans', sans-serif" }}>
+        <FableCutawayStage
+          mode={fableCutaway?.mode || 'thermal_transfer'}
+          title={fableCutaway?.title || title}
+          principle={fableCutaway?.principle || narration}
+          labels={fableCutaway?.labels || []}
+          simplifiedNote={fableCutaway?.simplified_note}
+          watermarkText={watermarkText}
+          frame={frame}
+          fps={fps}
+          durationInFrames={durationInFrames}
+          width={width}
+          height={height}
+        />
+      </AbsoluteFill>
+    );
+  }
+
+  // Primary path: Authentic 95% Rico 2.5D hand-inked puppet comedy engine (clean-screen defaults!)
   if (resolvedStyle === 'rico_authentic_25d' || resolvedBackend === 'rico_25d_puppet') {
     if (!comedyBlueprint || !Array.isArray(comedyBlueprint.beats) || comedyBlueprint.beats.length === 0) {
       throw new Error('rico_authentic_25d requested with empty comedyBlueprint.beats — refusing silent white-void fallback.');

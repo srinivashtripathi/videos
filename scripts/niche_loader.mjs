@@ -66,6 +66,35 @@ export function loadNichePack(packId, root = REPO_ROOT) {
     throw new Error(`Unknown niche pack "${resolved}". Available: ${listNichePacks(root).join(', ')}`);
   }
   const pack = readJson(packPath, {});
+  if (pack.physics_bank_path) {
+    const bankDoc = readJson(path.join(root, String(pack.physics_bank_path)), {}) || {};
+    const fables = Array.isArray(bankDoc.fables) ? bankDoc.fables : [];
+    pack.physics_fables = fables;
+    pack.physics_domains = Array.isArray(bankDoc.domains) ? bankDoc.domains : [];
+    pack.rotation_order = Array.isArray(bankDoc.rotation_order) ? bankDoc.rotation_order : [];
+    if (!Array.isArray(pack.seed_topics) || pack.seed_topics.length === 0) {
+      pack.seed_topics = fables.map((f) => ({
+        id: f.id,
+        topic_id: f.id,
+        category: f.domain,
+        domain: f.domain,
+        title_en: f.title,
+        hook: f.hook_action,
+        rival_mockery: f.rival_mockery,
+        real_principle: f.real_principle,
+        simplified_for_story: f.simplified_for_story,
+        sources: f.sources,
+        district: f.district,
+        time_of_day: f.time_of_day,
+        cutaway_mode: f.cutaway_mode,
+        cutaway_labels: f.cutaway_labels,
+        protagonist_role: f.protagonist_role,
+        rival_role: f.rival_role,
+        ironic_ending_sign: f.ironic_ending_sign,
+        story_beats: f.story_beats,
+      }));
+    }
+  }
   const baseCast = loadCastRegistry(root);
   const mergedCast = mergeCastOverrides(baseCast, pack);
   return {

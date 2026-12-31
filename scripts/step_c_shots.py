@@ -860,6 +860,7 @@ def main() -> int:
     parser.add_argument("--video-id", required=True, help="Video ID matching scripts/{video_id}.json and audio/{video_id}/timestamps.json")
     parser.add_argument("--aspect", default="9:16", choices=["16:9", "9:16"], help="Target aspect ratio (default: 9:16)")
     parser.add_argument("--style", default="craft_paper", help="Visual style hint (default: craft_paper)")
+    parser.add_argument("--style-profile", default="", help="Optional explicit style profile (e.g. fable_3d_diorama, rico_authentic_25d)")
     parser.add_argument("--niche-pack", default=None, help="Niche pack ID (default: channel-config active_niche_pack)")
     parser.add_argument("--lang", default=None, help="Language override (en|hi|hinglish)")
     parser.add_argument("--offline", action="store_true", help="Force deterministic offline director without NVIDIA NIM call")
@@ -984,25 +985,35 @@ def main() -> int:
         cb["props_in_scene"] = scene_props
 
     cutaway_count = sum(1 for b in all_comedy_beats if isinstance(b.get("cutaway"), dict) and b["cutaway"].get("enabled"))
+    resolved_style_profile = str(
+        getattr(args, "style_profile", "")
+        or script_data.get("style_profile")
+        or ("fable_3d_diorama" if str(pack_data.get("pack_id") or "") == "fable_twist_50s" else "rico_authentic_25d")
+    ).strip()
+    is_fable = (resolved_style_profile == "fable_3d_diorama") or (str(pack_data.get("pack_id") or "") == "fable_twist_50s")
     shots_payload = {
         "video_id": args.video_id,
         "niche_pack": pack_data.get("pack_id"),
+        "style_profile": resolved_style_profile,
+        "renderer_backend": "blender_fable_diorama" if is_fable else str(script_data.get("renderer_backend") or "rico_25d_puppet"),
+        "physics_domain": str(script_data.get("physics_domain") or ""),
+        "cutaway_mode": str(script_data.get("cutaway_mode") or ""),
         "lang": resolved_lang,
         "choreography_id": str(script_data.get("choreography_id") or ""),
         "furniture_parent": str(script_data.get("furniture_parent") or ""),
-        "allow_dust_fight": script_data.get("allow_brawl_cloud") if isinstance(script_data.get("allow_brawl_cloud"), bool) else (False if str(script_data.get("choreography_id") or "") else True),
+        "allow_dust_fight": script_data.get("allow_brawl_cloud") if isinstance(script_data.get("allow_brawl_cloud"), bool) else (False if (str(script_data.get("choreography_id") or "") or is_fable) else True),
         "aspect_ratio": args.aspect,
         "generator": generator_source,
         "photorealism_validated": True,
         "skill_plan_path": f"shots/{args.video_id}/skill_plan.json",
         "prosody_path": globals()["_ACTIVE_PROSODY_REF"],
-        "cutaway_count": cutaway_count,
+        "cutaway_count": cutaway_count if not is_fable else 1,
         "continuity_validated": True,
         "continuity_fixes": continuity_fixes,
         "shots": final_shots,
     }
 
-    if all_comedy_beats:
+    if all_comedy_beats and not is_fable:
         try:
             sys.path.insert(0, str(root / "scripts"))
             from comedy_director import direct_rico_episode

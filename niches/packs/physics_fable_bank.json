@@ -1,0 +1,832 @@
+{
+  "bank_id": "millbrook_physics_fable_bank",
+  "version": "2.0.0",
+  "world_name": "Millbrook",
+  "channel_handle": "@sri1994-x5r",
+  "domains": [
+    "thermodynamics",
+    "fluids",
+    "mechanics",
+    "optics_waves",
+    "materials_inertia"
+  ],
+  "rotation_order": [
+    "thermodynamics",
+    "fluids",
+    "mechanics",
+    "optics_waves",
+    "materials_inertia"
+  ],
+  "fables": [
+    {
+      "id": "pf_01_wool_blanket_ice",
+      "domain": "thermodynamics",
+      "title": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July",
+      "hook_action": "In scorching July, Mara wrapped her last block of ice inside thick wool blankets.",
+      "rival_mockery": "Brant laughed before the whole square, shouting, \"Wool warms people—you just cooked your own ice!\"",
+      "real_principle": "Thermal insulation reduces conductive and convective heat inflow from warm July air into colder ice.",
+      "simplified_for_story": "The wool itself does not cool the ice; it traps still air pockets that slow heat moving inward from the hot square.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/heatra.html"
+      ],
+      "district": "market_square",
+      "time_of_day": "midday_sun",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Hot Air", "Trapped Wool", "Heat Blocked", "Solid Ice"],
+      "protagonist_role": "quiet ice seller",
+      "rival_role": "boastful ice merchant",
+      "ironic_ending_sign": "SOLD OUT — COLD",
+      "story_beats": [
+        "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+        "Brant laughed before the whole square. \"What?! Wool warms people—you just cooked your own ice!\" He bet twenty silver coins that his bare block under the awning would outlast hers by noon.",
+        "Hours ticked past under the blistering sun. Crowds swarmed Brant's stall as meltwater flooded his boots, while Mara stayed quiet beside her wool-bundled crate.",
+        "When the noon bell rang, Brant stared at an empty puddle. Mara peeled back the wool and lifted a gleaming crystal block. Wool never makes heat—its trapped air pockets slow heat inflow from warm air into cold ice.",
+        "Grinning through red ears, Brant paid the wager—then begged to buy her blanket. Mara pointed to her sign: SOLD OUT, COLD."
+      ]
+    },
+    {
+      "id": "pf_02_copper_soup_spoons",
+      "domain": "thermodynamics",
+      "title": "Why the Chef Stuck Six Copper Spoons Into Boiling Soup to Win a Race",
+      "hook_action": "Chef Tomas plunged six empty copper spoons straight into his boiling stew pot.",
+      "rival_mockery": "Garrick jeered across the courtyard, \"Six spoons won't scare away a boil, Tomas!\"",
+      "real_principle": "Copper's high thermal conductivity rapidly draws heat out of hot liquid and dissipates it into cooler surrounding air like cooling fins.",
+      "simplified_for_story": "The spoons do not destroy heat; they act as metal heat sinks conducting energy upward where air carries it away.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+        "https://www.nist.gov/pml"
+      ],
+      "district": "market_square",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Boiling Soup", "Copper Spoons", "Heat Rises", "Cool Air"],
+      "protagonist_role": "clever broth chef",
+      "rival_role": "impatient stew rival",
+      "ironic_ending_sign": "FIRST BOWL SERVED",
+      "story_beats": [
+        "Chef Tomas plunged six empty copper spoons straight into his boiling festival stew.",
+        "Garrick jeered beside his cauldron. \"Deal? Six spoons won't cool soup!\" The mayor's wager promised the harvest contract to whoever served the first tasteable bowl without adding water.",
+        "Garrick waved a tiny straw fan over thick steam and burned his tongue twice. Tomas simply stood calmly as every copper handle grew piping hot above the rim.",
+        "Four minutes later, Tomas's stew tasted perfect while Garrick's still blistered. Copper conducts thermal energy rapidly upward out of the broth, acting like metal cooling fins that radiate heat straight into the breeze.",
+        "Garrick tossed his straw fan into the grass and bought six copper ladles before dusk. Tomas hung his trophy: FIRST BOWL SERVED."
+      ]
+    },
+    {
+      "id": "pf_03_white_roof_icehouse",
+      "domain": "thermodynamics",
+      "title": "Why the Merchant Painted His Ice-House Roof Bright White",
+      "hook_action": "While rivals spread black tar, Nadia painted her entire ice-house roof dazzling white.",
+      "rival_mockery": "Corvus chuckled from his rooftop, \"Black hides the grime—white just blinds the pigeons!\"",
+      "real_principle": "High solar albedo surfaces reflect incoming shortwave radiant energy, whereas dark low-albedo surfaces absorb energy and heat up rapidly.",
+      "simplified_for_story": "Both roofs receive identical sunlight; the white paint reflects far more radiation before it turns into heat.",
+      "sources": [
+        "https://climate.nasa.gov/faq/19/what-is-albedo/",
+        "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer"
+      ],
+      "district": "market_square",
+      "time_of_day": "midday_sun",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Sun Rays", "White Roof", "Reflected Light", "Cool Vault"],
+      "protagonist_role": "young storehouse keeper",
+      "rival_role": "proud tar roofer",
+      "ironic_ending_sign": "WHITEWASH ON SALE",
+      "story_beats": [
+        "While everyone spread black tar, Nadia painted her entire ice-house roof dazzling white.",
+        "Corvus chuckled across the lane. \"Impossible! Black hides grime—white just blinds the pigeons!\" They bet the autumn timber order on whose vault stayed colder through August heat.",
+        "At two o'clock, Corvus climbed his roof and yelped as black tar scorched right through his boots. Nadia pressed a bare palm against her white shingles and smiled.",
+        "By September, Corvus's vault dripped lukewarm mist while Nadia's still kept frost along every beam. Bright white paint has high solar albedo, reflecting radiant sunlight before it converts into heat inside the attic.",
+        "Next morning Corvus crept down the alley clutching a brush and three buckets of limewash. Nadia smiled under her banner: WHITEWASH ON SALE."
+      ]
+    },
+    {
+      "id": "pf_04_coal_dust_snowfield",
+      "domain": "thermodynamics",
+      "title": "Why the Farmer Sprinkled Black Soot Over His Snowfield",
+      "hook_action": "In late winter, Owen dusted a thin veil of chimney soot over crisp white snow.",
+      "rival_mockery": "Hollis shook his head loudly, \"You turned your clean orchard into a coal pit!\"",
+      "real_principle": "Dark particulates sharply lower snow albedo, increasing solar radiative absorption and accelerating snowmelt.",
+      "simplified_for_story": "The soot adds no warmth on its own; it simply prevents bright snow from bouncing winter sunlight back into the sky.",
+      "sources": [
+        "https://climate.nasa.gov/faq/19/what-is-albedo/",
+        "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer"
+      ],
+      "district": "hillside_orchard_mill",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Sunlight", "Dark Soot", "Heat Absorbed", "Early Soil"],
+      "protagonist_role": "patient hillside farmer",
+      "rival_role": "neat orchard neighbor",
+      "ironic_ending_sign": "FIRST SPRING PEAS",
+      "story_beats": [
+        "In late winter, Owen dusted a thin veil of chimney soot across his white snowfield.",
+        "Hollis scoffed from his fence. \"Wait—you turned clean orchard snow into a coal pit!\" The town grocer offered double gold for the first basket of fresh spring peas at market.",
+        "Hollis kept his snow dazzling white and waited for the calendar to warm up. Under bright March sunshine, Owen's dark ridge began steaming softly while Hollis's drift stayed rock-solid.",
+        "Two full weeks early, Owen's dark soil drank the sunlight and sprouted rows of tender shoots. Black soot lowers snow albedo, letting radiant sunlight absorb right at the surface instead of reflecting back into the sky.",
+        "When Hollis finally plowed mud in April, Owen's stall was already emptying fast beneath his proud placard: FIRST SPRING PEAS."
+      ]
+    },
+    {
+      "id": "pf_05_hot_iron_wagon_ring",
+      "domain": "thermodynamics",
+      "title": "Why the Blacksmith Heated an Iron Ring That Was Already Too Small",
+      "hook_action": "Blacksmith Ivo plunged a too-small iron tire straight into blazing forge coals.",
+      "rival_mockery": "Vane burst out laughing, \"You forged it narrow, now you're roasting your own mistake!\"",
+      "real_principle": "Thermal expansion increases the circumference of heated metal rings, creating a permanent shrink-fit as the ring cools and contracts onto wood.",
+      "simplified_for_story": "Every metal atom vibrates farther apart when hot, widening the whole iron loop without adding extra iron.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/thexp.html"
+      ],
+      "district": "foundry_workshop",
+      "time_of_day": "amber_evening",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Hot Iron", "Ring Expands", "Slips Over", "Shrink-Fit Tight"],
+      "protagonist_role": "quiet foundry smith",
+      "rival_role": "loud wagon wheelwright",
+      "ironic_ending_sign": "NO BOLTS NEEDED",
+      "story_beats": [
+        "Blacksmith Ivo plunged a too-small iron ring straight into blazing orange forge coals.",
+        "Vane laughed across the foundry. \"Impossible! It already won't fit—stop roasting your mistake!\" Both smiths were competing for the mail-coach contract by sundown with zero loose bolts allowed.",
+        "Vane hammered cold iron strips with rivets until his thumb swelled purple. Ivo calmly pulled the glowing crimson hoop with tongs and dropped it right over his oak wheel rim.",
+        "\"What?!\" Vane gasped as steam hissed loudly from a trough of cold water. Heating causes thermal expansion, widening the entire iron circumference so it slips cleanly over wood—then contracts into a vice-tight shrink-fit upon cooling.",
+        "Ivo spun the spotless rim effortlessly while Vane stared at a pile of bent nails. Above the anvil hung one grin-worthy board: NO BOLTS NEEDED."
+      ]
+    },
+    {
+      "id": "pf_06_wet_burlap_cellar",
+      "domain": "thermodynamics",
+      "title": "Why the Baker Hung Wet Cloths in the Wind Instead of Buying Ice",
+      "hook_action": "Baker Lina hung soaking burlap sheets across her breezeway during a blistering drought.",
+      "rival_mockery": "Perrin sneered with his cart of ice, \"Wet rags just invite flies and soggy flour!\"",
+      "real_principle": "Evaporative cooling absorbs latent heat of vaporization from moving air as liquid water changes phase into vapor.",
+      "simplified_for_story": "The fastest water molecules escape as vapor, taking heat energy away from the breeze passing through the cloth.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/phase.html"
+      ],
+      "district": "market_square",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Dry Breeze", "Wet Burlap", "Heat Absorbed", "Cool Air"],
+      "protagonist_role": "resourceful corner baker",
+      "rival_role": "smug ice importer",
+      "ironic_ending_sign": "FRESH BUTTER, FREE WIND",
+      "story_beats": [
+        "Baker Lina hung soaking burlap sheets across her windy doorway during a scorching heatwave.",
+        "Perrin sneered beside his expensive ice wagon. \"Deal? Wet rags just make warm laundry!\" They wagered a month of flour on whose cream butter stayed firm past sunset.",
+        "By noon, Perrin's pricey ice had vanished into gutters and his butter turned to soup. Dry wind rushed straight through Lina's damp cloths and poured cool air across her stone shelf.",
+        "When the constable inspected at dusk, Lina's butter sliced cleanly. \"How?!\" Perrin demanded. Evaporative cooling pulls latent heat of vaporization right out of passing dry air whenever liquid water turns into vapor.",
+        "Perrin dumped his damp canvas over his shoulder and quietly bought three yards of burlap. Lina grinned beneath her chalk sign: FRESH BUTTER, FREE WIND."
+      ]
+    },
+    {
+      "id": "pf_07_thin_pipe_oak_barrel",
+      "domain": "fluids",
+      "title": "Why One Bucket of Water in a Thin Pipe Burst a Reinforced Oak Barrel",
+      "hook_action": "A quiet apprentice climbed a ladder holding one tiny pitcher above a mighty oak barrel.",
+      "rival_mockery": "Cooper Bram folded his arms and boomed, \"That oak survived horse carts—one teacup won't tickle it!\"",
+      "real_principle": "Pascal's hydrostatic paradox shows fluid pressure equals rho times g times height, depending on column depth rather than total water volume.",
+      "simplified_for_story": "The narrow pipe weighs almost nothing, yet its towering vertical water height creates huge pressure at the bottom.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/pman.html"
+      ],
+      "district": "town_hall_courtyard",
+      "time_of_day": "midday_sun",
+      "cutaway_mode": "fluid_pressure",
+      "cutaway_labels": ["Thin Pipe", "Tall Height", "Huge Pressure", "Barrel Splits"],
+      "protagonist_role": "young physics apprentice",
+      "rival_role": "boastful barrel maker",
+      "ironic_ending_sign": "HEIGHT BEATS VOLUME",
+      "story_beats": [
+        "Apprentice Eli climbed a rooftop ladder carrying one tiny pitcher above a reinforced barrel.",
+        "Cooper Bram boomed before the courtyard. \"What?! That oak survived iron wagons—one cup won't scratch it!\" He staked his finest guild stamp that Eli's skinny glass tube was harmless.",
+        "Eli screwed the slender thirty-foot pipe into the barrel lid and slowly poured water straight down the top. The barrel didn't look heavier at all, just strangely silent.",
+        "On the very last ounce, oak staves blasted outward in a foaming geyser! Hydrostatic pressure equals density times gravity times column height—never total water volume. A tall skinny water column multiplies crushing force on every square inch below.",
+        "Soaked from beard to boots, Bram stamped Eli's apprentice scroll without another word. Eli wiped his brow beneath a banner: HEIGHT BEATS VOLUME."
+      ]
+    },
+    {
+      "id": "pf_08_empty_barrels_sunken_boat",
+      "domain": "fluids",
+      "title": "Why the Captain Tied Empty Barrels Under a Sunken Boat Instead of Hiring Horses",
+      "hook_action": "Captain Soren lashed empty oak barrels beneath his sunken ferry instead of calling horses.",
+      "rival_mockery": "Foreman Drax snickered from the pier, \"Empty air can't pull stone and oak off the mud!\"",
+      "real_principle": "Archimedes' principle produces an upward buoyant force equal to the weight of water displaced by submerged air-filled barrels.",
+      "simplified_for_story": "Each water-filled barrel sinks down easily; once air displaces the water inside, upward buoyancy effortlessly lifts the hull.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/pbuoy.html"
+      ],
+      "district": "harbor_lighthouse",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "buoyancy_density",
+      "cutaway_labels": ["Gravity Down", "Air Barrels", "Buoyant Lift", "Wreck Floats"],
+      "protagonist_role": "calm harbor captain",
+      "rival_role": "greedy salvage foreman",
+      "ironic_ending_sign": "LIFTED BY AIR",
+      "story_beats": [
+        "Captain Soren lashed empty wooden barrels beneath his sunken ferry instead of hiring draft horses.",
+        "Foreman Drax snickered across the wharf. \"Impossible! Air won't drag waterlogged oak off the harbor mud!\" He bet half his crane fee that Soren's ferry would stay buried till winter.",
+        "Drax snapped three hemp ropes hauling sideways until his horse team gave out. Soren filled barrels with water so they sank beside the wreck, chained them tight, and pumped air inside.",
+        "\"Look!\" someone yelled as foam erupted and the whole ferry popped gently to the surface! Archimedes' principle creates upward buoyant force equal to the weight of displaced water—giving each air barrel tremendous lifting power.",
+        "Drax slowly unhooked his snapped ropes while Soren sailed smoothly past the beacon. The harbor chalked a fresh joke on the dock: LIFTED BY AIR."
+      ]
+    },
+    {
+      "id": "pf_09_uphill_garden_hose",
+      "domain": "fluids",
+      "title": "Why the Gardener Ran a Hose Uphill Over a Wall to Empty a Pond",
+      "hook_action": "Gardener Ruth draped a plain garden hose straight uphill over her brick pond wall.",
+      "rival_mockery": "Squire Mott crossed his arms and laughed, \"Water falls down, Ruth—not over stone walls!\"",
+      "real_principle": "Once filled with liquid, a siphon pulls water up over a crest because atmospheric pressure pushes the upper reservoir while gravity pulls down the longer lower leg.",
+      "simplified_for_story": "The outlet must stay lower than the pond surface so gravity maintains the continuous pressure drop inside the tube.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/pman.html"
+      ],
+      "district": "hillside_orchard_mill",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "fluid_pressure",
+      "cutaway_labels": ["Air Pushes", "Uphill Crest", "Gravity Pull", "Lower Drain"],
+      "protagonist_role": "patient estate gardener",
+      "rival_role": "stubborn squire",
+      "ironic_ending_sign": "GRAVITY WORKS FREE",
+      "story_beats": [
+        "Gardener Ruth draped one plain garden hose straight uphill over her mossy pond wall.",
+        "Squire Mott burst out laughing. \"What?! Water runs downhill, Ruth—never over brick walls!\" He wagered her season's bucket budget against her emptying the flooded terrace by supper.",
+        "Mott's servants splashed up and down stone stairs sloshing buckets until their arms shook. Ruth filled her hose completely, plugged the downhill spout, and let go into the lower ditch.",
+        "A steady sparkling stream surged upward over the crest! A siphon works because gravity pulls the heavier lower water column downward while outside atmospheric pressure pushes fresh pond water continuously over the rise.",
+        "By supper the terrace sparkled dry while Mott's crew napped on empty buckets. Ruth nailed one dry wink above the gate: GRAVITY WORKS FREE."
+      ]
+    },
+    {
+      "id": "pf_10_soap_drop_floating_needle",
+      "domain": "fluids",
+      "title": "Why One Drop of Dish Soap Ruined the Tavern's Unsinkable Needle Bet",
+      "hook_action": "A quiet traveler dropped a single speck of dish soap beside a floating steel needle.",
+      "rival_mockery": "Barkeep Gus crowed over the wager coins, \"Nobody sinks my magic steel needle without touching it!\"",
+      "real_principle": "Soap surfactants disrupt hydrogen bonds between water molecules, collapsing the surface tension film supporting the needle.",
+      "simplified_for_story": "The needle was always denser than water; it floated purely because tight surface molecules held it like a delicate skin.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/surten.html"
+      ],
+      "district": "market_square",
+      "time_of_day": "amber_evening",
+      "cutaway_mode": "fluid_pressure",
+      "cutaway_labels": ["Water Skin", "Soap Drop", "Bonds Break", "Needle Sinks"],
+      "protagonist_role": "clever traveler",
+      "rival_role": "cocky tavern barkeep",
+      "ironic_ending_sign": "NO MAGIC—JUST SOAP",
+      "story_beats": [
+        "Traveler Mina tapped one tiny drop of dish soap beside a floating steel needle.",
+        "Barkeep Gus grinned over a jar of silver coins. \"Deal! Nobody sinks my floating steel without touching it!\" Half the tavern bet that steel rested on magic river water.",
+        "Three townsfolk waved magnets and blew gently without budging the shiny pin resting delicately in its shallow bowl. Mina simply dipped her fingertip in ordinary wash-basin soap.",
+        "The moment that lone drop kissed the rim, the needle plummeted like a rock! \"Impossible!\" Gus yelled. Soap surfactants snap water's cohesive hydrogen bonds, instantly collapsing the tight surface tension film holding the denser metal aloft.",
+        "The whole tavern erupted as Mina pocketed the jar and bought everyone cider. Above the sink hung a fresh rule: NO MAGIC, JUST SOAP."
+      ]
+    },
+    {
+      "id": "pf_11_blowing_between_boats",
+      "domain": "fluids",
+      "title": "Why Blowing Hard Between Two Toy Boats Pulled Them Together Instead of Apart",
+      "hook_action": "Young Clara blew fiercely between two cork boats floating inches apart in a trough.",
+      "rival_mockery": "Toymaker Finch chuckled loudly, \"Blow harder, kid—you'll push them across the harbor!\"",
+      "real_principle": "Bernoulli's principle demonstrates that faster fluid flow reduces static pressure between objects, allowing higher outside pressure to push them together.",
+      "simplified_for_story": "Instead of shoving the hulls sideways, the fast narrow air stream drops pressure inside the gap so still air squeezes them inward.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/pber.html"
+      ],
+      "district": "harbor_lighthouse",
+      "time_of_day": "midday_sun",
+      "cutaway_mode": "fluid_pressure",
+      "cutaway_labels": ["Fast Air", "Low Pressure", "Outer Air Push", "Boats Pull In"],
+      "protagonist_role": "curious dock kid",
+      "rival_role": "pompous toymaker",
+      "ironic_ending_sign": "FAST AIR PULLS",
+      "story_beats": [
+        "Young Clara blew fiercely through a straw right between two floating cork boats.",
+        "Toymaker Finch chuckled before the harbor crowd. \"What?! You'll push them miles apart!\" He bet a painted sailboat that her rushing breath would shove both hulls away.",
+        "Finch cupped both hands trying to wave his own wooden ship outward with dramatic sweeps. Clara inhaled deeply and sent one straight, brisk stream right down the middle gap.",
+        "Clack! Both cork boats snapped straight into each other like magnets! By Bernoulli's principle, faster moving air lowers static pressure inside the channel, so higher calm air pressure outside immediately squeezes both boats together.",
+        "Finch squinted down his nose, handed over the painted clipper, and silently blew between his own knuckles. Clara laughed by the pier sign: FAST AIR PULLS."
+      ]
+    },
+    {
+      "id": "pf_12_tall_chimney_smoke_trap",
+      "domain": "fluids",
+      "title": "Why the Rival's Tallest Chimney Still Smoked Out His Own Bakery",
+      "hook_action": "Baker Rosa capped her short stone flue with a tilted curved tin cowl before dawn.",
+      "rival_mockery": "Mason Pike bragged beside his giant spire, \"Height fixes everything—your stubby chimney will choke!\"",
+      "real_principle": "Wind moving swiftly over a shaped chimney cowl creates a low-pressure Venturi draft that pulls smoke upward instead of forcing gusts back down.",
+      "simplified_for_story": "Without proper airflow guidance at the rim, gusting crosswinds push cold air straight down open wide stacks.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+        "https://www.nist.gov/engineering-laboratory"
+      ],
+      "district": "foundry_workshop",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "fluid_pressure",
+      "cutaway_labels": ["Fast Wind", "Low Pressure", "Smoke Pulled", "Clear Bakery"],
+      "protagonist_role": "clever young baker",
+      "rival_role": "boastful chimney mason",
+      "ironic_ending_sign": "CLEAN AIR, FRESH LOAVES",
+      "story_beats": [
+        "Baker Rosa bolted a tiny curved tin cowl atop her short stone flue before dawn.",
+        "Mason Pike jeered beside his towering brick spire. \"Deal? Taller always draws better—your stubby chimney will choke!\" Both competed to bake crisp loaves during Millbrook's fierce autumn windstorm.",
+        "When river gusts slammed straight across the valley, Pike's uncovered tall shaft caught shifting downdrafts and blew thick black soot straight back across his flour tables.",
+        "Rosa's cozy oven hummed spotless. \"Impossible!\" Pike coughed loudly. Fast wind sweeping across her shaped cowl creates a steady low-pressure Venturi pull, drawing hot exhaust cleanly upward no matter how fiercely crosswinds blow.",
+        "Pike climbed his giant ladder coughing soot by midday to measure Rosa's tiny tin curve. Her window gleamed with crisp bread: CLEAN AIR, FRESH LOAVES."
+      ]
+    },
+    {
+      "id": "pf_13_long_beam_royal_cart",
+      "domain": "mechanics",
+      "title": "Why One Apprentice Lifted a Stuck Stone Cart That Twelve Guards Couldn't Budge",
+      "hook_action": "One slender apprentice dragged a single long oak beam toward a bogged stone cart.",
+      "rival_mockery": "Captain Orin roared with twelve guards behind him, \"Twelve shoulders failed—one stick won't save you!\"",
+      "real_principle": "Torque equals force multiplied by lever arm length, allowing a long Class-1 lever to multiply applied force dramatically around a fulcrum.",
+      "simplified_for_story": "The apprentice does the same total work over a longer downward push, trading distance for huge lifting force.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/torq.html"
+      ],
+      "district": "stone_bridge_river",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "torque_lever",
+      "cutaway_labels": ["Small Push", "Long Lever", "Fulcrum Stone", "Cart Lifts"],
+      "protagonist_role": "quiet bridge apprentice",
+      "rival_role": "loud guard captain",
+      "ironic_ending_sign": "WORK SMART, NOT LOUD",
+      "story_beats": [
+        "One slender apprentice dragged a long oak beam toward a stone cart sunk in mud.",
+        "Captain Orin roared with twelve tired guards behind him. \"What?! Twelve backs failed—one stick won't budge a royal boulder!\" The bridge had to clear before dusk or every toll gate closed.",
+        "The guards grunted shoulder to shoulder until their boots dug trenches in the riverbank. Talia simply wedged a round cobblestone right beside the axle and slotted her ten-foot beam underneath.",
+        "With one calm lean at the far end, the massive stone axle rose smoothly! Torque equals force times lever-arm length: multiplying distance from the fulcrum trades a longer downward push for giant upward force.",
+        "Twelve red-faced guards applauded in stunned silence as the cart rolled cleanly across the bridge. Talia tapped her oak beam: WORK SMART, NOT LOUD."
+      ]
+    },
+    {
+      "id": "pf_14_counterweight_iron_gate",
+      "domain": "mechanics",
+      "title": "Why One Kid Raised a Two-Ton Harbor Gate Using a Bucket of Sand",
+      "hook_action": "Young Matteo clipped an ordinary bucket of river sand to a two-ton iron gate.",
+      "rival_mockery": "Master Wren rolled his eyes loudly, \"A child's sand pail can't lift a fortress door!\"",
+      "real_principle": "Counterweight systems balance opposing gravitational torques so only a tiny extra force overcomes friction to raise a massive load.",
+      "simplified_for_story": "Hidden pulley arms balance most of the gate's weight, letting a small net force shift the whole assembly gently.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/torq.html"
+      ],
+      "district": "harbor_lighthouse",
+      "time_of_day": "amber_evening",
+      "cutaway_mode": "torque_lever",
+      "cutaway_labels": ["Heavy Gate", "Pivot Axle", "Counterweight", "Easy Lift"],
+      "protagonist_role": "young lighthouse helper",
+      "rival_role": "stubborn dockmaster",
+      "ironic_ending_sign": "BALANCED BY SAND",
+      "story_beats": [
+        "Young Matteo clipped one ordinary bucket of river sand beside a towering iron harbor gate.",
+        "Master Wren crossed his arms laughing. \"Impossible! A boy's sand pail can't hoist two tons of iron!\" Every sailor watched the harbor mouth waiting for dusk tide before the gate locked.",
+        "Six dockhands cranked a rusty winch until sweat soaked their shirts and the chain groaned halfway up. Matteo quietly balanced a stone-filled box on the opposite lever arm, then poured in extra sand.",
+        "Slowly and silently, the giant gate floated wide open! Balanced counterweights match opposing gravitational torques around the axle, canceling the heavy load so even a tiny extra weight overcomes friction and moves tons smoothly.",
+        "Wren stared speechless at his blistered palms while ships cheered past the lantern. Above the pulley beam swung a neat plate: BALANCED BY SAND."
+      ]
+    },
+    {
+      "id": "pf_15_heavy_vs_light_pendulum",
+      "domain": "mechanics",
+      "title": "Why the Clockmaker Refused to Hang a Heavier Weight to Make the Town Clock Faster",
+      "hook_action": "Clockmaker Vera shortened her pendulum rod instead of adding a heavier brass weight.",
+      "rival_mockery": "Alderman Phipps waved a fat cannonball, \"Heavier drops faster—hang iron and fix our clock!\"",
+      "real_principle": "For small swings, a simple pendulum's period depends solely on string length and local gravity—not the bob's mass.",
+      "simplified_for_story": "Heavier weights feel stronger gravity but also possess proportionally more inertia, canceling out mass completely.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/pend.html"
+      ],
+      "district": "town_hall_courtyard",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "wave_resonance",
+      "cutaway_labels": ["Shorter Rod", "Faster Swing", "Mass Ignored", "Time Matches"],
+      "protagonist_role": "precise town clockmaker",
+      "rival_role": "impatient alderman",
+      "ironic_ending_sign": "LENGTH KEEPS TIME",
+      "story_beats": [
+        "Clockmaker Vera shortened her brass rod by an inch instead of hanging heavier iron.",
+        "Alderman Phipps scoffed holding a cannonball. \"What?! Heavy things fall faster—bolt this iron on now!\" The square clock ran ten minutes slow daily, risking the council's festival wager.",
+        "Phipps demanded his iron ball be tested first. Everyone gasped as the massive bob swung slowly back and forth in the exact same lazy rhythm as the tiny brass coin.",
+        "Then Vera lifted the brass nut just one inch upward—and instantly the clock kept razor-sharp noon! A pendulum's period depends purely on length and gravity, because extra mass increases inertia just as much as gravitational pull.",
+        "Phipps quietly carried his heavy cannonball back down the tower stairs alone. On the brass door gleamed Vera's motto: LENGTH KEEPS TIME."
+      ]
+    },
+    {
+      "id": "pf_16_wet_logs_marble_block",
+      "domain": "mechanics",
+      "title": "Why the Builder Rolled a Giant Statue on Tree Logs While His Rival Hired Twenty Oxen",
+      "hook_action": "Builder Milo dropped peeled pine logs beneath a marble statue instead of hiring oxen.",
+      "rival_mockery": "Quarry boss Kent cracked his whip laughing, \"Toothpicks will snap—only twenty oxen win!\"",
+      "real_principle": "Rolling resistance is dramatically lower than sliding kinetic friction because rolling contact avoids tearing surfaces past one another.",
+      "simplified_for_story": "Instead of grinding heavy stone directly over grit, spinning wooden cylinders shift the rear logs cleanly forward.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/frict.html"
+      ],
+      "district": "granary_rail_depot",
+      "time_of_day": "midday_sun",
+      "cutaway_mode": "inertia_friction",
+      "cutaway_labels": ["Sliding Drag", "Heat Sparks", "Rolling Logs", "Easy Glide"],
+      "protagonist_role": "clever young builder",
+      "rival_role": "wealthy quarry boss",
+      "ironic_ending_sign": "ROLL, DON'T DRAG",
+      "story_beats": [
+        "Builder Milo slid peeled pine logs beneath a giant marble block instead of renting oxen.",
+        "Boss Kent cracked his whip laughing. \"Deal? Toothpicks won't move marble—watch twenty oxen dominate!\" Whoever reached Millbrook square before sundown earned the cathedral plaza commission.",
+        "Kent's heavy wooden sled dug smoking trenches down the gravel road as oxen strained inch by inch. Milo's tiny crew simply pulled free logs from behind and laid them cleanly ahead.",
+        "By mid-afternoon Milo glided right past Kent's exhausted team! Rolling resistance is orders of magnitude lower than sliding kinetic friction, because rounded logs turn smoothly instead of grinding rough surfaces sideways.",
+        "Kent paid off twenty panting oxen drivers and humbly borrowed three pine logs to reach town. Milo chalked the pedestal: ROLL, DON'T DRAG."
+      ]
+    },
+    {
+      "id": "pf_17_two_balls_tower_wager",
+      "domain": "mechanics",
+      "title": "Why the Heavy Iron Cannonball Didn't Beat the Tiny Marble to the Cobblestones",
+      "hook_action": "Scholar Iris held an iron cannonball and a tiny glass marble over the courtyard drop.",
+      "rival_mockery": "Strongman Bardo flexed loudly, \"Ten pounds crushes half an ounce straight to the stones!\"",
+      "real_principle": "Galileo's law of falling bodies shows all dense objects accelerate equally under gravity when air resistance is negligible.",
+      "simplified_for_story": "Greater weight supplies more downward pull, yet greater mass resists speeding up by the exact same ratio.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+        "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+      ],
+      "district": "town_hall_courtyard",
+      "time_of_day": "midday_sun",
+      "cutaway_mode": "inertia_friction",
+      "cutaway_labels": ["Heavy Iron", "Tiny Marble", "Equal Gravity", "Same Impact"],
+      "protagonist_role": "calm town scholar",
+      "rival_role": "proud town strongman",
+      "ironic_ending_sign": "SAME SPEED DOWN",
+      "story_beats": [
+        "Scholar Iris poised a heavy cannonball beside a tiny marble on the balcony ledge.",
+        "Strongman Bardo boomed to the betting crowd. \"Impossible! Heavy iron slams down first every time!\" They wagered fifty loaves for the bakery charity on which orb touched stone first.",
+        "The town square hushed completely as Iris lined both bottoms flush across a wooden plank. With one crisp wrist flick, she pulled the plank away so both dropped simultaneously.",
+        "Thwack! One single crisp sound echoed across the cobblestones—both landed together! Galileo proved objects accelerate equally under gravity when air drag is small, because extra weight exactly cancels extra inertia.",
+        "Bardo blinked twice, tipped his hat, and carried fifty warm loaves into the orphan hall. Iris scribbled beside her chalk plank: SAME SPEED DOWN."
+      ]
+    },
+    {
+      "id": "pf_18_overhanging_crate_balance",
+      "domain": "mechanics",
+      "title": "Why the Dockworker Stacked Heavy Crates Hanging Past the Edge Without Tipping",
+      "hook_action": "Dockworker Tariq slid the top crate nearly halfway past the pier edge.",
+      "rival_mockery": "Inspector Locke gasped aloud, \"You're tossing our porcelain cargo straight into the tide!\"",
+      "real_principle": "A stacked system stays in stable static equilibrium as long as the combined center of mass remains vertically inside its base of support.",
+      "simplified_for_story": "Each staggered crate shifts only a small fraction outward, keeping the whole stack's balance point safely over the dock beam.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/cm.html"
+      ],
+      "district": "harbor_lighthouse",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "torque_lever",
+      "cutaway_labels": ["Overhang Crate", "Center of Mass", "Inside Base", "Zero Tip"],
+      "protagonist_role": "steady dockworker",
+      "rival_role": "nervous cargo inspector",
+      "ironic_ending_sign": "BALANCE BEATS FEAR",
+      "story_beats": [
+        "Dockworker Tariq slid his final crate right past the wooden edge above deep harbor water.",
+        "Inspector Locke yelped across the wharf. \"What?! You're dumping our whole porcelain shipment into the bay!\" The crew had seconds to reach the tall cargo hatch before rising tide flooded the slip.",
+        "Locke threw both hands over his eyes expecting splintered crates and ruined dishes. Tariq stepped back peacefully while each stair-stepped crate leaned safely over the beam below.",
+        "The stack never wobbled an inch! \"Deal? Magic?\" Locke whispered. Static equilibrium holds whenever the combined center of mass stays vertically inside the base of support—letting staggered overhangs reach far beyond the edge without tipping.",
+        "Locke lowered his shaking hands, checked every unbroken dish, and hired Tariq to teach the entire port. His chalk stamp beamed: BALANCE BEATS FEAR."
+      ]
+    },
+    {
+      "id": "pf_19_aim_below_river_fish",
+      "domain": "optics_waves",
+      "title": "Why the Quiet Fisherman Always Aimed Below the Fish—And Never Missed",
+      "hook_action": "Fisherman Jun aimed his bamboo spear boldly into empty water below every swimming trout.",
+      "rival_mockery": "Champion Kurt laughed from the stone arch, \"You're spearing gravel while dinner glides past!\"",
+      "real_principle": "Snell's Law refraction bends light rays away from the normal when leaving water into air, making submerged fish appear shallower than their true depth.",
+      "simplified_for_story": "Your eyes trace light straight backward, creating a phantom fish floating higher than the real body below.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/refr.html"
+      ],
+      "district": "stone_bridge_river",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "optics_ray",
+      "cutaway_labels": ["Apparent Fish", "Light Bends", "Air / Water", "True Depth"],
+      "protagonist_role": "calm river fisherman",
+      "rival_role": "boastful bridge angler",
+      "ironic_ending_sign": "AIM BELOW THE LIE",
+      "story_beats": [
+        "Fisherman Jun aimed his bamboo spear straight at empty water below every glistening trout.",
+        "Champion Kurt snickered from the bridge. \"Impossible! You're stabbing river gravel while dinner swims high above!\" They bet the finest cedar boat on catching five trout before noon.",
+        "Kurt jabbed straight at every bright image he saw and struck empty ripples twelve times in a row. Jun paused, read the bright refraction shimmer, and plunged deliberately lower.",
+        "Five gleaming trout later, Kurt slumped on the riverbank empty-handed. Snell's Law bends light rays sharply exiting water into air, fooling the eye into seeing every submerged fish higher and shallower than its true position.",
+        "Kurt handed over his brass paddle and quietly practiced aiming low beside the reeds. Jun taped a smile onto his tackle box: AIM BELOW THE LIE."
+      ]
+    },
+    {
+      "id": "pf_20_drummer_stops_at_bridge",
+      "domain": "optics_waves",
+      "title": "Why the Marching Band Stopped Drumming Right Before Crossing the Bridge",
+      "hook_action": "Conductor Anya snapped her drumstick shut and shouted \"Break step!\" before the bridge.",
+      "rival_mockery": "Major Voss marched proudly ahead, \"Cowards! Steel and oak never fear neat boots!\"",
+      "real_principle": "Mechanical resonance occurs when periodic footsteps match a bridge's natural frequency, rapidly amplifying dangerous swaying oscillations.",
+      "simplified_for_story": "Breaking step scatters footstep timing randomly so individual pushes cancel instead of reinforcing one giant swing.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/15-6-resonance",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/sound/reson.html"
+      ],
+      "district": "stone_bridge_river",
+      "time_of_day": "midday_sun",
+      "cutaway_mode": "wave_resonance",
+      "cutaway_labels": ["In-Step Boots", "Wave Builds", "Break Step", "Calm Bridge"],
+      "protagonist_role": "wise band conductor",
+      "rival_role": "proud parade major",
+      "ironic_ending_sign": "BREAK STEP, SAVE OAK",
+      "story_beats": [
+        "Conductor Anya snapped her baton shut and ordered her band off-rhythm before the river bridge.",
+        "Major Voss jeered behind crisp brass boots. \"What?! Timber never bows to tiny drums!\" Both troops marched toward the royal review with only seconds to clear the span.",
+        "Voss's forty soldiers stamped together on every drumbeat. Halfway across, the floorboards hummed, suspension ropes twanged, and the whole deck pitched violently sideways.",
+        "\"Break step!\" Anya yelled—her troop shuffled randomly past the trembling arch without a quiver! When rhythmic force matches a structure's natural frequency, resonance amplifies tiny vibrations into massive dangerous swings until timing is broken.",
+        "Voss clung pale-faced to the oak rail while his drum tumbled downstream. Every parade sign since bore Anya's rule: BREAK STEP, SAVE OAK."
+      ]
+    },
+    {
+      "id": "pf_21_curved_alley_mirror",
+      "domain": "optics_waves",
+      "title": "Why One Curved Bowl of Polished Silver Caught the Fastest Pickpocket in Town",
+      "hook_action": "Shopkeeper Leo nailed a curved silver soup bowl high above a dark blind alley corner.",
+      "rival_mockery": "Constable Gant sighed over his map, \"A flat mirror barely shows my nose—a bowl bends trash!\"",
+      "real_principle": "Convex curved mirrors diverge reflected light rays, producing an upright diminished image with a dramatically wider field of view.",
+      "simplified_for_story": "Curving the mirror outward lets light rays from far down both hidden streets bounce cleanly toward one spot.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-3/pages/2-2-spherical-mirrors",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/mirray.html"
+      ],
+      "district": "market_square",
+      "time_of_day": "amber_evening",
+      "cutaway_mode": "optics_ray",
+      "cutaway_labels": ["Hidden Alley", "Convex Bowl", "Wide Angles", "Thief Spotted"],
+      "protagonist_role": "clever corner grocer",
+      "rival_role": "skeptical constable",
+      "ironic_ending_sign": "EVERY CORNER SEEN",
+      "story_beats": [
+        "Shopkeeper Leo nailed a curved silver soup bowl high above his blind alley corner.",
+        "Constable Gant laughed aloud. \"Impossible! Flat mirrors show one doorway—bent silver just stretches noses!\" A sneaky purse-snatcher had vanished around that exact brick turn for weeks.",
+        "Gant guarded the blind spot wearing thick boots and waited stiffly facing one narrow lane. Leo polished his outward-bulging bowl and calmly watched both hidden alleys at once.",
+        "Moments later, a cloaked shadow darted down the side passage—straight into Leo's gleaming reflection! Convex mirrors spread outgoing light rays wider than flat glass, compressing a huge sweeping field of view right onto the observer's eye.",
+        "Gant nabbed the startled pickpocket before his boots touched cobblestones. Above every corner in Millbrook gleamed Leo's proud note: EVERY CORNER SEEN."
+      ]
+    },
+    {
+      "id": "pf_22_whispering_arch_scheme",
+      "domain": "optics_waves",
+      "title": "Why the Mayor Heard a Secret Plot Whispered Fifty Feet Across the Hall",
+      "hook_action": "Mayor Alma stood quietly beside one carved stone wall facing away from whispered conspirators.",
+      "rival_mockery": "Schemer Vex whispered with a smirk, \"Nobody hears through fifty feet of echoing party chatter!\"",
+      "real_principle": "Elliptical reflective geometry redirects sound waves emitted at one focal point directly onto the conjugate focus across the room.",
+      "simplified_for_story": "Instead of scattering outward weakly, every reflected sound ray travels equal distance to meet loudly at the opposite arch.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/sound/reflec.html"
+      ],
+      "district": "town_hall_courtyard",
+      "time_of_day": "amber_evening",
+      "cutaway_mode": "wave_resonance",
+      "cutaway_labels": ["Whisper Focus", "Curved Arch", "Rays Reflect", "Loud Focus"],
+      "protagonist_role": "observant town mayor",
+      "rival_role": "whispering council schemer",
+      "ironic_ending_sign": "WALLS HAVE FOCUSES",
+      "story_beats": [
+        "Mayor Alma stood calm beside a carved pillar fifty feet from two whispering plotters.",
+        "Schemer Vex chuckled softly under the dome. \"Deal? Fifty feet of banquet noise swallows every syllable!\" He leaned against the far sandstone niche plotting to double the market tax overnight.",
+        "Guests clinked glasses loudly across the middle floor, drowning normal conversation instantly. Yet Alma never turned once—her ear simply rested near the exact matching stone focus opposite Vex.",
+        "\"Double the tax at sunrise!\" echoed crystal clear right beside her ear! Under an elliptical curved ceiling, every sound wave bouncing from one focus converges sharply onto the opposite focus with minimal loss.",
+        "When Alma read Vex's exact words aloud before dessert, Vex dropped his goblet cleanly. Carved above the arch now reads: WALLS HAVE FOCUSES."
+      ]
+    },
+    {
+      "id": "pf_23_metal_mesh_storm_shed",
+      "domain": "optics_waves",
+      "title": "Why the Watchmaker Built a Thin Wire Mesh Around His Clock During Lightning Storms",
+      "hook_action": "Watchmaker Theo fenced his delicate brass clock inside a hollow chicken-wire cage.",
+      "rival_mockery": "Bell-ringer Odo roared in the thunder, \"Metal invites lightning—you built your clock a coffin!\"",
+      "real_principle": "A Faraday cage redistributes external electrostatic charge around its conducting shell, canceling electric fields inside the protected cavity.",
+      "simplified_for_story": "Lightning follows the outer metal bars straight to ground rather than leaping across the safe air space inside.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/faraday.html"
+      ],
+      "district": "foundry_workshop",
+      "time_of_day": "storm_dusk",
+      "cutaway_mode": "optics_ray",
+      "cutaway_labels": ["Lightning Hit", "Outer Mesh", "Safe Inside", "Ground Path"],
+      "protagonist_role": "calm watchmaker",
+      "rival_role": "loud bell-ringer",
+      "ironic_ending_sign": "METAL OUTSIDE, SAFE IN",
+      "story_beats": [
+        "Watchmaker Theo wrapped his prized brass timepiece inside a hollow copper wire cage.",
+        "Odo roared above gathering thunder. \"What?! Metal begs lightning to strike—you fried your own masterpiece!\" The town's weather bell stood wide open beside it on the hilltop.",
+        "Rain lashed Millbrook as purple sparks raced across the valley roof. One blinding jagged bolt split straight down toward Theo's shimmering wire frame.",
+        "Odo flinched—then gasped as the fragile brass pendulum kept ticking untouched! A Faraday cage forces electrical charge along its conductive outer mesh straight to earth, shielding the hollow interior completely from electric fields.",
+        "Odo stared at his own scorched wooden shelf while Theo calmly wound his chime. The cage plaque sparkled clean: METAL OUTSIDE, SAFE IN."
+      ]
+    },
+    {
+      "id": "pf_24_glass_water_pitch_match",
+      "domain": "optics_waves",
+      "title": "Why the Street Musician Filled One Cracked Cup With Water to Match a Silver Bell",
+      "hook_action": "Musician Pip poured cold water slowly into a tin-chipped cup to match a silver bell.",
+      "rival_mockery": "Conductor Rolf scoffed at the square, \"Water mutes music—only pure silver rings true!\"",
+      "real_principle": "Adding water increases the effective vibrating mass of the glass wall, lowering its resonant acoustic pitch smoothly.",
+      "simplified_for_story": "The taller the water column presses against the rim, the slower the wall vibrates and the deeper the musical note becomes.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/waves/standw.html"
+      ],
+      "district": "market_square",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "wave_resonance",
+      "cutaway_labels": ["More Water", "Heavier Wall", "Slower Wave", "Lower Pitch"],
+      "protagonist_role": "young street musician",
+      "rival_role": "snobby silver conductor",
+      "ironic_ending_sign": "TUNED BY WATER",
+      "story_beats": [
+        "Musician Pip poured water into a plain glass mug beside a polished silver bell.",
+        "Maestro Rolf sniffed before the plaza crowd. \"Impossible! Water ruins glass—only hammered silver rings the royal note!\" The winning chime earned Millbrook's summer concert purse.",
+        "First Pip tapped the empty cup—too shrill and high by half an octave. Rolf grinned wide while Pip calmly poured one slow splash past the rim.",
+        "Tink! A warm bell-pure note floated clean across the whole fountain, matching the silver chime identically! Added water increases the glass wall's vibrating mass, slowing its oscillation frequency and smoothly lowering acoustic pitch.",
+        "Rolf stood frozen holding his silent silver bell while kids applauded Pip's water jug. Pip bowed beside one happy card: TUNED BY WATER."
+      ]
+    },
+    {
+      "id": "pf_25_spinning_egg_merchant",
+      "domain": "materials_inertia",
+      "title": "Why the Inspector Spun Every Egg to Catch a Cheating Street Vendor",
+      "hook_action": "Inspector Bea spun two identical brown eggs across a flat oak counter before buying.",
+      "rival_mockery": "Vendor Sly grinned over his basket, \"All boiled fresh today—spinning just wastes hungry mornings!\"",
+      "real_principle": "Rotational inertia keeps the liquid interior of a raw egg moving even after its shell stops briefly, causing it to spin again once released.",
+      "simplified_for_story": "A solid boiled egg stops as one piece, whereas raw yolk and white slosh ahead inside the shell.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/mi.html"
+      ],
+      "district": "market_square",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "inertia_friction",
+      "cutaway_labels": ["Raw Liquid", "Keeps Turning", "Hard Boiled", "Stops Dead"],
+      "protagonist_role": "sharp market inspector",
+      "rival_role": "slick egg vendor",
+      "ironic_ending_sign": "SPUN AND CAUGHT",
+      "story_beats": [
+        "Inspector Bea spun two identical eggs cleanly across an oak counter before paying.",
+        "Vendor Sly waved his hat laughing. \"What?! Both are hard-boiled fresh—don't make eggs dizzy!\" Townsfolk had complained half his boiled lunch basket cracked raw inside their pockets.",
+        "Bea tapped one spinning egg lightly with a fingertip and let go—it stopped rock-solid instantly. She tapped the second egg just as gently and lifted her finger.",
+        "The sneaky brown egg immediately crept back into a wobble! \"Caught!\" the crowd roared. Rotational inertia keeps the liquid yolk moving inside a raw shell even after a brief stop, twisting the egg back into motion.",
+        "Sly flushed bright crimson while refunding every copper coin into Bea's bowl. The market chalkboard laughed loudly: SPUN AND CAUGHT."
+      ]
+    },
+    {
+      "id": "pf_26_wet_rope_granite_pillar",
+      "domain": "materials_inertia",
+      "title": "Why Pouring Water on Tight Hemp Ropes Lifted a Stuck Granite Pillar the Last Inch",
+      "hook_action": "Mason Kofi poured cool water straight onto dry stretched hemp ropes holding a granite pillar.",
+      "rival_mockery": "Overseer Brusk shouted down the ramp, \"Wet rope slips—you're dropping fifty tons into dirt!\"",
+      "real_principle": "Hygroscopic swelling widens natural hemp fibers radially, shortening the twisted rope's axial length with enormous tensile lifting force.",
+      "simplified_for_story": "As thousands of twisted fibers swell outward side by side, their tighter helical path pulls both rope ends closer together.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+        "https://www.nist.gov/mml"
+      ],
+      "district": "town_hall_courtyard",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "torque_lever",
+      "cutaway_labels": ["Dry Fibers", "Water Soaks", "Rope Shortens", "Pillar Rises"],
+      "protagonist_role": "seasoned stone mason",
+      "rival_role": "panicked overseer",
+      "ironic_ending_sign": "WATER LIFTED STONE",
+      "story_beats": [
+        "Mason Kofi poured cold buckets straight over dry hemp ropes straining beneath a granite pillar.",
+        "Overseer Brusk yelled frantically. \"Impossible! Wet rope stretches and snaps—save the royal monument!\" The towering shaft hovered just one stubborn inch shy of locking upright before dusk.",
+        "Thirty men pulled the capstan bars until their boots smoked in the gravel without gaining a hair. Kofi gently soaked every taut coil from crown to base and stepped calmly back.",
+        "Creak! Slowly the colossal granite block eased upright and snapped cleanly into its socket! Water triggers hygroscopic swelling inside twisted natural fibers, thickening the hemp radially so the braided rope shortens with giant tensile force.",
+        "Brusk swallowed hard, hung his empty megaphone, and cheered louder than everyone. Carved beside the steps stood: WATER LIFTED STONE."
+      ]
+    },
+    {
+      "id": "pf_27_wet_wood_wedges_boulder",
+      "domain": "materials_inertia",
+      "title": "Why the Quarryman Split a Ten-Ton Boulder With Dry Wooden Wedges and a Bucket of Water",
+      "hook_action": "Quarryman Arun tapped dry oak wedges into a crack and gently poured one bucket on top.",
+      "rival_mockery": "Master Flint swung his sledgehammer mocking, \"Kindling won't break granite—watch real steel!\"",
+      "real_principle": "Capillary absorption swells dry wood fibers across the grain, generating immense outward hydraulic pressure capable of fracturing solid rock.",
+      "simplified_for_story": "Microscopic tubes inside thirsty wood soak water inward, expanding tightly against rigid granite walls until the stone splits cleanly.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+        "https://www.nist.gov/mml"
+      ],
+      "district": "hillside_orchard_mill",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "fluid_pressure",
+      "cutaway_labels": ["Dry Wood", "Water Enters", "Fibers Swell", "Rock Splits"],
+      "protagonist_role": "quiet stone cutter",
+      "rival_role": "boastful hammer master",
+      "ironic_ending_sign": "SOFT WOOD, HARD ROCK",
+      "story_beats": [
+        "Quarryman Arun hammered tiny dry oak wedges into a granite seam and poured water over them.",
+        "Master Flint swung a massive sledgehammer laughing. \"What?! Soft timber won't scare ten tons of granite!\" Both crews raced to cleave a smooth millstone before morning bell.",
+        "Flint shattered two iron chisels and sent hot sparks flying off jagged chipped ridges without opening the seam. Arun drank warm tea calmly beside his quiet soaking row of wood.",
+        "Crack! Before sunrise the ten-ton boulder split cleanly down the middle like sliced bread! Capillary action draws water deep inside thirsty dry wood fibers, swelling them sideways with crushing force stronger than granite's grip.",
+        "Flint set down his cracked hammer in stunned respect and bought Arun's entire bundle of dry oak pegs. The quarry laughed: SOFT WOOD, HARD ROCK."
+      ]
+    },
+    {
+      "id": "pf_28_salt_half_bridge",
+      "domain": "materials_inertia",
+      "title": "Why the Baker Salted Only His Side of the Frozen Bridge Before Dawn",
+      "hook_action": "Before sunrise, Baker Mei sprinkled coarse sea salt strictly across her half of the icy bridge.",
+      "rival_mockery": "Miller Tor scoffed from the slick lane, \"Seasoning a river bridge won't buy you warm weather!\"",
+      "real_principle": "Dissolved salt lowers the freezing point of water (freezing-point depression), preventing ice crystals from staying locked together at mild sub-zero temperatures.",
+      "simplified_for_story": "Salt ions get in the way of water molecules trying to freeze into a solid lattice, melting surface ice into wet grip.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/Chemical/collig.html"
+      ],
+      "district": "stone_bridge_river",
+      "time_of_day": "crisp_morning",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Pure Ice", "Salt Ions", "Freezing Drops", "Safe Grip"],
+      "protagonist_role": "early-rising baker",
+      "rival_role": "rushing rival miller",
+      "ironic_ending_sign": "SALT BEATS SLIP",
+      "story_beats": [
+        "Before dawn, Baker Mei scattered coarse sea salt solely along her half of the frozen bridge.",
+        "Miller Tor jeered pushing his flour cart. \"Deal? Seasoning stone won't invite July heat!\" Whoever hauled intact sacks into Millbrook square first won the winter grain prize.",
+        "The cold morning air hovered just below freezing. Tor sprinted eagerly down his glassy shortcut—and spun sideways like a bowling pin straight into soft snowbanks.",
+        "Mei pushed calmly across wet dark stone with steady boots! \"How?!\" Tor yelled. Dissolved salt creates freezing-point depression: salt ions block water molecules from locking into solid ice crystals, melting slick glaze right back into grippy slush.",
+        "Tor dusted flour off his eyebrows and asked Mei for a spare pinch of kitchen salt. Above her bakery hung one grin: SALT BEATS SLIP."
+      ]
+    },
+    {
+      "id": "pf_29_cotton_rope_dry_pots",
+      "domain": "materials_inertia",
+      "title": "Why the Gardener Left for Two Weeks With Only Cotton String and a Bucket",
+      "hook_action": "Gardener Hana dipped cotton strings between one high pail and five dry clay flowerpots.",
+      "rival_mockery": "Florist Vane chuckled packing his trunk, \"Dead string can't carry water while you sleep!\"",
+      "real_principle": "Capillary action draws water steadily up narrow porous channels through adhesive attraction to fibers and surface tension cohesion.",
+      "simplified_for_story": "Tiny spaces between cotton threads pull water upward drop by drop, feeding dry soil whenever moisture drops.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/surten2.html"
+      ],
+      "district": "hillside_orchard_mill",
+      "time_of_day": "golden_afternoon",
+      "cutaway_mode": "fluid_pressure",
+      "cutaway_labels": ["Water Pail", "Cotton Wick", "Capillary Pull", "Lush Plants"],
+      "protagonist_role": "calm young gardener",
+      "rival_role": "flashy rival florist",
+      "ironic_ending_sign": "STRING WATERED ALL",
+      "story_beats": [
+        "Gardener Hana tucked ordinary cotton strings from one high bucket into five thirsty clay pots.",
+        "Florist Vane roared laughing down the terrace. \"Impossible! Dry string won't climb water up out of a pail!\" Both left Millbrook for fourteen sunny days betting on whose prize orchids survived.",
+        "Vane rigged a leaky wooden barrel flap that flooded half his table on day one and dried stiff by day four. Hana simply braided clean cotton yarn across the rim and departed smiling.",
+        "Two weeks later, Vane's drooping stems rattled dry while Hana's orchids glowed dewy green! Capillary action wicks water steadily through microscopic fiber gaps using adhesion and surface tension, feeding roots gently around the clock.",
+        "Vane traded his crooked barrel spout for a simple spool of yarn that afternoon. Hana hung a cheerful card between blooms: STRING WATERED ALL."
+      ]
+    },
+    {
+      "id": "pf_30_dancing_water_skillet",
+      "domain": "materials_inertia",
+      "title": "Why Water Drops Danced Across the Roaring Iron Pan Instead of Boiling Away Instantly",
+      "hook_action": "Chef Nico flicked cold droplets onto a searing iron skillet—and they skated like pearls.",
+      "rival_mockery": "Apprentice Gus blinked wide, \"Cold water freezes on iron? No—wait, why isn't it sizzling?!\"",
+      "real_principle": "The Leidenfrost effect forms a thin insulating cushion of vapor beneath a droplet on an ultra-hot surface, levitating it and slowing evaporation.",
+      "simplified_for_story": "Because vapor conducts heat poorly, a scorching pan paradoxically keeps skittering beads alive longer than a moderately hot one.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/phase.html"
+      ],
+      "district": "foundry_workshop",
+      "time_of_day": "amber_evening",
+      "cutaway_mode": "thermal_transfer",
+      "cutaway_labels": ["Ultra-Hot Pan", "Vapor Cushion", "Drop Levitates", "Slow Boil"],
+      "protagonist_role": "seasoned iron chef",
+      "rival_role": "cocky kitchen challenger",
+      "ironic_ending_sign": "TOO HOT TO BOIL",
+      "story_beats": [
+        "Chef Nico flicked cold droplets onto a roaring iron skillet—and watched pearls dance endlessly.",
+        "Challenger Gus slammed his lid down laughing. \"What?! Hotter always boils faster—my warm pan wins!\" Both wagered who could keep one water drop alive longest over open forge flames.",
+        "Gus kept his pan merely boiling-hot; his droplet flattened immediately and hissed dry in three frantic seconds. Nico stoked his iron blazing red until beads skittered smoothly like silver marbles.",
+        "Twenty full seconds later, Nico's bead was still dancing untouched! The Leidenfrost effect flashes the droplet's bottom into a thin insulating vapor cushion, levitating it above bare metal and sharply slowing heat transfer.",
+        "Gus dropped his tongs in sheer disbelief while sparks popped softly below. Nico tapped his sizzling pan beneath one grinning sign: TOO HOT TO BOIL."
+      ]
+    }
+  ]
+}

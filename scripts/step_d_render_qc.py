@@ -2314,6 +2314,7 @@ def main() -> int:
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD and HF_TOKEN APIs and use local documentary renderer")
     parser.add_argument("--force-2d", action="store_true", help="Explicitly opt into legacy 2D Canvas fallback instead of ThreeDailyStage 3D WebGL")
     parser.add_argument("--render-engine", choices=["auto", "blender_gp", "remotion_4angle"], default="auto", help="Rico Hybrid engine selector (default: auto)")
+    parser.add_argument("--style-profile", default="", help="Optional explicit style profile (e.g. fable_3d_diorama, rico_authentic_25d)")
     parser.add_argument("--offline", action="store_true", help="Keep Visual Critic strictly offline CPU-only")
     parser.add_argument("--show-subscribe-pill", action="store_true", help="Show red Subscribe end pill during last 2.5s (default: false)")
     args = parser.parse_args()
@@ -2335,6 +2336,30 @@ def main() -> int:
     script_data = load_json(script_path)
     timestamps_data = load_json(timestamps_path)
     shots_data = load_json(shots_path)
+
+    # Dispatch Millbrook 3D Diorama + 2D Physics Cutaway Fable Engine
+    resolved_profile = str(
+        args.style_profile
+        or script_data.get("style_profile")
+        or shots_data.get("style_profile")
+        or ""
+    ).strip()
+    resolved_pack = str(
+        args.niche_pack
+        or script_data.get("niche_pack")
+        or shots_data.get("niche_pack")
+        or ""
+    ).strip()
+    if resolved_profile == "fable_3d_diorama" or resolved_pack == "fable_twist_50s":
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        from fable_step_d_module import run_fable_3d_diorama_pipeline
+        return run_fable_3d_diorama_pipeline(
+            video_id=video_id,
+            aspect=args.aspect or str(shots_data.get("aspect_ratio") or "9:16"),
+            niche_pack=resolved_pack or "fable_twist_50s",
+            lang=str(args.lang or script_data.get("lang") or shots_data.get("lang") or "en"),
+            offline=bool(args.offline or args.skip_media_api),
+        )
 
     # Dispatch 99% Rico Hybrid Engine (Blender GP 3D-to-2D <-> 4-Angle Remotion Puppet)
     if not args.force_2d and (

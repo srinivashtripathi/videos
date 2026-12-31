@@ -145,13 +145,14 @@ async function main() {
     customSvg: shot.custom_svg || '',
     visualBlueprint: shot.visual_blueprint || null,
     comedyBlueprint: shot.comedy_blueprint || null,
+    fableCutaway: shot.fable_cutaway || null,
     physicsFrames: scenePhysicsFrames,
     physicsEvents: scenePhysicsEvents,
     prosodyFrames: sceneProsodyFrames,
     lipsyncTracks: sceneLipsyncTracks,
     skillTokens: shot.skill_tokens || skillPlanDoc?.skill_tokens || null,
     styleProfile,
-    rendererBackend: isRico25d ? 'rico_25d_puppet' : (shot.renderer_backend || 'three_3d_toon'),
+    rendererBackend: styleProfile === 'fable_cutaway_2d' ? 'fable_cutaway_2d' : (isRico25d ? 'rico_25d_puppet' : (shot.renderer_backend || 'three_3d_toon')),
     burnCaptions: Boolean(shot.burn_captions ?? channelCfg.burn_captions ?? false),
     showSubscribePill: Boolean(shot.show_subscribe_pill ?? channelCfg.show_subscribe_pill ?? false),
     watermarkText: (channelCfg.show_watermark === false || shot.show_watermark === false)
@@ -190,7 +191,9 @@ async function main() {
     concurrency: 2,
   });
 
-  const reportedBackend = isRico25d ? 'rico_25d_puppet' : (shot.comedy_blueprint?.beats?.length && !force2d ? 'three_3d_toon' : (force2d ? 'canvas2d_forced' : 'remotion_threejs_webgl'));
+  const reportedBackend = styleProfile === 'fable_cutaway_2d'
+    ? 'fable_cutaway_2d'
+    : (isRico25d ? 'rico_25d_puppet' : (shot.comedy_blueprint?.beats?.length && !force2d ? 'three_3d_toon' : (force2d ? 'canvas2d_forced' : 'remotion_threejs_webgl')));
   const meta = {
     rendered: outMp4,
     backend: reportedBackend,

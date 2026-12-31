@@ -29,10 +29,18 @@ BANNED_PLOT_PATTERNS: list[tuple[str, tuple[str, ...]]] = [
     ("avengers_doomsday_12_tickets", (r"\b12\s+tickets\b", r"\bavengers\b|\bdoomsday\b")),
     ("bodybuilder_deflating_park", (r"\bbodybuilder\b", r"\bdeflat\w*\b", r"\bpark\b")),
     ("cherries_sweet_dreams", (r"\bcherr(?:y|ies)\b", r"\bsweet\s+dreams\b")),
+    ("retaining_wall_weep_holes", (r"\bretaining\s+wall\b", r"\bweep\s+holes?\b")),
+    ("handicap_footrace", (r"\bhandicap\s+footrace\b",)),
+    ("clock_hand_moving_heist", (r"\bclock[- ]hand\b", r"\bmov(?:e|ing)\b")),
+    ("carnival_bell_pulley", (r"\bcarnival\s+bell\b", r"\bpulley\b")),
+    ("dynamite_bucket_vault", (r"\bdynamite\b", r"\bbucket\b", r"\bvault\b")),
 ]
 
 # Also block direct third-party branding strings inside user-facing script dialogue/titles
-BANNED_BRAND_PATTERN = re.compile(r"\b(?:dailyrico\w*|rico\s*animations?|@dailyrico\w*)\b", re.IGNORECASE)
+BANNED_BRAND_PATTERN = re.compile(
+    r"\b(?:dailyrico\w*|rico\s*animations?|@dailyrico\w*|rico|switchpenny|klokka)\b",
+    re.IGNORECASE,
+)
 
 
 def _normalize_tokens(text: str) -> list[str]:
