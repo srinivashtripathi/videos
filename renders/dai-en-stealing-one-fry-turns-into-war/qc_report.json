@@ -32,7 +32,7 @@
       "rhubarb:1.14.0"
     ]
   },
-  "mean_frame_motion": 17.485,
+  "mean_frame_motion": 17.499,
   "duration_s": 10.583,
   "expected_audio_duration_s": 10.484,
   "duration_diff_s": 0.099,
@@ -144,10 +144,10 @@
     "metrics": {
       "white_pixel_ratio": 0.0,
       "max_neon_pixel_ratio": 0.0035,
-      "mean_ink_edge_density": 0.0377,
-      "closeup_center_lum_std": 56.72,
-      "closeup_center_dark_ratio": 0.1479,
-      "mean_abs_diff": 40.149,
+      "mean_ink_edge_density": 0.0378,
+      "closeup_center_lum_std": 56.79,
+      "closeup_center_dark_ratio": 0.1488,
+      "mean_abs_diff": 40.168,
       "frames_evaluated": 4
     },
     "deterministic_score": 9.47,
