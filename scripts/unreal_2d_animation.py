@@ -102,7 +102,7 @@ class Unreal2DAnimator:
 
             output_path = Path(tempfile.gettempdir()) / "unreal_output.mp4"
             if not output_path.exists():
-                for candidate in [out_mp4, Path("unreal_output.mp4"), Path("/tmp/unreal_output.mp4")]:
+                for candidate in [out_mp4, Path("unreal_output.mp4"), Path(tempfile.gettempdir()) / "unreal_output.mp4"]:
                     if candidate.exists():
                         output_path = candidate
                         break

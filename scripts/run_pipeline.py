@@ -149,28 +149,55 @@ def print_human_approval_summary(video_id: str, aspect: str) -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Run strict Step A -> Step B -> Step C -> Step D documentary pipeline.")
+    cfg: dict[str, Any] = {}
+    cfg_path = REPO_ROOT / "channel-config.json"
+    if cfg_path.is_file():
+        try:
+            cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+        except Exception:
+            cfg = {}
+    default_pack = str(cfg.get("active_niche_pack") or "mechanics_of_everything")
+    default_profile = str(cfg.get("style_profile") or "mechanism_motion")
+    default_dur = int(cfg.get("target_duration_s") or 95)
+
+    parser = argparse.ArgumentParser(description="Run strict Step A -> Step B -> Step C -> Step C.5 -> Step D pipeline on any OS.")
     parser.add_argument("--video-id", help="Explicit video_id to draft/process")
-    parser.add_argument("--category", help="Documentary category (world_facts, scientific_facts, space_facts, geopolitical_facts, world_history, ancient_civilizations)")
-    parser.add_argument("--topic", help="Custom documentary topic")
+    parser.add_argument("--category", help="Category override within selected niche pack")
+    parser.add_argument("--topic", help="Custom topic override")
     parser.add_argument("--scenes", type=int, help="Target scene count")
-    parser.add_argument("--duration", type=int, default=90, help="Target duration in seconds (default: 90)")
-    parser.add_argument("--aspect", default="9:16", choices=["16:9", "9:16"], help="Video aspect ratio (default: 9:16)")
-    parser.add_argument("--voice", default="am_michael", help="Kokoro voice ID (default: am_michael)")
+    parser.add_argument("--duration", type=int, default=default_dur, help=f"Target duration in seconds (default: {default_dur})")
+    parser.add_argument("--aspect", default=str(cfg.get("defaultAspectRatio") or "9:16"), choices=["16:9", "9:16"], help="Video aspect ratio")
+    parser.add_argument("--voice", default=str((cfg.get("audio") or {}).get("defaultVoice") or "am_michael"), help="Kokoro voice ID")
     parser.add_argument("--speed", type=float, default=1.0, help="Kokoro speech speed (default: 1.0)")
     parser.add_argument("--allow-flagged", action="store_true", help="Allow Step B to synthesize scenes flagged for human review")
     parser.add_argument("--burn-captions", action="store_true", help="Burn captions.srt into final.mp4 during Step D")
     parser.add_argument("--skip-media-api", action="store_true", help="Skip MEDIA_TOOL_CMD / HF_TOKEN APIs in Step D")
     parser.add_argument("--skip-align", action="store_true", help="Skip faster-whisper alignment in Step B")
-    parser.add_argument("--offline", action="store_true", help="Force deterministic offline mode in Step C")
-    parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Visual style (default: craft_paper)")
-    parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="2D animation backend: blender (Grease Pencil), unreal (Paper2D) (default: blender)")
-    parser.add_argument("--niche-pack", default=None, help="Niche pack ID (daily_life_comedy, finance_satire, history_roasts, tech_comedy)")
-    parser.add_argument("--lang", default="en", choices=["en", "hi", "hinglish"], help="Language code: en, hi, hinglish (default: en)")
+    parser.add_argument("--offline", action="store_true", help="Force deterministic offline mode in Step C/D")
+    parser.add_argument("--style", default="craft_paper", choices=["craft_paper", "photorealistic"], help="Legacy visual style")
+    parser.add_argument("--style-profile", default=None, help=f"Style profile override (default from pack/config: {default_profile})")
+    parser.add_argument("--model", default="blender", choices=["blender", "unreal"], help="Legacy 2D animation backend")
+    parser.add_argument("--niche-pack", default=default_pack, help="Niche pack ID (mechanics_of_everything, fable_twist_50s, daily_life_comedy, finance_satire, history_roasts, tech_comedy)")
+    parser.add_argument("--lang", default=str(cfg.get("defaultLanguage") or "en"), choices=["en", "hi", "hinglish"], help="Language code")
     parser.add_argument("--tts-backend", default="auto", choices=["auto", "kokoro", "edge"], help="TTS backend (default: auto)")
     parser.add_argument("--render-engine", default="auto", choices=["auto", "blender_gp", "remotion_4angle"], help="Rico Hybrid engine (default: auto)")
-    parser.add_argument("--skip-trend-swarm", action="store_true", help="Skip YouTube trend swarm scan and use queue topic directly")
+    parser.add_argument("--skip-trend-swarm", action="store_true", help="Skip YouTube trend swarm scan and use queue/bank topic directly")
     args = parser.parse_args()
+
+    import shutil
+    node_bin = shutil.which("node")
+    if not node_bin:
+        print("Node.js ('node') not found on PATH. Run `python3 scripts/doctor.py` for setup help.", file=sys.stderr)
+        return 1
+
+    style_profile = args.style_profile
+    if not style_profile:
+        if args.niche_pack == "mechanics_of_everything":
+            style_profile = "mechanism_motion"
+        elif args.niche_pack == "fable_twist_50s":
+            style_profile = "fable_3d_diorama"
+        else:
+            style_profile = default_profile if args.niche_pack == default_pack else ""
 
     # Step 0a: Auto-discover all installed & newly added skills (.agents/skills -> .cache/skills_manifest.json)
     try:
@@ -181,7 +208,7 @@ def main() -> int:
         print(f"Skill registry scan warning (exit {exc.returncode}); continuing.", file=sys.stderr)
 
     # Step 0b: YouTube Trend Scanning Swarm — learn dynamic styles from viral docs
-    if not args.skip_trend_swarm:
+    if not args.skip_trend_swarm and args.niche_pack not in ("mechanics_of_everything", "fable_twist_50s"):
         swarm_cmd = [
             sys.executable,
             str(REPO_ROOT / "scripts" / "youtube_trend_swarm.py"),
@@ -189,19 +216,19 @@ def main() -> int:
         if args.category:
             swarm_cmd.extend(["--category", args.category])
         try:
-            swarm_out = run_step("Step 0b (scripts/youtube_trend_swarm.py)", swarm_cmd)
+            run_step("Step 0b (scripts/youtube_trend_swarm.py)", swarm_cmd)
         except subprocess.CalledProcessError as exc:
             print(f"Trend swarm scan failed (exit {exc.returncode}); continuing with queue topic.", file=sys.stderr)
-    else:
-        swarm_out = ""
 
     # Step A: Draft & Verify
     t0 = time.time()
-    step_a_cmd = ["node", str(REPO_ROOT / "scripts" / "step_a_draft_verify.mjs")]
+    step_a_cmd = [node_bin, str(REPO_ROOT / "scripts" / "step_a_draft_verify.mjs")]
     if args.video_id:
         step_a_cmd.extend(["--video-id", args.video_id])
     if args.niche_pack:
         step_a_cmd.extend(["--niche-pack", args.niche_pack])
+    if style_profile:
+        step_a_cmd.extend(["--style-profile", style_profile])
     if args.lang:
         step_a_cmd.extend(["--lang", args.lang])
     if args.category:
@@ -214,6 +241,8 @@ def main() -> int:
         step_a_cmd.extend(["--duration", str(args.duration)])
     if args.aspect:
         step_a_cmd.extend(["--aspect", args.aspect])
+    if args.offline:
+        step_a_cmd.append("--offline")
 
     try:
         step_a_out = run_step("Step A (scripts/step_a_draft_verify.mjs)", step_a_cmd)
@@ -255,7 +284,7 @@ def main() -> int:
         print(f"Step B exited with code {exc.returncode}", file=sys.stderr)
         return exc.returncode
 
-    # Step C: Multi-Angle Shot Planning + Skill Plan + Cutaway Routing
+    # Step C: Multi-angle Shot Planning + Skill Plan
     step_c_cmd = [
         sys.executable,
         str(REPO_ROOT / "scripts" / "step_c_shots.py"),
@@ -266,6 +295,8 @@ def main() -> int:
     ]
     if args.niche_pack:
         step_c_cmd.extend(["--niche-pack", args.niche_pack])
+    if style_profile:
+        step_c_cmd.extend(["--style-profile", style_profile])
     if args.offline:
         step_c_cmd.append("--offline")
 
@@ -275,20 +306,21 @@ def main() -> int:
         print(f"Step C failed with exit code {exc.returncode}", file=sys.stderr)
         return exc.returncode
 
-    # Step C.5: Deterministic 120 Hz Rapier2D Physics Bake
-    physics_cmd = [
-        "node",
-        str(REPO_ROOT / "scripts" / "physics_bake.mjs"),
-        "--video-id", video_id,
-        "--aspect", args.aspect,
-        "--fps", "24",
-    ]
-    if args.niche_pack:
-        physics_cmd.extend(["--niche-pack", args.niche_pack])
-    try:
-        run_step("Step C.5 (scripts/physics_bake.mjs)", physics_cmd)
-    except subprocess.CalledProcessError as exc:
-        print(f"Step C.5 physics bake warning (exit {exc.returncode}); continuing with analytical fallback.", file=sys.stderr)
+    # Step C.5: Deterministic 120 Hz Rapier2D Physics Bake (skipped automatically for mechanism pack)
+    if args.niche_pack != "mechanics_of_everything":
+        physics_cmd = [
+            node_bin,
+            str(REPO_ROOT / "scripts" / "physics_bake.mjs"),
+            "--video-id", video_id,
+            "--aspect", args.aspect,
+            "--fps", "24",
+        ]
+        if args.niche_pack:
+            physics_cmd.extend(["--niche-pack", args.niche_pack])
+        try:
+            run_step("Step C.5 (scripts/physics_bake.mjs)", physics_cmd)
+        except subprocess.CalledProcessError as exc:
+            print(f"Step C.5 physics bake warning (exit {exc.returncode}); continuing with analytical fallback.", file=sys.stderr)
 
     # Step D: Render, Grade, Captions, Thumbnail & Automated QC
     step_d_cmd = [
@@ -303,6 +335,8 @@ def main() -> int:
         step_d_cmd.append("--offline")
     if args.niche_pack:
         step_d_cmd.extend(["--niche-pack", args.niche_pack])
+    if style_profile:
+        step_d_cmd.extend(["--style-profile", style_profile])
     if args.burn_captions:
         step_d_cmd.append("--burn-captions")
     if args.skip_media_api:
@@ -314,18 +348,23 @@ def main() -> int:
         print(f"Step D failed with exit code {exc.returncode}", file=sys.stderr)
         return exc.returncode
 
-    # Step E: Assemble with transitions & beat sync using VideoEditor
-    step_e_cmd = [
-        sys.executable,
-        str(REPO_ROOT / "scripts" / "step_e_assemble.py"),
-        "--video-id", video_id,
-        "--aspect", args.aspect,
-    ]
-    try:
-        run_step("Step E (scripts/step_e_assemble.py)", step_e_cmd)
-    except subprocess.CalledProcessError as exc:
-        print(f"Step E failed with exit code {exc.returncode}", file=sys.stderr)
-        return exc.returncode
+    # Step E: Only run legacy VideoEditor assembly for packs that did not already assemble final.mp4
+    qc_path = REPO_ROOT / "renders" / video_id / "qc_report.json"
+    qc_data = json.loads(qc_path.read_text(encoding="utf-8")) if qc_path.is_file() else {}
+    backend = str(qc_data.get("renderer_backend") or "")
+    self_assembled = backend in ("remotion_mechanism", "blender_fable_diorama", "rico_25d_puppet", "blender_gp_3d2d")
+    if not self_assembled:
+        step_e_cmd = [
+            sys.executable,
+            str(REPO_ROOT / "scripts" / "step_e_assemble.py"),
+            "--video-id", video_id,
+            "--aspect", args.aspect,
+        ]
+        try:
+            run_step("Step E (scripts/step_e_assemble.py)", step_e_cmd)
+        except subprocess.CalledProcessError as exc:
+            print(f"Step E failed with exit code {exc.returncode}", file=sys.stderr)
+            return exc.returncode
 
     print_human_approval_summary(video_id, args.aspect)
     return 0

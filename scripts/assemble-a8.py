@@ -34,13 +34,13 @@ def main() -> int:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     concat_txt = out_path.with_suffix(".concat.txt")
     concat_txt.write_text(
-        "\n".join(f"file '{c}'" for c in clips) + "\n",
+        "\n".join(f"file '{Path(c).resolve().as_posix().replace(chr(39), chr(39) + chr(92) + chr(39) + chr(39))}'" for c in clips) + "\n",
         encoding="utf-8",
     )
 
     vf_parts = [f"scale={args.width}:{args.height}:force_original_aspect_ratio=increase,crop={args.width}:{args.height},fps=30"]
     if args.srt and Path(args.srt).exists():
-        srt_escaped = str(Path(args.srt).resolve()).replace(":", "\\:").replace("'", "\\'")
+        srt_escaped = Path(args.srt).resolve().as_posix().replace(":", "\\:").replace("'", "\\'")
         vf_parts.append(
             f"subtitles='{srt_escaped}':force_style='FontName=DejaVu Sans,FontSize=20,PrimaryColour=&H00FFFFFF,OutlineColour=&H00161616,Outline=2,MarginV=28'"
         )

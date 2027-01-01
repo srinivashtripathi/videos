@@ -14,8 +14,9 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG_PATH = path.join(ROOT, 'channel-config.json');
 const NICHES_PATH = path.join(ROOT, 'niches', 'top-niches.json');
 const QUEUE_PATH = path.join(ROOT, 'topics', 'queue.json');

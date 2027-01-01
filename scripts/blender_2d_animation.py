@@ -107,7 +107,7 @@ class Blender2DAnimator:
             output_path = Path(tempfile.gettempdir()) / "blender_output.mp4"
             if not output_path.exists():
                 # Try common output locations
-                for candidate in [out_mp4, Path("blender_output.mp4"), Path("/tmp/blender_output.mp4")]:
+                for candidate in [out_mp4, Path("blender_output.mp4"), Path(tempfile.gettempdir()) / "blender_output.mp4"]:
                     if candidate.exists():
                         output_path = candidate
                         break

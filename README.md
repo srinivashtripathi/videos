@@ -196,64 +196,90 @@ Additional installed packs available for other styles and experiments: 57 `expla
 
 ---
 
-## 7. Local Setup & Usage
+## 7. Cross-Machine Setup & Usage (Linux, macOS, Windows)
+
+### Check Your Machine First
+```bash
+python3 scripts/doctor.py --pack mechanics_of_everything
+```
+`doctor.py` checks Python packages, Node/Remotion `node_modules`, FFmpeg (`libx264`, `aac`, `rubberband`, `subtitles`), Kokoro v1.0 model files, Rhubarb Lip Sync, optional Blender/Xvfb (only needed for `fable_twist_50s`), disk space, and prints exact install commands for your OS.
 
 ### Install Dependencies
 ```bash
-# System packages (Ubuntu/Debian)
-sudo apt-get update && sudo apt-get install -y ffmpeg
+# 1. System packages:
+# Ubuntu / Debian:
+sudo apt-get update && sudo apt-get install -y ffmpeg xvfb libgl1-mesa-dri libegl1 libxi6 libxrender1 fonts-noto-core
+# macOS (Homebrew):
+brew install node@22 python@3.12 ffmpeg
+# Windows (Winget):
+winget install OpenJS.NodeJS.LTS Python.Python.3.12 Gyan.FFmpeg
 
-# Python packages
-python3 -m pip install kokoro-onnx soundfile faster-whisper numpy pillow \
-  huggingface_hub pyyaml google-api-python-client google-auth
+# 2. Python packages (shared with GitHub Actions via requirements.txt)
+python3 -m pip install -r requirements.txt
 
-# Remotion renderer dependencies
+# 3. Remotion renderer dependencies
 npm install --prefix scripts/remotion_explainer
 
-# Download Kokoro v1.0 TTS weights
+# 4. Download Kokoro v1.0 TTS weights (~/.cache/kokoro-onnx/)
 mkdir -p "$HOME/.cache/kokoro-onnx"
 curl -fL -o "$HOME/.cache/kokoro-onnx/kokoro-v1.0.onnx" \
   https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
 curl -fL -o "$HOME/.cache/kokoro-onnx/voices-v1.0.bin" \
   https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+# 5. Optional: OS-matched Rhubarb Lip Sync v1.14.0 (Linux, macOS, or Windows)
+python3 scripts/lipsync_rhubarb.py --install
+
+# 6. Optional: Blender (only required for fable_twist_50s or legacy Blender GP pack)
+# Ubuntu: sudo apt-get install -y blender | macOS: brew install --cask blender | Windows: winget install BlenderFoundation.Blender
 ```
 
-### Run the Mechanism Pipeline Manually (Steps A → D)
+> **Cross-OS runtime overrides:** Set `REMOTION_GL=swangle|angle|swiftshader` (defaults to `swangle` on Linux, `angle` on macOS/Windows), `REMOTION_CONCURRENCY=<n>` (defaults to `min(4, cpu_count)`), `REMOTION_CHROME_PATH=/path/to/chrome`, or `KOKORO_MODEL_PATH` / `KOKORO_VOICES_PATH`.
+
+### Run the Full Pipeline (Recommended)
 ```bash
-# Step A: Draft & verify script (picks the next unused mechanism from the bank; --topic / --category optional)
-node scripts/step_a_draft_verify.mjs --niche-pack mechanics_of_everything --style-profile mechanism_motion --duration 55
+# Runs Step 0 -> Step A -> Step B -> Step C -> (Step C.5 if needed) -> Step D using channel-config.json defaults:
+python3 scripts/run_pipeline.py --niche-pack mechanics_of_everything --offline
+
+# Or run another pack:
+python3 scripts/run_pipeline.py --niche-pack fable_twist_50s --duration 50 --offline
+python3 scripts/run_pipeline.py --niche-pack daily_life_comedy --lang hinglish --offline
+```
+
+### Run Steps Manually (Steps A → D)
+```bash
+# Step A: Draft & verify teardown script (picks next unused mechanism from the bank; --topic / --category optional)
+node scripts/step_a_draft_verify.mjs --niche-pack mechanics_of_everything --style-profile mechanism_motion --duration 95
 
 # Step B: Synthesize Kokoro voiceover & faster-whisper word timestamps
 python3 scripts/step_b_voiceover.py --video-id <video_id> --niche-pack mechanics_of_everything --voice am_michael
 
-# Step C: Build the 5-role mechanism shot plan (hook / parts / motion / section / payoff)
+# Step C: Build the teardown mechanism shot plan (hook / disassemble / part_focus×N / reassemble / section / payoff)
 python3 scripts/step_c_shots.py --video-id <video_id> --niche-pack mechanics_of_everything --style-profile mechanism_motion --aspect 9:16
 
-# Step C.5 is a no-op for this pack (writes empty physics tracks)
+# Step C.5 is a no-op for mechanics_of_everything (writes empty physics tracks)
 node scripts/physics_bake.mjs --video-id <video_id> --niche-pack mechanics_of_everything
 
 # Step D: Render every scene with the Remotion mechanism engine, grade, captions, music + SFX, -14 LUFS, QC
 python3 scripts/step_d_render_qc.py --video-id <video_id> --niche-pack mechanics_of_everything --style-profile mechanism_motion --aspect 9:16
 
-# Legacy comedy pack example
-node scripts/step_a_draft_verify.mjs --niche-pack daily_life_comedy --category morning_chaos --scenes 6 --duration 90
-
 # Optional: Publish after QC passes (requires YouTube OAuth env vars)
 python3 scripts/upload-youtube.py --metadata-json renders/<video_id>/metadata.json --privacy public
 ```
 
-> Add `--skip-media-api` to Step D or `--offline` to Step C to run fully deterministically without calling external APIs. When editing files under `scripts/remotion_explainer/src/`, clear the cached webpack bundle with `rm -rf /tmp/remotion_explainer_bundle` before re-rendering.
+> Add `--skip-media-api` to Step D or `--offline` to Step C to run fully deterministically without calling external APIs. `render_scene.mjs` caches its webpack bundle in your OS temp directory (`os.tmpdir()/remotion_explainer_bundle`) and invalidates it automatically whenever `src/` or `package.json` changes.
 
-### Preview a Single Remotion Comedy Scene
+### Preview a Single Remotion Scene
 ```bash
 node scripts/remotion_explainer/render_scene.mjs \
   --shot-json /path/to/scene_spec.json \
-  --out-mp4 /tmp/preview.mp4
+  --out-mp4 ./preview.mp4
 ```
 
 ### Verify Pipeline Checks
 ```bash
-python3 -m py_compile scripts/comedy_director.py scripts/step_c_shots.py scripts/step_d_render_qc.py scripts/growth_seo.py
+python3 scripts/doctor.py
+python3 -m py_compile scripts/platform_utils.py scripts/doctor.py scripts/mechanism_pipeline.py scripts/step_c_shots.py scripts/step_d_render_qc.py scripts/growth_seo.py scripts/run_pipeline.py
 node --check scripts/step_a_draft_verify.mjs scripts/scan-youtube-viral.mjs scripts/remotion_explainer/render_scene.mjs
 ```
 

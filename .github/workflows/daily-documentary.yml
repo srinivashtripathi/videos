@@ -140,7 +140,7 @@ jobs:
           if [ "$PACK" = "fable_twist_50s" ]; then
             sudo apt-get install -y blender
           fi
-          python3 -m pip install -q kokoro-onnx edge-tts soundfile faster-whisper numpy scipy pillow huggingface_hub pyyaml google-api-python-client google-auth
+          python3 -m pip install -q -r requirements.txt
           python3 -m pip install -q pedalboard || echo "pedalboard skipped; scipy reverb fallback active"
           npm install --prefix scripts/remotion_explainer --no-audit --no-fund
           npm rebuild --prefix scripts/remotion_explainer esbuild || true

@@ -2012,7 +2012,7 @@ def assemble_final_mp4(
         cut_times.append(cum_t)
 
     wav_concat = tmp_dir / "wav_concat.txt"
-    wav_concat.write_text("\n".join(f"file '{p.resolve()}'" for p in locked_wavs) + "\n", encoding="utf-8")
+    wav_concat.write_text("\n".join(f"file '{p.resolve().as_posix().replace(chr(39), chr(39) + chr(92) + chr(39) + chr(39))}'" for p in locked_wavs) + "\n", encoding="utf-8")
     voice_wav = tmp_dir / "voiceover_concat.wav"
     subprocess.run(
         ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(wav_concat), "-c:a", "pcm_s16le", str(voice_wav)],
@@ -2060,7 +2060,7 @@ def assemble_final_mp4(
     )
 
     vid_concat = tmp_dir / "vid_concat.txt"
-    vid_concat.write_text("\n".join(f"file '{p.resolve()}'" for p in graded_clips) + "\n", encoding="utf-8")
+    vid_concat.write_text("\n".join(f"file '{p.resolve().as_posix().replace(chr(39), chr(39) + chr(92) + chr(39) + chr(39))}'" for p in graded_clips) + "\n", encoding="utf-8")
     final_mp4 = renders_dir / "final.mp4"
 
     if burn_captions and captions_srt.exists() and captions_srt.stat().st_size > 0:
@@ -2460,7 +2460,7 @@ def main() -> int:
         if backend is None:
             remotion_script = REPO_ROOT / "scripts" / "remotion_explainer" / "render_scene.mjs"
             remotion_modules = REPO_ROOT / "scripts" / "remotion_explainer" / "node_modules"
-            node_bin = subprocess.run(["which", "node"], capture_output=True, text=True).stdout.strip()
+            node_bin = shutil.which("node") or ""
             if node_bin and remotion_script.exists() and remotion_modules.exists():
                 remotion_spec_path = raw_dir / f"{scene_id}.remotion.json"
                 arch_map = {
@@ -2584,7 +2584,7 @@ def main() -> int:
                         )
                     print(f"[Step D] Remotion WebGL failed for {scene_id} (rc={proc.returncode}): {proc.stderr[-600:]}", file=sys.stderr)
         if backend is None:
-            blender_bin = subprocess.run(["which", "blender"], capture_output=True, text=True).stdout.strip()
+            blender_bin = shutil.which("blender") or ""
             blender_script = REPO_ROOT / "scripts" / "blender_explainer.py"
             if blender_bin and blender_script.exists():
                 shot_spec_path = raw_dir / f"{scene_id}.blender.json"

@@ -506,14 +506,12 @@ def _render_with_blender_gp(
     work_dir: Path,
     aspect: str,
 ) -> tuple[Path, dict[str, Any], float]:
-    """Invoke headless CPU-only Blender Grease Pencil 3D-to-2D engine via xvfb-run + Mesa."""
-    import os
-    import shutil
+    """Invoke headless CPU-only Blender Grease Pencil 3D-to-2D engine (cross-platform)."""
+    from platform_utils import find_blender_prefix
 
-    blender_bin = shutil.which("blender")
-    xvfb_bin = shutil.which("xvfb-run")
-    if not blender_bin or not xvfb_bin:
-        raise RuntimeError("blender or xvfb-run not available on PATH")
+    blender_prefix, env, blender_status = find_blender_prefix()
+    if not blender_prefix:
+        raise RuntimeError(f"blender not available on PATH (status={blender_status})")
 
     raw_mp4 = raw_dir / "rico_blender_raw.mp4"
     meta_out = raw_dir / "render_meta.json"
@@ -526,11 +524,9 @@ def _render_with_blender_gp(
         cfg_doc.get("diegetic_watermark") or cfg_doc.get("channel_handle") or cfg_doc.get("handle") or "@sri1994-x5r"
     )
 
-    env = os.environ.copy()
-    env["LIBGL_ALWAYS_SOFTWARE"] = "1"
     lipsync_json = REPO_ROOT / "audio" / video_id / "lipsync_tracks.json"
     cmd = [
-        xvfb_bin, "-a", blender_bin, "-b", "--python-exit-code", "1", "--python", str(gp_script), "--",
+        *blender_prefix, "-b", "--python-exit-code", "1", "--python", str(gp_script), "--",
         "--shot-json", str(shots_json),
         "--cast-json", str(cast_json),
         "--physics-track", str(physics_track_path),
@@ -645,8 +641,10 @@ def _render_with_remotion_4angle(
         graded_clips.append(graded_mp4)
         clip_durations.append(locked_dur_s)
 
+    from platform_utils import write_ffmpeg_concat_file
+
     concat_list = work_dir / "clips.txt"
-    concat_list.write_text("\n".join(f"file '{p.resolve()}'" for p in graded_clips) + "\n", encoding="utf-8")
+    write_ffmpeg_concat_file(concat_list, graded_clips)
     stitched_video = work_dir / "stitched_video.mp4"
     _run_cmd(
         ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list), "-c", "copy", str(stitched_video)],
@@ -690,8 +688,9 @@ def run_rico_25d_pipeline(
     target_w, target_h = (1920, 1080) if aspect == "16:9" else (1080, 1920)
     final_mp4 = renders_dir / "final.mp4"
 
-    # Decide primary engine
-    has_blender = bool(shutil.which("blender") and shutil.which("xvfb-run"))
+    # Decide primary engine (cross-platform: xvfb-run only required on headless Linux)
+    from platform_utils import has_usable_blender
+    has_blender = has_usable_blender()
     if render_engine == "remotion_4angle":
         attempts = ["remotion_4angle"]
     elif render_engine == "blender_gp":

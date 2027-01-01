@@ -506,9 +506,11 @@ def main() -> int:
         list_path = Path(td) / "frames.txt"
         lines = []
         for p in pngs:
-            lines.append(f"file '{p.resolve()}'")
+            safe_p = p.resolve().as_posix().replace("'", "'\\''")
+            lines.append(f"file '{safe_p}'")
             lines.append(f"duration {frame_dur:.6f}")
-        lines.append(f"file '{pngs[-1].resolve()}'")
+        safe_last = pngs[-1].resolve().as_posix().replace("'", "'\\''")
+        lines.append(f"file '{safe_last}'")
         list_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
         subprocess.run(

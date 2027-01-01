@@ -206,9 +206,10 @@ class VideoEditor:
         """Simple concat fallback without transitions."""
         output_path = Path(output_path)
         concat_file = output_path.parent / "concat_list.txt"
-        with open(concat_file, "w") as f:
+        with open(concat_file, "w", encoding="utf-8") as f:
             for clip in self.clips:
-                f.write(f"file '{clip['path']}'\n")
+                safe_p = Path(clip['path']).resolve().as_posix().replace("'", "'\\''")
+                f.write(f"file '{safe_p}'\n")
 
         cmd = [
             "ffmpeg", "-y",

@@ -157,12 +157,12 @@ def run_fable_3d_diorama_pipeline(
     make_sign_texture(str(script_doc.get("ironic_ending_sign") or "MILLBROOK"), sign_tex_path, watermark="@sri1994-x5r")
 
     # 3. Render Millbrook 3D miniature diorama in safe CPU chunks (avoids Mesa LLVMpipe JIT segfault on long runs!)
-    blender_bin = shutil.which("blender")
-    xvfb_bin = shutil.which("xvfb-run")
-    if not blender_bin or not xvfb_bin:
-        raise RuntimeError("blender or xvfb-run required for fable_3d_diorama rendering")
-    env = os.environ.copy()
-    env["LIBGL_ALWAYS_SOFTWARE"] = "1"
+    from platform_utils import find_blender_prefix, write_ffmpeg_concat_file
+    blender_prefix, env, blender_status = find_blender_prefix()
+    if not blender_prefix:
+        raise RuntimeError(f"blender required for fable_3d_diorama rendering (status={blender_status})")
+    if blender_status == "ok_no_xvfb":
+        print("[fable_step_d] xvfb-run not found on headless Linux; attempting direct Blender launch")
     ts_doc_pre = json.loads(ts_path.read_text(encoding="utf-8"))
     total_dur_pre = float(ts_doc_pre.get("total_duration_sec") or 46.0)
     fps = 24
@@ -180,7 +180,7 @@ def run_fable_3d_diorama_pipeline(
             chunk_idx += 1
             _run(
                 [
-                    xvfb_bin, "-a", blender_bin, "-b", "--python-exit-code", "1",
+                    *blender_prefix, "-b", "--python-exit-code", "1",
                     "--python", str(REPO_ROOT / "scripts" / "blender_fable_director.py"), "--",
                     "--shots-json", str(shots_path),
                     "--script-json", str(script_path),
@@ -208,12 +208,7 @@ def run_fable_3d_diorama_pipeline(
             raise RuntimeError("Millbrook chunked Blender render produced zero PNG frames!")
         frame_dur = frame_step / float(fps)
         list_path = frames_dir / "frames.txt"
-        lines = []
-        for p in pngs:
-            lines.append(f"file '{p.resolve()}'")
-            lines.append(f"duration {frame_dur:.6f}")
-        lines.append(f"file '{pngs[-1].resolve()}'")
-        list_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        write_ffmpeg_concat_file(list_path, pngs, durations=[frame_dur] * len(pngs))
         _run(
             [
                 "ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(list_path),

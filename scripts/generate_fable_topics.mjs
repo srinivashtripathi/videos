@@ -8,8 +8,9 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const SCRIPT_DIR = path.dirname(new URL(import.meta.url).pathname);
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(SCRIPT_DIR, '..');
 const BANK_PATH = path.join(REPO_ROOT, 'niches', 'packs', 'physics_fable_bank.json');
 const USED_PATH = path.join(REPO_ROOT, '.cache', 'used_physics_principles.json');

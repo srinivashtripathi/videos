@@ -162,7 +162,7 @@ def main() -> int:
 
     # Concatenate voiceover
     wav_concat = renders / "wav_concat.txt"
-    wav_concat.write_text("\n".join(f"file '{p}'" for p in wav_list) + "\n", encoding="utf-8")
+    wav_concat.write_text("\n".join(f"file '{Path(p).resolve().as_posix().replace(chr(39), chr(39) + chr(92) + chr(39) + chr(39))}'" for p in wav_list) + "\n", encoding="utf-8")
     voiceover_wav = renders / "voiceover.wav"
     subprocess.run(
         ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(wav_concat), "-c:a", "pcm_s16le", str(voiceover_wav)],
@@ -187,9 +187,9 @@ def main() -> int:
 
     # Concatenate video clips & burn captions
     vid_concat = renders / "vid_concat.txt"
-    vid_concat.write_text("\n".join(f"file '{p}'" for p in clip_list) + "\n", encoding="utf-8")
+    vid_concat.write_text("\n".join(f"file '{Path(p).resolve().as_posix().replace(chr(39), chr(39) + chr(92) + chr(39) + chr(39))}'" for p in clip_list) + "\n", encoding="utf-8")
     final_mp4 = renders / "final-a8.mp4"
-    srt_escaped = str(voiceover_srt).replace(":", "\\:").replace("'", "\\'")
+    srt_escaped = voiceover_srt.resolve().as_posix().replace(":", "\\:").replace("'", "\\'")
     subprocess.run(
         [
             "ffmpeg", "-y",

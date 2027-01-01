@@ -20,9 +20,10 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 
-const SCRIPT_DIR = path.dirname(new URL(import.meta.url).pathname);
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(SCRIPT_DIR, '..');
 const requireFromRemotion = createRequire(path.join(SCRIPT_DIR, 'remotion_explainer', 'package.json'));
 const RAPIER = requireFromRemotion('@dimforge/rapier2d-compat');

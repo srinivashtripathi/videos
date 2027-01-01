@@ -28,10 +28,26 @@ from typing import Any
 import numpy as np
 import soundfile as sf
 
+import sys
+
 RHUBARB_VERSION = "1.14.0"
+
+
+def _rhubarb_archive_name() -> str:
+    if sys.platform == "darwin":
+        return f"Rhubarb-Lip-Sync-{RHUBARB_VERSION}-macOS.zip"
+    if sys.platform == "win32":
+        return f"Rhubarb-Lip-Sync-{RHUBARB_VERSION}-Windows.zip"
+    return f"Rhubarb-Lip-Sync-{RHUBARB_VERSION}-Linux.zip"
+
+
+def _rhubarb_exe_name() -> str:
+    return "rhubarb.exe" if sys.platform == "win32" else "rhubarb"
+
+
 RHUBARB_ZIP_URL = (
     f"https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/"
-    f"v{RHUBARB_VERSION}/Rhubarb-Lip-Sync-{RHUBARB_VERSION}-Linux.zip"
+    f"v{RHUBARB_VERSION}/{_rhubarb_archive_name()}"
 )
 RHUBARB_CACHE_DIR = Path.home() / ".cache" / "rhubarb"
 VIDEO_FPS = 24
@@ -63,19 +79,20 @@ CHAR_TO_SHAPE: dict[str, str] = {
 
 
 def find_rhubarb_binary() -> Path | None:
-    """Locate rhubarb executable in PATH or ~/.cache/rhubarb/."""
-    in_path = shutil.which("rhubarb")
+    """Locate rhubarb executable in PATH or ~/.cache/rhubarb/ on Linux, macOS, or Windows."""
+    exe_name = _rhubarb_exe_name()
+    in_path = shutil.which("rhubarb") or shutil.which(exe_name)
     if in_path:
         return Path(in_path)
     if RHUBARB_CACHE_DIR.exists():
-        for cand in sorted(RHUBARB_CACHE_DIR.rglob("rhubarb")):
+        for cand in sorted(RHUBARB_CACHE_DIR.rglob(exe_name)):
             if cand.is_file() and "res" not in cand.parts:
                 return cand
     return None
 
 
 def ensure_rhubarb_binary(auto_download: bool = True) -> Path | None:
-    """Return cached Rhubarb binary, downloading v1.14.0 Linux zip if allowed and missing."""
+    """Return cached Rhubarb binary, downloading the OS-matching v1.14.0 zip if allowed and missing."""
     existing = find_rhubarb_binary()
     if existing is not None:
         return existing
@@ -83,7 +100,7 @@ def ensure_rhubarb_binary(auto_download: bool = True) -> Path | None:
         return None
     try:
         RHUBARB_CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        zip_path = RHUBARB_CACHE_DIR / f"Rhubarb-Lip-Sync-{RHUBARB_VERSION}-Linux.zip"
+        zip_path = RHUBARB_CACHE_DIR / _rhubarb_archive_name()
         if not zip_path.exists() or zip_path.stat().st_size < 1_000_000:
             req = urllib.request.Request(RHUBARB_ZIP_URL, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=60) as resp:
@@ -92,8 +109,9 @@ def ensure_rhubarb_binary(auto_download: bool = True) -> Path | None:
             zf.extractall(RHUBARB_CACHE_DIR)
         binary = find_rhubarb_binary()
         if binary is not None:
-            mode = binary.stat().st_mode
-            binary.chmod(mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
+            if sys.platform != "win32":
+                mode = binary.stat().st_mode
+                binary.chmod(mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
             return binary
     except Exception:
         pass

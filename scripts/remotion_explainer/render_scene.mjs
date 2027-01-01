@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { bundle } from '@remotion/bundler';
 import { ensureBrowser, renderMedia, selectComposition } from '@remotion/renderer';
 
@@ -54,13 +56,13 @@ function loadOptionalJson(inlineVal, pathVal) {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const scriptDir = path.dirname(new URL(import.meta.url).pathname);
+  const scriptDir = path.dirname(fileURLToPath(import.meta.url));
   const repoRoot = path.resolve(scriptDir, '..', '..');
   const shotPath = path.resolve(args['shot-json']);
   const outMp4 = path.resolve(args['out-mp4']);
   const shot = JSON.parse(fs.readFileSync(shotPath, 'utf8'));
 
-  const bundleDir = path.resolve('/tmp/remotion_explainer_bundle');
+  const bundleDir = path.join(os.tmpdir(), 'remotion_explainer_bundle');
   const fpFile = path.join(bundleDir, '.src_fingerprint');
   const curFp = computeBundleFingerprint(scriptDir);
   const cachedFp = fs.existsSync(fpFile) ? fs.readFileSync(fpFile, 'utf8').trim() : '';
@@ -131,7 +133,8 @@ async function main() {
     ? 'mechanism_motion'
     : String(shot.style_profile || shot.comedy_blueprint?.style_profile || channelCfg.style_profile || 'rico_authentic_25d');
   const isRico25d = Boolean(shot.comedy_blueprint?.beats?.length) && (styleProfile === 'rico_authentic_25d' || shot.renderer_backend === 'rico_25d_puppet');
-  const glMode = process.env.REMOTION_GL || 'swangle';
+  const glMode = process.env.REMOTION_GL || (process.platform === 'linux' ? 'swangle' : 'angle');
+  const concurrency = Math.max(1, Number(process.env.REMOTION_CONCURRENCY || 0) || Math.min(4, Math.max(1, os.cpus().length)));
 
   const inputProps = {
     sceneId: shot.scene_id || 'scene_1',
@@ -193,7 +196,7 @@ async function main() {
     inputProps,
     browserExecutable,
     chromiumOptions: { gl: glMode },
-    concurrency: 2,
+    concurrency,
   });
 
   const reportedBackend = isMechanism

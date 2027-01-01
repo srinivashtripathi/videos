@@ -276,7 +276,8 @@ def run_mechanism_pipeline(
         graded_mp4 = graded_dir / f"{scene_id}.mp4"
         meta_out = raw_dir / f"{scene_id}.remotion_meta.json"
         env = os.environ.copy()
-        env.setdefault("REMOTION_GL", "swangle")
+        from platform_utils import default_remotion_gl
+        env.setdefault("REMOTION_GL", default_remotion_gl())
         _run(
             ["node", str(remotion_script), "--shot-json", str(spec_path), "--out-mp4", str(raw_mp4), "--meta-out", str(meta_out)],
             f"render_mechanism_{scene_id}",
