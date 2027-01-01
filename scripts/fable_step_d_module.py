@@ -166,9 +166,10 @@ def run_fable_3d_diorama_pipeline(
     ts_doc_pre = json.loads(ts_path.read_text(encoding="utf-8"))
     total_dur_pre = float(ts_doc_pre.get("total_duration_sec") or 46.0)
     fps = 24
-    frame_step = 4
+    frame_step = 2  # Smooth 12fps animation on 2s (2x smoother than choppy 6fps!)
     total_frames_pre = max(24, int(math.ceil(total_dur_pre * fps)))
-    chunk_span = 320  # <= 80 PNGs per Blender process -> 100% LLVMpipe-safe
+    chunk_span = 160  # <= 80 PNGs per Blender process -> 100% LLVMpipe-safe
+    lipsync_path = REPO_ROOT / "audio" / video_id / "lipsync_tracks.json"
 
     with tempfile.TemporaryDirectory(prefix="millbrook_chunks_") as ctd:
         frames_dir = Path(ctd)
@@ -184,6 +185,7 @@ def run_fable_3d_diorama_pipeline(
                     "--shots-json", str(shots_path),
                     "--script-json", str(script_path),
                     "--timestamps-json", str(ts_path),
+                    "--lipsync-json", str(lipsync_path),
                     "--tex-dir", str(tex_dir),
                     "--sign-tex", str(sign_tex_path),
                     "--out-mp4", str(diorama_mp4),

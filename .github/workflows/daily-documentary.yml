@@ -7,11 +7,12 @@ on:
   workflow_dispatch:
     inputs:
       niche_pack:
-        description: "Pluggable niche pack (daily_life_comedy, finance_satire, history_roasts, tech_comedy)"
+        description: "Pluggable niche pack (fable_twist_50s default, daily_life_comedy, finance_satire, history_roasts, tech_comedy)"
         required: false
-        default: "daily_life_comedy"
+        default: "fable_twist_50s"
         type: choice
         options:
+          - "fable_twist_50s"
           - "daily_life_comedy"
           - "finance_satire"
           - "history_roasts"
@@ -55,13 +56,13 @@ on:
           - "9:16"
           - "16:9"
       scenes:
-        description: "Target scene count (default 4 for 16-28s Rico 2.5D Shorts)"
+        description: "Target scene count (default 5 for ~50s Millbrook physics fables)"
         required: false
-        default: "4"
+        default: "5"
       duration:
-        description: "Target duration in seconds (default 22 for 16-28s Rico 2.5D Shorts)"
+        description: "Target duration in seconds (default 50 for Millbrook physics fables)"
         required: false
-        default: "22"
+        default: "50"
       voice:
         description: "Kokoro TTS voice ID"
         required: false
@@ -178,9 +179,12 @@ jobs:
         env:
           QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
         run: |
-          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
           ARGS=(--niche-pack "$PACK" --lang "$LANG")
+          if [ "$PACK" = "fable_twist_50s" ]; then
+            ARGS+=(--style-profile fable_3d_diorama)
+          fi
           if [ -n "${{ github.event.inputs.video_id }}" ]; then
             ARGS+=(--video-id "${{ github.event.inputs.video_id }}")
           fi
@@ -193,7 +197,7 @@ jobs:
           if [ -n "${{ github.event.inputs.scenes }}" ]; then
             ARGS+=(--scenes "${{ github.event.inputs.scenes }}")
           fi
-          DUR="${{ github.event.inputs.duration || '22' }}"
+          DUR="${{ github.event.inputs.duration || '50' }}"
           ARGS+=(--duration "$DUR")
 
           OUT=$(node scripts/step_a_draft_verify.mjs "${ARGS[@]}")
@@ -210,7 +214,7 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           VOICE="${{ github.event.inputs.voice || 'am_michael' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
           TTS_BACKEND="${{ github.event.inputs.tts_backend || 'auto' }}"
           ARGS=(--video-id "$VID" --voice "$VOICE" --niche-pack "$PACK" --lang "$LANG" --tts-backend "$TTS_BACKEND")
@@ -226,16 +230,20 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
-          python3 scripts/step_c_shots.py --video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT"
+          CARGS=(--video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT")
+          if [ "$PACK" = "fable_twist_50s" ]; then
+            CARGS+=(--style-profile fable_3d_diorama)
+          fi
+          python3 scripts/step_c_shots.py "${CARGS[@]}"
 
       - name: "Step C.5: 120 Hz Rapier2D deterministic physics bake (scripts/physics_bake.mjs)"
         id: step_c5
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
           node scripts/physics_bake.mjs --video-id "$VID" --niche-pack "$PACK" --aspect "$ASPECT" --fps 24
 
       - name: "Step D: Hybrid render (Blender GP / 4-Angle Remotion), soundboard, Visual Critic & QC"
@@ -246,10 +254,13 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'daily_life_comedy' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
           ENGINE="${{ github.event.inputs.render_engine || 'auto' }}"
           ARGS=(--video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT" --render-engine "$ENGINE")
+          if [ "$PACK" = "fable_twist_50s" ]; then
+            ARGS+=(--style-profile fable_3d_diorama)
+          fi
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
             ARGS+=(--burn-captions)
           fi
@@ -327,10 +338,11 @@ jobs:
           VID="${{ steps.step_a.outputs.video_id }}"
           git add -f topics/queue.json || true
           git add -f .cache/skills_usage_history.json || true
-          git add "scripts/${VID}.json" "shots/${VID}/shots.json" "shots/${VID}/skill_plan.json" "shots/${VID}/physics_events.json" "audio/${VID}/timestamps.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
+          git add -f .cache/used_physics_principles.json 2>/dev/null || true
+          git add "scripts/${VID}.json" "shots/${VID}/shots.json" "shots/${VID}/skill_plan.json" "shots/${VID}/physics_events.json" "audio/${VID}/timestamps.json" "audio/${VID}/lipsync_tracks.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
           git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
           git add episodes/viral-radar-*.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "chore: rico 2d stickman comedy run (${VID})"
+          git diff --cached --quiet || git commit -m "chore: automated video run (${VID})"
           git pull --rebase --autostash -X ours origin main || true
           git push
 
@@ -343,7 +355,7 @@ jobs:
           import json, os, pathlib
           vid = os.environ["VID"]
           meta_path = pathlib.Path(f"renders/{vid}/metadata.json")
-          print("## Rico 2D Stickman Comedy Shorts Summary\n")
+          print("## Automated Video Pipeline Summary\n")
           print(f"- **Video ID:** `{vid}`")
           print(f"- **Run ID:** `${{ github.run_id }}`")
           if meta_path.exists():

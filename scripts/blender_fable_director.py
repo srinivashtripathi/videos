@@ -11,6 +11,7 @@ encodes crisp Lanczos-upscaled 1080x1920 H.264 video (ZERO EEVEE, ZERO GPU neede
 from __future__ import annotations
 
 import argparse
+import bisect
 import json
 import math
 import subprocess
@@ -29,6 +30,55 @@ if str(SCRIPT_DIR) not in sys.path:
 from blender_town_world import build_millbrook_world  # noqa: E402
 
 
+RHUBARB_MOUTH_MAP: dict[str, tuple[float, float]] = {
+    "X": (0.92, 0.16),
+    "A": (0.95, 0.14),
+    "B": (1.08, 0.42),
+    "C": (1.04, 0.68),
+    "D": (1.12, 0.96),
+    "E": (0.76, 0.62),
+    "F": (0.54, 0.48),
+    "G": (0.96, 0.34),
+    "H": (0.92, 0.66),
+}
+
+
+def _load_lipsync_lookup(lipsync_json: str) -> tuple[list[int], list[str]] | None:
+    if not lipsync_json:
+        return None
+    p = Path(lipsync_json)
+    if not p.is_file():
+        return None
+    try:
+        doc = json.loads(p.read_text(encoding="utf-8"))
+        chars = doc.get("characters") or {}
+        track = chars.get("narrator_roast") or next(iter(chars.values()), None)
+        if not track:
+            return None
+        sorted_cues = sorted(track, key=lambda c: int(c.get("frame", 0)))
+        frames = [int(c.get("frame", 0)) for c in sorted_cues]
+        shapes = [str(c.get("shape", "X")).upper() for c in sorted_cues]
+        return frames, shapes
+    except Exception:
+        return None
+
+
+def _lookup_mouth_shape(
+    lipsync: tuple[list[int], list[str]] | None,
+    frame: int,
+) -> tuple[float, float] | None:
+    if not lipsync:
+        return None
+    frames, shapes = lipsync
+    if not frames:
+        return None
+    # lipsync_tracks.json is 0-indexed while Blender frames start at 1
+    idx = bisect.bisect_right(frames, max(0, frame - 1)) - 1
+    if idx < 0:
+        return RHUBARB_MOUTH_MAP["X"]
+    return RHUBARB_MOUTH_MAP.get(shapes[idx], RHUBARB_MOUTH_MAP["B"])
+
+
 def _parse_args() -> argparse.Namespace:
     argv = sys.argv
     if "--" in argv:
@@ -39,13 +89,14 @@ def _parse_args() -> argparse.Namespace:
     p.add_argument("--shots-json", required=True)
     p.add_argument("--script-json", required=True)
     p.add_argument("--timestamps-json", required=True)
+    p.add_argument("--lipsync-json", default="")
     p.add_argument("--tex-dir", default="")
     p.add_argument("--sign-tex", default="")
     p.add_argument("--out-mp4", required=True)
     p.add_argument("--meta-out", required=True)
     p.add_argument("--aspect", default="9:16")
     p.add_argument("--fps", type=int, default=24)
-    p.add_argument("--frame-step", type=int, default=4)
+    p.add_argument("--frame-step", type=int, default=2)
     p.add_argument("--frame-start", type=int, default=0)
     p.add_argument("--frame-end", type=int, default=0)
     p.add_argument("--out-frames-dir", default="")
@@ -58,11 +109,13 @@ def _aim_camera(cam_obj: bpy.types.Object, target: tuple[float, float, float]) -
     cam_obj.rotation_euler = rot_quat.to_euler()
 
 
-def _set_constant(obj: bpy.types.Object) -> None:
+def _set_constant(obj: bpy.types.Object, data_path_filter: str = "") -> None:
     ad = getattr(obj, "animation_data", None)
     if not ad or not ad.action:
         return
     for fc in ad.action.fcurves:
+        if data_path_filter and fc.data_path != data_path_filter:
+            continue
         for kp in fc.keyframe_points:
             kp.interpolation = "CONSTANT"
 
@@ -74,41 +127,98 @@ def _animate_char(
     mode: str,
     phase: float,
     talking: bool,
+    lipsync: tuple[list[int], list[str]] | None = None,
+    blink_offset: int = 0,
+    base_z: float = 0.0,
 ) -> None:
+    root = char["root"]
     head = char["head"]
     arm_l = char["arm_l"]
     arm_r = char["arm_r"]
     mouth = char["mouth"]
     brow_l = char["brow_l"]
     brow_r = char["brow_r"]
+    eye_l = char.get("eye_l")
+    eye_r = char.get("eye_r")
+    pupil_l = char.get("pupil_l")
+    pupil_r = char.get("pupil_r")
 
-    nod = 0.08 * math.sin(phase * 2.2) if talking else 0.02 * math.sin(phase)
-    head.rotation_euler = Euler((nod, 0.0, 0.08 * math.sin(phase * 0.9)))
+    # Subtle breathing bob so characters never feel frozen
+    breath_amp = 0.022 if talking else 0.014
+    root.location.z = base_z + breath_amp * math.sin(phase * 0.92)
+
+    # Smooth speech-driven head nod & slight inquisitive yaw sway
+    if talking:
+        nod = 0.11 * math.sin(phase * 2.15) + 0.04 * math.sin(phase * 4.3)
+        yaw = 0.12 * math.sin(phase * 0.85)
+        tilt = 0.05 * math.sin(phase * 1.15)
+    else:
+        nod = 0.03 * math.sin(phase * 0.8)
+        yaw = 0.06 * math.sin(phase * 0.55)
+        tilt = 0.02 * math.sin(phase * 0.45)
+    head.rotation_euler = Euler((nod, tilt, yaw))
+
     if mode == "mock_laugh":
-        arm_l.rotation_euler = Euler((math.radians(-65 + 14 * math.sin(phase * 4)), 0.0, math.radians(-18)))
-        arm_r.rotation_euler = Euler((math.radians(-55 - 14 * math.sin(phase * 4)), 0.0, math.radians(18)))
+        arm_l.rotation_euler = Euler((math.radians(-68 + 18 * math.sin(phase * 3.4)), 0.0, math.radians(-18)))
+        arm_r.rotation_euler = Euler((math.radians(-58 - 18 * math.sin(phase * 3.4)), 0.0, math.radians(18)))
         brow_l.rotation_euler = Euler((0.0, math.radians(-14), 0.0))
         brow_r.rotation_euler = Euler((0.0, math.radians(14), 0.0))
+        brow_l.location.z = 0.215
+        brow_r.location.z = 0.215
     elif mode == "shock_defeat":
-        arm_l.rotation_euler = Euler((math.radians(-125), 0.0, math.radians(-12)))
-        arm_r.rotation_euler = Euler((math.radians(-125), 0.0, math.radians(12)))
-        brow_l.location.z = 0.245
-        brow_r.location.z = 0.245
+        tremble = 3.0 * math.sin(phase * 5.2)
+        arm_l.rotation_euler = Euler((math.radians(-122 + tremble), 0.0, math.radians(-14)))
+        arm_r.rotation_euler = Euler((math.radians(-122 - tremble), 0.0, math.radians(14)))
+        brow_l.rotation_euler = Euler((0.0, math.radians(10), 0.0))
+        brow_r.rotation_euler = Euler((0.0, math.radians(-10), 0.0))
+        brow_l.location.z = 0.25
+        brow_r.location.z = 0.25
     elif mode == "present_calm":
-        arm_l.rotation_euler = Euler((math.radians(-30 + 10 * math.sin(phase * 2)), 0.0, 0.0))
-        arm_r.rotation_euler = Euler((math.radians(-78 + 8 * math.sin(phase * 2)), 0.0, math.radians(-12)))
-        brow_l.location.z = 0.21
-        brow_r.location.z = 0.21
+        arm_l.rotation_euler = Euler((math.radians(-30 + 12 * math.sin(phase * 1.85)), 0.0, math.radians(-6)))
+        arm_r.rotation_euler = Euler((math.radians(-78 + 12 * math.sin(phase * 1.85 + 0.8)), 0.0, math.radians(-14)))
+        brow_l.rotation_euler = Euler((0.0, 0.0, 0.0))
+        brow_r.rotation_euler = Euler((0.0, 0.0, 0.0))
+        brow_l.location.z = 0.21 + (0.014 * math.sin(phase * 1.7) if talking else 0.0)
+        brow_r.location.z = 0.21 + (0.014 * math.sin(phase * 1.7) if talking else 0.0)
     else:
-        arm_l.rotation_euler = Euler((math.radians(-12 + 8 * math.sin(phase)), 0.0, 0.0))
-        arm_r.rotation_euler = Euler((math.radians(-12 - 8 * math.sin(phase)), 0.0, 0.0))
+        arm_l.rotation_euler = Euler((math.radians(-14 + 9 * math.sin(phase * 0.9)), 0.0, 0.0))
+        arm_r.rotation_euler = Euler((math.radians(-14 - 9 * math.sin(phase * 0.9)), 0.0, 0.0))
+        brow_l.rotation_euler = Euler((0.0, 0.0, 0.0))
+        brow_r.rotation_euler = Euler((0.0, 0.0, 0.0))
         brow_l.location.z = 0.21
         brow_r.location.z = 0.21
 
-    open_z = 0.85 if (talking and int(frame // 3) % 2 == 0) else (0.55 if mode == "shock_defeat" else 0.28)
-    mouth.scale = (0.95, 0.4, open_z)
+    # Periodic natural 3-frame eye blink (offset per character so they never blink in lockstep)
+    blink_cycle = (frame + blink_offset) % 76
+    is_blink = blink_cycle in (0, 1, 2) and mode != "shock_defeat"
+    eye_sz = 0.12 if is_blink else (1.16 if mode == "shock_defeat" else 1.0)
+    pupil_sz = 0.08 if is_blink else 1.0
+    if eye_l is not None and eye_r is not None:
+        eye_l.scale = (1.0, 1.0, eye_sz)
+        eye_r.scale = (1.0, 1.0, eye_sz)
+        eye_l.keyframe_insert(data_path="scale", frame=frame)
+        eye_r.keyframe_insert(data_path="scale", frame=frame)
+    if pupil_l is not None and pupil_r is not None:
+        pupil_l.scale = (1.0, 1.0, pupil_sz)
+        pupil_r.scale = (1.0, 1.0, pupil_sz)
+        pupil_l.keyframe_insert(data_path="scale", frame=frame)
+        pupil_r.keyframe_insert(data_path="scale", frame=frame)
+
+    # Frame-accurate Rhubarb lip-sync mouth shapes
+    rhubarb_dims = _lookup_mouth_shape(lipsync, frame) if talking else None
+    if rhubarb_dims is not None:
+        mx, mz = rhubarb_dims
+    elif talking:
+        mx = 0.92 + 0.14 * math.sin(phase * 2.8)
+        mz = 0.30 + 0.55 * abs(math.sin(phase * 3.1))
+    elif mode == "shock_defeat":
+        mx, mz = (0.86, 0.62)
+    else:
+        mx, mz = (0.92, 0.18)
+    mouth.scale = (mx, 0.4, mz)
 
     for obj, path in (
+        (root, "location"),
         (head, "rotation_euler"),
         (arm_l, "rotation_euler"),
         (arm_r, "rotation_euler"),
@@ -204,9 +314,14 @@ def main() -> int:
     hero = world["hero_props"]
     mara = world["mara"]
     brant = world["brant"]
+    mara_base_z = float(mara["root"].location.z)
+    brant_base_z = float(brant["root"].location.z)
+    lipsync = _load_lipsync_lookup(args.lipsync_json)
+    if lipsync:
+        print(f"Loaded {len(lipsync[0])} Rhubarb lip-sync cues from {args.lipsync_json}")
 
     for idx, (f0, f1, sc) in enumerate(ranges):
-        # Multi-angle camera plan for high retention!
+        # Multi-angle camera plan for high retention (every shot has live subtle motion!)
         if idx == 0:
             # Wide establishing push-in across Millbrook cottages, stalls & wool-wrapped ice
             cam_obj.location = (0.0, -7.8, 3.35)
@@ -220,13 +335,17 @@ def main() -> int:
             cam_obj.keyframe_insert(data_path="location", frame=f1)
             cam_obj.keyframe_insert(data_path="rotation_euler", frame=f1)
         elif idx == 1:
-            # Rival mockery close-up OTS (centers Brant + his bare ice block cleanly!)
+            # Rival mockery close-up OTS with gentle push-in (centers Brant + his bare ice block cleanly!)
             cam_obj.location = (1.15, -4.95, 1.56)
             cam_data.lens = 28.0
             _aim_camera(cam_obj, (1.12, -0.25, 0.96))
             cam_obj.keyframe_insert(data_path="location", frame=f0)
             cam_obj.keyframe_insert(data_path="rotation_euler", frame=f0)
             cam_data.keyframe_insert(data_path="lens", frame=f0)
+            cam_obj.location = (0.98, -4.45, 1.48)
+            _aim_camera(cam_obj, (1.10, -0.20, 0.98))
+            cam_obj.keyframe_insert(data_path="location", frame=f1)
+            cam_obj.keyframe_insert(data_path="rotation_euler", frame=f1)
         elif idx == 2:
             # Time-passing wide side sweep (showing rival ice melting!)
             cam_obj.location = (3.6, -5.2, 2.55)
@@ -240,13 +359,17 @@ def main() -> int:
             cam_obj.keyframe_insert(data_path="location", frame=f1)
             cam_obj.keyframe_insert(data_path="rotation_euler", frame=f1)
         elif idx == 3:
-            # Dramatic low-angle reveal (wool blanket lifted off gleaming ice!)
+            # Dramatic low-angle reveal with slow creeping push (wool blanket lifted off gleaming ice!)
             cam_obj.location = (-0.55, -4.3, 1.28)
             cam_data.lens = 32.0
             _aim_camera(cam_obj, (-0.85, 0.15, 1.22))
             cam_obj.keyframe_insert(data_path="location", frame=f0)
             cam_obj.keyframe_insert(data_path="rotation_euler", frame=f0)
             cam_data.keyframe_insert(data_path="lens", frame=f0)
+            cam_obj.location = (-0.72, -3.75, 1.22)
+            _aim_camera(cam_obj, (-0.90, 0.18, 1.24))
+            cam_obj.keyframe_insert(data_path="location", frame=f1)
+            cam_obj.keyframe_insert(data_path="rotation_euler", frame=f1)
         else:
             # Ironic ending signboard reveal + pull-back
             cam_obj.location = (-0.15, -4.1, 2.02)
@@ -307,11 +430,21 @@ def main() -> int:
             hero["wool_wrap"].keyframe_insert(data_path="location", frame=ff)
             hero["brant_ice"].keyframe_insert(data_path="scale", frame=ff)
             hero["brant_puddle"].keyframe_insert(data_path="hide_render", frame=ff)
-            _animate_char(mara, ff, mode=m_mode, phase=phase, talking=(idx in (0, 3, 4)))
-            _animate_char(brant, ff, mode=b_mode, phase=phase + 1.2, talking=(idx == 1))
+            _animate_char(
+                mara, ff, mode=m_mode, phase=phase,
+                talking=(idx in (0, 3, 4)), lipsync=lipsync,
+                blink_offset=18, base_z=mara_base_z,
+            )
+            _animate_char(
+                brant, ff, mode=b_mode, phase=phase + 1.2,
+                talking=(idx == 1), lipsync=lipsync,
+                blink_offset=49, base_z=brant_base_z,
+            )
 
     for sk in ("sign_post", "sign_frame", "sign_face", "brant_puddle"):
         _set_constant(hero[sk])
+    _set_constant(mara["mouth"], "scale")
+    _set_constant(brant["mouth"], "scale")
     _set_constant(cam_data)
 
     out_mp4 = Path(args.out_mp4)

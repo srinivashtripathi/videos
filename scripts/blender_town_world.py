@@ -336,8 +336,8 @@ def build_story_character(
     _p(add_sphere(f"{name}_Hair", 0.26, (0.0, 0.05, 0.18), (1.04, 1.0, 0.64), mat_hair, col), head_piv)
     eye_l = _p(add_sphere(f"{name}_EyeL", 0.068, (-0.085, -0.21, 0.10), (1.0, 0.5, 1.12), mat_eye, col), head_piv)
     eye_r = _p(add_sphere(f"{name}_EyeR", 0.068, (0.085, -0.21, 0.10), (1.0, 0.5, 1.12), mat_eye, col), head_piv)
-    _p(add_sphere(f"{name}_PupilL", 0.024, (-0.085, -0.245, 0.10), (1.0, 0.6, 1.0), mat_ink, col), head_piv)
-    _p(add_sphere(f"{name}_PupilR", 0.024, (0.085, -0.245, 0.10), (1.0, 0.6, 1.0), mat_ink, col), head_piv)
+    pupil_l = _p(add_sphere(f"{name}_PupilL", 0.024, (-0.085, -0.245, 0.10), (1.0, 0.6, 1.0), mat_ink, col), head_piv)
+    pupil_r = _p(add_sphere(f"{name}_PupilR", 0.024, (0.085, -0.245, 0.10), (1.0, 0.6, 1.0), mat_ink, col), head_piv)
     brow_l = _p(add_box(f"{name}_BrowL", (0.12, 0.028, 0.028), (-0.085, -0.23, 0.21), mat_ink, col), head_piv)
     brow_r = _p(add_box(f"{name}_BrowR", (0.12, 0.028, 0.028), (0.085, -0.23, 0.21), mat_ink, col), head_piv)
     mouth = _p(add_sphere(f"{name}_Mouth", 0.058, (0.0, -0.228, -0.05), (0.95, 0.4, 0.35), mat_mouth, col), head_piv)
@@ -349,6 +349,8 @@ def build_story_character(
         "arm_r": arm_r_piv,
         "eye_l": eye_l,
         "eye_r": eye_r,
+        "pupil_l": pupil_l,
+        "pupil_r": pupil_r,
         "brow_l": brow_l,
         "brow_r": brow_r,
         "mouth": mouth,

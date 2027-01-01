@@ -1636,8 +1636,24 @@ function buildNichePackSeedDraft(pack, { topic, category, numScenes, durationSec
 
 async function runPhysicsFableStepA(args, config, pack) {
   const bankPath = path.join(ROOT, 'niches', 'packs', 'physics_fable_bank.json');
+  const usedPath = path.join(ROOT, '.cache', 'used_physics_principles.json');
   const bankDoc = loadJson(bankPath, { fables: [] });
   const fables = Array.isArray(bankDoc.fables) ? bankDoc.fables : [];
+  const rotationOrder = Array.isArray(bankDoc.rotation_order) && bankDoc.rotation_order.length
+    ? bankDoc.rotation_order
+    : ['thermodynamics', 'fluids', 'mechanics', 'optics_waves', 'materials_inertia'];
+  const usedDoc = loadJson(usedPath, { last_domain: '', used_ids: [], used_principles: [], history: [] });
+  const usedIds = new Set(usedDoc.used_ids || []);
+  // Also treat any fable already present in scripts/*.json (excluding verify_*) as used
+  for (const fname of (fs.existsSync(SCRIPTS_DIR) ? fs.readdirSync(SCRIPTS_DIR) : [])) {
+    if (!fname.endsWith('.json') || fname.startsWith('verify_') || fname.startsWith('smoke_')) continue;
+    usedIds.add(fname.replace(/\.json$/i, ''));
+    try {
+      const sd = loadJson(path.join(SCRIPTS_DIR, fname), {});
+      if (sd?.topic_id) usedIds.add(String(sd.topic_id).trim());
+    } catch {}
+  }
+
   const topicId = String(args['topic-id'] || '').trim();
   const categoryArg = String(args.category || '').trim();
   let chosen = null;
@@ -1649,7 +1665,18 @@ async function runPhysicsFableStepA(args, config, pack) {
     chosen = fables.find((f) => f.title.toLowerCase() === low || f.title.toLowerCase().includes(low)) || null;
   }
   if (!chosen) {
-    chosen = (categoryArg ? fables.find((f) => f.domain === categoryArg) : null) || fables[0];
+    const lastIdx = rotationOrder.indexOf(String(usedDoc.last_domain || ''));
+    const orderedDomains = categoryArg && rotationOrder.includes(categoryArg)
+      ? [categoryArg, ...rotationOrder.filter((d) => d !== categoryArg)]
+      : Array.from({ length: rotationOrder.length }, (_, i) => rotationOrder[(lastIdx + 1 + i) % rotationOrder.length]);
+    for (const dom of orderedDomains) {
+      const cand = fables.find((f) => f.domain === dom && !usedIds.has(f.id));
+      if (cand) {
+        chosen = cand;
+        break;
+      }
+    }
+    if (!chosen) chosen = (categoryArg ? fables.find((f) => f.domain === categoryArg) : null) || fables[0];
   }
   if (!chosen) {
     throw new Error('No physics fable found in niches/packs/physics_fable_bank.json');
@@ -1855,6 +1882,28 @@ async function runPhysicsFableStepA(args, config, pack) {
   };
   saveJson(metaPath, metaPayload);
 
+  if (!videoId.startsWith('verify_') && !videoId.startsWith('smoke_')) {
+    const nextUsedIds = [...new Set([...(usedDoc.used_ids || []), chosen.id])];
+    const nextPrinciples = [...new Set([...(usedDoc.used_principles || []), chosen.real_principle])];
+    saveJson(usedPath, {
+      last_domain: chosen.domain,
+      used_ids: nextUsedIds,
+      used_principles: nextPrinciples,
+      history: [
+        ...(usedDoc.history || []).slice(-60),
+        { id: chosen.id, domain: chosen.domain, title: chosen.title, video_id: videoId, used_at: createdAt },
+      ],
+    });
+    const queueDoc = loadJson(QUEUE_PATH, { topics: [] });
+    if (Array.isArray(queueDoc.topics)) {
+      const qi = queueDoc.topics.findIndex((t) => t.topic_id === chosen.id || t.video_id === chosen.id || t.video_id === videoId);
+      if (qi >= 0) {
+        queueDoc.topics[qi] = { ...queueDoc.topics[qi], status: 'script_verified', updated_at: createdAt };
+        saveJson(QUEUE_PATH, queueDoc);
+      }
+    }
+  }
+
   console.log(JSON.stringify({
     video_id: videoId,
     topic_id: chosen.id,
@@ -1932,9 +1981,22 @@ async function main() {
     category = category || String(catalogForMeta.category || 'daily_struggles');
   }
   if (!selectedQueueEntry && !topic) {
-    const firstSeed = (pack.seed_topics || []).find((s) => !category || s.category === category) || (pack.seed_topics || [])[0];
+    const existingTopics = new Set();
+    if (fs.existsSync(SCRIPTS_DIR)) {
+      for (const fname of fs.readdirSync(SCRIPTS_DIR)) {
+        if (!fname.endsWith('.json') || fname.startsWith('verify_') || fname.startsWith('smoke_')) continue;
+        try {
+          const sd = loadJson(path.join(SCRIPTS_DIR, fname), {});
+          if (sd?.topic) existingTopics.add(String(sd.topic).trim().toLowerCase());
+        } catch {}
+      }
+    }
+    const candidates = (pack.seed_topics || []).filter((s) => !category || s.category === category);
+    const pool = candidates.length > 0 ? candidates : (pack.seed_topics || []);
+    const getTitle = (s) => (lang === 'hi' ? (s.title_hi || s.title_en) : lang === 'hinglish' ? (s.title_hinglish || s.title_en) : s.title_en);
+    const firstSeed = pool.find((s) => !existingTopics.has(String(getTitle(s) || '').trim().toLowerCase())) || pool[0];
     if (firstSeed) {
-      topic = lang === 'hi' ? (firstSeed.title_hi || firstSeed.title_en) : lang === 'hinglish' ? (firstSeed.title_hinglish || firstSeed.title_en) : firstSeed.title_en;
+      topic = getTitle(firstSeed);
       category = category || firstSeed.category || packCategories[0] || 'morning_chaos';
     } else {
       console.error('No queued topic found in topics/queue.json and no --topic provided.');
