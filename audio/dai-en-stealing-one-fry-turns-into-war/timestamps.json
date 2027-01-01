@@ -19,379 +19,257 @@
   "word_time_base": "scene_relative",
   "alignment_skipped": false,
   "prosody_path": "audio/dai-en-stealing-one-fry-turns-into-war/prosody.json",
-  "pause_windows": [
-    {
-      "scene_id": "scene_1",
-      "start_s": 1.98,
-      "end_s": 2.28,
-      "dur_s": 0.3
-    }
-  ],
-  "total_duration_sec": 17.885,
+  "pause_windows": [],
+  "total_duration_sec": 10.484,
   "scenes": [
     {
       "scene_id": "scene_1",
       "scene_number": 1,
       "lang": "en",
       "tts_backend": "kokoro",
-      "speaker": "lead",
+      "speaker": "sam_sarcastic",
       "speaker_id": "sam_sarcastic",
-      "listener_id": "",
+      "listener_id": "maya_spouse",
       "voice": "blend(am_fenrir:0.45+am_michael:0.55)",
       "wav_path": "audio/dai-en-stealing-one-fry-turns-into-war/scene_1.wav",
       "start_sec": 0.0,
-      "end_sec": 3.058,
-      "duration_sec": 3.058,
-      "narration": "One fry. That's all I'm taking from your tray.",
-      "inline_cues": [
-        {
-          "cue_type": "ACTION",
-          "value": "sneak_grab_across",
-          "char_offset": 0,
-          "pause_sec": 0.0,
-          "trigger_time_s": 0.0,
-          "trigger_frame": 0,
-          "global_time_s": 0.0,
-          "global_frame": 0
-        },
-        {
-          "cue_type": "MOOD",
-          "value": "smug",
-          "char_offset": 0,
-          "pause_sec": 0.0,
-          "trigger_time_s": 0.0,
-          "trigger_frame": 0,
-          "global_time_s": 0.0,
-          "global_frame": 0
-        },
-        {
-          "cue_type": "PAUSE",
-          "value": "0.30",
-          "char_offset": 47,
-          "pause_sec": 0.3,
-          "trigger_time_s": 1.98,
-          "trigger_frame": 48,
-          "global_time_s": 1.98,
-          "global_frame": 48
-        }
-      ],
+      "end_sec": 2.011,
+      "duration_sec": 2.011,
+      "narration": "Babe, you sure you don't want fries?",
+      "inline_cues": [],
       "visemes": [
         {
-          "viseme": "O",
+          "viseme": "MBP",
           "start": 0.0,
           "end": 0.02
         },
         {
-          "viseme": "L",
+          "viseme": "AI",
           "start": 0.0,
-          "end": 0.043
+          "end": 0.02
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.02,
+          "end": 0.055
         },
         {
           "viseme": "E",
-          "start": 0.043,
+          "start": 0.055,
           "end": 0.09
         },
         {
-          "viseme": "FV",
-          "start": 0.09,
-          "end": 0.19
-        },
-        {
-          "viseme": "L",
-          "start": 0.19,
-          "end": 0.29
-        },
-        {
           "viseme": "E",
-          "start": 0.29,
-          "end": 0.39
-        },
-        {
-          "viseme": "L",
-          "start": 0.73,
-          "end": 0.803
-        },
-        {
-          "viseme": "AI",
-          "start": 0.803,
-          "end": 0.877
-        },
-        {
-          "viseme": "L",
-          "start": 0.877,
-          "end": 0.95
-        },
-        {
-          "viseme": "AI",
-          "start": 0.95,
-          "end": 1.0
-        },
-        {
-          "viseme": "L",
-          "start": 1.0,
-          "end": 1.05
-        },
-        {
-          "viseme": "E",
-          "start": 1.05,
-          "end": 1.16
-        },
-        {
-          "viseme": "MBP",
-          "start": 1.16,
-          "end": 1.27
-        },
-        {
-          "viseme": "L",
-          "start": 1.27,
-          "end": 1.325
-        },
-        {
-          "viseme": "AI",
-          "start": 1.325,
-          "end": 1.38
-        },
-        {
-          "viseme": "E",
-          "start": 1.38,
-          "end": 1.435
-        },
-        {
-          "viseme": "L",
-          "start": 1.435,
-          "end": 1.49
-        },
-        {
-          "viseme": "FV",
-          "start": 1.49,
-          "end": 1.57
-        },
-        {
-          "viseme": "L",
-          "start": 1.57,
-          "end": 1.65
-        },
-        {
-          "viseme": "O",
-          "start": 1.65,
-          "end": 1.73
-        },
-        {
-          "viseme": "MBP",
-          "start": 1.73,
-          "end": 1.81
-        },
-        {
-          "viseme": "E",
-          "start": 1.81,
-          "end": 1.85
+          "start": 0.31,
+          "end": 0.34
         },
         {
           "viseme": "U",
-          "start": 1.85,
-          "end": 1.89
+          "start": 0.34,
+          "end": 0.37
+        },
+        {
+          "viseme": "U",
+          "start": 0.37,
+          "end": 0.43
         },
         {
           "viseme": "L",
-          "start": 1.89,
-          "end": 1.93
-        },
-        {
-          "viseme": "L",
-          "start": 1.93,
-          "end": 2.023
-        },
-        {
-          "viseme": "AI",
-          "start": 2.023,
-          "end": 2.117
+          "start": 0.43,
+          "end": 0.49
         },
         {
           "viseme": "E",
-          "start": 2.117,
-          "end": 2.21
+          "start": 0.49,
+          "end": 0.55
+        },
+        {
+          "viseme": "E",
+          "start": 0.55,
+          "end": 0.62
+        },
+        {
+          "viseme": "U",
+          "start": 0.62,
+          "end": 0.69
+        },
+        {
+          "viseme": "L",
+          "start": 0.69,
+          "end": 0.75
+        },
+        {
+          "viseme": "O",
+          "start": 0.75,
+          "end": 0.81
+        },
+        {
+          "viseme": "L",
+          "start": 0.81,
+          "end": 0.87
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.87,
+          "end": 0.91
+        },
+        {
+          "viseme": "AI",
+          "start": 0.91,
+          "end": 0.95
+        },
+        {
+          "viseme": "L",
+          "start": 0.95,
+          "end": 0.99
+        },
+        {
+          "viseme": "FV",
+          "start": 0.99,
+          "end": 1.083
+        },
+        {
+          "viseme": "L",
+          "start": 1.083,
+          "end": 1.177
+        },
+        {
+          "viseme": "E",
+          "start": 1.177,
+          "end": 1.27
         }
       ],
       "lipsync_engine": "rhubarb:1.14.0",
       "rhubarb_cues": [
         {
           "start": 0.0,
-          "end": 0.03,
-          "value": "X"
+          "end": 0.04,
+          "value": "A"
         },
         {
-          "start": 0.03,
-          "end": 0.13,
+          "start": 0.04,
+          "end": 0.16,
+          "value": "C"
+        },
+        {
+          "start": 0.16,
+          "end": 0.24,
+          "value": "A"
+        },
+        {
+          "start": 0.24,
+          "end": 0.66,
           "value": "F"
         },
         {
-          "start": 0.13,
-          "end": 0.2,
+          "start": 0.66,
+          "end": 0.73,
           "value": "B"
         },
         {
-          "start": 0.2,
-          "end": 0.34,
-          "value": "G"
-        },
-        {
-          "start": 0.34,
-          "end": 0.41,
-          "value": "B"
-        },
-        {
-          "start": 0.41,
-          "end": 0.55,
-          "value": "D"
-        },
-        {
-          "start": 0.55,
-          "end": 0.69,
-          "value": "B"
-        },
-        {
-          "start": 0.69,
-          "end": 0.81,
-          "value": "X"
-        },
-        {
-          "start": 0.81,
-          "end": 0.98,
-          "value": "B"
-        },
-        {
-          "start": 0.98,
-          "end": 1.12,
+          "start": 0.73,
+          "end": 0.87,
           "value": "E"
         },
         {
-          "start": 1.12,
-          "end": 1.26,
-          "value": "B"
-        },
-        {
-          "start": 1.26,
-          "end": 1.34,
-          "value": "A"
-        },
-        {
-          "start": 1.34,
-          "end": 1.41,
-          "value": "B"
-        },
-        {
-          "start": 1.41,
-          "end": 1.55,
-          "value": "C"
-        },
-        {
-          "start": 1.55,
-          "end": 1.83,
-          "value": "B"
-        },
-        {
-          "start": 1.83,
-          "end": 1.91,
-          "value": "A"
-        },
-        {
-          "start": 1.91,
-          "end": 1.97,
+          "start": 0.87,
+          "end": 1.01,
           "value": "F"
         },
         {
-          "start": 1.97,
-          "end": 2.24,
+          "start": 1.01,
+          "end": 1.08,
+          "value": "D"
+        },
+        {
+          "start": 1.08,
+          "end": 1.15,
           "value": "B"
         },
         {
-          "start": 2.24,
-          "end": 2.38,
-          "value": "C"
+          "start": 1.15,
+          "end": 1.22,
+          "value": "G"
         },
         {
-          "start": 2.38,
-          "end": 2.45,
+          "start": 1.22,
+          "end": 1.29,
           "value": "B"
         },
         {
-          "start": 2.45,
-          "end": 3.05,
+          "start": 1.29,
+          "end": 1.43,
+          "value": "D"
+        },
+        {
+          "start": 1.43,
+          "end": 1.71,
+          "value": "B"
+        },
+        {
+          "start": 1.71,
+          "end": 2.01,
           "value": "X"
         }
       ],
       "segments": [
         {
-          "text": "One fry, that's all I'm taking from your tray.",
+          "text": "Babe, you sure you don't want fries.",
           "start": 0.0,
-          "end": 2.26,
+          "end": 1.32,
           "global_start": 0.0,
-          "global_end": 2.26
+          "global_end": 1.32
         }
       ],
       "words": [
         {
-          "word": "One",
+          "word": "Babe,",
           "start": 0.0,
           "end": 0.14,
           "global_start": 0.0,
           "global_end": 0.14
         },
         {
-          "word": "fry,",
-          "start": 0.14,
-          "end": 0.44,
-          "global_start": 0.14,
-          "global_end": 0.44
+          "word": "you",
+          "start": 0.36,
+          "end": 0.42,
+          "global_start": 0.36,
+          "global_end": 0.42
         },
         {
-          "word": "that's",
-          "start": 0.78,
-          "end": 1.0,
-          "global_start": 0.78,
-          "global_end": 1.0
+          "word": "sure",
+          "start": 0.42,
+          "end": 0.6,
+          "global_start": 0.42,
+          "global_end": 0.6
         },
         {
-          "word": "all",
-          "start": 1.0,
-          "end": 1.1,
-          "global_start": 1.0,
-          "global_end": 1.1
+          "word": "you",
+          "start": 0.6,
+          "end": 0.74,
+          "global_start": 0.6,
+          "global_end": 0.74
         },
         {
-          "word": "I'm",
-          "start": 1.1,
+          "word": "don't",
+          "start": 0.74,
+          "end": 0.92,
+          "global_start": 0.74,
+          "global_end": 0.92
+        },
+        {
+          "word": "want",
+          "start": 0.92,
+          "end": 1.04,
+          "global_start": 0.92,
+          "global_end": 1.04
+        },
+        {
+          "word": "fries.",
+          "start": 1.04,
           "end": 1.32,
-          "global_start": 1.1,
+          "global_start": 1.04,
           "global_end": 1.32
-        },
-        {
-          "word": "taking",
-          "start": 1.32,
-          "end": 1.54,
-          "global_start": 1.32,
-          "global_end": 1.54
-        },
-        {
-          "word": "from",
-          "start": 1.54,
-          "end": 1.86,
-          "global_start": 1.54,
-          "global_end": 1.86
-        },
-        {
-          "word": "your",
-          "start": 1.86,
-          "end": 1.98,
-          "global_start": 1.86,
-          "global_end": 1.98
-        },
-        {
-          "word": "tray.",
-          "start": 1.98,
-          "end": 2.26,
-          "global_start": 1.98,
-          "global_end": 2.26
         }
       ]
     },
@@ -400,339 +278,247 @@
       "scene_number": 2,
       "lang": "en",
       "tts_backend": "kokoro",
-      "speaker": "buddy",
+      "speaker": "maya_spouse",
       "speaker_id": "maya_spouse",
-      "listener_id": "",
+      "listener_id": "sam_sarcastic",
       "voice": "blend(af_bella:0.60+af_sky:0.40)",
       "wav_path": "audio/dai-en-stealing-one-fry-turns-into-war/scene_2.wav",
-      "start_sec": 3.058,
-      "end_sec": 6.669,
-      "duration_sec": 3.611,
-      "narration": "That fry was salted, counted, and legally mine, Sam.",
-      "inline_cues": [
-        {
-          "cue_type": "MOOD",
-          "value": "deadpan",
-          "char_offset": 0,
-          "pause_sec": 0.0,
-          "trigger_time_s": 0.0,
-          "trigger_frame": 0,
-          "global_time_s": 3.058,
-          "global_frame": 73
-        }
-      ],
+      "start_sec": 2.011,
+      "end_sec": 4.001,
+      "duration_sec": 1.99,
+      "narration": "I'm totally full! Leave me out.",
+      "inline_cues": [],
       "visemes": [
         {
-          "viseme": "L",
-          "start": 0.0,
-          "end": 0.02
-        },
-        {
-          "viseme": "AI",
+          "viseme": "E",
           "start": 0.0,
           "end": 0.03
         },
         {
-          "viseme": "L",
+          "viseme": "MBP",
           "start": 0.03,
-          "end": 0.07
+          "end": 0.11
+        },
+        {
+          "viseme": "L",
+          "start": 0.11,
+          "end": 0.154
+        },
+        {
+          "viseme": "O",
+          "start": 0.154,
+          "end": 0.198
+        },
+        {
+          "viseme": "L",
+          "start": 0.198,
+          "end": 0.242
+        },
+        {
+          "viseme": "AI",
+          "start": 0.242,
+          "end": 0.286
+        },
+        {
+          "viseme": "L",
+          "start": 0.286,
+          "end": 0.33
         },
         {
           "viseme": "FV",
-          "start": 0.07,
-          "end": 0.13
-        },
-        {
-          "viseme": "L",
-          "start": 0.13,
-          "end": 0.19
-        },
-        {
-          "viseme": "E",
-          "start": 0.19,
-          "end": 0.25
-        },
-        {
-          "viseme": "WQ",
-          "start": 0.25,
-          "end": 0.37
-        },
-        {
-          "viseme": "AI",
-          "start": 0.37,
-          "end": 0.49
-        },
-        {
-          "viseme": "AI",
-          "start": 0.49,
-          "end": 0.605
-        },
-        {
-          "viseme": "L",
-          "start": 0.605,
-          "end": 0.72
-        },
-        {
-          "viseme": "E",
-          "start": 0.72,
-          "end": 0.835
-        },
-        {
-          "viseme": "L",
-          "start": 0.835,
-          "end": 0.95
+          "start": 0.33,
+          "end": 0.437
         },
         {
           "viseme": "U",
+          "start": 0.437,
+          "end": 0.543
+        },
+        {
+          "viseme": "L",
+          "start": 0.543,
+          "end": 0.65
+        },
+        {
+          "viseme": "L",
+          "start": 0.97,
+          "end": 1.005
+        },
+        {
+          "viseme": "E",
+          "start": 1.005,
+          "end": 1.04
+        },
+        {
+          "viseme": "FV",
+          "start": 1.04,
+          "end": 1.075
+        },
+        {
+          "viseme": "E",
+          "start": 1.075,
+          "end": 1.11
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.11,
+          "end": 1.19
+        },
+        {
+          "viseme": "E",
           "start": 1.19,
-          "end": 1.28
+          "end": 1.27
+        },
+        {
+          "viseme": "U",
+          "start": 1.27,
+          "end": 1.39
         },
         {
           "viseme": "L",
-          "start": 1.28,
-          "end": 1.37
-        },
-        {
-          "viseme": "E",
-          "start": 1.37,
-          "end": 1.46
-        },
-        {
-          "viseme": "L",
-          "start": 1.46,
-          "end": 1.55
-        },
-        {
-          "viseme": "AI",
-          "start": 1.91,
-          "end": 1.97
-        },
-        {
-          "viseme": "L",
-          "start": 1.97,
-          "end": 2.03
-        },
-        {
-          "viseme": "L",
-          "start": 2.03,
-          "end": 2.074
-        },
-        {
-          "viseme": "E",
-          "start": 2.074,
-          "end": 2.118
-        },
-        {
-          "viseme": "AI",
-          "start": 2.118,
-          "end": 2.162
-        },
-        {
-          "viseme": "L",
-          "start": 2.162,
-          "end": 2.206
-        },
-        {
-          "viseme": "E",
-          "start": 2.206,
-          "end": 2.25
-        },
-        {
-          "viseme": "MBP",
-          "start": 2.25,
-          "end": 2.34
-        },
-        {
-          "viseme": "E",
-          "start": 2.34,
-          "end": 2.43
-        },
-        {
-          "viseme": "L",
-          "start": 2.43,
-          "end": 2.52
-        },
-        {
-          "viseme": "E",
-          "start": 2.52,
-          "end": 2.61
-        },
-        {
-          "viseme": "AI",
-          "start": 2.99,
-          "end": 3.01
-        },
-        {
-          "viseme": "MBP",
-          "start": 3.01,
-          "end": 3.03
+          "start": 1.39,
+          "end": 1.51
         }
       ],
       "lipsync_engine": "rhubarb:1.14.0",
       "rhubarb_cues": [
         {
           "start": 0.0,
-          "end": 0.03,
+          "end": 0.01,
           "value": "X"
         },
         {
-          "start": 0.03,
-          "end": 0.14,
+          "start": 0.01,
+          "end": 0.07,
           "value": "B"
         },
         {
-          "start": 0.14,
-          "end": 0.28,
+          "start": 0.07,
+          "end": 0.13,
+          "value": "A"
+        },
+        {
+          "start": 0.13,
+          "end": 0.2,
+          "value": "B"
+        },
+        {
+          "start": 0.2,
+          "end": 0.26,
+          "value": "E"
+        },
+        {
+          "start": 0.26,
+          "end": 0.47,
+          "value": "B"
+        },
+        {
+          "start": 0.47,
+          "end": 0.61,
           "value": "G"
         },
         {
-          "start": 0.28,
-          "end": 0.42,
-          "value": "C"
+          "start": 0.61,
+          "end": 0.68,
+          "value": "F"
         },
         {
-          "start": 0.42,
-          "end": 0.7,
+          "start": 0.68,
+          "end": 0.89,
+          "value": "H"
+        },
+        {
+          "start": 0.89,
+          "end": 1.06,
+          "value": "X"
+        },
+        {
+          "start": 1.06,
+          "end": 1.15,
           "value": "B"
         },
         {
-          "start": 0.7,
-          "end": 0.77,
-          "value": "E"
+          "start": 1.15,
+          "end": 1.22,
+          "value": "G"
         },
         {
-          "start": 0.77,
-          "end": 1.23,
-          "value": "B"
-        },
-        {
-          "start": 1.23,
-          "end": 1.44,
-          "value": "C"
-        },
-        {
-          "start": 1.44,
-          "end": 1.51,
-          "value": "E"
-        },
-        {
-          "start": 1.51,
-          "end": 1.93,
-          "value": "B"
-        },
-        {
-          "start": 1.93,
-          "end": 2.0,
-          "value": "C"
-        },
-        {
-          "start": 2.0,
-          "end": 2.49,
-          "value": "B"
-        },
-        {
-          "start": 2.49,
-          "end": 2.59,
+          "start": 1.22,
+          "end": 1.3,
           "value": "A"
         },
         {
-          "start": 2.59,
-          "end": 2.69,
-          "value": "D"
-        },
-        {
-          "start": 2.69,
-          "end": 3.04,
+          "start": 1.3,
+          "end": 1.42,
           "value": "B"
         },
         {
-          "start": 3.04,
-          "end": 3.18,
+          "start": 1.42,
+          "end": 1.49,
           "value": "C"
         },
         {
-          "start": 3.18,
-          "end": 3.3,
-          "value": "A"
+          "start": 1.49,
+          "end": 1.7,
+          "value": "B"
         },
         {
-          "start": 3.3,
-          "end": 3.61,
+          "start": 1.7,
+          "end": 1.99,
           "value": "X"
         }
       ],
       "segments": [
         {
-          "text": "That fry was salted, counted, and legally mine, Sam.",
+          "text": "I'm totally full, leave me out.",
           "start": 0.0,
-          "end": 3.04,
-          "global_start": 3.058,
-          "global_end": 6.098
+          "end": 1.56,
+          "global_start": 2.011,
+          "global_end": 3.571
         }
       ],
       "words": [
         {
-          "word": "That",
+          "word": "I'm",
           "start": 0.0,
-          "end": 0.12,
-          "global_start": 3.058,
-          "global_end": 3.178
+          "end": 0.16,
+          "global_start": 2.011,
+          "global_end": 2.171
         },
         {
-          "word": "fry",
-          "start": 0.12,
-          "end": 0.3,
-          "global_start": 3.178,
-          "global_end": 3.358
+          "word": "totally",
+          "start": 0.16,
+          "end": 0.38,
+          "global_start": 2.171,
+          "global_end": 2.391
         },
         {
-          "word": "was",
-          "start": 0.3,
-          "end": 0.54,
-          "global_start": 3.358,
-          "global_end": 3.598
+          "word": "full,",
+          "start": 0.38,
+          "end": 0.7,
+          "global_start": 2.391,
+          "global_end": 2.711
         },
         {
-          "word": "salted,",
-          "start": 0.54,
-          "end": 1.0,
-          "global_start": 3.598,
-          "global_end": 4.058
+          "word": "leave",
+          "start": 1.02,
+          "end": 1.16,
+          "global_start": 3.031,
+          "global_end": 3.171
         },
         {
-          "word": "counted,",
-          "start": 1.24,
-          "end": 1.6,
-          "global_start": 4.298,
-          "global_end": 4.658
+          "word": "me",
+          "start": 1.16,
+          "end": 1.32,
+          "global_start": 3.171,
+          "global_end": 3.331
         },
         {
-          "word": "and",
-          "start": 1.96,
-          "end": 2.08,
-          "global_start": 5.018,
-          "global_end": 5.138
-        },
-        {
-          "word": "legally",
-          "start": 2.08,
-          "end": 2.3,
-          "global_start": 5.138,
-          "global_end": 5.358
-        },
-        {
-          "word": "mine,",
-          "start": 2.3,
-          "end": 2.66,
-          "global_start": 5.358,
-          "global_end": 5.718
-        },
-        {
-          "word": "Sam.",
-          "start": 3.04,
-          "end": 3.05,
-          "global_start": 6.098,
-          "global_end": 6.108
+          "word": "out.",
+          "start": 1.32,
+          "end": 1.56,
+          "global_start": 3.331,
+          "global_end": 3.571
         }
       ]
     },
@@ -741,182 +527,121 @@
       "scene_number": 3,
       "lang": "en",
       "tts_backend": "kokoro",
-      "speaker": "lead",
+      "speaker": "sam_sarcastic",
       "speaker_id": "sam_sarcastic",
-      "listener_id": "",
+      "listener_id": "maya_spouse",
       "voice": "blend(am_fenrir:0.45+am_michael:0.55)",
       "wav_path": "audio/dai-en-stealing-one-fry-turns-into-war/scene_3.wav",
-      "start_sec": 6.669,
-      "end_sec": 10.429,
-      "duration_sec": 3.76,
-      "narration": "I added extra salt. I improved your property, honestly.",
-      "inline_cues": [
-        {
-          "cue_type": "ACTION",
-          "value": "slam_prop",
-          "char_offset": 0,
-          "pause_sec": 0.0,
-          "trigger_time_s": 0.0,
-          "trigger_frame": 0,
-          "global_time_s": 6.669,
-          "global_frame": 160
-        },
-        {
-          "cue_type": "MOOD",
-          "value": "smug",
-          "char_offset": 0,
-          "pause_sec": 0.0,
-          "trigger_time_s": 0.0,
-          "trigger_frame": 0,
-          "global_time_s": 6.669,
-          "global_frame": 160
-        }
-      ],
+      "start_sec": 4.001,
+      "end_sec": 6.289,
+      "duration_sec": 2.288,
+      "narration": "Wait\u2014why is my entire tray empty?!",
+      "inline_cues": [],
       "visemes": [
         {
-          "viseme": "E",
+          "viseme": "WQ",
           "start": 0.0,
-          "end": 0.05
+          "end": 0.02
         },
         {
           "viseme": "AI",
-          "start": 0.05,
-          "end": 0.125
-        },
-        {
-          "viseme": "L",
-          "start": 0.125,
-          "end": 0.2
+          "start": 0.0,
+          "end": 0.04
         },
         {
           "viseme": "E",
-          "start": 0.2,
-          "end": 0.275
+          "start": 0.04,
+          "end": 0.085
         },
         {
           "viseme": "L",
-          "start": 0.275,
-          "end": 0.35
+          "start": 0.085,
+          "end": 0.13
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.25,
+          "end": 0.34
         },
         {
           "viseme": "E",
-          "start": 0.35,
+          "start": 0.34,
           "end": 0.43
         },
         {
-          "viseme": "L",
+          "viseme": "E",
           "start": 0.43,
-          "end": 0.51
-        },
-        {
-          "viseme": "AI",
-          "start": 0.51,
           "end": 0.59
         },
         {
-          "viseme": "AI",
+          "viseme": "MBP",
           "start": 0.59,
-          "end": 0.87
+          "end": 0.65
+        },
+        {
+          "viseme": "E",
+          "start": 0.65,
+          "end": 0.71
+        },
+        {
+          "viseme": "E",
+          "start": 0.71,
+          "end": 0.766
         },
         {
           "viseme": "L",
-          "start": 0.87,
-          "end": 1.15
+          "start": 0.766,
+          "end": 0.822
         },
         {
           "viseme": "E",
-          "start": 1.57,
-          "end": 1.69
+          "start": 0.822,
+          "end": 0.878
+        },
+        {
+          "viseme": "L",
+          "start": 0.878,
+          "end": 0.934
         },
         {
           "viseme": "E",
-          "start": 1.69,
-          "end": 1.738
+          "start": 0.934,
+          "end": 0.99
+        },
+        {
+          "viseme": "L",
+          "start": 0.99,
+          "end": 1.103
+        },
+        {
+          "viseme": "AI",
+          "start": 1.103,
+          "end": 1.217
+        },
+        {
+          "viseme": "E",
+          "start": 1.217,
+          "end": 1.33
+        },
+        {
+          "viseme": "E",
+          "start": 1.33,
+          "end": 1.405
         },
         {
           "viseme": "MBP",
-          "start": 1.738,
-          "end": 1.786
+          "start": 1.405,
+          "end": 1.48
         },
         {
           "viseme": "L",
-          "start": 1.786,
-          "end": 1.834
-        },
-        {
-          "viseme": "O",
-          "start": 1.834,
-          "end": 1.882
-        },
-        {
-          "viseme": "FV",
-          "start": 1.882,
-          "end": 1.93
+          "start": 1.48,
+          "end": 1.555
         },
         {
           "viseme": "E",
-          "start": 1.93,
-          "end": 2.05
-        },
-        {
-          "viseme": "U",
-          "start": 2.05,
-          "end": 2.17
-        },
-        {
-          "viseme": "L",
-          "start": 2.17,
-          "end": 2.29
-        },
-        {
-          "viseme": "MBP",
-          "start": 2.29,
-          "end": 2.37
-        },
-        {
-          "viseme": "L",
-          "start": 2.37,
-          "end": 2.45
-        },
-        {
-          "viseme": "O",
-          "start": 2.45,
-          "end": 2.53
-        },
-        {
-          "viseme": "MBP",
-          "start": 2.53,
-          "end": 2.61
-        },
-        {
-          "viseme": "E",
-          "start": 2.61,
-          "end": 2.69
-        },
-        {
-          "viseme": "O",
-          "start": 2.69,
-          "end": 2.766
-        },
-        {
-          "viseme": "L",
-          "start": 2.766,
-          "end": 2.842
-        },
-        {
-          "viseme": "E",
-          "start": 2.842,
-          "end": 2.918
-        },
-        {
-          "viseme": "L",
-          "start": 2.918,
-          "end": 2.994
-        },
-        {
-          "viseme": "E",
-          "start": 2.994,
-          "end": 3.07
+          "start": 1.555,
+          "end": 1.63
         }
       ],
       "lipsync_engine": "rhubarb:1.14.0",
@@ -928,182 +653,143 @@
         },
         {
           "start": 0.03,
-          "end": 0.07,
-          "value": "C"
-        },
-        {
-          "start": 0.07,
-          "end": 0.11,
-          "value": "B"
-        },
-        {
-          "start": 0.11,
-          "end": 0.25,
-          "value": "C"
-        },
-        {
-          "start": 0.25,
-          "end": 0.46,
-          "value": "B"
-        },
-        {
-          "start": 0.46,
-          "end": 0.67,
-          "value": "C"
-        },
-        {
-          "start": 0.67,
-          "end": 1.02,
-          "value": "B"
-        },
-        {
-          "start": 1.02,
-          "end": 1.23,
-          "value": "E"
-        },
-        {
-          "start": 1.23,
-          "end": 1.62,
-          "value": "B"
-        },
-        {
-          "start": 1.62,
-          "end": 1.7,
-          "value": "C"
-        },
-        {
-          "start": 1.7,
-          "end": 1.84,
-          "value": "B"
-        },
-        {
-          "start": 1.84,
-          "end": 1.92,
-          "value": "A"
-        },
-        {
-          "start": 1.92,
-          "end": 2.35,
+          "end": 0.08,
           "value": "F"
         },
         {
-          "start": 2.35,
-          "end": 2.46,
-          "value": "A"
-        },
-        {
-          "start": 2.46,
-          "end": 2.51,
-          "value": "B"
-        },
-        {
-          "start": 2.51,
-          "end": 2.55,
-          "value": "D"
-        },
-        {
-          "start": 2.55,
-          "end": 2.63,
-          "value": "A"
-        },
-        {
-          "start": 2.63,
-          "end": 2.89,
-          "value": "B"
-        },
-        {
-          "start": 2.89,
-          "end": 3.08,
-          "value": "D"
-        },
-        {
-          "start": 3.08,
-          "end": 3.13,
+          "start": 0.08,
+          "end": 0.19,
           "value": "C"
         },
         {
-          "start": 3.13,
-          "end": 3.45,
+          "start": 0.19,
+          "end": 0.33,
           "value": "B"
         },
         {
-          "start": 3.45,
-          "end": 3.76,
+          "start": 0.33,
+          "end": 0.47,
+          "value": "F"
+        },
+        {
+          "start": 0.47,
+          "end": 0.54,
+          "value": "C"
+        },
+        {
+          "start": 0.54,
+          "end": 0.68,
+          "value": "B"
+        },
+        {
+          "start": 0.68,
+          "end": 0.76,
+          "value": "A"
+        },
+        {
+          "start": 0.76,
+          "end": 0.89,
+          "value": "B"
+        },
+        {
+          "start": 0.89,
+          "end": 1.1,
+          "value": "C"
+        },
+        {
+          "start": 1.1,
+          "end": 1.38,
+          "value": "B"
+        },
+        {
+          "start": 1.38,
+          "end": 1.45,
+          "value": "C"
+        },
+        {
+          "start": 1.45,
+          "end": 1.52,
+          "value": "B"
+        },
+        {
+          "start": 1.52,
+          "end": 1.59,
+          "value": "C"
+        },
+        {
+          "start": 1.59,
+          "end": 1.67,
+          "value": "A"
+        },
+        {
+          "start": 1.67,
+          "end": 1.97,
+          "value": "B"
+        },
+        {
+          "start": 1.97,
+          "end": 2.28,
           "value": "X"
         }
       ],
       "segments": [
         {
-          "text": "I added extra salt, I improved your property honestly.",
+          "text": "Wait, why is my entire tray empty?",
           "start": 0.0,
-          "end": 3.12,
-          "global_start": 6.669,
-          "global_end": 9.789
+          "end": 1.68,
+          "global_start": 4.001,
+          "global_end": 5.681
         }
       ],
       "words": [
         {
-          "word": "I",
+          "word": "Wait,",
           "start": 0.0,
-          "end": 0.1,
-          "global_start": 6.669,
-          "global_end": 6.769
+          "end": 0.18,
+          "global_start": 4.001,
+          "global_end": 4.181
         },
         {
-          "word": "added",
-          "start": 0.1,
-          "end": 0.4,
-          "global_start": 6.769,
-          "global_end": 7.069
+          "word": "why",
+          "start": 0.3,
+          "end": 0.48,
+          "global_start": 4.301,
+          "global_end": 4.481
         },
         {
-          "word": "extra",
-          "start": 0.4,
+          "word": "is",
+          "start": 0.48,
           "end": 0.64,
-          "global_start": 7.069,
-          "global_end": 7.309
+          "global_start": 4.481,
+          "global_end": 4.641
         },
         {
-          "word": "salt,",
+          "word": "my",
           "start": 0.64,
-          "end": 1.2,
-          "global_start": 7.309,
-          "global_end": 7.869
+          "end": 0.76,
+          "global_start": 4.641,
+          "global_end": 4.761
         },
         {
-          "word": "I",
-          "start": 1.62,
-          "end": 1.74,
-          "global_start": 8.289,
-          "global_end": 8.409
+          "word": "entire",
+          "start": 0.76,
+          "end": 1.04,
+          "global_start": 4.761,
+          "global_end": 5.041
         },
         {
-          "word": "improved",
-          "start": 1.74,
-          "end": 1.98,
-          "global_start": 8.409,
-          "global_end": 8.649
+          "word": "tray",
+          "start": 1.04,
+          "end": 1.38,
+          "global_start": 5.041,
+          "global_end": 5.381
         },
         {
-          "word": "your",
-          "start": 1.98,
-          "end": 2.34,
-          "global_start": 8.649,
-          "global_end": 9.009
-        },
-        {
-          "word": "property",
-          "start": 2.34,
-          "end": 2.74,
-          "global_start": 9.009,
-          "global_end": 9.409
-        },
-        {
-          "word": "honestly.",
-          "start": 2.74,
-          "end": 3.12,
-          "global_start": 9.409,
-          "global_end": 9.789
+          "word": "empty?",
+          "start": 1.38,
+          "end": 1.68,
+          "global_start": 5.381,
+          "global_end": 5.681
         }
       ]
     },
@@ -1112,368 +798,289 @@
       "scene_number": 4,
       "lang": "en",
       "tts_backend": "kokoro",
-      "speaker": "buddy",
+      "speaker": "maya_spouse",
       "speaker_id": "maya_spouse",
-      "listener_id": "",
+      "listener_id": "sam_sarcastic",
       "voice": "blend(af_bella:0.60+af_sky:0.40)",
       "wav_path": "audio/dai-en-stealing-one-fry-turns-into-war/scene_4.wav",
-      "start_sec": 10.429,
-      "end_sec": 13.485,
-      "duration_sec": 3.056,
-      "narration": "That was my last fry! Now the whole tray is war!",
-      "inline_cues": [
-        {
-          "cue_type": "ACTION",
-          "value": "snap_and_launch",
-          "char_offset": 0,
-          "pause_sec": 0.0,
-          "trigger_time_s": 0.0,
-          "trigger_frame": 0,
-          "global_time_s": 10.429,
-          "global_frame": 250
-        },
-        {
-          "cue_type": "MOOD",
-          "value": "panic",
-          "char_offset": 0,
-          "pause_sec": 0.0,
-          "trigger_time_s": 0.0,
-          "trigger_frame": 0,
-          "global_time_s": 10.429,
-          "global_frame": 250
-        }
-      ],
+      "start_sec": 6.289,
+      "end_sec": 8.684,
+      "duration_sec": 2.395,
+      "narration": "Our fries taste better when they're yours.",
+      "inline_cues": [],
       "visemes": [
         {
-          "viseme": "L",
-          "start": 0.0,
-          "end": 0.02
-        },
-        {
           "viseme": "AI",
           "start": 0.0,
-          "end": 0.02
-        },
-        {
-          "viseme": "L",
-          "start": 0.017,
-          "end": 0.05
-        },
-        {
-          "viseme": "WQ",
-          "start": 0.05,
-          "end": 0.1
-        },
-        {
-          "viseme": "AI",
-          "start": 0.1,
-          "end": 0.15
-        },
-        {
-          "viseme": "MBP",
-          "start": 0.15,
-          "end": 0.23
-        },
-        {
-          "viseme": "E",
-          "start": 0.23,
-          "end": 0.31
-        },
-        {
-          "viseme": "L",
-          "start": 0.31,
-          "end": 0.39
-        },
-        {
-          "viseme": "AI",
-          "start": 0.39,
-          "end": 0.47
-        },
-        {
-          "viseme": "L",
-          "start": 0.47,
-          "end": 0.55
+          "end": 0.03
         },
         {
           "viseme": "FV",
-          "start": 0.55,
-          "end": 0.65
+          "start": 0.03,
+          "end": 0.097
         },
         {
           "viseme": "L",
-          "start": 0.65,
-          "end": 0.75
+          "start": 0.097,
+          "end": 0.163
         },
         {
           "viseme": "E",
-          "start": 0.75,
-          "end": 0.85
+          "start": 0.163,
+          "end": 0.23
         },
         {
           "viseme": "L",
-          "start": 1.29,
-          "end": 1.38
+          "start": 0.23,
+          "end": 0.325
+        },
+        {
+          "viseme": "AI",
+          "start": 0.325,
+          "end": 0.42
+        },
+        {
+          "viseme": "L",
+          "start": 0.42,
+          "end": 0.515
+        },
+        {
+          "viseme": "E",
+          "start": 0.515,
+          "end": 0.61
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.61,
+          "end": 0.686
+        },
+        {
+          "viseme": "E",
+          "start": 0.686,
+          "end": 0.762
+        },
+        {
+          "viseme": "L",
+          "start": 0.762,
+          "end": 0.838
+        },
+        {
+          "viseme": "E",
+          "start": 0.838,
+          "end": 0.914
+        },
+        {
+          "viseme": "L",
+          "start": 0.914,
+          "end": 0.99
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.99,
+          "end": 1.07
+        },
+        {
+          "viseme": "E",
+          "start": 1.07,
+          "end": 1.15
+        },
+        {
+          "viseme": "L",
+          "start": 1.15,
+          "end": 1.23
+        },
+        {
+          "viseme": "L",
+          "start": 1.23,
+          "end": 1.27
+        },
+        {
+          "viseme": "E",
+          "start": 1.27,
+          "end": 1.31
+        },
+        {
+          "viseme": "L",
+          "start": 1.31,
+          "end": 1.35
+        },
+        {
+          "viseme": "E",
+          "start": 1.35,
+          "end": 1.39
+        },
+        {
+          "viseme": "E",
+          "start": 1.39,
+          "end": 1.483
         },
         {
           "viseme": "U",
-          "start": 1.38,
-          "end": 1.47
+          "start": 1.483,
+          "end": 1.577
         },
         {
           "viseme": "L",
-          "start": 1.47,
-          "end": 1.54
-        },
-        {
-          "viseme": "E",
-          "start": 1.54,
-          "end": 1.61
-        },
-        {
-          "viseme": "WQ",
-          "start": 1.61,
-          "end": 1.645
-        },
-        {
-          "viseme": "O",
-          "start": 1.645,
-          "end": 1.68
-        },
-        {
-          "viseme": "L",
-          "start": 1.68,
-          "end": 1.715
-        },
-        {
-          "viseme": "E",
-          "start": 1.715,
-          "end": 1.75
-        },
-        {
-          "viseme": "L",
-          "start": 1.75,
-          "end": 1.843
-        },
-        {
-          "viseme": "AI",
-          "start": 1.843,
-          "end": 1.937
-        },
-        {
-          "viseme": "E",
-          "start": 1.937,
-          "end": 2.03
-        },
-        {
-          "viseme": "E",
-          "start": 2.03,
-          "end": 2.25
-        },
-        {
-          "viseme": "WQ",
-          "start": 2.25,
-          "end": 2.323
-        },
-        {
-          "viseme": "AI",
-          "start": 2.323,
-          "end": 2.397
-        },
-        {
-          "viseme": "L",
-          "start": 2.397,
-          "end": 2.47
+          "start": 1.577,
+          "end": 1.67
         }
       ],
       "lipsync_engine": "rhubarb:1.14.0",
       "rhubarb_cues": [
         {
           "start": 0.0,
-          "end": 0.03,
+          "end": 0.04,
           "value": "X"
         },
         {
-          "start": 0.03,
-          "end": 0.24,
+          "start": 0.04,
+          "end": 0.1,
           "value": "B"
         },
         {
-          "start": 0.24,
-          "end": 0.32,
+          "start": 0.1,
+          "end": 0.22,
+          "value": "G"
+        },
+        {
+          "start": 0.22,
+          "end": 0.29,
+          "value": "B"
+        },
+        {
+          "start": 0.29,
+          "end": 0.36,
+          "value": "C"
+        },
+        {
+          "start": 0.36,
+          "end": 0.57,
+          "value": "B"
+        },
+        {
+          "start": 0.57,
+          "end": 0.71,
+          "value": "C"
+        },
+        {
+          "start": 0.71,
+          "end": 0.85,
+          "value": "B"
+        },
+        {
+          "start": 0.85,
+          "end": 0.93,
           "value": "A"
         },
         {
-          "start": 0.32,
-          "end": 0.39,
+          "start": 0.93,
+          "end": 1.0,
           "value": "C"
         },
         {
-          "start": 0.39,
-          "end": 0.45,
+          "start": 1.0,
+          "end": 1.07,
           "value": "B"
         },
         {
-          "start": 0.45,
-          "end": 0.52,
-          "value": "H"
-        },
-        {
-          "start": 0.52,
-          "end": 0.66,
-          "value": "C"
-        },
-        {
-          "start": 0.66,
-          "end": 0.94,
-          "value": "B"
-        },
-        {
-          "start": 0.94,
-          "end": 1.08,
-          "value": "D"
-        },
-        {
-          "start": 1.08,
-          "end": 1.44,
-          "value": "B"
-        },
-        {
-          "start": 1.44,
-          "end": 1.57,
-          "value": "C"
-        },
-        {
-          "start": 1.57,
-          "end": 1.64,
-          "value": "B"
-        },
-        {
-          "start": 1.64,
-          "end": 1.78,
+          "start": 1.07,
+          "end": 1.21,
           "value": "E"
         },
         {
-          "start": 1.78,
-          "end": 1.85,
-          "value": "F"
-        },
-        {
-          "start": 1.85,
-          "end": 2.06,
+          "start": 1.21,
+          "end": 1.35,
           "value": "B"
         },
         {
-          "start": 2.06,
-          "end": 2.13,
+          "start": 1.35,
+          "end": 1.42,
           "value": "C"
         },
         {
-          "start": 2.13,
-          "end": 2.34,
+          "start": 1.42,
+          "end": 1.49,
           "value": "B"
         },
         {
-          "start": 2.34,
-          "end": 2.48,
-          "value": "F"
+          "start": 1.49,
+          "end": 1.56,
+          "value": "C"
         },
         {
-          "start": 2.48,
-          "end": 2.76,
+          "start": 1.56,
+          "end": 1.84,
           "value": "E"
         },
         {
-          "start": 2.76,
-          "end": 3.05,
+          "start": 1.84,
+          "end": 1.98,
+          "value": "B"
+        },
+        {
+          "start": 1.98,
+          "end": 2.39,
           "value": "X"
         }
       ],
       "segments": [
         {
-          "text": "That was my last fry, now the whole tray is war.",
+          "text": "A fries taste better when they're yours.",
           "start": 0.0,
-          "end": 2.52,
-          "global_start": 10.429,
-          "global_end": 12.949
+          "end": 1.72,
+          "global_start": 6.289,
+          "global_end": 8.009
         }
       ],
       "words": [
         {
-          "word": "That",
+          "word": "A",
           "start": 0.0,
-          "end": 0.1,
-          "global_start": 10.429,
-          "global_end": 10.529
+          "end": 0.08,
+          "global_start": 6.289,
+          "global_end": 6.369
         },
         {
-          "word": "was",
-          "start": 0.1,
-          "end": 0.2,
-          "global_start": 10.529,
-          "global_end": 10.629
+          "word": "fries",
+          "start": 0.08,
+          "end": 0.28,
+          "global_start": 6.369,
+          "global_end": 6.569
         },
         {
-          "word": "my",
-          "start": 0.2,
-          "end": 0.36,
-          "global_start": 10.629,
-          "global_end": 10.789
+          "word": "taste",
+          "start": 0.28,
+          "end": 0.66,
+          "global_start": 6.569,
+          "global_end": 6.949
         },
         {
-          "word": "last",
-          "start": 0.36,
-          "end": 0.6,
-          "global_start": 10.789,
-          "global_end": 11.029
+          "word": "better",
+          "start": 0.66,
+          "end": 1.04,
+          "global_start": 6.949,
+          "global_end": 7.329
         },
         {
-          "word": "fry,",
-          "start": 0.6,
-          "end": 0.9,
-          "global_start": 11.029,
-          "global_end": 11.329
+          "word": "when",
+          "start": 1.04,
+          "end": 1.28,
+          "global_start": 7.329,
+          "global_end": 7.569
         },
         {
-          "word": "now",
-          "start": 1.34,
-          "end": 1.52,
-          "global_start": 11.769,
-          "global_end": 11.949
+          "word": "they're",
+          "start": 1.28,
+          "end": 1.44,
+          "global_start": 7.569,
+          "global_end": 7.729
         },
         {
-          "word": "the",
-          "start": 1.52,
-          "end": 1.66,
-          "global_start": 11.949,
-          "global_end": 12.089
-        },
-        {
-          "word": "whole",
-          "start": 1.66,
-          "end": 1.8,
-          "global_start": 12.089,
-          "global_end": 12.229
-        },
-        {
-          "word": "tray",
-          "start": 1.8,
-          "end": 2.08,
-          "global_start": 12.229,
-          "global_end": 12.509
-        },
-        {
-          "word": "is",
-          "start": 2.08,
-          "end": 2.3,
-          "global_start": 12.509,
-          "global_end": 12.729
-        },
-        {
-          "word": "war.",
-          "start": 2.3,
-          "end": 2.52,
-          "global_start": 12.729,
-          "global_end": 12.949
+          "word": "yours.",
+          "start": 1.44,
+          "end": 1.72,
+          "global_start": 7.729,
+          "global_end": 8.009
         }
       ]
     },
@@ -1482,14 +1089,14 @@
       "scene_number": 5,
       "lang": "en",
       "tts_backend": "silence",
-      "speaker": "lead",
+      "speaker": "sam_sarcastic",
       "speaker_id": "sam_sarcastic",
-      "listener_id": "",
+      "listener_id": "maya_spouse",
       "voice": "silence",
       "wav_path": "audio/dai-en-stealing-one-fry-turns-into-war/scene_5.wav",
-      "start_sec": 13.485,
-      "end_sec": 17.885,
-      "duration_sec": 4.4,
+      "start_sec": 8.684,
+      "end_sec": 10.484,
+      "duration_sec": 1.8,
       "narration": "",
       "inline_cues": [],
       "visemes": [],
@@ -1497,7 +1104,7 @@
       "rhubarb_cues": [
         {
           "start": 0.0,
-          "end": 4.4,
+          "end": 1.8,
           "value": "X"
         }
       ],

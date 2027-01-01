@@ -4,10 +4,10 @@
   "renderer_backend": "blender_gp_3d2d",
   "blender_gp_ok": true,
   "target_resolution": "1080x1920",
-  "passed": true,
-  "qc_passed": true,
+  "passed": false,
+  "qc_passed": false,
   "white_pixel_ratio": 0.0,
-  "mean_luma": 124.72,
+  "mean_luma": 130.26,
   "brightness_and_palette_ok": true,
   "lipsync_active_ok": true,
   "lipsync_details": {
@@ -24,46 +24,46 @@
       "X"
     ],
     "unique_shapes_count": 9,
-    "shape_changes": 76,
-    "speaking_duration_s": 13.485,
-    "changes_per_speaking_sec": 5.64,
+    "shape_changes": 62,
+    "speaking_duration_s": 8.684,
+    "changes_per_speaking_sec": 7.14,
     "dual_speaker_frames": 0,
     "engines_used": [
       "rhubarb:1.14.0"
     ]
   },
-  "mean_frame_motion": 27.789,
-  "duration_s": 18.0,
-  "expected_audio_duration_s": 17.885,
-  "duration_diff_s": 0.115,
+  "mean_frame_motion": 17.49,
+  "duration_s": 10.583,
+  "expected_audio_duration_s": 10.484,
+  "duration_diff_s": 0.099,
   "duration_sync_ok": true,
-  "mean_volume_db": -18.5,
+  "mean_volume_db": -18.0,
   "no_spoken_subscribe_cta": true,
   "camera_zoom_variety_ok": true,
   "no_third_party_branding": true,
   "third_party_brand_hits": [],
-  "originality_passed": true,
-  "max_prior_similarity": 0.0421,
+  "originality_passed": false,
+  "max_prior_similarity": 0.8478,
   "originality_details": {
     "video_id": "dai-en-stealing-one-fry-turns-into-war",
-    "originality_passed": true,
-    "max_prior_similarity": 0.0421,
+    "originality_passed": false,
+    "max_prior_similarity": 0.8478,
     "most_similar_video_id": "dl-what-for-dinner",
     "threshold": 0.3,
     "compared_scripts": 43,
     "banned_plot_hits": [],
     "third_party_brand_hits": [],
-    "reasons": []
+    "reasons": [
+      "3-gram Jaccard similarity 0.8478 >= 0.30 (closest: dl-what-for-dinner)"
+    ]
   },
   "vantages": [
     "vantage_closeup_reaction",
     "vantage_low_prop_worms_eye",
-    "vantage_ots_doorway",
-    "vantage_side_action"
+    "vantage_side_action",
+    "vantage_wide_establishing"
   ],
   "camera_modes_used": [
-    "crowd_silhouette_ots",
-    "overhead_pov",
     "rack_focus_prop_to_face",
     "snap_reaction_cu",
     "staring_cu_hold",
@@ -89,11 +89,11 @@
     "no_spoken_subscribe_cta": true,
     "camera_zoom_variety_ok": true,
     "no_third_party_branding": true,
-    "originality_passed": true,
+    "originality_passed": false,
     "visual_critic_check": true
   },
   "final": {
-    "duration_s": 18.0,
+    "duration_s": 10.583,
     "width": 1080,
     "height": 1920,
     "fps": 24.0,
@@ -101,8 +101,8 @@
     "video_codec": "h264",
     "audio_codec": "aac",
     "has_audio": true,
-    "duration_sec": 18.0,
-    "duration_diff_sec": 0.115
+    "duration_sec": 10.583,
+    "duration_diff_sec": 0.099
   },
   "skills_coverage": {
     "total_discovered_skills": 149,
@@ -132,7 +132,7 @@
   "visual_critic": {
     "video_id": "dai-en-stealing-one-fry-turns-into-war",
     "mode": "deterministic_cpu_only",
-    "critic_score": 9.45,
+    "critic_score": 9.47,
     "threshold": 7.5,
     "passed": true,
     "checks": {
@@ -143,14 +143,14 @@
     },
     "metrics": {
       "white_pixel_ratio": 0.0,
-      "max_neon_pixel_ratio": 0.0009,
+      "max_neon_pixel_ratio": 0.0036,
       "mean_ink_edge_density": 0.0376,
-      "closeup_center_lum_std": 53.49,
-      "closeup_center_dark_ratio": 0.116,
-      "mean_abs_diff": 34.888,
+      "closeup_center_lum_std": 56.72,
+      "closeup_center_dark_ratio": 0.1476,
+      "mean_abs_diff": 40.155,
       "frames_evaluated": 4
     },
-    "deterministic_score": 9.45,
+    "deterministic_score": 9.47,
     "vision": null,
     "issues": [],
     "claude_used": false,
