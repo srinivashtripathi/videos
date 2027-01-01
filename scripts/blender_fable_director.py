@@ -109,11 +109,30 @@ def _aim_camera(cam_obj: bpy.types.Object, target: tuple[float, float, float]) -
     cam_obj.rotation_euler = rot_quat.to_euler()
 
 
+def _iter_action_fcurves(action: Any) -> list[Any]:
+    """Return fcurves for both legacy Blender <=4.3 actions and Blender 4.4+/5.0 slotted actions."""
+    if action is None:
+        return []
+    fcs = getattr(action, "fcurves", None)
+    if fcs is not None:
+        try:
+            return list(fcs)
+        except Exception:
+            pass
+    out: list[Any] = []
+    for layer in (getattr(action, "layers", None) or []):
+        for strip in (getattr(layer, "strips", None) or []):
+            for cb in (getattr(strip, "channelbags", None) or []):
+                for fc in (getattr(cb, "fcurves", None) or []):
+                    out.append(fc)
+    return out
+
+
 def _set_constant(obj: bpy.types.Object, data_path_filter: str = "") -> None:
     ad = getattr(obj, "animation_data", None)
     if not ad or not ad.action:
         return
-    for fc in ad.action.fcurves:
+    for fc in _iter_action_fcurves(ad.action):
         if data_path_filter and fc.data_path != data_path_filter:
             continue
         for kp in fc.keyframe_points:
