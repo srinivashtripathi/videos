@@ -47,6 +47,9 @@ CATEGORY_LABELS = {
     "transport_mechanics": "TRANSPORT",
     "tools_simple_machines": "TOOLS & SIMPLE MACHINES",
     "precision_mechanisms": "PRECISION MECHANISMS",
+    "electronic_machines": "ELECTRONIC MACHINES",
+    "complex_systems": "COMPLEX MACHINES",
+    "electromechanical": "ELECTROMECHANICAL",
 }
 
 ROLE_CAMERA = {

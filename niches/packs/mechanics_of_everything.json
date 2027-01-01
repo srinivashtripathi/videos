@@ -50,13 +50,31 @@
       "label": "Precision Mechanisms",
       "neutralityRequired": false,
       "youtubeCategoryId": "28"
+    },
+    "electronic_machines": {
+      "label": "Electronic Machines",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "complex_systems": {
+      "label": "Complex Machines",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "electromechanical": {
+      "label": "Electromechanical & Robotics",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
     }
   },
   "rotation_order": [
     "everyday_objects",
     "machines_engines",
+    "electronic_machines",
     "home_systems",
+    "complex_systems",
     "transport_mechanics",
+    "electromechanical",
     "tools_simple_machines",
     "precision_mechanisms"
   ],

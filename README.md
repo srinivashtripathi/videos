@@ -18,8 +18,11 @@ Configured in [`channel-config.json`](channel-config.json) (`active_niche_pack: 
 | `transport_mechanics` | Transport | bicycle chain & gears, windshield wiper linkage, steering rack, seatbelt reel, disc brakes |
 | `tools_simple_machines` | Tools & Simple Machines | can opener, ratchet wrench, corkscrew, screw thread, scissors, block & tackle |
 | `precision_mechanisms` | Precision Mechanisms | watch escapement, 12:1 clock gear reduction |
+| `electronic_machines` | Electronic Machines | MOSFET transistor, AC transformer, loudspeaker voice coil, camera iris & shutter |
+| `complex_systems` | Complex Machines | car differential gear, epicyclic planetary gearbox, AC & fridge vapor-compression loops |
+| `electromechanical` | Electromechanical | DC electric motor, generator, solenoid fluid valve, electromagnetic relay |
 
-Topics come from the **verified mechanism bank** [`niches/packs/mechanism_bank.json`](niches/packs/mechanism_bank.json) (26 mechanisms, 18 parametric rigs, 2 sources each). Step A rotates categories and never repeats a mechanism until the whole bank has been used (`.cache/used_mechanisms.json`).
+Topics come from the **verified mechanism bank** [`niches/packs/mechanism_bank.json`](niches/packs/mechanism_bank.json) (**38 mechanisms, 27 parametric rigs, 9 rotating categories**, 2 sources each). Step A rotates categories, avoids repeating the same rig back-to-back (`last_rig`), and never repeats a mechanism until the whole bank has been used (`.cache/used_mechanisms.json`).
 
 ### Scene grammar — full teardown (6 + N scenes, ~95 s)
 

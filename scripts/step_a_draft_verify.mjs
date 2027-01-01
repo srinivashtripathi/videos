@@ -1927,6 +1927,9 @@ const MECHANISM_CATEGORY_LABELS = {
   transport_mechanics: 'TRANSPORT',
   tools_simple_machines: 'TOOLS & SIMPLE MACHINES',
   precision_mechanisms: 'PRECISION MECHANISMS',
+  electronic_machines: 'ELECTRONIC MACHINES',
+  complex_systems: 'COMPLEX MACHINES',
+  electromechanical: 'ELECTROMECHANICAL',
 };
 
 async function runMechanismStepA(args, config, pack) {
@@ -1941,7 +1944,7 @@ async function runMechanismStepA(args, config, pack) {
   const rotationOrder = Array.isArray(bankDoc.rotation_order) && bankDoc.rotation_order.length
     ? bankDoc.rotation_order
     : (Array.isArray(pack.rotation_order) && pack.rotation_order.length ? pack.rotation_order : pack.categories_list || []);
-  const usedDoc = loadJson(usedPath, { last_category: '', used_ids: [], history: [] });
+  const usedDoc = loadJson(usedPath, { last_category: '', last_rig: '', used_ids: [], history: [] });
   const usedIds = new Set(usedDoc.used_ids || []);
   for (const fname of (fs.existsSync(SCRIPTS_DIR) ? fs.readdirSync(SCRIPTS_DIR) : [])) {
     if (!fname.endsWith('.json') || fname.startsWith('verify_') || fname.startsWith('smoke_')) continue;
@@ -1949,8 +1952,12 @@ async function runMechanismStepA(args, config, pack) {
     try {
       const sd = loadJson(path.join(SCRIPTS_DIR, fname), {});
       if (sd?.topic_id) usedIds.add(String(sd.topic_id).trim());
+      if (sd?.mechanism?.id) usedIds.add(String(sd.mechanism.id).trim());
     } catch {}
   }
+
+  const lastHistory = Array.isArray(usedDoc.history) && usedDoc.history.length ? usedDoc.history[usedDoc.history.length - 1] : null;
+  const lastRig = String(usedDoc.last_rig || mechanisms.find((m) => m.id === lastHistory?.id)?.rig || '').trim();
 
   const topicId = String(args['topic-id'] || '').trim();
   const categoryArg = String(args.category || '').trim();
@@ -1965,16 +1972,29 @@ async function runMechanismStepA(args, config, pack) {
     const orderedCats = categoryArg && rotationOrder.includes(categoryArg)
       ? [categoryArg, ...rotationOrder.filter((c) => c !== categoryArg)]
       : Array.from({ length: rotationOrder.length }, (_, i) => rotationOrder[(lastIdx + 1 + i) % rotationOrder.length]);
+    // Pass 1: pick an unused mechanism in the next category whose rig differs from the previous run
     for (const cat of orderedCats) {
-      const cand = mechanisms.find((m) => m.category === cat && !usedIds.has(m.id));
+      const cand = mechanisms.find((m) => m.category === cat && !usedIds.has(m.id) && (!lastRig || m.rig !== lastRig));
       if (cand) { chosen = cand; break; }
     }
-    // Everything used at least once: restart the cycle from the least recently used entry.
+    // Pass 2: if every remaining unused mechanism shares lastRig, still pick an unused one
+    if (!chosen) {
+      for (const cat of orderedCats) {
+        const cand = mechanisms.find((m) => m.category === cat && !usedIds.has(m.id));
+        if (cand) { chosen = cand; break; }
+      }
+    }
+    // Everything used at least once: restart the cycle from the least recently used entry (avoiding immediate repeats)
     if (!chosen) {
       const hist = usedDoc.history || [];
       const lastUse = new Map(hist.map((h, i) => [h.id, i]));
       const pool = categoryArg ? mechanisms.filter((m) => m.category === categoryArg) : mechanisms;
-      chosen = [...pool].sort((a, b) => (lastUse.get(a.id) ?? -1) - (lastUse.get(b.id) ?? -1))[0] || mechanisms[0];
+      const scored = [...pool].sort((a, b) => {
+        const penA = (a.rig === lastRig ? 1000 : 0) + (a.category === usedDoc.last_category ? 500 : 0);
+        const penB = (b.rig === lastRig ? 1000 : 0) + (b.category === usedDoc.last_category ? 500 : 0);
+        return ((lastUse.get(a.id) ?? -1) + penA) - ((lastUse.get(b.id) ?? -1) + penB);
+      });
+      chosen = scored[0] || mechanisms[0];
     }
   }
   if (!chosen) throw new Error(`No mechanism found in ${bankRel}`);
@@ -1986,7 +2006,7 @@ async function runMechanismStepA(args, config, pack) {
   const runStamp = new Date().toISOString().slice(0, 10).replace(/-/g, '');
   const videoId = args['video-id'] ? sanitizeVideoId(args['video-id']) : `${chosen.id}_${runStamp}`;
   const lang = ['en', 'hi', 'hinglish'].includes(String(args.lang || 'en').toLowerCase()) ? String(args.lang || 'en').toLowerCase() : 'en';
-  const durationSec = Number(args.duration) || Number(pack.target_duration_sec) || 55;
+  const durationSec = Number(args.duration) || Number(pack.target_duration_sec) || 95;
   const resolvedAspect = args.aspect || args.ratio || '9:16';
   const createdAt = new Date().toISOString();
   const speaker = 'narrator_mechanic';
@@ -2008,7 +2028,7 @@ async function runMechanismStepA(args, config, pack) {
   const listLabels = partLabels.length > 1
     ? `${partLabels.slice(0, -1).join(', ')} and ${partLabels[partLabels.length - 1]}`
     : (partLabels[0] || '');
-  const storyLines = Array.isArray(pack.story_lines) ? pack.story_lines : {};
+  const storyLines = (pack.story_lines && typeof pack.story_lines === 'object' && !Array.isArray(pack.story_lines)) ? pack.story_lines : {};
   const pick = (key, fallback) => {
     const arr = Array.isArray(storyLines[key]) ? storyLines[key].filter(Boolean) : [];
     if (!arr.length) return fallback;
@@ -2175,10 +2195,11 @@ async function runMechanismStepA(args, config, pack) {
   if (!videoId.startsWith('verify_') && !videoId.startsWith('smoke_')) {
     saveJson(usedPath, {
       last_category: chosen.category,
+      last_rig: chosen.rig,
       used_ids: [...new Set([...(usedDoc.used_ids || []), chosen.id])],
       history: [
         ...(usedDoc.history || []).slice(-80),
-        { id: chosen.id, category: chosen.category, title: chosen.title, video_id: videoId, used_at: createdAt },
+        { id: chosen.id, category: chosen.category, rig: chosen.rig, title: chosen.title, video_id: videoId, used_at: createdAt },
       ],
     });
     const queueDoc = loadJson(QUEUE_PATH, { topics: [] });

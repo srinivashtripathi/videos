@@ -6,8 +6,11 @@
   "rotation_order": [
     "everyday_objects",
     "machines_engines",
+    "electronic_machines",
     "home_systems",
+    "complex_systems",
     "transport_mechanics",
+    "electromechanical",
     "tools_simple_machines",
     "precision_mechanisms"
   ],
@@ -2883,6 +2886,1280 @@
           "scene": 5,
           "t_frac": 0.2,
           "kind": "clang"
+        }
+      ]
+    },
+    {
+      "id": "mech_dc_electric_motor",
+      "category": "electromechanical",
+      "rig": "electric_motor",
+      "mode": "dc_motor",
+      "palette": "amber",
+      "title": "How an Electric Motor Turns Current Into Nonstop Spin",
+      "hook": "Electricity enters two tiny brushes, and a shaft starts spinning thousands of times a minute. Here's the trick that stops it from stalling.",
+      "beats": [
+        "Send electricity into a simple loop of wire inside a magnet and it kicks halfway—then wants to stop. An electric motor keeps it spinning forever with one clever switch.",
+        "Inside sit fixed north and south stator magnets, a copper rotor coil on a shaft, carbon brushes, and a split-ring commutator.",
+        "Current flowing through the coil creates a magnetic force on opposite sides, twisting the shaft. Right at the half-turn, the split ring flips the current direction.",
+        "Because the current reverses every 180 degrees, the magnetic push always points the same rotational way instead of fighting itself backward.",
+        "That simple commutator trick powers drills, fans, car windows, and toy cars—and brushless motors do the exact same flip electronically."
+      ],
+      "parts": [
+        {
+          "id": "stator_magnets",
+          "label": "Stator Magnets",
+          "detail": "Two curved permanent magnets surround the rotor, creating a steady magnetic field across the air gap from the north pole to the south pole.",
+          "fact": "Steady N-to-S field"
+        },
+        {
+          "id": "rotor_coil",
+          "label": "Rotor Coil",
+          "detail": "The rotor is a copper coil wound around an iron armature. When current flows through opposite edges, Lorentz forces push one side up and the other down.",
+          "fact": "F = B × I × L"
+        },
+        {
+          "id": "commutator",
+          "label": "Split-Ring Commutator",
+          "detail": "Mounted right on the shaft, this split copper ring flips which side of the coil gets plus and minus every half turn so torque never reverses.",
+          "fact": "Flips every 180°"
+        },
+        {
+          "id": "brushes",
+          "label": "Carbon Brushes",
+          "detail": "Spring-loaded carbon blocks slide softly against the spinning split ring, feeding stationary battery current straight onto the rotating coil.",
+          "fact": "Sliding contact"
+        },
+        {
+          "id": "drive_shaft",
+          "label": "Drive Shaft",
+          "detail": "A hardened steel axle locked to the rotor carries the twisting torque outside the housing to spin blades, gears, or wheels.",
+          "fact": "Up to 20,000 RPM"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "stator_magnets",
+          "rotor_coil",
+          "commutator",
+          "brushes",
+          "drive_shaft"
+        ],
+        "motion": [
+          {
+            "part": "commutator",
+            "text": "Flips current at 180°"
+          },
+          {
+            "part": "rotor_coil",
+            "text": "Opposite magnetic push"
+          }
+        ],
+        "section": [
+          {
+            "part": "stator_magnets",
+            "text": "Flux crosses air gap"
+          }
+        ]
+      },
+      "principle": "A commutator reverses coil current every half turn so magnetic Lorentz force always pushes in one direction.",
+      "stat": {
+        "value": "180°",
+        "label": "Exact angle where current reverses"
+      },
+      "everywhere": [
+        "Power drills",
+        "Cooling fans",
+        "EV drive units",
+        "Drone rotors"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/elemot.html",
+        "https://openstax.org/books/university-physics-volume-2/pages/11-5-torque-on-a-current-loop"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.15,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.35,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.72,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_electromagnetic_generator",
+      "category": "electromechanical",
+      "rig": "electric_motor",
+      "mode": "generator",
+      "palette": "mint",
+      "title": "How a Generator Turns Spinning Magnets Into Electricity",
+      "hook": "Run an electric motor backward and it stops consuming power—it starts making it. Here's how motion becomes voltage.",
+      "beats": [
+        "A generator is almost identical to a motor, except you supply the spin and collect the electricity out of the wires.",
+        "It pairs stationary north and south magnets with a spinning copper rotor coil, a split-ring commutator, carbon brushes, and an input shaft.",
+        "As the external shaft turns the coil through the magnetic field, the changing magnetic flux pushes free electrons along the copper wire.",
+        "Faraday's law explains the output: spin faster or wrap more turns around the coil, and the voltage rises sharply.",
+        "Hydro dams, wind turbines, and bicycle dynamos all rely on this same reversed motor principle to light entire cities."
+      ],
+      "parts": [
+        {
+          "id": "stator_magnets",
+          "label": "Field Magnets",
+          "detail": "Stationary north and south magnets fill the center cavity with magnetic field lines waiting to be sliced by the spinning copper loop.",
+          "fact": "Constant magnetic field"
+        },
+        {
+          "id": "rotor_coil",
+          "label": "Armature Coil",
+          "detail": "Forced to rotate through the magnetic field, the changing flux through this coil induces a real electric voltage along the copper wire.",
+          "fact": "Faraday induction"
+        },
+        {
+          "id": "commutator",
+          "label": "Commutator Ring",
+          "detail": "Because the induced current reverses every half turn, this split ring rectifies it so current leaves the terminals flowing one way.",
+          "fact": "Mechanical rectifier"
+        },
+        {
+          "id": "brushes",
+          "label": "Output Brushes",
+          "detail": "Fixed carbon brushes lift the generated current off the spinning commutator and send it into wires, batteries, or the power grid.",
+          "fact": "Harvests DC power"
+        },
+        {
+          "id": "drive_shaft",
+          "label": "Input Shaft",
+          "detail": "Connected to falling water, wind blades, or an engine piston, this shaft supplies the mechanical torque that spins the coil.",
+          "fact": "Motion → Volts"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "drive_shaft",
+          "rotor_coil",
+          "stator_magnets",
+          "commutator",
+          "brushes"
+        ],
+        "motion": [
+          {
+            "part": "rotor_coil",
+            "text": "Slices flux lines"
+          },
+          {
+            "part": "brushes",
+            "text": "Sends current out"
+          }
+        ],
+        "section": [
+          {
+            "part": "stator_magnets",
+            "text": "Changing flux = EMF"
+          }
+        ]
+      },
+      "principle": "Faraday's law of induction: rotating a wire loop through a magnetic field converts mechanical work into electrical voltage.",
+      "stat": {
+        "value": "1831",
+        "label": "Year Faraday discovered induction"
+      },
+      "everywhere": [
+        "Hydro dams",
+        "Wind turbines",
+        "Car alternators",
+        "Hand-crank radios"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/farlaw.html",
+        "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.15,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_transistor_mosfet_switch",
+      "category": "electronic_machines",
+      "rig": "transistor_switch",
+      "mode": "mosfet",
+      "palette": "cyan",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "hook": "Your phone processor holds billions of switches smaller than a virus, with zero moving parts. Here's how one MOSFET turns on and off.",
+      "beats": [
+        "A mechanical wall switch flips a few times a day. A MOSFET transistor inside your phone flips billions of times every single second.",
+        "It's built on a p-type silicon substrate with two n-type wells called source and drain, separated by an ultra-thin glass insulator and a metal gate.",
+        "When the gate voltage is zero, no current can cross the gap. Add a tiny positive charge to the gate, and its electric field pulls electrons up to form a conducting bridge.",
+        "Notice the gate never touches the channel—an oxide barrier just nanometers thick keeps them completely isolated while still controlling huge current.",
+        "String billions of these invisible switches together and you get arithmetic, memory, apps, and every computer on Earth."
+      ],
+      "parts": [
+        {
+          "id": "substrate",
+          "label": "P-Type Substrate",
+          "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+          "fact": "Insulates when OFF"
+        },
+        {
+          "id": "source_well",
+          "label": "Source Well",
+          "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+          "fact": "Electron reservoir"
+        },
+        {
+          "id": "drain_well",
+          "label": "Drain Well",
+          "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+          "fact": "Current exit well"
+        },
+        {
+          "id": "oxide_layer",
+          "label": "Oxide Insulator",
+          "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+          "fact": "~1–2 nm thick"
+        },
+        {
+          "id": "gate_electrode",
+          "label": "Gate Electrode",
+          "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence—turning the switch ON instantly.",
+          "fact": "Billions of flips/s"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "gate_electrode",
+          "oxide_layer",
+          "source_well",
+          "drain_well",
+          "substrate"
+        ],
+        "motion": [
+          {
+            "part": "gate_electrode",
+            "text": "Voltage opens bridge"
+          },
+          {
+            "part": "source_well",
+            "text": "Electrons cross gap"
+          }
+        ],
+        "section": [
+          {
+            "part": "oxide_layer",
+            "text": "Field crosses glass"
+          }
+        ]
+      },
+      "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+      "stat": {
+        "value": "10⁹+/s",
+        "label": "Switching speed inside modern chips"
+      },
+      "everywhere": [
+        "Smartphones",
+        "Laptop CPUs",
+        "LED drivers",
+        "EV inverters"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/trangate.html",
+        "https://www.britannica.com/technology/MOSFET"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.12,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.35,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.65,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_ac_power_transformer",
+      "category": "electronic_machines",
+      "rig": "transformer",
+      "mode": "step_down",
+      "palette": "amber",
+      "title": "How a Transformer Changes Voltage With Zero Moving Parts",
+      "hook": "Power lines carry hundreds of thousands of volts, yet your wall charger outputs five. Two separate coils pull off the trade without even touching.",
+      "beats": [
+        "A transformer shifts high voltage down—or low voltage up—even though its input and output wires never electrically touch.",
+        "Inside is a laminated iron core wrapped with a high-turn primary coil on one leg and a low-turn secondary coil on the other.",
+        "Alternating current on the primary pulses a magnetic field around the iron ring back and forth fifty or sixty times every second.",
+        "That changing magnetic flux induces a matching current in the secondary coil, scaled exactly by the ratio of wire turns.",
+        "Half as many turns gives half the voltage and double the current—allowing electricity to travel across continents with far less heat loss."
+      ],
+      "parts": [
+        {
+          "id": "iron_core",
+          "label": "Laminated Iron Core",
+          "detail": "Thin insulated sheets of silicon steel form a closed magnetic highway, guiding magnetic energy from the left coil to the right with minimal waste.",
+          "fact": "Stacked steel sheets"
+        },
+        {
+          "id": "primary_coil",
+          "label": "Primary Coil",
+          "detail": "More turns of copper wire on the input side take high-voltage AC and turn it into an oscillating magnetic field inside the iron core.",
+          "fact": "More turns = higher V"
+        },
+        {
+          "id": "magnetic_flux",
+          "label": "AC Magnetic Flux",
+          "detail": "Invisible magnetic field lines surge clockwise and counterclockwise inside the core, carrying power across the gap without wires touching.",
+          "fact": "50–60 Hz pulsing"
+        },
+        {
+          "id": "secondary_coil",
+          "label": "Secondary Coil",
+          "detail": "Fewer wire turns on the output side catch that pulsing flux and step the voltage cleanly down while boosting available current.",
+          "fact": "V2/V1 = N2/N1"
+        },
+        {
+          "id": "terminals",
+          "label": "AC Terminals",
+          "detail": "Separate insulated lead pairs isolate your electronics from the incoming mains voltage while delivering stable stepped power.",
+          "fact": "Galvanic isolation"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "primary_coil",
+          "iron_core",
+          "secondary_coil",
+          "magnetic_flux"
+        ],
+        "motion": [
+          {
+            "part": "magnetic_flux",
+            "text": "Flux links both coils"
+          },
+          {
+            "part": "secondary_coil",
+            "text": "Turns ratio scales V"
+          }
+        ],
+        "section": [
+          {
+            "part": "iron_core",
+            "text": "No wire touches wire"
+          }
+        ]
+      },
+      "principle": "Mutual induction: changing AC flux in a shared iron core transfers power at a voltage strictly proportional to the coil turns ratio.",
+      "stat": {
+        "value": "N₂ / N₁",
+        "label": "Turns ratio sets output voltage"
+      },
+      "everywhere": [
+        "Pole transformers",
+        "Phone chargers",
+        "Microwaves",
+        "Doorbell chimes"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/transf.html",
+        "https://openstax.org/books/university-physics-volume-2/pages/14-6-transformers"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.15,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.45,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_car_differential_gear",
+      "category": "complex_systems",
+      "rig": "differential_gear",
+      "mode": "default",
+      "palette": "amber",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "hook": "Every time a car turns a corner, the outside wheel has to travel farther than the inside wheel. One brilliant cage of gears solves it silently.",
+      "beats": [
+        "If two car wheels shared a single solid axle, turning a corner would force one tire to skid and hop across the asphalt.",
+        "A car differential splits the power using a driveshaft pinion gear, a giant crown ring gear, orbiting spider gears, and separate left and right axle gears.",
+        "Driving straight, the ring gear spins the whole cage together and the spider gears lock up, turning both wheels identically.",
+        "In a turn, the slower inside tire resists rotation, causing the little spider gears to roll smoothly on their own pin and speed up the outer wheel by the exact difference.",
+        "That self-balancing geometry is why every rear-wheel and front-wheel drive car corners smoothly without shredding its tires."
+      ],
+      "parts": [
+        {
+          "id": "pinion_gear",
+          "label": "Pinion Gear",
+          "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+          "fact": "Turns power 90°"
+        },
+        {
+          "id": "ring_gear",
+          "label": "Ring Gear",
+          "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+          "fact": "Final drive ratio"
+        },
+        {
+          "id": "spider_gears",
+          "label": "Spider Gears",
+          "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+          "fact": "Splits wheel speed"
+        },
+        {
+          "id": "left_axle",
+          "label": "Left Axle Gear",
+          "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+          "fact": "Inner turn wheel"
+        },
+        {
+          "id": "right_axle",
+          "label": "Right Axle Gear",
+          "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel—keeping average speed locked to the ring gear.",
+          "fact": "L + R = 2 × cage"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "pinion_gear",
+          "ring_gear",
+          "spider_gears",
+          "left_axle",
+          "right_axle"
+        ],
+        "motion": [
+          {
+            "part": "spider_gears",
+            "text": "Roll to split speed"
+          },
+          {
+            "part": "right_axle",
+            "text": "Outer wheel speeds up"
+          }
+        ],
+        "section": [
+          {
+            "part": "ring_gear",
+            "text": "Cage averages L & R"
+          }
+        ]
+      },
+      "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+      "stat": {
+        "value": "1937",
+        "label": "Famous Jam Handy demo popularized it"
+      },
+      "everywhere": [
+        "Cars & trucks",
+        "SUVs",
+        "Tractors",
+        "RC buggies"
+      ],
+      "sources": [
+        "https://www.britannica.com/technology/differential-gear",
+        "https://en.wikipedia.org/wiki/Differential_(mechanical_device)"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.12,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.35,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.72,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "clang"
+        }
+      ]
+    },
+    {
+      "id": "mech_planetary_gearbox_epicyclic",
+      "category": "complex_systems",
+      "rig": "planetary_gear",
+      "mode": "default",
+      "palette": "mint",
+      "title": "How a Planetary Gearbox Hides Massive Torque in One Ring",
+      "hook": "Automatic transmissions and cordless drills pack huge gear reductions into a space smaller than a coffee mug. Look inside an epicyclic ring.",
+      "beats": [
+        "A normal pair of gears spreads wide sideways to get high torque. A planetary gearbox stacks everything symmetrically around a single center shaft.",
+        "It nests a central sun gear inside three orbiting planet gears, a linking carrier arm, an internal-toothed outer ring gear, and a central output shaft.",
+        "Hold the outer ring still and spin the sun gear: the three planets both spin on their pins and march steadily around the inside teeth.",
+        "Because torque splits equally across three meshing teeth sets at once, a planetary stage survives massive loads in a compact housing.",
+        "Lock a different element—ring, sun, or carrier—and the exact same tiny gearset produces overdrive, reduction, or instant reverse."
+      ],
+      "parts": [
+        {
+          "id": "ring_gear",
+          "label": "Outer Ring Gear",
+          "detail": "Teeth cut along the inside rim trap all three planet gears in a circular track. Clamping this ring fixes the gear ratio immediately.",
+          "fact": "Internal teeth"
+        },
+        {
+          "id": "sun_gear",
+          "label": "Sun Gear",
+          "detail": "The small center gear receives high-speed input torque and pushes outward symmetrically against every surrounding planet at once.",
+          "fact": "High-speed input"
+        },
+        {
+          "id": "planet_gears",
+          "label": "Planet Gears",
+          "detail": "Three evenly spaced gears share the load simultaneously, balancing sideways forces so the center shaft experiences almost zero bending.",
+          "fact": "3× load sharing"
+        },
+        {
+          "id": "carrier_arm",
+          "label": "Planet Carrier",
+          "detail": "A rigid triangular bridge joins all three planet axles, collecting their slow orbital march around the center into smooth torque.",
+          "fact": "Orbital output"
+        },
+        {
+          "id": "output_shaft",
+          "label": "Output Shaft",
+          "detail": "Aligned coaxially with the input shaft, the output exits straight out the center line—giving compact inline power delivery.",
+          "fact": "1 + R/S ratio"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "sun_gear",
+          "planet_gears",
+          "ring_gear",
+          "carrier_arm"
+        ],
+        "motion": [
+          {
+            "part": "planet_gears",
+            "text": "Spin + orbit inside ring"
+          },
+          {
+            "part": "carrier_arm",
+            "text": "Delivers high torque"
+          }
+        ],
+        "section": [
+          {
+            "part": "ring_gear",
+            "text": "Balanced radial load"
+          }
+        ]
+      },
+      "principle": "Sharing torque across multiple orbiting planet gears aligned between a sun and internal ring multiplies torque compactly.",
+      "stat": {
+        "value": "3.67:1",
+        "label": "Reduction with 12T sun & 32T ring"
+      },
+      "everywhere": [
+        "Automatic transmissions",
+        "Cordless drills",
+        "Wind turbine hubs",
+        "Mars rovers"
+      ],
+      "sources": [
+        "https://www.britannica.com/technology/epicyclic-gear-system",
+        "https://en.wikipedia.org/wiki/Epicyclic_gearing"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.35,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.7,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "clang"
+        }
+      ]
+    },
+    {
+      "id": "mech_solenoid_fluid_valve",
+      "category": "electromechanical",
+      "rig": "solenoid_valve",
+      "mode": "valve",
+      "palette": "cyan",
+      "title": "How a Tiny Coil Controls High-Pressure Water in Milliseconds",
+      "hook": "Washing machines, sprinklers, and rocket engines never twist a manual faucet. A hidden electromagnet snaps a steel valve open in a blink.",
+      "beats": [
+        "When a tiny microcontroller wants to open a pressurized pipe, it can't turn a knob—so it fires a solenoid valve instead.",
+        "Five compact pieces sit inside: a pressurized valve housing, a wound copper coil, a steel plunger, a return spring, and a rubber valve seal.",
+        "Pulse electricity through the coil and it turns into an instant magnet, yanking the plunger upward against the spring and lifting the rubber seal.",
+        "Kill the power and the spring immediately snaps the seal back down onto the seat, slamming the fluid path shut with zero leaks.",
+        "That simple pull-and-release dance happens inside irrigation valves, car fuel injectors, coffee makers, and ICU ventilators."
+      ],
+      "parts": [
+        {
+          "id": "housing",
+          "label": "Valve Housing",
+          "detail": "The machined lower body channels pressurized water or air straight toward a narrow central port controlled by the seal above.",
+          "fact": "Inlet → Outlet port"
+        },
+        {
+          "id": "coil",
+          "label": "Copper Coil",
+          "detail": "Hundreds of enameled copper turns convert a tiny control current into a concentrated magnetic pull right down the center bore.",
+          "fact": "Instant electromagnet"
+        },
+        {
+          "id": "plunger",
+          "label": "Steel Plunger",
+          "detail": "This ferromagnetic core gets sucked straight toward the center of the energized coil, converting magnetism directly into linear stroke.",
+          "fact": "10–30 ms response"
+        },
+        {
+          "id": "return_spring",
+          "label": "Return Spring",
+          "detail": "The moment power drops—even during a blackout—this coiled spring drives the plunger back down for fail-safe shutoff.",
+          "fact": "Fail-safe closed"
+        },
+        {
+          "id": "valve_seat",
+          "label": "Rubber Valve Seal",
+          "detail": "Bonded to the bottom tip of the plunger, the flexible elastomer seal squishes tight against the metal rim to stop pressurized leaks.",
+          "fact": "Zero-drip seating"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "coil",
+          "plunger",
+          "return_spring",
+          "valve_seat",
+          "housing"
+        ],
+        "motion": [
+          {
+            "part": "coil",
+            "text": "Pulls steel plunger up"
+          },
+          {
+            "part": "valve_seat",
+            "text": "Opens fluid port"
+          }
+        ],
+        "section": [
+          {
+            "part": "return_spring",
+            "text": "Power off = snap shut"
+          }
+        ]
+      },
+      "principle": "An energized copper coil generates a magnetic field that pulls a spring-loaded ferromagnetic plunger open against fluid pressure.",
+      "stat": {
+        "value": "15 ms",
+        "label": "Typical valve snap-open time"
+      },
+      "everywhere": [
+        "Washing machines",
+        "Fuel injectors",
+        "Smart sprinklers",
+        "Espresso machines"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/solenoid.html",
+        "https://www.britannica.com/technology/solenoid"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.12,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "plastic_snap"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_electromagnetic_relay",
+      "category": "electromechanical",
+      "rig": "solenoid_valve",
+      "mode": "relay",
+      "palette": "rose",
+      "title": "How a Relay Lets a Tiny Signal Switch Heavy Power Safely",
+      "hook": "Your car's dashboard button carries barely a trickle of current, yet it starts a massive engine. That magic bridge is an electromagnetic relay.",
+      "beats": [
+        "Send hundreds of amps straight through a dashboard switch and it would melt in seconds. Engineers isolate it using a relay.",
+        "Inside sit an insulated base, a low-power copper coil, a steel armature plunger, a return spring, and a pair of thick heavy-duty copper contacts.",
+        "A weak trigger signal energizes the coil, pulling the steel armature downward until the metal bridge slams across both heavy contacts.",
+        "Now massive power surges safely across the isolated heavy circuit while the delicate control electronics never even touch high voltage.",
+        "That audible click under your dashboard or inside a microwave is a relay quietly protecting every circuit around it."
+      ],
+      "parts": [
+        {
+          "id": "housing",
+          "label": "Insulated Base",
+          "detail": "The rigid housing separates the fragile low-voltage trigger side from the thick high-current copper contacts below.",
+          "fact": "Full isolation"
+        },
+        {
+          "id": "coil",
+          "label": "Trigger Coil",
+          "detail": "A fine copper winding draws just milliamps from a chip or sensor, yet builds enough magnetic pull to snap heavy contacts closed.",
+          "fact": "Milliamp control"
+        },
+        {
+          "id": "plunger",
+          "label": "Armature Core",
+          "detail": "Pulled forcefully into the magnetic field when triggered, the steel core carries the moving bridge bar down with crisp snap action.",
+          "fact": "Audible click"
+        },
+        {
+          "id": "return_spring",
+          "label": "Return Spring",
+          "detail": "As soon as the control current shuts off, spring tension jerks the contacts cleanly apart to stop arcing and cut power.",
+          "fact": "Breaks load cleanly"
+        },
+        {
+          "id": "valve_seat",
+          "label": "Contact Bridge",
+          "detail": "A wide conductive bar spans the two heavy output terminals, carrying tens or hundreds of amps with minimal resistance.",
+          "fact": "Switches 10–100+ A"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "coil",
+          "plunger",
+          "return_spring",
+          "valve_seat",
+          "housing"
+        ],
+        "motion": [
+          {
+            "part": "valve_seat",
+            "text": "Bridge closes heavy load"
+          },
+          {
+            "part": "coil",
+            "text": "Tiny control signal"
+          }
+        ],
+        "section": [
+          {
+            "part": "housing",
+            "text": "Control stays isolated"
+          }
+        ]
+      },
+      "principle": "A low-current electromagnet mechanically bridges high-current contacts, keeping control chips electrically isolated from heavy loads.",
+      "stat": {
+        "value": "1000×",
+        "label": "Typical load-to-trigger current gain"
+      },
+      "everywhere": [
+        "Car starters",
+        "Home HVAC boards",
+        "Elevator panels",
+        "Power strips"
+      ],
+      "sources": [
+        "https://www.britannica.com/technology/relay-electricity",
+        "https://www.allaboutcircuits.com/textbook/digital/chpt-5/relays/"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "plastic_snap"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.45,
+          "kind": "clang"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "pop"
+        }
+      ]
+    },
+    {
+      "id": "mech_loudspeaker_voice_coil",
+      "category": "electronic_machines",
+      "rig": "speaker_coil",
+      "mode": "speaker",
+      "palette": "rose",
+      "title": "How a Speaker Turns Tiny Electric Signals Into Sound Waves",
+      "hook": "Every song you hear comes from a paper cone vibrating back and forth thousands of times a second. Here's how a magnet moves music.",
+      "beats": [
+        "Sound is just air pushed in rhythmic ripples. A loudspeaker turns changing electric current straight into those vibrating waves.",
+        "Five core pieces work together: a fixed rear magnet, a suspended copper voice coil, a corrugated spider damper, a light paper cone, and the air in front.",
+        "Audio current flips direction thousands of times per second inside the voice coil, turning it into a rapidly reversing electromagnet.",
+        "Alternately repelled and pulled by the permanent magnet, the coil shuttles the rigid paper cone in and out in lockstep with the music waveform.",
+        "Deep bass moves the cone slowly with wide swings; crisp cymbals tremble thousands of times a second—launching sound straight to your ears."
+      ],
+      "parts": [
+        {
+          "id": "permanent_magnet",
+          "label": "Permanent Magnet",
+          "detail": "A heavy ring magnet locks a concentrated magnetic field around a narrow circular slot so the voice coil always sits in strong flux.",
+          "fact": "Static ring field"
+        },
+        {
+          "id": "voice_coil",
+          "label": "Voice Coil",
+          "detail": "Lightweight copper wire coiled onto a cylinder receives the oscillating music signal and instantaneously feels alternating push-pull force.",
+          "fact": "20–20,000 Hz"
+        },
+        {
+          "id": "spider_damper",
+          "label": "Spider Suspension",
+          "detail": "A rippled fabric spring centers the coil in its microscopic air gap while letting it shuttle cleanly forward and backward without rubbing.",
+          "fact": "Centers & restores"
+        },
+        {
+          "id": "paper_cone",
+          "label": "Diaphragm Cone",
+          "detail": "Flared light yet stiff, the cone multiplies the coil's tiny push across a wide surface area to shove large volumes of air efficiently.",
+          "fact": "Moves air cleanly"
+        },
+        {
+          "id": "sound_waves",
+          "label": "Pressure Waves",
+          "detail": "Each forward push squeezes air molecules together; each pullback stretches them—sending traveling sound ripples at 343 meters per second.",
+          "fact": "343 m/s in air"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "permanent_magnet",
+          "voice_coil",
+          "spider_damper",
+          "paper_cone"
+        ],
+        "motion": [
+          {
+            "part": "voice_coil",
+            "text": "Current reverses rapidly"
+          },
+          {
+            "part": "paper_cone",
+            "text": "Pumps air ripples"
+          }
+        ],
+        "section": [
+          {
+            "part": "permanent_magnet",
+            "text": "Air gap focuses flux"
+          }
+        ]
+      },
+      "principle": "Alternating audio current in a coil suspended inside a permanent magnet produces Lorentz forces that vibrate a cone to create sound.",
+      "stat": {
+        "value": "20 kHz",
+        "label": "Top frequency humans hear"
+      },
+      "everywhere": [
+        "Headphones",
+        "Phone speakers",
+        "Concert subwoofers",
+        "Car stereos"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/Audio/spk.html",
+        "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_air_conditioner_cycle",
+      "category": "complex_systems",
+      "rig": "refrigeration_loop",
+      "mode": "ac",
+      "palette": "cyan",
+      "title": "How an Air Conditioner Pumps Heat Out of a Hot Room",
+      "hook": "Air conditioners don't actually make cold. They steal heat from inside your house and dump it outdoors using one sealed loop.",
+      "beats": [
+        "Cold isn't a substance—it's simply missing heat. An air conditioner runs a repeating phase-change loop that ferries indoor heat straight outside.",
+        "Four key components connect in a sealed circle: a compressor, an outdoor condenser coil, a narrow expansion valve, and an indoor evaporator coil carrying refrigerant.",
+        "Inside, cold liquid refrigerant boils into gas, soaking up huge heat energy from your room air. The compressor then squeezes that gas until it turns blazing hot.",
+        "Outdoors, the hot pressurized gas cools through finned condenser pipes, dumping that stolen heat into the backyard and turning back into liquid.",
+        "The throttling valve then drops its pressure sharply, chilling the liquid again—and the heat-pumping cycle runs effortlessly all summer."
+      ],
+      "parts": [
+        {
+          "id": "compressor",
+          "label": "Compressor",
+          "detail": "This motorized pump squeezes cool low-pressure gas into super-hot high-pressure gas so it's hotter than the outdoor summer air.",
+          "fact": "Raises T & P"
+        },
+        {
+          "id": "condenser",
+          "label": "Condenser Coil",
+          "detail": "Mounted outdoors with cooling fins, this coil sheds heat into the breeze as high-pressure vapor condenses back into warm liquid.",
+          "fact": "Dumps heat outside"
+        },
+        {
+          "id": "expansion_valve",
+          "label": "Expansion Valve",
+          "detail": "A microscopic choke point drops liquid pressure suddenly, flash-chilling the refrigerant into a freezing mist before it enters the room.",
+          "fact": "Rapid pressure drop"
+        },
+        {
+          "id": "evaporator",
+          "label": "Evaporator Coil",
+          "detail": "Indoors, the cold refrigerant boils back into gas, pulling latent heat out of room air blown softly across its chilled aluminum fins.",
+          "fact": "Absorbs room heat"
+        },
+        {
+          "id": "refrigerant",
+          "label": "Refrigerant Loop",
+          "detail": "Specially chosen fluid that boils and condenses at convenient temperatures, cycling endlessly inside sealed copper tubing without ever getting used up.",
+          "fact": "Closed phase loop"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "compressor",
+          "condenser",
+          "expansion_valve",
+          "evaporator"
+        ],
+        "motion": [
+          {
+            "part": "compressor",
+            "text": "Squeezes gas hot"
+          },
+          {
+            "part": "evaporator",
+            "text": "Boils to absorb heat"
+          }
+        ],
+        "section": [
+          {
+            "part": "expansion_valve",
+            "text": "Pressure drop chills"
+          }
+        ]
+      },
+      "principle": "Vapor-compression cycle: pressure shifts let refrigerant evaporate cold indoors to absorb heat and condense hot outdoors to reject it.",
+      "stat": {
+        "value": "3–4×",
+        "label": "Heat moved per unit of electricity"
+      },
+      "everywhere": [
+        "Home AC units",
+        "Car climate control",
+        "Heat pumps",
+        "Data centers"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/heatpump.html",
+        "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_fridge_vapor_compression",
+      "category": "complex_systems",
+      "rig": "refrigeration_loop",
+      "mode": "fridge",
+      "palette": "mint",
+      "title": "Why the Back of Your Fridge Is Warm When Inside Is Freezing",
+      "hook": "Touch the dusty grille behind a refrigerator and you'll feel steady warmth. That heat came straight out of your cold leftovers.",
+      "beats": [
+        "Every refrigerator is a tiny heat conveyor belt moving warmth from inside an insulated box out into your kitchen floor.",
+        "Hidden in the walls are a sealed compressor, a rear condenser grille, a capillary expansion valve, an interior evaporator coil, and circulating refrigerant.",
+        "Inside the fridge walls, low-pressure refrigerant evaporates cold, soaking heat away from milk, fruit, and ice trays.",
+        "Down underneath, the compressor squeezes that vapor hotter than your kitchen air so the black rear condenser pipes can safely release it.",
+        "A thermostat clicks the compressor on only when needed—which is why your kitchen feels slightly warmer while the freezer stays frozen solid."
+      ],
+      "parts": [
+        {
+          "id": "compressor",
+          "label": "Sealed Compressor",
+          "detail": "The dark humming dome at the base pressurizes vaporized refrigerant so it can condense above room temperature.",
+          "fact": "Hums at bottom rear"
+        },
+        {
+          "id": "condenser",
+          "label": "Rear Condenser",
+          "detail": "Those warm metal coils along the back release all the food's stolen heat straight into the surrounding kitchen air.",
+          "fact": "Why the back is warm"
+        },
+        {
+          "id": "expansion_valve",
+          "label": "Capillary Valve",
+          "detail": "A hair-thin coiled tube chokes flow pressure suddenly, sending icy low-pressure liquid droplets surging into the cabinet coil.",
+          "fact": "Tiny pressure choke"
+        },
+        {
+          "id": "evaporator",
+          "label": "Freezer Evaporator",
+          "detail": "Chilled refrigerant boils inside hidden aluminum channels, chilling the interior air down to 3°C in the fridge and -18°C in the freezer.",
+          "fact": "3°C / -18°C zones"
+        },
+        {
+          "id": "refrigerant",
+          "label": "Sealed Refrigerant",
+          "detail": "Recirculated endlessly in hermetically brazed copper tubes, the working fluid never needs refilling unless a pipe cracks.",
+          "fact": "Hermetic cycle"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "compressor",
+          "condenser",
+          "expansion_valve",
+          "evaporator"
+        ],
+        "motion": [
+          {
+            "part": "condenser",
+            "text": "Releases food heat"
+          },
+          {
+            "part": "evaporator",
+            "text": "Freezes cabinet air"
+          }
+        ],
+        "section": [
+          {
+            "part": "refrigerant",
+            "text": "Phase change moves heat"
+          }
+        ]
+      },
+      "principle": "Second-law heat pumping: electric work elevates refrigerant temperature so indoor heat flows naturally out into the warmer room.",
+      "stat": {
+        "value": "-18°C",
+        "label": "Standard safe freezer temperature"
+      },
+      "everywhere": [
+        "Home refrigerators",
+        "Wine coolers",
+        "Supermarket aisles",
+        "Ice cream freezers"
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps",
+        "https://www.britannica.com/technology/refrigeration"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_camera_aperture_shutter",
+      "category": "electronic_machines",
+      "rig": "camera_shutter",
+      "mode": "camera",
+      "palette": "amber",
+      "title": "How a Camera Lens, Iris, and Shutter Freeze Time",
+      "hook": "Press one button and a camera bends stray sunlight into a razor-sharp picture in one-thousandth of a second. Here's the precision stack inside.",
+      "beats": [
+        "Without precision glass and timing, a digital sensor would just record a glowing white blur. Three stacked stages sculpt the light first.",
+        "Light passes through a curved glass lens, a mechanical iris aperture, a fast focal-plane shutter curtain, and finally hits millions of pixels on a CMOS sensor.",
+        "The convex lens bends diverging rays so every point from the subject lands focused sharply on the exact same pixel plane.",
+        "The iris narrows or widens to control brightness and background blur, while the shutter curtain flashes a narrow slit across the sensor to freeze fast motion.",
+        "Millions of silicon photodiodes convert those arriving photons straight into numbers—turning a fraction of a millisecond into a crisp memory."
+      ],
+      "parts": [
+        {
+          "id": "glass_lens",
+          "label": "Convex Glass Lens",
+          "detail": "Precision-ground curved glass refracts scattered light rays inward so they converge sharply onto the flat sensor behind.",
+          "fact": "Bends & focuses rays"
+        },
+        {
+          "id": "iris_blades",
+          "label": "Aperture Iris",
+          "detail": "Overlapping thin metal blades pivot together in a circle, throttling how much light enters and shaping background bokeh blur.",
+          "fact": "f/1.4 to f/22 stops"
+        },
+        {
+          "id": "shutter_curtain",
+          "label": "Shutter Curtain",
+          "detail": "Two fast-moving blinds race across the sensor leaving a crisp moving slit—letting light strike for as little as 1/4000 of a second.",
+          "fact": "Up to 1/4000 s"
+        },
+        {
+          "id": "cmos_sensor",
+          "label": "CMOS Sensor",
+          "detail": "An array of millions of microscopic silicon photodiodes turns incoming photons directly into voltage signals that build every pixel.",
+          "fact": "Millions of pixels"
+        },
+        {
+          "id": "light_rays",
+          "label": "Light Rays",
+          "detail": "Refracted beams cross at the focal plane; moving the lens slightly forward or back keeps subjects sharp from inches to infinity.",
+          "fact": "Focal convergence"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "glass_lens",
+          "iris_blades",
+          "shutter_curtain",
+          "cmos_sensor"
+        ],
+        "motion": [
+          {
+            "part": "iris_blades",
+            "text": "Controls aperture size"
+          },
+          {
+            "part": "shutter_curtain",
+            "text": "Fast slit freezes motion"
+          }
+        ],
+        "section": [
+          {
+            "part": "cmos_sensor",
+            "text": "Photons → pixel data"
+          }
+        ]
+      },
+      "principle": "Optical refraction focuses light through a variable aperture and timed shutter slit onto a grid of light-measuring photodiodes.",
+      "stat": {
+        "value": "1/4000 s",
+        "label": "Typical mechanical shutter freeze speed"
+      },
+      "everywhere": [
+        "Mirrorless cameras",
+        "DSLRs",
+        "Cinema lenses",
+        "Smartphone modules"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/lens.html",
+        "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "plastic_snap"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
         }
       ]
     }
