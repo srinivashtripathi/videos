@@ -1,4 +1,4 @@
-name: Twice-Daily Stickman Comedy (Bloodshot Physics) Shorts Pipeline
+name: Twice-Daily "How Everything Works" Mechanism Motion-Graphics Shorts Pipeline
 
 on:
   schedule:
@@ -7,11 +7,12 @@ on:
   workflow_dispatch:
     inputs:
       niche_pack:
-        description: "Pluggable niche pack (fable_twist_50s default, daily_life_comedy, finance_satire, history_roasts, tech_comedy)"
+        description: "Pluggable niche pack (mechanics_of_everything default, fable_twist_50s, daily_life_comedy, finance_satire, history_roasts, tech_comedy)"
         required: false
-        default: "fable_twist_50s"
+        default: "mechanics_of_everything"
         type: choice
         options:
+          - "mechanics_of_everything"
           - "fable_twist_50s"
           - "daily_life_comedy"
           - "finance_satire"
@@ -56,13 +57,13 @@ on:
           - "9:16"
           - "16:9"
       scenes:
-        description: "Target scene count (default 5 for ~50s Millbrook physics fables)"
+        description: "Target scene count (mechanism packs ignore this: hook, disassemble, one scene per part, reassemble, cross-section, payoff)"
         required: false
-        default: "5"
+        default: "10"
       duration:
-        description: "Target duration in seconds (default 50 for Millbrook physics fables)"
+        description: "Target duration in seconds (default 95 for mechanism teardown explainers)"
         required: false
-        default: "50"
+        default: "95"
       voice:
         description: "Kokoro TTS voice ID"
         required: false
@@ -131,9 +132,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Blender, Xvfb, Mesa, FFmpeg, Devanagari fonts, and pipeline dependencies
+      - name: Install FFmpeg, fonts, Chrome deps, and pipeline dependencies (Blender only for fable pack)
         run: |
-          sudo apt-get update && sudo apt-get install -y blender xvfb libgl1-mesa-dri libegl1 libxi6 libxrender1 fonts-noto-core ffmpeg
+          PACK="${{ github.event.inputs.niche_pack || 'mechanics_of_everything' }}"
+          sudo apt-get update
+          sudo apt-get install -y xvfb libgl1-mesa-dri libegl1 libxi6 libxrender1 fonts-noto-core fonts-inter ffmpeg || sudo apt-get install -y xvfb libgl1-mesa-dri libegl1 libxi6 libxrender1 fonts-noto-core ffmpeg
+          if [ "$PACK" = "fable_twist_50s" ]; then
+            sudo apt-get install -y blender
+          fi
           python3 -m pip install -q kokoro-onnx edge-tts soundfile faster-whisper numpy scipy pillow huggingface_hub pyyaml google-api-python-client google-auth
           python3 -m pip install -q pedalboard || echo "pedalboard skipped; scipy reverb fallback active"
           npm install --prefix scripts/remotion_explainer --no-audit --no-fund
@@ -179,10 +185,12 @@ jobs:
         env:
           QWEN35B_API_KEY: ${{ secrets.QWEN35B_API_KEY }}
         run: |
-          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'mechanics_of_everything' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
           ARGS=(--niche-pack "$PACK" --lang "$LANG")
-          if [ "$PACK" = "fable_twist_50s" ]; then
+          if [ "$PACK" = "mechanics_of_everything" ]; then
+            ARGS+=(--style-profile mechanism_motion)
+          elif [ "$PACK" = "fable_twist_50s" ]; then
             ARGS+=(--style-profile fable_3d_diorama)
           fi
           if [ -n "${{ github.event.inputs.video_id }}" ]; then
@@ -197,7 +205,7 @@ jobs:
           if [ -n "${{ github.event.inputs.scenes }}" ]; then
             ARGS+=(--scenes "${{ github.event.inputs.scenes }}")
           fi
-          DUR="${{ github.event.inputs.duration || '50' }}"
+          DUR="${{ github.event.inputs.duration || '95' }}"
           ARGS+=(--duration "$DUR")
 
           OUT=$(node scripts/step_a_draft_verify.mjs "${ARGS[@]}")
@@ -214,7 +222,7 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           VOICE="${{ github.event.inputs.voice || 'am_michael' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'mechanics_of_everything' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
           TTS_BACKEND="${{ github.event.inputs.tts_backend || 'auto' }}"
           ARGS=(--video-id "$VID" --voice "$VOICE" --niche-pack "$PACK" --lang "$LANG" --tts-backend "$TTS_BACKEND")
@@ -230,10 +238,12 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'mechanics_of_everything' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
           CARGS=(--video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT")
-          if [ "$PACK" = "fable_twist_50s" ]; then
+          if [ "$PACK" = "mechanics_of_everything" ]; then
+            CARGS+=(--style-profile mechanism_motion)
+          elif [ "$PACK" = "fable_twist_50s" ]; then
             CARGS+=(--style-profile fable_3d_diorama)
           fi
           python3 scripts/step_c_shots.py "${CARGS[@]}"
@@ -243,10 +253,10 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'mechanics_of_everything' }}"
           node scripts/physics_bake.mjs --video-id "$VID" --niche-pack "$PACK" --aspect "$ASPECT" --fps 24
 
-      - name: "Step D: Hybrid render (Blender GP / 4-Angle Remotion), soundboard, Visual Critic & QC"
+      - name: "Step D: Render (Remotion mechanism engine / Blender / Rico), soundboard, QC"
         id: step_d
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -254,11 +264,13 @@ jobs:
         run: |
           VID="${{ steps.step_a.outputs.video_id }}"
           ASPECT="${{ github.event.inputs.aspect || '9:16' }}"
-          PACK="${{ github.event.inputs.niche_pack || 'fable_twist_50s' }}"
+          PACK="${{ github.event.inputs.niche_pack || 'mechanics_of_everything' }}"
           LANG="${{ github.event.inputs.lang || 'en' }}"
           ENGINE="${{ github.event.inputs.render_engine || 'auto' }}"
           ARGS=(--video-id "$VID" --niche-pack "$PACK" --lang "$LANG" --aspect "$ASPECT" --render-engine "$ENGINE")
-          if [ "$PACK" = "fable_twist_50s" ]; then
+          if [ "$PACK" = "mechanics_of_everything" ]; then
+            ARGS+=(--style-profile mechanism_motion)
+          elif [ "$PACK" = "fable_twist_50s" ]; then
             ARGS+=(--style-profile fable_3d_diorama)
           fi
           if [ "${{ github.event.inputs.burn_captions }}" = "true" ]; then
@@ -339,11 +351,16 @@ jobs:
           git add -f topics/queue.json || true
           git add -f .cache/skills_usage_history.json || true
           git add -f .cache/used_physics_principles.json 2>/dev/null || true
-          git add "scripts/${VID}.json" "shots/${VID}/shots.json" "shots/${VID}/skill_plan.json" "shots/${VID}/physics_events.json" "audio/${VID}/timestamps.json" "audio/${VID}/lipsync_tracks.json" "audio/${VID}/"*.timestamps.json 2>/dev/null || true
-          git add "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png" 2>/dev/null || true
+          git add -f .cache/used_mechanisms.json 2>/dev/null || true
+          # One pathspec per call: a single missing file would otherwise abort the whole git add
+          for f in "scripts/${VID}.json" "shots/${VID}/shots.json" "shots/${VID}/skill_plan.json" "shots/${VID}/physics_events.json" \
+                   "audio/${VID}/timestamps.json" "audio/${VID}/lipsync_tracks.json" "audio/${VID}/"*.timestamps.json \
+                   "renders/${VID}/metadata.json" "renders/${VID}/qc_report.json" "renders/${VID}/captions.srt" "renders/${VID}/thumbnail.png"; do
+            [ -e "$f" ] && git add "$f" || true
+          done
           git add episodes/viral-radar-*.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "chore: automated video run (${VID})"
-          git pull --rebase --autostash -X ours origin main || true
+          git pull --rebase --autostash -X ours origin "${{ github.ref_name }}" || true
           git push
 
       - name: Pipeline run summary

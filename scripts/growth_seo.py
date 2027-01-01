@@ -104,7 +104,7 @@ def optimize_title(raw_title: str, topic: str, is_short: bool = True) -> str:
     return base
 
 
-def build_tiered_hashtags(topic: str, category: str, scenes: list[dict[str, Any]], max_count: int = 7) -> list[str]:
+def build_tiered_hashtags(topic: str, category: str, scenes: list[dict[str, Any]], max_count: int = 7, broad_tag: str | None = "#StickmanComedy") -> list[str]:
     """
     Build a high-signal, non-spammy tiered hashtag list (strictly 6-8 tags):
       - Tier 1 (Broad Discovery): #Shorts, #StickmanComedy
@@ -122,10 +122,11 @@ def build_tiered_hashtags(topic: str, category: str, scenes: list[dict[str, Any]
 
     # Tier 1: broad
     add_tag("#Shorts")
-    add_tag("#StickmanComedy")
+    if broad_tag:
+        add_tag(broad_tag)
 
     # Tier 2: niche
-    for nh in NICHE_HASHTAGS.get(category, ["#FunnyShorts", "#Relatable"])[:3]:
+    for nh in NICHE_HASHTAGS.get(category, ["#FunnyShorts", "#Relatable"] if broad_tag else [])[:3]:
         add_tag(nh)
 
     # Tier 3: topic-specific
@@ -259,7 +260,8 @@ def build_growth_package(
     if pack_htags:
         hashtags = []
         seen_h: set[str] = set()
-        for h in pack_htags + build_tiered_hashtags(topic, category, scenes, max_count=7):
+        # Packs that define their own hashtags own the broad tier too (no comedy default leaking in)
+        for h in pack_htags + build_tiered_hashtags(topic, category, scenes, max_count=7, broad_tag=None):
             hk = h.lower()
             if h.startswith("#") and hk not in seen_h and len(hashtags) < 7:
                 seen_h.add(hk)

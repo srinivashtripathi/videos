@@ -905,6 +905,41 @@ def main() -> int:
     pack_data = load_niche_pack(resolved_pack_id, root=root)
     resolved_lang = str(args.lang or script_data.get("lang") or ts_data.get("lang") or "en").strip().lower()
 
+    # Mechanics-of-everything: deterministic role-driven mechanism shots (no LLM, no comedy director)
+    if (
+        str(getattr(args, "style_profile", "") or script_data.get("style_profile") or "") == "mechanism_motion"
+        or str(pack_data.get("renderer_backend") or "") == "remotion_mechanism"
+        or str(script_data.get("renderer_backend") or "") == "remotion_mechanism"
+    ):
+        from mechanism_pipeline import build_mechanism_shots
+        mech_payload = build_mechanism_shots(script_data, ts_data, pack_data, aspect=args.aspect, lang=resolved_lang)
+        mech_payload["video_id"] = args.video_id
+        shots_dir = root / "shots" / args.video_id
+        shots_dir.mkdir(parents=True, exist_ok=True)
+        shots_path = shots_dir / "shots.json"
+        shots_path.write_text(json.dumps(mech_payload, indent=2) + "\n", encoding="utf-8")
+        # Stub skill plan so downstream tooling / the CI commit step find the expected file
+        (shots_dir / "skill_plan.json").write_text(json.dumps({
+            "video_id": args.video_id,
+            "style_profile": "mechanism_motion",
+            "renderer_backend": "remotion_mechanism",
+            "skills": ["remotion-best-practices", "motion-graphics", "anatomy"],
+            "cutaways": [],
+            "note": "Mechanism pack renders every shot with the deterministic Remotion mechanism engine; no skill cutaway routing.",
+        }, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps({
+            "video_id": args.video_id,
+            "aspect_ratio": args.aspect,
+            "generator": mech_payload["generator"],
+            "style_profile": "mechanism_motion",
+            "rig": mech_payload["rig"],
+            "shot_count": len(mech_payload["shots"]),
+            "roles": [s["role"] for s in mech_payload["shots"]],
+            "total_duration_sec": round(sum(s["duration_sec"] for s in mech_payload["shots"]), 3),
+            "shots_path": str(shots_path),
+        }, indent=2))
+        return 0
+
     skill_plan = build_episode_skill_plan(
         video_id=args.video_id,
         category=category,

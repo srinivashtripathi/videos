@@ -1,14 +1,20 @@
 {
-  "channelName": "Millbrook Physics Fables",
-  "style_profile": "fable_3d_diorama",
-  "active_niche_pack": "fable_twist_50s",
-  "mode": "millbrook-3d-diorama-physics-fable",
-  "visualStyle": "fable_3d_diorama",
+  "channelName": "How Everything Works — Mechanics of Everyday Things",
+  "style_profile": "mechanism_motion",
+  "active_niche_pack": "mechanics_of_everything",
+  "mode": "mechanism-motion-graphics-explainer",
+  "visualStyle": "mechanism_motion",
   "defaultLanguage": "en",
   "defaultAspectRatio": "9:16",
-  "supportedAspectRatios": ["9:16", "16:9"],
-  "target_duration_s": 50,
-  "duration_range_s": [44, 58],
+  "supportedAspectRatios": [
+    "9:16",
+    "16:9"
+  ],
+  "target_duration_s": 95,
+  "duration_range_s": [
+    70,
+    130
+  ],
   "burn_captions": false,
   "show_subscribe_pill": false,
   "allow_fullscreen_explainer_cutaways": false,
@@ -31,22 +37,82 @@
     "work_school_life"
   ],
   "categories": {
-    "married_life": { "label": "Married Life Comedy", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "sarcastic_real_life": { "label": "Sarcastic Real Life", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "friends_chaos": { "label": "Friends Chaos", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "enemies_rivals": { "label": "Enemies & Petty Rivals", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "daily_struggles": { "label": "Daily Struggles", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "social_awkwardness": { "label": "Social Awkwardness", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "morning_chaos": { "label": "Morning & Alarm Chaos", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "kitchen_fails": { "label": "Kitchen & Cooking Fails", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "commute_struggles": { "label": "Commute & Traffic Comedy", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "home_chores": { "label": "Home Chores & Roommates", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "shopping_money": { "label": "Shopping & Wallet Comedy", "neutralityRequired": false, "youtubeCategoryId": "23" },
-    "work_school_life": { "label": "Work, School & Daily Life", "neutralityRequired": false, "youtubeCategoryId": "23" }
+    "married_life": {
+      "label": "Married Life Comedy",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "sarcastic_real_life": {
+      "label": "Sarcastic Real Life",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "friends_chaos": {
+      "label": "Friends Chaos",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "enemies_rivals": {
+      "label": "Enemies & Petty Rivals",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "daily_struggles": {
+      "label": "Daily Struggles",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "social_awkwardness": {
+      "label": "Social Awkwardness",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "morning_chaos": {
+      "label": "Morning & Alarm Chaos",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "kitchen_fails": {
+      "label": "Kitchen & Cooking Fails",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "commute_struggles": {
+      "label": "Commute & Traffic Comedy",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "home_chores": {
+      "label": "Home Chores & Roommates",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "shopping_money": {
+      "label": "Shopping & Wallet Comedy",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    },
+    "work_school_life": {
+      "label": "Work, School & Daily Life",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "23"
+    }
   },
   "formats": {
-    "longForm": { "ratio": "16:9", "resolution": "1920x1080", "fps": 24, "targetDurationSec": 180, "sampleDurationSec": 22 },
-    "shorts": { "ratio": "9:16", "resolution": "1080x1920", "fps": 24, "targetDurationSec": 22, "sampleDurationSec": 22 }
+    "longForm": {
+      "ratio": "16:9",
+      "resolution": "1920x1080",
+      "fps": 24,
+      "targetDurationSec": 180,
+      "sampleDurationSec": 22
+    },
+    "shorts": {
+      "ratio": "9:16",
+      "resolution": "1080x1920",
+      "fps": 24,
+      "targetDurationSec": 22,
+      "sampleDurationSec": 22
+    }
   },
   "dailySchedule": {
     "runsPerDay": 2,
@@ -56,9 +122,12 @@
     "rotateCategories": true
   },
   "videoGeneration": {
-    "mode": "rico-authentic-25d-puppet-comedy",
-    "providers": ["rico_25d_puppet", "qwen-nim-comedy-director"],
-    "renderer_backend": "rico_25d_puppet",
+    "mode": "remotion-mechanism-motion-graphics",
+    "providers": [
+      "remotion_mechanism",
+      "mechanism_bank"
+    ],
+    "renderer_backend": "remotion_mechanism",
     "video_model_used": false,
     "claude_used": false
   },
@@ -77,7 +146,7 @@
     "preferredTtsProvider": "kokoro-onnx",
     "defaultVoice": "am_michael",
     "masterLufs": -14,
-    "moodAdaptiveUnderscore": false,
-    "ricoSoundboardSfx": true
+    "moodAdaptiveUnderscore": true,
+    "ricoSoundboardSfx": false
   }
 }

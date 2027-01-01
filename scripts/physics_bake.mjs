@@ -668,6 +668,18 @@ async function main() {
   const shotsDoc = JSON.parse(fs.readFileSync(shotsPath, 'utf8'));
   const shots = Array.isArray(shotsDoc.shots) ? shotsDoc.shots : [];
 
+  // Mechanism motion graphics animate analytically inside Remotion; no rigid-body bake needed.
+  if (shotsDoc.style_profile === 'mechanism_motion' || shotsDoc.renderer_backend === 'remotion_mechanism') {
+    const outDir = path.join(root, 'shots', videoId);
+    fs.mkdirSync(outDir, { recursive: true });
+    const trackPath = path.join(outDir, 'physics_track.json');
+    const eventsPath = path.join(outDir, 'physics_events.json');
+    fs.writeFileSync(trackPath, JSON.stringify({ video_id: videoId, engine: 'none_mechanism_motion', fps, aspect_ratio: aspect, total_frames: 0, scenes: {} }));
+    fs.writeFileSync(eventsPath, '[]\n');
+    console.log(JSON.stringify({ video_id: videoId, engine: 'none_mechanism_motion', scenes_baked: 0, total_frames: 0, physics_events_count: 0, physics_track_path: trackPath, physics_events_path: eventsPath }, null, 2));
+    return;
+  }
+
   const prosodyPath = path.join(root, 'audio', videoId, 'prosody.json');
   let prosodyScenes = {};
   if (fs.existsSync(prosodyPath)) {

@@ -9,6 +9,7 @@ import { DailyComedyScene } from './DailyComedyScene';
 import { ThreeDailyStage } from './ThreeDailyStage';
 import { RicoCameraStage } from './RicoCameraStage';
 import { FableCutawayStage } from './FableCutawayStage';
+import { MechanismScene, MechanismSpec } from './MechanismScene';
 import { ComedyBlueprint } from './dailyComedyRooms';
 
 export interface WordTiming {
@@ -39,6 +40,7 @@ export interface ExplainerProps {
   visualBlueprint?: VisualBlueprint | null;
   comedyBlueprint?: ComedyBlueprint | null;
   fableCutaway?: { mode: string; title: string; principle: string; labels: string[]; simplified_note?: string } | null;
+  mechanism?: MechanismSpec | null;
   physicsFrames?: any[] | null;
   physicsEvents?: any[] | null;
   prosodyFrames?: any[] | null;
@@ -112,6 +114,7 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   visualBlueprint = null,
   comedyBlueprint = null,
   fableCutaway = null,
+  mechanism = null,
   physicsFrames = null,
   physicsEvents = null,
   prosodyFrames = null,
@@ -149,6 +152,32 @@ export const ExplainerComposition: React.FC<ExplainerProps> = ({
   // Millbrook 2D Animated Physics Cross-Section Cutaway renderer
   const resolvedStyle = String(styleProfile || (comedyBlueprint as any)?.style_profile || '');
   const resolvedBackend = String(rendererBackend || (comedyBlueprint as any)?.renderer_backend || '');
+  // Mechanics-of-everything: deterministic Canvas2D mechanism motion graphics
+  if (resolvedStyle === 'mechanism_motion' || resolvedBackend === 'remotion_mechanism' || mechanism) {
+    const spec: MechanismSpec = mechanism || {
+      rig: rigType || 'gear_train',
+      role: 'motion',
+      title,
+      category_label: categoryLabel,
+      parts: [],
+      callouts: [],
+    };
+    return (
+      <AbsoluteFill style={{ backgroundColor: '#0d1117', fontFamily: "'Inter', 'Noto Sans', sans-serif" }}>
+        <MechanismScene
+          spec={spec}
+          words={words}
+          narration={narration}
+          watermarkText={watermarkText}
+          frame={frame}
+          fps={fps}
+          durationInFrames={durationInFrames}
+          width={width}
+          height={height}
+        />
+      </AbsoluteFill>
+    );
+  }
   if (resolvedStyle === 'fable_cutaway_2d' || resolvedBackend === 'fable_cutaway_2d' || fableCutaway) {
     return (
       <AbsoluteFill style={{ backgroundColor: '#F5EBD0', fontFamily: "'Inter', 'Noto Sans', sans-serif" }}>
