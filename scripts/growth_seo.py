@@ -126,7 +126,7 @@ def build_tiered_hashtags(topic: str, category: str, scenes: list[dict[str, Any]
         add_tag(broad_tag)
 
     # Tier 2: niche
-    for nh in NICHE_HASHTAGS.get(category, ["#FunnyShorts", "#Relatable"])[:3]:
+    for nh in NICHE_HASHTAGS.get(category, ["#FunnyShorts", "#Relatable"] if broad_tag else [])[:3]:
         add_tag(nh)
 
     # Tier 3: topic-specific
