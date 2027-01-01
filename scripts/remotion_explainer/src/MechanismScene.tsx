@@ -231,7 +231,8 @@ function measureRig(rigName: string, mode: string, explode: number, pal: Palette
   const octx = off.getContext('2d');
   if (!octx) return fallback;
   const rig = resolveRig(rigName);
-  for (const tt of [0, 0.37, 0.81, 1.29, 2.05, 3.1]) {
+  // Sample across ~9 s so slow periodic motions (e.g. 7 s zipper slider cycle) contribute their full extents
+  for (const tt of [0, 0.37, 0.81, 1.29, 2.05, 3.1, 3.9, 4.7, 5.6, 6.5, 7.4, 8.3, 9.1, 11.8]) {
     octx.save();
     octx.translate(S / 2, S / 2);
     octx.scale(k, k);
@@ -313,7 +314,7 @@ export const MechanismScene: React.FC<Props> = ({ spec, words, narration, waterm
       panX = Math.sin(t * 0.7) * 22;
     } else if (role === 'section') {
       camMul = lerp(1.0, 1.1, camEase);
-      stageTop = 560; stageBottom = spec.stat ? 1390 : 1470;
+      stageTop = 560; stageBottom = spec.stat ? 1270 : 1470;
       const wipe = smooth(clamp((local - 0.45) / 1.3, 0, 1));
       cutX = lerp(VW + 60, 140, wipe);
     } else {

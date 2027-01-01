@@ -2001,7 +2001,16 @@ async function runMechanismStepA(args, config, pack) {
     return [];
   };
 
-  const scenes = chosen.beats.map((text, idx) => ({
+  // Deterministic subscribe/comment loop on the payoff beat (Shorts retention lever; per-mechanism rotation)
+  const ctaLines = Array.isArray(pack.seo_policy?.payoff_cta_lines) ? pack.seo_policy.payoff_cta_lines.filter(Boolean) : [];
+  const ctaIdx = ctaLines.length ? [...chosen.id].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 9973, 7) % ctaLines.length : -1;
+  const beatTexts = chosen.beats.map((text, idx) => {
+    if (idx !== chosen.beats.length - 1 || ctaIdx < 0) return text;
+    const base = String(text).trim();
+    return /\b(subscribe|follow|comment)\b/i.test(base) ? base : `${base} ${ctaLines[ctaIdx]}`;
+  });
+
+  const scenes = beatTexts.map((text, idx) => ({
     scene_id: `scene_${idx + 1}`,
     scene_number: idx + 1,
     title: chosen.title,
@@ -2144,7 +2153,7 @@ async function runMechanismStepA(args, config, pack) {
     category: chosen.category,
     rig: chosen.rig,
     mode: chosen.mode || 'default',
-    word_count: chosen.beats.join(' ').split(/\s+/).filter(Boolean).length,
+    word_count: beatTexts.join(' ').split(/\s+/).filter(Boolean).length,
     script_path: `scripts/${videoId}.json`,
     metadata_path: `renders/${videoId}/metadata.json`,
   }, null, 2));

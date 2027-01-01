@@ -360,7 +360,7 @@ jobs:
           done
           git add episodes/viral-radar-*.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "chore: automated video run (${VID})"
-          git pull --rebase --autostash -X ours origin main || true
+          git pull --rebase --autostash -X ours origin "${{ github.ref_name }}" || true
           git push
 
       - name: Pipeline run summary
