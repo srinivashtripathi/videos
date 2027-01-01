@@ -1,29 +1,56 @@
-# Daily Stickman Comedy — Automated Bloodshot-Physics Shorts Pipeline
+# How Everything Works — Automated Mechanism Motion-Graphics Shorts Pipeline
 
-An automated, end-to-end **YouTube Shorts** production pipeline that creates **90-second `9:16` (`1080×1920`, `24fps`) daily-life stickman comedy videos** with real 2D physics, line-by-line room/prop/action matching, articulated two-bone IK characters, Kokoro neural voiceover, upbeat music + synthesized Foley SFX, `-14 LUFS` audio mastering, viral Shorts SEO, automated QC, and twice-daily YouTube publishing.
+An automated, end-to-end **YouTube Shorts** production pipeline that creates **~55-second `9:16` (`1080×1920`, `24fps`) "mechanics of everything" explainers** — how a zipper, a four-stroke engine, a pin-tumbler lock, a wind turbine or a hydraulic jack actually works — as **deterministic engineering motion graphics** (exploded views, animated linkages, x-ray cross-sections, draw-on callouts, kinetic titles), with Kokoro neural voiceover, word-synced captions, mood-adaptive underscore + Foley hits, `-14 LUFS` mastering, sourced SEO metadata, automated QC and a human approval gate before publishing.
 
-> **Engine note:** This repository installs the full skill and craft-reference package from [`anomalyco/bloodshot`](https://github.com/anomalyco/bloodshot) into [`.agents/skills/bloodshot/`](.agents/skills/bloodshot/). Because the upstream Blood compiler targets GPU/Metal/wgpu toolchains, this pipeline implements Bloodshot's acting, kinematics, volume-preserving squash & stretch, lighting, contact shadows, dust puffs, and lip-sync principles deterministically inside **Remotion + Canvas2D + FFmpeg** so runs execute reliably on GPU-less `ubuntu-latest` GitHub Actions runners.
-
----
-
-## 1. Active Niche & Six Comedy Categories
-
-Configured in [`channel-config.json`](channel-config.json) and [`niches/top-niches.json`](niches/top-niches.json) (`mode: "daily-life-stickman-comedy"`, YouTube Category ID **`23` — Comedy**):
-
-| Category ID | Label | Format | Target Duration | YouTube Category |
-|---|---|---|---|---|
-| `morning_chaos` | Morning & Alarm Chaos | `9:16` (`16:9` supported) | `90s` | `23` (Comedy) |
-| `kitchen_fails` | Kitchen & Cooking Fails | `9:16` (`16:9` supported) | `90s` | `23` (Comedy) |
-| `commute_struggles` | Commute & Traffic Comedy | `9:16` (`16:9` supported) | `90s` | `23` (Comedy) |
-| `home_chores` | Home Chores & Roommates | `9:16` (`16:9` supported) | `90s` | `23` (Comedy) |
-| `shopping_money` | Shopping & Wallet Comedy | `9:16` (`16:9` supported) | `90s` | `23` (Comedy) |
-| `work_school_life` | Work, School & Daily Life | `9:16` (`16:9` supported) | `90s` | `23` (Comedy) |
-
-> **Legacy compatibility:** Earlier explainer/documentary and dark-sarcasm pipelines remain supported in [`scripts/step_a_draft_verify.mjs`](scripts/step_a_draft_verify.mjs), [`scripts/step_c_shots.py`](scripts/step_c_shots.py), [`scripts/step_d_render_qc.py`](scripts/step_d_render_qc.py), and [`scripts/remotion_explainer/src/DynamicExplainerScene.tsx`](scripts/remotion_explainer/src/DynamicExplainerScene.tsx). [`topics/queue.json`](topics/queue.json) currently holds **30 queued entries** (7 `dl-*` daily-life comedy topics plus earlier `ds-*`, `ex-*`, and documentary topics), all reset to `"queued"`.
+> **Engine note:** The active pack renders **100% inside Remotion + Canvas2D + FFmpeg** ([`MechanismScene.tsx`](scripts/remotion_explainer/src/MechanismScene.tsx)). No GPU, Blender, image model or video model is used, so every run is reproducible on GPU-less `ubuntu-latest` GitHub Actions runners. Earlier packs (Millbrook physics fables via Blender, Rico 2.5D puppet comedy) remain selectable through the `niche_pack` workflow input.
 
 ---
 
-## 2. How the Physics & Line-by-Line Animation Engine Works
+## 1. Active Niche: `mechanics_of_everything`
+
+Configured in [`channel-config.json`](channel-config.json) (`active_niche_pack: "mechanics_of_everything"`, `style_profile: "mechanism_motion"`, `renderer_backend: "remotion_mechanism"`) and defined by [`niches/packs/mechanics_of_everything.json`](niches/packs/mechanics_of_everything.json). YouTube Category ID **`28` — Science & Technology**.
+
+| Category ID | Label | Example mechanisms |
+|---|---|---|
+| `everyday_objects` | Everyday Objects | zipper, pin-tumbler lock, click pen, mousetrap, doorknob latch |
+| `machines_engines` | Machines & Engines | four-stroke engine, elevator counterweight, wind turbine, jet turbofan |
+| `home_systems` | Home Systems | toilet siphon flush, bicycle pump, camshaft valve timing |
+| `transport_mechanics` | Transport | bicycle chain & gears, windshield wiper linkage, steering rack, seatbelt reel, disc brakes |
+| `tools_simple_machines` | Tools & Simple Machines | can opener, ratchet wrench, corkscrew, screw thread, scissors, block & tackle |
+| `precision_mechanisms` | Precision Mechanisms | watch escapement, 12:1 clock gear reduction |
+
+Topics come from the **verified mechanism bank** [`niches/packs/mechanism_bank.json`](niches/packs/mechanism_bank.json) (26 mechanisms, 18 parametric rigs, 2 sources each). Step A rotates categories and never repeats a mechanism until the whole bank has been used (`.cache/used_mechanisms.json`).
+
+### Scene grammar (5 scenes, ~55 s)
+
+| # | Role | What the viewer sees |
+|---|---|---|
+| 1 | `hook` | Kinetic word-by-word title, slow push-in on the whole mechanism already moving |
+| 2 | `parts` | Spring-driven **exploded view**; every part gets a draw-on leader line and label |
+| 3 | `motion` | Mechanism running at full scale with highlighted part, motion arrows and callouts |
+| 4 | `section` | **X-ray cross-section wipe** (hatched translucent parts), stat badge (e.g. `10:1 compression`) |
+| 5 | `payoff` | Principle strip, "Same idea in…" chips, end card |
+
+Mechanism time is continuous across cuts (`t = scene_start + local`), so gears never "reset" between scenes; SFX cues from the bank trigger both a camera hit-shake in the renderer and Foley in the final mix.
+
+---
+
+## 2. Mechanism Motion-Graphics Engine
+
+- [`mechanismCore.ts`](scripts/remotion_explainer/src/mechanismCore.ts) — palettes (`amber`, `cyan`, `mint`, `rose`), part registration with explode offsets + highlight glow, gears, springs, rods, arrows, hatching, flow particles.
+- [`mechanismRigsA/B/C.ts`](scripts/remotion_explainer/src/mechanismRigs.ts) — 18 analytic rigs: `gear_train`, `belt_drive`, `rack_pinion`, `escapement`, `ratchet`, `cam_follower`, `four_stroke`, `crank_slider`, `hydraulic`, `pulley`, `lever`, `fourbar`, `screw`, `pin_tumbler`, `zipper`, `spring_latch`, `siphon`, `turbine` (each with bank-selected `mode`s such as `can_opener`, `corkscrew`, `elevator`, `jet`).
+- [`MechanismScene.tsx`](scripts/remotion_explainer/src/MechanismScene.tsx) — blueprint-grid stage, **auto-fit camera** (each rig is measured once on an offscreen canvas and framed to the stage), role-based camera moves, callout layout that never covers its own part, word-highlight captions, progress bar and watermark.
+- [`scripts/mechanism_pipeline.py`](scripts/mechanism_pipeline.py) — Step C shot builder (`build_mechanism_shots`) and Step D runner (`run_mechanism_pipeline`: full-res Remotion renders, frame-locked to each scene WAV, captions, underscore + SFX, thumbnail, QC, originality, metadata).
+
+Preview any scene locally:
+
+```bash
+node scripts/remotion_explainer/render_scene.mjs --shot-json shots/<video_id>/shots.json --out-mp4 /tmp/scene.mp4  # or a single shot object
+```
+
+---
+
+## 2b. Legacy: How the Physics & Line-by-Line Comedy Engine Works
 
 Every spoken line in a scene is analyzed by [`scripts/comedy_director.py`](scripts/comedy_director.py) (using **Qwen via NVIDIA NIM** when `QWEN35B_API_KEY` is set, with a deterministic keyword-and-timing fallback) to produce a `comedy_blueprint` JSON object driving [`DailyComedyScene.tsx`](scripts/remotion_explainer/src/DailyComedyScene.tsx):
 
@@ -74,6 +101,7 @@ Every spoken line in a scene is analyzed by [`scripts/comedy_director.py`](scrip
 │   ├── growth_seo.py                          # Viral title/hashtag/tag/pinned-comment & retention audit
 │   ├── scan-youtube-viral.mjs                 # Optional YouTube viral radar (falls back to queue.json)
 │   ├── upload-youtube.py                      # QC-gated YouTube Data API v3 uploader
+│   ├── mechanism_pipeline.py                  # ACTIVE: mechanism Step C shot builder + Step D render/QC runner
 │   ├── run_pipeline.py                        # Local end-to-end wrapper (Step 0 -> A -> B -> C -> D)
 │   ├── verify_pipeline.py                     # End-to-end guardrail & audit runner
 │   ├── visual_director.py                     # Legacy dynamic explainer blueprint director
@@ -83,7 +111,9 @@ Every spoken line in a scene is analyzed by [`scripts/comedy_director.py`](scrip
 │       ├── package.json                       # Remotion 4, React 18, Three.js, animejs v5, motion v15
 │       ├── render_scene.mjs                   # CLI renderer forwarding shot JSON & comedyBlueprint
 │       └── src/
-│           ├── ExplainerComposition.tsx       # Routes comedyBlueprint first, then explainer/3D scenes
+│           ├── ExplainerComposition.tsx       # Routes mechanism -> fable -> comedyBlueprint -> explainer/3D scenes
+│           ├── MechanismScene.tsx             # ACTIVE: mechanism motion-graphics stage (auto-fit camera, callouts)
+│           ├── mechanismCore.ts · mechanismRigsA/B/C.ts · mechanismRigs.ts  # 18 parametric mechanism rigs
 │           ├── DailyComedyScene.tsx           # Two-bone IK stickman stage, bubbles, rain, impacts, HUD
 │           ├── dailyComedyRooms.ts            # 12 illustrated daily-life rooms & 14 physics props
 │           ├── stickmanPhysics.ts             # Gravity, bounce, IK, squash/stretch, springs, visemes
@@ -183,19 +213,25 @@ curl -fL -o "$HOME/.cache/kokoro-onnx/voices-v1.0.bin" \
   https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 ```
 
-### Run the Daily Comedy Pipeline Manually (Steps A → D)
+### Run the Mechanism Pipeline Manually (Steps A → D)
 ```bash
-# Step A: Draft & verify script (reads next queued item or specify --video-id / --category / --topic)
-node scripts/step_a_draft_verify.mjs --category morning_chaos --scenes 6 --duration 90
+# Step A: Draft & verify script (picks the next unused mechanism from the bank; --topic / --category optional)
+node scripts/step_a_draft_verify.mjs --niche-pack mechanics_of_everything --style-profile mechanism_motion --duration 55
 
 # Step B: Synthesize Kokoro voiceover & faster-whisper word timestamps
-python3 scripts/step_b_voiceover.py --video-id <video_id> --voice am_michael
+python3 scripts/step_b_voiceover.py --video-id <video_id> --niche-pack mechanics_of_everything --voice am_michael
 
-# Step C: Generate multi-angle shot plan + line-by-line comedy_blueprint
-python3 scripts/step_c_shots.py --video-id <video_id> --aspect 9:16
+# Step C: Build the 5-role mechanism shot plan (hook / parts / motion / section / payoff)
+python3 scripts/step_c_shots.py --video-id <video_id> --niche-pack mechanics_of_everything --style-profile mechanism_motion --aspect 9:16
 
-# Step D: Render via Remotion, upscale, mix comedy music + Foley SFX, master to -14 LUFS & run QC
-python3 scripts/step_d_render_qc.py --video-id <video_id> --aspect 9:16
+# Step C.5 is a no-op for this pack (writes empty physics tracks)
+node scripts/physics_bake.mjs --video-id <video_id> --niche-pack mechanics_of_everything
+
+# Step D: Render every scene with the Remotion mechanism engine, grade, captions, music + SFX, -14 LUFS, QC
+python3 scripts/step_d_render_qc.py --video-id <video_id> --niche-pack mechanics_of_everything --style-profile mechanism_motion --aspect 9:16
+
+# Legacy comedy pack example
+node scripts/step_a_draft_verify.mjs --niche-pack daily_life_comedy --category morning_chaos --scenes 6 --duration 90
 
 # Optional: Publish after QC passes (requires YouTube OAuth env vars)
 python3 scripts/upload-youtube.py --metadata-json renders/<video_id>/metadata.json --privacy public

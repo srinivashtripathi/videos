@@ -1919,6 +1919,237 @@ async function runPhysicsFableStepA(args, config, pack) {
   }, null, 2));
 }
 
+const MECHANISM_CATEGORY_LABELS = {
+  everyday_objects: 'EVERYDAY OBJECTS',
+  machines_engines: 'MACHINES & ENGINES',
+  home_systems: 'HOME SYSTEMS',
+  transport_mechanics: 'TRANSPORT',
+  tools_simple_machines: 'TOOLS & SIMPLE MACHINES',
+  precision_mechanisms: 'PRECISION MECHANISMS',
+};
+
+async function runMechanismStepA(args, config, pack) {
+  const bankRel = pack.mechanism_bank_path || 'niches/packs/mechanism_bank.json';
+  const bankPath = path.join(ROOT, bankRel);
+  const usedPath = path.join(ROOT, '.cache', 'used_mechanisms.json');
+  const bankDoc = loadJson(bankPath, { mechanisms: [] });
+  const mechanisms = Array.isArray(bankDoc.mechanisms) ? bankDoc.mechanisms : [];
+  const grammar = Array.isArray(pack.scene_grammar) && pack.scene_grammar.length === 5
+    ? pack.scene_grammar
+    : ['hook', 'parts', 'motion', 'section', 'payoff'];
+  const rotationOrder = Array.isArray(bankDoc.rotation_order) && bankDoc.rotation_order.length
+    ? bankDoc.rotation_order
+    : (Array.isArray(pack.rotation_order) && pack.rotation_order.length ? pack.rotation_order : pack.categories_list || []);
+  const usedDoc = loadJson(usedPath, { last_category: '', used_ids: [], history: [] });
+  const usedIds = new Set(usedDoc.used_ids || []);
+  for (const fname of (fs.existsSync(SCRIPTS_DIR) ? fs.readdirSync(SCRIPTS_DIR) : [])) {
+    if (!fname.endsWith('.json') || fname.startsWith('verify_') || fname.startsWith('smoke_')) continue;
+    usedIds.add(fname.replace(/\.json$/i, ''));
+    try {
+      const sd = loadJson(path.join(SCRIPTS_DIR, fname), {});
+      if (sd?.topic_id) usedIds.add(String(sd.topic_id).trim());
+    } catch {}
+  }
+
+  const topicId = String(args['topic-id'] || '').trim();
+  const categoryArg = String(args.category || '').trim();
+  let chosen = null;
+  if (topicId) chosen = mechanisms.find((m) => m.id === topicId) || null;
+  if (!chosen && args.topic) {
+    const low = String(args.topic).trim().toLowerCase();
+    chosen = mechanisms.find((m) => m.title.toLowerCase() === low || m.title.toLowerCase().includes(low) || m.id === low) || null;
+  }
+  if (!chosen) {
+    const lastIdx = rotationOrder.indexOf(String(usedDoc.last_category || ''));
+    const orderedCats = categoryArg && rotationOrder.includes(categoryArg)
+      ? [categoryArg, ...rotationOrder.filter((c) => c !== categoryArg)]
+      : Array.from({ length: rotationOrder.length }, (_, i) => rotationOrder[(lastIdx + 1 + i) % rotationOrder.length]);
+    for (const cat of orderedCats) {
+      const cand = mechanisms.find((m) => m.category === cat && !usedIds.has(m.id));
+      if (cand) { chosen = cand; break; }
+    }
+    // Everything used at least once: restart the cycle from the least recently used entry.
+    if (!chosen) {
+      const hist = usedDoc.history || [];
+      const lastUse = new Map(hist.map((h, i) => [h.id, i]));
+      const pool = categoryArg ? mechanisms.filter((m) => m.category === categoryArg) : mechanisms;
+      chosen = [...pool].sort((a, b) => (lastUse.get(a.id) ?? -1) - (lastUse.get(b.id) ?? -1))[0] || mechanisms[0];
+    }
+  }
+  if (!chosen) throw new Error(`No mechanism found in ${bankRel}`);
+  if (!Array.isArray(chosen.beats) || chosen.beats.length !== grammar.length) {
+    throw new Error(`Mechanism ${chosen.id} must have exactly ${grammar.length} beats`);
+  }
+
+  // Date-suffixed so a bank re-use after exhaustion never overwrites an earlier episode's renders/metadata
+  const runStamp = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+  const videoId = args['video-id'] ? sanitizeVideoId(args['video-id']) : `${chosen.id}_${runStamp}`;
+  const lang = ['en', 'hi', 'hinglish'].includes(String(args.lang || 'en').toLowerCase()) ? String(args.lang || 'en').toLowerCase() : 'en';
+  const durationSec = Number(args.duration) || Number(pack.target_duration_sec) || 55;
+  const resolvedAspect = args.aspect || args.ratio || '9:16';
+  const createdAt = new Date().toISOString();
+  const speaker = 'narrator_mechanic';
+  const castVoice = pack.cast_overrides?.[speaker]?.voice_by_lang?.[lang]?.kokoro
+    || pack.cast_overrides?.[speaker]?.voice?.voice_id
+    || 'am_michael';
+  const categoryLabel = MECHANISM_CATEGORY_LABELS[chosen.category] || String(chosen.category || '').replace(/_/g, ' ').toUpperCase();
+  const partsById = new Map((chosen.parts || []).map((p) => [p.id, p.label]));
+  const calloutsFor = (role) => {
+    if (role === 'parts') return (chosen.callouts?.parts || []).map((id) => ({ part: id, text: partsById.get(id) || id }));
+    if (role === 'motion') return chosen.callouts?.motion || [];
+    if (role === 'section') return chosen.callouts?.section || [];
+    return [];
+  };
+
+  const scenes = chosen.beats.map((text, idx) => ({
+    scene_id: `scene_${idx + 1}`,
+    scene_number: idx + 1,
+    title: chosen.title,
+    role: grammar[idx],
+    speaker,
+    speaker_id: speaker,
+    voice_id: castVoice,
+    lang,
+    narration: text,
+    spoken_text: text,
+    tagged_text: text,
+    display_text: text,
+    target_duration_sec: Math.round(durationSec / chosen.beats.length),
+    verification_status: 'verified',
+    citations: idx === 3
+      ? (chosen.sources || []).map((u) => ({ claim: chosen.principle, source: u, date_or_metric: chosen.stat?.value || '' }))
+      : [],
+    mechanism_callouts: calloutsFor(grammar[idx]),
+    sfx: (chosen.sfx || []).filter((s) => Number(s.scene) === idx + 1).map((s) => ({ t_frac: Number(s.t_frac), kind: String(s.kind) })),
+  }));
+
+  const mechanismMeta = {
+    bank_id: bankDoc.bank_id || 'mechanism_bank',
+    mechanism_id: chosen.id,
+    rig: chosen.rig,
+    mode: chosen.mode || 'default',
+    palette: chosen.palette || 'amber',
+    category: chosen.category,
+    category_label: categoryLabel,
+    hook: chosen.hook,
+    parts: chosen.parts || [],
+    callouts: chosen.callouts || {},
+    principle: chosen.principle,
+    stat: chosen.stat || null,
+    everywhere: chosen.everywhere || [],
+    sources: chosen.sources || [],
+    sfx: chosen.sfx || [],
+    scene_grammar: grammar,
+  };
+
+  const scriptPayload = {
+    video_id: videoId,
+    topic_id: chosen.id,
+    niche_pack: pack.pack_id || 'mechanics_of_everything',
+    style_profile: 'mechanism_motion',
+    renderer_backend: 'remotion_mechanism',
+    lang,
+    topic: chosen.title,
+    category: chosen.category,
+    category_label: categoryLabel,
+    principle: chosen.principle,
+    sources: chosen.sources || [],
+    mechanism: mechanismMeta,
+    target_duration_sec: durationSec,
+    created_at: createdAt,
+    neutrality_required: false,
+    verification_summary: {
+      total_scenes: scenes.length,
+      verified_count: scenes.length,
+      flagged_count: 0,
+      requires_human_review: false,
+    },
+    character_cast: ['Workshop Narrator'],
+    scenes,
+  };
+  saveJson(path.join(SCRIPTS_DIR, `${videoId}.json`), scriptPayload);
+
+  const seo = pack.seo_policy || {};
+  const hashtags = seo[`hashtags_${lang}`] || seo.default_hashtags || ['#HowItWorks', '#Mechanics', '#Shorts'];
+  const tags = [...new Set([...(seo.tags || seo.default_tags || []), chosen.category.replace(/_/g, ' '), chosen.rig.replace(/_/g, ' ')])];
+  const desc = [
+    chosen.hook,
+    '',
+    `How it works: ${chosen.principle}`,
+    chosen.stat ? `${chosen.stat.value} — ${chosen.stat.label}` : '',
+    (chosen.everywhere || []).length ? `Same mechanism in: ${chosen.everywhere.join(', ')}` : '',
+    '',
+    'Sources:',
+    ...(chosen.sources || []).map((u) => `- ${u}`),
+    '',
+    `Animated cutaway explainer | ${pack.channel_handle || '@sri1994-x5r'}`,
+    hashtags.join(' '),
+  ].filter((line) => line !== null && line !== undefined).join('\n');
+
+  const metaPayload = {
+    video_id: videoId,
+    topic_id: chosen.id,
+    niche_pack: pack.pack_id || 'mechanics_of_everything',
+    style_profile: 'mechanism_motion',
+    renderer_backend: 'remotion_mechanism',
+    lang,
+    topic: chosen.title,
+    category: chosen.category,
+    category_label: categoryLabel,
+    principle: chosen.principle,
+    sources: chosen.sources || [],
+    mechanism: { id: chosen.id, rig: chosen.rig, mode: chosen.mode || 'default', palette: chosen.palette || 'amber' },
+    channel_handle: pack.channel_handle || '@sri1994-x5r',
+    aspect_ratio: resolvedAspect,
+    target_duration_sec: durationSec,
+    generation_source: 'mechanism_bank',
+    created_at: createdAt,
+    approval_status: 'pending_human_approval',
+    ready_for_upload: false,
+    published: false,
+    title: chosen.title.slice(0, 95),
+    description: desc,
+    tags,
+    hashtags,
+    categoryId: String(pack.youtube_category_id || '28'),
+    verification_summary: scriptPayload.verification_summary,
+  };
+  saveJson(path.join(RENDERS_DIR, videoId, 'metadata.json'), metaPayload);
+
+  if (!videoId.startsWith('verify_') && !videoId.startsWith('smoke_')) {
+    saveJson(usedPath, {
+      last_category: chosen.category,
+      used_ids: [...new Set([...(usedDoc.used_ids || []), chosen.id])],
+      history: [
+        ...(usedDoc.history || []).slice(-80),
+        { id: chosen.id, category: chosen.category, title: chosen.title, video_id: videoId, used_at: createdAt },
+      ],
+    });
+    const queueDoc = loadJson(QUEUE_PATH, { topics: [] });
+    if (Array.isArray(queueDoc.topics)) {
+      const qi = queueDoc.topics.findIndex((t) => t.topic_id === chosen.id || t.video_id === chosen.id || t.video_id === videoId);
+      if (qi >= 0) {
+        queueDoc.topics[qi] = { ...queueDoc.topics[qi], status: 'script_verified', updated_at: createdAt };
+        saveJson(QUEUE_PATH, queueDoc);
+      }
+    }
+  }
+
+  console.log(JSON.stringify({
+    video_id: videoId,
+    topic_id: chosen.id,
+    niche_pack: metaPayload.niche_pack,
+    style_profile: 'mechanism_motion',
+    renderer_backend: 'remotion_mechanism',
+    category: chosen.category,
+    rig: chosen.rig,
+    mode: chosen.mode || 'default',
+    word_count: chosen.beats.join(' ').split(/\s+/).filter(Boolean).length,
+    script_path: `scripts/${videoId}.json`,
+    metadata_path: `renders/${videoId}/metadata.json`,
+  }, null, 2));
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const config = loadJson(CONFIG_PATH, {});
@@ -1929,6 +2160,10 @@ async function main() {
   const styleProfile = String(args['style-profile'] || config?.style_profile || 'rico_authentic_25d').trim();
   const explicitChoreography = String(args.choreography || '').trim();
   const pack = loadNichePack(packId, ROOT);
+  if (styleProfile === 'mechanism_motion' || pack.pack_id === 'mechanics_of_everything' || pack.renderer_backend === 'remotion_mechanism') {
+    await runMechanismStepA(args, config, pack);
+    return;
+  }
   if (styleProfile === 'fable_3d_diorama' || pack.pack_id === 'fable_twist_50s') {
     await runPhysicsFableStepA(args, config, pack);
     return;
@@ -1968,6 +2203,7 @@ async function main() {
     selectedQueueEntry = queueData.topics.find((t) => {
       if (t.status !== 'queued') return false;
       if (String(t.video_id || '').startsWith('ex-')) return false;
+      if (t.niche_pack && String(t.niche_pack) !== pack.pack_id) return false;
       if (category && t.category !== category) return false;
       return packCatSet.has(t.category);
     }) || null;

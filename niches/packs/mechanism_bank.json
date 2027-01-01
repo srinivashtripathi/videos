@@ -1,0 +1,1084 @@
+{
+  "bank_id": "mechanism_bank",
+  "version": 1,
+  "world_name": "The Workshop",
+  "channel_handle": "@sri1994-x5r",
+  "rotation_order": ["everyday_objects", "machines_engines", "home_systems", "transport_mechanics", "tools_simple_machines", "precision_mechanisms"],
+  "mechanisms": [
+    {
+      "id": "mech_zipper_slider_wedge",
+      "category": "everyday_objects",
+      "rig": "zipper",
+      "mode": "default",
+      "palette": "amber",
+      "title": "How a Zipper Locks Hundreds of Teeth With One Tiny Wedge",
+      "hook": "You pull a zipper thousands of times a year. Ever wondered what the slider is actually doing?",
+      "beats": [
+        "You pull a zipper thousands of times a year. But inside that tiny slider, a clever wedge is doing all the real work.",
+        "A zipper has two tapes, each carrying a row of metal or plastic teeth. Every tooth has a small bump on top and a matching hollow underneath.",
+        "The slider is a Y-shaped channel. Pull it up and a wedge forces each tooth to tilt, slide over its neighbour, and drop its bump into the hollow opposite.",
+        "Once locked, the teeth can't separate sideways because every bump is trapped by the teeth above and below it. That's why only the slider can open them.",
+        "Pull the slider down and the same wedge pries them apart one pair at a time. Same principle in jackets, tents, luggage and even spacesuits."
+      ],
+      "parts": [
+        { "id": "slider", "label": "Slider" },
+        { "id": "wedge", "label": "Y-Wedge" },
+        { "id": "teeth_left", "label": "Left Teeth" },
+        { "id": "teeth_right", "label": "Right Teeth" },
+        { "id": "pull_tab", "label": "Pull Tab" }
+      ],
+      "callouts": {
+        "parts": ["slider", "teeth_left", "teeth_right", "pull_tab"],
+        "motion": [{ "part": "wedge", "text": "Wedge tilts each tooth" }, { "part": "slider", "text": "Y-channel merges rows" }],
+        "section": [{ "part": "teeth_left", "text": "Bump locks into hollow" }]
+      },
+      "principle": "A wedge inside the slider's Y-channel interleaves hooked teeth; once interlocked, each tooth is held by its neighbours.",
+      "stat": { "value": "1893", "label": "First 'clasp locker' patented" },
+      "everywhere": ["Jackets", "Luggage", "Spacesuits"],
+      "sources": [
+        "https://www.smithsonianmag.com/innovation/how-the-zipper-got-its-name-180976101/",
+        "https://patents.google.com/patent/US1219881A/en"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.15, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.3, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.55, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.8, "kind": "pop" },
+        { "scene": 5, "t_frac": 0.2, "kind": "whoosh" }
+      ]
+    },
+    {
+      "id": "mech_pin_tumbler_lock_key",
+      "category": "home_systems",
+      "rig": "pin_tumbler",
+      "mode": "default",
+      "palette": "cyan",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "hook": "Millions of keys, millions of locks. One tiny line decides which key turns.",
+      "beats": [
+        "Millions of keys and millions of locks. Yet one invisible line, thinner than a hair, decides which key gets to turn.",
+        "Inside a pin tumbler lock sits a rotating plug inside a fixed housing. Five spring-loaded pin stacks push down through both, pinning the plug in place.",
+        "Each stack has a key pin and a driver pin. Slide the wrong key in and some drivers still cross the gap between plug and housing, blocking rotation.",
+        "The right key lifts every pin stack to exactly the right height. All the splits line up at the shear line, so nothing crosses the gap anymore.",
+        "Turn the key, the plug rotates freely, and a cam pulls the bolt back. Same idea protects front doors, padlocks and mailboxes worldwide."
+      ],
+      "parts": [
+        { "id": "plug", "label": "Plug" },
+        { "id": "housing", "label": "Housing" },
+        { "id": "key_pins", "label": "Key Pins" },
+        { "id": "driver_pins", "label": "Driver Pins" },
+        { "id": "springs", "label": "Springs" },
+        { "id": "key", "label": "Key" }
+      ],
+      "callouts": {
+        "parts": ["plug", "housing", "key_pins", "driver_pins", "springs"],
+        "motion": [{ "part": "key", "text": "Key ridges lift pins" }, { "part": "driver_pins", "text": "Drivers block plug" }],
+        "section": [{ "part": "plug", "text": "Shear line aligned" }]
+      },
+      "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+      "stat": { "value": "1848", "label": "Linus Yale Sr. patents the pin tumbler" },
+      "everywhere": ["Front doors", "Padlocks", "Mailboxes"],
+      "sources": [
+        "https://www.britannica.com/technology/lock-security",
+        "https://patents.google.com/patent/US48475A/en"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.1, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.25, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.5, "kind": "pop" },
+        { "scene": 4, "t_frac": 0.7, "kind": "clang" },
+        { "scene": 5, "t_frac": 0.15, "kind": "snap_pop" }
+      ]
+    },
+    {
+      "id": "mech_click_pen_cam",
+      "category": "everyday_objects",
+      "rig": "spring_latch",
+      "mode": "click_pen",
+      "palette": "mint",
+      "title": "The Hidden Rotating Cam Inside Every Click Pen",
+      "hook": "Click. Click. That satisfying sound hides a rotating cam most people never see.",
+      "beats": [
+        "Click. Click. That satisfying sound comes from a tiny rotating cam that engineers hid inside your pen decades ago.",
+        "Pull a click pen apart and you find four parts: the plunger you press, a ridged cam body, the ink cartridge and a spring at the bottom.",
+        "Press down and the plunger pushes the cam body past the guide teeth in the barrel. Freed from the teeth, angled faces make the cam rotate slightly.",
+        "Release, and the spring pushes the cam back up. Because it rotated, it lands on a deeper notch, holding the tip out. Press again, it rotates onto a shallow notch and retracts.",
+        "Every click rotates the cam one step further around. Same cam-and-spring trick lives in retractable pencils, push-button flashlights and soap dispensers."
+      ],
+      "parts": [
+        { "id": "plunger", "label": "Plunger" },
+        { "id": "cam", "label": "Rotating Cam" },
+        { "id": "teeth", "label": "Guide Teeth" },
+        { "id": "spring", "label": "Return Spring" },
+        { "id": "cartridge", "label": "Ink Cartridge" }
+      ],
+      "callouts": {
+        "parts": ["plunger", "cam", "teeth", "spring", "cartridge"],
+        "motion": [{ "part": "cam", "text": "Angled faces rotate cam" }, { "part": "spring", "text": "Spring pushes back up" }],
+        "section": [{ "part": "teeth", "text": "Deep notch = tip out" }]
+      },
+      "principle": "A spring-loaded cam with angled faces rotates a fraction of a turn each press, alternating between deep and shallow notches that hold or release the tip.",
+      "stat": { "value": "1954", "label": "Parker Jotter popularises the click mechanism" },
+      "everywhere": ["Mechanical pencils", "Flashlights", "Soap pumps"],
+      "sources": [
+        "https://www.engineerguy.com/elements/videos/video-pen.htm",
+        "https://patents.google.com/patent/US2979030A/en"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.05, "kind": "pop" },
+        { "scene": 1, "t_frac": 0.2, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.35, "kind": "snap_pop" },
+        { "scene": 4, "t_frac": 0.3, "kind": "snap_pop" },
+        { "scene": 4, "t_frac": 0.75, "kind": "snap_pop" }
+      ]
+    },
+    {
+      "id": "mech_toilet_siphon_flush",
+      "category": "home_systems",
+      "rig": "siphon",
+      "mode": "toilet",
+      "palette": "cyan",
+      "title": "Your Toilet Has No Pump. Here's the Siphon That Flushes It",
+      "hook": "There's no motor, no pump, no electricity. So what actually sucks the water out?",
+      "beats": [
+        "There's no motor, no pump, no electricity in your toilet. So what actually yanks the water out of the bowl in two seconds?",
+        "The tank holds about six litres of water above the bowl. A flapper valve seals its drain, and a float-controlled fill valve tops it up.",
+        "Press the handle and a chain lifts the flapper. Water rushes through rim jets and the siphon jet, filling the bowl faster than the trap can drain.",
+        "The bowl's outlet is an S-shaped trap. Once water fills the whole bend, gravity pulling the falling column creates a siphon that empties the bowl in one gulp.",
+        "When air enters the trap the siphon breaks with that gurgle, the float drops, and the tank refills. Pure gravity, repeated billions of times a day."
+      ],
+      "parts": [
+        { "id": "tank", "label": "Tank" },
+        { "id": "flapper", "label": "Flapper Valve" },
+        { "id": "float", "label": "Float" },
+        { "id": "bowl", "label": "Bowl" },
+        { "id": "trap", "label": "S-Trap" },
+        { "id": "rim_jets", "label": "Rim Jets" }
+      ],
+      "callouts": {
+        "parts": ["tank", "flapper", "float", "bowl", "trap"],
+        "motion": [{ "part": "flapper", "text": "Chain lifts flapper" }, { "part": "rim_jets", "text": "Water floods bowl" }],
+        "section": [{ "part": "trap", "text": "Filled bend = siphon" }]
+      },
+      "principle": "Rapid inflow fills the S-trap completely; the falling water column beyond the bend creates a siphon that empties the bowl until air breaks it.",
+      "stat": { "value": "6 L", "label": "Typical modern full-flush volume" },
+      "everywhere": ["Aquarium cleaners", "Fuel transfer", "Rain barrels"],
+      "sources": [
+        "https://www.britannica.com/technology/toilet",
+        "https://www.epa.gov/watersense/residential-toilets"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.2, "kind": "clang" },
+        { "scene": 3, "t_frac": 0.4, "kind": "splash" },
+        { "scene": 4, "t_frac": 0.5, "kind": "splash" },
+        { "scene": 5, "t_frac": 0.1, "kind": "splash" }
+      ]
+    },
+    {
+      "id": "mech_four_stroke_engine",
+      "category": "machines_engines",
+      "rig": "four_stroke",
+      "mode": "default",
+      "palette": "amber",
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "hook": "Thousands of tiny explosions every minute, and somehow your car just purrs. Here's the four-step dance.",
+      "beats": [
+        "Thousands of tiny explosions every minute, and somehow your car just purrs. Every one of them follows the same four-step dance.",
+        "Inside each cylinder a piston slides up and down, connected by a rod to the crankshaft. Two valves on top let air in and exhaust out, with a spark plug between them.",
+        "Intake: the piston drops and sucks in air and fuel. Compression: valves close, the piston rises and squeezes that mixture to a tenth of its volume.",
+        "Power: the spark ignites it, hot gas expands and slams the piston down, spinning the crank. Exhaust: the piston rises again and pushes the burnt gas out.",
+        "A camshaft timed to the crank opens each valve at the right instant. Four cylinders firing in sequence keep the crank turning smoothly, over forty times a second."
+      ],
+      "parts": [
+        { "id": "piston", "label": "Piston" },
+        { "id": "conrod", "label": "Connecting Rod" },
+        { "id": "crank", "label": "Crankshaft" },
+        { "id": "intake_valve", "label": "Intake Valve" },
+        { "id": "exhaust_valve", "label": "Exhaust Valve" },
+        { "id": "spark", "label": "Spark Plug" }
+      ],
+      "callouts": {
+        "parts": ["piston", "conrod", "crank", "intake_valve", "exhaust_valve", "spark"],
+        "motion": [{ "part": "intake_valve", "text": "Intake → Compression" }, { "part": "spark", "text": "Power stroke" }],
+        "section": [{ "part": "crank", "text": "2 turns per 4 strokes" }]
+      },
+      "principle": "A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.",
+      "stat": { "value": "10:1", "label": "Typical petrol compression ratio" },
+      "everywhere": ["Cars", "Motorbikes", "Lawn mowers"],
+      "sources": [
+        "https://www.britannica.com/technology/gasoline-engine",
+        "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.2, "kind": "whoosh" },
+        { "scene": 4, "t_frac": 0.18, "kind": "bonk" },
+        { "scene": 4, "t_frac": 0.45, "kind": "bonk" },
+        { "scene": 5, "t_frac": 0.2, "kind": "bonk" },
+        { "scene": 5, "t_frac": 0.45, "kind": "bonk" }
+      ]
+    },
+    {
+      "id": "mech_bicycle_chain_gears",
+      "category": "transport_mechanics",
+      "rig": "belt_drive",
+      "mode": "chain",
+      "palette": "mint",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "hook": "Big ring at the front, tiny cog at the back. Why does that make you fly?",
+      "beats": [
+        "Big ring at the front, tiny cog at the back, and suddenly you're flying. Your bike's gears are just a ratio of teeth.",
+        "Pedals turn a chainring, the chain wraps around it, and a cassette of cogs on the rear wheel receives that pull. Each link grabs one tooth.",
+        "If the chainring has fifty teeth and the cog has twenty-five, one pedal turn pulls fifty links through, spinning the rear cog twice.",
+        "That's a two-to-one ratio: the wheel turns twice per pedal stroke, so you cover more ground but need more leg force. A bigger cog flips it: easier, slower.",
+        "A derailleur simply nudges the chain sideways onto a different cog. Same chain-and-sprocket logic drives motorbikes, conveyor belts and timing chains."
+      ],
+      "parts": [
+        { "id": "chainring", "label": "Chainring (50T)" },
+        { "id": "chain", "label": "Chain" },
+        { "id": "cog", "label": "Rear Cog (25T)" },
+        { "id": "crank_arm", "label": "Crank Arm" },
+        { "id": "derailleur", "label": "Derailleur" }
+      ],
+      "callouts": {
+        "parts": ["chainring", "chain", "cog", "crank_arm"],
+        "motion": [{ "part": "chain", "text": "1 link = 1 tooth" }, { "part": "cog", "text": "Spins 2× per pedal turn" }],
+        "section": [{ "part": "derailleur", "text": "Shifts chain sideways" }]
+      },
+      "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+      "stat": { "value": "2:1", "label": "50T ÷ 25T ratio" },
+      "everywhere": ["Motorbikes", "Conveyors", "Engine timing chains"],
+      "sources": [
+        "https://www.sheldonbrown.com/gears.html",
+        "https://www.exploratorium.edu/cycling/gears.html"
+      ],
+      "sfx": [
+        { "scene": 2, "t_frac": 0.3, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.4, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.6, "kind": "snap_pop" },
+        { "scene": 5, "t_frac": 0.1, "kind": "whoosh" }
+      ]
+    },
+    {
+      "id": "mech_watch_escapement_tick",
+      "category": "precision_mechanisms",
+      "rig": "escapement",
+      "mode": "default",
+      "palette": "amber",
+      "title": "The Tick in a Mechanical Watch Is a Gear Being Stopped 5 Times a Second",
+      "hook": "Tick, tick, tick. That sound is a gear being caught and released, five times every second.",
+      "beats": [
+        "Tick, tick, tick. That sound is a spinning gear being caught and released, five times every single second, by two tiny jewel tips.",
+        "A coiled mainspring stores energy. A gear train carries it to the escape wheel, whose teeth are shaped like tiny sawblades. Above it rocks the pallet fork.",
+        "The pallet fork's two jewel pallets alternately catch one tooth, then let it go. Each release lets the whole train advance by exactly one tooth.",
+        "A balance wheel with a hairspring swings back and forth, kicking the fork each time. Its steady period is what turns raw spring power into measured time.",
+        "That balance swings about twenty-eight thousand times an hour. Slow the escape wheel through reduction gears, and you get a seconds, minute and hour hand."
+      ],
+      "parts": [
+        { "id": "escape_wheel", "label": "Escape Wheel" },
+        { "id": "pallet_fork", "label": "Pallet Fork" },
+        { "id": "balance", "label": "Balance Wheel" },
+        { "id": "hairspring", "label": "Hairspring" },
+        { "id": "mainspring", "label": "Mainspring" }
+      ],
+      "callouts": {
+        "parts": ["escape_wheel", "pallet_fork", "balance", "hairspring"],
+        "motion": [{ "part": "pallet_fork", "text": "Catch → release" }, { "part": "balance", "text": "Steady swing = time" }],
+        "section": [{ "part": "escape_wheel", "text": "1 tooth per tick" }]
+      },
+      "principle": "An escapement releases stored spring energy one gear tooth at a time, paced by the constant period of an oscillating balance wheel.",
+      "stat": { "value": "28,800", "label": "Beats per hour in a typical movement" },
+      "everywhere": ["Wristwatches", "Pendulum clocks", "Music boxes"],
+      "sources": [
+        "https://www.britannica.com/technology/escapement",
+        "https://www.hodinkee.com/articles/the-lever-escapement-explained"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.05, "kind": "pop" },
+        { "scene": 1, "t_frac": 0.25, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.3, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.5, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.7, "kind": "pop" }
+      ]
+    },
+    {
+      "id": "mech_hydraulic_car_jack",
+      "category": "tools_simple_machines",
+      "rig": "hydraulic",
+      "mode": "jack",
+      "palette": "rose",
+      "title": "How a Hand Pump Lifts a 2-Tonne Car: Pascal's Trick",
+      "hook": "Your arm pushes with 20 kilos. The car weighs 2,000. The math shouldn't work, until it does.",
+      "beats": [
+        "Your arm pushes down with maybe twenty kilos of force. The car weighs two thousand. The math shouldn't work, until oil gets involved.",
+        "A hydraulic jack has a small pump piston, a large lift piston, an oil reservoir and two one-way check valves connecting them.",
+        "Push the handle and the small piston squeezes oil through a valve into the big cylinder. Oil can't compress, so pressure spreads equally everywhere.",
+        "Pressure is force divided by area. If the lift piston has one hundred times the area, it pushes with one hundred times the force, but rises one hundredth as far.",
+        "That's why you pump many short strokes to lift a few centimetres. The same principle powers car brakes, excavator arms and aircraft landing gear."
+      ],
+      "parts": [
+        { "id": "small_piston", "label": "Pump Piston" },
+        { "id": "large_piston", "label": "Lift Piston" },
+        { "id": "oil", "label": "Hydraulic Oil" },
+        { "id": "check_valve", "label": "Check Valves" },
+        { "id": "handle", "label": "Handle" }
+      ],
+      "callouts": {
+        "parts": ["small_piston", "large_piston", "oil", "check_valve", "handle"],
+        "motion": [{ "part": "small_piston", "text": "Small area, long stroke" }, { "part": "large_piston", "text": "Big area, big force" }],
+        "section": [{ "part": "oil", "text": "Equal pressure everywhere" }]
+      },
+      "principle": "Pascal's law: pressure applied to an enclosed fluid is transmitted undiminished, so force scales with piston area while travel scales inversely.",
+      "stat": { "value": "100×", "label": "Force gain with 100× piston area" },
+      "everywhere": ["Car brakes", "Excavators", "Landing gear"],
+      "sources": [
+        "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle",
+        "https://www.britannica.com/science/Pascals-principle"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.2, "kind": "squeak" },
+        { "scene": 3, "t_frac": 0.5, "kind": "squeak" },
+        { "scene": 3, "t_frac": 0.8, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.5, "kind": "clang" }
+      ]
+    },
+    {
+      "id": "mech_elevator_counterweight",
+      "category": "machines_engines",
+      "rig": "pulley",
+      "mode": "elevator",
+      "palette": "cyan",
+      "title": "Elevators Barely Lift You. The Counterweight Does the Heavy Work",
+      "hook": "A motor smaller than you'd expect lifts twenty people. The secret is hanging on the other side of the shaft.",
+      "beats": [
+        "A motor the size of a washing machine lifts twenty people up forty floors. Its secret is hanging quietly on the other side of the shaft.",
+        "A traction elevator has a car, steel ropes, a grooved drive sheave at the top and a counterweight sliding on its own rails.",
+        "The counterweight equals the empty car plus about forty percent of its rated load. Ropes run over the sheave: car down one side, weight down the other.",
+        "So the motor never lifts the whole car. It only has to overcome the difference between the two sides, plus friction. That's why it can be so small.",
+        "Friction between rope and sheave grooves transmits the drive, and a governor-triggered brake clamps the rails if the car ever overspeeds."
+      ],
+      "parts": [
+        { "id": "car", "label": "Car" },
+        { "id": "ropes", "label": "Steel Ropes" },
+        { "id": "sheave", "label": "Drive Sheave" },
+        { "id": "counterweight", "label": "Counterweight" },
+        { "id": "motor", "label": "Motor" }
+      ],
+      "callouts": {
+        "parts": ["car", "ropes", "sheave", "counterweight", "motor"],
+        "motion": [{ "part": "counterweight", "text": "Falls as car rises" }, { "part": "sheave", "text": "Friction drive" }],
+        "section": [{ "part": "motor", "text": "Lifts only the difference" }]
+      },
+      "principle": "A counterweight balancing the car plus roughly 40% of rated load means the traction motor only moves the imbalance, not the full car weight.",
+      "stat": { "value": "≈40%", "label": "Of rated load added to counterweight" },
+      "everywhere": ["Cranes", "Sash windows", "Cable cars"],
+      "sources": [
+        "https://www.britannica.com/technology/elevator-vertical-transport",
+        "https://www.otis.com/en/us/our-company/history"
+      ],
+      "sfx": [
+        { "scene": 2, "t_frac": 0.5, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.3, "kind": "whoosh" },
+        { "scene": 4, "t_frac": 0.4, "kind": "clang" },
+        { "scene": 5, "t_frac": 0.6, "kind": "clang" }
+      ]
+    },
+    {
+      "id": "mech_can_opener_gear_wheel",
+      "category": "tools_simple_machines",
+      "rig": "gear_train",
+      "mode": "can_opener",
+      "palette": "amber",
+      "title": "A Can Opener Is Three Simple Machines Hiding in Your Drawer",
+      "hook": "Lever, wheel and wedge. Your can opener stacks all three into one twist of the wrist.",
+      "beats": [
+        "Lever, wheel and wedge. Your can opener stacks three ancient simple machines into one lazy twist of the wrist.",
+        "Two long handles form the lever. Between them sit a toothed feed wheel, a sharp cutting wheel and a small gear pair linked to the turning key.",
+        "Squeeze the handles and the lever pinches the can rim between the feed wheel and the blade, driving the wedge-shaped cutting edge through the lid.",
+        "Turn the key and the gear train spins the serrated feed wheel. Its teeth bite the rim and pull the can along, while the cutting wheel rolls through the metal.",
+        "The gear pair trades your fast small turns for slow, high-torque grip. The same wheel-and-wedge pairing lives in pizza cutters and pipe cutters."
+      ],
+      "parts": [
+        { "id": "gear_a", "label": "Drive Gear" },
+        { "id": "gear_b", "label": "Feed Gear" },
+        { "id": "feed_wheel", "label": "Feed Wheel" },
+        { "id": "blade", "label": "Cutting Wheel" },
+        { "id": "handles", "label": "Lever Handles" }
+      ],
+      "callouts": {
+        "parts": ["gear_a", "gear_b", "feed_wheel", "blade", "handles"],
+        "motion": [{ "part": "gear_a", "text": "Key turns drive gear" }, { "part": "feed_wheel", "text": "Teeth pull the rim" }],
+        "section": [{ "part": "blade", "text": "Wedge edge slices lid" }]
+      },
+      "principle": "Handles act as a lever to clamp the rim; a gear pair turns the key's motion into a slow, high-torque feed wheel that drags the can past a wedge-shaped cutting wheel.",
+      "stat": { "value": "1870", "label": "First rotary-wheel can opener" },
+      "everywhere": ["Pizza cutters", "Pipe cutters", "Bolt cutters"],
+      "sources": [
+        "https://www.britannica.com/technology/can-opener",
+        "https://patents.google.com/patent/US105346A/en"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.3, "kind": "clang" },
+        { "scene": 4, "t_frac": 0.3, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.6, "kind": "squeak" },
+        { "scene": 5, "t_frac": 0.2, "kind": "snap_pop" }
+      ]
+    },
+    {
+      "id": "mech_windshield_wiper_linkage",
+      "category": "transport_mechanics",
+      "rig": "fourbar",
+      "mode": "wiper",
+      "palette": "cyan",
+      "title": "One Spinning Motor, Two Sweeping Wipers: The Four-Bar Trick",
+      "hook": "The motor only spins in circles. So how do the wipers swing back and forth in perfect sync?",
+      "beats": [
+        "Your wiper motor only spins in circles. So how do two blades swing back and forth across the glass in perfect sync?",
+        "Under the hood: a motor turning a short crank, a long connecting link, and two pivot arms that the wipers bolt onto.",
+        "As the crank rotates, it pushes and pulls the link. The link rocks the first pivot arm through an arc instead of a full circle.",
+        "That's a four-bar linkage: crank, coupler, rocker and the fixed frame. A second link ties both pivot arms together, so they sweep as a pair.",
+        "Change the link lengths and you change the sweep angle. Four-bar linkages also steer cars, fold umbrellas and move excavator buckets."
+      ],
+      "parts": [
+        { "id": "crank", "label": "Motor Crank" },
+        { "id": "coupler", "label": "Connecting Link" },
+        { "id": "rocker", "label": "Pivot Arm" },
+        { "id": "rocker2", "label": "Second Arm" },
+        { "id": "blade", "label": "Wiper Blade" }
+      ],
+      "callouts": {
+        "parts": ["crank", "coupler", "rocker", "rocker2", "blade"],
+        "motion": [{ "part": "crank", "text": "Full rotation" }, { "part": "rocker", "text": "Becomes an arc" }],
+        "section": [{ "part": "coupler", "text": "Link length sets sweep" }]
+      },
+      "principle": "A crank-rocker four-bar linkage converts continuous rotation into oscillation; a second coupler synchronises the two wiper arms.",
+      "stat": { "value": "1903", "label": "Mary Anderson patents the wiper" },
+      "everywhere": ["Umbrellas", "Excavators", "Bike suspension"],
+      "sources": [
+        "https://www.britannica.com/technology/four-bar-linkage",
+        "https://patents.google.com/patent/US743801A/en"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.2, "kind": "squeak" },
+        { "scene": 3, "t_frac": 0.6, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.3, "kind": "whoosh" },
+        { "scene": 5, "t_frac": 0.3, "kind": "squeak" }
+      ]
+    },
+    {
+      "id": "mech_ratchet_wrench_pawl",
+      "category": "tools_simple_machines",
+      "rig": "ratchet",
+      "mode": "wrench",
+      "palette": "amber",
+      "title": "Why a Ratchet Clicks One Way and Grips the Other",
+      "hook": "Click-click-click backwards, solid grip forwards. One tiny spring-loaded tooth makes that possible.",
+      "beats": [
+        "Click, click, click backwards. Rock-solid grip forwards. One spring-loaded tooth the size of a fingernail makes that possible.",
+        "Inside the ratchet head is a toothed gear attached to the drive square, plus a small hinged pawl pressed against those teeth by a spring.",
+        "Turn the handle forward and the pawl's flat face jams against a tooth. Handle and gear lock together, and your torque goes straight into the bolt.",
+        "Swing the handle back and the angled side of each tooth lifts the pawl, which slips over it and snaps down again. That snap is the click you hear.",
+        "Flip the selector to swap the pawl's angle and the directions reverse. Same ratchet-and-pawl idea locks zip ties, winches and seat belt reels."
+      ],
+      "parts": [
+        { "id": "gear", "label": "Ratchet Gear" },
+        { "id": "pawl", "label": "Pawl" },
+        { "id": "spring", "label": "Pawl Spring" },
+        { "id": "handle", "label": "Handle" },
+        { "id": "selector", "label": "Direction Selector" }
+      ],
+      "callouts": {
+        "parts": ["gear", "pawl", "spring", "handle", "selector"],
+        "motion": [{ "part": "pawl", "text": "Flat face locks" }, { "part": "gear", "text": "Ramp lifts pawl" }],
+        "section": [{ "part": "selector", "text": "Flips pawl angle" }]
+      },
+      "principle": "Asymmetric gear teeth let a spring-loaded pawl slide over ramps one way and jam against flat faces the other, permitting rotation in a single direction.",
+      "stat": { "value": "72", "label": "Teeth in a fine-tooth ratchet (5° swing)" },
+      "everywhere": ["Zip ties", "Winches", "Seat belts"],
+      "sources": [
+        "https://www.britannica.com/technology/ratchet",
+        "https://www.engineeringtoolbox.com/ratchet-pawl-d_1834.html"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.05, "kind": "pop" },
+        { "scene": 1, "t_frac": 0.12, "kind": "pop" },
+        { "scene": 1, "t_frac": 0.19, "kind": "pop" },
+        { "scene": 4, "t_frac": 0.3, "kind": "pop" },
+        { "scene": 4, "t_frac": 0.45, "kind": "pop" },
+        { "scene": 4, "t_frac": 0.6, "kind": "pop" }
+      ]
+    },
+    {
+      "id": "mech_winged_corkscrew_rack",
+      "category": "everyday_objects",
+      "rig": "rack_pinion",
+      "mode": "corkscrew",
+      "palette": "rose",
+      "title": "The Winged Corkscrew Is a Rack-and-Pinion Lever Machine",
+      "hook": "Push the wings down and the cork glides out. That's two gear racks and a pair of levers.",
+      "beats": [
+        "Twist the worm in, the wings rise. Push the wings down and the cork glides out. That's two gear racks and two levers working together.",
+        "The parts: a spiral worm, a central toothed rack it's attached to, two pinion gears at the shoulders, and two long wing levers.",
+        "As you screw the worm into the cork, the rack rises through the body. Its teeth mesh with the pinions, rotating them and lifting the wings.",
+        "Now the wings are long levers. Push them down and the pinions turn back, driving the rack, and the cork, straight upward with multiplied force.",
+        "The long wings give you roughly three times the pulling force of your hand. Racks and pinions also steer cars and raise drill presses."
+      ],
+      "parts": [
+        { "id": "rack", "label": "Toothed Rack" },
+        { "id": "pinion", "label": "Pinion Gears" },
+        { "id": "wings", "label": "Wing Levers" },
+        { "id": "worm", "label": "Spiral Worm" },
+        { "id": "cork", "label": "Cork" }
+      ],
+      "callouts": {
+        "parts": ["rack", "pinion", "wings", "worm", "cork"],
+        "motion": [{ "part": "rack", "text": "Rack rises, wings lift" }, { "part": "wings", "text": "Push = pull up" }],
+        "section": [{ "part": "pinion", "text": "Rotation ↔ straight line" }]
+      },
+      "principle": "A rack-and-pinion converts the wings' lever rotation into linear pull on the worm, multiplying hand force through long lever arms.",
+      "stat": { "value": "≈3×", "label": "Force multiplication from wing levers" },
+      "everywhere": ["Car steering", "Drill presses", "Sliding gates"],
+      "sources": [
+        "https://patents.google.com/patent/US2115289A/en",
+        "https://www.britannica.com/technology/rack-and-pinion"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.3, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.4, "kind": "whoosh" },
+        { "scene": 4, "t_frac": 0.8, "kind": "pop" },
+        { "scene": 5, "t_frac": 0.15, "kind": "pop" }
+      ]
+    },
+    {
+      "id": "mech_wind_turbine_blade_lift",
+      "category": "machines_engines",
+      "rig": "turbine",
+      "mode": "wind",
+      "palette": "mint",
+      "title": "Wind Turbines Aren't Pushed by Wind. They're Pulled by Lift",
+      "hook": "It looks like the wind shoves the blades around. It doesn't. The blades fly, like wings.",
+      "beats": [
+        "It looks like the wind simply shoves those giant blades around. It doesn't. Each blade is a wing, and it's flying in a circle.",
+        "A turbine has three blades on a hub, a low-speed shaft, a gearbox, a generator, and a yaw motor that turns the whole nacelle into the wind.",
+        "Blades are airfoils. Air moving faster over the curved side creates lower pressure, producing lift that pulls the blade forward, around the hub.",
+        "The hub turns slowly, maybe fifteen times a minute. A gearbox steps that up roughly a hundredfold so the generator spins fast enough to make electricity.",
+        "Blade tips can move over ninety metres per second. Pitch motors twist the blades to spill lift in storms. Same airfoil physics lifts planes and spins propellers."
+      ],
+      "parts": [
+        { "id": "blades", "label": "Airfoil Blades" },
+        { "id": "hub", "label": "Hub" },
+        { "id": "gearbox", "label": "Gearbox" },
+        { "id": "generator", "label": "Generator" },
+        { "id": "yaw", "label": "Yaw Drive" }
+      ],
+      "callouts": {
+        "parts": ["blades", "hub", "gearbox", "generator", "yaw"],
+        "motion": [{ "part": "blades", "text": "Low pressure pulls blade" }, { "part": "hub", "text": "≈15 rpm" }],
+        "section": [{ "part": "gearbox", "text": "≈100× speed-up" }]
+      },
+      "principle": "Turbine blades are airfoils; aerodynamic lift, not drag, drives rotation, and a gearbox multiplies slow hub speed for the generator.",
+      "stat": { "value": "≈100×", "label": "Gearbox speed increase" },
+      "everywhere": ["Aircraft wings", "Propellers", "Ceiling fans"],
+      "sources": [
+        "https://www.energy.gov/eere/wind/how-wind-turbine-works-text-version",
+        "https://www.nrel.gov/research/re-wind.html"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.2, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.3, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.7, "kind": "whoosh" },
+        { "scene": 5, "t_frac": 0.2, "kind": "whoosh" }
+      ]
+    },
+    {
+      "id": "mech_screw_thread_ramp",
+      "category": "tools_simple_machines",
+      "rig": "screw",
+      "mode": "default",
+      "palette": "amber",
+      "title": "A Screw Is Just a Ramp Wrapped Around a Pole",
+      "hook": "Unwrap a screw thread and you get a long, gentle ramp. That's the whole secret.",
+      "beats": [
+        "Unwrap the thread of a screw and you get a long, gentle ramp. That ramp is the entire secret to its ridiculous holding power.",
+        "A screw has a head, a cylindrical shank and a helical thread. The distance between neighbouring thread crests is called the pitch.",
+        "Turn the head once and the screw advances by exactly one pitch. Your hand travels the whole circumference while the screw moves a millimetre or two.",
+        "That's a huge distance ratio, so a small twisting force becomes an enormous pushing force, and friction along the long thread keeps it from backing out.",
+        "Finer pitch means more turns but more force. The same helix lifts car jacks, clamps vices, and feeds plastic through 3D printers."
+      ],
+      "parts": [
+        { "id": "head", "label": "Head" },
+        { "id": "shank", "label": "Shank" },
+        { "id": "thread", "label": "Helical Thread" },
+        { "id": "pitch", "label": "Pitch" },
+        { "id": "wood", "label": "Material" }
+      ],
+      "callouts": {
+        "parts": ["head", "shank", "thread", "pitch"],
+        "motion": [{ "part": "thread", "text": "Ramp slides past material" }, { "part": "head", "text": "1 turn = 1 pitch" }],
+        "section": [{ "part": "pitch", "text": "Small pitch, big force" }]
+      },
+      "principle": "A screw thread is an inclined plane wound around a cylinder; the circumference-to-pitch ratio multiplies torque into large axial force.",
+      "stat": { "value": "≈30×", "label": "Force gain for a 2 mm pitch, 20 mm-circumference screw" },
+      "everywhere": ["Car jacks", "Vices", "3D printers"],
+      "sources": [
+        "https://www.britannica.com/technology/screw",
+        "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.3, "kind": "squeak" },
+        { "scene": 3, "t_frac": 0.65, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.5, "kind": "clang" },
+        { "scene": 5, "t_frac": 0.2, "kind": "pop" }
+      ]
+    },
+    {
+      "id": "mech_camshaft_valve_timing",
+      "category": "machines_engines",
+      "rig": "cam_follower",
+      "mode": "valve",
+      "palette": "rose",
+      "title": "How an Egg-Shaped Lump Opens Engine Valves 50 Times a Second",
+      "hook": "No electronics, no hydraulics. Just an egg-shaped lump spinning against a rod.",
+      "beats": [
+        "No electronics, no hydraulics. Just an egg-shaped lump spinning against a rod opens your engine's valves fifty times a second.",
+        "A camshaft carries a row of cams, one per valve. Each cam presses on a follower, which pushes a valve stem down against a strong valve spring.",
+        "As the cam rotates, its round base circle keeps the valve shut. When the raised lobe swings past, it shoves the follower down and the valve pops open.",
+        "The lobe's shape is the timing chart: its height sets how far the valve opens, its width sets how long. The spring slams the valve shut as the lobe passes.",
+        "The camshaft is chained to the crank at exactly half speed, so each valve opens once per four strokes. Cams also drive sewing machines and music boxes."
+      ],
+      "parts": [
+        { "id": "cam", "label": "Cam Lobe" },
+        { "id": "follower", "label": "Follower" },
+        { "id": "valve", "label": "Valve" },
+        { "id": "spring", "label": "Valve Spring" },
+        { "id": "shaft", "label": "Camshaft" }
+      ],
+      "callouts": {
+        "parts": ["cam", "follower", "valve", "spring", "shaft"],
+        "motion": [{ "part": "cam", "text": "Lobe lifts follower" }, { "part": "spring", "text": "Spring snaps shut" }],
+        "section": [{ "part": "cam", "text": "Lobe shape = timing" }]
+      },
+      "principle": "A rotating cam profile converts rotation into precisely timed linear lift of a spring-returned follower and valve.",
+      "stat": { "value": "½", "label": "Cam speed relative to crankshaft" },
+      "everywhere": ["Sewing machines", "Music boxes", "Engine valves"],
+      "sources": [
+        "https://www.britannica.com/technology/cam-machine-component",
+        "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.25, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.55, "kind": "pop" },
+        { "scene": 4, "t_frac": 0.4, "kind": "snap_pop" },
+        { "scene": 4, "t_frac": 0.75, "kind": "snap_pop" }
+      ]
+    },
+    {
+      "id": "mech_scissors_double_lever",
+      "category": "everyday_objects",
+      "rig": "lever",
+      "mode": "scissors",
+      "palette": "cyan",
+      "title": "Why Scissors Cut Better Near the Pivot",
+      "hook": "Thick cardboard? Slide it deep toward the pivot. Here's the lever math behind that instinct.",
+      "beats": [
+        "Thick cardboard won't cut? You instinctively slide it deep toward the pivot. There's real lever math behind that move.",
+        "Scissors are two first-class levers sharing one fulcrum, the pivot screw. Handles on one side, blades on the other, edges ground at an angle.",
+        "Squeeze the handles and both blades rotate about the pivot. Because the handles are long and the cut point is close, your force gets multiplied.",
+        "Force times distance stays constant. A cut two centimetres from the pivot with handles eight centimetres long gives four times your squeezing force.",
+        "Out at the tips, the advantage shrinks toward one, so thick stuff jams. Same double-lever logic in pliers, bolt cutters and nutcrackers."
+      ],
+      "parts": [
+        { "id": "pivot", "label": "Pivot (Fulcrum)" },
+        { "id": "blade_a", "label": "Upper Blade" },
+        { "id": "blade_b", "label": "Lower Blade" },
+        { "id": "handle_a", "label": "Handles" },
+        { "id": "material", "label": "Material" }
+      ],
+      "callouts": {
+        "parts": ["pivot", "blade_a", "blade_b", "handle_a"],
+        "motion": [{ "part": "handle_a", "text": "Long effort arm" }, { "part": "material", "text": "Short load arm" }],
+        "section": [{ "part": "pivot", "text": "Force × distance constant" }]
+      },
+      "principle": "Scissors are paired first-class levers; mechanical advantage equals handle length divided by distance from pivot to the cut.",
+      "stat": { "value": "4×", "label": "Advantage at 2 cm with 8 cm handles" },
+      "everywhere": ["Pliers", "Bolt cutters", "Nutcrackers"],
+      "sources": [
+        "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines",
+        "https://www.britannica.com/technology/lever"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.15, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.4, "kind": "snap_pop" },
+        { "scene": 4, "t_frac": 0.5, "kind": "snap_pop" },
+        { "scene": 5, "t_frac": 0.2, "kind": "snap_pop" }
+      ]
+    },
+    {
+      "id": "mech_steering_rack_pinion",
+      "category": "transport_mechanics",
+      "rig": "rack_pinion",
+      "mode": "steering",
+      "palette": "cyan",
+      "title": "How Turning a Wheel Becomes Turning Your Tyres",
+      "hook": "Your hands go round and round. Your tyres go left and right. Something in between is translating.",
+      "beats": [
+        "Your hands go round and round. Your tyres swing left and right. Somewhere under the car, one gear is translating between the two.",
+        "The steering column ends in a small round pinion gear. It meshes with a long flat toothed bar, the rack, which connects to each wheel by tie rods.",
+        "Spin the wheel and the pinion rolls along the rack, shoving it sideways. The rack pushes one tie rod and pulls the other, pivoting both tyres.",
+        "The ratio is set by the pinion's size. Around sixteen to one means your full wheel turn moves the rack a few centimetres, trading speed for control.",
+        "Power steering adds a hydraulic or electric assist on the rack. Racks and pinions also lift garage doors, focus microscopes and raise drawbridges."
+      ],
+      "parts": [
+        { "id": "rack", "label": "Steering Rack" },
+        { "id": "pinion", "label": "Pinion" },
+        { "id": "wings", "label": "Tie Rods" },
+        { "id": "worm", "label": "Steering Column" },
+        { "id": "cork", "label": "Tyres" }
+      ],
+      "callouts": {
+        "parts": ["rack", "pinion", "wings", "worm"],
+        "motion": [{ "part": "pinion", "text": "Rolls along rack" }, { "part": "wings", "text": "Push one, pull one" }],
+        "section": [{ "part": "rack", "text": "≈16:1 ratio" }]
+      },
+      "principle": "A pinion on the steering column meshes with a linear rack, converting rotation into lateral travel that pivots the wheels through tie rods.",
+      "stat": { "value": "16:1", "label": "Common manual steering ratio" },
+      "everywhere": ["Garage doors", "Microscopes", "Drawbridges"],
+      "sources": [
+        "https://www.britannica.com/technology/rack-and-pinion",
+        "https://www.britannica.com/technology/steering-system"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.3, "kind": "squeak" },
+        { "scene": 3, "t_frac": 0.7, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.5, "kind": "pop" },
+        { "scene": 5, "t_frac": 0.15, "kind": "whoosh" }
+      ]
+    },
+    {
+      "id": "mech_bicycle_pump_piston",
+      "category": "tools_simple_machines",
+      "rig": "crank_slider",
+      "mode": "pump",
+      "palette": "mint",
+      "title": "Why a Bike Pump Gets Hot: The Piston and Two One-Way Doors",
+      "hook": "Pump a tyre fast and the barrel burns your hand. That heat is physics you're creating.",
+      "beats": [
+        "Pump a tyre hard and fast and the barrel gets hot enough to sting. That heat isn't friction. You're manufacturing it.",
+        "A floor pump is a cylinder, a piston with a flexible cup seal, an inlet that lets air in, and a one-way valve leading to the hose.",
+        "Pull up and the cup seal relaxes, letting air slip past into the barrel. Push down and the seal flares against the wall, trapping that air.",
+        "As the piston descends, the trapped air is squeezed into a smaller volume. Pressure rises until it beats the tyre's pressure and pops the valve open.",
+        "Compressing gas quickly does work on it, so its temperature climbs. The same piston-and-valve idea powers compressors, fridges and diesel engines."
+      ],
+      "parts": [
+        { "id": "piston", "label": "Piston" },
+        { "id": "conrod", "label": "Shaft" },
+        { "id": "crank", "label": "Handle" },
+        { "id": "intake_valve", "label": "Cup Seal" },
+        { "id": "exhaust_valve", "label": "Check Valve" }
+      ],
+      "callouts": {
+        "parts": ["piston", "conrod", "crank", "intake_valve", "exhaust_valve"],
+        "motion": [{ "part": "intake_valve", "text": "Seal flares, traps air" }, { "part": "exhaust_valve", "text": "Opens above tyre pressure" }],
+        "section": [{ "part": "piston", "text": "Compression = heat" }]
+      },
+      "principle": "A piston with a cup seal and one-way valve compresses trapped air until its pressure exceeds the tyre's; rapid compression raises the gas temperature.",
+      "stat": { "value": "100 psi", "label": "Typical road tyre pressure" },
+      "everywhere": ["Compressors", "Fridges", "Diesel engines"],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas",
+        "https://www.britannica.com/technology/pump"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.25, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.6, "kind": "whoosh" },
+        { "scene": 4, "t_frac": 0.5, "kind": "pop" },
+        { "scene": 5, "t_frac": 0.2, "kind": "whoosh" }
+      ]
+    },
+    {
+      "id": "mech_mousetrap_spring_trigger",
+      "category": "everyday_objects",
+      "rig": "spring_latch",
+      "mode": "trap",
+      "palette": "rose",
+      "title": "A Mousetrap Stores Energy for Weeks and Releases It in 10 Milliseconds",
+      "hook": "Wind it once, wait for weeks, release in ten milliseconds. That's a masterclass in stored energy.",
+      "beats": [
+        "Wind it once, wait for weeks, release in about ten milliseconds. The humble mousetrap is a masterclass in stored energy.",
+        "Four parts on a wooden base: a heavy torsion spring, the striker bar it drives, a long holding bar, and a tiny trigger plate called the catch.",
+        "Pull the striker back and you twist the torsion spring, storing energy. The holding bar pins the striker down, and its tip hooks under the catch.",
+        "The catch holds the bar with almost no force because the hook barely overlaps. The slightest nudge slides it free, and the spring fires.",
+        "Energy flows from your hand into the spring, sits there as tension, then explodes into motion. Same trigger logic in camera shutters and crossbows."
+      ],
+      "parts": [
+        { "id": "plunger", "label": "Striker Bar" },
+        { "id": "cam", "label": "Torsion Spring" },
+        { "id": "teeth", "label": "Holding Bar" },
+        { "id": "spring", "label": "Catch / Trigger" },
+        { "id": "cartridge", "label": "Base" }
+      ],
+      "callouts": {
+        "parts": ["plunger", "cam", "teeth", "spring"],
+        "motion": [{ "part": "cam", "text": "Twisted = stored energy" }, { "part": "spring", "text": "Tiny overlap holds it" }],
+        "section": [{ "part": "plunger", "text": "Releases in ≈10 ms" }]
+      },
+      "principle": "A torsion spring stores elastic potential energy; a low-overlap catch holds the striker with minimal force so a tiny input releases a large output.",
+      "stat": { "value": "1894", "label": "Hooker's snap-trap patent" },
+      "everywhere": ["Camera shutters", "Crossbows", "Circuit breakers"],
+      "sources": [
+        "https://patents.google.com/patent/US528671A/en",
+        "https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy"
+      ],
+      "sfx": [
+        { "scene": 3, "t_frac": 0.4, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.7, "kind": "bonk" },
+        { "scene": 5, "t_frac": 0.5, "kind": "bonk" }
+      ]
+    },
+    {
+      "id": "mech_jet_engine_turbofan",
+      "category": "machines_engines",
+      "rig": "turbine",
+      "mode": "jet",
+      "palette": "amber",
+      "title": "Suck, Squeeze, Bang, Blow at 500 mph: How a Jet Engine Works",
+      "hook": "A jet engine is a car engine with no pistons and nothing that ever stops spinning.",
+      "beats": [
+        "A jet engine is basically a car engine with no pistons, where all four strokes happen at once and nothing ever stops spinning.",
+        "From front to back: a huge fan, a multi-stage compressor, a combustion chamber, a turbine, and a nozzle, all on one or more shafts.",
+        "The fan and compressor blades squeeze incoming air to thirty or forty times atmospheric pressure. Fuel sprays in and burns continuously.",
+        "Hot gas blasts through the turbine, spinning it, and the turbine drives the compressor and fan in front. What's left shoots out the nozzle.",
+        "In a modern turbofan most thrust comes from the fan pushing cool bypass air around the core. Same gas-turbine cycle runs power plants and ships."
+      ],
+      "parts": [
+        { "id": "blades", "label": "Fan" },
+        { "id": "hub", "label": "Compressor" },
+        { "id": "gearbox", "label": "Combustor" },
+        { "id": "generator", "label": "Turbine" },
+        { "id": "yaw", "label": "Nozzle" }
+      ],
+      "callouts": {
+        "parts": ["blades", "hub", "gearbox", "generator", "yaw"],
+        "motion": [{ "part": "hub", "text": "30–40× compression" }, { "part": "generator", "text": "Turbine drives the fan" }],
+        "section": [{ "part": "blades", "text": "Bypass air = most thrust" }]
+      },
+      "principle": "A gas turbine continuously compresses air, burns fuel, and uses the expanding gas to spin a turbine that powers the compressor and fan, producing thrust.",
+      "stat": { "value": "≈80%", "label": "Thrust from bypass air in a high-bypass turbofan" },
+      "everywhere": ["Power plants", "Ships", "Helicopters"],
+      "sources": [
+        "https://www.grc.nasa.gov/www/k-12/airplane/aturbf.html",
+        "https://www.britannica.com/technology/jet-engine"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.2, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.4, "kind": "whoosh" },
+        { "scene": 4, "t_frac": 0.3, "kind": "whoosh" },
+        { "scene": 5, "t_frac": 0.2, "kind": "whoosh" }
+      ]
+    },
+    {
+      "id": "mech_seatbelt_inertia_reel",
+      "category": "transport_mechanics",
+      "rig": "ratchet",
+      "mode": "seatbelt",
+      "palette": "rose",
+      "title": "Why Your Seat Belt Moves Freely Until the Exact Moment It Shouldn't",
+      "hook": "Lean forward slowly, it gives. Jerk it, it locks. A tiny pendulum is making that decision.",
+      "beats": [
+        "Lean forward slowly and your seat belt gives. Jerk it and it locks instantly. A pendulum the size of a coin is making that decision.",
+        "Inside the retractor: a spool holding the webbing, a return spring, a toothed ratchet wheel on the spool, and a pawl resting on a small pendulum.",
+        "In normal driving the pendulum hangs straight down and the pawl stays clear. The spool turns freely both ways, so you can move.",
+        "Brake hard or crash, and the car decelerates but the pendulum keeps moving. It swings forward, tilting the pawl up into the ratchet teeth.",
+        "The spool locks in milliseconds and the belt holds you. A second sensor locks it if the webbing itself is yanked too fast. Same ratchet, smarter trigger."
+      ],
+      "parts": [
+        { "id": "gear", "label": "Ratchet Wheel" },
+        { "id": "pawl", "label": "Pawl" },
+        { "id": "spring", "label": "Pendulum" },
+        { "id": "handle", "label": "Spool & Webbing" },
+        { "id": "selector", "label": "Return Spring" }
+      ],
+      "callouts": {
+        "parts": ["gear", "pawl", "spring", "handle"],
+        "motion": [{ "part": "spring", "text": "Pendulum swings on braking" }, { "part": "pawl", "text": "Tilts into teeth" }],
+        "section": [{ "part": "gear", "text": "Locks in milliseconds" }]
+      },
+      "principle": "An inertia-sensitive pendulum lifts a pawl into a ratchet wheel on the belt spool during sudden deceleration, locking the webbing.",
+      "stat": { "value": "1959", "label": "Volvo introduces the three-point belt" },
+      "everywhere": ["Climbing auto-belays", "Dog leashes", "Window blinds"],
+      "sources": [
+        "https://www.britannica.com/technology/seat-belt",
+        "https://www.nhtsa.gov/risky-driving/seat-belts"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.3, "kind": "clang" },
+        { "scene": 3, "t_frac": 0.3, "kind": "whoosh" },
+        { "scene": 4, "t_frac": 0.55, "kind": "clang" },
+        { "scene": 5, "t_frac": 0.15, "kind": "clang" }
+      ]
+    },
+    {
+      "id": "mech_doorknob_latch_spindle",
+      "category": "home_systems",
+      "rig": "spring_latch",
+      "mode": "door_latch",
+      "palette": "amber",
+      "title": "What Actually Happens Inside the Door When You Turn the Knob",
+      "hook": "Turn, click, push. Inside the door, a square bar is converting your twist into a pull.",
+      "beats": [
+        "Turn, click, push. You've done it a hundred thousand times. Inside the door, a square steel bar is converting your twist into a pull.",
+        "Two knobs are joined by a square spindle. The spindle passes through a latch assembly containing a cam, a spring, and a bevelled latch bolt.",
+        "Turn the knob and the spindle rotates the cam. The cam's arm presses on the latch tail, dragging the bolt back into the door against the spring.",
+        "Let go and the spring shoves the bolt back out. Its bevelled face means you can simply push the door shut: the strike plate ramps the bolt in, then it snaps out.",
+        "The bevel makes closing effortless while the flat back face resists being pushed open. Same spring-loaded bevel idea secures cabinet latches and gates."
+      ],
+      "parts": [
+        { "id": "plunger", "label": "Latch Bolt" },
+        { "id": "cam", "label": "Cam" },
+        { "id": "teeth", "label": "Square Spindle" },
+        { "id": "spring", "label": "Return Spring" },
+        { "id": "cartridge", "label": "Strike Plate" }
+      ],
+      "callouts": {
+        "parts": ["plunger", "cam", "teeth", "spring", "cartridge"],
+        "motion": [{ "part": "cam", "text": "Twist → pull" }, { "part": "spring", "text": "Spring pushes bolt out" }],
+        "section": [{ "part": "plunger", "text": "Bevel ramps shut" }]
+      },
+      "principle": "A square spindle rotates a cam that retracts a spring-loaded, bevelled latch bolt; the bevel lets the door close without turning the knob.",
+      "stat": { "value": "1878", "label": "Osbourn Dorsey's doorknob patent" },
+      "everywhere": ["Cabinet latches", "Gates", "Car doors"],
+      "sources": [
+        "https://patents.google.com/patent/US210764A/en",
+        "https://www.britannica.com/technology/latch"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.1, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.35, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.5, "kind": "snap_pop" },
+        { "scene": 5, "t_frac": 0.2, "kind": "snap_pop" }
+      ]
+    },
+    {
+      "id": "mech_clock_gear_reduction_12",
+      "category": "precision_mechanisms",
+      "rig": "gear_train",
+      "mode": "clock",
+      "palette": "cyan",
+      "title": "Why the Hour Hand Moves Exactly 12× Slower: Gear Ratios Explained",
+      "hook": "Both hands share one axle. One laps the other twelve times. No computer involved.",
+      "beats": [
+        "Both clock hands share one central axle, yet one laps the other exactly twelve times. No computer, just counting teeth.",
+        "Behind the face sits the motion works: a small pinion on the minute shaft, a larger wheel with its own pinion, and a final wheel tied to the hour hand.",
+        "When gears mesh, their teeth pass one for one. A ten-tooth pinion driving a forty-tooth wheel spins it one quarter turn per turn: a four-to-one reduction.",
+        "Stack a second stage of three to one, and four times three gives twelve. The hour hand rides a hollow tube around the minute shaft, turning twelve times slower.",
+        "Every mechanical clock since the 1300s has used this exact ratio. Gear stacks like it reduce speed in drills, car gearboxes and robot joints."
+      ],
+      "parts": [
+        { "id": "gear_a", "label": "Minute Pinion (10T)" },
+        { "id": "gear_b", "label": "Minute Wheel (40T)" },
+        { "id": "feed_wheel", "label": "Hour Wheel (3:1)" },
+        { "id": "blade", "label": "Hollow Hour Tube" },
+        { "id": "handles", "label": "Clock Hands" }
+      ],
+      "callouts": {
+        "parts": ["gear_a", "gear_b", "feed_wheel", "blade"],
+        "motion": [{ "part": "gear_a", "text": "10T pinion" }, { "part": "gear_b", "text": "40T wheel → 4:1" }],
+        "section": [{ "part": "feed_wheel", "text": "4 × 3 = 12:1" }]
+      },
+      "principle": "Meshing gears exchange teeth one-for-one, so speed ratio equals the tooth-count ratio; two stages of 4:1 and 3:1 give the 12:1 hour-to-minute reduction.",
+      "stat": { "value": "12:1", "label": "Minute-to-hour reduction" },
+      "everywhere": ["Drills", "Gearboxes", "Robot joints"],
+      "sources": [
+        "https://www.britannica.com/technology/gear",
+        "https://www.britannica.com/technology/clock"
+      ],
+      "sfx": [
+        { "scene": 2, "t_frac": 0.4, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.3, "kind": "pop" },
+        { "scene": 4, "t_frac": 0.5, "kind": "snap_pop" },
+        { "scene": 5, "t_frac": 0.2, "kind": "pop" }
+      ]
+    },
+    {
+      "id": "mech_block_and_tackle_crane",
+      "category": "tools_simple_machines",
+      "rig": "pulley",
+      "mode": "block_tackle",
+      "palette": "mint",
+      "title": "Why Adding Pulleys Lets One Person Lift a Piano",
+      "hook": "One rope, four wheels, and suddenly a piano weighs a quarter as much. Here's the rope math.",
+      "beats": [
+        "One rope, four wheels, and suddenly a piano feels like a quarter of its weight. The trick is in how many rope strands are holding it up.",
+        "A block and tackle has a fixed block bolted overhead, a moving block hooked to the load, and a single rope threaded back and forth between them.",
+        "Pull the free end and every strand running between the blocks shortens. With four supporting strands, each one carries a quarter of the load.",
+        "So you pull with a quarter of the weight, but you haul four metres of rope for every metre the piano rises. Work in equals work out.",
+        "Add more sheaves and the advantage grows, until friction eats it. Cranes, sailboats and gym cable machines all run on this rope arithmetic."
+      ],
+      "parts": [
+        { "id": "car", "label": "Load" },
+        { "id": "ropes", "label": "Rope Strands" },
+        { "id": "sheave", "label": "Fixed Block" },
+        { "id": "counterweight", "label": "Moving Block" },
+        { "id": "motor", "label": "Free End" }
+      ],
+      "callouts": {
+        "parts": ["car", "ropes", "sheave", "counterweight", "motor"],
+        "motion": [{ "part": "ropes", "text": "4 strands share load" }, { "part": "motor", "text": "Pull 4 m, lift 1 m" }],
+        "section": [{ "part": "counterweight", "text": "Force ÷ 4" }]
+      },
+      "principle": "Mechanical advantage of a block and tackle equals the number of rope strands supporting the moving block; force drops as rope distance rises.",
+      "stat": { "value": "4:1", "label": "Advantage with four supporting strands" },
+      "everywhere": ["Cranes", "Sailboats", "Gym cable machines"],
+      "sources": [
+        "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines",
+        "https://www.britannica.com/technology/pulley"
+      ],
+      "sfx": [
+        { "scene": 2, "t_frac": 0.5, "kind": "pop" },
+        { "scene": 3, "t_frac": 0.3, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.4, "kind": "squeak" },
+        { "scene": 5, "t_frac": 0.6, "kind": "clang" }
+      ]
+    },
+    {
+      "id": "mech_disc_brake_hydraulics",
+      "category": "transport_mechanics",
+      "rig": "hydraulic",
+      "mode": "brakes",
+      "palette": "rose",
+      "title": "Your Foot Can't Stop a Car. Brake Fluid Makes It Possible",
+      "hook": "One foot, two tonnes, 100 km/h to zero. Something is multiplying your leg by fifty.",
+      "beats": [
+        "One foot, two tonnes, a hundred kilometres an hour down to zero. Something between the pedal and the wheels is multiplying your leg by fifty.",
+        "Press the pedal and a lever pushes a small piston in the master cylinder. Brake lines carry fluid to calipers, where large pistons squeeze pads onto a steel disc.",
+        "The pedal lever alone gives about four to one. Then Pascal's law takes over: the same fluid pressure acts on caliper pistons with far more area than the master piston.",
+        "Bigger area, bigger force. Four calipers clamp simultaneously because pressure is equal everywhere in the sealed fluid, and friction turns motion into heat.",
+        "A vacuum or electric booster adds even more. Air in the lines would compress and ruin it, which is why bleeding brakes matters. Same system stops bikes and aircraft."
+      ],
+      "parts": [
+        { "id": "small_piston", "label": "Master Cylinder" },
+        { "id": "large_piston", "label": "Caliper Piston" },
+        { "id": "oil", "label": "Brake Fluid" },
+        { "id": "check_valve", "label": "Brake Pads" },
+        { "id": "handle", "label": "Pedal Lever" }
+      ],
+      "callouts": {
+        "parts": ["small_piston", "large_piston", "oil", "check_valve", "handle"],
+        "motion": [{ "part": "handle", "text": "Pedal lever ≈4:1" }, { "part": "large_piston", "text": "Bigger area, bigger squeeze" }],
+        "section": [{ "part": "oil", "text": "Incompressible fluid" }]
+      },
+      "principle": "A pedal lever and Pascal's law multiply foot force through incompressible brake fluid onto large caliper pistons that clamp pads against a disc.",
+      "stat": { "value": "≈50×", "label": "Total force multiplication pedal-to-pad" },
+      "everywhere": ["Mountain bikes", "Aircraft", "Motorbikes"],
+      "sources": [
+        "https://www.britannica.com/technology/brake",
+        "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle"
+      ],
+      "sfx": [
+        { "scene": 1, "t_frac": 0.3, "kind": "whoosh" },
+        { "scene": 3, "t_frac": 0.3, "kind": "squeak" },
+        { "scene": 4, "t_frac": 0.5, "kind": "squeak" },
+        { "scene": 5, "t_frac": 0.2, "kind": "clang" }
+      ]
+    }
+  ]
+}

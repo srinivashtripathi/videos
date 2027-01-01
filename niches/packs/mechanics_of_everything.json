@@ -1,0 +1,176 @@
+{
+  "pack_id": "mechanics_of_everything",
+  "display_name": "How Everything Works — Mechanics of Everyday Things",
+  "world_name": "The Workshop",
+  "channel_handle": "@sri1994-x5r",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "mechanism_bank_path": "niches/packs/mechanism_bank.json",
+  "youtube_category_id": "28",
+  "target_duration_sec": 55,
+  "duration_range_s": [
+    44,
+    64
+  ],
+  "scene_grammar": [
+    "hook",
+    "parts",
+    "motion",
+    "section",
+    "payoff"
+  ],
+  "categories": {
+    "everyday_objects": {
+      "label": "Everyday Objects",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "machines_engines": {
+      "label": "Machines & Engines",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "home_systems": {
+      "label": "Home Systems",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "transport_mechanics": {
+      "label": "Transport Mechanics",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "tools_simple_machines": {
+      "label": "Tools & Simple Machines",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    },
+    "precision_mechanisms": {
+      "label": "Precision Mechanisms",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
+    }
+  },
+  "rotation_order": [
+    "everyday_objects",
+    "machines_engines",
+    "home_systems",
+    "transport_mechanics",
+    "tools_simple_machines",
+    "precision_mechanisms"
+  ],
+  "preferred_cutaway_archetypes": [
+    "diagram_breakdown",
+    "exploded_view",
+    "cross_section"
+  ],
+  "cast_overrides": {
+    "narrator_mechanic": {
+      "cast_id": "narrator_mechanic",
+      "display_name": "Workshop Narrator",
+      "role": "calm precise engineering narrator",
+      "comedy_tone": "curious, confident, never sarcastic",
+      "appearance": "Off-screen voice",
+      "wardrobe": "Off-screen narrator",
+      "accessories": [],
+      "height_scale": 1.0,
+      "visible_on_stage": false,
+      "colors": {
+        "primary": "#F59E0B",
+        "secondary": "#0B1020",
+        "tie": null
+      },
+      "voice": {
+        "provider": "kokoro",
+        "voice_id": "am_michael",
+        "lang": "en-us",
+        "speed": 1.0
+      },
+      "voice_blend": {
+        "am_michael": 0.7,
+        "bm_george": 0.3
+      },
+      "voice_by_lang": {
+        "en": {
+          "kokoro": "am_michael",
+          "edge": "en-US-AndrewMultilingualNeural",
+          "speed": 1.0,
+          "voice_blend": {
+            "am_michael": 0.7,
+            "bm_george": 0.3
+          }
+        },
+        "hi": {
+          "kokoro": "hm_omega",
+          "edge": "hi-IN-MadhurNeural",
+          "speed": 0.98
+        },
+        "hinglish": {
+          "kokoro": "hm_omega",
+          "edge": "en-IN-PrabhatNeural",
+          "speed": 1.0
+        }
+      },
+      "pitch_shift_semitones": 0.0,
+      "dsp_eq_presets": {}
+    }
+  },
+  "seo_policy": {
+    "brand_handle": "@sri1994-x5r",
+    "channel_label": "How Everything Works",
+    "hashtags_en": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts"
+    ],
+    "hashtags_hi": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#ViralFacts",
+      "#Shorts"
+    ],
+    "hashtags_hinglish": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#ViralFacts",
+      "#Shorts"
+    ],
+    "default_hashtags": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts"
+    ],
+    "tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "exploded view",
+      "cross section",
+      "how things work",
+      "Shorts"
+    ],
+    "default_tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "how things work",
+      "Shorts"
+    ],
+    "pinned_comment": {
+      "en": "Which everyday machine should we take apart next? Drop it below 🔧",
+      "hi": "अगली बार कौन सी मशीन खोलें? नीचे बताइए 🔧",
+      "hinglish": "Next kaunsi machine kholen? Comment mein batao 🔧"
+    }
+  },
+  "seed_topics": []
+}

@@ -76,8 +76,10 @@ async function main() {
   }
 
   const aspect = shot.aspect_ratio || '9:16';
-  const width = aspect === '9:16' ? 540 : 960;
-  const height = aspect === '9:16' ? 960 : 540;
+  const isMechanism = shot.style_profile === 'mechanism_motion' || shot.renderer_backend === 'remotion_mechanism' || Boolean(shot.mechanism);
+  const fullRes = Boolean(shot.render_full_res) || isMechanism;
+  const width = aspect === '9:16' ? (fullRes ? 1080 : 540) : (fullRes ? 1920 : 960);
+  const height = aspect === '9:16' ? (fullRes ? 1920 : 960) : (fullRes ? 1080 : 540);
   const fps = 24;
   const durationS = Number(shot.duration_sec || 6);
   const durationInFrames = Math.max(24, Math.ceil(durationS * fps));
@@ -125,7 +127,9 @@ async function main() {
     : prosodyDoc?.scenes?.[shot.scene_id] || null;
 
   const force2d = Boolean(shot.force_2d || args['force-2d']);
-  const styleProfile = String(shot.style_profile || shot.comedy_blueprint?.style_profile || channelCfg.style_profile || 'rico_authentic_25d');
+  const styleProfile = isMechanism
+    ? 'mechanism_motion'
+    : String(shot.style_profile || shot.comedy_blueprint?.style_profile || channelCfg.style_profile || 'rico_authentic_25d');
   const isRico25d = Boolean(shot.comedy_blueprint?.beats?.length) && (styleProfile === 'rico_authentic_25d' || shot.renderer_backend === 'rico_25d_puppet');
   const glMode = process.env.REMOTION_GL || 'swangle';
 
@@ -146,13 +150,14 @@ async function main() {
     visualBlueprint: shot.visual_blueprint || null,
     comedyBlueprint: shot.comedy_blueprint || null,
     fableCutaway: shot.fable_cutaway || null,
+    mechanism: isMechanism ? (shot.mechanism || null) : null,
     physicsFrames: scenePhysicsFrames,
     physicsEvents: scenePhysicsEvents,
     prosodyFrames: sceneProsodyFrames,
     lipsyncTracks: sceneLipsyncTracks,
     skillTokens: shot.skill_tokens || skillPlanDoc?.skill_tokens || null,
     styleProfile,
-    rendererBackend: styleProfile === 'fable_cutaway_2d' ? 'fable_cutaway_2d' : (isRico25d ? 'rico_25d_puppet' : (shot.renderer_backend || 'three_3d_toon')),
+    rendererBackend: isMechanism ? 'remotion_mechanism' : (styleProfile === 'fable_cutaway_2d' ? 'fable_cutaway_2d' : (isRico25d ? 'rico_25d_puppet' : (shot.renderer_backend || 'three_3d_toon'))),
     burnCaptions: Boolean(shot.burn_captions ?? channelCfg.burn_captions ?? false),
     showSubscribePill: Boolean(shot.show_subscribe_pill ?? channelCfg.show_subscribe_pill ?? false),
     watermarkText: (channelCfg.show_watermark === false || shot.show_watermark === false)
@@ -191,7 +196,9 @@ async function main() {
     concurrency: 2,
   });
 
-  const reportedBackend = styleProfile === 'fable_cutaway_2d'
+  const reportedBackend = isMechanism
+    ? 'remotion_mechanism'
+    : styleProfile === 'fable_cutaway_2d'
     ? 'fable_cutaway_2d'
     : (isRico25d ? 'rico_25d_puppet' : (shot.comedy_blueprint?.beats?.length && !force2d ? 'three_3d_toon' : (force2d ? 'canvas2d_forced' : 'remotion_threejs_webgl')));
   const meta = {

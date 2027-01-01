@@ -2350,6 +2350,23 @@ def main() -> int:
         or shots_data.get("niche_pack")
         or ""
     ).strip()
+    # Dispatch Mechanics-of-everything Remotion mechanism engine (GPU/Blender-free)
+    if (
+        resolved_profile == "mechanism_motion"
+        or str(shots_data.get("renderer_backend") or "") == "remotion_mechanism"
+        or str(script_data.get("renderer_backend") or "") == "remotion_mechanism"
+    ):
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        from mechanism_pipeline import run_mechanism_pipeline
+        return run_mechanism_pipeline(
+            video_id=video_id,
+            aspect=args.aspect or str(shots_data.get("aspect_ratio") or "9:16"),
+            niche_pack=resolved_pack or "mechanics_of_everything",
+            lang=str(args.lang or script_data.get("lang") or shots_data.get("lang") or "en"),
+            burn_captions=bool(args.burn_captions),
+            offline=bool(args.offline or args.skip_media_api),
+        )
+
     if resolved_profile == "fable_3d_diorama" or resolved_pack == "fable_twist_50s":
         sys.path.insert(0, str(REPO_ROOT / "scripts"))
         from fable_step_d_module import run_fable_3d_diorama_pipeline
