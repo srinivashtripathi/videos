@@ -1,0 +1,337 @@
+{
+  "video_id": "mech_transistor_mosfet_switch_20270101",
+  "checked_at": "2027-01-01T23:00:59Z",
+  "aspect_ratio": "9:16",
+  "target_resolution": "1080x1920",
+  "renderer_backend": "remotion_mechanism",
+  "white_pixel_ratio": 0.001,
+  "mean_frame_motion": 15.9,
+  "duration_sync_ok": true,
+  "voiceover_duration_sec": 113.635,
+  "passed": true,
+  "qc_passed": true,
+  "checks": {
+    "all_graded_clips_passed": true,
+    "final_resolution_and_aspect": true,
+    "final_pix_fmt_yuv420p": true,
+    "final_fps_24": true,
+    "final_no_black_frames": true,
+    "final_duration_aligned": true,
+    "final_audio_stream_valid": true,
+    "white_void_check": true,
+    "motion_freeze_check": true,
+    "three_renderer_used_check": true,
+    "no_banned_placeholders": true,
+    "captions_srt_valid": true,
+    "thumbnail_1280x720_valid": true,
+    "photorealism_compliant": true
+  },
+  "clips": [
+    {
+      "scene_id": "scene_1",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_1.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.583,
+      "expected_duration_sec": 9.542,
+      "duration_diff_sec": 0.041,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_2",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_2.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 19.875,
+      "expected_duration_sec": 19.846,
+      "duration_diff_sec": 0.029,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_3",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_3.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.0417,
+      "expected_duration_sec": 10.032,
+      "duration_diff_sec": 0.0097,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_4",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_4.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.375,
+      "expected_duration_sec": 8.347,
+      "duration_diff_sec": 0.028,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_5",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_5.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 8.083,
+      "expected_duration_sec": 8.048,
+      "duration_diff_sec": 0.035,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_6",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_6.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 9.4583,
+      "expected_duration_sec": 9.456,
+      "duration_diff_sec": 0.0023,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_7",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_7.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.75,
+      "expected_duration_sec": 10.736,
+      "duration_diff_sec": 0.014,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_8",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_8.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 14.5,
+      "expected_duration_sec": 14.47,
+      "duration_diff_sec": 0.03,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_9",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_9.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 10.625,
+      "expected_duration_sec": 10.587,
+      "duration_diff_sec": 0.038,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/graded/scene_10.mp4",
+      "passed": true,
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "fps": 24.0,
+      "actual_duration_sec": 12.583,
+      "expected_duration_sec": 12.571,
+      "duration_diff_sec": 0.012,
+      "black_segments": [],
+      "checks": {
+        "resolution_and_aspect": true,
+        "pix_fmt_yuv420p": true,
+        "fps_24": true,
+        "no_black_frames": true,
+        "duration_aligned": true
+      }
+    }
+  ],
+  "final": {
+    "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/final.mp4",
+    "duration_sec": 113.874,
+    "has_video": true,
+    "has_audio": true,
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "video_codec": "h264",
+    "fps": 24.0,
+    "display_aspect_ratio": "9:16",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "expected_duration_sec": 113.635,
+    "duration_diff_sec": 0.239,
+    "black_segments": [],
+    "audio_levels": {
+      "mean_volume_db": -18.0,
+      "max_volume_db": -3.8,
+      "audible": true
+    }
+  },
+  "artifacts": {
+    "captions_srt": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/captions.srt",
+    "thumbnail_png": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/thumbnail.png",
+    "thumbnail_size": [
+      1280,
+      720
+    ]
+  },
+  "photorealism_audit": {
+    "passed": true,
+    "violation_count": 0,
+    "violations": [],
+    "consecutive_camera_angle_repeats": [
+      {
+        "scene_id": "scene_4",
+        "camera_angle": "isolated_part_push_in",
+        "previous_scene_index": 2
+      },
+      {
+        "scene_id": "scene_5",
+        "camera_angle": "isolated_part_push_in",
+        "previous_scene_index": 3
+      },
+      {
+        "scene_id": "scene_6",
+        "camera_angle": "isolated_part_push_in",
+        "previous_scene_index": 4
+      },
+      {
+        "scene_id": "scene_7",
+        "camera_angle": "isolated_part_push_in",
+        "previous_scene_index": 5
+      }
+    ],
+    "shots_audited": 10
+  },
+  "style_profile": "mechanism_motion",
+  "render_backends": {
+    "scene_1": "remotion_mechanism",
+    "scene_2": "remotion_mechanism",
+    "scene_3": "remotion_mechanism",
+    "scene_4": "remotion_mechanism",
+    "scene_5": "remotion_mechanism",
+    "scene_6": "remotion_mechanism",
+    "scene_7": "remotion_mechanism",
+    "scene_8": "remotion_mechanism",
+    "scene_9": "remotion_mechanism",
+    "scene_10": "remotion_mechanism"
+  },
+  "captions": {
+    "cue_count": 46,
+    "path": "/home/runner/work/videos/videos/renders/mech_transistor_mosfet_switch_20270101/captions.srt"
+  },
+  "sfx_events_count": 11,
+  "originality_passed": true,
+  "originality_details": {
+    "video_id": "mech_transistor_mosfet_switch_20270101",
+    "originality_passed": true,
+    "max_prior_similarity": 0.0162,
+    "most_similar_video_id": "mech_four_stroke_engine_20270101",
+    "threshold": 0.3,
+    "compared_scripts": 47,
+    "banned_plot_hits": [],
+    "third_party_brand_hits": [],
+    "reasons": []
+  },
+  "skills_coverage": {
+    "total_discovered_skills": 149,
+    "quarantined_skills_count": 9,
+    "claude_stripped_count": 34,
+    "skills_applied_this_episode": [],
+    "skills_applied_count": 0,
+    "cutaway_skills_rendered": [],
+    "video_model_used": false,
+    "claude_used": false,
+    "coverage_passed": false
+  },
+  "mechanism": {
+    "id": "mech_transistor_mosfet_switch",
+    "rig": "transistor_switch",
+    "mode": "mosfet",
+    "palette": "cyan"
+  }
+}

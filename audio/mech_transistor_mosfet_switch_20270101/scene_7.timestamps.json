@@ -1,0 +1,896 @@
+{
+  "video_id": "mech_transistor_mosfet_switch_20270101",
+  "scene_id": "scene_7",
+  "scene_number": 7,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_transistor_mosfet_switch_20270101/scene_7.wav",
+  "start_sec": 65.271,
+  "end_sec": 76.007,
+  "duration_sec": 10.736,
+  "narration": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+  "tagged_text": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "AI",
+      "start": 0.0,
+      "end": 0.022
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.022,
+      "end": 0.094
+    },
+    {
+      "viseme": "L",
+      "start": 0.094,
+      "end": 0.166
+    },
+    {
+      "viseme": "E",
+      "start": 0.166,
+      "end": 0.238
+    },
+    {
+      "viseme": "L",
+      "start": 0.238,
+      "end": 0.31
+    },
+    {
+      "viseme": "FV",
+      "start": 0.31,
+      "end": 0.374
+    },
+    {
+      "viseme": "O",
+      "start": 0.374,
+      "end": 0.438
+    },
+    {
+      "viseme": "L",
+      "start": 0.438,
+      "end": 0.502
+    },
+    {
+      "viseme": "AI",
+      "start": 0.502,
+      "end": 0.566
+    },
+    {
+      "viseme": "E",
+      "start": 0.566,
+      "end": 0.63
+    },
+    {
+      "viseme": "L",
+      "start": 0.63,
+      "end": 0.9
+    },
+    {
+      "viseme": "O",
+      "start": 0.9,
+      "end": 1.17
+    },
+    {
+      "viseme": "L",
+      "start": 1.17,
+      "end": 1.24
+    },
+    {
+      "viseme": "E",
+      "start": 1.24,
+      "end": 1.31
+    },
+    {
+      "viseme": "L",
+      "start": 1.31,
+      "end": 1.39
+    },
+    {
+      "viseme": "E",
+      "start": 1.39,
+      "end": 1.47
+    },
+    {
+      "viseme": "L",
+      "start": 1.47,
+      "end": 1.55
+    },
+    {
+      "viseme": "E",
+      "start": 1.55,
+      "end": 1.63
+    },
+    {
+      "viseme": "L",
+      "start": 1.63,
+      "end": 1.763
+    },
+    {
+      "viseme": "O",
+      "start": 1.763,
+      "end": 1.897
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.897,
+      "end": 2.03
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.03,
+      "end": 2.09
+    },
+    {
+      "viseme": "L",
+      "start": 2.09,
+      "end": 2.15
+    },
+    {
+      "viseme": "AI",
+      "start": 2.15,
+      "end": 2.21
+    },
+    {
+      "viseme": "L",
+      "start": 2.21,
+      "end": 2.27
+    },
+    {
+      "viseme": "E",
+      "start": 2.27,
+      "end": 2.33
+    },
+    {
+      "viseme": "L",
+      "start": 2.33,
+      "end": 2.505
+    },
+    {
+      "viseme": "E",
+      "start": 2.505,
+      "end": 2.68
+    },
+    {
+      "viseme": "L",
+      "start": 2.68,
+      "end": 2.855
+    },
+    {
+      "viseme": "E",
+      "start": 2.855,
+      "end": 3.03
+    },
+    {
+      "viseme": "AI",
+      "start": 3.03,
+      "end": 3.18
+    },
+    {
+      "viseme": "L",
+      "start": 3.18,
+      "end": 3.33
+    },
+    {
+      "viseme": "E",
+      "start": 3.33,
+      "end": 3.382
+    },
+    {
+      "viseme": "L",
+      "start": 3.382,
+      "end": 3.434
+    },
+    {
+      "viseme": "E",
+      "start": 3.434,
+      "end": 3.486
+    },
+    {
+      "viseme": "L",
+      "start": 3.486,
+      "end": 3.538
+    },
+    {
+      "viseme": "E",
+      "start": 3.538,
+      "end": 3.59
+    },
+    {
+      "viseme": "FV",
+      "start": 3.59,
+      "end": 3.797
+    },
+    {
+      "viseme": "E",
+      "start": 3.797,
+      "end": 4.003
+    },
+    {
+      "viseme": "L",
+      "start": 4.003,
+      "end": 4.21
+    },
+    {
+      "viseme": "L",
+      "start": 4.21,
+      "end": 4.463
+    },
+    {
+      "viseme": "AI",
+      "start": 4.463,
+      "end": 4.717
+    },
+    {
+      "viseme": "L",
+      "start": 4.717,
+      "end": 4.97
+    },
+    {
+      "viseme": "MBP",
+      "start": 4.97,
+      "end": 5.057
+    },
+    {
+      "viseme": "U",
+      "start": 5.057,
+      "end": 5.143
+    },
+    {
+      "viseme": "L",
+      "start": 5.143,
+      "end": 5.23
+    },
+    {
+      "viseme": "AI",
+      "start": 5.23,
+      "end": 5.47
+    },
+    {
+      "viseme": "L",
+      "start": 5.47,
+      "end": 5.545
+    },
+    {
+      "viseme": "U",
+      "start": 5.545,
+      "end": 5.62
+    },
+    {
+      "viseme": "E",
+      "start": 5.62,
+      "end": 5.695
+    },
+    {
+      "viseme": "L",
+      "start": 5.695,
+      "end": 5.77
+    },
+    {
+      "viseme": "E",
+      "start": 5.77,
+      "end": 5.858
+    },
+    {
+      "viseme": "L",
+      "start": 5.858,
+      "end": 5.946
+    },
+    {
+      "viseme": "E",
+      "start": 5.946,
+      "end": 6.034
+    },
+    {
+      "viseme": "L",
+      "start": 6.034,
+      "end": 6.122
+    },
+    {
+      "viseme": "O",
+      "start": 6.122,
+      "end": 6.21
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.21,
+      "end": 6.366
+    },
+    {
+      "viseme": "L",
+      "start": 6.366,
+      "end": 6.522
+    },
+    {
+      "viseme": "E",
+      "start": 6.522,
+      "end": 6.678
+    },
+    {
+      "viseme": "L",
+      "start": 6.678,
+      "end": 6.834
+    },
+    {
+      "viseme": "E",
+      "start": 6.834,
+      "end": 6.99
+    },
+    {
+      "viseme": "E",
+      "start": 6.99,
+      "end": 7.117
+    },
+    {
+      "viseme": "L",
+      "start": 7.117,
+      "end": 7.243
+    },
+    {
+      "viseme": "O",
+      "start": 7.243,
+      "end": 7.37
+    },
+    {
+      "viseme": "E",
+      "start": 7.37,
+      "end": 7.458
+    },
+    {
+      "viseme": "L",
+      "start": 7.458,
+      "end": 7.546
+    },
+    {
+      "viseme": "E",
+      "start": 7.546,
+      "end": 7.634
+    },
+    {
+      "viseme": "L",
+      "start": 7.634,
+      "end": 7.722
+    },
+    {
+      "viseme": "E",
+      "start": 7.722,
+      "end": 7.81
+    },
+    {
+      "viseme": "L",
+      "start": 8.63,
+      "end": 8.674
+    },
+    {
+      "viseme": "U",
+      "start": 8.674,
+      "end": 8.718
+    },
+    {
+      "viseme": "L",
+      "start": 8.718,
+      "end": 8.762
+    },
+    {
+      "viseme": "E",
+      "start": 8.762,
+      "end": 8.806
+    },
+    {
+      "viseme": "L",
+      "start": 8.806,
+      "end": 8.85
+    },
+    {
+      "viseme": "L",
+      "start": 8.85,
+      "end": 8.95
+    },
+    {
+      "viseme": "E",
+      "start": 8.95,
+      "end": 9.05
+    },
+    {
+      "viseme": "WQ",
+      "start": 9.05,
+      "end": 9.123
+    },
+    {
+      "viseme": "E",
+      "start": 9.123,
+      "end": 9.197
+    },
+    {
+      "viseme": "L",
+      "start": 9.197,
+      "end": 9.27
+    },
+    {
+      "viseme": "O",
+      "start": 9.27,
+      "end": 9.41
+    },
+    {
+      "viseme": "L",
+      "start": 9.41,
+      "end": 9.55
+    },
+    {
+      "viseme": "E",
+      "start": 9.55,
+      "end": 9.642
+    },
+    {
+      "viseme": "L",
+      "start": 9.642,
+      "end": 9.734
+    },
+    {
+      "viseme": "AI",
+      "start": 9.734,
+      "end": 9.826
+    },
+    {
+      "viseme": "L",
+      "start": 9.826,
+      "end": 9.918
+    },
+    {
+      "viseme": "E",
+      "start": 9.918,
+      "end": 10.01
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.01,
+      "value": "X"
+    },
+    {
+      "start": 0.01,
+      "end": 0.06,
+      "value": "C"
+    },
+    {
+      "start": 0.06,
+      "end": 0.1,
+      "value": "A"
+    },
+    {
+      "start": 0.1,
+      "end": 0.22,
+      "value": "H"
+    },
+    {
+      "start": 0.22,
+      "end": 0.29,
+      "value": "C"
+    },
+    {
+      "start": 0.29,
+      "end": 0.57,
+      "value": "B"
+    },
+    {
+      "start": 0.57,
+      "end": 0.64,
+      "value": "G"
+    },
+    {
+      "start": 0.64,
+      "end": 0.71,
+      "value": "E"
+    },
+    {
+      "start": 0.71,
+      "end": 0.78,
+      "value": "F"
+    },
+    {
+      "start": 0.78,
+      "end": 0.99,
+      "value": "B"
+    },
+    {
+      "start": 0.99,
+      "end": 1.27,
+      "value": "F"
+    },
+    {
+      "start": 1.27,
+      "end": 1.48,
+      "value": "B"
+    },
+    {
+      "start": 1.48,
+      "end": 1.69,
+      "value": "C"
+    },
+    {
+      "start": 1.69,
+      "end": 1.83,
+      "value": "B"
+    },
+    {
+      "start": 1.83,
+      "end": 1.97,
+      "value": "D"
+    },
+    {
+      "start": 1.97,
+      "end": 2.04,
+      "value": "C"
+    },
+    {
+      "start": 2.04,
+      "end": 2.17,
+      "value": "A"
+    },
+    {
+      "start": 2.17,
+      "end": 2.36,
+      "value": "H"
+    },
+    {
+      "start": 2.36,
+      "end": 2.43,
+      "value": "C"
+    },
+    {
+      "start": 2.43,
+      "end": 2.57,
+      "value": "B"
+    },
+    {
+      "start": 2.57,
+      "end": 2.71,
+      "value": "C"
+    },
+    {
+      "start": 2.71,
+      "end": 3.06,
+      "value": "B"
+    },
+    {
+      "start": 3.06,
+      "end": 3.13,
+      "value": "C"
+    },
+    {
+      "start": 3.13,
+      "end": 3.34,
+      "value": "B"
+    },
+    {
+      "start": 3.34,
+      "end": 3.41,
+      "value": "C"
+    },
+    {
+      "start": 3.41,
+      "end": 3.48,
+      "value": "B"
+    },
+    {
+      "start": 3.48,
+      "end": 3.62,
+      "value": "H"
+    },
+    {
+      "start": 3.62,
+      "end": 3.97,
+      "value": "B"
+    },
+    {
+      "start": 3.97,
+      "end": 4.11,
+      "value": "G"
+    },
+    {
+      "start": 4.11,
+      "end": 4.53,
+      "value": "B"
+    },
+    {
+      "start": 4.53,
+      "end": 4.73,
+      "value": "X"
+    },
+    {
+      "start": 4.73,
+      "end": 5.03,
+      "value": "B"
+    },
+    {
+      "start": 5.03,
+      "end": 5.11,
+      "value": "A"
+    },
+    {
+      "start": 5.11,
+      "end": 5.41,
+      "value": "F"
+    },
+    {
+      "start": 5.41,
+      "end": 5.48,
+      "value": "B"
+    },
+    {
+      "start": 5.48,
+      "end": 5.55,
+      "value": "C"
+    },
+    {
+      "start": 5.55,
+      "end": 5.69,
+      "value": "B"
+    },
+    {
+      "start": 5.69,
+      "end": 5.9,
+      "value": "E"
+    },
+    {
+      "start": 5.9,
+      "end": 5.97,
+      "value": "F"
+    },
+    {
+      "start": 5.97,
+      "end": 6.18,
+      "value": "B"
+    },
+    {
+      "start": 6.18,
+      "end": 6.32,
+      "value": "H"
+    },
+    {
+      "start": 6.32,
+      "end": 6.6,
+      "value": "B"
+    },
+    {
+      "start": 6.6,
+      "end": 6.7,
+      "value": "D"
+    },
+    {
+      "start": 6.7,
+      "end": 6.74,
+      "value": "C"
+    },
+    {
+      "start": 6.74,
+      "end": 6.82,
+      "value": "A"
+    },
+    {
+      "start": 6.82,
+      "end": 7.31,
+      "value": "B"
+    },
+    {
+      "start": 7.31,
+      "end": 7.52,
+      "value": "F"
+    },
+    {
+      "start": 7.52,
+      "end": 7.73,
+      "value": "B"
+    },
+    {
+      "start": 7.73,
+      "end": 7.8,
+      "value": "C"
+    },
+    {
+      "start": 7.8,
+      "end": 8.29,
+      "value": "B"
+    },
+    {
+      "start": 8.29,
+      "end": 8.62,
+      "value": "X"
+    },
+    {
+      "start": 8.62,
+      "end": 8.77,
+      "value": "B"
+    },
+    {
+      "start": 8.77,
+      "end": 8.91,
+      "value": "E"
+    },
+    {
+      "start": 8.91,
+      "end": 9.26,
+      "value": "B"
+    },
+    {
+      "start": 9.26,
+      "end": 9.33,
+      "value": "F"
+    },
+    {
+      "start": 9.33,
+      "end": 9.54,
+      "value": "B"
+    },
+    {
+      "start": 9.54,
+      "end": 9.61,
+      "value": "E"
+    },
+    {
+      "start": 9.61,
+      "end": 10.17,
+      "value": "B"
+    },
+    {
+      "start": 10.17,
+      "end": 10.31,
+      "value": "H"
+    },
+    {
+      "start": 10.31,
+      "end": 10.45,
+      "value": "C"
+    },
+    {
+      "start": 10.45,
+      "end": 10.73,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron",
+      "start": 0.0,
+      "end": 6.26
+    },
+    {
+      "text": "bridge into existence, turning the switch on instantly.",
+      "start": 6.26,
+      "end": 10.06
+    }
+  ],
+  "words": [
+    {
+      "word": "Applying",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "voltage",
+      "start": 0.36,
+      "end": 0.68
+    },
+    {
+      "word": "to",
+      "start": 0.68,
+      "end": 1.22
+    },
+    {
+      "word": "this",
+      "start": 1.22,
+      "end": 1.36
+    },
+    {
+      "word": "tiny",
+      "start": 1.36,
+      "end": 1.68
+    },
+    {
+      "word": "top",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "word": "plate",
+      "start": 2.08,
+      "end": 2.38
+    },
+    {
+      "word": "creates",
+      "start": 2.38,
+      "end": 3.08
+    },
+    {
+      "word": "an",
+      "start": 3.08,
+      "end": 3.38
+    },
+    {
+      "word": "electric",
+      "start": 3.38,
+      "end": 3.64
+    },
+    {
+      "word": "field",
+      "start": 3.64,
+      "end": 4.26
+    },
+    {
+      "word": "that",
+      "start": 4.26,
+      "end": 5.02
+    },
+    {
+      "word": "pulls",
+      "start": 5.02,
+      "end": 5.28
+    },
+    {
+      "word": "a",
+      "start": 5.28,
+      "end": 5.52
+    },
+    {
+      "word": "glowing",
+      "start": 5.52,
+      "end": 5.82
+    },
+    {
+      "word": "electron",
+      "start": 5.82,
+      "end": 6.26
+    },
+    {
+      "word": "bridge",
+      "start": 6.26,
+      "end": 7.04
+    },
+    {
+      "word": "into",
+      "start": 7.04,
+      "end": 7.42
+    },
+    {
+      "word": "existence,",
+      "start": 7.42,
+      "end": 7.86
+    },
+    {
+      "word": "turning",
+      "start": 8.68,
+      "end": 8.9
+    },
+    {
+      "word": "the",
+      "start": 8.9,
+      "end": 9.1
+    },
+    {
+      "word": "switch",
+      "start": 9.1,
+      "end": 9.32
+    },
+    {
+      "word": "on",
+      "start": 9.32,
+      "end": 9.6
+    },
+    {
+      "word": "instantly.",
+      "start": 9.6,
+      "end": 10.06
+    }
+  ]
+}

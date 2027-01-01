@@ -1,0 +1,148 @@
+{
+  "video_id": "mech_transistor_mosfet_switch_20270101",
+  "topic_id": "mech_transistor_mosfet_switch",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "How One Tiny Transistor Switches Billions of Times a Second",
+  "category": "electronic_machines",
+  "category_label": "ELECTRONIC MACHINES",
+  "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+  "sources": [
+    "http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/trangate.html",
+    "https://www.britannica.com/technology/MOSFET"
+  ],
+  "mechanism": {
+    "id": "mech_transistor_mosfet_switch",
+    "rig": "transistor_switch",
+    "mode": "mosfet",
+    "palette": "cyan"
+  },
+  "channel_handle": "@sri1994-x5r",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 95,
+  "generation_source": "mechanism_bank",
+  "created_at": "2027-01-01T22:38:46.274Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "title": "How One Tiny Transistor Switches Billions of Times a Second #Shorts",
+  "description": "Your phone processor holds billions of switches smaller than a virus, with zero moving parts. Here's how one MOSFET turns on and off.\n\nHow it works: An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.\n10\u2079+/s \u2014 Switching speed inside modern chips\nSame mechanism in: Smartphones, Laptop CPUs, LED drivers, EV inverters\n\nSources:\n- http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/trangate.html\n- https://www.britannica.com/technology/MOSFET\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+  "tags": [
+    "how it works",
+    "mechanics",
+    "mechanism explained",
+    "engineering animation",
+    "exploded view",
+    "cross section",
+    "how things work",
+    "Shorts",
+    "electronic machines",
+    "transistor switch"
+  ],
+  "hashtags": [
+    "#HowItWorks",
+    "#Mechanics",
+    "#Engineering",
+    "#Mechanism",
+    "#STEM",
+    "#Shorts",
+    "#Tiny"
+  ],
+  "categoryId": "28",
+  "verification_summary": {
+    "total_scenes": 10,
+    "verified_count": 10,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "music_mood": "bright_curiosity",
+  "updated_at": "2027-01-01T23:00:59Z",
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/mech_transistor_mosfet_switch_20270101/qc_report.json",
+    "checked_at": "2027-01-01T23:00:59Z",
+    "duration_sec": 113.874,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "burn_captions": false
+  },
+  "seo": {
+    "title": "How One Tiny Transistor Switches Billions of Times a Second #Shorts",
+    "description": "Your phone processor holds billions of switches smaller than a virus, with zero moving parts. Here's how one MOSFET turns on and off.\n\nHow it works: An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.\n10\u2079+/s \u2014 Switching speed inside modern chips\nSame mechanism in: Smartphones, Laptop CPUs, LED drivers, EV inverters\n\nSources:\n- http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/trangate.html\n- https://www.britannica.com/technology/MOSFET\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+    "hashtags": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts",
+      "#Tiny"
+    ],
+    "tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "exploded view",
+      "cross section",
+      "how things work",
+      "Shorts",
+      "stickman comedy",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "stickman animation",
+      "comedy shorts",
+      "how one tiny transistor switches billions of times a se",
+      "tiny transistor switches",
+      "tiny transistor comedy"
+    ],
+    "categoryId": "28",
+    "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+    "thumbnail_hook": "ONE TINY TRANSISTOR",
+    "retention_audit": {
+      "score": 80,
+      "has_hook": true,
+      "has_rehook": false,
+      "has_cta": true,
+      "notes": [
+        "Strong curiosity-gap hook detected",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Subscribe/comment CTA detected in finale"
+      ]
+    }
+  },
+  "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+  "retention_audit": {
+    "score": 80,
+    "has_hook": true,
+    "has_rehook": false,
+    "has_cta": true,
+    "notes": [
+      "Strong curiosity-gap hook detected",
+      "Add a mid-video twist phrase ('Here is the wild part')",
+      "Subscribe/comment CTA detected in finale"
+    ]
+  },
+  "paths": {
+    "script": "scripts/mech_transistor_mosfet_switch_20270101.json",
+    "script_json": "scripts/mech_transistor_mosfet_switch_20270101.json",
+    "metadata_json": "renders/mech_transistor_mosfet_switch_20270101/metadata.json",
+    "timestamps": "audio/mech_transistor_mosfet_switch_20270101/timestamps.json",
+    "shots": "shots/mech_transistor_mosfet_switch_20270101/shots.json",
+    "raw_dir": "renders/mech_transistor_mosfet_switch_20270101/raw",
+    "graded_dir": "renders/mech_transistor_mosfet_switch_20270101/graded",
+    "final_mp4": "renders/mech_transistor_mosfet_switch_20270101/final.mp4",
+    "captions_srt": "renders/mech_transistor_mosfet_switch_20270101/captions.srt",
+    "thumbnail_png": "renders/mech_transistor_mosfet_switch_20270101/thumbnail.png",
+    "qc_report": "renders/mech_transistor_mosfet_switch_20270101/qc_report.json"
+  },
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "2Mi0tS8Wllk",
+  "youtube_url": "https://www.youtube.com/watch?v=2Mi0tS8Wllk",
+  "published_at": "2027-01-01T23:01:04Z",
+  "auto_approved_by_qc": true
+}

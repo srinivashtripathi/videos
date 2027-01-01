@@ -1,0 +1,2518 @@
+{
+  "video_id": "mech_transistor_mosfet_switch_20270101",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "mechanism_bank_director",
+  "mechanism_id": "mech_transistor_mosfet_switch",
+  "rig": "transistor_switch",
+  "mode": "mosfet",
+  "palette": "cyan",
+  "photorealism_validated": true,
+  "continuity_validated": true,
+  "cutaway_count": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "role": "hook",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 9.542,
+      "scene_start_sec": 0.0,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "A mechanical wall switch flips a few times a day. A MOSFET transistor inside your phone flips billions of times every single second.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "mechanical",
+          "start": 0.08,
+          "end": 0.34
+        },
+        {
+          "word": "wall",
+          "start": 0.34,
+          "end": 0.86
+        },
+        {
+          "word": "switch",
+          "start": 0.86,
+          "end": 1.26
+        },
+        {
+          "word": "flips",
+          "start": 1.26,
+          "end": 1.62
+        },
+        {
+          "word": "a",
+          "start": 1.62,
+          "end": 1.9
+        },
+        {
+          "word": "few",
+          "start": 1.9,
+          "end": 2.04
+        },
+        {
+          "word": "times",
+          "start": 2.04,
+          "end": 2.42
+        },
+        {
+          "word": "a",
+          "start": 2.42,
+          "end": 2.58
+        },
+        {
+          "word": "day.",
+          "start": 2.58,
+          "end": 2.8
+        },
+        {
+          "word": "A",
+          "start": 3.56,
+          "end": 3.58
+        },
+        {
+          "word": "MOSFET",
+          "start": 3.58,
+          "end": 4.04
+        },
+        {
+          "word": "transistor",
+          "start": 4.04,
+          "end": 4.42
+        },
+        {
+          "word": "inside",
+          "start": 4.42,
+          "end": 5.06
+        },
+        {
+          "word": "your",
+          "start": 5.06,
+          "end": 5.5
+        },
+        {
+          "word": "phone",
+          "start": 5.5,
+          "end": 5.84
+        },
+        {
+          "word": "flips",
+          "start": 5.84,
+          "end": 6.46
+        },
+        {
+          "word": "billions",
+          "start": 6.46,
+          "end": 6.94
+        },
+        {
+          "word": "of",
+          "start": 6.94,
+          "end": 7.22
+        },
+        {
+          "word": "times",
+          "start": 7.22,
+          "end": 7.56
+        },
+        {
+          "word": "every",
+          "start": 7.56,
+          "end": 8.18
+        },
+        {
+          "word": "single",
+          "start": 8.18,
+          "end": 8.48
+        },
+        {
+          "word": "second.",
+          "start": 8.48,
+          "end": 9.06
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "slow_push_in_hero",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "hook beat of an animated transistor switch mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: hook view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 1.145,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "hook",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 0.0,
+        "scene_index": 0,
+        "scene_count": 10,
+        "sfx_cues": [
+          1.145
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "role": "disassemble",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 19.846,
+      "scene_start_sec": 9.542,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Let's pull it apart, piece by piece. 5 parts: P-Type Substrate, Source Well, Drain Well, Oxide Insulator and Gate Electrode. It's built on a p-type silicon substrate with two n-type wells called source and drain, separated by an ultra-thin glass insulator and a metal gate.",
+      "words": [
+        {
+          "word": "Let's",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "pull",
+          "start": 0.24,
+          "end": 0.44
+        },
+        {
+          "word": "it",
+          "start": 0.44,
+          "end": 0.56
+        },
+        {
+          "word": "apart,",
+          "start": 0.56,
+          "end": 0.8
+        },
+        {
+          "word": "piece",
+          "start": 1.22,
+          "end": 1.32
+        },
+        {
+          "word": "by",
+          "start": 1.32,
+          "end": 1.62
+        },
+        {
+          "word": "piece.",
+          "start": 1.62,
+          "end": 1.92
+        },
+        {
+          "word": "Five",
+          "start": 2.8,
+          "end": 2.98
+        },
+        {
+          "word": "parts,",
+          "start": 2.98,
+          "end": 3.24
+        },
+        {
+          "word": "P",
+          "start": 3.98,
+          "end": 4.04
+        },
+        {
+          "word": "-type",
+          "start": 4.04,
+          "end": 4.28
+        },
+        {
+          "word": "substrate,",
+          "start": 4.28,
+          "end": 4.84
+        },
+        {
+          "word": "source",
+          "start": 5.14,
+          "end": 5.38
+        },
+        {
+          "word": "well,",
+          "start": 5.38,
+          "end": 5.72
+        },
+        {
+          "word": "drain",
+          "start": 6.06,
+          "end": 6.16
+        },
+        {
+          "word": "well,",
+          "start": 6.16,
+          "end": 6.6
+        },
+        {
+          "word": "oxide",
+          "start": 7.0,
+          "end": 7.28
+        },
+        {
+          "word": "insulator,",
+          "start": 7.28,
+          "end": 7.98
+        },
+        {
+          "word": "and",
+          "start": 8.32,
+          "end": 8.36
+        },
+        {
+          "word": "gate",
+          "start": 8.36,
+          "end": 8.56
+        },
+        {
+          "word": "electrode.",
+          "start": 8.56,
+          "end": 8.96
+        },
+        {
+          "word": "It's",
+          "start": 9.92,
+          "end": 10.08
+        },
+        {
+          "word": "built",
+          "start": 10.08,
+          "end": 10.3
+        },
+        {
+          "word": "on",
+          "start": 10.3,
+          "end": 10.56
+        },
+        {
+          "word": "a",
+          "start": 10.56,
+          "end": 10.64
+        },
+        {
+          "word": "P",
+          "start": 10.64,
+          "end": 10.8
+        },
+        {
+          "word": "-type",
+          "start": 10.8,
+          "end": 11.14
+        },
+        {
+          "word": "silicon",
+          "start": 11.14,
+          "end": 11.4
+        },
+        {
+          "word": "substrate",
+          "start": 11.4,
+          "end": 12.06
+        },
+        {
+          "word": "with",
+          "start": 12.06,
+          "end": 12.44
+        },
+        {
+          "word": "two",
+          "start": 12.44,
+          "end": 12.64
+        },
+        {
+          "word": "N",
+          "start": 12.64,
+          "end": 12.92
+        },
+        {
+          "word": "-type",
+          "start": 12.92,
+          "end": 13.2
+        },
+        {
+          "word": "wells",
+          "start": 13.2,
+          "end": 13.5
+        },
+        {
+          "word": "called",
+          "start": 13.5,
+          "end": 13.94
+        },
+        {
+          "word": "source",
+          "start": 13.94,
+          "end": 14.26
+        },
+        {
+          "word": "and",
+          "start": 14.26,
+          "end": 14.68
+        },
+        {
+          "word": "drain,",
+          "start": 14.68,
+          "end": 14.94
+        },
+        {
+          "word": "separated",
+          "start": 15.48,
+          "end": 15.9
+        },
+        {
+          "word": "by",
+          "start": 15.9,
+          "end": 16.32
+        },
+        {
+          "word": "an",
+          "start": 16.32,
+          "end": 16.44
+        },
+        {
+          "word": "ultra",
+          "start": 16.44,
+          "end": 16.7
+        },
+        {
+          "word": "-thin",
+          "start": 16.7,
+          "end": 17.08
+        },
+        {
+          "word": "glass",
+          "start": 17.08,
+          "end": 17.32
+        },
+        {
+          "word": "insulator",
+          "start": 17.32,
+          "end": 18.1
+        },
+        {
+          "word": "and",
+          "start": 18.1,
+          "end": 18.68
+        },
+        {
+          "word": "a",
+          "start": 18.68,
+          "end": 18.76
+        },
+        {
+          "word": "metal",
+          "start": 18.76,
+          "end": 19.0
+        },
+        {
+          "word": "gate.",
+          "start": 19.0,
+          "end": 19.32
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "exploded_view_pullback",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "disassemble beat of an animated transistor switch mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: disassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "P-Type Substrate",
+        "Source Well",
+        "Drain Well",
+        "Oxide Insulator",
+        "Gate Electrode"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 1.191,
+          "kind": "whoosh"
+        },
+        {
+          "t": 8.335,
+          "kind": "plastic_snap"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "disassemble",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "substrate",
+            "text": "P-Type Substrate"
+          },
+          {
+            "part": "source_well",
+            "text": "Source Well"
+          },
+          {
+            "part": "drain_well",
+            "text": "Drain Well"
+          },
+          {
+            "part": "oxide_layer",
+            "text": "Oxide Insulator"
+          },
+          {
+            "part": "gate_electrode",
+            "text": "Gate Electrode"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 9.542,
+        "scene_index": 1,
+        "scene_count": 10,
+        "sfx_cues": [
+          1.191,
+          8.335
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "role": "part_focus",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 10.032,
+      "scene_start_sec": 29.388,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "base",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "word": "slab",
+          "start": 0.3,
+          "end": 0.68
+        },
+        {
+          "word": "is",
+          "start": 0.68,
+          "end": 0.96
+        },
+        {
+          "word": "doped",
+          "start": 0.96,
+          "end": 1.28
+        },
+        {
+          "word": "silicon",
+          "start": 1.28,
+          "end": 1.64
+        },
+        {
+          "word": "that",
+          "start": 1.64,
+          "end": 2.48
+        },
+        {
+          "word": "naturally",
+          "start": 2.48,
+          "end": 2.94
+        },
+        {
+          "word": "blocks",
+          "start": 2.94,
+          "end": 3.3
+        },
+        {
+          "word": "electron",
+          "start": 3.3,
+          "end": 3.74
+        },
+        {
+          "word": "flow",
+          "start": 3.74,
+          "end": 4.36
+        },
+        {
+          "word": "between",
+          "start": 4.36,
+          "end": 4.82
+        },
+        {
+          "word": "the",
+          "start": 4.82,
+          "end": 4.98
+        },
+        {
+          "word": "two",
+          "start": 4.98,
+          "end": 5.16
+        },
+        {
+          "word": "wells",
+          "start": 5.16,
+          "end": 5.46
+        },
+        {
+          "word": "until",
+          "start": 5.96,
+          "end": 6.34
+        },
+        {
+          "word": "an",
+          "start": 6.34,
+          "end": 6.56
+        },
+        {
+          "word": "electric",
+          "start": 6.56,
+          "end": 6.84
+        },
+        {
+          "word": "field",
+          "start": 6.84,
+          "end": 7.48
+        },
+        {
+          "word": "invites",
+          "start": 7.48,
+          "end": 7.88
+        },
+        {
+          "word": "electrons",
+          "start": 7.88,
+          "end": 8.42
+        },
+        {
+          "word": "to",
+          "start": 8.42,
+          "end": 8.98
+        },
+        {
+          "word": "the",
+          "start": 8.98,
+          "end": 9.08
+        },
+        {
+          "word": "surface.",
+          "start": 9.08,
+          "end": 9.48
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated transistor switch mechanism diagram, isolating the P-Type Substrate",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "P-Type Substrate"
+      ],
+      "focus_part": "substrate",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.502,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": "substrate",
+        "part_index": 1,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "substrate",
+            "text": "P-Type Substrate"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 29.388,
+        "scene_index": 2,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.502
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "role": "part_focus",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 8.347,
+      "scene_start_sec": 39.42,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "word": "electron",
+          "start": 0.14,
+          "end": 0.5
+        },
+        {
+          "word": "-rich",
+          "start": 0.5,
+          "end": 1.12
+        },
+        {
+          "word": "silicon",
+          "start": 1.12,
+          "end": 1.44
+        },
+        {
+          "word": "pocket",
+          "start": 1.44,
+          "end": 2.14
+        },
+        {
+          "word": "supplies",
+          "start": 2.14,
+          "end": 2.82
+        },
+        {
+          "word": "the",
+          "start": 2.82,
+          "end": 3.26
+        },
+        {
+          "word": "charge",
+          "start": 3.26,
+          "end": 3.5
+        },
+        {
+          "word": "carriers",
+          "start": 3.5,
+          "end": 4.08
+        },
+        {
+          "word": "waiting",
+          "start": 4.08,
+          "end": 4.46
+        },
+        {
+          "word": "to",
+          "start": 4.46,
+          "end": 4.78
+        },
+        {
+          "word": "rush",
+          "start": 4.78,
+          "end": 4.98
+        },
+        {
+          "word": "across",
+          "start": 4.98,
+          "end": 5.46
+        },
+        {
+          "word": "once",
+          "start": 5.46,
+          "end": 6.06
+        },
+        {
+          "word": "the",
+          "start": 6.06,
+          "end": 6.34
+        },
+        {
+          "word": "invisible",
+          "start": 6.34,
+          "end": 6.66
+        },
+        {
+          "word": "channel",
+          "start": 6.66,
+          "end": 7.16
+        },
+        {
+          "word": "opens.",
+          "start": 7.16,
+          "end": 7.76
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated transistor switch mechanism diagram, isolating the Source Well",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Source Well"
+      ],
+      "focus_part": "source_well",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.417,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": "source_well",
+        "part_index": 2,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "source_well",
+            "text": "Source Well"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 39.42,
+        "scene_index": 3,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.417
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "role": "part_focus",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 8.048,
+      "scene_start_sec": 47.767,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+      "words": [
+        {
+          "word": "Sitting",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "on",
+          "start": 0.2,
+          "end": 0.46
+        },
+        {
+          "word": "the",
+          "start": 0.46,
+          "end": 0.58
+        },
+        {
+          "word": "opposite",
+          "start": 0.58,
+          "end": 0.92
+        },
+        {
+          "word": "side",
+          "start": 0.92,
+          "end": 1.5
+        },
+        {
+          "word": "of",
+          "start": 1.5,
+          "end": 1.62
+        },
+        {
+          "word": "the",
+          "start": 1.62,
+          "end": 1.72
+        },
+        {
+          "word": "gate,",
+          "start": 1.72,
+          "end": 1.98
+        },
+        {
+          "word": "the",
+          "start": 2.6,
+          "end": 2.61
+        },
+        {
+          "word": "drain",
+          "start": 2.6,
+          "end": 2.9
+        },
+        {
+          "word": "collects",
+          "start": 2.9,
+          "end": 3.36
+        },
+        {
+          "word": "the",
+          "start": 3.36,
+          "end": 3.7
+        },
+        {
+          "word": "electron",
+          "start": 3.7,
+          "end": 4.14
+        },
+        {
+          "word": "stream",
+          "start": 4.14,
+          "end": 4.56
+        },
+        {
+          "word": "and",
+          "start": 4.56,
+          "end": 5.26
+        },
+        {
+          "word": "delivers",
+          "start": 5.26,
+          "end": 5.56
+        },
+        {
+          "word": "it",
+          "start": 5.56,
+          "end": 5.88
+        },
+        {
+          "word": "onward",
+          "start": 5.88,
+          "end": 6.16
+        },
+        {
+          "word": "as",
+          "start": 6.16,
+          "end": 6.6
+        },
+        {
+          "word": "output",
+          "start": 6.6,
+          "end": 7.0
+        },
+        {
+          "word": "current.",
+          "start": 7.0,
+          "end": 7.4
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated transistor switch mechanism diagram, isolating the Drain Well",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Drain Well"
+      ],
+      "focus_part": "drain_well",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.402,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": "drain_well",
+        "part_index": 3,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "drain_well",
+            "text": "Drain Well"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 47.767,
+        "scene_index": 4,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.402
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "role": "part_focus",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 9.456,
+      "scene_start_sec": 55.815,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "razor",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "word": "-thin",
+          "start": 0.26,
+          "end": 0.76
+        },
+        {
+          "word": "silicon",
+          "start": 0.76,
+          "end": 1.12
+        },
+        {
+          "word": "dioxide",
+          "start": 1.12,
+          "end": 1.52
+        },
+        {
+          "word": "barrier",
+          "start": 1.52,
+          "end": 2.38
+        },
+        {
+          "word": "sits",
+          "start": 2.38,
+          "end": 2.96
+        },
+        {
+          "word": "directly",
+          "start": 2.96,
+          "end": 3.4
+        },
+        {
+          "word": "under",
+          "start": 3.4,
+          "end": 3.88
+        },
+        {
+          "word": "the",
+          "start": 3.88,
+          "end": 4.04
+        },
+        {
+          "word": "gate,",
+          "start": 4.04,
+          "end": 4.3
+        },
+        {
+          "word": "blocking",
+          "start": 4.62,
+          "end": 5.06
+        },
+        {
+          "word": "gate",
+          "start": 5.06,
+          "end": 5.4
+        },
+        {
+          "word": "current,",
+          "start": 5.4,
+          "end": 5.74
+        },
+        {
+          "word": "while",
+          "start": 6.26,
+          "end": 6.54
+        },
+        {
+          "word": "letting",
+          "start": 6.54,
+          "end": 6.74
+        },
+        {
+          "word": "the",
+          "start": 6.74,
+          "end": 6.96
+        },
+        {
+          "word": "electric",
+          "start": 6.96,
+          "end": 7.28
+        },
+        {
+          "word": "field",
+          "start": 7.28,
+          "end": 7.82
+        },
+        {
+          "word": "pass",
+          "start": 7.82,
+          "end": 8.16
+        },
+        {
+          "word": "straight",
+          "start": 8.16,
+          "end": 8.58
+        },
+        {
+          "word": "through.",
+          "start": 8.58,
+          "end": 8.96
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated transistor switch mechanism diagram, isolating the Oxide Insulator",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Oxide Insulator"
+      ],
+      "focus_part": "oxide_layer",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.473,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": "oxide_layer",
+        "part_index": 4,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "oxide_layer",
+            "text": "Oxide Insulator"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 55.815,
+        "scene_index": 5,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.473
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "role": "part_focus",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 10.736,
+      "scene_start_sec": 65.271,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+      "words": [
+        {
+          "word": "Applying",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "voltage",
+          "start": 0.36,
+          "end": 0.68
+        },
+        {
+          "word": "to",
+          "start": 0.68,
+          "end": 1.22
+        },
+        {
+          "word": "this",
+          "start": 1.22,
+          "end": 1.36
+        },
+        {
+          "word": "tiny",
+          "start": 1.36,
+          "end": 1.68
+        },
+        {
+          "word": "top",
+          "start": 1.68,
+          "end": 2.08
+        },
+        {
+          "word": "plate",
+          "start": 2.08,
+          "end": 2.38
+        },
+        {
+          "word": "creates",
+          "start": 2.38,
+          "end": 3.08
+        },
+        {
+          "word": "an",
+          "start": 3.08,
+          "end": 3.38
+        },
+        {
+          "word": "electric",
+          "start": 3.38,
+          "end": 3.64
+        },
+        {
+          "word": "field",
+          "start": 3.64,
+          "end": 4.26
+        },
+        {
+          "word": "that",
+          "start": 4.26,
+          "end": 5.02
+        },
+        {
+          "word": "pulls",
+          "start": 5.02,
+          "end": 5.28
+        },
+        {
+          "word": "a",
+          "start": 5.28,
+          "end": 5.52
+        },
+        {
+          "word": "glowing",
+          "start": 5.52,
+          "end": 5.82
+        },
+        {
+          "word": "electron",
+          "start": 5.82,
+          "end": 6.26
+        },
+        {
+          "word": "bridge",
+          "start": 6.26,
+          "end": 7.04
+        },
+        {
+          "word": "into",
+          "start": 7.04,
+          "end": 7.42
+        },
+        {
+          "word": "existence,",
+          "start": 7.42,
+          "end": 7.86
+        },
+        {
+          "word": "turning",
+          "start": 8.68,
+          "end": 8.9
+        },
+        {
+          "word": "the",
+          "start": 8.9,
+          "end": 9.1
+        },
+        {
+          "word": "switch",
+          "start": 9.1,
+          "end": 9.32
+        },
+        {
+          "word": "on",
+          "start": 9.32,
+          "end": 9.6
+        },
+        {
+          "word": "instantly.",
+          "start": 9.6,
+          "end": 10.06
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated transistor switch mechanism diagram, isolating the Gate Electrode",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Gate Electrode"
+      ],
+      "focus_part": "gate_electrode",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.537,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": "gate_electrode",
+        "part_index": 5,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "gate_electrode",
+            "text": "Gate Electrode"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 65.271,
+        "scene_index": 6,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.537
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "role": "reassemble",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 14.47,
+      "scene_start_sec": 76.007,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Put it all back, and here's what happens. When the gate voltage is zero, no current can cross the gap. Add a tiny positive charge to the gate, and its electric field pulls electrons up to form a conducting bridge.",
+      "words": [
+        {
+          "word": "Put",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "word": "it",
+          "start": 0.12,
+          "end": 0.2
+        },
+        {
+          "word": "all",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "word": "back,",
+          "start": 0.36,
+          "end": 0.64
+        },
+        {
+          "word": "and",
+          "start": 1.08,
+          "end": 1.14
+        },
+        {
+          "word": "here's",
+          "start": 1.14,
+          "end": 1.44
+        },
+        {
+          "word": "what",
+          "start": 1.44,
+          "end": 1.58
+        },
+        {
+          "word": "happens.",
+          "start": 1.58,
+          "end": 1.94
+        },
+        {
+          "word": "When",
+          "start": 2.72,
+          "end": 2.74
+        },
+        {
+          "word": "the",
+          "start": 2.74,
+          "end": 2.82
+        },
+        {
+          "word": "gate",
+          "start": 2.82,
+          "end": 3.02
+        },
+        {
+          "word": "voltage",
+          "start": 3.02,
+          "end": 3.4
+        },
+        {
+          "word": "is",
+          "start": 3.4,
+          "end": 3.78
+        },
+        {
+          "word": "zero,",
+          "start": 3.78,
+          "end": 4.2
+        },
+        {
+          "word": "no",
+          "start": 4.72,
+          "end": 4.86
+        },
+        {
+          "word": "current",
+          "start": 4.86,
+          "end": 5.22
+        },
+        {
+          "word": "can",
+          "start": 5.22,
+          "end": 5.52
+        },
+        {
+          "word": "cross",
+          "start": 5.52,
+          "end": 5.78
+        },
+        {
+          "word": "the",
+          "start": 5.78,
+          "end": 6.02
+        },
+        {
+          "word": "gap.",
+          "start": 6.02,
+          "end": 6.3
+        },
+        {
+          "word": "Add",
+          "start": 6.94,
+          "end": 7.12
+        },
+        {
+          "word": "a",
+          "start": 7.12,
+          "end": 7.24
+        },
+        {
+          "word": "tiny",
+          "start": 7.24,
+          "end": 7.58
+        },
+        {
+          "word": "positive",
+          "start": 7.58,
+          "end": 8.1
+        },
+        {
+          "word": "charge",
+          "start": 8.1,
+          "end": 8.52
+        },
+        {
+          "word": "to",
+          "start": 8.52,
+          "end": 8.94
+        },
+        {
+          "word": "the",
+          "start": 8.94,
+          "end": 9.04
+        },
+        {
+          "word": "gate,",
+          "start": 9.04,
+          "end": 9.3
+        },
+        {
+          "word": "and",
+          "start": 9.82,
+          "end": 9.94
+        },
+        {
+          "word": "its",
+          "start": 9.94,
+          "end": 10.08
+        },
+        {
+          "word": "electric",
+          "start": 10.08,
+          "end": 10.34
+        },
+        {
+          "word": "field",
+          "start": 10.34,
+          "end": 10.92
+        },
+        {
+          "word": "pulls",
+          "start": 10.92,
+          "end": 11.3
+        },
+        {
+          "word": "electrons",
+          "start": 11.3,
+          "end": 11.58
+        },
+        {
+          "word": "up",
+          "start": 11.58,
+          "end": 12.26
+        },
+        {
+          "word": "to",
+          "start": 12.26,
+          "end": 12.46
+        },
+        {
+          "word": "form",
+          "start": 12.46,
+          "end": 12.76
+        },
+        {
+          "word": "a",
+          "start": 12.76,
+          "end": 12.94
+        },
+        {
+          "word": "conducting",
+          "start": 12.94,
+          "end": 13.16
+        },
+        {
+          "word": "bridge.",
+          "start": 13.16,
+          "end": 13.84
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "reassembly_tracking_loop",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "reassemble beat of an animated transistor switch mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: reassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Voltage opens bridge",
+        "Electrons cross gap"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 5.064,
+          "kind": "pop"
+        },
+        {
+          "t": 9.405,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "reassemble",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "gate_electrode",
+            "text": "Voltage opens bridge"
+          },
+          {
+            "part": "source_well",
+            "text": "Electrons cross gap"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 76.007,
+        "scene_index": 7,
+        "scene_count": 10,
+        "sfx_cues": [
+          5.064,
+          9.405
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "role": "section",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 10.587,
+      "scene_start_sec": 90.477,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Notice the gate never touches the channel\u2014an oxide barrier just nanometers thick keeps them completely isolated while still controlling huge current.",
+      "words": [
+        {
+          "word": "Notice",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "the",
+          "start": 0.3,
+          "end": 0.56
+        },
+        {
+          "word": "gate",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "word": "never",
+          "start": 0.78,
+          "end": 1.1
+        },
+        {
+          "word": "touches",
+          "start": 1.1,
+          "end": 1.52
+        },
+        {
+          "word": "the",
+          "start": 1.52,
+          "end": 1.78
+        },
+        {
+          "word": "channel.",
+          "start": 1.78,
+          "end": 2.12
+        },
+        {
+          "word": "An",
+          "start": 2.78,
+          "end": 2.79
+        },
+        {
+          "word": "oxide",
+          "start": 2.78,
+          "end": 3.06
+        },
+        {
+          "word": "barrier",
+          "start": 3.06,
+          "end": 3.72
+        },
+        {
+          "word": "just",
+          "start": 3.72,
+          "end": 4.1
+        },
+        {
+          "word": "nanometers",
+          "start": 4.1,
+          "end": 4.6
+        },
+        {
+          "word": "thick",
+          "start": 4.6,
+          "end": 5.24
+        },
+        {
+          "word": "keeps",
+          "start": 5.24,
+          "end": 6.0
+        },
+        {
+          "word": "them",
+          "start": 6.0,
+          "end": 6.28
+        },
+        {
+          "word": "completely",
+          "start": 6.28,
+          "end": 6.8
+        },
+        {
+          "word": "isolated",
+          "start": 6.8,
+          "end": 7.36
+        },
+        {
+          "word": "while",
+          "start": 7.36,
+          "end": 8.18
+        },
+        {
+          "word": "still",
+          "start": 8.18,
+          "end": 8.46
+        },
+        {
+          "word": "controlling",
+          "start": 8.46,
+          "end": 9.18
+        },
+        {
+          "word": "huge",
+          "start": 9.18,
+          "end": 9.46
+        },
+        {
+          "word": "current.",
+          "start": 9.46,
+          "end": 9.98
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "cross_section_wipe",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "section beat of an animated transistor switch mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: section view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Field crosses glass"
+      ],
+      "focus_part": null,
+      "citations": [
+        {
+          "claim": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+          "source": "http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/trangate.html",
+          "date_or_metric": "10\u2079+/s"
+        },
+        {
+          "claim": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+          "source": "https://www.britannica.com/technology/MOSFET",
+          "date_or_metric": "10\u2079+/s"
+        }
+      ],
+      "sfx": [],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "section",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "oxide_layer",
+            "text": "Field crosses glass"
+          }
+        ],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 90.477,
+        "scene_index": 8,
+        "scene_count": 10,
+        "sfx_cues": [],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "role": "payoff",
+      "title": "How One Tiny Transistor Switches Billions of Times a Second",
+      "category_label": "ELECTRONIC MACHINES",
+      "duration_sec": 12.571,
+      "scene_start_sec": 101.064,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "String billions of these invisible switches together and you get arithmetic, memory, apps, and every computer on Earth. Next time you use one, you'll see the mechanism. Follow for more.",
+      "words": [
+        {
+          "word": "String",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "word": "billions",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "word": "of",
+          "start": 0.6,
+          "end": 1.04
+        },
+        {
+          "word": "these",
+          "start": 1.04,
+          "end": 1.22
+        },
+        {
+          "word": "invisible",
+          "start": 1.22,
+          "end": 1.64
+        },
+        {
+          "word": "switches",
+          "start": 1.64,
+          "end": 2.14
+        },
+        {
+          "word": "together",
+          "start": 2.14,
+          "end": 2.64
+        },
+        {
+          "word": "and",
+          "start": 2.64,
+          "end": 3.02
+        },
+        {
+          "word": "you",
+          "start": 3.02,
+          "end": 3.14
+        },
+        {
+          "word": "get",
+          "start": 3.14,
+          "end": 3.32
+        },
+        {
+          "word": "arithmetic,",
+          "start": 3.32,
+          "end": 3.46
+        },
+        {
+          "word": "memory,",
+          "start": 4.34,
+          "end": 4.7
+        },
+        {
+          "word": "apps,",
+          "start": 5.18,
+          "end": 5.4
+        },
+        {
+          "word": "and",
+          "start": 5.84,
+          "end": 5.96
+        },
+        {
+          "word": "every",
+          "start": 5.96,
+          "end": 6.24
+        },
+        {
+          "word": "computer",
+          "start": 6.24,
+          "end": 6.68
+        },
+        {
+          "word": "on",
+          "start": 6.68,
+          "end": 7.0
+        },
+        {
+          "word": "Earth.",
+          "start": 7.0,
+          "end": 7.26
+        },
+        {
+          "word": "Next",
+          "start": 8.16,
+          "end": 8.24
+        },
+        {
+          "word": "time",
+          "start": 8.24,
+          "end": 8.6
+        },
+        {
+          "word": "you",
+          "start": 8.6,
+          "end": 8.8
+        },
+        {
+          "word": "use",
+          "start": 8.8,
+          "end": 9.02
+        },
+        {
+          "word": "one,",
+          "start": 9.02,
+          "end": 9.38
+        },
+        {
+          "word": "you'll",
+          "start": 9.78,
+          "end": 9.9
+        },
+        {
+          "word": "see",
+          "start": 9.9,
+          "end": 10.08
+        },
+        {
+          "word": "the",
+          "start": 10.08,
+          "end": 10.22
+        },
+        {
+          "word": "mechanism.",
+          "start": 10.22,
+          "end": 10.56
+        },
+        {
+          "word": "Follow",
+          "start": 11.38,
+          "end": 11.48
+        },
+        {
+          "word": "for",
+          "start": 11.48,
+          "end": 11.8
+        },
+        {
+          "word": "more.",
+          "start": 11.8,
+          "end": 12.02
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "transistor_switch",
+      "camera_angle": "wide_settle_end_card",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "payoff beat of an animated transistor switch mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How One Tiny Transistor Switches Billions of Times a Second: payoff view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 3.143,
+          "kind": "whoosh"
+        }
+      ],
+      "mechanism": {
+        "rig": "transistor_switch",
+        "mode": "mosfet",
+        "palette": "cyan",
+        "role": "payoff",
+        "title": "How One Tiny Transistor Switches Billions of Times a Second",
+        "parts": [
+          {
+            "id": "substrate",
+            "label": "P-Type Substrate",
+            "detail": "The base slab is doped silicon that naturally blocks electron flow between the two wells until an electric field invites electrons to the surface.",
+            "fact": "Insulates when OFF"
+          },
+          {
+            "id": "source_well",
+            "label": "Source Well",
+            "detail": "This electron-rich silicon pocket supplies the charge carriers waiting to rush across once the invisible channel opens.",
+            "fact": "Electron reservoir"
+          },
+          {
+            "id": "drain_well",
+            "label": "Drain Well",
+            "detail": "Sitting on the opposite side of the gate, the drain collects the electron stream and delivers it onward as output current.",
+            "fact": "Current exit well"
+          },
+          {
+            "id": "oxide_layer",
+            "label": "Oxide Insulator",
+            "detail": "A razor-thin silicon-dioxide barrier sits directly under the gate, blocking gate current while letting the electric field pass straight through.",
+            "fact": "~1\u20132 nm thick"
+          },
+          {
+            "id": "gate_electrode",
+            "label": "Gate Electrode",
+            "detail": "Applying voltage to this tiny top plate creates an electric field that pulls a glowing electron bridge into existence\u2014turning the switch ON instantly.",
+            "fact": "Billions of flips/s"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "An electric field on an insulated gate forms or erases a conducting silicon channel without moving any physical parts.",
+        "stat": {
+          "value": "10\u2079+/s",
+          "label": "Switching speed inside modern chips"
+        },
+        "everywhere": [
+          "Smartphones",
+          "Laptop CPUs",
+          "LED drivers",
+          "EV inverters"
+        ],
+        "category_label": "ELECTRONIC MACHINES",
+        "scene_start_sec": 101.064,
+        "scene_index": 9,
+        "scene_count": 10,
+        "sfx_cues": [
+          3.143
+        ],
+        "is_final": true
+      },
+      "is_final_scene": true
+    }
+  ]
+}
