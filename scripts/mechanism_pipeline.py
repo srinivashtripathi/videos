@@ -20,7 +20,14 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-SCENE_ROLES = ["hook", "parts", "motion", "section", "payoff"]
+SCENE_ROLES = ["hook", "parts", "disassemble", "part_focus", "motion", "reassemble", "section", "payoff"]
+
+# Default foley per role when the script carries no explicit cue (t_frac, kind).
+ROLE_DEFAULT_SFX = {
+    "disassemble": [(0.06, "whoosh"), (0.42, "plastic_snap")],
+    "part_focus": [(0.05, "pop")],
+    "reassemble": [(0.08, "whoosh"), (0.55, "clang")],
+}
 
 # Bank sfx kinds already use Step D foley keys; map a few friendly aliases just in case.
 SFX_ALIASES = {
@@ -45,7 +52,10 @@ CATEGORY_LABELS = {
 ROLE_CAMERA = {
     "hook": "slow_push_in_hero",
     "parts": "exploded_view_pullback",
+    "disassemble": "exploded_view_pullback",
+    "part_focus": "isolated_part_push_in",
     "motion": "tracking_mechanism_loop",
+    "reassemble": "reassembly_tracking_loop",
     "section": "cross_section_wipe",
     "payoff": "wide_settle_end_card",
 }
@@ -102,7 +112,10 @@ def build_mechanism_shots(
         callouts = [c for c in callouts if isinstance(c, dict) and c.get("part")]
 
         sfx_local: list[dict[str, Any]] = []
-        for s in (sc.get("sfx") or []):
+        scene_sfx = sc.get("sfx") if isinstance(sc.get("sfx"), list) else []
+        if not scene_sfx:
+            scene_sfx = [{"t_frac": f, "kind": k} for f, k in ROLE_DEFAULT_SFX.get(role, [])]
+        for s in scene_sfx:
             if not isinstance(s, dict):
                 continue
             frac = min(0.95, max(0.02, float(s.get("t_frac") or 0.0)))
@@ -116,6 +129,9 @@ def build_mechanism_shots(
             "role": role,
             "title": title,
             "parts": parts,
+            "focus_part": str(sc.get("focus_part")) if sc.get("focus_part") else None,
+            "part_index": int(sc.get("part_index") or 0) or None,
+            "part_total": int(sc.get("part_total") or 0) or None,
             "callouts": callouts,
             "principle": str(mech.get("principle") or script.get("principle") or ""),
             "stat": mech.get("stat") if isinstance(mech.get("stat"), dict) else None,
@@ -147,11 +163,13 @@ def build_mechanism_shots(
             "lens_mm": 50,
             "lighting": "clean studio blueprint lighting with soft accent glow",
             "environment": "graphite engineering stage with blueprint grid",
-            "motion_prompt": f"{role} beat of an animated {spec['rig'].replace('_', ' ')} mechanism diagram",
+            "motion_prompt": f"{role.replace('_', ' ')} beat of an animated {spec['rig'].replace('_', ' ')} mechanism diagram"
+            + (f", isolating the {parts_by_id.get(spec['focus_part'] or '', '')}" if spec["focus_part"] else ""),
             "visual_prompt": f"Animated engineering cutaway of {title}: {role} view with labelled parts",
             "character_cast": ["Workshop Narrator (voice only)"],
             "negative_constraints": ["no on-screen people", "no photographic textures", "no third-party logos"],
             "key_labels": [c["text"] for c in callouts][:6],
+            "focus_part": spec["focus_part"],
             "citations": list(sc.get("citations") or []),
             "sfx": sfx_local,
             "mechanism": spec,

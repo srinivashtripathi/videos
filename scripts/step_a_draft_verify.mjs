@@ -1934,9 +1934,9 @@ async function runMechanismStepA(args, config, pack) {
   const usedPath = path.join(ROOT, '.cache', 'used_mechanisms.json');
   const bankDoc = loadJson(bankPath, { mechanisms: [] });
   const mechanisms = Array.isArray(bankDoc.mechanisms) ? bankDoc.mechanisms : [];
-  const grammar = Array.isArray(pack.scene_grammar) && pack.scene_grammar.length === 5
-    ? pack.scene_grammar
-    : ['hook', 'parts', 'motion', 'section', 'payoff'];
+  // Bank beats are the 5 classic beats (hook, parts, motion, section, payoff); the story grammar
+  // expands them into a full teardown: hook → disassemble → one focus scene per part → reassemble → section → payoff.
+  const grammar = ['hook', 'parts', 'motion', 'section', 'payoff'];
   const rotationOrder = Array.isArray(bankDoc.rotation_order) && bankDoc.rotation_order.length
     ? bankDoc.rotation_order
     : (Array.isArray(pack.rotation_order) && pack.rotation_order.length ? pack.rotation_order : pack.categories_list || []);
@@ -1993,43 +1993,89 @@ async function runMechanismStepA(args, config, pack) {
     || pack.cast_overrides?.[speaker]?.voice?.voice_id
     || 'am_michael';
   const categoryLabel = MECHANISM_CATEGORY_LABELS[chosen.category] || String(chosen.category || '').replace(/_/g, ' ').toUpperCase();
-  const partsById = new Map((chosen.parts || []).map((p) => [p.id, p.label]));
-  const calloutsFor = (role) => {
-    if (role === 'parts') return (chosen.callouts?.parts || []).map((id) => ({ part: id, text: partsById.get(id) || id }));
-    if (role === 'motion') return chosen.callouts?.motion || [];
-    if (role === 'section') return chosen.callouts?.section || [];
-    return [];
-  };
-
   // Deterministic subscribe/comment loop on the payoff beat (Shorts retention lever; per-mechanism rotation)
   const ctaLines = Array.isArray(pack.seo_policy?.payoff_cta_lines) ? pack.seo_policy.payoff_cta_lines.filter(Boolean) : [];
   const ctaIdx = ctaLines.length ? [...chosen.id].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 9973, 7) % ctaLines.length : -1;
-  const beatTexts = chosen.beats.map((text, idx) => {
-    if (idx !== chosen.beats.length - 1 || ctaIdx < 0) return text;
+  const withCta = (text) => {
     const base = String(text).trim();
-    return /\b(subscribe|follow|comment)\b/i.test(base) ? base : `${base} ${ctaLines[ctaIdx]}`;
-  });
+    if (ctaIdx < 0 || /\b(subscribe|follow|comment)\b/i.test(base)) return base;
+    return `${base} ${ctaLines[ctaIdx]}`;
+  };
+  const [beatHook, beatParts, beatMotion, beatSection, beatPayoff] = chosen.beats.map((b) => String(b).trim());
+  const parts = Array.isArray(chosen.parts) ? chosen.parts : [];
+  const partLabels = parts.map((p) => p.label);
+  const listLabels = partLabels.length > 1
+    ? `${partLabels.slice(0, -1).join(', ')} and ${partLabels[partLabels.length - 1]}`
+    : (partLabels[0] || '');
+  const storyLines = Array.isArray(pack.story_lines) ? pack.story_lines : {};
+  const pick = (key, fallback) => {
+    const arr = Array.isArray(storyLines[key]) ? storyLines[key].filter(Boolean) : [];
+    if (!arr.length) return fallback;
+    const h = [...`${chosen.id}|${key}`].reduce((a, ch) => (a * 33 + ch.charCodeAt(0)) % 7919, 5);
+    return arr[h % arr.length];
+  };
+  const disassembleIntro = pick('disassemble_intro', "Let's take it apart.").replace('{n}', String(parts.length));
+  const reassembleIntro = pick('reassemble_intro', 'Now, back together.');
 
-  const scenes = beatTexts.map((text, idx) => ({
+  // Storyboard: [{role, text, focus_part?, callouts, citations?}]
+  const story = [];
+  story.push({ role: 'hook', text: beatHook, callouts: [] });
+  story.push({
+    role: 'disassemble',
+    text: `${disassembleIntro} ${parts.length ? `${parts.length} parts: ${listLabels}.` : ''} ${beatParts}`.replace(/\s+/g, ' ').trim(),
+    callouts: parts.map((p) => ({ part: p.id, text: p.label })),
+  });
+  parts.forEach((p, i) => {
+    const detail = String(p.detail || '').trim() || `${p.label}.`;
+    story.push({
+      role: 'part_focus',
+      focus_part: p.id,
+      part_index: i + 1,
+      part_total: parts.length,
+      text: detail,
+      callouts: [{ part: p.id, text: String(p.label || p.id) }],
+    });
+  });
+  story.push({
+    role: 'reassemble',
+    text: `${reassembleIntro} ${beatMotion}`.replace(/\s+/g, ' ').trim(),
+    callouts: chosen.callouts?.motion || [],
+  });
+  story.push({ role: 'section', text: beatSection, callouts: chosen.callouts?.section || [], cite: true });
+  story.push({ role: 'payoff', text: withCta(beatPayoff), callouts: [] });
+
+  const sceneGrammar = story.map((b) => b.role);
+  const wordsOf = (t) => String(t).split(/\s+/).filter(Boolean).length;
+  const totalWords = story.reduce((a, b) => a + wordsOf(b.text), 0) || 1;
+  const beatTexts = story.map((b) => b.text);
+  // Bank sfx cues are keyed to the 5 classic beats; remap them onto the expanded story.
+  const classicToStory = { 1: 1, 2: 2, 3: 3 + parts.length, 4: 4 + parts.length, 5: 5 + parts.length };
+
+  const scenes = story.map((b, idx) => ({
     scene_id: `scene_${idx + 1}`,
     scene_number: idx + 1,
     title: chosen.title,
-    role: grammar[idx],
+    role: b.role,
+    focus_part: b.focus_part || null,
+    part_index: b.part_index || null,
+    part_total: b.part_total || null,
     speaker,
     speaker_id: speaker,
     voice_id: castVoice,
     lang,
-    narration: text,
-    spoken_text: text,
-    tagged_text: text,
-    display_text: text,
-    target_duration_sec: Math.round(durationSec / chosen.beats.length),
+    narration: b.text,
+    spoken_text: b.text,
+    tagged_text: b.text,
+    display_text: b.text,
+    target_duration_sec: Math.max(4, Math.round(durationSec * wordsOf(b.text) / totalWords)),
     verification_status: 'verified',
-    citations: idx === 3
+    citations: b.cite
       ? (chosen.sources || []).map((u) => ({ claim: chosen.principle, source: u, date_or_metric: chosen.stat?.value || '' }))
       : [],
-    mechanism_callouts: calloutsFor(grammar[idx]),
-    sfx: (chosen.sfx || []).filter((s) => Number(s.scene) === idx + 1).map((s) => ({ t_frac: Number(s.t_frac), kind: String(s.kind) })),
+    mechanism_callouts: b.callouts,
+    sfx: (chosen.sfx || [])
+      .filter((sx) => classicToStory[Number(sx.scene)] === idx + 1)
+      .map((sx) => ({ t_frac: Number(sx.t_frac), kind: String(sx.kind) })),
   }));
 
   const mechanismMeta = {
@@ -2048,7 +2094,7 @@ async function runMechanismStepA(args, config, pack) {
     everywhere: chosen.everywhere || [],
     sources: chosen.sources || [],
     sfx: chosen.sfx || [],
-    scene_grammar: grammar,
+    scene_grammar: sceneGrammar,
   };
 
   const scriptPayload = {

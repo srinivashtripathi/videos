@@ -3,7 +3,7 @@ import { AbsoluteFill, interpolate, spring } from 'remotion';
 import { PALETTES, Palette, RigCtx, TAU, clamp, hexA, lerp, smooth, hash01, roundRect, glowDot } from './mechanismCore';
 import { resolveRig } from './mechanismRigs';
 
-export type MechanismSceneRole = 'hook' | 'parts' | 'motion' | 'section' | 'payoff';
+export type MechanismSceneRole = 'hook' | 'parts' | 'disassemble' | 'part_focus' | 'motion' | 'reassemble' | 'section' | 'payoff';
 
 export type MechanismSpec = {
   rig: string;
@@ -12,8 +12,11 @@ export type MechanismSpec = {
   role: MechanismSceneRole;
   title: string;
   kicker?: string;
-  parts?: Array<{ id: string; label: string }>;
+  parts?: Array<{ id: string; label: string; detail?: string; fact?: string }>;
   callouts?: Array<{ part: string; text: string }>;
+  focus_part?: string | null;
+  part_index?: number | null;
+  part_total?: number | null;
   principle?: string;
   stat?: { value: string; label: string } | null;
   everywhere?: string[];
@@ -46,9 +49,12 @@ const FONT = "Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif";
 const ROLE_KICKER: Record<MechanismSceneRole, string> = {
   hook: 'HOW IT WORKS',
   parts: '01 · THE PARTS',
+  disassemble: 'TEARDOWN · EVERY PART',
+  part_focus: 'PART',
   motion: '02 · IN MOTION',
-  section: '03 · CROSS-SECTION',
-  payoff: '04 · WHY IT MATTERS',
+  reassemble: 'REASSEMBLY · IN MOTION',
+  section: 'CROSS-SECTION',
+  payoff: 'WHY IT MATTERS',
 };
 
 function captionWindow(words: WordTiming[], narration: string, tSec: number, totalSec: number, chunk = 5) {
@@ -303,11 +309,22 @@ export const MechanismScene: React.FC<Props> = ({ spec, words, narration, waterm
       camMul = lerp(0.88, 1.0, camEase);
       stageTop = 620; stageBottom = 1560;
       panX = Math.sin(t * 0.5) * 14;
-    } else if (role === 'parts') {
+    } else if (role === 'parts' || role === 'disassemble') {
       camMul = 1;
       stageTop = 560; stageBottom = 1560;
       explode = spring({ frame: Math.max(0, frame - Math.round(fps * 0.35)), fps, config: { damping: 13, stiffness: 70, mass: 1.1 } });
       panX = Math.sin(t * 0.4) * 10;
+    } else if (role === 'part_focus') {
+      // Stay exploded (continuity from the teardown) and push in on the focused part.
+      camMul = lerp(1.04, 1.16, camEase);
+      stageTop = 560; stageBottom = 1300;
+      explode = 1;
+    } else if (role === 'reassemble') {
+      // Parts fly back together over the first ~1.6 s, then the mechanism runs.
+      camMul = lerp(1.0, 1.08, camEase);
+      stageTop = 560; stageBottom = 1470;
+      explode = 1 - spring({ frame: Math.max(0, frame - Math.round(fps * 0.2)), fps, config: { damping: 14, stiffness: 60, mass: 1.2 } });
+      panX = Math.sin(t * 0.7) * 22;
     } else if (role === 'motion') {
       camMul = lerp(1.0, 1.08, camEase);
       stageTop = 560; stageBottom = 1470;
@@ -322,7 +339,7 @@ export const MechanismScene: React.FC<Props> = ({ spec, words, narration, waterm
       stageTop = 560; stageBottom = 1340;
       panX = Math.sin(t * 0.5) * 12;
     }
-    const box = measureRig(spec.rig, spec.mode || 'default', role === 'parts' ? 1 : 0, pal);
+    const box = measureRig(spec.rig, spec.mode || 'default', (role === 'parts' || role === 'disassemble' || role === 'part_focus') ? 1 : 0, pal);
     const stageW = VW - 150;
     const stageH = stageBottom - stageTop;
     const fit = clamp(Math.min(stageW / box.w, stageH / box.h), 0.5, 1.8);
@@ -338,18 +355,36 @@ export const MechanismScene: React.FC<Props> = ({ spec, words, narration, waterm
     }
     const enterScale = lerp(0.86, 1, enter);
     const camScale = fit * camMul * enterScale;
-    const cx = VW / 2 - box.cx * camScale + panX + shakeX;
-    const cy = (stageTop + stageBottom) / 2 - box.cy * camScale + shakeY;
+    const focusPart = role === 'part_focus' ? (spec.focus_part || null) : null;
+    const focusLift = role === 'part_focus' ? spring({ frame: Math.max(0, frame - Math.round(fps * 0.25)), fps, config: { damping: 12, stiffness: 90 } }) : 0;
+    // Pre-pass (clipped to nothing) to learn the focused part's rig-space anchor so the camera can drift toward it.
+    let focusOff = { x: 0, y: 0 };
+    if (focusPart) {
+      const probe: RigCtx = { ctx, t, explode, xray: false, highlight: null, palette: pal, mode: spec.mode || 'default', anchors: {}, offsets: {} };
+      ctx.save();
+      ctx.beginPath(); ctx.rect(0, 0, 0, 0); ctx.clip();
+      resolveRig(spec.rig)(probe);
+      ctx.restore();
+      const a = probe.anchors[focusPart];
+      if (a) {
+        const k = 0.38 * focusLift; // partial pan keeps the whole machine in view for context
+        focusOff = { x: -(a.x - box.cx) * camScale * k, y: -(a.y - box.cy) * camScale * k };
+      }
+    }
+    const cx = VW / 2 - box.cx * camScale + panX + shakeX + focusOff.x;
+    const cy = (stageTop + stageBottom) / 2 - box.cy * camScale + shakeY + focusOff.y;
     const toScreen = (x: number, y: number) => ({ x: cx + x * camScale, y: cy + y * camScale });
 
-    const highlight = (role === 'section' || role === 'motion') && spec.callouts?.length ? spec.callouts[0].part : null;
+    const motionLike = role === 'motion' || role === 'reassemble';
+    const highlight = (role === 'section' || motionLike) && spec.callouts?.length ? spec.callouts[0].part : null;
     const runRig = (xray: boolean): Record<string, { x: number; y: number }> => {
-      const rc: RigCtx = { ctx, t, explode, xray, highlight: xray ? highlight : (role === 'motion' ? highlight : null), palette: pal, mode: spec.mode || 'default', anchors: {}, offsets: {} };
+      const rc: RigCtx = { ctx, t, explode, xray, highlight: xray ? highlight : (motionLike && explode < 0.05 ? highlight : null), focus: focusPart, focusLift, palette: pal, mode: spec.mode || 'default', anchors: {}, offsets: {} };
       ctx.save();
       ctx.translate(cx, cy);
       ctx.scale(camScale, camScale);
       ctx.lineJoin = 'round';
       ctx.lineCap = 'round';
+      if (focusPart) ctx.globalAlpha = 0.3; // housings/static geometry drawn outside part() get ghosted too
       resolveRig(spec.rig)(rc);
       ctx.restore();
       return rc.anchors;
@@ -390,21 +425,24 @@ export const MechanismScene: React.FC<Props> = ({ spec, words, narration, waterm
     // callouts
     const callouts = (spec.callouts || []).filter((c) => c && c.part && c.text);
     let partCallouts = callouts;
-    if (role === 'parts' && callouts.length === 0 && spec.parts?.length) partCallouts = spec.parts.map((p) => ({ part: p.id, text: p.label }));
+    if ((role === 'parts' || role === 'disassemble') && callouts.length === 0 && spec.parts?.length) partCallouts = spec.parts.map((p) => ({ part: p.id, text: p.label }));
     if (role === 'hook') partCallouts = [];
-    const stagger = role === 'parts' ? 0.42 : 0.8;
-    const startAt = role === 'parts' ? 0.9 : role === 'section' ? 1.9 : 0.8;
+    if (role === 'part_focus' && focusPart) partCallouts = partCallouts.filter((c) => c.part === focusPart).slice(0, 1);
+    const stagger = (role === 'parts' || role === 'disassemble') ? 0.42 : 0.8;
+    const startAt = (role === 'parts' || role === 'disassemble') ? 1.1 : role === 'section' ? 1.9 : role === 'reassemble' ? 2.1 : role === 'part_focus' ? 0.5 : 0.8;
     drawCallouts(ctx, partCallouts, anchors, toScreen, (i) => clamp((local - startAt - i * stagger) / 0.7, 0, 1), pal);
 
     drawVignette(ctx);
   }, [frame, fps, durationInFrames, width, height, spec, pal, t, local, total, role, scale, offX, enter]);
 
   const captions = captionWindow(words, narration, local, total);
-  const kicker = spec.kicker || ROLE_KICKER[role];
+  const kicker = spec.kicker || (role === 'part_focus' && spec.part_index ? `PART ${spec.part_index} OF ${spec.part_total || spec.parts?.length || ''}`.trim() : ROLE_KICKER[role]);
   const titleWords = String(spec.title || '').split(/\s+/).filter(Boolean);
   const statIn = role === 'section' ? spring({ frame: Math.max(0, frame - Math.round(fps * Math.min(2.4, total * 0.45))), fps, config: { damping: 12, stiffness: 140 } }) : 0;
   const chipsIn = role === 'payoff' ? spring({ frame: Math.max(0, frame - Math.round(fps * 0.6)), fps, config: { damping: 14, stiffness: 120 } }) : 0;
   const endCardIn = role === 'payoff' && spec.is_final ? spring({ frame: Math.max(0, frame - Math.max(0, durationInFrames - Math.round(fps * 2.4))), fps, config: { damping: 14, stiffness: 120 } }) : 0;
+  const focusInfo = role === 'part_focus' && spec.focus_part ? ((spec.parts || []).find((p) => p.id === spec.focus_part) || { id: spec.focus_part, label: spec.callouts?.[0]?.text || spec.focus_part }) : null;
+  const cardIn = role === 'part_focus' ? spring({ frame: Math.max(0, frame - Math.round(fps * 0.45)), fps, config: { damping: 14, stiffness: 120 } }) : 0;
   const progress = frame / Math.max(1, durationInFrames - 1);
   const px = (v: number) => `${v * scale}px`;
 
@@ -449,7 +487,7 @@ export const MechanismScene: React.FC<Props> = ({ spec, words, narration, waterm
           </div>
         )}
         {/* principle strip (section + motion) */}
-        {(role === 'section' || role === 'motion') && spec.principle && (
+        {(role === 'section' || role === 'motion' || role === 'reassemble') && spec.principle && (
           <div style={{ position: 'absolute', left: px(56), right: px(56), bottom: px(330), opacity: interpolate(local, [total * 0.55, total * 0.55 + 0.5], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }), borderLeft: `${px(8)} solid ${pal.accent2}`, paddingLeft: px(22), color: '#CBD5E1', fontSize: px(27), lineHeight: 1.3, fontWeight: 600, display: role === 'section' && spec.stat ? 'none' : 'block' }}>{spec.principle}</div>
         )}
         {/* where-else chips (payoff) */}
@@ -464,6 +502,23 @@ export const MechanismScene: React.FC<Props> = ({ spec, words, narration, waterm
                 );
               })}
             </div>
+          </div>
+        )}
+        {/* part info card (part_focus) */}
+        {role === 'part_focus' && focusInfo && (
+          <div style={{ position: 'absolute', left: px(56), right: px(56), bottom: px(400), opacity: cardIn, transform: `translateY(${(1 - cardIn) * 40 * scale}px)` }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: px(16), marginBottom: px(14) }}>
+              <div style={{ display: 'flex', gap: px(8) }}>
+                {Array.from({ length: Math.max(1, Number(spec.part_total || spec.parts?.length || 1)) }).map((_, i) => (
+                  <div key={i} style={{ width: px(i + 1 === Number(spec.part_index) ? 34 : 12), height: px(12), borderRadius: px(6), background: i + 1 <= Number(spec.part_index) ? pal.accent : 'rgba(148,163,184,0.35)' }} />
+                ))}
+              </div>
+              <div style={{ color: '#94A3B8', fontSize: px(24), fontWeight: 800, letterSpacing: px(4) }}>ISOLATED</div>
+            </div>
+            <div style={{ color: '#F8FAFC', fontSize: px(64), fontWeight: 900, lineHeight: 1.02, letterSpacing: px(-1.5), textShadow: '0 6px 30px rgba(0,0,0,0.6)' }}>{focusInfo.label}</div>
+            {focusInfo.fact ? (
+              <div style={{ display: 'inline-block', marginTop: px(16), background: `linear-gradient(135deg, ${pal.accent}, ${pal.accent2})`, color: '#0B1020', borderRadius: px(999), padding: `${px(10)} ${px(24)}`, fontSize: px(30), fontWeight: 900 }}>{focusInfo.fact}</div>
+            ) : null}
           </div>
         )}
         {/* captions */}

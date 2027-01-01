@@ -7,15 +7,16 @@
   "renderer_backend": "remotion_mechanism",
   "mechanism_bank_path": "niches/packs/mechanism_bank.json",
   "youtube_category_id": "28",
-  "target_duration_sec": 55,
+  "target_duration_sec": 95,
   "duration_range_s": [
-    44,
-    64
+    70,
+    130
   ],
   "scene_grammar": [
     "hook",
-    "parts",
-    "motion",
+    "disassemble",
+    "part_focus*",
+    "reassemble",
     "section",
     "payoff"
   ],
@@ -178,5 +179,19 @@
       "Tell me in the comments what you want opened up next."
     ]
   },
-  "seed_topics": []
+  "seed_topics": [],
+  "story_lines": {
+    "disassemble_intro": [
+      "Let's take it apart.",
+      "Time to open it up.",
+      "Here's everything inside.",
+      "Let's pull it apart, piece by piece."
+    ],
+    "reassemble_intro": [
+      "Now, back together.",
+      "Watch it come back together.",
+      "Put it all back, and here's what happens.",
+      "Reassembled, it does this."
+    ]
+  }
 }

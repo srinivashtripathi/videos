@@ -21,15 +21,20 @@ Configured in [`channel-config.json`](channel-config.json) (`active_niche_pack: 
 
 Topics come from the **verified mechanism bank** [`niches/packs/mechanism_bank.json`](niches/packs/mechanism_bank.json) (26 mechanisms, 18 parametric rigs, 2 sources each). Step A rotates categories and never repeats a mechanism until the whole bank has been used (`.cache/used_mechanisms.json`).
 
-### Scene grammar (5 scenes, ~55 s)
+### Scene grammar — full teardown (6 + N scenes, ~95 s)
+
+Every mechanism in the bank lists **all of its parts**, each with a `label`, a `detail` sentence (what it is, what it does, why it is shaped that way) and a short `fact` callout. Step A turns that into a teardown story:
 
 | # | Role | What the viewer sees |
 |---|---|---|
 | 1 | `hook` | Kinetic word-by-word title, slow push-in on the whole mechanism already moving |
-| 2 | `parts` | Spring-driven **exploded view**; every part gets a draw-on leader line and label |
-| 3 | `motion` | Mechanism running at full scale with highlighted part, motion arrows and callouts |
-| 4 | `section` | **X-ray cross-section wipe** (hatched translucent parts), stat badge (e.g. `10:1 compression`) |
-| 5 | `payoff` | Principle strip, "Same idea in…" chips, end card |
+| 2 | `disassemble` | Spring-driven **exploded view**; every part flies apart and gets a draw-on leader line + label |
+| 3…N+2 | `part_focus` × N | One scene **per part**: the machine stays exploded, the focused part lifts forward at full strength while everything else is ghosted, the camera drifts toward it, a `PART i OF N` meter + label + fact pill appear, and the narration explains that part |
+| N+3 | `reassemble` | Parts **fly back together** in the first ~1.6 s, then the mechanism runs with highlighted part, motion arrows and callouts |
+| N+4 | `section` | **X-ray cross-section wipe** (hatched translucent parts), stat badge (e.g. `10:1 compression`) |
+| N+5 | `payoff` | Principle strip, "Same idea in…" chips, rotating CTA end card |
+
+Scene durations are proportional to narration length (`target_duration_sec` ≈ 95 s total, QC range 70–130 s).
 
 Mechanism time is continuous across cuts (`t = scene_start + local`), so gears never "reset" between scenes; SFX cues from the bank trigger both a camera hit-shake in the renderer and Foley in the final mix.
 

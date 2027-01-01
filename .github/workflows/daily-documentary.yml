@@ -57,13 +57,13 @@ on:
           - "9:16"
           - "16:9"
       scenes:
-        description: "Target scene count (default 5: hook, parts, motion, cross-section, payoff)"
+        description: "Target scene count (mechanism packs ignore this: hook, disassemble, one scene per part, reassemble, cross-section, payoff)"
         required: false
-        default: "5"
+        default: "10"
       duration:
-        description: "Target duration in seconds (default 55 for mechanism explainers)"
+        description: "Target duration in seconds (default 95 for mechanism teardown explainers)"
         required: false
-        default: "55"
+        default: "95"
       voice:
         description: "Kokoro TTS voice ID"
         required: false
@@ -205,7 +205,7 @@ jobs:
           if [ -n "${{ github.event.inputs.scenes }}" ]; then
             ARGS+=(--scenes "${{ github.event.inputs.scenes }}")
           fi
-          DUR="${{ github.event.inputs.duration || '55' }}"
+          DUR="${{ github.event.inputs.duration || '95' }}"
           ARGS+=(--duration "$DUR")
 
           OUT=$(node scripts/step_a_draft_verify.mjs "${ARGS[@]}")

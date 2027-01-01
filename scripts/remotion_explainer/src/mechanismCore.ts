@@ -27,6 +27,8 @@ export type RigCtx = {
   explode: number; // 0..1 exploded-view amount
   xray: boolean; // cross-section draw style (translucent fills + hatching)
   highlight: string | null;
+  focus?: string | null; // part-focus scenes: this part is drawn at full strength, everything else ghosted
+  focusLift?: number; // 0..1 how far the focused part is lifted out toward the camera
   palette: Palette;
   mode: string;
   anchors: Record<string, Vec>;
@@ -70,15 +72,42 @@ export function part(rc: RigCtx, id: string, anchor: Vec, draw: () => void): voi
   const off = ex(rc, id);
   rc.anchors[id] = { x: anchor.x + off.x, y: anchor.y + off.y };
   const { ctx } = rc;
+  const isFocus = !!rc.focus && rc.focus === id;
   ctx.save();
   ctx.translate(off.x, off.y);
-  if (rc.highlight === id) {
+  if (rc.focus) {
+    // Ghost every non-focused part; the focused part pops forward at full strength with a scale lift.
+    if (isFocus) {
+      ctx.globalAlpha = 1;
+      const lift = 1 + 0.12 * (rc.focusLift ?? 1);
+      ctx.translate(anchor.x, anchor.y);
+      ctx.scale(lift, lift);
+      ctx.translate(-anchor.x, -anchor.y);
+      ctx.shadowColor = rc.palette.accent;
+      ctx.shadowBlur = 34 + 16 * pulse(rc.t, 1.2);
+    } else {
+      ctx.globalAlpha = Math.min(ctx.globalAlpha, 0.22);
+    }
+  } else if (rc.highlight === id) {
     ctx.shadowColor = rc.palette.accent;
     ctx.shadowBlur = 26 + 14 * pulse(rc.t, 1.4);
   }
   if (rc.xray) ctx.lineWidth = 2.5;
   draw();
   ctx.restore();
+  if (isFocus && !rc.xray) {
+    ctx.save();
+    ctx.globalAlpha = 1;
+    ctx.strokeStyle = hexA(rc.palette.accent, 0.5 + 0.4 * pulse(rc.t, 1.2));
+    ctx.lineWidth = 4;
+    ctx.setLineDash([14, 10]);
+    ctx.lineDashOffset = -rc.t * 50;
+    ctx.beginPath();
+    ctx.arc(rc.anchors[id].x, rc.anchors[id].y, 74, 0, TAU);
+    ctx.stroke();
+    ctx.restore();
+    return;
+  }
   if (rc.highlight === id && !rc.xray) {
     // second pass: crisp accent outline ring around the anchor
     ctx.save();
