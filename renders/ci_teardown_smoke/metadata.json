@@ -1,0 +1,148 @@
+{
+  "video_id": "ci_teardown_smoke",
+  "topic_id": "mech_zipper_slider_wedge",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "How a Zipper Locks Hundreds of Teeth With One Tiny Wedge",
+  "category": "everyday_objects",
+  "category_label": "EVERYDAY OBJECTS",
+  "principle": "A wedge inside the slider's Y-channel interleaves hooked teeth; once interlocked, each tooth is held by its neighbours.",
+  "sources": [
+    "https://www.smithsonianmag.com/innovation/how-the-zipper-got-its-name-180976101/",
+    "https://patents.google.com/patent/US1219881A/en"
+  ],
+  "mechanism": {
+    "id": "mech_zipper_slider_wedge",
+    "rig": "zipper",
+    "mode": "default",
+    "palette": "amber"
+  },
+  "channel_handle": "@sri1994-x5r",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 95,
+  "generation_source": "mechanism_bank",
+  "created_at": "2027-01-01T19:05:04.719Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "title": "How a Zipper Locks Hundreds of Teeth With One Tiny Wedge #Shorts",
+  "description": "You pull a zipper thousands of times a year. Ever wondered what the slider is actually doing?\n\nHow it works: A wedge inside the slider's Y-channel interleaves hooked teeth; once interlocked, each tooth is held by its neighbours.\n1893 \u2014 First 'clasp locker' patented\nSame mechanism in: Jackets, Luggage, Spacesuits\n\nSources:\n- https://www.smithsonianmag.com/innovation/how-the-zipper-got-its-name-180976101/\n- https://patents.google.com/patent/US1219881A/en\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+  "tags": [
+    "how it works",
+    "mechanics",
+    "mechanism explained",
+    "engineering animation",
+    "exploded view",
+    "cross section",
+    "how things work",
+    "Shorts",
+    "everyday objects",
+    "zipper"
+  ],
+  "hashtags": [
+    "#HowItWorks",
+    "#Mechanics",
+    "#Engineering",
+    "#Mechanism",
+    "#STEM",
+    "#Shorts",
+    "#Zipper"
+  ],
+  "categoryId": "28",
+  "verification_summary": {
+    "total_scenes": 10,
+    "verified_count": 10,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "music_mood": "bright_curiosity",
+  "updated_at": "2027-01-01T19:22:58Z",
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/ci_teardown_smoke/qc_report.json",
+    "checked_at": "2027-01-01T19:22:58Z",
+    "duration_sec": 117.583,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "burn_captions": false
+  },
+  "seo": {
+    "title": "How a Zipper Locks Hundreds of Teeth With One Tiny Wedge #Shorts",
+    "description": "You pull a zipper thousands of times a year. Ever wondered what the slider is actually doing?\n\nHow it works: A wedge inside the slider's Y-channel interleaves hooked teeth; once interlocked, each tooth is held by its neighbours.\n1893 \u2014 First 'clasp locker' patented\nSame mechanism in: Jackets, Luggage, Spacesuits\n\nSources:\n- https://www.smithsonianmag.com/innovation/how-the-zipper-got-its-name-180976101/\n- https://patents.google.com/patent/US1219881A/en\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+    "hashtags": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts",
+      "#Zipper"
+    ],
+    "tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "exploded view",
+      "cross section",
+      "how things work",
+      "Shorts",
+      "stickman comedy",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "stickman animation",
+      "comedy shorts",
+      "how a zipper locks hundreds of teeth with one tiny wedg",
+      "zipper locks hundreds",
+      "zipper locks comedy"
+    ],
+    "categoryId": "28",
+    "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+    "thumbnail_hook": "ZIPPER LOCKS HUNDREDS",
+    "retention_audit": {
+      "score": 55,
+      "has_hook": false,
+      "has_rehook": false,
+      "has_cta": true,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Subscribe/comment CTA detected in finale"
+      ]
+    }
+  },
+  "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+  "retention_audit": {
+    "score": 55,
+    "has_hook": false,
+    "has_rehook": false,
+    "has_cta": true,
+    "notes": [
+      "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+      "Add a mid-video twist phrase ('Here is the wild part')",
+      "Subscribe/comment CTA detected in finale"
+    ]
+  },
+  "paths": {
+    "script": "scripts/ci_teardown_smoke.json",
+    "script_json": "scripts/ci_teardown_smoke.json",
+    "metadata_json": "renders/ci_teardown_smoke/metadata.json",
+    "timestamps": "audio/ci_teardown_smoke/timestamps.json",
+    "shots": "shots/ci_teardown_smoke/shots.json",
+    "raw_dir": "renders/ci_teardown_smoke/raw",
+    "graded_dir": "renders/ci_teardown_smoke/graded",
+    "final_mp4": "renders/ci_teardown_smoke/final.mp4",
+    "captions_srt": "renders/ci_teardown_smoke/captions.srt",
+    "thumbnail_png": "renders/ci_teardown_smoke/thumbnail.png",
+    "qc_report": "renders/ci_teardown_smoke/qc_report.json"
+  },
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "6A_i25kAGg0",
+  "youtube_url": "https://www.youtube.com/watch?v=6A_i25kAGg0",
+  "published_at": "2027-01-01T19:23:03Z",
+  "auto_approved_by_qc": true
+}

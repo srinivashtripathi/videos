@@ -1,0 +1,946 @@
+{
+  "video_id": "ci_teardown_smoke",
+  "scene_id": "scene_6",
+  "scene_number": 6,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/ci_teardown_smoke/scene_6.wav",
+  "start_sec": 59.953,
+  "end_sec": 71.521,
+  "duration_sec": 11.568,
+  "narration": "The right row is the mirror image, shifted half a pitch. That offset is the secret: each tooth lands exactly between two opposite teeth and is trapped above and below.",
+  "tagged_text": "The right row is the mirror image, shifted half a pitch. That offset is the secret: each tooth lands exactly between two opposite teeth and is trapped above and below.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.03
+    },
+    {
+      "viseme": "L",
+      "start": 0.03,
+      "end": 0.09
+    },
+    {
+      "viseme": "E",
+      "start": 0.09,
+      "end": 0.15
+    },
+    {
+      "viseme": "L",
+      "start": 0.15,
+      "end": 0.21
+    },
+    {
+      "viseme": "L",
+      "start": 0.21,
+      "end": 0.39
+    },
+    {
+      "viseme": "U",
+      "start": 0.39,
+      "end": 0.57
+    },
+    {
+      "viseme": "E",
+      "start": 0.57,
+      "end": 0.85
+    },
+    {
+      "viseme": "L",
+      "start": 0.85,
+      "end": 0.92
+    },
+    {
+      "viseme": "E",
+      "start": 0.92,
+      "end": 0.99
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.99,
+      "end": 1.03
+    },
+    {
+      "viseme": "E",
+      "start": 1.03,
+      "end": 1.07
+    },
+    {
+      "viseme": "L",
+      "start": 1.07,
+      "end": 1.11
+    },
+    {
+      "viseme": "O",
+      "start": 1.11,
+      "end": 1.15
+    },
+    {
+      "viseme": "L",
+      "start": 1.15,
+      "end": 1.19
+    },
+    {
+      "viseme": "E",
+      "start": 1.19,
+      "end": 1.285
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.285,
+      "end": 1.38
+    },
+    {
+      "viseme": "AI",
+      "start": 1.38,
+      "end": 1.475
+    },
+    {
+      "viseme": "E",
+      "start": 1.475,
+      "end": 1.57
+    },
+    {
+      "viseme": "L",
+      "start": 2.09,
+      "end": 2.178
+    },
+    {
+      "viseme": "E",
+      "start": 2.178,
+      "end": 2.266
+    },
+    {
+      "viseme": "FV",
+      "start": 2.266,
+      "end": 2.354
+    },
+    {
+      "viseme": "L",
+      "start": 2.354,
+      "end": 2.442
+    },
+    {
+      "viseme": "E",
+      "start": 2.442,
+      "end": 2.53
+    },
+    {
+      "viseme": "AI",
+      "start": 2.53,
+      "end": 2.623
+    },
+    {
+      "viseme": "L",
+      "start": 2.623,
+      "end": 2.717
+    },
+    {
+      "viseme": "FV",
+      "start": 2.717,
+      "end": 2.81
+    },
+    {
+      "viseme": "AI",
+      "start": 2.81,
+      "end": 2.99
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.99,
+      "end": 3.083
+    },
+    {
+      "viseme": "E",
+      "start": 3.083,
+      "end": 3.177
+    },
+    {
+      "viseme": "L",
+      "start": 3.177,
+      "end": 3.27
+    },
+    {
+      "viseme": "L",
+      "start": 3.99,
+      "end": 4.023
+    },
+    {
+      "viseme": "AI",
+      "start": 4.023,
+      "end": 4.057
+    },
+    {
+      "viseme": "L",
+      "start": 4.057,
+      "end": 4.09
+    },
+    {
+      "viseme": "O",
+      "start": 4.09,
+      "end": 4.17
+    },
+    {
+      "viseme": "FV",
+      "start": 4.17,
+      "end": 4.25
+    },
+    {
+      "viseme": "E",
+      "start": 4.25,
+      "end": 4.33
+    },
+    {
+      "viseme": "L",
+      "start": 4.33,
+      "end": 4.41
+    },
+    {
+      "viseme": "E",
+      "start": 4.41,
+      "end": 4.85
+    },
+    {
+      "viseme": "L",
+      "start": 4.85,
+      "end": 4.93
+    },
+    {
+      "viseme": "E",
+      "start": 4.93,
+      "end": 5.01
+    },
+    {
+      "viseme": "E",
+      "start": 5.01,
+      "end": 5.11
+    },
+    {
+      "viseme": "L",
+      "start": 5.11,
+      "end": 5.21
+    },
+    {
+      "viseme": "E",
+      "start": 5.21,
+      "end": 5.31
+    },
+    {
+      "viseme": "L",
+      "start": 5.31,
+      "end": 5.41
+    },
+    {
+      "viseme": "E",
+      "start": 6.07,
+      "end": 6.09
+    },
+    {
+      "viseme": "L",
+      "start": 6.09,
+      "end": 6.11
+    },
+    {
+      "viseme": "L",
+      "start": 6.11,
+      "end": 6.223
+    },
+    {
+      "viseme": "U",
+      "start": 6.223,
+      "end": 6.337
+    },
+    {
+      "viseme": "L",
+      "start": 6.337,
+      "end": 6.45
+    },
+    {
+      "viseme": "L",
+      "start": 6.45,
+      "end": 6.563
+    },
+    {
+      "viseme": "AI",
+      "start": 6.563,
+      "end": 6.677
+    },
+    {
+      "viseme": "L",
+      "start": 6.677,
+      "end": 6.79
+    },
+    {
+      "viseme": "E",
+      "start": 6.79,
+      "end": 6.93
+    },
+    {
+      "viseme": "AI",
+      "start": 6.93,
+      "end": 7.07
+    },
+    {
+      "viseme": "L",
+      "start": 7.07,
+      "end": 7.21
+    },
+    {
+      "viseme": "E",
+      "start": 7.21,
+      "end": 7.35
+    },
+    {
+      "viseme": "MBP",
+      "start": 7.35,
+      "end": 7.454
+    },
+    {
+      "viseme": "E",
+      "start": 7.454,
+      "end": 7.558
+    },
+    {
+      "viseme": "L",
+      "start": 7.558,
+      "end": 7.662
+    },
+    {
+      "viseme": "WQ",
+      "start": 7.662,
+      "end": 7.766
+    },
+    {
+      "viseme": "E",
+      "start": 7.766,
+      "end": 7.87
+    },
+    {
+      "viseme": "L",
+      "start": 7.87,
+      "end": 7.957
+    },
+    {
+      "viseme": "WQ",
+      "start": 7.957,
+      "end": 8.043
+    },
+    {
+      "viseme": "O",
+      "start": 8.043,
+      "end": 8.13
+    },
+    {
+      "viseme": "O",
+      "start": 8.13,
+      "end": 8.218
+    },
+    {
+      "viseme": "MBP",
+      "start": 8.218,
+      "end": 8.306
+    },
+    {
+      "viseme": "O",
+      "start": 8.306,
+      "end": 8.394
+    },
+    {
+      "viseme": "E",
+      "start": 8.394,
+      "end": 8.482
+    },
+    {
+      "viseme": "L",
+      "start": 8.482,
+      "end": 8.57
+    },
+    {
+      "viseme": "L",
+      "start": 8.57,
+      "end": 8.717
+    },
+    {
+      "viseme": "E",
+      "start": 8.717,
+      "end": 8.863
+    },
+    {
+      "viseme": "L",
+      "start": 8.863,
+      "end": 9.01
+    },
+    {
+      "viseme": "AI",
+      "start": 9.01,
+      "end": 9.29
+    },
+    {
+      "viseme": "L",
+      "start": 9.29,
+      "end": 9.57
+    },
+    {
+      "viseme": "E",
+      "start": 9.57,
+      "end": 9.67
+    },
+    {
+      "viseme": "L",
+      "start": 9.67,
+      "end": 9.726
+    },
+    {
+      "viseme": "AI",
+      "start": 9.726,
+      "end": 9.782
+    },
+    {
+      "viseme": "MBP",
+      "start": 9.782,
+      "end": 9.838
+    },
+    {
+      "viseme": "E",
+      "start": 9.838,
+      "end": 9.894
+    },
+    {
+      "viseme": "L",
+      "start": 9.894,
+      "end": 9.95
+    },
+    {
+      "viseme": "AI",
+      "start": 9.95,
+      "end": 10.03
+    },
+    {
+      "viseme": "MBP",
+      "start": 10.03,
+      "end": 10.11
+    },
+    {
+      "viseme": "O",
+      "start": 10.11,
+      "end": 10.19
+    },
+    {
+      "viseme": "FV",
+      "start": 10.19,
+      "end": 10.27
+    },
+    {
+      "viseme": "E",
+      "start": 10.27,
+      "end": 10.35
+    },
+    {
+      "viseme": "AI",
+      "start": 10.35,
+      "end": 10.47
+    },
+    {
+      "viseme": "L",
+      "start": 10.47,
+      "end": 10.59
+    },
+    {
+      "viseme": "MBP",
+      "start": 10.59,
+      "end": 10.66
+    },
+    {
+      "viseme": "E",
+      "start": 10.66,
+      "end": 10.73
+    },
+    {
+      "viseme": "L",
+      "start": 10.73,
+      "end": 10.8
+    },
+    {
+      "viseme": "U",
+      "start": 10.8,
+      "end": 10.87
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.03,
+      "value": "X"
+    },
+    {
+      "start": 0.03,
+      "end": 0.21,
+      "value": "B"
+    },
+    {
+      "start": 0.21,
+      "end": 0.28,
+      "value": "C"
+    },
+    {
+      "start": 0.28,
+      "end": 0.42,
+      "value": "B"
+    },
+    {
+      "start": 0.42,
+      "end": 0.7,
+      "value": "E"
+    },
+    {
+      "start": 0.7,
+      "end": 0.84,
+      "value": "F"
+    },
+    {
+      "start": 0.84,
+      "end": 1.05,
+      "value": "B"
+    },
+    {
+      "start": 1.05,
+      "end": 1.16,
+      "value": "A"
+    },
+    {
+      "start": 1.16,
+      "end": 1.58,
+      "value": "B"
+    },
+    {
+      "start": 1.58,
+      "end": 1.66,
+      "value": "A"
+    },
+    {
+      "start": 1.66,
+      "end": 1.95,
+      "value": "B"
+    },
+    {
+      "start": 1.95,
+      "end": 2.24,
+      "value": "X"
+    },
+    {
+      "start": 2.24,
+      "end": 2.69,
+      "value": "B"
+    },
+    {
+      "start": 2.69,
+      "end": 2.9,
+      "value": "C"
+    },
+    {
+      "start": 2.9,
+      "end": 2.97,
+      "value": "G"
+    },
+    {
+      "start": 2.97,
+      "end": 3.05,
+      "value": "A"
+    },
+    {
+      "start": 3.05,
+      "end": 3.5,
+      "value": "B"
+    },
+    {
+      "start": 3.5,
+      "end": 4.04,
+      "value": "X"
+    },
+    {
+      "start": 4.04,
+      "end": 4.15,
+      "value": "B"
+    },
+    {
+      "start": 4.15,
+      "end": 4.43,
+      "value": "E"
+    },
+    {
+      "start": 4.43,
+      "end": 4.57,
+      "value": "G"
+    },
+    {
+      "start": 4.57,
+      "end": 4.64,
+      "value": "B"
+    },
+    {
+      "start": 4.64,
+      "end": 4.71,
+      "value": "C"
+    },
+    {
+      "start": 4.71,
+      "end": 5.27,
+      "value": "B"
+    },
+    {
+      "start": 5.27,
+      "end": 5.34,
+      "value": "C"
+    },
+    {
+      "start": 5.34,
+      "end": 5.62,
+      "value": "B"
+    },
+    {
+      "start": 5.62,
+      "end": 6.08,
+      "value": "X"
+    },
+    {
+      "start": 6.08,
+      "end": 6.3,
+      "value": "B"
+    },
+    {
+      "start": 6.3,
+      "end": 6.57,
+      "value": "F"
+    },
+    {
+      "start": 6.57,
+      "end": 6.65,
+      "value": "E"
+    },
+    {
+      "start": 6.65,
+      "end": 6.79,
+      "value": "H"
+    },
+    {
+      "start": 6.79,
+      "end": 6.93,
+      "value": "C"
+    },
+    {
+      "start": 6.93,
+      "end": 7.28,
+      "value": "B"
+    },
+    {
+      "start": 7.28,
+      "end": 7.42,
+      "value": "C"
+    },
+    {
+      "start": 7.42,
+      "end": 7.56,
+      "value": "B"
+    },
+    {
+      "start": 7.56,
+      "end": 7.64,
+      "value": "A"
+    },
+    {
+      "start": 7.64,
+      "end": 7.8,
+      "value": "B"
+    },
+    {
+      "start": 7.8,
+      "end": 7.87,
+      "value": "F"
+    },
+    {
+      "start": 7.87,
+      "end": 8.01,
+      "value": "B"
+    },
+    {
+      "start": 8.01,
+      "end": 8.36,
+      "value": "F"
+    },
+    {
+      "start": 8.36,
+      "end": 8.43,
+      "value": "D"
+    },
+    {
+      "start": 8.43,
+      "end": 8.57,
+      "value": "A"
+    },
+    {
+      "start": 8.57,
+      "end": 9.32,
+      "value": "B"
+    },
+    {
+      "start": 9.32,
+      "end": 9.6,
+      "value": "C"
+    },
+    {
+      "start": 9.6,
+      "end": 9.95,
+      "value": "B"
+    },
+    {
+      "start": 9.95,
+      "end": 10.02,
+      "value": "C"
+    },
+    {
+      "start": 10.02,
+      "end": 10.14,
+      "value": "A"
+    },
+    {
+      "start": 10.14,
+      "end": 10.18,
+      "value": "C"
+    },
+    {
+      "start": 10.18,
+      "end": 10.26,
+      "value": "A"
+    },
+    {
+      "start": 10.26,
+      "end": 10.5,
+      "value": "C"
+    },
+    {
+      "start": 10.5,
+      "end": 10.57,
+      "value": "G"
+    },
+    {
+      "start": 10.57,
+      "end": 10.64,
+      "value": "B"
+    },
+    {
+      "start": 10.64,
+      "end": 10.72,
+      "value": "A"
+    },
+    {
+      "start": 10.72,
+      "end": 10.78,
+      "value": "B"
+    },
+    {
+      "start": 10.78,
+      "end": 11.11,
+      "value": "E"
+    },
+    {
+      "start": 11.11,
+      "end": 11.25,
+      "value": "F"
+    },
+    {
+      "start": 11.25,
+      "end": 11.56,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "The right row is the mirror image, shifted half a pitch.",
+      "start": 0.0,
+      "end": 3.32
+    },
+    {
+      "text": "That offset is the secret.",
+      "start": 4.04,
+      "end": 5.46
+    },
+    {
+      "text": "Each tooth lands exactly between two opposite teeth",
+      "start": 6.12,
+      "end": 9.06
+    },
+    {
+      "text": "and is trapped above and below.",
+      "start": 9.06,
+      "end": 10.92
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "right",
+      "start": 0.08,
+      "end": 0.26
+    },
+    {
+      "word": "row",
+      "start": 0.26,
+      "end": 0.62
+    },
+    {
+      "word": "is",
+      "start": 0.62,
+      "end": 0.9
+    },
+    {
+      "word": "the",
+      "start": 0.9,
+      "end": 1.04
+    },
+    {
+      "word": "mirror",
+      "start": 1.04,
+      "end": 1.24
+    },
+    {
+      "word": "image,",
+      "start": 1.24,
+      "end": 1.62
+    },
+    {
+      "word": "shifted",
+      "start": 2.14,
+      "end": 2.58
+    },
+    {
+      "word": "half",
+      "start": 2.58,
+      "end": 2.86
+    },
+    {
+      "word": "a",
+      "start": 2.86,
+      "end": 3.04
+    },
+    {
+      "word": "pitch.",
+      "start": 3.04,
+      "end": 3.32
+    },
+    {
+      "word": "That",
+      "start": 4.04,
+      "end": 4.14
+    },
+    {
+      "word": "offset",
+      "start": 4.14,
+      "end": 4.46
+    },
+    {
+      "word": "is",
+      "start": 4.46,
+      "end": 4.9
+    },
+    {
+      "word": "the",
+      "start": 4.9,
+      "end": 5.06
+    },
+    {
+      "word": "secret.",
+      "start": 5.06,
+      "end": 5.46
+    },
+    {
+      "word": "Each",
+      "start": 6.12,
+      "end": 6.16
+    },
+    {
+      "word": "tooth",
+      "start": 6.16,
+      "end": 6.5
+    },
+    {
+      "word": "lands",
+      "start": 6.5,
+      "end": 6.84
+    },
+    {
+      "word": "exactly",
+      "start": 6.84,
+      "end": 7.4
+    },
+    {
+      "word": "between",
+      "start": 7.4,
+      "end": 7.92
+    },
+    {
+      "word": "two",
+      "start": 7.92,
+      "end": 8.18
+    },
+    {
+      "word": "opposite",
+      "start": 8.18,
+      "end": 8.62
+    },
+    {
+      "word": "teeth",
+      "start": 8.62,
+      "end": 9.06
+    },
+    {
+      "word": "and",
+      "start": 9.06,
+      "end": 9.62
+    },
+    {
+      "word": "is",
+      "start": 9.62,
+      "end": 9.72
+    },
+    {
+      "word": "trapped",
+      "start": 9.72,
+      "end": 10.0
+    },
+    {
+      "word": "above",
+      "start": 10.0,
+      "end": 10.4
+    },
+    {
+      "word": "and",
+      "start": 10.4,
+      "end": 10.64
+    },
+    {
+      "word": "below.",
+      "start": 10.64,
+      "end": 10.92
+    }
+  ]
+}
