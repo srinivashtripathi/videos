@@ -1,0 +1,871 @@
+{
+  "video_id": "ci_mech_smoke2",
+  "scene_id": "scene_2",
+  "scene_number": 2,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/ci_mech_smoke2/scene_2.wav",
+  "start_sec": 8.262,
+  "end_sec": 18.145,
+  "duration_sec": 9.883,
+  "narration": "A zipper has two tapes, each carrying a row of metal or plastic teeth. Every tooth has a small bump on top and a matching hollow underneath.",
+  "tagged_text": "A zipper has two tapes, each carrying a row of metal or plastic teeth. Every tooth has a small bump on top and a matching hollow underneath.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "AI",
+      "start": 0.0,
+      "end": 0.03
+    },
+    {
+      "viseme": "E",
+      "start": 0.03,
+      "end": 0.075
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.075,
+      "end": 0.12
+    },
+    {
+      "viseme": "E",
+      "start": 0.12,
+      "end": 0.165
+    },
+    {
+      "viseme": "L",
+      "start": 0.165,
+      "end": 0.21
+    },
+    {
+      "viseme": "AI",
+      "start": 0.21,
+      "end": 0.55
+    },
+    {
+      "viseme": "L",
+      "start": 0.55,
+      "end": 0.623
+    },
+    {
+      "viseme": "WQ",
+      "start": 0.623,
+      "end": 0.697
+    },
+    {
+      "viseme": "O",
+      "start": 0.697,
+      "end": 0.77
+    },
+    {
+      "viseme": "L",
+      "start": 0.77,
+      "end": 0.86
+    },
+    {
+      "viseme": "AI",
+      "start": 0.86,
+      "end": 0.95
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.95,
+      "end": 1.04
+    },
+    {
+      "viseme": "E",
+      "start": 1.04,
+      "end": 1.13
+    },
+    {
+      "viseme": "E",
+      "start": 1.53,
+      "end": 1.67
+    },
+    {
+      "viseme": "L",
+      "start": 1.67,
+      "end": 1.81
+    },
+    {
+      "viseme": "AI",
+      "start": 1.81,
+      "end": 1.895
+    },
+    {
+      "viseme": "L",
+      "start": 1.895,
+      "end": 1.98
+    },
+    {
+      "viseme": "E",
+      "start": 1.98,
+      "end": 2.065
+    },
+    {
+      "viseme": "L",
+      "start": 2.065,
+      "end": 2.15
+    },
+    {
+      "viseme": "AI",
+      "start": 2.15,
+      "end": 2.45
+    },
+    {
+      "viseme": "L",
+      "start": 2.45,
+      "end": 2.55
+    },
+    {
+      "viseme": "U",
+      "start": 2.55,
+      "end": 2.65
+    },
+    {
+      "viseme": "O",
+      "start": 2.65,
+      "end": 2.78
+    },
+    {
+      "viseme": "FV",
+      "start": 2.78,
+      "end": 2.91
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.91,
+      "end": 2.978
+    },
+    {
+      "viseme": "E",
+      "start": 2.978,
+      "end": 3.046
+    },
+    {
+      "viseme": "L",
+      "start": 3.046,
+      "end": 3.114
+    },
+    {
+      "viseme": "AI",
+      "start": 3.114,
+      "end": 3.182
+    },
+    {
+      "viseme": "L",
+      "start": 3.182,
+      "end": 3.25
+    },
+    {
+      "viseme": "O",
+      "start": 3.25,
+      "end": 3.4
+    },
+    {
+      "viseme": "L",
+      "start": 3.4,
+      "end": 3.55
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.55,
+      "end": 3.622
+    },
+    {
+      "viseme": "L",
+      "start": 3.622,
+      "end": 3.694
+    },
+    {
+      "viseme": "AI",
+      "start": 3.694,
+      "end": 3.766
+    },
+    {
+      "viseme": "L",
+      "start": 3.766,
+      "end": 3.838
+    },
+    {
+      "viseme": "E",
+      "start": 3.838,
+      "end": 3.91
+    },
+    {
+      "viseme": "L",
+      "start": 3.91,
+      "end": 4.043
+    },
+    {
+      "viseme": "E",
+      "start": 4.043,
+      "end": 4.177
+    },
+    {
+      "viseme": "L",
+      "start": 4.177,
+      "end": 4.31
+    },
+    {
+      "viseme": "E",
+      "start": 5.21,
+      "end": 5.23
+    },
+    {
+      "viseme": "FV",
+      "start": 5.23,
+      "end": 5.25
+    },
+    {
+      "viseme": "E",
+      "start": 5.25,
+      "end": 5.27
+    },
+    {
+      "viseme": "L",
+      "start": 5.27,
+      "end": 5.29
+    },
+    {
+      "viseme": "E",
+      "start": 5.29,
+      "end": 5.31
+    },
+    {
+      "viseme": "L",
+      "start": 5.31,
+      "end": 5.423
+    },
+    {
+      "viseme": "U",
+      "start": 5.423,
+      "end": 5.537
+    },
+    {
+      "viseme": "L",
+      "start": 5.537,
+      "end": 5.65
+    },
+    {
+      "viseme": "AI",
+      "start": 5.65,
+      "end": 6.01
+    },
+    {
+      "viseme": "AI",
+      "start": 6.01,
+      "end": 6.13
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.13,
+      "end": 6.243
+    },
+    {
+      "viseme": "AI",
+      "start": 6.243,
+      "end": 6.357
+    },
+    {
+      "viseme": "L",
+      "start": 6.357,
+      "end": 6.47
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.47,
+      "end": 6.55
+    },
+    {
+      "viseme": "U",
+      "start": 6.55,
+      "end": 6.63
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.63,
+      "end": 6.71
+    },
+    {
+      "viseme": "O",
+      "start": 6.71,
+      "end": 6.84
+    },
+    {
+      "viseme": "L",
+      "start": 6.84,
+      "end": 6.97
+    },
+    {
+      "viseme": "L",
+      "start": 6.97,
+      "end": 7.083
+    },
+    {
+      "viseme": "O",
+      "start": 7.083,
+      "end": 7.197
+    },
+    {
+      "viseme": "MBP",
+      "start": 7.197,
+      "end": 7.31
+    },
+    {
+      "viseme": "AI",
+      "start": 7.31,
+      "end": 7.57
+    },
+    {
+      "viseme": "L",
+      "start": 7.57,
+      "end": 7.83
+    },
+    {
+      "viseme": "AI",
+      "start": 7.83,
+      "end": 7.91
+    },
+    {
+      "viseme": "MBP",
+      "start": 7.91,
+      "end": 7.982
+    },
+    {
+      "viseme": "AI",
+      "start": 7.982,
+      "end": 8.054
+    },
+    {
+      "viseme": "L",
+      "start": 8.054,
+      "end": 8.126
+    },
+    {
+      "viseme": "E",
+      "start": 8.126,
+      "end": 8.198
+    },
+    {
+      "viseme": "L",
+      "start": 8.198,
+      "end": 8.27
+    },
+    {
+      "viseme": "O",
+      "start": 8.27,
+      "end": 8.383
+    },
+    {
+      "viseme": "L",
+      "start": 8.383,
+      "end": 8.497
+    },
+    {
+      "viseme": "U",
+      "start": 8.497,
+      "end": 8.61
+    },
+    {
+      "viseme": "U",
+      "start": 8.61,
+      "end": 8.714
+    },
+    {
+      "viseme": "L",
+      "start": 8.714,
+      "end": 8.818
+    },
+    {
+      "viseme": "E",
+      "start": 8.818,
+      "end": 8.922
+    },
+    {
+      "viseme": "L",
+      "start": 8.922,
+      "end": 9.026
+    },
+    {
+      "viseme": "E",
+      "start": 9.026,
+      "end": 9.13
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.1,
+      "value": "C"
+    },
+    {
+      "start": 0.1,
+      "end": 0.22,
+      "value": "B"
+    },
+    {
+      "start": 0.22,
+      "end": 0.3,
+      "value": "A"
+    },
+    {
+      "start": 0.3,
+      "end": 0.51,
+      "value": "E"
+    },
+    {
+      "start": 0.51,
+      "end": 0.58,
+      "value": "C"
+    },
+    {
+      "start": 0.58,
+      "end": 0.65,
+      "value": "B"
+    },
+    {
+      "start": 0.65,
+      "end": 0.86,
+      "value": "F"
+    },
+    {
+      "start": 0.86,
+      "end": 0.93,
+      "value": "B"
+    },
+    {
+      "start": 0.93,
+      "end": 1.14,
+      "value": "C"
+    },
+    {
+      "start": 1.14,
+      "end": 1.33,
+      "value": "A"
+    },
+    {
+      "start": 1.33,
+      "end": 1.92,
+      "value": "B"
+    },
+    {
+      "start": 1.92,
+      "end": 2.2,
+      "value": "C"
+    },
+    {
+      "start": 2.2,
+      "end": 2.34,
+      "value": "B"
+    },
+    {
+      "start": 2.34,
+      "end": 2.55,
+      "value": "C"
+    },
+    {
+      "start": 2.55,
+      "end": 2.83,
+      "value": "E"
+    },
+    {
+      "start": 2.83,
+      "end": 2.9,
+      "value": "F"
+    },
+    {
+      "start": 2.9,
+      "end": 2.97,
+      "value": "C"
+    },
+    {
+      "start": 2.97,
+      "end": 3.04,
+      "value": "G"
+    },
+    {
+      "start": 3.04,
+      "end": 3.15,
+      "value": "A"
+    },
+    {
+      "start": 3.15,
+      "end": 3.21,
+      "value": "C"
+    },
+    {
+      "start": 3.21,
+      "end": 3.27,
+      "value": "B"
+    },
+    {
+      "start": 3.27,
+      "end": 3.34,
+      "value": "C"
+    },
+    {
+      "start": 3.34,
+      "end": 3.62,
+      "value": "E"
+    },
+    {
+      "start": 3.62,
+      "end": 3.7,
+      "value": "A"
+    },
+    {
+      "start": 3.7,
+      "end": 3.89,
+      "value": "H"
+    },
+    {
+      "start": 3.89,
+      "end": 3.96,
+      "value": "C"
+    },
+    {
+      "start": 3.96,
+      "end": 4.66,
+      "value": "B"
+    },
+    {
+      "start": 4.66,
+      "end": 5.24,
+      "value": "X"
+    },
+    {
+      "start": 5.24,
+      "end": 5.31,
+      "value": "C"
+    },
+    {
+      "start": 5.31,
+      "end": 5.37,
+      "value": "G"
+    },
+    {
+      "start": 5.37,
+      "end": 5.51,
+      "value": "B"
+    },
+    {
+      "start": 5.51,
+      "end": 5.86,
+      "value": "F"
+    },
+    {
+      "start": 5.86,
+      "end": 5.93,
+      "value": "B"
+    },
+    {
+      "start": 5.93,
+      "end": 6.07,
+      "value": "C"
+    },
+    {
+      "start": 6.07,
+      "end": 6.14,
+      "value": "B"
+    },
+    {
+      "start": 6.14,
+      "end": 6.21,
+      "value": "C"
+    },
+    {
+      "start": 6.21,
+      "end": 6.35,
+      "value": "B"
+    },
+    {
+      "start": 6.35,
+      "end": 6.43,
+      "value": "A"
+    },
+    {
+      "start": 6.43,
+      "end": 6.55,
+      "value": "E"
+    },
+    {
+      "start": 6.55,
+      "end": 6.63,
+      "value": "A"
+    },
+    {
+      "start": 6.63,
+      "end": 6.8,
+      "value": "C"
+    },
+    {
+      "start": 6.8,
+      "end": 6.88,
+      "value": "A"
+    },
+    {
+      "start": 6.88,
+      "end": 6.99,
+      "value": "E"
+    },
+    {
+      "start": 6.99,
+      "end": 7.06,
+      "value": "C"
+    },
+    {
+      "start": 7.06,
+      "end": 7.13,
+      "value": "B"
+    },
+    {
+      "start": 7.13,
+      "end": 7.27,
+      "value": "D"
+    },
+    {
+      "start": 7.27,
+      "end": 7.34,
+      "value": "C"
+    },
+    {
+      "start": 7.34,
+      "end": 7.56,
+      "value": "A"
+    },
+    {
+      "start": 7.56,
+      "end": 7.83,
+      "value": "C"
+    },
+    {
+      "start": 7.83,
+      "end": 7.97,
+      "value": "B"
+    },
+    {
+      "start": 7.97,
+      "end": 8.06,
+      "value": "A"
+    },
+    {
+      "start": 8.06,
+      "end": 8.22,
+      "value": "C"
+    },
+    {
+      "start": 8.22,
+      "end": 8.36,
+      "value": "B"
+    },
+    {
+      "start": 8.36,
+      "end": 8.43,
+      "value": "C"
+    },
+    {
+      "start": 8.43,
+      "end": 8.71,
+      "value": "D"
+    },
+    {
+      "start": 8.71,
+      "end": 8.85,
+      "value": "E"
+    },
+    {
+      "start": 8.85,
+      "end": 8.92,
+      "value": "F"
+    },
+    {
+      "start": 8.92,
+      "end": 8.99,
+      "value": "C"
+    },
+    {
+      "start": 8.99,
+      "end": 9.06,
+      "value": "B"
+    },
+    {
+      "start": 9.06,
+      "end": 9.2,
+      "value": "E"
+    },
+    {
+      "start": 9.2,
+      "end": 9.55,
+      "value": "B"
+    },
+    {
+      "start": 9.55,
+      "end": 9.88,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "A zipper has two tapes, each carrying a row of metal or plastic teeth.",
+      "start": 0.0,
+      "end": 4.36
+    },
+    {
+      "text": "Every tooth has a small bump on top and a matching hollow underneath.",
+      "start": 5.26,
+      "end": 9.18
+    }
+  ],
+  "words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "zipper",
+      "start": 0.08,
+      "end": 0.26
+    },
+    {
+      "word": "has",
+      "start": 0.26,
+      "end": 0.6
+    },
+    {
+      "word": "two",
+      "start": 0.6,
+      "end": 0.82
+    },
+    {
+      "word": "tapes,",
+      "start": 0.82,
+      "end": 1.18
+    },
+    {
+      "word": "each",
+      "start": 1.58,
+      "end": 1.86
+    },
+    {
+      "word": "carrying",
+      "start": 1.86,
+      "end": 2.2
+    },
+    {
+      "word": "a",
+      "start": 2.2,
+      "end": 2.5
+    },
+    {
+      "word": "row",
+      "start": 2.5,
+      "end": 2.7
+    },
+    {
+      "word": "of",
+      "start": 2.7,
+      "end": 2.96
+    },
+    {
+      "word": "metal",
+      "start": 2.96,
+      "end": 3.3
+    },
+    {
+      "word": "or",
+      "start": 3.3,
+      "end": 3.6
+    },
+    {
+      "word": "plastic",
+      "start": 3.6,
+      "end": 3.96
+    },
+    {
+      "word": "teeth.",
+      "start": 3.96,
+      "end": 4.36
+    },
+    {
+      "word": "Every",
+      "start": 5.26,
+      "end": 5.36
+    },
+    {
+      "word": "tooth",
+      "start": 5.36,
+      "end": 5.7
+    },
+    {
+      "word": "has",
+      "start": 5.7,
+      "end": 6.06
+    },
+    {
+      "word": "a",
+      "start": 6.06,
+      "end": 6.18
+    },
+    {
+      "word": "small",
+      "start": 6.18,
+      "end": 6.52
+    },
+    {
+      "word": "bump",
+      "start": 6.52,
+      "end": 6.76
+    },
+    {
+      "word": "on",
+      "start": 6.76,
+      "end": 7.02
+    },
+    {
+      "word": "top",
+      "start": 7.02,
+      "end": 7.36
+    },
+    {
+      "word": "and",
+      "start": 7.36,
+      "end": 7.88
+    },
+    {
+      "word": "a",
+      "start": 7.88,
+      "end": 7.96
+    },
+    {
+      "word": "matching",
+      "start": 7.96,
+      "end": 8.32
+    },
+    {
+      "word": "hollow",
+      "start": 8.32,
+      "end": 8.66
+    },
+    {
+      "word": "underneath.",
+      "start": 8.66,
+      "end": 9.18
+    }
+  ]
+}
