@@ -20,9 +20,20 @@ Configured in [`channel-config.json`](channel-config.json) (`active_niche_pack: 
 | `precision_mechanisms` | Precision Mechanisms | watch escapement, 12:1 clock gear reduction |
 | `electronic_machines` | Electronic Machines | MOSFET transistor, AC transformer, loudspeaker voice coil, camera iris & shutter |
 | `complex_systems` | Complex Machines | car differential gear, epicyclic planetary gearbox, AC & fridge vapor-compression loops |
-| `electromechanical` | Electromechanical | DC electric motor, generator, solenoid fluid valve, electromagnetic relay |
+| `electromechanical` | Electromechanical | DC electric motor, generator, solenoid fluid valve, electromagnetic relay, car horn |
+| `energy_industrial` | Energy & Industrial | 500 kV step-up grid transformer, hydroelectric dam generator, utility wind turbine |
 
-Topics come from the **verified mechanism bank** [`niches/packs/mechanism_bank.json`](niches/packs/mechanism_bank.json) (**38 mechanisms, 27 parametric rigs, 9 rotating categories**, 2 sources each). Step A rotates categories, avoids repeating the same rig back-to-back (`last_rig`), and never repeats a mechanism until the whole bank has been used (`.cache/used_mechanisms.json`).
+Topics use a **two-tier architecture** so git stays lightweight while offering **50,050 distinct machines**:
+- **Tier 1 — Curated Hero Bank ([`niches/packs/mechanism_bank.json`](niches/packs/mechanism_bank.json)):** **50 flagship hand-crafted machines** across **10 rotating categories** and **27 parametric rigs** (2 real institutional sources each, bespoke 5-beat teardowns, detailed parts). Step A runs Tier 1 first, rotating categories and avoiding back-to-back `rig` repeats (`.cache/used_mechanisms.json`).
+- **Tier 2 — 50,000-Machine Ranked Engineering Catalog ([`scripts/machine_catalog.py`](scripts/machine_catalog.py)):** Generates **50,000 uniquely named, domain-accurate, ranked machines** (`10 domains × 100 flagship families × 10 applications × 50 engineering configurations`; `11,870` rated `95+`) into `.cache/machine_catalog_50k.sqlite` (FTS5 search, **0.68 s** build time, git-ignored so zero repo bloat). Every entry maps to exact verified `part()` hooks inside the 27 live Remotion rigs and supports optional **Qwen LLM storytelling polish** when `QWEN35B_API_KEY` is set.
+
+```bash
+python3 scripts/machine_catalog.py --build
+python3 scripts/machine_catalog.py --stats
+python3 scripts/machine_catalog.py --top 15 --domain electronic_machines --min-rating 95
+python3 scripts/machine_catalog.py --search "differential" --limit 10
+node scripts/step_a_draft_verify.mjs --niche-pack mechanics_of_everything --source catalog --domain complex_systems --min-rating 94
+```
 
 ### Scene grammar — full teardown (6 + N scenes, ~95 s)
 

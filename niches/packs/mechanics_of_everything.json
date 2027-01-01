@@ -65,6 +65,11 @@
       "label": "Electromechanical & Robotics",
       "neutralityRequired": false,
       "youtubeCategoryId": "28"
+    },
+    "energy_industrial": {
+      "label": "Energy & Industrial Machines",
+      "neutralityRequired": false,
+      "youtubeCategoryId": "28"
     }
   },
   "rotation_order": [
@@ -75,6 +80,7 @@
     "complex_systems",
     "transport_mechanics",
     "electromechanical",
+    "energy_industrial",
     "tools_simple_machines",
     "precision_mechanisms"
   ],

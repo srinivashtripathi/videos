@@ -1930,7 +1930,23 @@ const MECHANISM_CATEGORY_LABELS = {
   electronic_machines: 'ELECTRONIC MACHINES',
   complex_systems: 'COMPLEX MACHINES',
   electromechanical: 'ELECTROMECHANICAL',
+  energy_industrial: 'ENERGY & INDUSTRIAL',
 };
+
+function queryCatalogPython(pyArgs) {
+  const pyBin = process.platform === 'win32' ? 'python' : 'python3';
+  const script = path.join(ROOT, 'scripts', 'machine_catalog.py');
+  try {
+    const out = execFileSync(pyBin, [script, ...pyArgs], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    return JSON.parse(out);
+  } catch (err) {
+    if (process.platform === 'win32') {
+      const out = execFileSync('python3', [script, ...pyArgs], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+      return JSON.parse(out);
+    }
+    return null;
+  }
+}
 
 async function runMechanismStepA(args, config, pack) {
   const bankRel = pack.mechanism_bank_path || 'niches/packs/mechanism_bank.json';
@@ -1959,32 +1975,66 @@ async function runMechanismStepA(args, config, pack) {
   const lastHistory = Array.isArray(usedDoc.history) && usedDoc.history.length ? usedDoc.history[usedDoc.history.length - 1] : null;
   const lastRig = String(usedDoc.last_rig || mechanisms.find((m) => m.id === lastHistory?.id)?.rig || '').trim();
 
+  const sourcePref = String(args.source || '').trim().toLowerCase();
+  const catalogId = String(args['catalog-id'] || '').trim();
+  const domainFilter = String(args.domain || args.category || '').trim();
+  const minRating = Number(args['min-rating'] || 85);
   const topicId = String(args['topic-id'] || '').trim();
   const categoryArg = String(args.category || '').trim();
   let chosen = null;
-  if (topicId) chosen = mechanisms.find((m) => m.id === topicId) || null;
+
+  // Direct fetch from the 50,000-machine ranked SQLite catalog
+  if (catalogId || sourcePref === 'catalog') {
+    if (catalogId) {
+      chosen = queryCatalogPython(['--get', catalogId]);
+    } else if (args.topic) {
+      const hits = queryCatalogPython(['--search', String(args.topic), '--limit', '1', '--min-rating', String(Math.max(65, minRating - 15))]);
+      if (Array.isArray(hits) && hits[0]?.id) {
+        chosen = queryCatalogPython(['--get', hits[0].id]);
+      }
+    }
+    if (!chosen) {
+      const qArgs = ['--next', '--exclude-json', usedPath, '--min-rating', String(minRating)];
+      if (domainFilter) qArgs.push('--domain', domainFilter);
+      chosen = queryCatalogPython(qArgs);
+    }
+  }
+
+  if (!chosen && topicId) {
+    chosen = mechanisms.find((m) => m.id === topicId) || (topicId.startsWith('cat_') ? queryCatalogPython(['--get', topicId]) : null);
+  }
   if (!chosen && args.topic) {
     const low = String(args.topic).trim().toLowerCase();
     chosen = mechanisms.find((m) => m.title.toLowerCase() === low || m.title.toLowerCase().includes(low) || m.id === low) || null;
+    if (!chosen) {
+      const hits = queryCatalogPython(['--search', String(args.topic), '--limit', '1']);
+      if (Array.isArray(hits) && hits[0]?.id) chosen = queryCatalogPython(['--get', hits[0].id]);
+    }
   }
   if (!chosen) {
     const lastIdx = rotationOrder.indexOf(String(usedDoc.last_category || ''));
     const orderedCats = categoryArg && rotationOrder.includes(categoryArg)
       ? [categoryArg, ...rotationOrder.filter((c) => c !== categoryArg)]
       : Array.from({ length: rotationOrder.length }, (_, i) => rotationOrder[(lastIdx + 1 + i) % rotationOrder.length]);
-    // Pass 1: pick an unused mechanism in the next category whose rig differs from the previous run
+    // Tier 1 Pass 1: curated hero bank unused machine with a different rig
     for (const cat of orderedCats) {
       const cand = mechanisms.find((m) => m.category === cat && !usedIds.has(m.id) && (!lastRig || m.rig !== lastRig));
       if (cand) { chosen = cand; break; }
     }
-    // Pass 2: if every remaining unused mechanism shares lastRig, still pick an unused one
+    // Tier 1 Pass 2: any unused hero bank machine
     if (!chosen) {
       for (const cat of orderedCats) {
         const cand = mechanisms.find((m) => m.category === cat && !usedIds.has(m.id));
         if (cand) { chosen = cand; break; }
       }
     }
-    // Everything used at least once: restart the cycle from the least recently used entry (avoiding immediate repeats)
+    // Tier 2: Once all curated hero machines are used, pull the next TOP-RATED unused machine from the 50,000-machine catalog!
+    if (!chosen) {
+      const qArgs = ['--next', '--exclude-json', usedPath, '--min-rating', String(minRating)];
+      if (domainFilter) qArgs.push('--domain', domainFilter);
+      chosen = queryCatalogPython(qArgs);
+    }
+    // Final safety fallback: LRU hero bank
     if (!chosen) {
       const hist = usedDoc.history || [];
       const lastUse = new Map(hist.map((h, i) => [h.id, i]));
@@ -1997,9 +2047,52 @@ async function runMechanismStepA(args, config, pack) {
       chosen = scored[0] || mechanisms[0];
     }
   }
-  if (!chosen) throw new Error(`No mechanism found in ${bankRel}`);
+  if (!chosen) throw new Error(`No mechanism found in ${bankRel} or 50k catalog`);
   if (!Array.isArray(chosen.beats) || chosen.beats.length !== grammar.length) {
     throw new Error(`Mechanism ${chosen.id} must have exactly ${grammar.length} beats`);
+  }
+
+  // Optional Qwen storytelling polish for catalog entries when QWEN35B_API_KEY is present (ZERO Claude!)
+  const qwenKey = args.offline ? '' : (process.env.QWEN35B_API_KEY || process.env.NVIDIA_API_KEY || '');
+  if (qwenKey && chosen.catalog_source === 'machine_catalog_50k') {
+    try {
+      const partNames = (chosen.parts || []).map((p) => `${p.id} (${p.label})`).join(', ');
+      const prompt = [
+        `Rewrite this engineering teardown explainer into crisp, fascinating YouTube Shorts narration as JSON {"beats": [5 strings], "part_details": {"<part_id>": "1-2 vivid accurate sentences"}}.`,
+        `Machine: ${chosen.title}. Verified principle: ${chosen.principle}. Key metric: ${chosen.stat?.value || ''} (${chosen.stat?.label || ''}).`,
+        `Exact part IDs to explain (MUST keep every ID): ${partNames}.`,
+        `Rules: Accurate real physics only, zero hype fluff, zero subscribe/follow words inside beats 1-4, short punchy sentences.`,
+      ].join('\n');
+      const resp = await fetch(`${NVIDIA_BASE}/chat/completions`, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${qwenKey}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ model: 'qwen/qwen2.5-72b-instruct', messages: [{ role: 'user', content: prompt }], temperature: 0.45 }),
+      });
+      if (resp.ok) {
+        const j = await resp.json();
+        const raw = String(j?.choices?.[0]?.message?.content || '');
+        const match = raw.match(/\{[\s\S]*\}/);
+        if (match) {
+          const parsed = JSON.parse(match[0]);
+          if (Array.isArray(parsed.beats) && parsed.beats.length === 5 && parsed.beats.every((s) => typeof s === 'string' && s.trim().length > 15)) {
+            chosen = { ...chosen, beats: parsed.beats.map((s) => s.trim()) };
+          }
+          if (parsed.part_details && typeof parsed.part_details === 'object') {
+            chosen = {
+              ...chosen,
+              parts: (chosen.parts || []).map((p) => ({
+                ...p,
+                detail: (typeof parsed.part_details[p.id] === 'string' && parsed.part_details[p.id].trim().length > 20)
+                  ? parsed.part_details[p.id].trim()
+                  : p.detail,
+              })),
+            };
+          }
+        }
+      }
+    } catch {
+      // Clean deterministic offline fallback preserved automatically
+    }
   }
 
   // Date-suffixed so a bank re-use after exhaustion never overwrites an earlier episode's renders/metadata

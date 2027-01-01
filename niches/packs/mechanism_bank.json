@@ -11,6 +11,7 @@
     "complex_systems",
     "transport_mechanics",
     "electromechanical",
+    "energy_industrial",
     "tools_simple_machines",
     "precision_mechanisms"
   ],
@@ -4150,6 +4151,1265 @@
           "scene": 1,
           "t_frac": 0.14,
           "kind": "plastic_snap"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_step_up_grid_transformer",
+      "category": "energy_industrial",
+      "rig": "transformer",
+      "mode": "step_up",
+      "palette": "cyan",
+      "title": "How Power Plants Step Voltage Up to 500,000 Volts",
+      "hook": "Power lines carry half a million volts across whole states so thin aluminum cables don't melt. A step-up transformer pulls it off silently.",
+      "beats": [
+        "Sending electricity hundreds of miles at household voltage wastes most of it as heat. Raising the voltage slashes wasted current drastically.",
+        "A grid step-up transformer pairs a low-turn primary coil with a massive high-turn secondary coil around one laminated silicon-steel core.",
+        "Alternating current sweeps magnetic flux around the closed iron loop, cutting through far more turns on the secondary side.",
+        "Because power stays nearly constant, doubling the voltage cuts the current in half—slashing resistive line heat by a factor of four.",
+        "At the edge of your city, a matching step-down substation flips the ratio backward so safe voltage enters your home."
+      ],
+      "parts": [
+        {
+          "id": "iron_core",
+          "label": "Silicon-Steel Core",
+          "detail": "Thin stacked steel laminations channel alternating magnetic flux around the rectangle while suppressing wasteful eddy currents.",
+          "fact": "99%+ efficiency"
+        },
+        {
+          "id": "primary_coil",
+          "label": "Primary Winding",
+          "detail": "Thick low-turn copper coils absorb high generator current safely and launch strong pulsing flux into the iron frame.",
+          "fact": "Fewer turns, high I"
+        },
+        {
+          "id": "magnetic_flux",
+          "label": "Flux Highway",
+          "detail": "Oscillating magnetic energy bridges from generator side to transmission side with zero electrical wire crossing the gap.",
+          "fact": "50/60 Hz reversal"
+        },
+        {
+          "id": "secondary_coil",
+          "label": "High-V Secondary",
+          "detail": "Far more insulated wire turns harvest huge induced voltage so energy travels miles down thinner overhead cables.",
+          "fact": "Up to 500+ kV"
+        },
+        {
+          "id": "terminals",
+          "label": "Grid Bushings",
+          "detail": "Oversized ceramic-insulated terminals keep half-million-volt output safely separated from the grounded steel tank.",
+          "fact": "P_loss = I² × R"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "primary_coil",
+          "iron_core",
+          "secondary_coil",
+          "magnetic_flux"
+        ],
+        "motion": [
+          {
+            "part": "secondary_coil",
+            "text": "More turns multiply V"
+          },
+          {
+            "part": "magnetic_flux",
+            "text": "Flux links both sides"
+          }
+        ],
+        "section": [
+          {
+            "part": "iron_core",
+            "text": "I²R loss drops 4×"
+          }
+        ]
+      },
+      "principle": "Stepping voltage up proportionally drops transmission current, reducing resistive line heating as the square of current (I²R).",
+      "stat": {
+        "value": "500 kV",
+        "label": "Extra-high-voltage grid line class"
+      },
+      "everywhere": [
+        "Power plants",
+        "Solar farms",
+        "Offshore wind",
+        "Substations"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/transf.html",
+        "https://openstax.org/books/university-physics-volume-2/pages/14-6-transformers"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_hydro_grid_generator",
+      "category": "energy_industrial",
+      "rig": "electric_motor",
+      "mode": "generator",
+      "palette": "mint",
+      "title": "How a Hydroelectric Dam Turns Falling Water Into Grid Power",
+      "hook": "Gravity pulls river water down concrete tunnels, and megawatts pour out the top of the dam. Watch the generator core do the swap.",
+      "beats": [
+        "Every dam is simply a towering gravity battery turning trapped water height into clean spinning electricity.",
+        "Inside the powerhouse, a massive shaft couples spinning rotor coils surrounded by stationary magnetic poles, commutator pickups, and output brushes.",
+        "Falling water blasts turbine blades below, driving the heavy vertical shaft around smoothly against magnetic resistance.",
+        "Faraday's law converts every degree of forced rotation into steady electrical voltage pushed straight toward regional transformers.",
+        "Unlike fossil boilers, a hydro unit can ramp from idle to full city-powering output in under two minutes."
+      ],
+      "parts": [
+        {
+          "id": "stator_magnets",
+          "label": "Stator Poles",
+          "detail": "Stationary magnetic pole shoes ring the giant pit, holding steady intense flux across a razor-tight circular air gap.",
+          "fact": "Multi-pole ring"
+        },
+        {
+          "id": "rotor_coil",
+          "label": "Spinning Rotor",
+          "detail": "Tons of copper windings spin inside the ring; changing magnetic flux continuously drives electric charge down the busbars.",
+          "fact": "Hundreds of MW"
+        },
+        {
+          "id": "commutator",
+          "label": "Collector Ring",
+          "detail": "Rotating copper slip/commutator contacts extract electrical energy smoothly off the moving rotor frame.",
+          "fact": "Steady pickup"
+        },
+        {
+          "id": "brushes",
+          "label": "Output Brushes",
+          "detail": "Low-wear carbon brush banks bridge electricity from the spinning turbine straight into massive copper substation bars.",
+          "fact": "Zero-spark contact"
+        },
+        {
+          "id": "drive_shaft",
+          "label": "Turbine Shaft",
+          "detail": "A forged steel column carries colossal falling-water torque straight up from the submerged runner blades.",
+          "fact": "~90% water→wire"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "drive_shaft",
+          "rotor_coil",
+          "stator_magnets",
+          "brushes"
+        ],
+        "motion": [
+          {
+            "part": "rotor_coil",
+            "text": "Water spin makes volts"
+          },
+          {
+            "part": "brushes",
+            "text": "Feeds the power grid"
+          }
+        ],
+        "section": [
+          {
+            "part": "stator_magnets",
+            "text": "~90% efficient"
+          }
+        ]
+      },
+      "principle": "Hydroelectric turbines convert gravitational potential energy (mgh) directly into rotational work and induced electric power.",
+      "stat": {
+        "value": "90%",
+        "label": "Typical hydro turbine-to-wire efficiency"
+      },
+      "everywhere": [
+        "Hoover Dam",
+        "Three Gorges",
+        "Pumped storage",
+        "Alpine stations"
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law",
+        "https://www.energy.gov/eere/water/how-hydropower-works"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_diesel_compression_engine",
+      "category": "machines_engines",
+      "rig": "four_stroke",
+      "mode": "default",
+      "palette": "amber",
+      "title": "How a Diesel Engine Ignites Fuel Without Any Spark Plug",
+      "hook": "Open a heavy truck engine and you won't find spark plugs anywhere. Pure squeezed air lights every single explosion.",
+      "beats": [
+        "Petrol engines need a sharp electric spark to start burning. Diesel engines just squeeze plain air until it glows fiercely hot.",
+        "Inside sit a heavy piston, steel connecting rod, crankshaft, intake and exhaust valves, and a high-pressure fuel injector where the spark plug normally sits.",
+        "On the compression stroke, the piston packs pure air into an eighteenth of its starting volume—driving temperature past 500 degrees Celsius.",
+        "At the exact top of the stroke, a microscopic spray of diesel enters that scorching air and self-ignites instantaneously.",
+        "That high compression ratio extracts more push from every drop of fuel, which is why ships, trains, and heavy trucks run on diesel."
+      ],
+      "parts": [
+        {
+          "id": "piston",
+          "label": "Heavy Piston",
+          "detail": "Reinforced aluminum-steel pistons survive far higher cylinder pressures than petrol counterparts while sealing tight with triple rings.",
+          "fact": "18:1 compression"
+        },
+        {
+          "id": "conrod",
+          "label": "Forged Conrod",
+          "detail": "Thick H-beam steel rods carry massive downward combustion thrusts cleanly into the spinning crank throw below.",
+          "fact": "High torque load"
+        },
+        {
+          "id": "crank",
+          "label": "Crankshaft",
+          "detail": "Heavy counterweights smooth out fierce diesel firing pulses into steady hauling rotation for heavy drivetrains.",
+          "fact": "Low-RPM torque"
+        },
+        {
+          "id": "intake_valve",
+          "label": "Air Intake Valve",
+          "detail": "Unlike petrol engines, only pure oxygen-rich air passes through here—no premixed fuel enters before compression.",
+          "fact": "Air only"
+        },
+        {
+          "id": "exhaust_valve",
+          "label": "Exhaust Valve",
+          "detail": "Opens crisply after expansion to sweep spent gases out—often straight into a spinning turbocharger.",
+          "fact": "Clean purge"
+        },
+        {
+          "id": "spark",
+          "label": "Fuel Injector",
+          "detail": "Where a spark plug sits in a petrol engine, this nozzle sprays atomized diesel at up to 2,000 bar straight into superheated air.",
+          "fact": "2,000 bar mist"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "piston",
+          "spark",
+          "conrod",
+          "crank"
+        ],
+        "motion": [
+          {
+            "part": "piston",
+            "text": "Squeezes air past 500°C"
+          },
+          {
+            "part": "spark",
+            "text": "Fuel auto-ignites"
+          }
+        ],
+        "section": [
+          {
+            "part": "piston",
+            "text": "18:1 ratio, no spark"
+          }
+        ]
+      },
+      "principle": "Near-adiabatic compression raises air temperature above diesel's auto-ignition point, eliminating spark ignition entirely.",
+      "stat": {
+        "value": "18:1",
+        "label": "Typical diesel compression ratio"
+      },
+      "everywhere": [
+        "Freight trucks",
+        "Locomotives",
+        "Cargo ships",
+        "Backup generators"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/diesel.html",
+        "https://www.britannica.com/technology/diesel-engine"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.42,
+          "kind": "clang"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_turbocharger_exhaust_boost",
+      "category": "machines_engines",
+      "rig": "turbine",
+      "mode": "jet",
+      "palette": "rose",
+      "title": "How a Turbocharger Recycles Hot Exhaust Into Free Horsepower",
+      "hook": "Roughly a third of a car engine's energy blows straight out the tailpipe. A turbocharger catches that wind and turns it into boost.",
+      "beats": [
+        "An engine can only burn as much fuel as the oxygen it breathes in. Cramming more air into each cylinder unlocks huge power from a tiny block.",
+        "A turbocharger connects exhaust-driven turbine blades, a precision center hub, a speed coupling, an intake compressor stage, and a high-temp bearing housing.",
+        "Spent exhaust jets blast the hot turbine wheel past 150,000 RPM—dragging the intake wheel on the exact same shaft right along with it.",
+        "That intake wheel packs dense fresh air straight back into the engine cylinders, producing more bang per stroke without adding extra cylinders.",
+        "The result is a small economical highway engine that wakes up with giant-engine thrust the second you press the gas."
+      ],
+      "parts": [
+        {
+          "id": "blades",
+          "label": "Turbine Blades",
+          "detail": "Heat-resistant nickel-alloy blades harvest fast exhaust pulses leaving the cylinders and convert waste flow into ferocious spin.",
+          "fact": "Up to 900°C gas"
+        },
+        {
+          "id": "hub",
+          "label": "Center Shaft Hub",
+          "detail": "One balanced steel axle links the scorching exhaust wheel directly to the cool intake compressor millimeters away.",
+          "fact": "150,000+ RPM"
+        },
+        {
+          "id": "gearbox",
+          "label": "Oil Bearing Pack",
+          "detail": "Floating bronze bearings ride on a pressurized film of engine oil so metal never rubs dry at extreme spinning speeds.",
+          "fact": "Hydrodynamic oil film"
+        },
+        {
+          "id": "generator",
+          "label": "Compressor Wheel",
+          "detail": "Sucks ambient air in and flings it outward through a spiral housing, packing extra oxygen into every cylinder intake.",
+          "fact": "1–2+ bar boost"
+        },
+        {
+          "id": "yaw",
+          "label": "Wastegate Collar",
+          "detail": "Vents excess exhaust once target boost hits, stopping over-pressurization from tearing engine pistons apart.",
+          "fact": "Protects boost ceiling"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "blades",
+          "hub",
+          "gearbox",
+          "generator"
+        ],
+        "motion": [
+          {
+            "part": "blades",
+            "text": "Exhaust spins hub"
+          },
+          {
+            "part": "generator",
+            "text": "Packs dense air"
+          }
+        ],
+        "section": [
+          {
+            "part": "hub",
+            "text": "150,000+ RPM"
+          }
+        ]
+      },
+      "principle": "Coupling an exhaust gas turbine directly to an intake compressor recycles waste exhaust energy to increase air density per stroke.",
+      "stat": {
+        "value": "150k RPM",
+        "label": "Typical peak turbo shaft speed"
+      },
+      "everywhere": [
+        "Turbo cars",
+        "Semi trucks",
+        "Diesel ships",
+        "Propeller aircraft"
+      ],
+      "sources": [
+        "https://www.britannica.com/technology/turbocharger",
+        "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-jet-engine/"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "pop"
+        }
+      ]
+    },
+    {
+      "id": "mech_abs_anti_lock_brakes",
+      "category": "transport_mechanics",
+      "rig": "hydraulic",
+      "mode": "brakes",
+      "palette": "rose",
+      "title": "How ABS Brakes Stop Skidding by Pulsing Fluid 15 Times a Second",
+      "hook": "Slam a car brake on wet asphalt and locking the wheels actually makes stopping slower. ABS prevents lockup faster than any human foot.",
+      "beats": [
+        "A sliding locked tire has far less grip than a rolling tire right at the edge of slipping. You also lose all steering control.",
+        "An anti-lock hydraulic brake adds electronic valves around the master piston, wheel caliper slave ram, brake fluid circuit, check valve, and pedal lever.",
+        "Wheel-speed sensors watch for a tire suddenly halting while the car still flies forward—signaling imminent lockup.",
+        "Instantly, hydraulic solenoids dump a pinch of pressure, let the tire roll back up to grip, and re-clamp—repeating up to fifteen times per second.",
+        "That buzzing shudder beneath your brake pedal is ABS holding every wheel at peak rubber-on-road braking traction while keeping steering alive."
+      ],
+      "parts": [
+        {
+          "id": "small_piston",
+          "label": "Master Cylinder",
+          "detail": "Your foot force drives this compact hydraulic piston, sending high pressure down rigid steel brake lines simultaneously.",
+          "fact": "Converts pedal push"
+        },
+        {
+          "id": "large_piston",
+          "label": "Caliper Piston",
+          "detail": "A wider piston inside each wheel caliper multiplies line pressure into huge clamping grip across the steel brake disc.",
+          "fact": "Up to 120 bar"
+        },
+        {
+          "id": "oil",
+          "label": "Brake Fluid",
+          "detail": "High-boiling-point incompressible glycol fluid carries pressure instantaneously without spongy air compression.",
+          "fact": "Dry BP > 230°C"
+        },
+        {
+          "id": "check_valve",
+          "label": "ABS Pulse Valve",
+          "detail": "Rapidly releases and re-applies fluid pressure up to 15 times each second whenever a wheel sensor detects lockup.",
+          "fact": "15 pulses/second"
+        },
+        {
+          "id": "handle",
+          "label": "Brake Pedal",
+          "detail": "Gives mechanical leverage into the booster—and pulses physically underfoot when ABS kicks into emergency save mode.",
+          "fact": "Keeps steering live"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "small_piston",
+          "oil",
+          "check_valve",
+          "large_piston"
+        ],
+        "motion": [
+          {
+            "part": "check_valve",
+            "text": "Pulses 15× per sec"
+          },
+          {
+            "part": "large_piston",
+            "text": "Prevents tire lockup"
+          }
+        ],
+        "section": [
+          {
+            "part": "oil",
+            "text": "Static grip > skid"
+          }
+        ]
+      },
+      "principle": "Modulating hydraulic caliper pressure keeps tires in peak static rolling friction instead of sliding kinetic skidding.",
+      "stat": {
+        "value": "15× / s",
+        "label": "Typical emergency ABS modulation rate"
+      },
+      "everywhere": [
+        "Cars & SUVs",
+        "Motorcycles",
+        "Airliner gear",
+        "Commercial buses"
+      ],
+      "sources": [
+        "https://www.britannica.com/technology/antilock-braking-system",
+        "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.35,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.65,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "clang"
+        }
+      ]
+    },
+    {
+      "id": "mech_electric_car_regen_motor",
+      "category": "transport_mechanics",
+      "rig": "electric_motor",
+      "mode": "generator",
+      "palette": "mint",
+      "title": "How an Electric Car Charges Its Own Battery When You Slow Down",
+      "hook": "Every time you lift off the pedal in an EV, the car brakes smoothly without even touching pads—pouring motion straight back into the battery.",
+      "beats": [
+        "Normal disc brakes throw a moving car's kinetic energy away as hot glowing air. Electric cars catch most of it instead.",
+        "Inside the drive unit sit permanent stator magnets, copper rotor coils, switching collector hardware, current pickups, and the wheel axle shaft.",
+        "When you lift off, the inverter stops pushing electricity in and switches the motor cleanly into generator mode.",
+        "Now wheel momentum forces the rotor through magnetic flux, creating opposing drag that slows the car while sending charging current backward to the battery.",
+        "In stop-and-go city traffic, regenerative braking can stretch driving range substantially while keeping brake pads nearly brand new."
+      ],
+      "parts": [
+        {
+          "id": "stator_magnets",
+          "label": "Field Magnets",
+          "detail": "High-strength permanent magnets surround the spinning rotor so resistance torque ramps up instantaneously on lift-off.",
+          "fact": "Strong flux coupling"
+        },
+        {
+          "id": "rotor_coil",
+          "label": "Rotor Windings",
+          "detail": "Driven backward by the car's own coasting momentum, these coils convert forward speed directly into opposing EMF voltage.",
+          "fact": "Kinetic → electric"
+        },
+        {
+          "id": "commutator",
+          "label": "Phase Switch",
+          "detail": "Routes generated current cleanly in the charging direction instead of fighting the battery pack.",
+          "fact": "Bidirectional flow"
+        },
+        {
+          "id": "brushes",
+          "label": "Power Bus Leads",
+          "detail": "Carry recovered charging current back into the battery management pack at dozens or hundreds of kilowatts.",
+          "fact": "Up to 70% recovered"
+        },
+        {
+          "id": "drive_shaft",
+          "label": "Wheel Half-Shaft",
+          "detail": "Transfers smooth drag torque to the tires—meaning single-pedal city driving barely touches friction pads.",
+          "fact": "Saves brake pads"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "drive_shaft",
+          "rotor_coil",
+          "stator_magnets",
+          "brushes"
+        ],
+        "motion": [
+          {
+            "part": "rotor_coil",
+            "text": "Drag slows the car"
+          },
+          {
+            "part": "brushes",
+            "text": "Recharges battery"
+          }
+        ],
+        "section": [
+          {
+            "part": "stator_magnets",
+            "text": "Up to 70% recovered"
+          }
+        ]
+      },
+      "principle": "Back-EMF generation reverses an electric motor into a brake, transforming vehicle kinetic energy back into stored battery charge.",
+      "stat": {
+        "value": "70%",
+        "label": "Peak kinetic energy recovery"
+      },
+      "everywhere": [
+        "Electric cars",
+        "Hybrid taxis",
+        "Electric trains",
+        "E-bikes"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/electric/farlaw.html",
+        "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_car_horn_electromagnet",
+      "category": "electromechanical",
+      "rig": "solenoid_valve",
+      "mode": "relay",
+      "palette": "amber",
+      "title": "How a Car Horn Buzzes 400 Times a Second With One Coil",
+      "hook": "Hold your horn button and pure steady battery DC somehow creates a deafening musical buzz. The trick is a switch that turns itself off.",
+      "beats": [
+        "A car battery outputs flat direct current with zero oscillation. Yet pressing the horn launches a piercing vibrating wave.",
+        "Hidden inside the shell sit a stiff metal housing, a copper electromagnet coil, a flexing steel armature, a return spring, and breaking contact points.",
+        "Press the button and the coil pulls the armature inward, flexing a diaphragm—which instantly opens its own contact switch and kills the magnet.",
+        "The spring snaps it right back, closing the contacts again—and this self-breaking loop repeats around four hundred times every second.",
+        "Add a spiral megaphone horn shell and that tiny vibrating disc projects a warning louder than traffic across an entire intersection."
+      ],
+      "parts": [
+        {
+          "id": "housing",
+          "label": "Horn Shell",
+          "detail": "An acoustic tuned housing channels rapid metal plate vibrations into a concentrated directional warning blast.",
+          "fact": "105–115 dB loud"
+        },
+        {
+          "id": "coil",
+          "label": "Electromagnet Coil",
+          "detail": "Energizes instantly on button press to yank the metal diaphragm assembly inward with crisp pulling force.",
+          "fact": "12 V DC trigger"
+        },
+        {
+          "id": "plunger",
+          "label": "Diaphragm Core",
+          "detail": "Attached directly to the vibrating disc, its repeated in-and-out motion pumps sharp rhythmic air waves.",
+          "fact": "400+ bends/sec"
+        },
+        {
+          "id": "return_spring",
+          "label": "Spring Steel Disc",
+          "detail": "Bends inward on pull and snaps back violently the instant current cuts, setting the horn's exact pitch frequency.",
+          "fact": "Sets pitch note"
+        },
+        {
+          "id": "valve_seat",
+          "label": "Breaker Contacts",
+          "detail": "Mechanically open each time the coil pulls tight—turning steady DC into a self-pulsing buzzer automatically.",
+          "fact": "Self-interrupting"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "coil",
+          "plunger",
+          "valve_seat",
+          "return_spring"
+        ],
+        "motion": [
+          {
+            "part": "valve_seat",
+            "text": "Opens its own circuit"
+          },
+          {
+            "part": "return_spring",
+            "text": "Snaps back at 400 Hz"
+          }
+        ],
+        "section": [
+          {
+            "part": "housing",
+            "text": "110 dB warning cone"
+          }
+        ]
+      },
+      "principle": "A self-interrupting electromechanical feedback loop converts steady DC power into continuous resonant acoustic vibration.",
+      "stat": {
+        "value": "400 Hz",
+        "label": "Classic dual-tone horn buzz"
+      },
+      "everywhere": [
+        "Cars & trucks",
+        "School bells",
+        "Electric buzzers",
+        "Doorbells"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/magnetic/solenoid.html",
+        "https://www.britannica.com/technology/relay-electricity"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.12,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "plastic_snap"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "clang"
+        }
+      ]
+    },
+    {
+      "id": "mech_torque_wrench_ratchet",
+      "category": "tools_simple_machines",
+      "rig": "ratchet",
+      "mode": "wrench",
+      "palette": "cyan",
+      "title": "How a Click-Type Torque Wrench Stops You From Snapping Bolts",
+      "hook": "Over-tighten a wheel lug and you shear the stud. Under-tighten it and the wheel wobbles. One calibrated spring click nails exact torque.",
+      "beats": [
+        "Guessing tightness with muscle alone fails badly on engines and wheels. A torque wrench measures twist directly inside the handle.",
+        "It combines a toothed ratchet head, a locking pawl, a calibrated compression spring, a lever handle, and a direction selector.",
+        "As you pull the handle, the pawl turns the fastener while the internal pivot bar pushes steadily against the dialed spring tension.",
+        "The exact instant bolt resistance exceeds the spring setting, the pivot kicks free against the inner wall with a loud crisp metallic click.",
+        "That unmistakable snap warns your hand to stop immediately—hitting factory tightness within roughly three percent every single time."
+      ],
+      "parts": [
+        {
+          "id": "gear",
+          "label": "Ratchet Gear",
+          "detail": "Fine machined teeth let you tighten fasteners cleanly inside cramped engine bays using short back-and-forth swings.",
+          "fact": "72-tooth head"
+        },
+        {
+          "id": "pawl",
+          "label": "Locking Pawl",
+          "detail": "Engages teeth firmly on the drive stroke and slips effortlessly across sloped backs while repositioning.",
+          "fact": "One-way bite"
+        },
+        {
+          "id": "spring",
+          "label": "Calibrated Spring",
+          "detail": "Turning the handle knob compresses this coil precisely so you dial the exact Newton-meter release threshold.",
+          "fact": "±3% accuracy"
+        },
+        {
+          "id": "handle",
+          "label": "Lever Handle",
+          "detail": "Longer length multiplies hand force cleanly—meaning torque depends on pull distance from the socket center.",
+          "fact": "Torque = F × r"
+        },
+        {
+          "id": "selector",
+          "label": "Reverse Switch",
+          "detail": "Flips which edge of the pawl bites the teeth so the same wrench safely checks both clockwise and reverse threads.",
+          "fact": "CW / CCW toggle"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "gear",
+          "pawl",
+          "spring",
+          "handle"
+        ],
+        "motion": [
+          {
+            "part": "spring",
+            "text": "Calibrated snap load"
+          },
+          {
+            "part": "pawl",
+            "text": "Clicks at target N·m"
+          }
+        ],
+        "section": [
+          {
+            "part": "handle",
+            "text": "±3% tightness"
+          }
+        ]
+      },
+      "principle": "When applied lever torque overcomes a calibrated spring preload, a pivot snaps sideways to produce an unmistakable tactile click.",
+      "stat": {
+        "value": "±3%",
+        "label": "Typical factory torque calibration"
+      },
+      "everywhere": [
+        "Wheel lug nuts",
+        "Engine heads",
+        "Bicycle stems",
+        "Jet fasteners"
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+        "https://www.britannica.com/technology/wrench"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "pop"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.5,
+          "kind": "plastic_snap"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "clang"
+        }
+      ]
+    },
+    {
+      "id": "mech_compound_bow_cam",
+      "category": "tools_simple_machines",
+      "rig": "cam_follower",
+      "mode": "valve",
+      "palette": "rose",
+      "title": "How a Compound Bow Cam Makes Full Draw Feel 80% Lighter",
+      "hook": "Pull a wooden bow back and it gets harder every inch. Pull a compound bow past the hump and suddenly it feels feather-light.",
+      "beats": [
+        "Traditional bows punish your arms most right when you're trying to aim steady. Compound bows flip that curve upside down using eccentric cams.",
+        "Key pieces include an off-center shaped cam wheel, a cable follower, linked limbs, a tensioning string spring, and the axle shaft.",
+        "Early in the pull, the string rides far from the axle so you work hard flexing the stiff limbs and storing huge elastic energy.",
+        "Past the breakover point, the oval cam spins its narrow side toward the draw cable—giving your fingers huge leverage and massive let-off.",
+        "You hold barely a fraction of the peak weight steady while aiming, yet the arrow still explodes off the string with full stored energy."
+      ],
+      "parts": [
+        {
+          "id": "cam",
+          "label": "Eccentric Cam",
+          "detail": "An intentionally lopsided pulley wheel changes leverage continuously as it rotates—easy at full draw, fierce on release.",
+          "fact": "80% let-off"
+        },
+        {
+          "id": "follower",
+          "label": "Cable Follower",
+          "detail": "Tracks the contoured cam groove cleanly so power transfers smoothly into the flexed limbs without derailing.",
+          "fact": "Variable lever arm"
+        },
+        {
+          "id": "valve",
+          "label": "Limb Anchor",
+          "detail": "Bends under rising cable tension to pack enormous elastic potential energy inside sleek composite limbs.",
+          "fact": "Stores ~100+ J"
+        },
+        {
+          "id": "spring",
+          "label": "Composite Limbs",
+          "detail": "Act like stiff high-efficiency springs returning stored energy into arrow speed faster than bent wood.",
+          "fact": "300+ fps arrow"
+        },
+        {
+          "id": "shaft",
+          "label": "Cam Axle",
+          "detail": "Hardened steel pin supports asymmetric pulling loads while rotating smoothly on sealed miniature bearings.",
+          "fact": "Low-friction pivot"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "cam",
+          "follower",
+          "spring",
+          "shaft"
+        ],
+        "motion": [
+          {
+            "part": "cam",
+            "text": "Radius drops at full draw"
+          },
+          {
+            "part": "spring",
+            "text": "Energy stays stored"
+          }
+        ],
+        "section": [
+          {
+            "part": "cam",
+            "text": "Up to 80% let-off"
+          }
+        ]
+      },
+      "principle": "An eccentric cam varies mechanical advantage over rotation angle so peak limb storage requires minimal holding force at full draw.",
+      "stat": {
+        "value": "80%",
+        "label": "Typical draw-weight let-off"
+      },
+      "everywhere": [
+        "Compound bows",
+        "Exercise machines",
+        "Window balancers",
+        "Robot joints"
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+        "https://www.britannica.com/technology/cam"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.45,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_helicopter_swashplate_rotor",
+      "category": "complex_systems",
+      "rig": "planetary_gear",
+      "mode": "default",
+      "palette": "cyan",
+      "title": "How a Helicopter Main Gearbox Drops 20,000 RPM to Safe Rotor Lift",
+      "hook": "Jet turbines spin way too fast for giant helicopter blades. A compact planetary hub handles the brutal speed drop straight inside the mast.",
+      "beats": [
+        "Spin a forty-foot rotor blade at turbine speed and the blade tips would smash right past the speed of sound.",
+        "Helicopter main gearboxes pack an internal outer ring gear, a screaming central sun gear, multi-load planet gears, a carrier frame, and the massive rotor mast.",
+        "The screaming turbine feeds high-speed, low-torque rotation straight into the tiny center sun gear.",
+        "Surrounding planet gears share that titanic reduction load symmetrically across multiple teeth sets at once, dropping speed drastically while multiplying lifting torque.",
+        "Because the output mast aligns inline on the exact same vertical centerline, the compact cabin stays sleek above a monstrous power plant."
+      ],
+      "parts": [
+        {
+          "id": "ring_gear",
+          "label": "Fixed Ring Gear",
+          "detail": "Bolted solidly to the aluminum gearbox housing, its internal rim anchors every orbiting planet inside a rigid circle.",
+          "fact": "Static torque anchor"
+        },
+        {
+          "id": "sun_gear",
+          "label": "Turbine Sun Gear",
+          "detail": "Receives blazing turbine speed on the center shaft and splits power evenly outward to every planet around it.",
+          "fact": "20,000 RPM input"
+        },
+        {
+          "id": "planet_gears",
+          "label": "Load-Sharing Planets",
+          "detail": "Multiple meshing planets spread crushing rotor stresses across far more teeth than any single side-by-side gear pair.",
+          "fact": "Zero radial bend"
+        },
+        {
+          "id": "carrier_arm",
+          "label": "Rotor Carrier",
+          "detail": "Gathers the planets' calm slow orbit around the ring and turns it straight into colossal lifting shaft torque.",
+          "fact": "~250–400 RPM out"
+        },
+        {
+          "id": "output_shaft",
+          "label": "Main Rotor Mast",
+          "detail": "The vertical steel pillar rising above the cabin carries the entire weight of the helicopter hanging from its spinning blades.",
+          "fact": "60:1+ reduction"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "sun_gear",
+          "planet_gears",
+          "ring_gear",
+          "output_shaft"
+        ],
+        "motion": [
+          {
+            "part": "sun_gear",
+            "text": "Fast turbine input"
+          },
+          {
+            "part": "output_shaft",
+            "text": "Slow huge lift torque"
+          }
+        ],
+        "section": [
+          {
+            "part": "planet_gears",
+            "text": "60:1 compact drop"
+          }
+        ]
+      },
+      "principle": "Epicyclic load sharing converts ultra-high turbine RPM into calm high-torque main rotor rotation coaxially along one mast.",
+      "stat": {
+        "value": "60:1",
+        "label": "Typical turbine-to-rotor reduction"
+      },
+      "everywhere": [
+        "Rescue choppers",
+        "Cargo rotors",
+        "Wind nacelles",
+        "Tank drives"
+      ],
+      "sources": [
+        "https://www.britannica.com/technology/epicyclic-gear-system",
+        "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-helicopter/"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "pop"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_subwoofer_bass_driver",
+      "category": "electronic_machines",
+      "rig": "speaker_coil",
+      "mode": "speaker",
+      "palette": "amber",
+      "title": "How a Subwoofer Turns Low Voltage Into Chest-Thumping Bass",
+      "hook": "Low bass notes aren't just heard—you feel them rattle your ribs. Moving that much slow air demands huge magnet travel.",
+      "beats": [
+        "High treble barely trembles the air. Deep 40-Hertz bass requires shoving massive slabs of room air forward and backward dozens of times each second.",
+        "A subwoofer supersizes five classic parts: a heavy ring magnet, a long-throw voice coil, a wide spider damper, a stiff deep cone, and pulsing pressure waves.",
+        "Low-frequency current surges through the thick copper coil, driving long smooth strokes straight inside the magnetic slot.",
+        "A wide stiff cone acts like a giant air piston—converting long millimeter excursions into booming long-wavelength room pressure.",
+        "Put it inside a tuned ported box and the enclosure recycles rear cone motion to double deep bass output effortlessly."
+      ],
+      "parts": [
+        {
+          "id": "permanent_magnet",
+          "label": "Heavy Ring Magnet",
+          "detail": "Massive ferrite or neodymium stacks lock intense flux across a deep slot so the voice coil stays powered throughout long throws.",
+          "fact": "High motor force"
+        },
+        {
+          "id": "voice_coil",
+          "label": "Long-Throw Coil",
+          "detail": "Multi-layer heat-tolerant wire windings survive heavy bass amplifier current surging smoothly back and forth.",
+          "fact": "10–30 mm stroke"
+        },
+        {
+          "id": "spider_damper",
+          "label": "Wide Spider",
+          "detail": "Deep concentric pleats keep the giant moving coil perfectly centered without bottoming out against the steel backplate.",
+          "fact": "Linear centering"
+        },
+        {
+          "id": "paper_cone",
+          "label": "Rigid Bass Cone",
+          "detail": "Reinforced paper or composite avoids flexing like a floppy drum so the whole wide surface pushes air cleanly as one piston.",
+          "fact": "10–18 inch width"
+        },
+        {
+          "id": "sound_waves",
+          "label": "Long Bass Waves",
+          "detail": "A 40 Hz pressure ripple stretches over eight meters long—passing straight through thin drywall and rattling chests.",
+          "fact": "8.5 m wavelength"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "permanent_magnet",
+          "voice_coil",
+          "paper_cone",
+          "sound_waves"
+        ],
+        "motion": [
+          {
+            "part": "voice_coil",
+            "text": "Long bass excursion"
+          },
+          {
+            "part": "sound_waves",
+            "text": "8.5 m pressure waves"
+          }
+        ],
+        "section": [
+          {
+            "part": "paper_cone",
+            "text": "Rigid piston cone"
+          }
+        ]
+      },
+      "principle": "Large rigid diaphragm area combined with long voice-coil excursion displaces huge air volumes for low-frequency acoustic power.",
+      "stat": {
+        "value": "8.5 m",
+        "label": "Wavelength of a 40 Hz bass note"
+      },
+      "everywhere": [
+        "Home theaters",
+        "Concert stacks",
+        "Studio monitors",
+        "Car audio"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/Audio/spk.html",
+        "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
+        },
+        {
+          "scene": 3,
+          "t_frac": 0.4,
+          "kind": "bonk"
+        },
+        {
+          "scene": 5,
+          "t_frac": 0.25,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "mech_heat_pump_winter_mode",
+      "category": "complex_systems",
+      "rig": "refrigeration_loop",
+      "mode": "ac",
+      "palette": "rose",
+      "title": "How a Heat Pump Pulls Warmth Out of Freezing Winter Air",
+      "hook": "Even minus-ten winter air still holds plenty of heat energy. A heat pump steals it outdoors and delivers up to three times the heat per watt.",
+      "beats": [
+        "Zero degrees Celsius feels freezing to skin—yet it's still 273 degrees above absolute zero, packed with molecular heat energy.",
+        "A heat pump simply runs a reversible vapor-compression loop: compressor, condenser, expansion valve, evaporator, and super-low-boiling refrigerant.",
+        "Even outdoors in icy wind, ultra-cold refrigerant boils inside the exterior coil, soaking warmth straight out of winter air.",
+        "Then the compressor squeezes that vapor blazing hot—far warmer than your living room—so indoor coils release cozy heat everywhere.",
+        "Because it moves existing heat instead of burning fuel or creating warmth directly, efficiency beats electric space heaters roughly three to one."
+      ],
+      "parts": [
+        {
+          "id": "compressor",
+          "label": "Inverter Compressor",
+          "detail": "Variable-speed pumping raises the captured outdoor vapor above indoor room temperature even on brutal winter nights.",
+          "fact": "COP ≈ 3–4"
+        },
+        {
+          "id": "condenser",
+          "label": "Indoor Heat Coil",
+          "detail": "Warm pressurized vapor condenses back into liquid indoors, releasing huge latent warmth straight into home airflow.",
+          "fact": "Delivers 3× heat"
+        },
+        {
+          "id": "expansion_valve",
+          "label": "Electronic Valve",
+          "detail": "Throttles liquid pressure way down so refrigerant drops colder than the freezing winter breeze outside.",
+          "fact": "Drops below -25°C"
+        },
+        {
+          "id": "evaporator",
+          "label": "Outdoor Coil",
+          "detail": "Even below freezing, heat naturally flows from winter air into even colder boiling refrigerant inside these wide fins.",
+          "fact": "Harvests cold air"
+        },
+        {
+          "id": "refrigerant",
+          "label": "Low-Boiling Fluid",
+          "detail": "Engineered fluid evaporates effortlessly well below freezing, turning a sealed loop into a year-round heating and cooling machine.",
+          "fact": "Reversible loop"
+        }
+      ],
+      "callouts": {
+        "parts": [
+          "compressor",
+          "condenser",
+          "expansion_valve",
+          "evaporator"
+        ],
+        "motion": [
+          {
+            "part": "evaporator",
+            "text": "Steals heat at -10°C"
+          },
+          {
+            "part": "condenser",
+            "text": "Heats room 3× per W"
+          }
+        ],
+        "section": [
+          {
+            "part": "compressor",
+            "text": "273 K still holds heat"
+          }
+        ]
+      },
+      "principle": "Refrigerants boiling below ambient winter temperature absorb outdoor thermal energy, which compression elevates to warm indoor spaces.",
+      "stat": {
+        "value": "300%+",
+        "label": "Effective heating efficiency vs heaters"
+      },
+      "everywhere": [
+        "Home heat pumps",
+        "EV cabins",
+        "Pool heaters",
+        "Dryers"
+      ],
+      "sources": [
+        "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/heatpump.html",
+        "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps"
+      ],
+      "sfx": [
+        {
+          "scene": 1,
+          "t_frac": 0.14,
+          "kind": "whoosh"
         },
         {
           "scene": 3,

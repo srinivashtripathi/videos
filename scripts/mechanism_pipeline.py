@@ -50,6 +50,7 @@ CATEGORY_LABELS = {
     "electronic_machines": "ELECTRONIC MACHINES",
     "complex_systems": "COMPLEX MACHINES",
     "electromechanical": "ELECTROMECHANICAL",
+    "energy_industrial": "ENERGY & INDUSTRIAL",
 }
 
 ROLE_CAMERA = {
