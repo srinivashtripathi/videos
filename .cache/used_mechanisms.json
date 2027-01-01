@@ -1,7 +1,9 @@
 {
-  "last_category": "everyday_objects",
+  "last_category": "machines_engines",
+  "last_rig": "four_stroke",
   "used_ids": [
-    "mech_zipper_slider_wedge"
+    "mech_zipper_slider_wedge",
+    "mech_four_stroke_engine"
   ],
   "history": [
     {
@@ -10,6 +12,14 @@
       "title": "How a Zipper Locks Hundreds of Teeth With One Tiny Wedge",
       "video_id": "mech_zipper_slider_wedge_20270101",
       "used_at": "2027-01-01T20:04:03.902Z"
+    },
+    {
+      "id": "mech_four_stroke_engine",
+      "category": "machines_engines",
+      "rig": "four_stroke",
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "video_id": "mech_four_stroke_engine_20270101",
+      "used_at": "2027-01-01T20:52:30.783Z"
     }
   ]
 }

@@ -1,0 +1,1021 @@
+{
+  "video_id": "mech_four_stroke_engine_20270101",
+  "scene_id": "scene_4",
+  "scene_number": 4,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_four_stroke_engine_20270101/scene_4.wav",
+  "start_sec": 40.892,
+  "end_sec": 52.866,
+  "duration_sec": 11.974,
+  "narration": "The connecting rod links piston to crankshaft. Its small end swings on a pin in the piston; its big end wraps around the crank, turning a straight shove into a push around a circle.",
+  "tagged_text": "The connecting rod links piston to crankshaft. Its small end swings on a pin in the piston; its big end wraps around the crank, turning a straight shove into a push around a circle.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.05
+    },
+    {
+      "viseme": "O",
+      "start": 0.05,
+      "end": 0.098
+    },
+    {
+      "viseme": "L",
+      "start": 0.098,
+      "end": 0.146
+    },
+    {
+      "viseme": "E",
+      "start": 0.146,
+      "end": 0.194
+    },
+    {
+      "viseme": "L",
+      "start": 0.194,
+      "end": 0.242
+    },
+    {
+      "viseme": "E",
+      "start": 0.242,
+      "end": 0.29
+    },
+    {
+      "viseme": "L",
+      "start": 0.29,
+      "end": 0.443
+    },
+    {
+      "viseme": "O",
+      "start": 0.443,
+      "end": 0.597
+    },
+    {
+      "viseme": "L",
+      "start": 0.597,
+      "end": 0.75
+    },
+    {
+      "viseme": "L",
+      "start": 0.75,
+      "end": 0.89
+    },
+    {
+      "viseme": "E",
+      "start": 0.89,
+      "end": 1.03
+    },
+    {
+      "viseme": "L",
+      "start": 1.03,
+      "end": 1.17
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.17,
+      "end": 1.214
+    },
+    {
+      "viseme": "E",
+      "start": 1.214,
+      "end": 1.258
+    },
+    {
+      "viseme": "L",
+      "start": 1.258,
+      "end": 1.302
+    },
+    {
+      "viseme": "O",
+      "start": 1.302,
+      "end": 1.346
+    },
+    {
+      "viseme": "L",
+      "start": 1.346,
+      "end": 1.39
+    },
+    {
+      "viseme": "L",
+      "start": 1.39,
+      "end": 1.57
+    },
+    {
+      "viseme": "O",
+      "start": 1.57,
+      "end": 1.75
+    },
+    {
+      "viseme": "L",
+      "start": 1.75,
+      "end": 1.902
+    },
+    {
+      "viseme": "AI",
+      "start": 1.902,
+      "end": 2.054
+    },
+    {
+      "viseme": "L",
+      "start": 2.054,
+      "end": 2.206
+    },
+    {
+      "viseme": "AI",
+      "start": 2.206,
+      "end": 2.358
+    },
+    {
+      "viseme": "FV",
+      "start": 2.358,
+      "end": 2.51
+    },
+    {
+      "viseme": "E",
+      "start": 3.05,
+      "end": 3.08
+    },
+    {
+      "viseme": "L",
+      "start": 3.08,
+      "end": 3.11
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.11,
+      "end": 3.217
+    },
+    {
+      "viseme": "AI",
+      "start": 3.217,
+      "end": 3.323
+    },
+    {
+      "viseme": "L",
+      "start": 3.323,
+      "end": 3.43
+    },
+    {
+      "viseme": "E",
+      "start": 3.43,
+      "end": 3.64
+    },
+    {
+      "viseme": "L",
+      "start": 3.64,
+      "end": 3.85
+    },
+    {
+      "viseme": "WQ",
+      "start": 3.85,
+      "end": 3.99
+    },
+    {
+      "viseme": "E",
+      "start": 3.99,
+      "end": 4.13
+    },
+    {
+      "viseme": "L",
+      "start": 4.13,
+      "end": 4.27
+    },
+    {
+      "viseme": "O",
+      "start": 4.27,
+      "end": 4.5
+    },
+    {
+      "viseme": "L",
+      "start": 4.5,
+      "end": 4.73
+    },
+    {
+      "viseme": "AI",
+      "start": 4.73,
+      "end": 4.79
+    },
+    {
+      "viseme": "MBP",
+      "start": 4.79,
+      "end": 4.877
+    },
+    {
+      "viseme": "E",
+      "start": 4.877,
+      "end": 4.963
+    },
+    {
+      "viseme": "L",
+      "start": 4.963,
+      "end": 5.05
+    },
+    {
+      "viseme": "E",
+      "start": 5.05,
+      "end": 5.16
+    },
+    {
+      "viseme": "L",
+      "start": 5.16,
+      "end": 5.27
+    },
+    {
+      "viseme": "L",
+      "start": 5.27,
+      "end": 5.31
+    },
+    {
+      "viseme": "E",
+      "start": 5.31,
+      "end": 5.35
+    },
+    {
+      "viseme": "MBP",
+      "start": 5.35,
+      "end": 5.406
+    },
+    {
+      "viseme": "E",
+      "start": 5.406,
+      "end": 5.462
+    },
+    {
+      "viseme": "L",
+      "start": 5.462,
+      "end": 5.518
+    },
+    {
+      "viseme": "O",
+      "start": 5.518,
+      "end": 5.574
+    },
+    {
+      "viseme": "L",
+      "start": 5.574,
+      "end": 5.63
+    },
+    {
+      "viseme": "E",
+      "start": 6.47,
+      "end": 6.49
+    },
+    {
+      "viseme": "L",
+      "start": 6.49,
+      "end": 6.51
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.47,
+      "end": 6.58
+    },
+    {
+      "viseme": "E",
+      "start": 6.58,
+      "end": 6.69
+    },
+    {
+      "viseme": "E",
+      "start": 6.69,
+      "end": 6.86
+    },
+    {
+      "viseme": "L",
+      "start": 6.86,
+      "end": 7.03
+    },
+    {
+      "viseme": "WQ",
+      "start": 7.03,
+      "end": 7.115
+    },
+    {
+      "viseme": "L",
+      "start": 7.115,
+      "end": 7.2
+    },
+    {
+      "viseme": "AI",
+      "start": 7.2,
+      "end": 7.285
+    },
+    {
+      "viseme": "MBP",
+      "start": 7.285,
+      "end": 7.37
+    },
+    {
+      "viseme": "AI",
+      "start": 7.37,
+      "end": 7.485
+    },
+    {
+      "viseme": "L",
+      "start": 7.485,
+      "end": 7.6
+    },
+    {
+      "viseme": "U",
+      "start": 7.6,
+      "end": 7.715
+    },
+    {
+      "viseme": "L",
+      "start": 7.715,
+      "end": 7.83
+    },
+    {
+      "viseme": "L",
+      "start": 7.83,
+      "end": 7.9
+    },
+    {
+      "viseme": "E",
+      "start": 7.9,
+      "end": 7.97
+    },
+    {
+      "viseme": "L",
+      "start": 7.97,
+      "end": 8.057
+    },
+    {
+      "viseme": "AI",
+      "start": 8.057,
+      "end": 8.143
+    },
+    {
+      "viseme": "L",
+      "start": 8.143,
+      "end": 8.23
+    },
+    {
+      "viseme": "L",
+      "start": 8.71,
+      "end": 8.762
+    },
+    {
+      "viseme": "U",
+      "start": 8.762,
+      "end": 8.814
+    },
+    {
+      "viseme": "L",
+      "start": 8.814,
+      "end": 8.866
+    },
+    {
+      "viseme": "E",
+      "start": 8.866,
+      "end": 8.918
+    },
+    {
+      "viseme": "L",
+      "start": 8.918,
+      "end": 8.97
+    },
+    {
+      "viseme": "AI",
+      "start": 8.97,
+      "end": 9.19
+    },
+    {
+      "viseme": "L",
+      "start": 9.19,
+      "end": 9.245
+    },
+    {
+      "viseme": "AI",
+      "start": 9.245,
+      "end": 9.3
+    },
+    {
+      "viseme": "E",
+      "start": 9.3,
+      "end": 9.355
+    },
+    {
+      "viseme": "L",
+      "start": 9.355,
+      "end": 9.41
+    },
+    {
+      "viseme": "L",
+      "start": 9.41,
+      "end": 9.52
+    },
+    {
+      "viseme": "O",
+      "start": 9.52,
+      "end": 9.63
+    },
+    {
+      "viseme": "FV",
+      "start": 9.63,
+      "end": 9.74
+    },
+    {
+      "viseme": "E",
+      "start": 9.74,
+      "end": 9.85
+    },
+    {
+      "viseme": "E",
+      "start": 9.85,
+      "end": 9.957
+    },
+    {
+      "viseme": "L",
+      "start": 9.957,
+      "end": 10.063
+    },
+    {
+      "viseme": "O",
+      "start": 10.063,
+      "end": 10.17
+    },
+    {
+      "viseme": "AI",
+      "start": 10.17,
+      "end": 10.31
+    },
+    {
+      "viseme": "MBP",
+      "start": 10.31,
+      "end": 10.39
+    },
+    {
+      "viseme": "U",
+      "start": 10.39,
+      "end": 10.47
+    },
+    {
+      "viseme": "L",
+      "start": 10.47,
+      "end": 10.55
+    },
+    {
+      "viseme": "AI",
+      "start": 10.55,
+      "end": 10.64
+    },
+    {
+      "viseme": "L",
+      "start": 10.64,
+      "end": 10.73
+    },
+    {
+      "viseme": "U",
+      "start": 10.73,
+      "end": 10.82
+    },
+    {
+      "viseme": "L",
+      "start": 10.82,
+      "end": 10.91
+    },
+    {
+      "viseme": "AI",
+      "start": 10.91,
+      "end": 11.11
+    },
+    {
+      "viseme": "E",
+      "start": 11.11,
+      "end": 11.223
+    },
+    {
+      "viseme": "L",
+      "start": 11.223,
+      "end": 11.337
+    },
+    {
+      "viseme": "E",
+      "start": 11.337,
+      "end": 11.45
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.1,
+      "value": "B"
+    },
+    {
+      "start": 0.1,
+      "end": 0.29,
+      "value": "C"
+    },
+    {
+      "start": 0.29,
+      "end": 0.71,
+      "value": "B"
+    },
+    {
+      "start": 0.71,
+      "end": 0.85,
+      "value": "D"
+    },
+    {
+      "start": 0.85,
+      "end": 1.2,
+      "value": "B"
+    },
+    {
+      "start": 1.2,
+      "end": 1.28,
+      "value": "A"
+    },
+    {
+      "start": 1.28,
+      "end": 1.68,
+      "value": "B"
+    },
+    {
+      "start": 1.68,
+      "end": 1.82,
+      "value": "F"
+    },
+    {
+      "start": 1.82,
+      "end": 1.96,
+      "value": "B"
+    },
+    {
+      "start": 1.96,
+      "end": 2.03,
+      "value": "C"
+    },
+    {
+      "start": 2.03,
+      "end": 2.24,
+      "value": "B"
+    },
+    {
+      "start": 2.24,
+      "end": 2.45,
+      "value": "C"
+    },
+    {
+      "start": 2.45,
+      "end": 2.59,
+      "value": "B"
+    },
+    {
+      "start": 2.59,
+      "end": 3.05,
+      "value": "X"
+    },
+    {
+      "start": 3.05,
+      "end": 3.34,
+      "value": "B"
+    },
+    {
+      "start": 3.34,
+      "end": 3.42,
+      "value": "A"
+    },
+    {
+      "start": 3.42,
+      "end": 3.62,
+      "value": "E"
+    },
+    {
+      "start": 3.62,
+      "end": 3.76,
+      "value": "H"
+    },
+    {
+      "start": 3.76,
+      "end": 3.97,
+      "value": "C"
+    },
+    {
+      "start": 3.97,
+      "end": 4.25,
+      "value": "B"
+    },
+    {
+      "start": 4.25,
+      "end": 4.39,
+      "value": "F"
+    },
+    {
+      "start": 4.39,
+      "end": 4.67,
+      "value": "B"
+    },
+    {
+      "start": 4.67,
+      "end": 4.74,
+      "value": "E"
+    },
+    {
+      "start": 4.74,
+      "end": 4.81,
+      "value": "C"
+    },
+    {
+      "start": 4.81,
+      "end": 4.89,
+      "value": "A"
+    },
+    {
+      "start": 4.89,
+      "end": 5.37,
+      "value": "B"
+    },
+    {
+      "start": 5.37,
+      "end": 5.45,
+      "value": "A"
+    },
+    {
+      "start": 5.45,
+      "end": 5.74,
+      "value": "B"
+    },
+    {
+      "start": 5.74,
+      "end": 6.37,
+      "value": "C"
+    },
+    {
+      "start": 6.37,
+      "end": 6.51,
+      "value": "B"
+    },
+    {
+      "start": 6.51,
+      "end": 6.59,
+      "value": "A"
+    },
+    {
+      "start": 6.59,
+      "end": 6.76,
+      "value": "B"
+    },
+    {
+      "start": 6.76,
+      "end": 7.18,
+      "value": "C"
+    },
+    {
+      "start": 7.18,
+      "end": 7.39,
+      "value": "B"
+    },
+    {
+      "start": 7.39,
+      "end": 7.46,
+      "value": "C"
+    },
+    {
+      "start": 7.46,
+      "end": 7.6,
+      "value": "A"
+    },
+    {
+      "start": 7.6,
+      "end": 7.65,
+      "value": "B"
+    },
+    {
+      "start": 7.65,
+      "end": 7.91,
+      "value": "E"
+    },
+    {
+      "start": 7.91,
+      "end": 7.98,
+      "value": "C"
+    },
+    {
+      "start": 7.98,
+      "end": 8.19,
+      "value": "B"
+    },
+    {
+      "start": 8.19,
+      "end": 8.33,
+      "value": "C"
+    },
+    {
+      "start": 8.33,
+      "end": 8.47,
+      "value": "B"
+    },
+    {
+      "start": 8.47,
+      "end": 8.64,
+      "value": "X"
+    },
+    {
+      "start": 8.64,
+      "end": 8.84,
+      "value": "B"
+    },
+    {
+      "start": 8.84,
+      "end": 9.05,
+      "value": "E"
+    },
+    {
+      "start": 9.05,
+      "end": 9.47,
+      "value": "B"
+    },
+    {
+      "start": 9.47,
+      "end": 9.54,
+      "value": "C"
+    },
+    {
+      "start": 9.54,
+      "end": 9.82,
+      "value": "B"
+    },
+    {
+      "start": 9.82,
+      "end": 9.92,
+      "value": "D"
+    },
+    {
+      "start": 9.92,
+      "end": 9.96,
+      "value": "C"
+    },
+    {
+      "start": 9.96,
+      "end": 10.1,
+      "value": "G"
+    },
+    {
+      "start": 10.1,
+      "end": 10.31,
+      "value": "F"
+    },
+    {
+      "start": 10.31,
+      "end": 10.39,
+      "value": "A"
+    },
+    {
+      "start": 10.39,
+      "end": 10.62,
+      "value": "F"
+    },
+    {
+      "start": 10.62,
+      "end": 10.76,
+      "value": "B"
+    },
+    {
+      "start": 10.76,
+      "end": 11.04,
+      "value": "E"
+    },
+    {
+      "start": 11.04,
+      "end": 11.25,
+      "value": "B"
+    },
+    {
+      "start": 11.25,
+      "end": 11.32,
+      "value": "E"
+    },
+    {
+      "start": 11.32,
+      "end": 11.53,
+      "value": "C"
+    },
+    {
+      "start": 11.53,
+      "end": 11.67,
+      "value": "H"
+    },
+    {
+      "start": 11.67,
+      "end": 11.97,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "The connecting rod links piston to crankshaft.",
+      "start": 0.0,
+      "end": 2.56
+    },
+    {
+      "text": "Its small end swings on a pin in the piston.",
+      "start": 3.1,
+      "end": 5.68
+    },
+    {
+      "text": "Its big end wraps around the crank,",
+      "start": 6.52,
+      "end": 8.28
+    },
+    {
+      "text": "turning a straight shove into a push around a circle.",
+      "start": 8.76,
+      "end": 11.5
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "connecting",
+      "start": 0.1,
+      "end": 0.34
+    },
+    {
+      "word": "rod",
+      "start": 0.34,
+      "end": 0.8
+    },
+    {
+      "word": "links",
+      "start": 0.8,
+      "end": 1.22
+    },
+    {
+      "word": "piston",
+      "start": 1.22,
+      "end": 1.44
+    },
+    {
+      "word": "to",
+      "start": 1.44,
+      "end": 1.8
+    },
+    {
+      "word": "crankshaft.",
+      "start": 1.8,
+      "end": 2.56
+    },
+    {
+      "word": "Its",
+      "start": 3.1,
+      "end": 3.16
+    },
+    {
+      "word": "small",
+      "start": 3.16,
+      "end": 3.48
+    },
+    {
+      "word": "end",
+      "start": 3.48,
+      "end": 3.9
+    },
+    {
+      "word": "swings",
+      "start": 3.9,
+      "end": 4.32
+    },
+    {
+      "word": "on",
+      "start": 4.32,
+      "end": 4.78
+    },
+    {
+      "word": "a",
+      "start": 4.78,
+      "end": 4.84
+    },
+    {
+      "word": "pin",
+      "start": 4.84,
+      "end": 5.1
+    },
+    {
+      "word": "in",
+      "start": 5.1,
+      "end": 5.32
+    },
+    {
+      "word": "the",
+      "start": 5.32,
+      "end": 5.4
+    },
+    {
+      "word": "piston.",
+      "start": 5.4,
+      "end": 5.68
+    },
+    {
+      "word": "Its",
+      "start": 6.52,
+      "end": 6.53
+    },
+    {
+      "word": "big",
+      "start": 6.52,
+      "end": 6.74
+    },
+    {
+      "word": "end",
+      "start": 6.74,
+      "end": 7.08
+    },
+    {
+      "word": "wraps",
+      "start": 7.08,
+      "end": 7.42
+    },
+    {
+      "word": "around",
+      "start": 7.42,
+      "end": 7.88
+    },
+    {
+      "word": "the",
+      "start": 7.88,
+      "end": 8.02
+    },
+    {
+      "word": "crank,",
+      "start": 8.02,
+      "end": 8.28
+    },
+    {
+      "word": "turning",
+      "start": 8.76,
+      "end": 9.02
+    },
+    {
+      "word": "a",
+      "start": 9.02,
+      "end": 9.24
+    },
+    {
+      "word": "straight",
+      "start": 9.24,
+      "end": 9.46
+    },
+    {
+      "word": "shove",
+      "start": 9.46,
+      "end": 9.9
+    },
+    {
+      "word": "into",
+      "start": 9.9,
+      "end": 10.22
+    },
+    {
+      "word": "a",
+      "start": 10.22,
+      "end": 10.36
+    },
+    {
+      "word": "push",
+      "start": 10.36,
+      "end": 10.6
+    },
+    {
+      "word": "around",
+      "start": 10.6,
+      "end": 10.96
+    },
+    {
+      "word": "a",
+      "start": 10.96,
+      "end": 11.16
+    },
+    {
+      "word": "circle.",
+      "start": 11.16,
+      "end": 11.5
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "video_id": "mech_four_stroke_engine_20270101",
+  "scene_id": "scene_6",
+  "scene_number": 6,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_four_stroke_engine_20270101/scene_6.wav",
+  "start_sec": 64.306,
+  "end_sec": 73.25,
+  "duration_sec": 8.944,
+  "narration": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting the piston draw in fresh air and fuel.",
+  "tagged_text": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting the piston draw in fresh air and fuel.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.05
+    },
+    {
+      "viseme": "E",
+      "start": 0.05,
+      "end": 0.09
+    },
+    {
+      "viseme": "L",
+      "start": 0.09,
+      "end": 0.13
+    },
+    {
+      "viseme": "AI",
+      "start": 0.13,
+      "end": 0.17
+    },
+    {
+      "viseme": "E",
+      "start": 0.17,
+      "end": 0.21
+    },
+    {
+      "viseme": "FV",
+      "start": 0.21,
+      "end": 0.294
+    },
+    {
+      "viseme": "AI",
+      "start": 0.294,
+      "end": 0.378
+    },
+    {
+      "viseme": "L",
+      "start": 0.378,
+      "end": 0.462
+    },
+    {
+      "viseme": "FV",
+      "start": 0.462,
+      "end": 0.546
+    },
+    {
+      "viseme": "E",
+      "start": 0.546,
+      "end": 0.63
+    },
+    {
+      "viseme": "E",
+      "start": 0.63,
+      "end": 1.15
+    },
+    {
+      "viseme": "AI",
+      "start": 1.15,
+      "end": 1.25
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.25,
+      "end": 1.294
+    },
+    {
+      "viseme": "U",
+      "start": 1.294,
+      "end": 1.338
+    },
+    {
+      "viseme": "L",
+      "start": 1.338,
+      "end": 1.382
+    },
+    {
+      "viseme": "U",
+      "start": 1.382,
+      "end": 1.426
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.426,
+      "end": 1.47
+    },
+    {
+      "viseme": "L",
+      "start": 1.47,
+      "end": 1.594
+    },
+    {
+      "viseme": "AI",
+      "start": 1.594,
+      "end": 1.718
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.718,
+      "end": 1.842
+    },
+    {
+      "viseme": "E",
+      "start": 1.842,
+      "end": 1.966
+    },
+    {
+      "viseme": "L",
+      "start": 1.966,
+      "end": 2.09
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.09,
+      "end": 2.218
+    },
+    {
+      "viseme": "O",
+      "start": 2.218,
+      "end": 2.346
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.346,
+      "end": 2.474
+    },
+    {
+      "viseme": "E",
+      "start": 2.474,
+      "end": 2.602
+    },
+    {
+      "viseme": "L",
+      "start": 2.602,
+      "end": 2.73
+    },
+    {
+      "viseme": "L",
+      "start": 2.73,
+      "end": 2.863
+    },
+    {
+      "viseme": "AI",
+      "start": 2.863,
+      "end": 2.997
+    },
+    {
+      "viseme": "L",
+      "start": 2.997,
+      "end": 3.13
+    },
+    {
+      "viseme": "L",
+      "start": 3.13,
+      "end": 3.19
+    },
+    {
+      "viseme": "E",
+      "start": 3.19,
+      "end": 3.25
+    },
+    {
+      "viseme": "FV",
+      "start": 3.25,
+      "end": 3.31
+    },
+    {
+      "viseme": "L",
+      "start": 3.31,
+      "end": 3.37
+    },
+    {
+      "viseme": "O",
+      "start": 3.37,
+      "end": 3.48
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.48,
+      "end": 3.59
+    },
+    {
+      "viseme": "E",
+      "start": 3.59,
+      "end": 3.7
+    },
+    {
+      "viseme": "L",
+      "start": 3.7,
+      "end": 3.81
+    },
+    {
+      "viseme": "O",
+      "start": 3.81,
+      "end": 3.897
+    },
+    {
+      "viseme": "L",
+      "start": 3.897,
+      "end": 3.983
+    },
+    {
+      "viseme": "E",
+      "start": 3.983,
+      "end": 4.07
+    },
+    {
+      "viseme": "E",
+      "start": 4.07,
+      "end": 4.138
+    },
+    {
+      "viseme": "FV",
+      "start": 4.138,
+      "end": 4.206
+    },
+    {
+      "viseme": "E",
+      "start": 4.206,
+      "end": 4.274
+    },
+    {
+      "viseme": "L",
+      "start": 4.274,
+      "end": 4.342
+    },
+    {
+      "viseme": "E",
+      "start": 4.342,
+      "end": 4.41
+    },
+    {
+      "viseme": "L",
+      "start": 4.41,
+      "end": 4.497
+    },
+    {
+      "viseme": "WQ",
+      "start": 4.497,
+      "end": 4.583
+    },
+    {
+      "viseme": "O",
+      "start": 4.583,
+      "end": 4.67
+    },
+    {
+      "viseme": "L",
+      "start": 4.67,
+      "end": 4.803
+    },
+    {
+      "viseme": "U",
+      "start": 4.803,
+      "end": 4.937
+    },
+    {
+      "viseme": "L",
+      "start": 4.937,
+      "end": 5.07
+    },
+    {
+      "viseme": "L",
+      "start": 5.75,
+      "end": 5.782
+    },
+    {
+      "viseme": "E",
+      "start": 5.782,
+      "end": 5.814
+    },
+    {
+      "viseme": "L",
+      "start": 5.814,
+      "end": 5.846
+    },
+    {
+      "viseme": "E",
+      "start": 5.846,
+      "end": 5.878
+    },
+    {
+      "viseme": "L",
+      "start": 5.878,
+      "end": 5.91
+    },
+    {
+      "viseme": "L",
+      "start": 5.91,
+      "end": 6.0
+    },
+    {
+      "viseme": "E",
+      "start": 6.0,
+      "end": 6.09
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.09,
+      "end": 6.142
+    },
+    {
+      "viseme": "E",
+      "start": 6.142,
+      "end": 6.194
+    },
+    {
+      "viseme": "L",
+      "start": 6.194,
+      "end": 6.246
+    },
+    {
+      "viseme": "O",
+      "start": 6.246,
+      "end": 6.298
+    },
+    {
+      "viseme": "L",
+      "start": 6.298,
+      "end": 6.35
+    },
+    {
+      "viseme": "L",
+      "start": 6.35,
+      "end": 6.51
+    },
+    {
+      "viseme": "AI",
+      "start": 6.51,
+      "end": 6.67
+    },
+    {
+      "viseme": "WQ",
+      "start": 6.67,
+      "end": 6.83
+    },
+    {
+      "viseme": "E",
+      "start": 6.83,
+      "end": 6.95
+    },
+    {
+      "viseme": "L",
+      "start": 6.95,
+      "end": 7.07
+    },
+    {
+      "viseme": "FV",
+      "start": 7.07,
+      "end": 7.14
+    },
+    {
+      "viseme": "L",
+      "start": 7.14,
+      "end": 7.21
+    },
+    {
+      "viseme": "E",
+      "start": 7.21,
+      "end": 7.28
+    },
+    {
+      "viseme": "L",
+      "start": 7.28,
+      "end": 7.35
+    },
+    {
+      "viseme": "AI",
+      "start": 7.35,
+      "end": 7.497
+    },
+    {
+      "viseme": "E",
+      "start": 7.497,
+      "end": 7.643
+    },
+    {
+      "viseme": "L",
+      "start": 7.643,
+      "end": 7.79
+    },
+    {
+      "viseme": "AI",
+      "start": 7.79,
+      "end": 7.92
+    },
+    {
+      "viseme": "L",
+      "start": 7.92,
+      "end": 8.05
+    },
+    {
+      "viseme": "FV",
+      "start": 8.05,
+      "end": 8.135
+    },
+    {
+      "viseme": "U",
+      "start": 8.135,
+      "end": 8.22
+    },
+    {
+      "viseme": "E",
+      "start": 8.22,
+      "end": 8.305
+    },
+    {
+      "viseme": "L",
+      "start": 8.305,
+      "end": 8.39
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.25,
+      "value": "B"
+    },
+    {
+      "start": 0.25,
+      "end": 0.46,
+      "value": "C"
+    },
+    {
+      "start": 0.46,
+      "end": 0.53,
+      "value": "B"
+    },
+    {
+      "start": 0.53,
+      "end": 0.6,
+      "value": "G"
+    },
+    {
+      "start": 0.6,
+      "end": 0.81,
+      "value": "C"
+    },
+    {
+      "start": 0.81,
+      "end": 0.95,
+      "value": "H"
+    },
+    {
+      "start": 0.95,
+      "end": 1.12,
+      "value": "G"
+    },
+    {
+      "start": 1.12,
+      "end": 1.24,
+      "value": "B"
+    },
+    {
+      "start": 1.24,
+      "end": 1.31,
+      "value": "C"
+    },
+    {
+      "start": 1.31,
+      "end": 1.48,
+      "value": "A"
+    },
+    {
+      "start": 1.48,
+      "end": 1.57,
+      "value": "C"
+    },
+    {
+      "start": 1.57,
+      "end": 1.71,
+      "value": "B"
+    },
+    {
+      "start": 1.71,
+      "end": 1.85,
+      "value": "F"
+    },
+    {
+      "start": 1.85,
+      "end": 1.96,
+      "value": "A"
+    },
+    {
+      "start": 1.96,
+      "end": 2.06,
+      "value": "B"
+    },
+    {
+      "start": 2.06,
+      "end": 2.14,
+      "value": "C"
+    },
+    {
+      "start": 2.14,
+      "end": 2.17,
+      "value": "A"
+    },
+    {
+      "start": 2.17,
+      "end": 2.25,
+      "value": "B"
+    },
+    {
+      "start": 2.25,
+      "end": 2.33,
+      "value": "A"
+    },
+    {
+      "start": 2.33,
+      "end": 2.46,
+      "value": "D"
+    },
+    {
+      "start": 2.46,
+      "end": 2.52,
+      "value": "C"
+    },
+    {
+      "start": 2.52,
+      "end": 2.6,
+      "value": "A"
+    },
+    {
+      "start": 2.6,
+      "end": 2.7,
+      "value": "C"
+    },
+    {
+      "start": 2.7,
+      "end": 2.84,
+      "value": "B"
+    },
+    {
+      "start": 2.84,
+      "end": 3.05,
+      "value": "C"
+    },
+    {
+      "start": 3.05,
+      "end": 3.61,
+      "value": "B"
+    },
+    {
+      "start": 3.61,
+      "end": 3.68,
+      "value": "E"
+    },
+    {
+      "start": 3.68,
+      "end": 3.76,
+      "value": "A"
+    },
+    {
+      "start": 3.76,
+      "end": 4.02,
+      "value": "C"
+    },
+    {
+      "start": 4.02,
+      "end": 4.09,
+      "value": "F"
+    },
+    {
+      "start": 4.09,
+      "end": 4.23,
+      "value": "C"
+    },
+    {
+      "start": 4.23,
+      "end": 4.3,
+      "value": "B"
+    },
+    {
+      "start": 4.3,
+      "end": 4.37,
+      "value": "C"
+    },
+    {
+      "start": 4.37,
+      "end": 4.44,
+      "value": "G"
+    },
+    {
+      "start": 4.44,
+      "end": 4.51,
+      "value": "B"
+    },
+    {
+      "start": 4.51,
+      "end": 4.72,
+      "value": "F"
+    },
+    {
+      "start": 4.72,
+      "end": 4.79,
+      "value": "B"
+    },
+    {
+      "start": 4.79,
+      "end": 5.14,
+      "value": "E"
+    },
+    {
+      "start": 5.14,
+      "end": 5.28,
+      "value": "C"
+    },
+    {
+      "start": 5.28,
+      "end": 5.42,
+      "value": "B"
+    },
+    {
+      "start": 5.42,
+      "end": 5.66,
+      "value": "X"
+    },
+    {
+      "start": 5.66,
+      "end": 6.11,
+      "value": "B"
+    },
+    {
+      "start": 6.11,
+      "end": 6.19,
+      "value": "A"
+    },
+    {
+      "start": 6.19,
+      "end": 6.64,
+      "value": "B"
+    },
+    {
+      "start": 6.64,
+      "end": 7.06,
+      "value": "E"
+    },
+    {
+      "start": 7.06,
+      "end": 7.2,
+      "value": "B"
+    },
+    {
+      "start": 7.2,
+      "end": 7.34,
+      "value": "G"
+    },
+    {
+      "start": 7.34,
+      "end": 7.41,
+      "value": "B"
+    },
+    {
+      "start": 7.41,
+      "end": 7.48,
+      "value": "C"
+    },
+    {
+      "start": 7.48,
+      "end": 7.65,
+      "value": "B"
+    },
+    {
+      "start": 7.65,
+      "end": 7.94,
+      "value": "C"
+    },
+    {
+      "start": 7.94,
+      "end": 8.15,
+      "value": "B"
+    },
+    {
+      "start": 8.15,
+      "end": 8.29,
+      "value": "G"
+    },
+    {
+      "start": 8.29,
+      "end": 8.43,
+      "value": "F"
+    },
+    {
+      "start": 8.43,
+      "end": 8.5,
+      "value": "E"
+    },
+    {
+      "start": 8.5,
+      "end": 8.64,
+      "value": "H"
+    },
+    {
+      "start": 8.64,
+      "end": 8.94,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting",
+      "start": 0.0,
+      "end": 5.96
+    },
+    {
+      "text": "the piston draw in fresh air and fuel.",
+      "start": 5.96,
+      "end": 8.44
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "intake",
+      "start": 0.1,
+      "end": 0.26
+    },
+    {
+      "word": "valve",
+      "start": 0.26,
+      "end": 0.68
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 1.2
+    },
+    {
+      "word": "a",
+      "start": 1.2,
+      "end": 1.3
+    },
+    {
+      "word": "mushroom",
+      "start": 1.3,
+      "end": 1.52
+    },
+    {
+      "word": "-shaped",
+      "start": 1.52,
+      "end": 2.14
+    },
+    {
+      "word": "poppet",
+      "start": 2.14,
+      "end": 2.78
+    },
+    {
+      "word": "that",
+      "start": 2.78,
+      "end": 3.18
+    },
+    {
+      "word": "lifts",
+      "start": 3.18,
+      "end": 3.42
+    },
+    {
+      "word": "open",
+      "start": 3.42,
+      "end": 3.86
+    },
+    {
+      "word": "once",
+      "start": 3.86,
+      "end": 4.12
+    },
+    {
+      "word": "every",
+      "start": 4.12,
+      "end": 4.46
+    },
+    {
+      "word": "two",
+      "start": 4.46,
+      "end": 4.72
+    },
+    {
+      "word": "turns,",
+      "start": 4.72,
+      "end": 5.12
+    },
+    {
+      "word": "letting",
+      "start": 5.8,
+      "end": 5.96
+    },
+    {
+      "word": "the",
+      "start": 5.96,
+      "end": 6.14
+    },
+    {
+      "word": "piston",
+      "start": 6.14,
+      "end": 6.4
+    },
+    {
+      "word": "draw",
+      "start": 6.4,
+      "end": 6.88
+    },
+    {
+      "word": "in",
+      "start": 6.88,
+      "end": 7.12
+    },
+    {
+      "word": "fresh",
+      "start": 7.12,
+      "end": 7.4
+    },
+    {
+      "word": "air",
+      "start": 7.4,
+      "end": 7.84
+    },
+    {
+      "word": "and",
+      "start": 7.84,
+      "end": 8.1
+    },
+    {
+      "word": "fuel.",
+      "start": 8.1,
+      "end": 8.44
+    }
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "video_id": "mech_four_stroke_engine_20270101",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_four_stroke_engine_20270101/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 8.816,
+  "duration_sec": 8.816,
+  "narration": "Thousands of tiny explosions every minute, and somehow your car just purrs. Every one of them follows the same four-step dance.",
+  "tagged_text": "Thousands of tiny explosions every minute, and somehow your car just purrs. Every one of them follows the same four-step dance.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.055
+    },
+    {
+      "viseme": "U",
+      "start": 0.055,
+      "end": 0.16
+    },
+    {
+      "viseme": "AI",
+      "start": 0.16,
+      "end": 0.265
+    },
+    {
+      "viseme": "L",
+      "start": 0.265,
+      "end": 0.37
+    },
+    {
+      "viseme": "O",
+      "start": 0.37,
+      "end": 0.5
+    },
+    {
+      "viseme": "FV",
+      "start": 0.5,
+      "end": 0.63
+    },
+    {
+      "viseme": "L",
+      "start": 0.63,
+      "end": 0.69
+    },
+    {
+      "viseme": "E",
+      "start": 0.69,
+      "end": 0.75
+    },
+    {
+      "viseme": "L",
+      "start": 0.75,
+      "end": 0.81
+    },
+    {
+      "viseme": "E",
+      "start": 0.81,
+      "end": 0.87
+    },
+    {
+      "viseme": "E",
+      "start": 0.87,
+      "end": 0.982
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.982,
+      "end": 1.094
+    },
+    {
+      "viseme": "L",
+      "start": 1.094,
+      "end": 1.206
+    },
+    {
+      "viseme": "O",
+      "start": 1.206,
+      "end": 1.318
+    },
+    {
+      "viseme": "E",
+      "start": 1.318,
+      "end": 1.43
+    },
+    {
+      "viseme": "E",
+      "start": 1.43,
+      "end": 1.546
+    },
+    {
+      "viseme": "FV",
+      "start": 1.546,
+      "end": 1.662
+    },
+    {
+      "viseme": "E",
+      "start": 1.662,
+      "end": 1.778
+    },
+    {
+      "viseme": "L",
+      "start": 1.778,
+      "end": 1.894
+    },
+    {
+      "viseme": "E",
+      "start": 1.894,
+      "end": 2.01
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.01,
+      "end": 2.102
+    },
+    {
+      "viseme": "E",
+      "start": 2.102,
+      "end": 2.194
+    },
+    {
+      "viseme": "L",
+      "start": 2.194,
+      "end": 2.286
+    },
+    {
+      "viseme": "U",
+      "start": 2.286,
+      "end": 2.378
+    },
+    {
+      "viseme": "L",
+      "start": 2.378,
+      "end": 2.47
+    },
+    {
+      "viseme": "AI",
+      "start": 2.75,
+      "end": 2.88
+    },
+    {
+      "viseme": "L",
+      "start": 2.88,
+      "end": 3.01
+    },
+    {
+      "viseme": "O",
+      "start": 3.01,
+      "end": 3.07
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.07,
+      "end": 3.13
+    },
+    {
+      "viseme": "E",
+      "start": 3.13,
+      "end": 3.19
+    },
+    {
+      "viseme": "U",
+      "start": 3.19,
+      "end": 3.25
+    },
+    {
+      "viseme": "E",
+      "start": 3.25,
+      "end": 3.37
+    },
+    {
+      "viseme": "U",
+      "start": 3.37,
+      "end": 3.49
+    },
+    {
+      "viseme": "L",
+      "start": 3.49,
+      "end": 3.61
+    },
+    {
+      "viseme": "AI",
+      "start": 3.61,
+      "end": 3.77
+    },
+    {
+      "viseme": "L",
+      "start": 3.77,
+      "end": 3.93
+    },
+    {
+      "viseme": "U",
+      "start": 3.93,
+      "end": 4.11
+    },
+    {
+      "viseme": "L",
+      "start": 4.11,
+      "end": 4.29
+    },
+    {
+      "viseme": "MBP",
+      "start": 4.29,
+      "end": 4.497
+    },
+    {
+      "viseme": "U",
+      "start": 4.497,
+      "end": 4.703
+    },
+    {
+      "viseme": "L",
+      "start": 4.703,
+      "end": 4.91
+    },
+    {
+      "viseme": "E",
+      "start": 5.49,
+      "end": 5.518
+    },
+    {
+      "viseme": "FV",
+      "start": 5.518,
+      "end": 5.546
+    },
+    {
+      "viseme": "E",
+      "start": 5.546,
+      "end": 5.574
+    },
+    {
+      "viseme": "L",
+      "start": 5.574,
+      "end": 5.602
+    },
+    {
+      "viseme": "E",
+      "start": 5.602,
+      "end": 5.63
+    },
+    {
+      "viseme": "O",
+      "start": 5.63,
+      "end": 5.717
+    },
+    {
+      "viseme": "L",
+      "start": 5.717,
+      "end": 5.803
+    },
+    {
+      "viseme": "E",
+      "start": 5.803,
+      "end": 5.89
+    },
+    {
+      "viseme": "O",
+      "start": 5.89,
+      "end": 5.93
+    },
+    {
+      "viseme": "FV",
+      "start": 5.93,
+      "end": 5.97
+    },
+    {
+      "viseme": "L",
+      "start": 5.97,
+      "end": 6.023
+    },
+    {
+      "viseme": "E",
+      "start": 6.023,
+      "end": 6.077
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.077,
+      "end": 6.13
+    },
+    {
+      "viseme": "FV",
+      "start": 6.13,
+      "end": 6.235
+    },
+    {
+      "viseme": "O",
+      "start": 6.235,
+      "end": 6.34
+    },
+    {
+      "viseme": "L",
+      "start": 6.34,
+      "end": 6.445
+    },
+    {
+      "viseme": "U",
+      "start": 6.445,
+      "end": 6.55
+    },
+    {
+      "viseme": "L",
+      "start": 6.55,
+      "end": 6.69
+    },
+    {
+      "viseme": "E",
+      "start": 6.69,
+      "end": 6.83
+    },
+    {
+      "viseme": "AI",
+      "start": 6.83,
+      "end": 6.93
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.93,
+      "end": 7.03
+    },
+    {
+      "viseme": "E",
+      "start": 7.03,
+      "end": 7.13
+    },
+    {
+      "viseme": "FV",
+      "start": 7.13,
+      "end": 7.243
+    },
+    {
+      "viseme": "U",
+      "start": 7.243,
+      "end": 7.357
+    },
+    {
+      "viseme": "L",
+      "start": 7.357,
+      "end": 7.47
+    },
+    {
+      "viseme": "L",
+      "start": 7.47,
+      "end": 7.577
+    },
+    {
+      "viseme": "E",
+      "start": 7.577,
+      "end": 7.683
+    },
+    {
+      "viseme": "MBP",
+      "start": 7.683,
+      "end": 7.79
+    },
+    {
+      "viseme": "L",
+      "start": 7.79,
+      "end": 7.88
+    },
+    {
+      "viseme": "AI",
+      "start": 7.88,
+      "end": 7.97
+    },
+    {
+      "viseme": "L",
+      "start": 7.97,
+      "end": 8.06
+    },
+    {
+      "viseme": "E",
+      "start": 8.06,
+      "end": 8.15
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.05,
+      "value": "X"
+    },
+    {
+      "start": 0.05,
+      "end": 0.11,
+      "value": "B"
+    },
+    {
+      "start": 0.11,
+      "end": 0.23,
+      "value": "C"
+    },
+    {
+      "start": 0.23,
+      "end": 0.3,
+      "value": "E"
+    },
+    {
+      "start": 0.3,
+      "end": 0.72,
+      "value": "B"
+    },
+    {
+      "start": 0.72,
+      "end": 0.93,
+      "value": "C"
+    },
+    {
+      "start": 0.93,
+      "end": 1.28,
+      "value": "B"
+    },
+    {
+      "start": 1.28,
+      "end": 1.36,
+      "value": "A"
+    },
+    {
+      "start": 1.36,
+      "end": 1.61,
+      "value": "E"
+    },
+    {
+      "start": 1.61,
+      "end": 1.75,
+      "value": "B"
+    },
+    {
+      "start": 1.75,
+      "end": 1.89,
+      "value": "C"
+    },
+    {
+      "start": 1.89,
+      "end": 1.96,
+      "value": "B"
+    },
+    {
+      "start": 1.96,
+      "end": 2.1,
+      "value": "C"
+    },
+    {
+      "start": 2.1,
+      "end": 2.17,
+      "value": "G"
+    },
+    {
+      "start": 2.17,
+      "end": 2.24,
+      "value": "B"
+    },
+    {
+      "start": 2.24,
+      "end": 2.33,
+      "value": "A"
+    },
+    {
+      "start": 2.33,
+      "end": 2.59,
+      "value": "B"
+    },
+    {
+      "start": 2.59,
+      "end": 2.74,
+      "value": "X"
+    },
+    {
+      "start": 2.74,
+      "end": 2.94,
+      "value": "B"
+    },
+    {
+      "start": 2.94,
+      "end": 3.01,
+      "value": "C"
+    },
+    {
+      "start": 3.01,
+      "end": 3.22,
+      "value": "B"
+    },
+    {
+      "start": 3.22,
+      "end": 3.29,
+      "value": "C"
+    },
+    {
+      "start": 3.29,
+      "end": 3.37,
+      "value": "A"
+    },
+    {
+      "start": 3.37,
+      "end": 3.53,
+      "value": "C"
+    },
+    {
+      "start": 3.53,
+      "end": 3.67,
+      "value": "F"
+    },
+    {
+      "start": 3.67,
+      "end": 3.74,
+      "value": "C"
+    },
+    {
+      "start": 3.74,
+      "end": 4.0,
+      "value": "D"
+    },
+    {
+      "start": 4.0,
+      "end": 4.05,
+      "value": "C"
+    },
+    {
+      "start": 4.05,
+      "end": 4.23,
+      "value": "B"
+    },
+    {
+      "start": 4.23,
+      "end": 4.3,
+      "value": "C"
+    },
+    {
+      "start": 4.3,
+      "end": 4.37,
+      "value": "B"
+    },
+    {
+      "start": 4.37,
+      "end": 4.45,
+      "value": "A"
+    },
+    {
+      "start": 4.45,
+      "end": 4.88,
+      "value": "E"
+    },
+    {
+      "start": 4.88,
+      "end": 5.02,
+      "value": "B"
+    },
+    {
+      "start": 5.02,
+      "end": 5.55,
+      "value": "X"
+    },
+    {
+      "start": 5.55,
+      "end": 5.62,
+      "value": "C"
+    },
+    {
+      "start": 5.62,
+      "end": 5.69,
+      "value": "G"
+    },
+    {
+      "start": 5.69,
+      "end": 5.83,
+      "value": "B"
+    },
+    {
+      "start": 5.83,
+      "end": 5.9,
+      "value": "F"
+    },
+    {
+      "start": 5.9,
+      "end": 5.97,
+      "value": "B"
+    },
+    {
+      "start": 5.97,
+      "end": 6.04,
+      "value": "G"
+    },
+    {
+      "start": 6.04,
+      "end": 6.11,
+      "value": "B"
+    },
+    {
+      "start": 6.11,
+      "end": 6.18,
+      "value": "C"
+    },
+    {
+      "start": 6.18,
+      "end": 6.27,
+      "value": "A"
+    },
+    {
+      "start": 6.27,
+      "end": 6.4,
+      "value": "G"
+    },
+    {
+      "start": 6.4,
+      "end": 6.54,
+      "value": "D"
+    },
+    {
+      "start": 6.54,
+      "end": 6.68,
+      "value": "E"
+    },
+    {
+      "start": 6.68,
+      "end": 6.82,
+      "value": "F"
+    },
+    {
+      "start": 6.82,
+      "end": 7.03,
+      "value": "B"
+    },
+    {
+      "start": 7.03,
+      "end": 7.17,
+      "value": "C"
+    },
+    {
+      "start": 7.17,
+      "end": 7.24,
+      "value": "B"
+    },
+    {
+      "start": 7.24,
+      "end": 7.35,
+      "value": "A"
+    },
+    {
+      "start": 7.35,
+      "end": 7.49,
+      "value": "G"
+    },
+    {
+      "start": 7.49,
+      "end": 7.63,
+      "value": "E"
+    },
+    {
+      "start": 7.63,
+      "end": 7.77,
+      "value": "B"
+    },
+    {
+      "start": 7.77,
+      "end": 7.84,
+      "value": "C"
+    },
+    {
+      "start": 7.84,
+      "end": 7.93,
+      "value": "A"
+    },
+    {
+      "start": 7.93,
+      "end": 7.98,
+      "value": "B"
+    },
+    {
+      "start": 7.98,
+      "end": 8.37,
+      "value": "C"
+    },
+    {
+      "start": 8.37,
+      "end": 8.51,
+      "value": "B"
+    },
+    {
+      "start": 8.51,
+      "end": 8.81,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "thousands of tiny explosions every minute, and somehow your car just purrs.",
+      "start": 0.0,
+      "end": 4.96
+    },
+    {
+      "text": "Every one of them follows the same four-step dance.",
+      "start": 5.54,
+      "end": 8.2
+    }
+  ],
+  "words": [
+    {
+      "word": "thousands",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "of",
+      "start": 0.42,
+      "end": 0.68
+    },
+    {
+      "word": "tiny",
+      "start": 0.68,
+      "end": 0.92
+    },
+    {
+      "word": "explosions",
+      "start": 0.92,
+      "end": 1.48
+    },
+    {
+      "word": "every",
+      "start": 1.48,
+      "end": 2.06
+    },
+    {
+      "word": "minute,",
+      "start": 2.06,
+      "end": 2.52
+    },
+    {
+      "word": "and",
+      "start": 2.8,
+      "end": 3.06
+    },
+    {
+      "word": "somehow",
+      "start": 3.06,
+      "end": 3.3
+    },
+    {
+      "word": "your",
+      "start": 3.3,
+      "end": 3.66
+    },
+    {
+      "word": "car",
+      "start": 3.66,
+      "end": 3.98
+    },
+    {
+      "word": "just",
+      "start": 3.98,
+      "end": 4.34
+    },
+    {
+      "word": "purrs.",
+      "start": 4.34,
+      "end": 4.96
+    },
+    {
+      "word": "Every",
+      "start": 5.54,
+      "end": 5.68
+    },
+    {
+      "word": "one",
+      "start": 5.68,
+      "end": 5.94
+    },
+    {
+      "word": "of",
+      "start": 5.94,
+      "end": 6.02
+    },
+    {
+      "word": "them",
+      "start": 6.02,
+      "end": 6.18
+    },
+    {
+      "word": "follows",
+      "start": 6.18,
+      "end": 6.6
+    },
+    {
+      "word": "the",
+      "start": 6.6,
+      "end": 6.88
+    },
+    {
+      "word": "same",
+      "start": 6.88,
+      "end": 7.18
+    },
+    {
+      "word": "four",
+      "start": 7.18,
+      "end": 7.52
+    },
+    {
+      "word": "-step",
+      "start": 7.52,
+      "end": 7.84
+    },
+    {
+      "word": "dance.",
+      "start": 7.84,
+      "end": 8.2
+    }
+  ]
+}

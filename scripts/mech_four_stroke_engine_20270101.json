@@ -1,0 +1,503 @@
+{
+  "video_id": "mech_four_stroke_engine_20270101",
+  "topic_id": "mech_four_stroke_engine",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+  "category": "machines_engines",
+  "category_label": "MACHINES & ENGINES",
+  "principle": "A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.",
+  "sources": [
+    "https://www.britannica.com/technology/gasoline-engine",
+    "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics"
+  ],
+  "mechanism": {
+    "bank_id": "mechanism_bank",
+    "mechanism_id": "mech_four_stroke_engine",
+    "rig": "four_stroke",
+    "mode": "default",
+    "palette": "amber",
+    "category": "machines_engines",
+    "category_label": "MACHINES & ENGINES",
+    "hook": "Thousands of tiny explosions every minute, and somehow your car just purrs. Here's the four-step dance.",
+    "parts": [
+      {
+        "id": "piston",
+        "label": "Piston",
+        "detail": "The piston is a light aluminium plug with spring rings that seal it to the cylinder wall. It takes the full force of combustion, up to several tonnes, on its crown.",
+        "fact": "Takes tonnes on its crown"
+      },
+      {
+        "id": "conrod",
+        "label": "Connecting Rod",
+        "detail": "The connecting rod links piston to crankshaft. Its small end swings on a pin in the piston; its big end wraps around the crank, turning a straight shove into a push around a circle.",
+        "fact": "Line to circle"
+      },
+      {
+        "id": "crank",
+        "label": "Crankshaft",
+        "detail": "The crankshaft has offset journals, like a bicycle pedal. Each downward push on a journal becomes torque. Half a turn later it lifts the piston back up for the next stroke.",
+        "fact": "Offset journals make torque"
+      },
+      {
+        "id": "intake_valve",
+        "label": "Intake Valve",
+        "detail": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting the piston draw in fresh air and fuel.",
+        "fact": "Opens once per 2 turns"
+      },
+      {
+        "id": "exhaust_valve",
+        "label": "Exhaust Valve",
+        "detail": "The exhaust valve opens after the power stroke, so the rising piston can push burnt gases out. It runs hundreds of degrees hotter than the intake valve.",
+        "fact": "Hotter, opens after power"
+      },
+      {
+        "id": "spark",
+        "label": "Spark Plug",
+        "detail": "The spark plug fires about 25,000 volts across a one-millimetre gap just before top dead centre, igniting the compressed mixture at exactly the right instant.",
+        "fact": "~25 kV across 1 mm"
+      }
+    ],
+    "callouts": {
+      "parts": [
+        "piston",
+        "conrod",
+        "crank",
+        "intake_valve",
+        "exhaust_valve",
+        "spark"
+      ],
+      "motion": [
+        {
+          "part": "intake_valve",
+          "text": "Intake → Compression"
+        },
+        {
+          "part": "spark",
+          "text": "Power stroke"
+        }
+      ],
+      "section": [
+        {
+          "part": "crank",
+          "text": "2 turns per 4 strokes"
+        }
+      ]
+    },
+    "principle": "A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.",
+    "stat": {
+      "value": "10:1",
+      "label": "Typical petrol compression ratio"
+    },
+    "everywhere": [
+      "Cars",
+      "Motorbikes",
+      "Lawn mowers"
+    ],
+    "sources": [
+      "https://www.britannica.com/technology/gasoline-engine",
+      "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics"
+    ],
+    "sfx": [
+      {
+        "scene": 3,
+        "t_frac": 0.2,
+        "kind": "whoosh"
+      },
+      {
+        "scene": 4,
+        "t_frac": 0.18,
+        "kind": "bonk"
+      },
+      {
+        "scene": 4,
+        "t_frac": 0.45,
+        "kind": "bonk"
+      },
+      {
+        "scene": 5,
+        "t_frac": 0.2,
+        "kind": "bonk"
+      },
+      {
+        "scene": 5,
+        "t_frac": 0.45,
+        "kind": "bonk"
+      }
+    ],
+    "scene_grammar": [
+      "hook",
+      "disassemble",
+      "part_focus",
+      "part_focus",
+      "part_focus",
+      "part_focus",
+      "part_focus",
+      "part_focus",
+      "reassemble",
+      "section",
+      "payoff"
+    ]
+  },
+  "target_duration_sec": 95,
+  "created_at": "2027-01-01T20:52:30.783Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 11,
+    "verified_count": 11,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    "Workshop Narrator"
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "hook",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Thousands of tiny explosions every minute, and somehow your car just purrs. Every one of them follows the same four-step dance.",
+      "spoken_text": "Thousands of tiny explosions every minute, and somehow your car just purrs. Every one of them follows the same four-step dance.",
+      "tagged_text": "Thousands of tiny explosions every minute, and somehow your car just purrs. Every one of them follows the same four-step dance.",
+      "display_text": "Thousands of tiny explosions every minute, and somehow your car just purrs. Every one of them follows the same four-step dance.",
+      "target_duration_sec": 6,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "disassemble",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Here's everything inside. 6 parts: Piston, Connecting Rod, Crankshaft, Intake Valve, Exhaust Valve and Spark Plug. Inside each cylinder a piston slides up and down, connected by a rod to the crankshaft. Two valves on top let air in and exhaust out, with a spark plug between them.",
+      "spoken_text": "Here's everything inside. 6 parts: Piston, Connecting Rod, Crankshaft, Intake Valve, Exhaust Valve and Spark Plug. Inside each cylinder a piston slides up and down, connected by a rod to the crankshaft. Two valves on top let air in and exhaust out, with a spark plug between them.",
+      "tagged_text": "Here's everything inside. 6 parts: Piston, Connecting Rod, Crankshaft, Intake Valve, Exhaust Valve and Spark Plug. Inside each cylinder a piston slides up and down, connected by a rod to the crankshaft. Two valves on top let air in and exhaust out, with a spark plug between them.",
+      "display_text": "Here's everything inside. 6 parts: Piston, Connecting Rod, Crankshaft, Intake Valve, Exhaust Valve and Spark Plug. Inside each cylinder a piston slides up and down, connected by a rod to the crankshaft. Two valves on top let air in and exhaust out, with a spark plug between them.",
+      "target_duration_sec": 13,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "piston",
+          "text": "Piston"
+        },
+        {
+          "part": "conrod",
+          "text": "Connecting Rod"
+        },
+        {
+          "part": "crank",
+          "text": "Crankshaft"
+        },
+        {
+          "part": "intake_valve",
+          "text": "Intake Valve"
+        },
+        {
+          "part": "exhaust_valve",
+          "text": "Exhaust Valve"
+        },
+        {
+          "part": "spark",
+          "text": "Spark Plug"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "part_focus",
+      "focus_part": "piston",
+      "part_index": 1,
+      "part_total": 6,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The piston is a light aluminium plug with spring rings that seal it to the cylinder wall. It takes the full force of combustion, up to several tonnes, on its crown.",
+      "spoken_text": "The piston is a light aluminium plug with spring rings that seal it to the cylinder wall. It takes the full force of combustion, up to several tonnes, on its crown.",
+      "tagged_text": "The piston is a light aluminium plug with spring rings that seal it to the cylinder wall. It takes the full force of combustion, up to several tonnes, on its crown.",
+      "display_text": "The piston is a light aluminium plug with spring rings that seal it to the cylinder wall. It takes the full force of combustion, up to several tonnes, on its crown.",
+      "target_duration_sec": 9,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "piston",
+          "text": "Piston"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "part_focus",
+      "focus_part": "conrod",
+      "part_index": 2,
+      "part_total": 6,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The connecting rod links piston to crankshaft. Its small end swings on a pin in the piston; its big end wraps around the crank, turning a straight shove into a push around a circle.",
+      "spoken_text": "The connecting rod links piston to crankshaft. Its small end swings on a pin in the piston; its big end wraps around the crank, turning a straight shove into a push around a circle.",
+      "tagged_text": "The connecting rod links piston to crankshaft. Its small end swings on a pin in the piston; its big end wraps around the crank, turning a straight shove into a push around a circle.",
+      "display_text": "The connecting rod links piston to crankshaft. Its small end swings on a pin in the piston; its big end wraps around the crank, turning a straight shove into a push around a circle.",
+      "target_duration_sec": 10,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "conrod",
+          "text": "Connecting Rod"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "part_focus",
+      "focus_part": "crank",
+      "part_index": 3,
+      "part_total": 6,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The crankshaft has offset journals, like a bicycle pedal. Each downward push on a journal becomes torque. Half a turn later it lifts the piston back up for the next stroke.",
+      "spoken_text": "The crankshaft has offset journals, like a bicycle pedal. Each downward push on a journal becomes torque. Half a turn later it lifts the piston back up for the next stroke.",
+      "tagged_text": "The crankshaft has offset journals, like a bicycle pedal. Each downward push on a journal becomes torque. Half a turn later it lifts the piston back up for the next stroke.",
+      "display_text": "The crankshaft has offset journals, like a bicycle pedal. Each downward push on a journal becomes torque. Half a turn later it lifts the piston back up for the next stroke.",
+      "target_duration_sec": 9,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "crank",
+          "text": "Crankshaft"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "part_focus",
+      "focus_part": "intake_valve",
+      "part_index": 4,
+      "part_total": 6,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting the piston draw in fresh air and fuel.",
+      "spoken_text": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting the piston draw in fresh air and fuel.",
+      "tagged_text": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting the piston draw in fresh air and fuel.",
+      "display_text": "The intake valve is a mushroom-shaped poppet that lifts open once every two turns, letting the piston draw in fresh air and fuel.",
+      "target_duration_sec": 6,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "intake_valve",
+          "text": "Intake Valve"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "part_focus",
+      "focus_part": "exhaust_valve",
+      "part_index": 5,
+      "part_total": 6,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The exhaust valve opens after the power stroke, so the rising piston can push burnt gases out. It runs hundreds of degrees hotter than the intake valve.",
+      "spoken_text": "The exhaust valve opens after the power stroke, so the rising piston can push burnt gases out. It runs hundreds of degrees hotter than the intake valve.",
+      "tagged_text": "The exhaust valve opens after the power stroke, so the rising piston can push burnt gases out. It runs hundreds of degrees hotter than the intake valve.",
+      "display_text": "The exhaust valve opens after the power stroke, so the rising piston can push burnt gases out. It runs hundreds of degrees hotter than the intake valve.",
+      "target_duration_sec": 8,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "exhaust_valve",
+          "text": "Exhaust Valve"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "part_focus",
+      "focus_part": "spark",
+      "part_index": 6,
+      "part_total": 6,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The spark plug fires about 25,000 volts across a one-millimetre gap just before top dead centre, igniting the compressed mixture at exactly the right instant.",
+      "spoken_text": "The spark plug fires about 25,000 volts across a one-millimetre gap just before top dead centre, igniting the compressed mixture at exactly the right instant.",
+      "tagged_text": "The spark plug fires about 25,000 volts across a one-millimetre gap just before top dead centre, igniting the compressed mixture at exactly the right instant.",
+      "display_text": "The spark plug fires about 25,000 volts across a one-millimetre gap just before top dead centre, igniting the compressed mixture at exactly the right instant.",
+      "target_duration_sec": 7,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "spark",
+          "text": "Spark Plug"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "reassemble",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Watch it come back together. Intake: the piston drops and sucks in air and fuel. Compression: valves close, the piston rises and squeezes that mixture to a tenth of its volume.",
+      "spoken_text": "Watch it come back together. Intake: the piston drops and sucks in air and fuel. Compression: valves close, the piston rises and squeezes that mixture to a tenth of its volume.",
+      "tagged_text": "Watch it come back together. Intake: the piston drops and sucks in air and fuel. Compression: valves close, the piston rises and squeezes that mixture to a tenth of its volume.",
+      "display_text": "Watch it come back together. Intake: the piston drops and sucks in air and fuel. Compression: valves close, the piston rises and squeezes that mixture to a tenth of its volume.",
+      "target_duration_sec": 9,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "intake_valve",
+          "text": "Intake → Compression"
+        },
+        {
+          "part": "spark",
+          "text": "Power stroke"
+        }
+      ],
+      "sfx": [
+        {
+          "t_frac": 0.2,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "section",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Power: the spark ignites it, hot gas expands and slams the piston down, spinning the crank. Exhaust: the piston rises again and pushes the burnt gas out.",
+      "spoken_text": "Power: the spark ignites it, hot gas expands and slams the piston down, spinning the crank. Exhaust: the piston rises again and pushes the burnt gas out.",
+      "tagged_text": "Power: the spark ignites it, hot gas expands and slams the piston down, spinning the crank. Exhaust: the piston rises again and pushes the burnt gas out.",
+      "display_text": "Power: the spark ignites it, hot gas expands and slams the piston down, spinning the crank. Exhaust: the piston rises again and pushes the burnt gas out.",
+      "target_duration_sec": 8,
+      "verification_status": "verified",
+      "citations": [
+        {
+          "claim": "A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.",
+          "source": "https://www.britannica.com/technology/gasoline-engine",
+          "date_or_metric": "10:1"
+        },
+        {
+          "claim": "A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.",
+          "source": "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics",
+          "date_or_metric": "10:1"
+        }
+      ],
+      "mechanism_callouts": [
+        {
+          "part": "crank",
+          "text": "2 turns per 4 strokes"
+        }
+      ],
+      "sfx": [
+        {
+          "t_frac": 0.18,
+          "kind": "bonk"
+        },
+        {
+          "t_frac": 0.45,
+          "kind": "bonk"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+      "role": "payoff",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "A camshaft timed to the crank opens each valve at the right instant. Four cylinders firing in sequence keep the crank turning smoothly, over forty times a second. Next time you use one, you'll see the mechanism. Follow for more.",
+      "spoken_text": "A camshaft timed to the crank opens each valve at the right instant. Four cylinders firing in sequence keep the crank turning smoothly, over forty times a second. Next time you use one, you'll see the mechanism. Follow for more.",
+      "tagged_text": "A camshaft timed to the crank opens each valve at the right instant. Four cylinders firing in sequence keep the crank turning smoothly, over forty times a second. Next time you use one, you'll see the mechanism. Follow for more.",
+      "display_text": "A camshaft timed to the crank opens each valve at the right instant. Four cylinders firing in sequence keep the crank turning smoothly, over forty times a second. Next time you use one, you'll see the mechanism. Follow for more.",
+      "target_duration_sec": 11,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [],
+      "sfx": [
+        {
+          "t_frac": 0.2,
+          "kind": "bonk"
+        },
+        {
+          "t_frac": 0.45,
+          "kind": "bonk"
+        }
+      ]
+    }
+  ]
+}

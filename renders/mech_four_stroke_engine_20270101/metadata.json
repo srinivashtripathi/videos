@@ -1,0 +1,148 @@
+{
+  "video_id": "mech_four_stroke_engine_20270101",
+  "topic_id": "mech_four_stroke_engine",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes",
+  "category": "machines_engines",
+  "category_label": "MACHINES & ENGINES",
+  "principle": "A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.",
+  "sources": [
+    "https://www.britannica.com/technology/gasoline-engine",
+    "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics"
+  ],
+  "mechanism": {
+    "id": "mech_four_stroke_engine",
+    "rig": "four_stroke",
+    "mode": "default",
+    "palette": "amber"
+  },
+  "channel_handle": "@sri1994-x5r",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 95,
+  "generation_source": "mechanism_bank",
+  "created_at": "2027-01-01T20:52:30.783Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes #Shorts",
+  "description": "Thousands of tiny explosions every minute, and somehow your car just purrs. Here's the four-step dance.\n\nHow it works: A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.\n10:1 \u2014 Typical petrol compression ratio\nSame mechanism in: Cars, Motorbikes, Lawn mowers\n\nSources:\n- https://www.britannica.com/technology/gasoline-engine\n- https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+  "tags": [
+    "how it works",
+    "mechanics",
+    "mechanism explained",
+    "engineering animation",
+    "exploded view",
+    "cross section",
+    "how things work",
+    "Shorts",
+    "machines engines",
+    "four stroke"
+  ],
+  "hashtags": [
+    "#HowItWorks",
+    "#Mechanics",
+    "#Engineering",
+    "#Mechanism",
+    "#STEM",
+    "#Shorts",
+    "#Suck"
+  ],
+  "categoryId": "28",
+  "verification_summary": {
+    "total_scenes": 11,
+    "verified_count": 11,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "music_mood": "bright_curiosity",
+  "updated_at": "2027-01-01T21:20:57Z",
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/mech_four_stroke_engine_20270101/qc_report.json",
+    "checked_at": "2027-01-01T21:20:57Z",
+    "duration_sec": 135.2487,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "burn_captions": false
+  },
+  "seo": {
+    "title": "Suck, Squeeze, Bang, Blow: A Car Engine in 4 Strokes #Shorts",
+    "description": "Thousands of tiny explosions every minute, and somehow your car just purrs. Here's the four-step dance.\n\nHow it works: A reciprocating piston converts the pressure of burning fuel into rotation via a connecting rod and crankshaft across intake, compression, power and exhaust strokes.\n10:1 \u2014 Typical petrol compression ratio\nSame mechanism in: Cars, Motorbikes, Lawn mowers\n\nSources:\n- https://www.britannica.com/technology/gasoline-engine\n- https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+    "hashtags": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts",
+      "#Suck"
+    ],
+    "tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "exploded view",
+      "cross section",
+      "how things work",
+      "Shorts",
+      "stickman comedy",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "stickman animation",
+      "comedy shorts",
+      "suck squeeze bang blow a car engine in 4 strokes",
+      "suck squeeze bang",
+      "suck squeeze comedy"
+    ],
+    "categoryId": "28",
+    "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+    "thumbnail_hook": "SUCK SQUEEZE BANG BLOW",
+    "retention_audit": {
+      "score": 55,
+      "has_hook": false,
+      "has_rehook": false,
+      "has_cta": true,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Subscribe/comment CTA detected in finale"
+      ]
+    }
+  },
+  "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+  "retention_audit": {
+    "score": 55,
+    "has_hook": false,
+    "has_rehook": false,
+    "has_cta": true,
+    "notes": [
+      "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+      "Add a mid-video twist phrase ('Here is the wild part')",
+      "Subscribe/comment CTA detected in finale"
+    ]
+  },
+  "paths": {
+    "script": "scripts/mech_four_stroke_engine_20270101.json",
+    "script_json": "scripts/mech_four_stroke_engine_20270101.json",
+    "metadata_json": "renders/mech_four_stroke_engine_20270101/metadata.json",
+    "timestamps": "audio/mech_four_stroke_engine_20270101/timestamps.json",
+    "shots": "shots/mech_four_stroke_engine_20270101/shots.json",
+    "raw_dir": "renders/mech_four_stroke_engine_20270101/raw",
+    "graded_dir": "renders/mech_four_stroke_engine_20270101/graded",
+    "final_mp4": "renders/mech_four_stroke_engine_20270101/final.mp4",
+    "captions_srt": "renders/mech_four_stroke_engine_20270101/captions.srt",
+    "thumbnail_png": "renders/mech_four_stroke_engine_20270101/thumbnail.png",
+    "qc_report": "renders/mech_four_stroke_engine_20270101/qc_report.json"
+  },
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "ScGo-LyOIvI",
+  "youtube_url": "https://www.youtube.com/watch?v=ScGo-LyOIvI",
+  "published_at": "2027-01-01T21:21:02Z",
+  "auto_approved_by_qc": true
+}
