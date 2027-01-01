@@ -1,0 +1,302 @@
+{
+  "video_id": "pf_01_wool_blanket_ice",
+  "category": "thermodynamics",
+  "topic": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July",
+  "style_profile": "rico_authentic_25d",
+  "allow_fullscreen_explainer_cutaways": false,
+  "created_at": "2027-01-01T16:59:59.721895+00:00",
+  "total_discovered_skills": 149,
+  "quarantined_count": 9,
+  "video_model_used": false,
+  "claude_used": false,
+  "core_skills": [
+    {
+      "skill_id": "bloodshot",
+      "bucket": "rig_physics",
+      "execution_mode": "runtime_engine",
+      "style_tokens": {
+        "bg_hex": "#111827",
+        "surface_hex": "#1F2937",
+        "ink_hex": "#F9FAFB",
+        "accent_hex": "#22D3EE",
+        "danger_hex": "#F97316",
+        "line_boil_fps": 4,
+        "stroke_width": 3.0,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 240,
+        "spring_damping": 18,
+        "style_seed": 47267
+      }
+    },
+    {
+      "skill_id": "animated-drawings",
+      "bucket": "rig_physics",
+      "execution_mode": "runtime_engine",
+      "style_tokens": {
+        "bg_hex": "#FFF1F2",
+        "surface_hex": "#FFFFFF",
+        "ink_hex": "#4C0519",
+        "accent_hex": "#F43F5E",
+        "danger_hex": "#9F1239",
+        "line_boil_fps": 8,
+        "stroke_width": 3.0,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 73769
+      }
+    },
+    {
+      "skill_id": "animejs",
+      "bucket": "rig_physics",
+      "execution_mode": "runtime_engine",
+      "style_tokens": {
+        "bg_hex": "#FFF1F2",
+        "surface_hex": "#FFFFFF",
+        "ink_hex": "#4C0519",
+        "accent_hex": "#F43F5E",
+        "danger_hex": "#9F1239",
+        "line_boil_fps": 4,
+        "stroke_width": 2.5,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 65905
+      }
+    },
+    {
+      "skill_id": "cartoon-stickman-sketch",
+      "bucket": "character_style",
+      "execution_mode": "runtime_engine",
+      "style_tokens": {
+        "bg_hex": "#FEF3C7",
+        "surface_hex": "#FFFFFF",
+        "ink_hex": "#0F172A",
+        "accent_hex": "#F59E0B",
+        "danger_hex": "#DC2626",
+        "line_boil_fps": 4,
+        "stroke_width": 3.0,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 240,
+        "spring_damping": 18,
+        "style_seed": 43279
+      }
+    },
+    {
+      "skill_id": "krita",
+      "bucket": "character_style",
+      "execution_mode": "runtime_engine",
+      "style_tokens": {
+        "bg_hex": "#0F172A",
+        "surface_hex": "#1E293B",
+        "ink_hex": "#F8FAFC",
+        "accent_hex": "#38BDF8",
+        "danger_hex": "#EF4444",
+        "line_boil_fps": 8,
+        "stroke_width": 3.0,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 34869
+      }
+    },
+    {
+      "skill_id": "libresprite",
+      "bucket": "rig_physics",
+      "execution_mode": "runtime_engine",
+      "style_tokens": {
+        "bg_hex": "#FFF1F2",
+        "surface_hex": "#FFFFFF",
+        "ink_hex": "#4C0519",
+        "accent_hex": "#F43F5E",
+        "danger_hex": "#9F1239",
+        "line_boil_fps": 8,
+        "stroke_width": 3.0,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 11811
+      }
+    },
+    {
+      "skill_id": "waifu2x",
+      "bucket": "stage_postfx",
+      "execution_mode": "runtime_engine",
+      "style_tokens": {
+        "bg_hex": "#FEF3C7",
+        "surface_hex": "#FFFFFF",
+        "ink_hex": "#0F172A",
+        "accent_hex": "#F59E0B",
+        "danger_hex": "#DC2626",
+        "line_boil_fps": 4,
+        "stroke_width": 2.5,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 62086
+      }
+    }
+  ],
+  "scripting_skills": [
+    "ams-captions-and-subtitles",
+    "ams-voice-and-audio",
+    "manimvox-voice",
+    "papercut-hook",
+    "papercut-script",
+    "papercut-strategy"
+  ],
+  "cutaway_palette": [
+    {
+      "skill_id": "explainer-video",
+      "archetype": "diagram_breakdown",
+      "usage_count_before": 0,
+      "style_tokens": {
+        "bg_hex": "#FEF3C7",
+        "surface_hex": "#FFFFFF",
+        "ink_hex": "#0F172A",
+        "accent_hex": "#F59E0B",
+        "danger_hex": "#DC2626",
+        "line_boil_fps": 8,
+        "stroke_width": 3.0,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 31940
+      },
+      "keywords": [
+        "anatomy",
+        "angle",
+        "bounce",
+        "butter",
+        "drop",
+        "explainer",
+        "flip",
+        "force",
+        "gravity",
+        "how",
+        "layer",
+        "mechanism",
+        "physics",
+        "spill",
+        "system",
+        "toast",
+        "why"
+      ]
+    },
+    {
+      "skill_id": "explainer-stickman-night-choice",
+      "archetype": "split_reality_vs_expectation",
+      "usage_count_before": 0,
+      "style_tokens": {
+        "bg_hex": "#111827",
+        "surface_hex": "#1F2937",
+        "ink_hex": "#F9FAFB",
+        "accent_hex": "#0C1223",
+        "danger_hex": "#F97316",
+        "line_boil_fps": 8,
+        "stroke_width": 3.0,
+        "paper_grain": 0.04,
+        "drop_shadow_depth": 5,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 48894
+      },
+      "keywords": [
+        "actually",
+        "after",
+        "analyzer",
+        "attempt",
+        "awake",
+        "battery",
+        "bed",
+        "big",
+        "black",
+        "blue",
+        "bpm",
+        "brain",
+        "bubble",
+        "bubbles",
+        "buffer",
+        "building",
+        "builds",
+        "built",
+        "canvas",
+        "caps",
+        "captions",
+        "card",
+        "changes",
+        "choice"
+      ]
+    },
+    {
+      "skill_id": "explainer-survival-scenario",
+      "archetype": "papercut_diorama",
+      "usage_count_before": 0,
+      "style_tokens": {
+        "bg_hex": "#111827",
+        "surface_hex": "#1F2937",
+        "ink_hex": "#F9FAFB",
+        "accent_hex": "#0D1831",
+        "danger_hex": "#F97316",
+        "line_boil_fps": 8,
+        "stroke_width": 3.0,
+        "paper_grain": 0.14,
+        "drop_shadow_depth": 10,
+        "spring_stiffness": 180,
+        "spring_damping": 22,
+        "style_seed": 78345
+      },
+      "keywords": [
+        "about",
+        "advantage",
+        "age",
+        "amber",
+        "any",
+        "apocalypse",
+        "bag",
+        "bed",
+        "bloom",
+        "bokeh",
+        "broken",
+        "builds",
+        "built",
+        "burning",
+        "bus",
+        "but",
+        "cab",
+        "calm",
+        "caption",
+        "card",
+        "cards",
+        "character",
+        "checklist",
+        "chips"
+      ]
+    }
+  ],
+  "skill_tokens": {
+    "enable_smear_frames": true,
+    "enable_speed_lines": true,
+    "enable_cel_shading": true,
+    "quarantined_token_sources": [
+      "ams-ai-video-and-splatting",
+      "animatediff",
+      "animeganv2",
+      "astraforge",
+      "astraforge-vfx",
+      "footage-music-video",
+      "magic-animate",
+      "text-to-3d",
+      "tooncrafter"
+    ],
+    "line_boil_fps": 8
+  }
+}

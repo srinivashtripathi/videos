@@ -1,0 +1,4752 @@
+{
+  "video_id": "pf_01_wool_blanket_ice",
+  "lang": "en",
+  "tts_backends_used": [
+    "kokoro"
+  ],
+  "whisper_model": "base.en",
+  "voice": "am_michael",
+  "voices_used": [
+    "blend(bm_lewis:0.60+am_onyx:0.40)"
+  ],
+  "lipsync_engines_used": [
+    "rhubarb:1.14.0"
+  ],
+  "lipsync_path": "audio/pf_01_wool_blanket_ice/lipsync_tracks.json",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "word_time_base": "scene_relative",
+  "alignment_skipped": false,
+  "prosody_path": "audio/pf_01_wool_blanket_ice/prosody.json",
+  "pause_windows": [],
+  "total_duration_sec": 45.128,
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "listener_id": "",
+      "voice": "blend(bm_lewis:0.60+am_onyx:0.40)",
+      "wav_path": "audio/pf_01_wool_blanket_ice/scene_1.wav",
+      "start_sec": 0.0,
+      "end_sec": 4.998,
+      "duration_sec": 4.998,
+      "narration": "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "O",
+          "start": 0.03,
+          "end": 0.14
+        },
+        {
+          "viseme": "L",
+          "start": 0.14,
+          "end": 0.25
+        },
+        {
+          "viseme": "E",
+          "start": 0.25,
+          "end": 0.36
+        },
+        {
+          "viseme": "L",
+          "start": 0.36,
+          "end": 0.47
+        },
+        {
+          "viseme": "U",
+          "start": 0.47,
+          "end": 0.597
+        },
+        {
+          "viseme": "L",
+          "start": 0.597,
+          "end": 0.723
+        },
+        {
+          "viseme": "E",
+          "start": 0.723,
+          "end": 0.85
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.43,
+          "end": 1.455
+        },
+        {
+          "viseme": "AI",
+          "start": 1.455,
+          "end": 1.48
+        },
+        {
+          "viseme": "L",
+          "start": 1.48,
+          "end": 1.505
+        },
+        {
+          "viseme": "AI",
+          "start": 1.505,
+          "end": 1.53
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.53,
+          "end": 1.618
+        },
+        {
+          "viseme": "L",
+          "start": 1.618,
+          "end": 1.706
+        },
+        {
+          "viseme": "AI",
+          "start": 1.706,
+          "end": 1.794
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.794,
+          "end": 1.882
+        },
+        {
+          "viseme": "E",
+          "start": 1.882,
+          "end": 1.97
+        },
+        {
+          "viseme": "E",
+          "start": 1.97,
+          "end": 2.02
+        },
+        {
+          "viseme": "L",
+          "start": 2.02,
+          "end": 2.07
+        },
+        {
+          "viseme": "L",
+          "start": 2.07,
+          "end": 2.137
+        },
+        {
+          "viseme": "AI",
+          "start": 2.137,
+          "end": 2.203
+        },
+        {
+          "viseme": "L",
+          "start": 2.203,
+          "end": 2.27
+        },
+        {
+          "viseme": "E",
+          "start": 2.27,
+          "end": 2.63
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.63,
+          "end": 2.723
+        },
+        {
+          "viseme": "L",
+          "start": 2.723,
+          "end": 2.817
+        },
+        {
+          "viseme": "O",
+          "start": 2.817,
+          "end": 2.91
+        },
+        {
+          "viseme": "E",
+          "start": 2.91,
+          "end": 2.998
+        },
+        {
+          "viseme": "L",
+          "start": 2.998,
+          "end": 3.086
+        },
+        {
+          "viseme": "E",
+          "start": 3.086,
+          "end": 3.174
+        },
+        {
+          "viseme": "L",
+          "start": 3.174,
+          "end": 3.262
+        },
+        {
+          "viseme": "E",
+          "start": 3.262,
+          "end": 3.35
+        },
+        {
+          "viseme": "L",
+          "start": 3.35,
+          "end": 3.53
+        },
+        {
+          "viseme": "E",
+          "start": 3.53,
+          "end": 3.71
+        },
+        {
+          "viseme": "WQ",
+          "start": 3.71,
+          "end": 3.79
+        },
+        {
+          "viseme": "U",
+          "start": 3.79,
+          "end": 3.87
+        },
+        {
+          "viseme": "L",
+          "start": 3.87,
+          "end": 3.95
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.95,
+          "end": 4.022
+        },
+        {
+          "viseme": "L",
+          "start": 4.022,
+          "end": 4.094
+        },
+        {
+          "viseme": "AI",
+          "start": 4.094,
+          "end": 4.166
+        },
+        {
+          "viseme": "L",
+          "start": 4.166,
+          "end": 4.238
+        },
+        {
+          "viseme": "E",
+          "start": 4.238,
+          "end": 4.31
+        }
+      ],
+      "lipsync_engine": "rhubarb:1.14.0",
+      "rhubarb_cues": [
+        {
+          "start": 0.0,
+          "end": 0.03,
+          "value": "X"
+        },
+        {
+          "start": 0.03,
+          "end": 0.14,
+          "value": "B"
+        },
+        {
+          "start": 0.14,
+          "end": 0.35,
+          "value": "E"
+        },
+        {
+          "start": 0.35,
+          "end": 0.56,
+          "value": "B"
+        },
+        {
+          "start": 0.56,
+          "end": 0.7,
+          "value": "F"
+        },
+        {
+          "start": 0.7,
+          "end": 0.77,
+          "value": "E"
+        },
+        {
+          "start": 0.77,
+          "end": 0.91,
+          "value": "H"
+        },
+        {
+          "start": 0.91,
+          "end": 1.05,
+          "value": "D"
+        },
+        {
+          "start": 1.05,
+          "end": 1.4,
+          "value": "B"
+        },
+        {
+          "start": 1.4,
+          "end": 1.51,
+          "value": "A"
+        },
+        {
+          "start": 1.51,
+          "end": 1.6,
+          "value": "D"
+        },
+        {
+          "start": 1.6,
+          "end": 1.67,
+          "value": "B"
+        },
+        {
+          "start": 1.67,
+          "end": 1.81,
+          "value": "C"
+        },
+        {
+          "start": 1.81,
+          "end": 1.88,
+          "value": "B"
+        },
+        {
+          "start": 1.88,
+          "end": 1.96,
+          "value": "A"
+        },
+        {
+          "start": 1.96,
+          "end": 2.05,
+          "value": "B"
+        },
+        {
+          "start": 2.05,
+          "end": 2.12,
+          "value": "C"
+        },
+        {
+          "start": 2.12,
+          "end": 2.26,
+          "value": "H"
+        },
+        {
+          "start": 2.26,
+          "end": 2.4,
+          "value": "C"
+        },
+        {
+          "start": 2.4,
+          "end": 2.47,
+          "value": "B"
+        },
+        {
+          "start": 2.47,
+          "end": 2.61,
+          "value": "C"
+        },
+        {
+          "start": 2.61,
+          "end": 2.75,
+          "value": "B"
+        },
+        {
+          "start": 2.75,
+          "end": 2.89,
+          "value": "A"
+        },
+        {
+          "start": 2.89,
+          "end": 2.97,
+          "value": "H"
+        },
+        {
+          "start": 2.97,
+          "end": 3.39,
+          "value": "B"
+        },
+        {
+          "start": 3.39,
+          "end": 3.46,
+          "value": "C"
+        },
+        {
+          "start": 3.46,
+          "end": 3.74,
+          "value": "B"
+        },
+        {
+          "start": 3.74,
+          "end": 4.02,
+          "value": "F"
+        },
+        {
+          "start": 4.02,
+          "end": 4.1,
+          "value": "A"
+        },
+        {
+          "start": 4.1,
+          "end": 4.23,
+          "value": "H"
+        },
+        {
+          "start": 4.23,
+          "end": 4.44,
+          "value": "C"
+        },
+        {
+          "start": 4.44,
+          "end": 4.72,
+          "value": "B"
+        },
+        {
+          "start": 4.72,
+          "end": 4.99,
+          "value": "X"
+        }
+      ],
+      "segments": [
+        {
+          "text": "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+          "start": 0.0,
+          "end": 4.36,
+          "global_start": 0.0,
+          "global_end": 4.36
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.08,
+          "global_start": 0.0,
+          "global_end": 0.08
+        },
+        {
+          "word": "scorching",
+          "start": 0.08,
+          "end": 0.52,
+          "global_start": 0.08,
+          "global_end": 0.52
+        },
+        {
+          "word": "July,",
+          "start": 0.52,
+          "end": 0.9,
+          "global_start": 0.52,
+          "global_end": 0.9
+        },
+        {
+          "word": "Mara",
+          "start": 1.48,
+          "end": 1.58,
+          "global_start": 1.48,
+          "global_end": 1.58
+        },
+        {
+          "word": "wrapped",
+          "start": 1.58,
+          "end": 2.02,
+          "global_start": 1.58,
+          "global_end": 2.02
+        },
+        {
+          "word": "her",
+          "start": 2.02,
+          "end": 2.12,
+          "global_start": 2.02,
+          "global_end": 2.12
+        },
+        {
+          "word": "last",
+          "start": 2.12,
+          "end": 2.32,
+          "global_start": 2.12,
+          "global_end": 2.32
+        },
+        {
+          "word": "ice",
+          "start": 2.32,
+          "end": 2.68,
+          "global_start": 2.32,
+          "global_end": 2.68
+        },
+        {
+          "word": "block",
+          "start": 2.68,
+          "end": 2.96,
+          "global_start": 2.68,
+          "global_end": 2.96
+        },
+        {
+          "word": "inside",
+          "start": 2.96,
+          "end": 3.4,
+          "global_start": 2.96,
+          "global_end": 3.4
+        },
+        {
+          "word": "thick",
+          "start": 3.4,
+          "end": 3.76,
+          "global_start": 3.4,
+          "global_end": 3.76
+        },
+        {
+          "word": "wool",
+          "start": 3.76,
+          "end": 4.0,
+          "global_start": 3.76,
+          "global_end": 4.0
+        },
+        {
+          "word": "blankets.",
+          "start": 4.0,
+          "end": 4.36,
+          "global_start": 4.0,
+          "global_end": 4.36
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "listener_id": "",
+      "voice": "blend(bm_lewis:0.60+am_onyx:0.40)",
+      "wav_path": "audio/pf_01_wool_blanket_ice/scene_2.wav",
+      "start_sec": 4.998,
+      "end_sec": 15.457,
+      "duration_sec": 10.459,
+      "narration": "Brant laughed before the whole square. \"What?! Wool warms people\u2014you just cooked your own ice!\" He bet twenty silver coins that his bare block under the awning would outlast hers by noon.",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.005,
+          "end": 0.06
+        },
+        {
+          "viseme": "AI",
+          "start": 0.06,
+          "end": 0.115
+        },
+        {
+          "viseme": "L",
+          "start": 0.115,
+          "end": 0.17
+        },
+        {
+          "viseme": "L",
+          "start": 0.17,
+          "end": 0.206
+        },
+        {
+          "viseme": "AI",
+          "start": 0.206,
+          "end": 0.242
+        },
+        {
+          "viseme": "U",
+          "start": 0.242,
+          "end": 0.278
+        },
+        {
+          "viseme": "E",
+          "start": 0.278,
+          "end": 0.314
+        },
+        {
+          "viseme": "L",
+          "start": 0.314,
+          "end": 0.35
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.35,
+          "end": 0.418
+        },
+        {
+          "viseme": "E",
+          "start": 0.418,
+          "end": 0.486
+        },
+        {
+          "viseme": "FV",
+          "start": 0.486,
+          "end": 0.554
+        },
+        {
+          "viseme": "O",
+          "start": 0.554,
+          "end": 0.622
+        },
+        {
+          "viseme": "L",
+          "start": 0.622,
+          "end": 0.69
+        },
+        {
+          "viseme": "L",
+          "start": 0.69,
+          "end": 0.8
+        },
+        {
+          "viseme": "E",
+          "start": 0.8,
+          "end": 0.91
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.91,
+          "end": 0.95
+        },
+        {
+          "viseme": "O",
+          "start": 0.95,
+          "end": 0.99
+        },
+        {
+          "viseme": "L",
+          "start": 0.99,
+          "end": 1.03
+        },
+        {
+          "viseme": "E",
+          "start": 1.03,
+          "end": 1.07
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.07,
+          "end": 1.13
+        },
+        {
+          "viseme": "U",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "viseme": "AI",
+          "start": 1.19,
+          "end": 1.25
+        },
+        {
+          "viseme": "L",
+          "start": 1.25,
+          "end": 1.31
+        },
+        {
+          "viseme": "E",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.13,
+          "end": 2.177
+        },
+        {
+          "viseme": "AI",
+          "start": 2.177,
+          "end": 2.223
+        },
+        {
+          "viseme": "L",
+          "start": 2.223,
+          "end": 2.27
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.83,
+          "end": 2.85
+        },
+        {
+          "viseme": "E",
+          "start": 2.843,
+          "end": 2.863
+        },
+        {
+          "viseme": "L",
+          "start": 2.857,
+          "end": 2.877
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.97,
+          "end": 3.035
+        },
+        {
+          "viseme": "AI",
+          "start": 3.035,
+          "end": 3.1
+        },
+        {
+          "viseme": "L",
+          "start": 3.1,
+          "end": 3.165
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.165,
+          "end": 3.23
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.23,
+          "end": 3.262
+        },
+        {
+          "viseme": "E",
+          "start": 3.262,
+          "end": 3.294
+        },
+        {
+          "viseme": "O",
+          "start": 3.294,
+          "end": 3.326
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.326,
+          "end": 3.358
+        },
+        {
+          "viseme": "L",
+          "start": 3.358,
+          "end": 3.39
+        },
+        {
+          "viseme": "E",
+          "start": 3.83,
+          "end": 3.89
+        },
+        {
+          "viseme": "U",
+          "start": 3.89,
+          "end": 3.95
+        },
+        {
+          "viseme": "U",
+          "start": 3.95,
+          "end": 4.03
+        },
+        {
+          "viseme": "L",
+          "start": 4.03,
+          "end": 4.11
+        },
+        {
+          "viseme": "U",
+          "start": 4.11,
+          "end": 4.177
+        },
+        {
+          "viseme": "E",
+          "start": 4.177,
+          "end": 4.243
+        },
+        {
+          "viseme": "L",
+          "start": 4.243,
+          "end": 4.31
+        },
+        {
+          "viseme": "E",
+          "start": 4.31,
+          "end": 4.383
+        },
+        {
+          "viseme": "U",
+          "start": 4.383,
+          "end": 4.457
+        },
+        {
+          "viseme": "L",
+          "start": 4.457,
+          "end": 4.53
+        },
+        {
+          "viseme": "U",
+          "start": 4.53,
+          "end": 4.63
+        },
+        {
+          "viseme": "L",
+          "start": 4.63,
+          "end": 4.73
+        },
+        {
+          "viseme": "E",
+          "start": 4.73,
+          "end": 4.97
+        },
+        {
+          "viseme": "E",
+          "start": 5.51,
+          "end": 5.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.59,
+          "end": 5.637
+        },
+        {
+          "viseme": "E",
+          "start": 5.637,
+          "end": 5.683
+        },
+        {
+          "viseme": "L",
+          "start": 5.683,
+          "end": 5.73
+        },
+        {
+          "viseme": "L",
+          "start": 5.73,
+          "end": 5.79
+        },
+        {
+          "viseme": "WQ",
+          "start": 5.79,
+          "end": 5.85
+        },
+        {
+          "viseme": "E",
+          "start": 5.85,
+          "end": 5.91
+        },
+        {
+          "viseme": "L",
+          "start": 5.91,
+          "end": 5.97
+        },
+        {
+          "viseme": "E",
+          "start": 5.97,
+          "end": 6.03
+        },
+        {
+          "viseme": "E",
+          "start": 6.03,
+          "end": 6.094
+        },
+        {
+          "viseme": "L",
+          "start": 6.094,
+          "end": 6.158
+        },
+        {
+          "viseme": "FV",
+          "start": 6.158,
+          "end": 6.222
+        },
+        {
+          "viseme": "E",
+          "start": 6.222,
+          "end": 6.286
+        },
+        {
+          "viseme": "L",
+          "start": 6.286,
+          "end": 6.35
+        },
+        {
+          "viseme": "O",
+          "start": 6.35,
+          "end": 6.457
+        },
+        {
+          "viseme": "E",
+          "start": 6.457,
+          "end": 6.563
+        },
+        {
+          "viseme": "L",
+          "start": 6.563,
+          "end": 6.67
+        },
+        {
+          "viseme": "L",
+          "start": 6.67,
+          "end": 6.81
+        },
+        {
+          "viseme": "AI",
+          "start": 6.81,
+          "end": 6.95
+        },
+        {
+          "viseme": "L",
+          "start": 6.95,
+          "end": 7.09
+        },
+        {
+          "viseme": "E",
+          "start": 7.09,
+          "end": 7.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 7.21,
+          "end": 7.27
+        },
+        {
+          "viseme": "AI",
+          "start": 7.27,
+          "end": 7.33
+        },
+        {
+          "viseme": "L",
+          "start": 7.33,
+          "end": 7.39
+        },
+        {
+          "viseme": "E",
+          "start": 7.39,
+          "end": 7.45
+        },
+        {
+          "viseme": "MBP",
+          "start": 7.45,
+          "end": 7.563
+        },
+        {
+          "viseme": "L",
+          "start": 7.563,
+          "end": 7.677
+        },
+        {
+          "viseme": "O",
+          "start": 7.677,
+          "end": 7.79
+        },
+        {
+          "viseme": "U",
+          "start": 7.79,
+          "end": 7.845
+        },
+        {
+          "viseme": "L",
+          "start": 7.845,
+          "end": 7.9
+        },
+        {
+          "viseme": "E",
+          "start": 7.9,
+          "end": 7.955
+        },
+        {
+          "viseme": "L",
+          "start": 7.955,
+          "end": 8.01
+        },
+        {
+          "viseme": "L",
+          "start": 8.01,
+          "end": 8.11
+        },
+        {
+          "viseme": "E",
+          "start": 8.11,
+          "end": 8.21
+        },
+        {
+          "viseme": "AI",
+          "start": 8.21,
+          "end": 8.278
+        },
+        {
+          "viseme": "WQ",
+          "start": 8.278,
+          "end": 8.346
+        },
+        {
+          "viseme": "L",
+          "start": 8.346,
+          "end": 8.414
+        },
+        {
+          "viseme": "E",
+          "start": 8.414,
+          "end": 8.482
+        },
+        {
+          "viseme": "L",
+          "start": 8.482,
+          "end": 8.55
+        },
+        {
+          "viseme": "WQ",
+          "start": 8.55,
+          "end": 8.603
+        },
+        {
+          "viseme": "U",
+          "start": 8.603,
+          "end": 8.657
+        },
+        {
+          "viseme": "L",
+          "start": 8.657,
+          "end": 8.71
+        },
+        {
+          "viseme": "U",
+          "start": 8.71,
+          "end": 8.82
+        },
+        {
+          "viseme": "L",
+          "start": 8.82,
+          "end": 8.93
+        },
+        {
+          "viseme": "AI",
+          "start": 8.93,
+          "end": 9.04
+        },
+        {
+          "viseme": "L",
+          "start": 9.04,
+          "end": 9.15
+        },
+        {
+          "viseme": "U",
+          "start": 9.15,
+          "end": 9.37
+        },
+        {
+          "viseme": "MBP",
+          "start": 9.37,
+          "end": 9.49
+        },
+        {
+          "viseme": "E",
+          "start": 9.49,
+          "end": 9.61
+        },
+        {
+          "viseme": "L",
+          "start": 9.61,
+          "end": 9.69
+        },
+        {
+          "viseme": "U",
+          "start": 9.69,
+          "end": 9.77
+        },
+        {
+          "viseme": "L",
+          "start": 9.77,
+          "end": 9.85
+        }
+      ],
+      "lipsync_engine": "rhubarb:1.14.0",
+      "rhubarb_cues": [
+        {
+          "start": 0.0,
+          "end": 0.03,
+          "value": "X"
+        },
+        {
+          "start": 0.03,
+          "end": 0.09,
+          "value": "B"
+        },
+        {
+          "start": 0.09,
+          "end": 0.14,
+          "value": "C"
+        },
+        {
+          "start": 0.14,
+          "end": 0.21,
+          "value": "B"
+        },
+        {
+          "start": 0.21,
+          "end": 0.35,
+          "value": "H"
+        },
+        {
+          "start": 0.35,
+          "end": 0.49,
+          "value": "C"
+        },
+        {
+          "start": 0.49,
+          "end": 0.56,
+          "value": "B"
+        },
+        {
+          "start": 0.56,
+          "end": 0.64,
+          "value": "A"
+        },
+        {
+          "start": 0.64,
+          "end": 0.71,
+          "value": "B"
+        },
+        {
+          "start": 0.71,
+          "end": 0.78,
+          "value": "G"
+        },
+        {
+          "start": 0.78,
+          "end": 0.92,
+          "value": "E"
+        },
+        {
+          "start": 0.92,
+          "end": 0.99,
+          "value": "C"
+        },
+        {
+          "start": 0.99,
+          "end": 1.13,
+          "value": "E"
+        },
+        {
+          "start": 1.13,
+          "end": 1.27,
+          "value": "F"
+        },
+        {
+          "start": 1.27,
+          "end": 1.41,
+          "value": "B"
+        },
+        {
+          "start": 1.41,
+          "end": 1.48,
+          "value": "F"
+        },
+        {
+          "start": 1.48,
+          "end": 1.55,
+          "value": "C"
+        },
+        {
+          "start": 1.55,
+          "end": 1.76,
+          "value": "B"
+        },
+        {
+          "start": 1.76,
+          "end": 2.19,
+          "value": "X"
+        },
+        {
+          "start": 2.19,
+          "end": 2.25,
+          "value": "F"
+        },
+        {
+          "start": 2.25,
+          "end": 2.38,
+          "value": "C"
+        },
+        {
+          "start": 2.38,
+          "end": 2.69,
+          "value": "B"
+        },
+        {
+          "start": 2.69,
+          "end": 3.07,
+          "value": "F"
+        },
+        {
+          "start": 3.07,
+          "end": 3.14,
+          "value": "E"
+        },
+        {
+          "start": 3.14,
+          "end": 3.2,
+          "value": "A"
+        },
+        {
+          "start": 3.2,
+          "end": 3.26,
+          "value": "B"
+        },
+        {
+          "start": 3.26,
+          "end": 3.32,
+          "value": "A"
+        },
+        {
+          "start": 3.32,
+          "end": 3.44,
+          "value": "B"
+        },
+        {
+          "start": 3.44,
+          "end": 3.52,
+          "value": "A"
+        },
+        {
+          "start": 3.52,
+          "end": 3.63,
+          "value": "C"
+        },
+        {
+          "start": 3.63,
+          "end": 3.77,
+          "value": "H"
+        },
+        {
+          "start": 3.77,
+          "end": 3.91,
+          "value": "C"
+        },
+        {
+          "start": 3.91,
+          "end": 4.05,
+          "value": "F"
+        },
+        {
+          "start": 4.05,
+          "end": 4.12,
+          "value": "B"
+        },
+        {
+          "start": 4.12,
+          "end": 4.61,
+          "value": "F"
+        },
+        {
+          "start": 4.61,
+          "end": 4.68,
+          "value": "E"
+        },
+        {
+          "start": 4.68,
+          "end": 4.75,
+          "value": "F"
+        },
+        {
+          "start": 4.75,
+          "end": 4.96,
+          "value": "C"
+        },
+        {
+          "start": 4.96,
+          "end": 5.24,
+          "value": "B"
+        },
+        {
+          "start": 5.24,
+          "end": 5.52,
+          "value": "X"
+        },
+        {
+          "start": 5.52,
+          "end": 5.6,
+          "value": "B"
+        },
+        {
+          "start": 5.6,
+          "end": 5.68,
+          "value": "A"
+        },
+        {
+          "start": 5.68,
+          "end": 5.77,
+          "value": "C"
+        },
+        {
+          "start": 5.77,
+          "end": 5.98,
+          "value": "B"
+        },
+        {
+          "start": 5.98,
+          "end": 6.05,
+          "value": "F"
+        },
+        {
+          "start": 6.05,
+          "end": 6.4,
+          "value": "B"
+        },
+        {
+          "start": 6.4,
+          "end": 6.47,
+          "value": "G"
+        },
+        {
+          "start": 6.47,
+          "end": 6.75,
+          "value": "E"
+        },
+        {
+          "start": 6.75,
+          "end": 7.24,
+          "value": "B"
+        },
+        {
+          "start": 7.24,
+          "end": 7.32,
+          "value": "A"
+        },
+        {
+          "start": 7.32,
+          "end": 7.61,
+          "value": "C"
+        },
+        {
+          "start": 7.61,
+          "end": 7.73,
+          "value": "A"
+        },
+        {
+          "start": 7.73,
+          "end": 7.78,
+          "value": "H"
+        },
+        {
+          "start": 7.78,
+          "end": 7.9,
+          "value": "D"
+        },
+        {
+          "start": 7.9,
+          "end": 8.32,
+          "value": "B"
+        },
+        {
+          "start": 8.32,
+          "end": 8.39,
+          "value": "F"
+        },
+        {
+          "start": 8.39,
+          "end": 8.46,
+          "value": "E"
+        },
+        {
+          "start": 8.46,
+          "end": 8.67,
+          "value": "B"
+        },
+        {
+          "start": 8.67,
+          "end": 8.74,
+          "value": "F"
+        },
+        {
+          "start": 8.74,
+          "end": 8.88,
+          "value": "C"
+        },
+        {
+          "start": 8.88,
+          "end": 8.95,
+          "value": "B"
+        },
+        {
+          "start": 8.95,
+          "end": 9.16,
+          "value": "H"
+        },
+        {
+          "start": 9.16,
+          "end": 9.23,
+          "value": "C"
+        },
+        {
+          "start": 9.23,
+          "end": 9.44,
+          "value": "B"
+        },
+        {
+          "start": 9.44,
+          "end": 9.52,
+          "value": "A"
+        },
+        {
+          "start": 9.52,
+          "end": 9.66,
+          "value": "C"
+        },
+        {
+          "start": 9.66,
+          "end": 9.73,
+          "value": "B"
+        },
+        {
+          "start": 9.73,
+          "end": 10.15,
+          "value": "F"
+        },
+        {
+          "start": 10.15,
+          "end": 10.45,
+          "value": "X"
+        }
+      ],
+      "segments": [
+        {
+          "text": "Brant laughed before the whole square.",
+          "start": 0.0,
+          "end": 1.42,
+          "global_start": 4.998,
+          "global_end": 6.418
+        },
+        {
+          "text": "What?",
+          "start": 2.18,
+          "end": 2.32,
+          "global_start": 7.178,
+          "global_end": 7.318
+        },
+        {
+          "text": "Well, warms people, you just cooked your own ice.",
+          "start": 2.88,
+          "end": 5.02,
+          "global_start": 7.878,
+          "global_end": 10.018
+        },
+        {
+          "text": "He bet twenty silver coins that his bare block under the awning would outlast us by noon.",
+          "start": 5.56,
+          "end": 9.9,
+          "global_start": 10.558,
+          "global_end": 14.898
+        }
+      ],
+      "words": [
+        {
+          "word": "Brant",
+          "start": 0.0,
+          "end": 0.22,
+          "global_start": 4.998,
+          "global_end": 5.218
+        },
+        {
+          "word": "laughed",
+          "start": 0.22,
+          "end": 0.4,
+          "global_start": 5.218,
+          "global_end": 5.398
+        },
+        {
+          "word": "before",
+          "start": 0.4,
+          "end": 0.74,
+          "global_start": 5.398,
+          "global_end": 5.738
+        },
+        {
+          "word": "the",
+          "start": 0.74,
+          "end": 0.96,
+          "global_start": 5.738,
+          "global_end": 5.958
+        },
+        {
+          "word": "whole",
+          "start": 0.96,
+          "end": 1.12,
+          "global_start": 5.958,
+          "global_end": 6.118
+        },
+        {
+          "word": "square.",
+          "start": 1.12,
+          "end": 1.42,
+          "global_start": 6.118,
+          "global_end": 6.418
+        },
+        {
+          "word": "What?",
+          "start": 2.18,
+          "end": 2.32,
+          "global_start": 7.178,
+          "global_end": 7.318
+        },
+        {
+          "word": "Well,",
+          "start": 2.88,
+          "end": 2.89,
+          "global_start": 7.878,
+          "global_end": 7.888
+        },
+        {
+          "word": "warms",
+          "start": 3.02,
+          "end": 3.28,
+          "global_start": 8.018,
+          "global_end": 8.278
+        },
+        {
+          "word": "people,",
+          "start": 3.28,
+          "end": 3.44,
+          "global_start": 8.278,
+          "global_end": 8.438
+        },
+        {
+          "word": "you",
+          "start": 3.88,
+          "end": 4.0,
+          "global_start": 8.878,
+          "global_end": 8.998
+        },
+        {
+          "word": "just",
+          "start": 4.0,
+          "end": 4.16,
+          "global_start": 8.998,
+          "global_end": 9.158
+        },
+        {
+          "word": "cooked",
+          "start": 4.16,
+          "end": 4.36,
+          "global_start": 9.158,
+          "global_end": 9.358
+        },
+        {
+          "word": "your",
+          "start": 4.36,
+          "end": 4.58,
+          "global_start": 9.358,
+          "global_end": 9.578
+        },
+        {
+          "word": "own",
+          "start": 4.58,
+          "end": 4.78,
+          "global_start": 9.578,
+          "global_end": 9.778
+        },
+        {
+          "word": "ice.",
+          "start": 4.78,
+          "end": 5.02,
+          "global_start": 9.778,
+          "global_end": 10.018
+        },
+        {
+          "word": "He",
+          "start": 5.56,
+          "end": 5.64,
+          "global_start": 10.558,
+          "global_end": 10.638
+        },
+        {
+          "word": "bet",
+          "start": 5.64,
+          "end": 5.78,
+          "global_start": 10.638,
+          "global_end": 10.778
+        },
+        {
+          "word": "twenty",
+          "start": 5.78,
+          "end": 6.08,
+          "global_start": 10.778,
+          "global_end": 11.078
+        },
+        {
+          "word": "silver",
+          "start": 6.08,
+          "end": 6.4,
+          "global_start": 11.078,
+          "global_end": 11.398
+        },
+        {
+          "word": "coins",
+          "start": 6.4,
+          "end": 6.72,
+          "global_start": 11.398,
+          "global_end": 11.718
+        },
+        {
+          "word": "that",
+          "start": 6.72,
+          "end": 7.14,
+          "global_start": 11.718,
+          "global_end": 12.138
+        },
+        {
+          "word": "his",
+          "start": 7.14,
+          "end": 7.26,
+          "global_start": 12.138,
+          "global_end": 12.258
+        },
+        {
+          "word": "bare",
+          "start": 7.26,
+          "end": 7.5,
+          "global_start": 12.258,
+          "global_end": 12.498
+        },
+        {
+          "word": "block",
+          "start": 7.5,
+          "end": 7.84,
+          "global_start": 12.498,
+          "global_end": 12.838
+        },
+        {
+          "word": "under",
+          "start": 7.84,
+          "end": 8.06,
+          "global_start": 12.838,
+          "global_end": 13.058
+        },
+        {
+          "word": "the",
+          "start": 8.06,
+          "end": 8.26,
+          "global_start": 13.058,
+          "global_end": 13.258
+        },
+        {
+          "word": "awning",
+          "start": 8.26,
+          "end": 8.6,
+          "global_start": 13.258,
+          "global_end": 13.598
+        },
+        {
+          "word": "would",
+          "start": 8.6,
+          "end": 8.76,
+          "global_start": 13.598,
+          "global_end": 13.758
+        },
+        {
+          "word": "outlast",
+          "start": 8.76,
+          "end": 9.2,
+          "global_start": 13.758,
+          "global_end": 14.198
+        },
+        {
+          "word": "us",
+          "start": 9.2,
+          "end": 9.42,
+          "global_start": 14.198,
+          "global_end": 14.418
+        },
+        {
+          "word": "by",
+          "start": 9.42,
+          "end": 9.66,
+          "global_start": 14.418,
+          "global_end": 14.658
+        },
+        {
+          "word": "noon.",
+          "start": 9.66,
+          "end": 9.9,
+          "global_start": 14.658,
+          "global_end": 14.898
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "listener_id": "",
+      "voice": "blend(bm_lewis:0.60+am_onyx:0.40)",
+      "wav_path": "audio/pf_01_wool_blanket_ice/scene_3.wav",
+      "start_sec": 15.457,
+      "end_sec": 25.127,
+      "duration_sec": 9.67,
+      "narration": "Hours ticked past under the blistering sun. Crowds swarmed Brant's stall as meltwater flooded his boots, while Mara stayed quiet beside her wool-bundled crate.",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "U",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "viseme": "L",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "viseme": "L",
+          "start": 0.19,
+          "end": 0.33
+        },
+        {
+          "viseme": "E",
+          "start": 0.33,
+          "end": 0.47
+        },
+        {
+          "viseme": "L",
+          "start": 0.47,
+          "end": 0.61
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.61,
+          "end": 0.683
+        },
+        {
+          "viseme": "AI",
+          "start": 0.683,
+          "end": 0.757
+        },
+        {
+          "viseme": "L",
+          "start": 0.757,
+          "end": 0.83
+        },
+        {
+          "viseme": "U",
+          "start": 0.83,
+          "end": 0.9
+        },
+        {
+          "viseme": "L",
+          "start": 0.9,
+          "end": 0.97
+        },
+        {
+          "viseme": "E",
+          "start": 0.97,
+          "end": 1.04
+        },
+        {
+          "viseme": "L",
+          "start": 1.04,
+          "end": 1.11
+        },
+        {
+          "viseme": "L",
+          "start": 1.11,
+          "end": 1.19
+        },
+        {
+          "viseme": "E",
+          "start": 1.19,
+          "end": 1.27
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.27,
+          "end": 1.354
+        },
+        {
+          "viseme": "L",
+          "start": 1.354,
+          "end": 1.438
+        },
+        {
+          "viseme": "E",
+          "start": 1.438,
+          "end": 1.522
+        },
+        {
+          "viseme": "L",
+          "start": 1.522,
+          "end": 1.606
+        },
+        {
+          "viseme": "E",
+          "start": 1.606,
+          "end": 1.69
+        },
+        {
+          "viseme": "U",
+          "start": 1.69,
+          "end": 1.82
+        },
+        {
+          "viseme": "L",
+          "start": 1.82,
+          "end": 1.95
+        },
+        {
+          "viseme": "L",
+          "start": 2.89,
+          "end": 2.91
+        },
+        {
+          "viseme": "U",
+          "start": 2.903,
+          "end": 2.923
+        },
+        {
+          "viseme": "L",
+          "start": 2.917,
+          "end": 2.937
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.89,
+          "end": 3.01
+        },
+        {
+          "viseme": "AI",
+          "start": 3.01,
+          "end": 3.13
+        },
+        {
+          "viseme": "L",
+          "start": 3.13,
+          "end": 3.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.25,
+          "end": 3.37
+        },
+        {
+          "viseme": "E",
+          "start": 3.37,
+          "end": 3.49
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.49,
+          "end": 3.595
+        },
+        {
+          "viseme": "L",
+          "start": 3.595,
+          "end": 3.7
+        },
+        {
+          "viseme": "AI",
+          "start": 3.7,
+          "end": 3.805
+        },
+        {
+          "viseme": "L",
+          "start": 3.805,
+          "end": 3.91
+        },
+        {
+          "viseme": "L",
+          "start": 3.91,
+          "end": 3.99
+        },
+        {
+          "viseme": "AI",
+          "start": 3.99,
+          "end": 4.07
+        },
+        {
+          "viseme": "L",
+          "start": 4.07,
+          "end": 4.15
+        },
+        {
+          "viseme": "AI",
+          "start": 4.15,
+          "end": 4.57
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.57,
+          "end": 4.666
+        },
+        {
+          "viseme": "E",
+          "start": 4.666,
+          "end": 4.762
+        },
+        {
+          "viseme": "L",
+          "start": 4.762,
+          "end": 4.858
+        },
+        {
+          "viseme": "WQ",
+          "start": 4.858,
+          "end": 4.954
+        },
+        {
+          "viseme": "AI",
+          "start": 4.954,
+          "end": 5.05
+        },
+        {
+          "viseme": "FV",
+          "start": 5.05,
+          "end": 5.11
+        },
+        {
+          "viseme": "L",
+          "start": 5.11,
+          "end": 5.17
+        },
+        {
+          "viseme": "U",
+          "start": 5.17,
+          "end": 5.23
+        },
+        {
+          "viseme": "L",
+          "start": 5.23,
+          "end": 5.29
+        },
+        {
+          "viseme": "E",
+          "start": 5.29,
+          "end": 5.35
+        },
+        {
+          "viseme": "E",
+          "start": 5.35,
+          "end": 5.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.67,
+          "end": 5.743
+        },
+        {
+          "viseme": "U",
+          "start": 5.743,
+          "end": 5.817
+        },
+        {
+          "viseme": "L",
+          "start": 5.817,
+          "end": 5.89
+        },
+        {
+          "viseme": "WQ",
+          "start": 5.89,
+          "end": 6.05
+        },
+        {
+          "viseme": "E",
+          "start": 6.05,
+          "end": 6.21
+        },
+        {
+          "viseme": "L",
+          "start": 6.21,
+          "end": 6.37
+        },
+        {
+          "viseme": "E",
+          "start": 6.37,
+          "end": 6.53
+        },
+        {
+          "viseme": "MBP",
+          "start": 6.53,
+          "end": 6.57
+        },
+        {
+          "viseme": "AI",
+          "start": 6.57,
+          "end": 6.61
+        },
+        {
+          "viseme": "L",
+          "start": 6.61,
+          "end": 6.65
+        },
+        {
+          "viseme": "AI",
+          "start": 6.65,
+          "end": 6.69
+        },
+        {
+          "viseme": "L",
+          "start": 6.69,
+          "end": 6.8
+        },
+        {
+          "viseme": "AI",
+          "start": 6.8,
+          "end": 6.91
+        },
+        {
+          "viseme": "E",
+          "start": 6.91,
+          "end": 7.02
+        },
+        {
+          "viseme": "L",
+          "start": 7.02,
+          "end": 7.13
+        },
+        {
+          "viseme": "WQ",
+          "start": 7.13,
+          "end": 7.205
+        },
+        {
+          "viseme": "U",
+          "start": 7.205,
+          "end": 7.28
+        },
+        {
+          "viseme": "E",
+          "start": 7.28,
+          "end": 7.355
+        },
+        {
+          "viseme": "L",
+          "start": 7.355,
+          "end": 7.43
+        },
+        {
+          "viseme": "MBP",
+          "start": 7.43,
+          "end": 7.545
+        },
+        {
+          "viseme": "E",
+          "start": 7.545,
+          "end": 7.66
+        },
+        {
+          "viseme": "L",
+          "start": 7.66,
+          "end": 7.775
+        },
+        {
+          "viseme": "E",
+          "start": 7.775,
+          "end": 7.89
+        },
+        {
+          "viseme": "E",
+          "start": 7.89,
+          "end": 8.02
+        },
+        {
+          "viseme": "L",
+          "start": 8.02,
+          "end": 8.15
+        },
+        {
+          "viseme": "WQ",
+          "start": 8.15,
+          "end": 8.21
+        },
+        {
+          "viseme": "U",
+          "start": 8.21,
+          "end": 8.27
+        },
+        {
+          "viseme": "L",
+          "start": 8.27,
+          "end": 8.33
+        },
+        {
+          "viseme": "MBP",
+          "start": 8.33,
+          "end": 8.426
+        },
+        {
+          "viseme": "U",
+          "start": 8.426,
+          "end": 8.522
+        },
+        {
+          "viseme": "L",
+          "start": 8.522,
+          "end": 8.618
+        },
+        {
+          "viseme": "E",
+          "start": 8.618,
+          "end": 8.714
+        },
+        {
+          "viseme": "L",
+          "start": 8.714,
+          "end": 8.81
+        },
+        {
+          "viseme": "L",
+          "start": 8.81,
+          "end": 8.88
+        },
+        {
+          "viseme": "AI",
+          "start": 8.88,
+          "end": 8.95
+        },
+        {
+          "viseme": "L",
+          "start": 8.95,
+          "end": 9.02
+        },
+        {
+          "viseme": "E",
+          "start": 9.02,
+          "end": 9.09
+        }
+      ],
+      "lipsync_engine": "rhubarb:1.14.0",
+      "rhubarb_cues": [
+        {
+          "start": 0.0,
+          "end": 0.03,
+          "value": "X"
+        },
+        {
+          "start": 0.03,
+          "end": 0.14,
+          "value": "C"
+        },
+        {
+          "start": 0.14,
+          "end": 0.28,
+          "value": "E"
+        },
+        {
+          "start": 0.28,
+          "end": 0.63,
+          "value": "B"
+        },
+        {
+          "start": 0.63,
+          "end": 0.71,
+          "value": "A"
+        },
+        {
+          "start": 0.71,
+          "end": 0.98,
+          "value": "C"
+        },
+        {
+          "start": 0.98,
+          "end": 1.26,
+          "value": "B"
+        },
+        {
+          "start": 1.26,
+          "end": 1.34,
+          "value": "A"
+        },
+        {
+          "start": 1.34,
+          "end": 1.89,
+          "value": "B"
+        },
+        {
+          "start": 1.89,
+          "end": 2.17,
+          "value": "C"
+        },
+        {
+          "start": 2.17,
+          "end": 2.61,
+          "value": "X"
+        },
+        {
+          "start": 2.61,
+          "end": 2.83,
+          "value": "B"
+        },
+        {
+          "start": 2.83,
+          "end": 2.9,
+          "value": "C"
+        },
+        {
+          "start": 2.9,
+          "end": 3.25,
+          "value": "B"
+        },
+        {
+          "start": 3.25,
+          "end": 3.32,
+          "value": "F"
+        },
+        {
+          "start": 3.32,
+          "end": 3.39,
+          "value": "E"
+        },
+        {
+          "start": 3.39,
+          "end": 3.46,
+          "value": "A"
+        },
+        {
+          "start": 3.46,
+          "end": 3.54,
+          "value": "B"
+        },
+        {
+          "start": 3.54,
+          "end": 3.66,
+          "value": "A"
+        },
+        {
+          "start": 3.66,
+          "end": 3.75,
+          "value": "B"
+        },
+        {
+          "start": 3.75,
+          "end": 3.82,
+          "value": "C"
+        },
+        {
+          "start": 3.82,
+          "end": 4.03,
+          "value": "B"
+        },
+        {
+          "start": 4.03,
+          "end": 4.24,
+          "value": "E"
+        },
+        {
+          "start": 4.24,
+          "end": 4.5,
+          "value": "H"
+        },
+        {
+          "start": 4.5,
+          "end": 4.61,
+          "value": "C"
+        },
+        {
+          "start": 4.61,
+          "end": 4.68,
+          "value": "B"
+        },
+        {
+          "start": 4.68,
+          "end": 4.76,
+          "value": "A"
+        },
+        {
+          "start": 4.76,
+          "end": 4.84,
+          "value": "C"
+        },
+        {
+          "start": 4.84,
+          "end": 4.98,
+          "value": "B"
+        },
+        {
+          "start": 4.98,
+          "end": 5.05,
+          "value": "F"
+        },
+        {
+          "start": 5.05,
+          "end": 5.26,
+          "value": "B"
+        },
+        {
+          "start": 5.26,
+          "end": 5.33,
+          "value": "G"
+        },
+        {
+          "start": 5.33,
+          "end": 5.4,
+          "value": "H"
+        },
+        {
+          "start": 5.4,
+          "end": 5.68,
+          "value": "B"
+        },
+        {
+          "start": 5.68,
+          "end": 5.76,
+          "value": "A"
+        },
+        {
+          "start": 5.76,
+          "end": 6.05,
+          "value": "F"
+        },
+        {
+          "start": 6.05,
+          "end": 6.47,
+          "value": "B"
+        },
+        {
+          "start": 6.47,
+          "end": 6.54,
+          "value": "F"
+        },
+        {
+          "start": 6.54,
+          "end": 6.61,
+          "value": "B"
+        },
+        {
+          "start": 6.61,
+          "end": 6.69,
+          "value": "A"
+        },
+        {
+          "start": 6.69,
+          "end": 6.81,
+          "value": "D"
+        },
+        {
+          "start": 6.81,
+          "end": 6.88,
+          "value": "B"
+        },
+        {
+          "start": 6.88,
+          "end": 6.95,
+          "value": "C"
+        },
+        {
+          "start": 6.95,
+          "end": 7.02,
+          "value": "B"
+        },
+        {
+          "start": 7.02,
+          "end": 7.16,
+          "value": "C"
+        },
+        {
+          "start": 7.16,
+          "end": 7.44,
+          "value": "B"
+        },
+        {
+          "start": 7.44,
+          "end": 7.51,
+          "value": "F"
+        },
+        {
+          "start": 7.51,
+          "end": 7.58,
+          "value": "C"
+        },
+        {
+          "start": 7.58,
+          "end": 7.65,
+          "value": "B"
+        },
+        {
+          "start": 7.65,
+          "end": 7.73,
+          "value": "A"
+        },
+        {
+          "start": 7.73,
+          "end": 7.93,
+          "value": "B"
+        },
+        {
+          "start": 7.93,
+          "end": 8.0,
+          "value": "C"
+        },
+        {
+          "start": 8.0,
+          "end": 8.07,
+          "value": "B"
+        },
+        {
+          "start": 8.07,
+          "end": 8.28,
+          "value": "E"
+        },
+        {
+          "start": 8.28,
+          "end": 8.42,
+          "value": "F"
+        },
+        {
+          "start": 8.42,
+          "end": 8.5,
+          "value": "A"
+        },
+        {
+          "start": 8.5,
+          "end": 8.67,
+          "value": "C"
+        },
+        {
+          "start": 8.67,
+          "end": 9.09,
+          "value": "B"
+        },
+        {
+          "start": 9.09,
+          "end": 9.16,
+          "value": "C"
+        },
+        {
+          "start": 9.16,
+          "end": 9.37,
+          "value": "B"
+        },
+        {
+          "start": 9.37,
+          "end": 9.67,
+          "value": "X"
+        }
+      ],
+      "segments": [
+        {
+          "text": "Hours ticked past under the blistering sun, crowds swarmed Brant's stall as meltwater flooded",
+          "start": 0.0,
+          "end": 5.4,
+          "global_start": 15.457,
+          "global_end": 20.857
+        },
+        {
+          "text": "his boots while Mara stayed quiet beside her wool-bundled crate.",
+          "start": 5.4,
+          "end": 9.14,
+          "global_start": 20.857,
+          "global_end": 24.597
+        }
+      ],
+      "words": [
+        {
+          "word": "Hours",
+          "start": 0.0,
+          "end": 0.24,
+          "global_start": 15.457,
+          "global_end": 15.697
+        },
+        {
+          "word": "ticked",
+          "start": 0.24,
+          "end": 0.66,
+          "global_start": 15.697,
+          "global_end": 16.117
+        },
+        {
+          "word": "past",
+          "start": 0.66,
+          "end": 0.88,
+          "global_start": 16.117,
+          "global_end": 16.337
+        },
+        {
+          "word": "under",
+          "start": 0.88,
+          "end": 1.16,
+          "global_start": 16.337,
+          "global_end": 16.617
+        },
+        {
+          "word": "the",
+          "start": 1.16,
+          "end": 1.32,
+          "global_start": 16.617,
+          "global_end": 16.777
+        },
+        {
+          "word": "blistering",
+          "start": 1.32,
+          "end": 1.74,
+          "global_start": 16.777,
+          "global_end": 17.197
+        },
+        {
+          "word": "sun,",
+          "start": 1.74,
+          "end": 2.0,
+          "global_start": 17.197,
+          "global_end": 17.457
+        },
+        {
+          "word": "crowds",
+          "start": 2.94,
+          "end": 2.95,
+          "global_start": 18.397,
+          "global_end": 18.407
+        },
+        {
+          "word": "swarmed",
+          "start": 2.94,
+          "end": 3.54,
+          "global_start": 18.397,
+          "global_end": 18.997
+        },
+        {
+          "word": "Brant's",
+          "start": 3.54,
+          "end": 3.96,
+          "global_start": 18.997,
+          "global_end": 19.417
+        },
+        {
+          "word": "stall",
+          "start": 3.96,
+          "end": 4.2,
+          "global_start": 19.417,
+          "global_end": 19.657
+        },
+        {
+          "word": "as",
+          "start": 4.2,
+          "end": 4.62,
+          "global_start": 19.657,
+          "global_end": 20.077
+        },
+        {
+          "word": "meltwater",
+          "start": 4.62,
+          "end": 5.1,
+          "global_start": 20.077,
+          "global_end": 20.557
+        },
+        {
+          "word": "flooded",
+          "start": 5.1,
+          "end": 5.4,
+          "global_start": 20.557,
+          "global_end": 20.857
+        },
+        {
+          "word": "his",
+          "start": 5.4,
+          "end": 5.72,
+          "global_start": 20.857,
+          "global_end": 21.177
+        },
+        {
+          "word": "boots",
+          "start": 5.72,
+          "end": 5.94,
+          "global_start": 21.177,
+          "global_end": 21.397
+        },
+        {
+          "word": "while",
+          "start": 5.94,
+          "end": 6.58,
+          "global_start": 21.397,
+          "global_end": 22.037
+        },
+        {
+          "word": "Mara",
+          "start": 6.58,
+          "end": 6.74,
+          "global_start": 22.037,
+          "global_end": 22.197
+        },
+        {
+          "word": "stayed",
+          "start": 6.74,
+          "end": 7.18,
+          "global_start": 22.197,
+          "global_end": 22.637
+        },
+        {
+          "word": "quiet",
+          "start": 7.18,
+          "end": 7.48,
+          "global_start": 22.637,
+          "global_end": 22.937
+        },
+        {
+          "word": "beside",
+          "start": 7.48,
+          "end": 7.94,
+          "global_start": 22.937,
+          "global_end": 23.397
+        },
+        {
+          "word": "her",
+          "start": 7.94,
+          "end": 8.2,
+          "global_start": 23.397,
+          "global_end": 23.657
+        },
+        {
+          "word": "wool",
+          "start": 8.2,
+          "end": 8.38,
+          "global_start": 23.657,
+          "global_end": 23.837
+        },
+        {
+          "word": "-bundled",
+          "start": 8.38,
+          "end": 8.86,
+          "global_start": 23.837,
+          "global_end": 24.317
+        },
+        {
+          "word": "crate.",
+          "start": 8.86,
+          "end": 9.14,
+          "global_start": 24.317,
+          "global_end": 24.597
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "listener_id": "",
+      "voice": "blend(bm_lewis:0.60+am_onyx:0.40)",
+      "wav_path": "audio/pf_01_wool_blanket_ice/scene_4.wav",
+      "start_sec": 25.127,
+      "end_sec": 37.421,
+      "duration_sec": 12.294,
+      "narration": "When the noon bell rang, Brant stared at an empty puddle. Mara peeled back the wool and lifted a gleaming crystal block. Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.017,
+          "end": 0.05
+        },
+        {
+          "viseme": "L",
+          "start": 0.05,
+          "end": 0.09
+        },
+        {
+          "viseme": "E",
+          "start": 0.09,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.13,
+          "end": 0.17
+        },
+        {
+          "viseme": "U",
+          "start": 0.17,
+          "end": 0.21
+        },
+        {
+          "viseme": "L",
+          "start": 0.21,
+          "end": 0.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.25,
+          "end": 0.337
+        },
+        {
+          "viseme": "E",
+          "start": 0.337,
+          "end": 0.423
+        },
+        {
+          "viseme": "L",
+          "start": 0.423,
+          "end": 0.51
+        },
+        {
+          "viseme": "L",
+          "start": 0.51,
+          "end": 0.603
+        },
+        {
+          "viseme": "AI",
+          "start": 0.603,
+          "end": 0.697
+        },
+        {
+          "viseme": "L",
+          "start": 0.697,
+          "end": 0.79
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.27,
+          "end": 1.3
+        },
+        {
+          "viseme": "L",
+          "start": 1.3,
+          "end": 1.33
+        },
+        {
+          "viseme": "AI",
+          "start": 1.33,
+          "end": 1.36
+        },
+        {
+          "viseme": "L",
+          "start": 1.36,
+          "end": 1.39
+        },
+        {
+          "viseme": "L",
+          "start": 1.39,
+          "end": 1.442
+        },
+        {
+          "viseme": "AI",
+          "start": 1.442,
+          "end": 1.494
+        },
+        {
+          "viseme": "L",
+          "start": 1.494,
+          "end": 1.546
+        },
+        {
+          "viseme": "E",
+          "start": 1.546,
+          "end": 1.598
+        },
+        {
+          "viseme": "L",
+          "start": 1.598,
+          "end": 1.65
+        },
+        {
+          "viseme": "AI",
+          "start": 1.65,
+          "end": 1.76
+        },
+        {
+          "viseme": "L",
+          "start": 1.76,
+          "end": 1.87
+        },
+        {
+          "viseme": "AI",
+          "start": 1.87,
+          "end": 1.92
+        },
+        {
+          "viseme": "L",
+          "start": 1.92,
+          "end": 1.97
+        },
+        {
+          "viseme": "E",
+          "start": 1.97,
+          "end": 2.015
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.015,
+          "end": 2.06
+        },
+        {
+          "viseme": "L",
+          "start": 2.06,
+          "end": 2.105
+        },
+        {
+          "viseme": "E",
+          "start": 2.105,
+          "end": 2.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.15,
+          "end": 2.24
+        },
+        {
+          "viseme": "U",
+          "start": 2.24,
+          "end": 2.33
+        },
+        {
+          "viseme": "L",
+          "start": 2.33,
+          "end": 2.42
+        },
+        {
+          "viseme": "E",
+          "start": 2.42,
+          "end": 2.51
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.25,
+          "end": 3.27
+        },
+        {
+          "viseme": "AI",
+          "start": 3.26,
+          "end": 3.28
+        },
+        {
+          "viseme": "L",
+          "start": 3.27,
+          "end": 3.29
+        },
+        {
+          "viseme": "AI",
+          "start": 3.28,
+          "end": 3.3
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.25,
+          "end": 3.322
+        },
+        {
+          "viseme": "E",
+          "start": 3.322,
+          "end": 3.394
+        },
+        {
+          "viseme": "L",
+          "start": 3.394,
+          "end": 3.466
+        },
+        {
+          "viseme": "E",
+          "start": 3.466,
+          "end": 3.538
+        },
+        {
+          "viseme": "L",
+          "start": 3.538,
+          "end": 3.61
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.61,
+          "end": 3.77
+        },
+        {
+          "viseme": "AI",
+          "start": 3.77,
+          "end": 3.93
+        },
+        {
+          "viseme": "L",
+          "start": 3.93,
+          "end": 4.03
+        },
+        {
+          "viseme": "E",
+          "start": 4.03,
+          "end": 4.13
+        },
+        {
+          "viseme": "WQ",
+          "start": 4.13,
+          "end": 4.183
+        },
+        {
+          "viseme": "U",
+          "start": 4.183,
+          "end": 4.237
+        },
+        {
+          "viseme": "L",
+          "start": 4.237,
+          "end": 4.29
+        },
+        {
+          "viseme": "AI",
+          "start": 4.29,
+          "end": 4.4
+        },
+        {
+          "viseme": "L",
+          "start": 4.4,
+          "end": 4.51
+        },
+        {
+          "viseme": "L",
+          "start": 4.51,
+          "end": 4.558
+        },
+        {
+          "viseme": "E",
+          "start": 4.558,
+          "end": 4.606
+        },
+        {
+          "viseme": "FV",
+          "start": 4.606,
+          "end": 4.654
+        },
+        {
+          "viseme": "L",
+          "start": 4.654,
+          "end": 4.702
+        },
+        {
+          "viseme": "E",
+          "start": 4.702,
+          "end": 4.75
+        },
+        {
+          "viseme": "AI",
+          "start": 4.75,
+          "end": 4.95
+        },
+        {
+          "viseme": "L",
+          "start": 4.95,
+          "end": 5.022
+        },
+        {
+          "viseme": "E",
+          "start": 5.022,
+          "end": 5.094
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.094,
+          "end": 5.166
+        },
+        {
+          "viseme": "E",
+          "start": 5.166,
+          "end": 5.238
+        },
+        {
+          "viseme": "L",
+          "start": 5.238,
+          "end": 5.31
+        },
+        {
+          "viseme": "L",
+          "start": 5.31,
+          "end": 5.366
+        },
+        {
+          "viseme": "E",
+          "start": 5.366,
+          "end": 5.422
+        },
+        {
+          "viseme": "L",
+          "start": 5.422,
+          "end": 5.478
+        },
+        {
+          "viseme": "AI",
+          "start": 5.478,
+          "end": 5.534
+        },
+        {
+          "viseme": "L",
+          "start": 5.534,
+          "end": 5.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.59,
+          "end": 5.723
+        },
+        {
+          "viseme": "L",
+          "start": 5.723,
+          "end": 5.857
+        },
+        {
+          "viseme": "O",
+          "start": 5.857,
+          "end": 5.99
+        },
+        {
+          "viseme": "WQ",
+          "start": 6.71,
+          "end": 6.743
+        },
+        {
+          "viseme": "E",
+          "start": 6.743,
+          "end": 6.777
+        },
+        {
+          "viseme": "L",
+          "start": 6.777,
+          "end": 6.81
+        },
+        {
+          "viseme": "L",
+          "start": 6.81,
+          "end": 6.838
+        },
+        {
+          "viseme": "E",
+          "start": 6.838,
+          "end": 6.866
+        },
+        {
+          "viseme": "FV",
+          "start": 6.866,
+          "end": 6.894
+        },
+        {
+          "viseme": "E",
+          "start": 6.894,
+          "end": 6.922
+        },
+        {
+          "viseme": "L",
+          "start": 6.922,
+          "end": 6.95
+        },
+        {
+          "viseme": "MBP",
+          "start": 6.95,
+          "end": 7.05
+        },
+        {
+          "viseme": "AI",
+          "start": 7.05,
+          "end": 7.15
+        },
+        {
+          "viseme": "E",
+          "start": 7.15,
+          "end": 7.25
+        },
+        {
+          "viseme": "E",
+          "start": 7.25,
+          "end": 7.36
+        },
+        {
+          "viseme": "L",
+          "start": 7.36,
+          "end": 7.47
+        },
+        {
+          "viseme": "E",
+          "start": 8.03,
+          "end": 8.07
+        },
+        {
+          "viseme": "L",
+          "start": 8.07,
+          "end": 8.11
+        },
+        {
+          "viseme": "L",
+          "start": 8.11,
+          "end": 8.142
+        },
+        {
+          "viseme": "AI",
+          "start": 8.142,
+          "end": 8.174
+        },
+        {
+          "viseme": "MBP",
+          "start": 8.174,
+          "end": 8.206
+        },
+        {
+          "viseme": "E",
+          "start": 8.206,
+          "end": 8.238
+        },
+        {
+          "viseme": "L",
+          "start": 8.238,
+          "end": 8.27
+        },
+        {
+          "viseme": "AI",
+          "start": 8.27,
+          "end": 8.357
+        },
+        {
+          "viseme": "E",
+          "start": 8.357,
+          "end": 8.443
+        },
+        {
+          "viseme": "L",
+          "start": 8.443,
+          "end": 8.53
+        },
+        {
+          "viseme": "MBP",
+          "start": 8.53,
+          "end": 8.62
+        },
+        {
+          "viseme": "O",
+          "start": 8.62,
+          "end": 8.71
+        },
+        {
+          "viseme": "E",
+          "start": 8.71,
+          "end": 8.8
+        },
+        {
+          "viseme": "L",
+          "start": 8.8,
+          "end": 8.89
+        },
+        {
+          "viseme": "L",
+          "start": 8.89,
+          "end": 9.11
+        },
+        {
+          "viseme": "U",
+          "start": 9.11,
+          "end": 9.33
+        },
+        {
+          "viseme": "E",
+          "start": 9.33,
+          "end": 9.48
+        },
+        {
+          "viseme": "L",
+          "start": 9.48,
+          "end": 9.63
+        },
+        {
+          "viseme": "E",
+          "start": 9.63,
+          "end": 9.718
+        },
+        {
+          "viseme": "L",
+          "start": 9.718,
+          "end": 9.806
+        },
+        {
+          "viseme": "FV",
+          "start": 9.806,
+          "end": 9.894
+        },
+        {
+          "viseme": "L",
+          "start": 9.894,
+          "end": 9.982
+        },
+        {
+          "viseme": "U",
+          "start": 9.982,
+          "end": 10.07
+        },
+        {
+          "viseme": "FV",
+          "start": 10.07,
+          "end": 10.13
+        },
+        {
+          "viseme": "L",
+          "start": 10.13,
+          "end": 10.19
+        },
+        {
+          "viseme": "O",
+          "start": 10.19,
+          "end": 10.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 10.25,
+          "end": 10.31
+        },
+        {
+          "viseme": "WQ",
+          "start": 10.31,
+          "end": 10.36
+        },
+        {
+          "viseme": "AI",
+          "start": 10.36,
+          "end": 10.41
+        },
+        {
+          "viseme": "L",
+          "start": 10.41,
+          "end": 10.46
+        },
+        {
+          "viseme": "MBP",
+          "start": 10.46,
+          "end": 10.51
+        },
+        {
+          "viseme": "AI",
+          "start": 10.51,
+          "end": 10.63
+        },
+        {
+          "viseme": "E",
+          "start": 10.63,
+          "end": 10.75
+        },
+        {
+          "viseme": "L",
+          "start": 10.75,
+          "end": 10.87
+        },
+        {
+          "viseme": "E",
+          "start": 10.87,
+          "end": 10.937
+        },
+        {
+          "viseme": "L",
+          "start": 10.937,
+          "end": 11.003
+        },
+        {
+          "viseme": "O",
+          "start": 11.003,
+          "end": 11.07
+        },
+        {
+          "viseme": "O",
+          "start": 11.07,
+          "end": 11.23
+        },
+        {
+          "viseme": "L",
+          "start": 11.23,
+          "end": 11.39
+        },
+        {
+          "viseme": "E",
+          "start": 11.39,
+          "end": 11.73
+        }
+      ],
+      "lipsync_engine": "rhubarb:1.14.0",
+      "rhubarb_cues": [
+        {
+          "start": 0.0,
+          "end": 0.05,
+          "value": "X"
+        },
+        {
+          "start": 0.05,
+          "end": 0.22,
+          "value": "B"
+        },
+        {
+          "start": 0.22,
+          "end": 0.36,
+          "value": "F"
+        },
+        {
+          "start": 0.36,
+          "end": 0.44,
+          "value": "A"
+        },
+        {
+          "start": 0.44,
+          "end": 0.58,
+          "value": "C"
+        },
+        {
+          "start": 0.58,
+          "end": 0.72,
+          "value": "H"
+        },
+        {
+          "start": 0.72,
+          "end": 0.79,
+          "value": "B"
+        },
+        {
+          "start": 0.79,
+          "end": 1.18,
+          "value": "C"
+        },
+        {
+          "start": 1.18,
+          "end": 1.31,
+          "value": "A"
+        },
+        {
+          "start": 1.31,
+          "end": 1.37,
+          "value": "B"
+        },
+        {
+          "start": 1.37,
+          "end": 1.43,
+          "value": "C"
+        },
+        {
+          "start": 1.43,
+          "end": 1.64,
+          "value": "B"
+        },
+        {
+          "start": 1.64,
+          "end": 1.78,
+          "value": "C"
+        },
+        {
+          "start": 1.78,
+          "end": 1.92,
+          "value": "B"
+        },
+        {
+          "start": 1.92,
+          "end": 2.06,
+          "value": "C"
+        },
+        {
+          "start": 2.06,
+          "end": 2.14,
+          "value": "A"
+        },
+        {
+          "start": 2.14,
+          "end": 2.23,
+          "value": "B"
+        },
+        {
+          "start": 2.23,
+          "end": 2.31,
+          "value": "A"
+        },
+        {
+          "start": 2.31,
+          "end": 2.42,
+          "value": "C"
+        },
+        {
+          "start": 2.42,
+          "end": 2.49,
+          "value": "B"
+        },
+        {
+          "start": 2.49,
+          "end": 2.56,
+          "value": "C"
+        },
+        {
+          "start": 2.56,
+          "end": 2.7,
+          "value": "H"
+        },
+        {
+          "start": 2.7,
+          "end": 3.16,
+          "value": "X"
+        },
+        {
+          "start": 3.16,
+          "end": 3.24,
+          "value": "A"
+        },
+        {
+          "start": 3.24,
+          "end": 3.33,
+          "value": "D"
+        },
+        {
+          "start": 3.33,
+          "end": 3.4,
+          "value": "B"
+        },
+        {
+          "start": 3.4,
+          "end": 3.48,
+          "value": "A"
+        },
+        {
+          "start": 3.48,
+          "end": 3.77,
+          "value": "B"
+        },
+        {
+          "start": 3.77,
+          "end": 3.85,
+          "value": "A"
+        },
+        {
+          "start": 3.85,
+          "end": 3.98,
+          "value": "C"
+        },
+        {
+          "start": 3.98,
+          "end": 4.12,
+          "value": "B"
+        },
+        {
+          "start": 4.12,
+          "end": 4.19,
+          "value": "C"
+        },
+        {
+          "start": 4.19,
+          "end": 4.29,
+          "value": "F"
+        },
+        {
+          "start": 4.29,
+          "end": 4.33,
+          "value": "E"
+        },
+        {
+          "start": 4.33,
+          "end": 4.47,
+          "value": "H"
+        },
+        {
+          "start": 4.47,
+          "end": 4.54,
+          "value": "C"
+        },
+        {
+          "start": 4.54,
+          "end": 5.24,
+          "value": "B"
+        },
+        {
+          "start": 5.24,
+          "end": 5.32,
+          "value": "A"
+        },
+        {
+          "start": 5.32,
+          "end": 5.85,
+          "value": "B"
+        },
+        {
+          "start": 5.85,
+          "end": 5.95,
+          "value": "A"
+        },
+        {
+          "start": 5.95,
+          "end": 6.01,
+          "value": "H"
+        },
+        {
+          "start": 6.01,
+          "end": 6.13,
+          "value": "D"
+        },
+        {
+          "start": 6.13,
+          "end": 6.27,
+          "value": "B"
+        },
+        {
+          "start": 6.27,
+          "end": 6.75,
+          "value": "X"
+        },
+        {
+          "start": 6.75,
+          "end": 6.81,
+          "value": "F"
+        },
+        {
+          "start": 6.81,
+          "end": 6.86,
+          "value": "H"
+        },
+        {
+          "start": 6.86,
+          "end": 7.0,
+          "value": "C"
+        },
+        {
+          "start": 7.0,
+          "end": 7.07,
+          "value": "G"
+        },
+        {
+          "start": 7.07,
+          "end": 7.14,
+          "value": "B"
+        },
+        {
+          "start": 7.14,
+          "end": 7.23,
+          "value": "A"
+        },
+        {
+          "start": 7.23,
+          "end": 7.33,
+          "value": "C"
+        },
+        {
+          "start": 7.33,
+          "end": 7.82,
+          "value": "B"
+        },
+        {
+          "start": 7.82,
+          "end": 8.03,
+          "value": "C"
+        },
+        {
+          "start": 8.03,
+          "end": 8.31,
+          "value": "B"
+        },
+        {
+          "start": 8.31,
+          "end": 8.39,
+          "value": "A"
+        },
+        {
+          "start": 8.39,
+          "end": 8.44,
+          "value": "B"
+        },
+        {
+          "start": 8.44,
+          "end": 8.63,
+          "value": "C"
+        },
+        {
+          "start": 8.63,
+          "end": 8.71,
+          "value": "A"
+        },
+        {
+          "start": 8.71,
+          "end": 8.9,
+          "value": "D"
+        },
+        {
+          "start": 8.9,
+          "end": 9.04,
+          "value": "C"
+        },
+        {
+          "start": 9.04,
+          "end": 9.32,
+          "value": "B"
+        },
+        {
+          "start": 9.32,
+          "end": 9.46,
+          "value": "E"
+        },
+        {
+          "start": 9.46,
+          "end": 9.95,
+          "value": "B"
+        },
+        {
+          "start": 9.95,
+          "end": 10.02,
+          "value": "G"
+        },
+        {
+          "start": 10.02,
+          "end": 10.16,
+          "value": "E"
+        },
+        {
+          "start": 10.16,
+          "end": 10.23,
+          "value": "F"
+        },
+        {
+          "start": 10.23,
+          "end": 10.3,
+          "value": "G"
+        },
+        {
+          "start": 10.3,
+          "end": 10.37,
+          "value": "B"
+        },
+        {
+          "start": 10.37,
+          "end": 10.47,
+          "value": "A"
+        },
+        {
+          "start": 10.47,
+          "end": 10.54,
+          "value": "F"
+        },
+        {
+          "start": 10.54,
+          "end": 10.67,
+          "value": "E"
+        },
+        {
+          "start": 10.67,
+          "end": 10.75,
+          "value": "A"
+        },
+        {
+          "start": 10.75,
+          "end": 10.95,
+          "value": "C"
+        },
+        {
+          "start": 10.95,
+          "end": 11.09,
+          "value": "B"
+        },
+        {
+          "start": 11.09,
+          "end": 11.16,
+          "value": "F"
+        },
+        {
+          "start": 11.16,
+          "end": 11.44,
+          "value": "E"
+        },
+        {
+          "start": 11.44,
+          "end": 11.51,
+          "value": "F"
+        },
+        {
+          "start": 11.51,
+          "end": 11.58,
+          "value": "B"
+        },
+        {
+          "start": 11.58,
+          "end": 11.72,
+          "value": "C"
+        },
+        {
+          "start": 11.72,
+          "end": 12.0,
+          "value": "B"
+        },
+        {
+          "start": 12.0,
+          "end": 12.29,
+          "value": "X"
+        }
+      ],
+      "segments": [
+        {
+          "text": "When the noon bell rang, Brant stared at an empty puddle.",
+          "start": 0.0,
+          "end": 2.56,
+          "global_start": 25.127,
+          "global_end": 27.687
+        },
+        {
+          "text": "Mara peeled back the wool and lifted a gleaming crystal block.",
+          "start": 3.3,
+          "end": 6.04,
+          "global_start": 28.427,
+          "global_end": 31.167
+        },
+        {
+          "text": "We'll never make heat.",
+          "start": 6.76,
+          "end": 7.52,
+          "global_start": 31.887,
+          "global_end": 32.647
+        },
+        {
+          "text": "It's trapped air pockets, slow heat inflow",
+          "start": 8.08,
+          "end": 10.12,
+          "global_start": 33.207,
+          "global_end": 35.247
+        },
+        {
+          "text": "from warm air into cold ice.",
+          "start": 10.12,
+          "end": 11.78,
+          "global_start": 35.247,
+          "global_end": 36.907
+        }
+      ],
+      "words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.1,
+          "global_start": 25.127,
+          "global_end": 25.227
+        },
+        {
+          "word": "the",
+          "start": 0.1,
+          "end": 0.18,
+          "global_start": 25.227,
+          "global_end": 25.307
+        },
+        {
+          "word": "noon",
+          "start": 0.18,
+          "end": 0.3,
+          "global_start": 25.307,
+          "global_end": 25.427
+        },
+        {
+          "word": "bell",
+          "start": 0.3,
+          "end": 0.56,
+          "global_start": 25.427,
+          "global_end": 25.687
+        },
+        {
+          "word": "rang,",
+          "start": 0.56,
+          "end": 0.84,
+          "global_start": 25.687,
+          "global_end": 25.967
+        },
+        {
+          "word": "Brant",
+          "start": 1.32,
+          "end": 1.44,
+          "global_start": 26.447,
+          "global_end": 26.567
+        },
+        {
+          "word": "stared",
+          "start": 1.44,
+          "end": 1.7,
+          "global_start": 26.567,
+          "global_end": 26.827
+        },
+        {
+          "word": "at",
+          "start": 1.7,
+          "end": 1.92,
+          "global_start": 26.827,
+          "global_end": 27.047
+        },
+        {
+          "word": "an",
+          "start": 1.92,
+          "end": 2.02,
+          "global_start": 27.047,
+          "global_end": 27.147
+        },
+        {
+          "word": "empty",
+          "start": 2.02,
+          "end": 2.2,
+          "global_start": 27.147,
+          "global_end": 27.327
+        },
+        {
+          "word": "puddle.",
+          "start": 2.2,
+          "end": 2.56,
+          "global_start": 27.327,
+          "global_end": 27.687
+        },
+        {
+          "word": "Mara",
+          "start": 3.3,
+          "end": 3.31,
+          "global_start": 28.427,
+          "global_end": 28.437
+        },
+        {
+          "word": "peeled",
+          "start": 3.3,
+          "end": 3.66,
+          "global_start": 28.427,
+          "global_end": 28.787
+        },
+        {
+          "word": "back",
+          "start": 3.66,
+          "end": 3.98,
+          "global_start": 28.787,
+          "global_end": 29.107
+        },
+        {
+          "word": "the",
+          "start": 3.98,
+          "end": 4.18,
+          "global_start": 29.107,
+          "global_end": 29.307
+        },
+        {
+          "word": "wool",
+          "start": 4.18,
+          "end": 4.34,
+          "global_start": 29.307,
+          "global_end": 29.467
+        },
+        {
+          "word": "and",
+          "start": 4.34,
+          "end": 4.56,
+          "global_start": 29.467,
+          "global_end": 29.687
+        },
+        {
+          "word": "lifted",
+          "start": 4.56,
+          "end": 4.8,
+          "global_start": 29.687,
+          "global_end": 29.927
+        },
+        {
+          "word": "a",
+          "start": 4.8,
+          "end": 5.0,
+          "global_start": 29.927,
+          "global_end": 30.127
+        },
+        {
+          "word": "gleaming",
+          "start": 5.0,
+          "end": 5.36,
+          "global_start": 30.127,
+          "global_end": 30.487
+        },
+        {
+          "word": "crystal",
+          "start": 5.36,
+          "end": 5.64,
+          "global_start": 30.487,
+          "global_end": 30.767
+        },
+        {
+          "word": "block.",
+          "start": 5.64,
+          "end": 6.04,
+          "global_start": 30.767,
+          "global_end": 31.167
+        },
+        {
+          "word": "We'll",
+          "start": 6.76,
+          "end": 6.86,
+          "global_start": 31.887,
+          "global_end": 31.987
+        },
+        {
+          "word": "never",
+          "start": 6.86,
+          "end": 7.0,
+          "global_start": 31.987,
+          "global_end": 32.127
+        },
+        {
+          "word": "make",
+          "start": 7.0,
+          "end": 7.3,
+          "global_start": 32.127,
+          "global_end": 32.427
+        },
+        {
+          "word": "heat.",
+          "start": 7.3,
+          "end": 7.52,
+          "global_start": 32.427,
+          "global_end": 32.647
+        },
+        {
+          "word": "It's",
+          "start": 8.08,
+          "end": 8.16,
+          "global_start": 33.207,
+          "global_end": 33.287
+        },
+        {
+          "word": "trapped",
+          "start": 8.16,
+          "end": 8.32,
+          "global_start": 33.287,
+          "global_end": 33.447
+        },
+        {
+          "word": "air",
+          "start": 8.32,
+          "end": 8.58,
+          "global_start": 33.447,
+          "global_end": 33.707
+        },
+        {
+          "word": "pockets,",
+          "start": 8.58,
+          "end": 8.94,
+          "global_start": 33.707,
+          "global_end": 34.067
+        },
+        {
+          "word": "slow",
+          "start": 8.94,
+          "end": 9.38,
+          "global_start": 34.067,
+          "global_end": 34.507
+        },
+        {
+          "word": "heat",
+          "start": 9.38,
+          "end": 9.68,
+          "global_start": 34.507,
+          "global_end": 34.807
+        },
+        {
+          "word": "inflow",
+          "start": 9.68,
+          "end": 10.12,
+          "global_start": 34.807,
+          "global_end": 35.247
+        },
+        {
+          "word": "from",
+          "start": 10.12,
+          "end": 10.36,
+          "global_start": 35.247,
+          "global_end": 35.487
+        },
+        {
+          "word": "warm",
+          "start": 10.36,
+          "end": 10.56,
+          "global_start": 35.487,
+          "global_end": 35.687
+        },
+        {
+          "word": "air",
+          "start": 10.56,
+          "end": 10.92,
+          "global_start": 35.687,
+          "global_end": 36.047
+        },
+        {
+          "word": "into",
+          "start": 10.92,
+          "end": 11.12,
+          "global_start": 36.047,
+          "global_end": 36.247
+        },
+        {
+          "word": "cold",
+          "start": 11.12,
+          "end": 11.44,
+          "global_start": 36.247,
+          "global_end": 36.567
+        },
+        {
+          "word": "ice.",
+          "start": 11.44,
+          "end": 11.78,
+          "global_start": 36.567,
+          "global_end": 36.907
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "lang": "en",
+      "tts_backend": "kokoro",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "listener_id": "",
+      "voice": "blend(bm_lewis:0.60+am_onyx:0.40)",
+      "wav_path": "audio/pf_01_wool_blanket_ice/scene_5.wav",
+      "start_sec": 37.421,
+      "end_sec": 45.128,
+      "duration_sec": 7.707,
+      "narration": "Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Mara pointed to her sign: SOLD OUT, COLD.",
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.006,
+          "end": 0.034
+        },
+        {
+          "viseme": "E",
+          "start": 0.034,
+          "end": 0.062
+        },
+        {
+          "viseme": "L",
+          "start": 0.062,
+          "end": 0.09
+        },
+        {
+          "viseme": "L",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "viseme": "U",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "viseme": "L",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "viseme": "E",
+          "start": 0.53,
+          "end": 0.61
+        },
+        {
+          "viseme": "L",
+          "start": 0.61,
+          "end": 0.69
+        },
+        {
+          "viseme": "E",
+          "start": 0.69,
+          "end": 0.88
+        },
+        {
+          "viseme": "L",
+          "start": 0.88,
+          "end": 1.07
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.29,
+          "end": 1.325
+        },
+        {
+          "viseme": "L",
+          "start": 1.325,
+          "end": 1.36
+        },
+        {
+          "viseme": "AI",
+          "start": 1.36,
+          "end": 1.395
+        },
+        {
+          "viseme": "L",
+          "start": 1.395,
+          "end": 1.43
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.43,
+          "end": 1.485
+        },
+        {
+          "viseme": "AI",
+          "start": 1.485,
+          "end": 1.54
+        },
+        {
+          "viseme": "E",
+          "start": 1.54,
+          "end": 1.595
+        },
+        {
+          "viseme": "L",
+          "start": 1.595,
+          "end": 1.65
+        },
+        {
+          "viseme": "L",
+          "start": 1.65,
+          "end": 1.73
+        },
+        {
+          "viseme": "E",
+          "start": 1.73,
+          "end": 1.81
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.81,
+          "end": 1.885
+        },
+        {
+          "viseme": "AI",
+          "start": 1.885,
+          "end": 1.96
+        },
+        {
+          "viseme": "E",
+          "start": 1.96,
+          "end": 2.035
+        },
+        {
+          "viseme": "L",
+          "start": 2.035,
+          "end": 2.11
+        },
+        {
+          "viseme": "L",
+          "start": 2.59,
+          "end": 2.617
+        },
+        {
+          "viseme": "E",
+          "start": 2.617,
+          "end": 2.643
+        },
+        {
+          "viseme": "L",
+          "start": 2.643,
+          "end": 2.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.67,
+          "end": 2.737
+        },
+        {
+          "viseme": "E",
+          "start": 2.737,
+          "end": 2.803
+        },
+        {
+          "viseme": "L",
+          "start": 2.803,
+          "end": 2.87
+        },
+        {
+          "viseme": "L",
+          "start": 2.87,
+          "end": 3.03
+        },
+        {
+          "viseme": "O",
+          "start": 3.03,
+          "end": 3.19
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.19,
+          "end": 3.257
+        },
+        {
+          "viseme": "U",
+          "start": 3.257,
+          "end": 3.323
+        },
+        {
+          "viseme": "E",
+          "start": 3.323,
+          "end": 3.39
+        },
+        {
+          "viseme": "E",
+          "start": 3.39,
+          "end": 3.48
+        },
+        {
+          "viseme": "L",
+          "start": 3.48,
+          "end": 3.57
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.57,
+          "end": 3.61
+        },
+        {
+          "viseme": "L",
+          "start": 3.61,
+          "end": 3.65
+        },
+        {
+          "viseme": "AI",
+          "start": 3.65,
+          "end": 3.69
+        },
+        {
+          "viseme": "L",
+          "start": 3.69,
+          "end": 3.73
+        },
+        {
+          "viseme": "E",
+          "start": 3.73,
+          "end": 3.77
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.75,
+          "end": 4.77
+        },
+        {
+          "viseme": "AI",
+          "start": 4.765,
+          "end": 4.785
+        },
+        {
+          "viseme": "L",
+          "start": 4.78,
+          "end": 4.8
+        },
+        {
+          "viseme": "AI",
+          "start": 4.795,
+          "end": 4.815
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.81,
+          "end": 4.886
+        },
+        {
+          "viseme": "O",
+          "start": 4.886,
+          "end": 4.962
+        },
+        {
+          "viseme": "E",
+          "start": 4.962,
+          "end": 5.038
+        },
+        {
+          "viseme": "L",
+          "start": 5.038,
+          "end": 5.114
+        },
+        {
+          "viseme": "E",
+          "start": 5.114,
+          "end": 5.19
+        },
+        {
+          "viseme": "L",
+          "start": 5.19,
+          "end": 5.32
+        },
+        {
+          "viseme": "O",
+          "start": 5.32,
+          "end": 5.45
+        },
+        {
+          "viseme": "E",
+          "start": 5.45,
+          "end": 5.51
+        },
+        {
+          "viseme": "L",
+          "start": 5.51,
+          "end": 5.57
+        },
+        {
+          "viseme": "E",
+          "start": 5.57,
+          "end": 5.73
+        },
+        {
+          "viseme": "L",
+          "start": 5.73,
+          "end": 5.89
+        },
+        {
+          "viseme": "O",
+          "start": 6.25,
+          "end": 6.31
+        },
+        {
+          "viseme": "L",
+          "start": 6.31,
+          "end": 6.37
+        },
+        {
+          "viseme": "U",
+          "start": 6.37,
+          "end": 6.52
+        },
+        {
+          "viseme": "L",
+          "start": 6.52,
+          "end": 6.67
+        },
+        {
+          "viseme": "O",
+          "start": 6.67,
+          "end": 6.86
+        },
+        {
+          "viseme": "L",
+          "start": 6.86,
+          "end": 7.05
+        }
+      ],
+      "lipsync_engine": "rhubarb:1.14.0",
+      "rhubarb_cues": [
+        {
+          "start": 0.0,
+          "end": 0.33,
+          "value": "B"
+        },
+        {
+          "start": 0.33,
+          "end": 0.61,
+          "value": "F"
+        },
+        {
+          "start": 0.61,
+          "end": 0.68,
+          "value": "B"
+        },
+        {
+          "start": 0.68,
+          "end": 0.75,
+          "value": "C"
+        },
+        {
+          "start": 0.75,
+          "end": 1.17,
+          "value": "B"
+        },
+        {
+          "start": 1.17,
+          "end": 1.34,
+          "value": "A"
+        },
+        {
+          "start": 1.34,
+          "end": 1.39,
+          "value": "B"
+        },
+        {
+          "start": 1.39,
+          "end": 1.5,
+          "value": "C"
+        },
+        {
+          "start": 1.5,
+          "end": 1.58,
+          "value": "A"
+        },
+        {
+          "start": 1.58,
+          "end": 1.68,
+          "value": "C"
+        },
+        {
+          "start": 1.68,
+          "end": 1.82,
+          "value": "B"
+        },
+        {
+          "start": 1.82,
+          "end": 1.89,
+          "value": "C"
+        },
+        {
+          "start": 1.89,
+          "end": 1.96,
+          "value": "F"
+        },
+        {
+          "start": 1.96,
+          "end": 2.03,
+          "value": "C"
+        },
+        {
+          "start": 2.03,
+          "end": 2.17,
+          "value": "B"
+        },
+        {
+          "start": 2.17,
+          "end": 2.38,
+          "value": "E"
+        },
+        {
+          "start": 2.38,
+          "end": 2.52,
+          "value": "C"
+        },
+        {
+          "start": 2.52,
+          "end": 2.66,
+          "value": "B"
+        },
+        {
+          "start": 2.66,
+          "end": 2.73,
+          "value": "C"
+        },
+        {
+          "start": 2.73,
+          "end": 2.81,
+          "value": "A"
+        },
+        {
+          "start": 2.81,
+          "end": 2.99,
+          "value": "C"
+        },
+        {
+          "start": 2.99,
+          "end": 3.06,
+          "value": "B"
+        },
+        {
+          "start": 3.06,
+          "end": 3.2,
+          "value": "F"
+        },
+        {
+          "start": 3.2,
+          "end": 3.28,
+          "value": "A"
+        },
+        {
+          "start": 3.28,
+          "end": 3.5,
+          "value": "C"
+        },
+        {
+          "start": 3.5,
+          "end": 3.57,
+          "value": "E"
+        },
+        {
+          "start": 3.57,
+          "end": 3.65,
+          "value": "A"
+        },
+        {
+          "start": 3.65,
+          "end": 3.75,
+          "value": "H"
+        },
+        {
+          "start": 3.75,
+          "end": 3.82,
+          "value": "C"
+        },
+        {
+          "start": 3.82,
+          "end": 4.17,
+          "value": "B"
+        },
+        {
+          "start": 4.17,
+          "end": 4.71,
+          "value": "X"
+        },
+        {
+          "start": 4.71,
+          "end": 4.79,
+          "value": "A"
+        },
+        {
+          "start": 4.79,
+          "end": 4.89,
+          "value": "D"
+        },
+        {
+          "start": 4.89,
+          "end": 4.96,
+          "value": "B"
+        },
+        {
+          "start": 4.96,
+          "end": 5.04,
+          "value": "A"
+        },
+        {
+          "start": 5.04,
+          "end": 5.16,
+          "value": "E"
+        },
+        {
+          "start": 5.16,
+          "end": 5.37,
+          "value": "B"
+        },
+        {
+          "start": 5.37,
+          "end": 5.58,
+          "value": "F"
+        },
+        {
+          "start": 5.58,
+          "end": 5.79,
+          "value": "B"
+        },
+        {
+          "start": 5.79,
+          "end": 5.93,
+          "value": "C"
+        },
+        {
+          "start": 5.93,
+          "end": 6.36,
+          "value": "B"
+        },
+        {
+          "start": 6.36,
+          "end": 6.43,
+          "value": "E"
+        },
+        {
+          "start": 6.43,
+          "end": 6.5,
+          "value": "F"
+        },
+        {
+          "start": 6.5,
+          "end": 6.57,
+          "value": "B"
+        },
+        {
+          "start": 6.57,
+          "end": 6.71,
+          "value": "C"
+        },
+        {
+          "start": 6.71,
+          "end": 6.85,
+          "value": "B"
+        },
+        {
+          "start": 6.85,
+          "end": 7.13,
+          "value": "E"
+        },
+        {
+          "start": 7.13,
+          "end": 7.27,
+          "value": "F"
+        },
+        {
+          "start": 7.27,
+          "end": 7.41,
+          "value": "B"
+        },
+        {
+          "start": 7.41,
+          "end": 7.7,
+          "value": "X"
+        }
+      ],
+      "segments": [
+        {
+          "text": "grinning through red ears, Brant paid the wager, then begged to buy her blanket.",
+          "start": 0.0,
+          "end": 3.82,
+          "global_start": 37.421,
+          "global_end": 41.241
+        },
+        {
+          "text": "Mara pointed to her sign, sold out cold.",
+          "start": 4.8,
+          "end": 7.1,
+          "global_start": 42.221,
+          "global_end": 44.521
+        }
+      ],
+      "words": [
+        {
+          "word": "grinning",
+          "start": 0.0,
+          "end": 0.14,
+          "global_start": 37.421,
+          "global_end": 37.561
+        },
+        {
+          "word": "through",
+          "start": 0.14,
+          "end": 0.5,
+          "global_start": 37.561,
+          "global_end": 37.921
+        },
+        {
+          "word": "red",
+          "start": 0.5,
+          "end": 0.74,
+          "global_start": 37.921,
+          "global_end": 38.161
+        },
+        {
+          "word": "ears,",
+          "start": 0.74,
+          "end": 1.12,
+          "global_start": 38.161,
+          "global_end": 38.541
+        },
+        {
+          "word": "Brant",
+          "start": 1.34,
+          "end": 1.48,
+          "global_start": 38.761,
+          "global_end": 38.901
+        },
+        {
+          "word": "paid",
+          "start": 1.48,
+          "end": 1.7,
+          "global_start": 38.901,
+          "global_end": 39.121
+        },
+        {
+          "word": "the",
+          "start": 1.7,
+          "end": 1.86,
+          "global_start": 39.121,
+          "global_end": 39.281
+        },
+        {
+          "word": "wager,",
+          "start": 1.86,
+          "end": 2.16,
+          "global_start": 39.281,
+          "global_end": 39.581
+        },
+        {
+          "word": "then",
+          "start": 2.64,
+          "end": 2.72,
+          "global_start": 40.061,
+          "global_end": 40.141
+        },
+        {
+          "word": "begged",
+          "start": 2.72,
+          "end": 2.92,
+          "global_start": 40.141,
+          "global_end": 40.341
+        },
+        {
+          "word": "to",
+          "start": 2.92,
+          "end": 3.24,
+          "global_start": 40.341,
+          "global_end": 40.661
+        },
+        {
+          "word": "buy",
+          "start": 3.24,
+          "end": 3.44,
+          "global_start": 40.661,
+          "global_end": 40.861
+        },
+        {
+          "word": "her",
+          "start": 3.44,
+          "end": 3.62,
+          "global_start": 40.861,
+          "global_end": 41.041
+        },
+        {
+          "word": "blanket.",
+          "start": 3.62,
+          "end": 3.82,
+          "global_start": 41.041,
+          "global_end": 41.241
+        },
+        {
+          "word": "Mara",
+          "start": 4.8,
+          "end": 4.86,
+          "global_start": 42.221,
+          "global_end": 42.281
+        },
+        {
+          "word": "pointed",
+          "start": 4.86,
+          "end": 5.24,
+          "global_start": 42.281,
+          "global_end": 42.661
+        },
+        {
+          "word": "to",
+          "start": 5.24,
+          "end": 5.5,
+          "global_start": 42.661,
+          "global_end": 42.921
+        },
+        {
+          "word": "her",
+          "start": 5.5,
+          "end": 5.62,
+          "global_start": 42.921,
+          "global_end": 43.041
+        },
+        {
+          "word": "sign,",
+          "start": 5.62,
+          "end": 5.94,
+          "global_start": 43.041,
+          "global_end": 43.361
+        },
+        {
+          "word": "sold",
+          "start": 6.3,
+          "end": 6.42,
+          "global_start": 43.721,
+          "global_end": 43.841
+        },
+        {
+          "word": "out",
+          "start": 6.42,
+          "end": 6.72,
+          "global_start": 43.841,
+          "global_end": 44.141
+        },
+        {
+          "word": "cold.",
+          "start": 6.72,
+          "end": 7.1,
+          "global_start": 44.141,
+          "global_end": 44.521
+        }
+      ]
+    }
+  ]
+}

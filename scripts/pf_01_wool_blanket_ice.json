@@ -1,0 +1,170 @@
+{
+  "video_id": "pf_01_wool_blanket_ice",
+  "topic_id": "pf_01_wool_blanket_ice",
+  "niche_pack": "fable_twist_50s",
+  "style_profile": "fable_3d_diorama",
+  "renderer_backend": "blender_fable_diorama",
+  "lang": "en",
+  "topic": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July",
+  "category": "thermodynamics",
+  "physics_domain": "thermodynamics",
+  "real_principle": "Thermal insulation reduces conductive and convective heat inflow from warm July air into colder ice.",
+  "simplified_for_story": "The wool itself does not cool the ice; it traps still air pockets that slow heat moving inward from the hot square.",
+  "sources": [
+    "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+    "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/heatra.html"
+  ],
+  "district": "market_square",
+  "time_of_day": "midday_sun",
+  "cutaway_mode": "thermal_transfer",
+  "cutaway_labels": [
+    "Hot Air",
+    "Trapped Wool",
+    "Heat Blocked",
+    "Solid Ice"
+  ],
+  "protagonist_role": "quiet ice seller",
+  "rival_role": "boastful ice merchant",
+  "ironic_ending_sign": "SOLD OUT \u2014 COLD",
+  "fable_story_score": 98,
+  "story_critic": {
+    "video_id": "pf_01_wool_blanket_ice",
+    "fable_story_score": 98,
+    "pass_threshold": 80.0,
+    "passed": true,
+    "physics_domain": "thermodynamics",
+    "real_principle": "Thermal insulation reduces conductive and convective heat inflow from warm July air into colder ice.",
+    "simplified_for_story": "The wool itself does not cool the ice; it traps still air pockets that slow heat moving inward from the hot square.",
+    "sources": [
+      "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+      "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/heatra.html"
+    ],
+    "word_count": 131,
+    "first_sentence_words": 13,
+    "cutaway_mode": "thermal_transfer",
+    "cutaway_labels": [
+      "Hot Air",
+      "Trapped Wool",
+      "Heat Blocked",
+      "Solid Ice"
+    ],
+    "breakdown": {
+      "hook_curiosity": 20,
+      "human_conflict_stakes": 20,
+      "real_physics_rigor": 18,
+      "visual_cutaway_alignment": 20,
+      "pacing_and_payoff": 20
+    },
+    "banned_third_party_hits": [],
+    "improvement_notes": [
+      "State the cause-and-effect physical mechanism more clearly inside the narration."
+    ]
+  },
+  "target_duration_sec": 50,
+  "created_at": "2027-01-01T16:58:39.883Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 5,
+    "verified_count": 5,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    "Mara",
+    "Brant",
+    "Millbrook Storyteller"
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July (1/5)",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+      "spoken_text": "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+      "tagged_text": "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+      "display_text": "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+      "target_duration_sec": 10,
+      "verification_status": "verified",
+      "citations": []
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July (2/5)",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Brant laughed before the whole square. \"What?! Wool warms people\u2014you just cooked your own ice!\" He bet twenty silver coins that his bare block under the awning would outlast hers by noon.",
+      "spoken_text": "Brant laughed before the whole square. \"What?! Wool warms people\u2014you just cooked your own ice!\" He bet twenty silver coins that his bare block under the awning would outlast hers by noon.",
+      "tagged_text": "Brant laughed before the whole square. \"What?! Wool warms people\u2014you just cooked your own ice!\" He bet twenty silver coins that his bare block under the awning would outlast hers by noon.",
+      "display_text": "Brant laughed before the whole square. \"What?! Wool warms people\u2014you just cooked your own ice!\" He bet twenty silver coins that his bare block under the awning would outlast hers by noon.",
+      "target_duration_sec": 10,
+      "verification_status": "verified",
+      "citations": []
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July (3/5)",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Hours ticked past under the blistering sun. Crowds swarmed Brant's stall as meltwater flooded his boots, while Mara stayed quiet beside her wool-bundled crate.",
+      "spoken_text": "Hours ticked past under the blistering sun. Crowds swarmed Brant's stall as meltwater flooded his boots, while Mara stayed quiet beside her wool-bundled crate.",
+      "tagged_text": "Hours ticked past under the blistering sun. Crowds swarmed Brant's stall as meltwater flooded his boots, while Mara stayed quiet beside her wool-bundled crate.",
+      "display_text": "Hours ticked past under the blistering sun. Crowds swarmed Brant's stall as meltwater flooded his boots, while Mara stayed quiet beside her wool-bundled crate.",
+      "target_duration_sec": 10,
+      "verification_status": "verified",
+      "citations": []
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July (4/5)",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "When the noon bell rang, Brant stared at an empty puddle. Mara peeled back the wool and lifted a gleaming crystal block. Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+      "spoken_text": "When the noon bell rang, Brant stared at an empty puddle. Mara peeled back the wool and lifted a gleaming crystal block. Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+      "tagged_text": "When the noon bell rang, Brant stared at an empty puddle. Mara peeled back the wool and lifted a gleaming crystal block. Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+      "display_text": "When the noon bell rang, Brant stared at an empty puddle. Mara peeled back the wool and lifted a gleaming crystal block. Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+      "target_duration_sec": 10,
+      "verification_status": "verified",
+      "citations": [
+        {
+          "claim": "Thermal insulation reduces conductive and convective heat inflow from warm July air into colder ice.",
+          "source": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+          "date_or_metric": "thermodynamics"
+        },
+        {
+          "claim": "Thermal insulation reduces conductive and convective heat inflow from warm July air into colder ice.",
+          "source": "http://hyperphysics.phy-astr.gsu.edu/hbase/thermo/heatra.html",
+          "date_or_metric": "thermodynamics"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "Why the Ice Seller Wrapped His Ice in Winter Blankets in July (5/5)",
+      "speaker": "narrator_roast",
+      "speaker_id": "narrator_roast",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Mara pointed to her sign: SOLD OUT, COLD.",
+      "spoken_text": "Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Mara pointed to her sign: SOLD OUT, COLD.",
+      "tagged_text": "Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Mara pointed to her sign: SOLD OUT, COLD.",
+      "display_text": "Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Mara pointed to her sign: SOLD OUT, COLD.",
+      "target_duration_sec": 10,
+      "verification_status": "verified",
+      "citations": []
+    }
+  ]
+}

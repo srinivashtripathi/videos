@@ -1,0 +1,3480 @@
+{
+  "video_id": "pf_01_wool_blanket_ice",
+  "niche_pack": "fable_twist_50s",
+  "style_profile": "fable_3d_diorama",
+  "renderer_backend": "blender_fable_diorama",
+  "physics_domain": "thermodynamics",
+  "cutaway_mode": "thermal_transfer",
+  "lang": "en",
+  "choreography_id": "",
+  "furniture_parent": "",
+  "allow_dust_fight": false,
+  "aspect_ratio": "9:16",
+  "generator": "deterministic_photographic_director",
+  "photorealism_validated": true,
+  "skill_plan_path": "shots/pf_01_wool_blanket_ice/skill_plan.json",
+  "prosody_path": "audio/pf_01_wool_blanket_ice/prosody.json",
+  "cutaway_count": 1,
+  "continuity_validated": true,
+  "continuity_fixes": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "speaker": "narrator_roast",
+      "camera_angle": "wide establishing",
+      "lens_mm": 24,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "field_geographer",
+          "role": "Field Geographer",
+          "wardrobe": "weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots",
+          "appearance": "sun-weathered natural skin pores, windblown hair, authentic unposed documentary look",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (1/5) \u2014 In scorching July, Mara wrapped her last ice block inside thick wool blankets",
+      "motion_prompt": "Slow tripod-mounted crane sweep from left to right revealing full spatial scale",
+      "duration_sec": 4.998,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "WHY THE ICE",
+        "THERMODYNAMICS"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.03
+        },
+        {
+          "viseme": "O",
+          "start": 0.03,
+          "end": 0.14
+        },
+        {
+          "viseme": "L",
+          "start": 0.14,
+          "end": 0.25
+        },
+        {
+          "viseme": "E",
+          "start": 0.25,
+          "end": 0.36
+        },
+        {
+          "viseme": "L",
+          "start": 0.36,
+          "end": 0.47
+        },
+        {
+          "viseme": "U",
+          "start": 0.47,
+          "end": 0.597
+        },
+        {
+          "viseme": "L",
+          "start": 0.597,
+          "end": 0.723
+        },
+        {
+          "viseme": "E",
+          "start": 0.723,
+          "end": 0.85
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.43,
+          "end": 1.455
+        },
+        {
+          "viseme": "AI",
+          "start": 1.455,
+          "end": 1.48
+        },
+        {
+          "viseme": "L",
+          "start": 1.48,
+          "end": 1.505
+        },
+        {
+          "viseme": "AI",
+          "start": 1.505,
+          "end": 1.53
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.53,
+          "end": 1.618
+        },
+        {
+          "viseme": "L",
+          "start": 1.618,
+          "end": 1.706
+        },
+        {
+          "viseme": "AI",
+          "start": 1.706,
+          "end": 1.794
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.794,
+          "end": 1.882
+        },
+        {
+          "viseme": "E",
+          "start": 1.882,
+          "end": 1.97
+        },
+        {
+          "viseme": "E",
+          "start": 1.97,
+          "end": 2.02
+        },
+        {
+          "viseme": "L",
+          "start": 2.02,
+          "end": 2.07
+        },
+        {
+          "viseme": "L",
+          "start": 2.07,
+          "end": 2.137
+        },
+        {
+          "viseme": "AI",
+          "start": 2.137,
+          "end": 2.203
+        },
+        {
+          "viseme": "L",
+          "start": 2.203,
+          "end": 2.27
+        },
+        {
+          "viseme": "E",
+          "start": 2.27,
+          "end": 2.63
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.63,
+          "end": 2.723
+        },
+        {
+          "viseme": "L",
+          "start": 2.723,
+          "end": 2.817
+        },
+        {
+          "viseme": "O",
+          "start": 2.817,
+          "end": 2.91
+        },
+        {
+          "viseme": "E",
+          "start": 2.91,
+          "end": 2.998
+        },
+        {
+          "viseme": "L",
+          "start": 2.998,
+          "end": 3.086
+        },
+        {
+          "viseme": "E",
+          "start": 3.086,
+          "end": 3.174
+        },
+        {
+          "viseme": "L",
+          "start": 3.174,
+          "end": 3.262
+        },
+        {
+          "viseme": "E",
+          "start": 3.262,
+          "end": 3.35
+        },
+        {
+          "viseme": "L",
+          "start": 3.35,
+          "end": 3.53
+        },
+        {
+          "viseme": "E",
+          "start": 3.53,
+          "end": 3.71
+        },
+        {
+          "viseme": "WQ",
+          "start": 3.71,
+          "end": 3.79
+        },
+        {
+          "viseme": "U",
+          "start": 3.79,
+          "end": 3.87
+        },
+        {
+          "viseme": "L",
+          "start": 3.87,
+          "end": 3.95
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.95,
+          "end": 4.022
+        },
+        {
+          "viseme": "L",
+          "start": 4.022,
+          "end": 4.094
+        },
+        {
+          "viseme": "AI",
+          "start": 4.094,
+          "end": 4.166
+        },
+        {
+          "viseme": "L",
+          "start": 4.166,
+          "end": 4.238
+        },
+        {
+          "viseme": "E",
+          "start": 4.238,
+          "end": 4.31
+        }
+      ],
+      "prosody_ref": "audio/pf_01_wool_blanket_ice/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "fable_twist_50s",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone"
+        ],
+        "is_first_scene": true,
+        "is_last_scene": false,
+        "scene_index": 0,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "silhouette_hook",
+            "line_text": "In scorching July, Mara wrapped",
+            "display_text": "In scorching July, Mara wrapped her last ice block inside thick wool blankets.",
+            "start_frac": 0.0,
+            "end_frac": 0.463,
+            "duration_sec": 2.314,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "smug",
+            "listener_mood": "focused",
+            "camera_mode": "silhouette_enter",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": true,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "bonk",
+            "has_second_char": false,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "SCORCHING JULY MARA",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "silhouette_hook",
+            "line_text": "her last ice block inside",
+            "display_text": "her last ice block inside",
+            "start_frac": 0.463,
+            "end_frac": 0.78,
+            "duration_sec": 1.584,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "shock",
+            "camera_mode": "ots_speaker_r",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "HER LAST ICE",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "silhouette_hook",
+            "line_text": "thick wool blankets.",
+            "display_text": "thick wool blankets.",
+            "start_frac": 0.78,
+            "end_frac": 1.0,
+            "duration_sec": 1.1,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "dutch_chaos",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "THICK WOOL BLANKETS",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, wide establishing shot on a 24mm prime lens at f/8 (expansive deep-focus architectural perspective with natural atmospheric haze). Subject context: Why the Ice Seller Wrapped His Ice in Winter Blankets in July (1/5) \u2014 In scorching July, Mara wrapped her last ice block inside thick wool blankets. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (1/5) \u2014 In scorching July, Mara wrapped her last ice block inside thick wool blankets. Subjects: Field Geographer wearing weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots (sun-weathered natural skin pores, windblown hair, authentic unposed documentary look, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Slow tripod-mounted crane sweep from left to right revealing full spatial scale.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "speaker": "narrator_roast",
+      "camera_angle": "over-the-shoulder",
+      "lens_mm": 50,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "field_geographer",
+          "role": "Field Geographer",
+          "wardrobe": "weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots",
+          "appearance": "sun-weathered natural skin pores, windblown hair, authentic unposed documentary look",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (2/5) \u2014 Brant laughed before the whole square",
+      "motion_prompt": "Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead",
+      "duration_sec": 10.459,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "WHY THE ICE",
+        "THERMODYNAMICS"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "MBP",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.005,
+          "end": 0.06
+        },
+        {
+          "viseme": "AI",
+          "start": 0.06,
+          "end": 0.115
+        },
+        {
+          "viseme": "L",
+          "start": 0.115,
+          "end": 0.17
+        },
+        {
+          "viseme": "L",
+          "start": 0.17,
+          "end": 0.206
+        },
+        {
+          "viseme": "AI",
+          "start": 0.206,
+          "end": 0.242
+        },
+        {
+          "viseme": "U",
+          "start": 0.242,
+          "end": 0.278
+        },
+        {
+          "viseme": "E",
+          "start": 0.278,
+          "end": 0.314
+        },
+        {
+          "viseme": "L",
+          "start": 0.314,
+          "end": 0.35
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.35,
+          "end": 0.418
+        },
+        {
+          "viseme": "E",
+          "start": 0.418,
+          "end": 0.486
+        },
+        {
+          "viseme": "FV",
+          "start": 0.486,
+          "end": 0.554
+        },
+        {
+          "viseme": "O",
+          "start": 0.554,
+          "end": 0.622
+        },
+        {
+          "viseme": "L",
+          "start": 0.622,
+          "end": 0.69
+        },
+        {
+          "viseme": "L",
+          "start": 0.69,
+          "end": 0.8
+        },
+        {
+          "viseme": "E",
+          "start": 0.8,
+          "end": 0.91
+        },
+        {
+          "viseme": "WQ",
+          "start": 0.91,
+          "end": 0.95
+        },
+        {
+          "viseme": "O",
+          "start": 0.95,
+          "end": 0.99
+        },
+        {
+          "viseme": "L",
+          "start": 0.99,
+          "end": 1.03
+        },
+        {
+          "viseme": "E",
+          "start": 1.03,
+          "end": 1.07
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.07,
+          "end": 1.13
+        },
+        {
+          "viseme": "U",
+          "start": 1.13,
+          "end": 1.19
+        },
+        {
+          "viseme": "AI",
+          "start": 1.19,
+          "end": 1.25
+        },
+        {
+          "viseme": "L",
+          "start": 1.25,
+          "end": 1.31
+        },
+        {
+          "viseme": "E",
+          "start": 1.31,
+          "end": 1.37
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.13,
+          "end": 2.177
+        },
+        {
+          "viseme": "AI",
+          "start": 2.177,
+          "end": 2.223
+        },
+        {
+          "viseme": "L",
+          "start": 2.223,
+          "end": 2.27
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.83,
+          "end": 2.85
+        },
+        {
+          "viseme": "E",
+          "start": 2.843,
+          "end": 2.863
+        },
+        {
+          "viseme": "L",
+          "start": 2.857,
+          "end": 2.877
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.97,
+          "end": 3.035
+        },
+        {
+          "viseme": "AI",
+          "start": 3.035,
+          "end": 3.1
+        },
+        {
+          "viseme": "L",
+          "start": 3.1,
+          "end": 3.165
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.165,
+          "end": 3.23
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.23,
+          "end": 3.262
+        },
+        {
+          "viseme": "E",
+          "start": 3.262,
+          "end": 3.294
+        },
+        {
+          "viseme": "O",
+          "start": 3.294,
+          "end": 3.326
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.326,
+          "end": 3.358
+        },
+        {
+          "viseme": "L",
+          "start": 3.358,
+          "end": 3.39
+        },
+        {
+          "viseme": "E",
+          "start": 3.83,
+          "end": 3.89
+        },
+        {
+          "viseme": "U",
+          "start": 3.89,
+          "end": 3.95
+        },
+        {
+          "viseme": "U",
+          "start": 3.95,
+          "end": 4.03
+        },
+        {
+          "viseme": "L",
+          "start": 4.03,
+          "end": 4.11
+        },
+        {
+          "viseme": "U",
+          "start": 4.11,
+          "end": 4.177
+        },
+        {
+          "viseme": "E",
+          "start": 4.177,
+          "end": 4.243
+        },
+        {
+          "viseme": "L",
+          "start": 4.243,
+          "end": 4.31
+        },
+        {
+          "viseme": "E",
+          "start": 4.31,
+          "end": 4.383
+        },
+        {
+          "viseme": "U",
+          "start": 4.383,
+          "end": 4.457
+        },
+        {
+          "viseme": "L",
+          "start": 4.457,
+          "end": 4.53
+        },
+        {
+          "viseme": "U",
+          "start": 4.53,
+          "end": 4.63
+        },
+        {
+          "viseme": "L",
+          "start": 4.63,
+          "end": 4.73
+        },
+        {
+          "viseme": "E",
+          "start": 4.73,
+          "end": 4.97
+        },
+        {
+          "viseme": "E",
+          "start": 5.51,
+          "end": 5.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.59,
+          "end": 5.637
+        },
+        {
+          "viseme": "E",
+          "start": 5.637,
+          "end": 5.683
+        },
+        {
+          "viseme": "L",
+          "start": 5.683,
+          "end": 5.73
+        },
+        {
+          "viseme": "L",
+          "start": 5.73,
+          "end": 5.79
+        },
+        {
+          "viseme": "WQ",
+          "start": 5.79,
+          "end": 5.85
+        },
+        {
+          "viseme": "E",
+          "start": 5.85,
+          "end": 5.91
+        },
+        {
+          "viseme": "L",
+          "start": 5.91,
+          "end": 5.97
+        },
+        {
+          "viseme": "E",
+          "start": 5.97,
+          "end": 6.03
+        },
+        {
+          "viseme": "E",
+          "start": 6.03,
+          "end": 6.094
+        },
+        {
+          "viseme": "L",
+          "start": 6.094,
+          "end": 6.158
+        },
+        {
+          "viseme": "FV",
+          "start": 6.158,
+          "end": 6.222
+        },
+        {
+          "viseme": "E",
+          "start": 6.222,
+          "end": 6.286
+        },
+        {
+          "viseme": "L",
+          "start": 6.286,
+          "end": 6.35
+        },
+        {
+          "viseme": "O",
+          "start": 6.35,
+          "end": 6.457
+        },
+        {
+          "viseme": "E",
+          "start": 6.457,
+          "end": 6.563
+        },
+        {
+          "viseme": "L",
+          "start": 6.563,
+          "end": 6.67
+        },
+        {
+          "viseme": "L",
+          "start": 6.67,
+          "end": 6.81
+        },
+        {
+          "viseme": "AI",
+          "start": 6.81,
+          "end": 6.95
+        },
+        {
+          "viseme": "L",
+          "start": 6.95,
+          "end": 7.09
+        },
+        {
+          "viseme": "E",
+          "start": 7.09,
+          "end": 7.21
+        },
+        {
+          "viseme": "MBP",
+          "start": 7.21,
+          "end": 7.27
+        },
+        {
+          "viseme": "AI",
+          "start": 7.27,
+          "end": 7.33
+        },
+        {
+          "viseme": "L",
+          "start": 7.33,
+          "end": 7.39
+        },
+        {
+          "viseme": "E",
+          "start": 7.39,
+          "end": 7.45
+        },
+        {
+          "viseme": "MBP",
+          "start": 7.45,
+          "end": 7.563
+        },
+        {
+          "viseme": "L",
+          "start": 7.563,
+          "end": 7.677
+        },
+        {
+          "viseme": "O",
+          "start": 7.677,
+          "end": 7.79
+        },
+        {
+          "viseme": "U",
+          "start": 7.79,
+          "end": 7.845
+        },
+        {
+          "viseme": "L",
+          "start": 7.845,
+          "end": 7.9
+        },
+        {
+          "viseme": "E",
+          "start": 7.9,
+          "end": 7.955
+        },
+        {
+          "viseme": "L",
+          "start": 7.955,
+          "end": 8.01
+        },
+        {
+          "viseme": "L",
+          "start": 8.01,
+          "end": 8.11
+        },
+        {
+          "viseme": "E",
+          "start": 8.11,
+          "end": 8.21
+        },
+        {
+          "viseme": "AI",
+          "start": 8.21,
+          "end": 8.278
+        },
+        {
+          "viseme": "WQ",
+          "start": 8.278,
+          "end": 8.346
+        },
+        {
+          "viseme": "L",
+          "start": 8.346,
+          "end": 8.414
+        },
+        {
+          "viseme": "E",
+          "start": 8.414,
+          "end": 8.482
+        },
+        {
+          "viseme": "L",
+          "start": 8.482,
+          "end": 8.55
+        },
+        {
+          "viseme": "WQ",
+          "start": 8.55,
+          "end": 8.603
+        },
+        {
+          "viseme": "U",
+          "start": 8.603,
+          "end": 8.657
+        },
+        {
+          "viseme": "L",
+          "start": 8.657,
+          "end": 8.71
+        },
+        {
+          "viseme": "U",
+          "start": 8.71,
+          "end": 8.82
+        },
+        {
+          "viseme": "L",
+          "start": 8.82,
+          "end": 8.93
+        },
+        {
+          "viseme": "AI",
+          "start": 8.93,
+          "end": 9.04
+        },
+        {
+          "viseme": "L",
+          "start": 9.04,
+          "end": 9.15
+        },
+        {
+          "viseme": "U",
+          "start": 9.15,
+          "end": 9.37
+        },
+        {
+          "viseme": "MBP",
+          "start": 9.37,
+          "end": 9.49
+        },
+        {
+          "viseme": "E",
+          "start": 9.49,
+          "end": 9.61
+        },
+        {
+          "viseme": "L",
+          "start": 9.61,
+          "end": 9.69
+        },
+        {
+          "viseme": "U",
+          "start": 9.69,
+          "end": 9.77
+        },
+        {
+          "viseme": "L",
+          "start": 9.77,
+          "end": 9.85
+        }
+      ],
+      "prosody_ref": "audio/pf_01_wool_blanket_ice/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "fable_twist_50s",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 1,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "Brant laughed before the whole square. \"What?! Wool warms people\u2014you just",
+            "display_text": "Brant laughed before the whole square. \"What?! Wool warms people\u2014you just cooked your own ice!\" He bet twenty silver coins that his bare block under the awning would outlast hers by noon.",
+            "start_frac": 0.0,
+            "end_frac": 0.404,
+            "duration_sec": 4.225,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "shock",
+            "camera_mode": "ots_speaker_r",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "BRANT LAUGHED BEFORE",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "cooked your own ice!\" He bet twenty silver coins that his",
+            "display_text": "cooked your own ice!\" He bet twenty silver coins that his",
+            "start_frac": 0.404,
+            "end_frac": 0.721,
+            "duration_sec": 3.316,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "wide_stage",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "COOKED OWN ICE!",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "bare block under the awning would outlast hers by noon.",
+            "display_text": "bare block under the awning would outlast hers by noon.",
+            "start_frac": 0.721,
+            "end_frac": 1.0,
+            "duration_sec": 2.918,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "angry_rage",
+            "camera_mode": "ots_speaker_r",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "BARE BLOCK UNDER",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, over-the-shoulder shot on a 50mm prime lens at f/2.8 (soft foreground shoulder bokeh leading into a tack-sharp documentary focal plane). Subject context: Why the Ice Seller Wrapped His Ice in Winter Blankets in July (2/5) \u2014 Brant laughed before the whole square. Setting: high-Andean salt flat at sunrise with hexagonal mineral crusts, distant snow-dusted peaks, and crisp thin air, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (2/5) \u2014 Brant laughed before the whole square. Subjects: Field Geographer wearing weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots (sun-weathered natural skin pores, windblown hair, authentic unposed documentary look, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Subtle stabilized shoulder-rig breathe behind the subject observing artifacts ahead.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "speaker": "narrator_roast",
+      "camera_angle": "macro/insert detail",
+      "lens_mm": 85,
+      "lighting": "warm late-afternoon sunlight filtering through coastal sea spray and canyon dust",
+      "character_cast": [
+        {
+          "cast_id": "field_geographer",
+          "role": "Field Geographer",
+          "wardrobe": "weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots",
+          "appearance": "sun-weathered natural skin pores, windblown hair, authentic unposed documentary look",
+          "posture": "kneeling to examine mineral salt crusts and eroded sedimentary layers"
+        }
+      ],
+      "environment": "mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (3/5) \u2014 Hours ticked past under the blistering sun",
+      "motion_prompt": "Ultra-slow micro-slider creep across physical surface grain and fine engraved markings",
+      "duration_sec": 9.67,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "WHY THE ICE",
+        "THERMODYNAMICS"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "U",
+          "start": 0.0,
+          "end": 0.07
+        },
+        {
+          "viseme": "L",
+          "start": 0.07,
+          "end": 0.19
+        },
+        {
+          "viseme": "L",
+          "start": 0.19,
+          "end": 0.33
+        },
+        {
+          "viseme": "E",
+          "start": 0.33,
+          "end": 0.47
+        },
+        {
+          "viseme": "L",
+          "start": 0.47,
+          "end": 0.61
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.61,
+          "end": 0.683
+        },
+        {
+          "viseme": "AI",
+          "start": 0.683,
+          "end": 0.757
+        },
+        {
+          "viseme": "L",
+          "start": 0.757,
+          "end": 0.83
+        },
+        {
+          "viseme": "U",
+          "start": 0.83,
+          "end": 0.9
+        },
+        {
+          "viseme": "L",
+          "start": 0.9,
+          "end": 0.97
+        },
+        {
+          "viseme": "E",
+          "start": 0.97,
+          "end": 1.04
+        },
+        {
+          "viseme": "L",
+          "start": 1.04,
+          "end": 1.11
+        },
+        {
+          "viseme": "L",
+          "start": 1.11,
+          "end": 1.19
+        },
+        {
+          "viseme": "E",
+          "start": 1.19,
+          "end": 1.27
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.27,
+          "end": 1.354
+        },
+        {
+          "viseme": "L",
+          "start": 1.354,
+          "end": 1.438
+        },
+        {
+          "viseme": "E",
+          "start": 1.438,
+          "end": 1.522
+        },
+        {
+          "viseme": "L",
+          "start": 1.522,
+          "end": 1.606
+        },
+        {
+          "viseme": "E",
+          "start": 1.606,
+          "end": 1.69
+        },
+        {
+          "viseme": "U",
+          "start": 1.69,
+          "end": 1.82
+        },
+        {
+          "viseme": "L",
+          "start": 1.82,
+          "end": 1.95
+        },
+        {
+          "viseme": "L",
+          "start": 2.89,
+          "end": 2.91
+        },
+        {
+          "viseme": "U",
+          "start": 2.903,
+          "end": 2.923
+        },
+        {
+          "viseme": "L",
+          "start": 2.917,
+          "end": 2.937
+        },
+        {
+          "viseme": "WQ",
+          "start": 2.89,
+          "end": 3.01
+        },
+        {
+          "viseme": "AI",
+          "start": 3.01,
+          "end": 3.13
+        },
+        {
+          "viseme": "L",
+          "start": 3.13,
+          "end": 3.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.25,
+          "end": 3.37
+        },
+        {
+          "viseme": "E",
+          "start": 3.37,
+          "end": 3.49
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.49,
+          "end": 3.595
+        },
+        {
+          "viseme": "L",
+          "start": 3.595,
+          "end": 3.7
+        },
+        {
+          "viseme": "AI",
+          "start": 3.7,
+          "end": 3.805
+        },
+        {
+          "viseme": "L",
+          "start": 3.805,
+          "end": 3.91
+        },
+        {
+          "viseme": "L",
+          "start": 3.91,
+          "end": 3.99
+        },
+        {
+          "viseme": "AI",
+          "start": 3.99,
+          "end": 4.07
+        },
+        {
+          "viseme": "L",
+          "start": 4.07,
+          "end": 4.15
+        },
+        {
+          "viseme": "AI",
+          "start": 4.15,
+          "end": 4.57
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.57,
+          "end": 4.666
+        },
+        {
+          "viseme": "E",
+          "start": 4.666,
+          "end": 4.762
+        },
+        {
+          "viseme": "L",
+          "start": 4.762,
+          "end": 4.858
+        },
+        {
+          "viseme": "WQ",
+          "start": 4.858,
+          "end": 4.954
+        },
+        {
+          "viseme": "AI",
+          "start": 4.954,
+          "end": 5.05
+        },
+        {
+          "viseme": "FV",
+          "start": 5.05,
+          "end": 5.11
+        },
+        {
+          "viseme": "L",
+          "start": 5.11,
+          "end": 5.17
+        },
+        {
+          "viseme": "U",
+          "start": 5.17,
+          "end": 5.23
+        },
+        {
+          "viseme": "L",
+          "start": 5.23,
+          "end": 5.29
+        },
+        {
+          "viseme": "E",
+          "start": 5.29,
+          "end": 5.35
+        },
+        {
+          "viseme": "E",
+          "start": 5.35,
+          "end": 5.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.67,
+          "end": 5.743
+        },
+        {
+          "viseme": "U",
+          "start": 5.743,
+          "end": 5.817
+        },
+        {
+          "viseme": "L",
+          "start": 5.817,
+          "end": 5.89
+        },
+        {
+          "viseme": "WQ",
+          "start": 5.89,
+          "end": 6.05
+        },
+        {
+          "viseme": "E",
+          "start": 6.05,
+          "end": 6.21
+        },
+        {
+          "viseme": "L",
+          "start": 6.21,
+          "end": 6.37
+        },
+        {
+          "viseme": "E",
+          "start": 6.37,
+          "end": 6.53
+        },
+        {
+          "viseme": "MBP",
+          "start": 6.53,
+          "end": 6.57
+        },
+        {
+          "viseme": "AI",
+          "start": 6.57,
+          "end": 6.61
+        },
+        {
+          "viseme": "L",
+          "start": 6.61,
+          "end": 6.65
+        },
+        {
+          "viseme": "AI",
+          "start": 6.65,
+          "end": 6.69
+        },
+        {
+          "viseme": "L",
+          "start": 6.69,
+          "end": 6.8
+        },
+        {
+          "viseme": "AI",
+          "start": 6.8,
+          "end": 6.91
+        },
+        {
+          "viseme": "E",
+          "start": 6.91,
+          "end": 7.02
+        },
+        {
+          "viseme": "L",
+          "start": 7.02,
+          "end": 7.13
+        },
+        {
+          "viseme": "WQ",
+          "start": 7.13,
+          "end": 7.205
+        },
+        {
+          "viseme": "U",
+          "start": 7.205,
+          "end": 7.28
+        },
+        {
+          "viseme": "E",
+          "start": 7.28,
+          "end": 7.355
+        },
+        {
+          "viseme": "L",
+          "start": 7.355,
+          "end": 7.43
+        },
+        {
+          "viseme": "MBP",
+          "start": 7.43,
+          "end": 7.545
+        },
+        {
+          "viseme": "E",
+          "start": 7.545,
+          "end": 7.66
+        },
+        {
+          "viseme": "L",
+          "start": 7.66,
+          "end": 7.775
+        },
+        {
+          "viseme": "E",
+          "start": 7.775,
+          "end": 7.89
+        },
+        {
+          "viseme": "E",
+          "start": 7.89,
+          "end": 8.02
+        },
+        {
+          "viseme": "L",
+          "start": 8.02,
+          "end": 8.15
+        },
+        {
+          "viseme": "WQ",
+          "start": 8.15,
+          "end": 8.21
+        },
+        {
+          "viseme": "U",
+          "start": 8.21,
+          "end": 8.27
+        },
+        {
+          "viseme": "L",
+          "start": 8.27,
+          "end": 8.33
+        },
+        {
+          "viseme": "MBP",
+          "start": 8.33,
+          "end": 8.426
+        },
+        {
+          "viseme": "U",
+          "start": 8.426,
+          "end": 8.522
+        },
+        {
+          "viseme": "L",
+          "start": 8.522,
+          "end": 8.618
+        },
+        {
+          "viseme": "E",
+          "start": 8.618,
+          "end": 8.714
+        },
+        {
+          "viseme": "L",
+          "start": 8.714,
+          "end": 8.81
+        },
+        {
+          "viseme": "L",
+          "start": 8.81,
+          "end": 8.88
+        },
+        {
+          "viseme": "AI",
+          "start": 8.88,
+          "end": 8.95
+        },
+        {
+          "viseme": "L",
+          "start": 8.95,
+          "end": 9.02
+        },
+        {
+          "viseme": "E",
+          "start": 9.02,
+          "end": 9.09
+        }
+      ],
+      "prosody_ref": "audio/pf_01_wool_blanket_ice/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "fable_twist_50s",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone",
+          "chair"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 2,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "banter_escalation",
+            "line_text": "Hours ticked past under the blistering sun.",
+            "display_text": "Hours ticked past under the blistering sun. Crowds swarmed Brant's stall as meltwater flooded his boots, while Mara stayed quiet beside her wool-bundled crate.",
+            "start_frac": 0.0,
+            "end_frac": 0.219,
+            "duration_sec": 2.118,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone",
+              "chair"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "HOURS TICKED PAST",
+            "reaction_tag": "OOF.",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "banter_escalation",
+            "line_text": "Crowds swarmed Brant's stall as meltwater flooded his boots,",
+            "display_text": "Crowds swarmed Brant's stall as meltwater flooded his boots,",
+            "start_frac": 0.322,
+            "end_frac": 0.65,
+            "duration_sec": 3.172,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone",
+              "chair"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "angry_rage",
+            "camera_mode": "wide_stage",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "CROWDS SWARMED BRANT'S",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "banter_escalation",
+            "line_text": "while Mara stayed quiet beside her wool-bundled crate.",
+            "display_text": "while Mara stayed quiet beside her wool-bundled crate.",
+            "start_frac": 0.65,
+            "end_frac": 1.0,
+            "duration_sec": 3.385,
+            "room": "office_cubicle",
+            "lighting": "harsh_office",
+            "prop": "chair",
+            "exact_props": [
+              "chair"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone",
+              "chair"
+            ],
+            "action": "stare_silent",
+            "action_choreography": "stare_silent",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "side_eye",
+            "speaker_mood": "side_eye",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "ots_speaker_r",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "squeak",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "WHILE MARA STAYED",
+            "reaction_tag": "CREAK!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, macro/insert detail shot on a 85mm prime lens at f/2.0 (razor-thin macro depth of field isolating micro-scratches, weave, and surface patina). Subject context: Why the Ice Seller Wrapped His Ice in Winter Blankets in July (3/5) \u2014 Hours ticked past under the blistering sun. Setting: mist-draped limestone karst valley with terraced rice paddies, damp moss stone paths, and wood smoke, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (3/5) \u2014 Hours ticked past under the blistering sun. Subjects: Field Geographer wearing weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots (sun-weathered natural skin pores, windblown hair, authentic unposed documentary look, kneeling to examine mineral salt crusts and eroded sedimentary layers). Lighting & atmosphere: warm late-afternoon sunlight filtering through coastal sea spray and canyon dust, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Ultra-slow micro-slider creep across physical surface grain and fine engraved markings.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "speaker": "narrator_roast",
+      "camera_angle": "low-angle heroic",
+      "lens_mm": 35,
+      "lighting": "natural early-morning side lighting skimming across textured mineral ridges and drifting mist",
+      "character_cast": [
+        {
+          "cast_id": "field_geographer",
+          "role": "Field Geographer",
+          "wardrobe": "weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots",
+          "appearance": "sun-weathered natural skin pores, windblown hair, authentic unposed documentary look",
+          "posture": "holding a brass pocket barometer steady against coastal wind gusts"
+        }
+      ],
+      "environment": "arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (4/5) \u2014 thermodynamics \u2014 When the noon bell rang, Brant stared at an empty puddle",
+      "motion_prompt": "Measured low-rig push-in tilting subtly upward along weathered stonework and steel",
+      "duration_sec": 12.294,
+      "rig_type": "geopolitical_globe",
+      "key_labels": [
+        "WHY THE ICE",
+        "THERMODYNAMICS"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "WQ",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.017,
+          "end": 0.05
+        },
+        {
+          "viseme": "L",
+          "start": 0.05,
+          "end": 0.09
+        },
+        {
+          "viseme": "E",
+          "start": 0.09,
+          "end": 0.13
+        },
+        {
+          "viseme": "L",
+          "start": 0.13,
+          "end": 0.17
+        },
+        {
+          "viseme": "U",
+          "start": 0.17,
+          "end": 0.21
+        },
+        {
+          "viseme": "L",
+          "start": 0.21,
+          "end": 0.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 0.25,
+          "end": 0.337
+        },
+        {
+          "viseme": "E",
+          "start": 0.337,
+          "end": 0.423
+        },
+        {
+          "viseme": "L",
+          "start": 0.423,
+          "end": 0.51
+        },
+        {
+          "viseme": "L",
+          "start": 0.51,
+          "end": 0.603
+        },
+        {
+          "viseme": "AI",
+          "start": 0.603,
+          "end": 0.697
+        },
+        {
+          "viseme": "L",
+          "start": 0.697,
+          "end": 0.79
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.27,
+          "end": 1.3
+        },
+        {
+          "viseme": "L",
+          "start": 1.3,
+          "end": 1.33
+        },
+        {
+          "viseme": "AI",
+          "start": 1.33,
+          "end": 1.36
+        },
+        {
+          "viseme": "L",
+          "start": 1.36,
+          "end": 1.39
+        },
+        {
+          "viseme": "L",
+          "start": 1.39,
+          "end": 1.442
+        },
+        {
+          "viseme": "AI",
+          "start": 1.442,
+          "end": 1.494
+        },
+        {
+          "viseme": "L",
+          "start": 1.494,
+          "end": 1.546
+        },
+        {
+          "viseme": "E",
+          "start": 1.546,
+          "end": 1.598
+        },
+        {
+          "viseme": "L",
+          "start": 1.598,
+          "end": 1.65
+        },
+        {
+          "viseme": "AI",
+          "start": 1.65,
+          "end": 1.76
+        },
+        {
+          "viseme": "L",
+          "start": 1.76,
+          "end": 1.87
+        },
+        {
+          "viseme": "AI",
+          "start": 1.87,
+          "end": 1.92
+        },
+        {
+          "viseme": "L",
+          "start": 1.92,
+          "end": 1.97
+        },
+        {
+          "viseme": "E",
+          "start": 1.97,
+          "end": 2.015
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.015,
+          "end": 2.06
+        },
+        {
+          "viseme": "L",
+          "start": 2.06,
+          "end": 2.105
+        },
+        {
+          "viseme": "E",
+          "start": 2.105,
+          "end": 2.15
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.15,
+          "end": 2.24
+        },
+        {
+          "viseme": "U",
+          "start": 2.24,
+          "end": 2.33
+        },
+        {
+          "viseme": "L",
+          "start": 2.33,
+          "end": 2.42
+        },
+        {
+          "viseme": "E",
+          "start": 2.42,
+          "end": 2.51
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.25,
+          "end": 3.27
+        },
+        {
+          "viseme": "AI",
+          "start": 3.26,
+          "end": 3.28
+        },
+        {
+          "viseme": "L",
+          "start": 3.27,
+          "end": 3.29
+        },
+        {
+          "viseme": "AI",
+          "start": 3.28,
+          "end": 3.3
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.25,
+          "end": 3.322
+        },
+        {
+          "viseme": "E",
+          "start": 3.322,
+          "end": 3.394
+        },
+        {
+          "viseme": "L",
+          "start": 3.394,
+          "end": 3.466
+        },
+        {
+          "viseme": "E",
+          "start": 3.466,
+          "end": 3.538
+        },
+        {
+          "viseme": "L",
+          "start": 3.538,
+          "end": 3.61
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.61,
+          "end": 3.77
+        },
+        {
+          "viseme": "AI",
+          "start": 3.77,
+          "end": 3.93
+        },
+        {
+          "viseme": "L",
+          "start": 3.93,
+          "end": 4.03
+        },
+        {
+          "viseme": "E",
+          "start": 4.03,
+          "end": 4.13
+        },
+        {
+          "viseme": "WQ",
+          "start": 4.13,
+          "end": 4.183
+        },
+        {
+          "viseme": "U",
+          "start": 4.183,
+          "end": 4.237
+        },
+        {
+          "viseme": "L",
+          "start": 4.237,
+          "end": 4.29
+        },
+        {
+          "viseme": "AI",
+          "start": 4.29,
+          "end": 4.4
+        },
+        {
+          "viseme": "L",
+          "start": 4.4,
+          "end": 4.51
+        },
+        {
+          "viseme": "L",
+          "start": 4.51,
+          "end": 4.558
+        },
+        {
+          "viseme": "E",
+          "start": 4.558,
+          "end": 4.606
+        },
+        {
+          "viseme": "FV",
+          "start": 4.606,
+          "end": 4.654
+        },
+        {
+          "viseme": "L",
+          "start": 4.654,
+          "end": 4.702
+        },
+        {
+          "viseme": "E",
+          "start": 4.702,
+          "end": 4.75
+        },
+        {
+          "viseme": "AI",
+          "start": 4.75,
+          "end": 4.95
+        },
+        {
+          "viseme": "L",
+          "start": 4.95,
+          "end": 5.022
+        },
+        {
+          "viseme": "E",
+          "start": 5.022,
+          "end": 5.094
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.094,
+          "end": 5.166
+        },
+        {
+          "viseme": "E",
+          "start": 5.166,
+          "end": 5.238
+        },
+        {
+          "viseme": "L",
+          "start": 5.238,
+          "end": 5.31
+        },
+        {
+          "viseme": "L",
+          "start": 5.31,
+          "end": 5.366
+        },
+        {
+          "viseme": "E",
+          "start": 5.366,
+          "end": 5.422
+        },
+        {
+          "viseme": "L",
+          "start": 5.422,
+          "end": 5.478
+        },
+        {
+          "viseme": "AI",
+          "start": 5.478,
+          "end": 5.534
+        },
+        {
+          "viseme": "L",
+          "start": 5.534,
+          "end": 5.59
+        },
+        {
+          "viseme": "MBP",
+          "start": 5.59,
+          "end": 5.723
+        },
+        {
+          "viseme": "L",
+          "start": 5.723,
+          "end": 5.857
+        },
+        {
+          "viseme": "O",
+          "start": 5.857,
+          "end": 5.99
+        },
+        {
+          "viseme": "WQ",
+          "start": 6.71,
+          "end": 6.743
+        },
+        {
+          "viseme": "E",
+          "start": 6.743,
+          "end": 6.777
+        },
+        {
+          "viseme": "L",
+          "start": 6.777,
+          "end": 6.81
+        },
+        {
+          "viseme": "L",
+          "start": 6.81,
+          "end": 6.838
+        },
+        {
+          "viseme": "E",
+          "start": 6.838,
+          "end": 6.866
+        },
+        {
+          "viseme": "FV",
+          "start": 6.866,
+          "end": 6.894
+        },
+        {
+          "viseme": "E",
+          "start": 6.894,
+          "end": 6.922
+        },
+        {
+          "viseme": "L",
+          "start": 6.922,
+          "end": 6.95
+        },
+        {
+          "viseme": "MBP",
+          "start": 6.95,
+          "end": 7.05
+        },
+        {
+          "viseme": "AI",
+          "start": 7.05,
+          "end": 7.15
+        },
+        {
+          "viseme": "E",
+          "start": 7.15,
+          "end": 7.25
+        },
+        {
+          "viseme": "E",
+          "start": 7.25,
+          "end": 7.36
+        },
+        {
+          "viseme": "L",
+          "start": 7.36,
+          "end": 7.47
+        },
+        {
+          "viseme": "E",
+          "start": 8.03,
+          "end": 8.07
+        },
+        {
+          "viseme": "L",
+          "start": 8.07,
+          "end": 8.11
+        },
+        {
+          "viseme": "L",
+          "start": 8.11,
+          "end": 8.142
+        },
+        {
+          "viseme": "AI",
+          "start": 8.142,
+          "end": 8.174
+        },
+        {
+          "viseme": "MBP",
+          "start": 8.174,
+          "end": 8.206
+        },
+        {
+          "viseme": "E",
+          "start": 8.206,
+          "end": 8.238
+        },
+        {
+          "viseme": "L",
+          "start": 8.238,
+          "end": 8.27
+        },
+        {
+          "viseme": "AI",
+          "start": 8.27,
+          "end": 8.357
+        },
+        {
+          "viseme": "E",
+          "start": 8.357,
+          "end": 8.443
+        },
+        {
+          "viseme": "L",
+          "start": 8.443,
+          "end": 8.53
+        },
+        {
+          "viseme": "MBP",
+          "start": 8.53,
+          "end": 8.62
+        },
+        {
+          "viseme": "O",
+          "start": 8.62,
+          "end": 8.71
+        },
+        {
+          "viseme": "E",
+          "start": 8.71,
+          "end": 8.8
+        },
+        {
+          "viseme": "L",
+          "start": 8.8,
+          "end": 8.89
+        },
+        {
+          "viseme": "L",
+          "start": 8.89,
+          "end": 9.11
+        },
+        {
+          "viseme": "U",
+          "start": 9.11,
+          "end": 9.33
+        },
+        {
+          "viseme": "E",
+          "start": 9.33,
+          "end": 9.48
+        },
+        {
+          "viseme": "L",
+          "start": 9.48,
+          "end": 9.63
+        },
+        {
+          "viseme": "E",
+          "start": 9.63,
+          "end": 9.718
+        },
+        {
+          "viseme": "L",
+          "start": 9.718,
+          "end": 9.806
+        },
+        {
+          "viseme": "FV",
+          "start": 9.806,
+          "end": 9.894
+        },
+        {
+          "viseme": "L",
+          "start": 9.894,
+          "end": 9.982
+        },
+        {
+          "viseme": "U",
+          "start": 9.982,
+          "end": 10.07
+        },
+        {
+          "viseme": "FV",
+          "start": 10.07,
+          "end": 10.13
+        },
+        {
+          "viseme": "L",
+          "start": 10.13,
+          "end": 10.19
+        },
+        {
+          "viseme": "O",
+          "start": 10.19,
+          "end": 10.25
+        },
+        {
+          "viseme": "MBP",
+          "start": 10.25,
+          "end": 10.31
+        },
+        {
+          "viseme": "WQ",
+          "start": 10.31,
+          "end": 10.36
+        },
+        {
+          "viseme": "AI",
+          "start": 10.36,
+          "end": 10.41
+        },
+        {
+          "viseme": "L",
+          "start": 10.41,
+          "end": 10.46
+        },
+        {
+          "viseme": "MBP",
+          "start": 10.46,
+          "end": 10.51
+        },
+        {
+          "viseme": "AI",
+          "start": 10.51,
+          "end": 10.63
+        },
+        {
+          "viseme": "E",
+          "start": 10.63,
+          "end": 10.75
+        },
+        {
+          "viseme": "L",
+          "start": 10.75,
+          "end": 10.87
+        },
+        {
+          "viseme": "E",
+          "start": 10.87,
+          "end": 10.937
+        },
+        {
+          "viseme": "L",
+          "start": 10.937,
+          "end": 11.003
+        },
+        {
+          "viseme": "O",
+          "start": 11.003,
+          "end": 11.07
+        },
+        {
+          "viseme": "O",
+          "start": 11.07,
+          "end": 11.23
+        },
+        {
+          "viseme": "L",
+          "start": 11.23,
+          "end": 11.39
+        },
+        {
+          "viseme": "E",
+          "start": 11.39,
+          "end": 11.73
+        }
+      ],
+      "prosody_ref": "audio/pf_01_wool_blanket_ice/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "fable_twist_50s",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": false,
+        "scene_index": 3,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "snap_cut_twist",
+            "line_text": "When the noon bell rang, Brant stared at an empty puddle.",
+            "display_text": "When the noon bell rang, Brant stared at an empty puddle. Mara peeled back the wool and lifted a gleaming crystal block. Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+            "start_frac": 0.0,
+            "end_frac": 0.217,
+            "duration_sec": 2.668,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "angry_rage",
+            "mood_right": "evil_scheme",
+            "speaker_mood": "evil_scheme",
+            "listener_mood": "angry_rage",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "snap_pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "NOON BELL RANG",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "snap_cut_twist",
+            "line_text": "Mara peeled back the wool and lifted a gleaming crystal block.",
+            "display_text": "Mara peeled back the wool and lifted a gleaming crystal block.",
+            "start_frac": 0.28,
+            "end_frac": 0.513,
+            "duration_sec": 2.865,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "smug",
+            "listener_mood": "focused",
+            "camera_mode": "dutch_chaos",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "bonk",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "MARA PEELED BACK",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "snap_cut_twist",
+            "line_text": "Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+            "display_text": "Wool never makes heat\u2014its trapped air pockets slow heat inflow from warm air into cold ice.",
+            "start_frac": 0.574,
+            "end_frac": 1.0,
+            "duration_sec": 5.237,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "shock",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "shock",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "snap_pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "WOOL NEVER MAKES",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, low-angle heroic shot on a 35mm prime lens at f/4 (monumental upward sightline keeping foreground texture and vertical structure sharp). Subject context: Why the Ice Seller Wrapped His Ice in Winter Blankets in July (4/5) \u2014 thermodynamics \u2014 When the noon bell rang, Brant stared at an empty puddle. Setting: arid sandstone canyon floor with wind-rippled ochre sand, deep shadowed overhangs, and weathered wooden markers, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (4/5) \u2014 thermodynamics \u2014 When the noon bell rang, Brant stared at an empty puddle. Subjects: Field Geographer wearing weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots (sun-weathered natural skin pores, windblown hair, authentic unposed documentary look, holding a brass pocket barometer steady against coastal wind gusts). Lighting & atmosphere: natural early-morning side lighting skimming across textured mineral ridges and drifting mist, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Measured low-rig push-in tilting subtly upward along weathered stonework and steel.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "speaker": "narrator_roast",
+      "camera_angle": "tracking dolly",
+      "lens_mm": 35,
+      "lighting": "soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows",
+      "character_cast": [
+        {
+          "cast_id": "field_geographer",
+          "role": "Field Geographer",
+          "wardrobe": "weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots",
+          "appearance": "sun-weathered natural skin pores, windblown hair, authentic unposed documentary look",
+          "posture": "sketching terrain strata into a rain-speckled waterproof field journal"
+        }
+      ],
+      "environment": "wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (5/5) \u2014 Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket",
+      "motion_prompt": "Fluid mechanical dolly track gliding laterally alongside the subject and workbench",
+      "duration_sec": 7.707,
+      "rig_type": "science_atom_wave",
+      "key_labels": [
+        "WHY THE ICE",
+        "THERMODYNAMICS"
+      ],
+      "inline_cues": [],
+      "visemes": [
+        {
+          "viseme": "L",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "E",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "viseme": "L",
+          "start": 0.006,
+          "end": 0.034
+        },
+        {
+          "viseme": "E",
+          "start": 0.034,
+          "end": 0.062
+        },
+        {
+          "viseme": "L",
+          "start": 0.062,
+          "end": 0.09
+        },
+        {
+          "viseme": "L",
+          "start": 0.09,
+          "end": 0.27
+        },
+        {
+          "viseme": "U",
+          "start": 0.27,
+          "end": 0.45
+        },
+        {
+          "viseme": "L",
+          "start": 0.45,
+          "end": 0.53
+        },
+        {
+          "viseme": "E",
+          "start": 0.53,
+          "end": 0.61
+        },
+        {
+          "viseme": "L",
+          "start": 0.61,
+          "end": 0.69
+        },
+        {
+          "viseme": "E",
+          "start": 0.69,
+          "end": 0.88
+        },
+        {
+          "viseme": "L",
+          "start": 0.88,
+          "end": 1.07
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.29,
+          "end": 1.325
+        },
+        {
+          "viseme": "L",
+          "start": 1.325,
+          "end": 1.36
+        },
+        {
+          "viseme": "AI",
+          "start": 1.36,
+          "end": 1.395
+        },
+        {
+          "viseme": "L",
+          "start": 1.395,
+          "end": 1.43
+        },
+        {
+          "viseme": "MBP",
+          "start": 1.43,
+          "end": 1.485
+        },
+        {
+          "viseme": "AI",
+          "start": 1.485,
+          "end": 1.54
+        },
+        {
+          "viseme": "E",
+          "start": 1.54,
+          "end": 1.595
+        },
+        {
+          "viseme": "L",
+          "start": 1.595,
+          "end": 1.65
+        },
+        {
+          "viseme": "L",
+          "start": 1.65,
+          "end": 1.73
+        },
+        {
+          "viseme": "E",
+          "start": 1.73,
+          "end": 1.81
+        },
+        {
+          "viseme": "WQ",
+          "start": 1.81,
+          "end": 1.885
+        },
+        {
+          "viseme": "AI",
+          "start": 1.885,
+          "end": 1.96
+        },
+        {
+          "viseme": "E",
+          "start": 1.96,
+          "end": 2.035
+        },
+        {
+          "viseme": "L",
+          "start": 2.035,
+          "end": 2.11
+        },
+        {
+          "viseme": "L",
+          "start": 2.59,
+          "end": 2.617
+        },
+        {
+          "viseme": "E",
+          "start": 2.617,
+          "end": 2.643
+        },
+        {
+          "viseme": "L",
+          "start": 2.643,
+          "end": 2.67
+        },
+        {
+          "viseme": "MBP",
+          "start": 2.67,
+          "end": 2.737
+        },
+        {
+          "viseme": "E",
+          "start": 2.737,
+          "end": 2.803
+        },
+        {
+          "viseme": "L",
+          "start": 2.803,
+          "end": 2.87
+        },
+        {
+          "viseme": "L",
+          "start": 2.87,
+          "end": 3.03
+        },
+        {
+          "viseme": "O",
+          "start": 3.03,
+          "end": 3.19
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.19,
+          "end": 3.257
+        },
+        {
+          "viseme": "U",
+          "start": 3.257,
+          "end": 3.323
+        },
+        {
+          "viseme": "E",
+          "start": 3.323,
+          "end": 3.39
+        },
+        {
+          "viseme": "E",
+          "start": 3.39,
+          "end": 3.48
+        },
+        {
+          "viseme": "L",
+          "start": 3.48,
+          "end": 3.57
+        },
+        {
+          "viseme": "MBP",
+          "start": 3.57,
+          "end": 3.61
+        },
+        {
+          "viseme": "L",
+          "start": 3.61,
+          "end": 3.65
+        },
+        {
+          "viseme": "AI",
+          "start": 3.65,
+          "end": 3.69
+        },
+        {
+          "viseme": "L",
+          "start": 3.69,
+          "end": 3.73
+        },
+        {
+          "viseme": "E",
+          "start": 3.73,
+          "end": 3.77
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.75,
+          "end": 4.77
+        },
+        {
+          "viseme": "AI",
+          "start": 4.765,
+          "end": 4.785
+        },
+        {
+          "viseme": "L",
+          "start": 4.78,
+          "end": 4.8
+        },
+        {
+          "viseme": "AI",
+          "start": 4.795,
+          "end": 4.815
+        },
+        {
+          "viseme": "MBP",
+          "start": 4.81,
+          "end": 4.886
+        },
+        {
+          "viseme": "O",
+          "start": 4.886,
+          "end": 4.962
+        },
+        {
+          "viseme": "E",
+          "start": 4.962,
+          "end": 5.038
+        },
+        {
+          "viseme": "L",
+          "start": 5.038,
+          "end": 5.114
+        },
+        {
+          "viseme": "E",
+          "start": 5.114,
+          "end": 5.19
+        },
+        {
+          "viseme": "L",
+          "start": 5.19,
+          "end": 5.32
+        },
+        {
+          "viseme": "O",
+          "start": 5.32,
+          "end": 5.45
+        },
+        {
+          "viseme": "E",
+          "start": 5.45,
+          "end": 5.51
+        },
+        {
+          "viseme": "L",
+          "start": 5.51,
+          "end": 5.57
+        },
+        {
+          "viseme": "E",
+          "start": 5.57,
+          "end": 5.73
+        },
+        {
+          "viseme": "L",
+          "start": 5.73,
+          "end": 5.89
+        },
+        {
+          "viseme": "O",
+          "start": 6.25,
+          "end": 6.31
+        },
+        {
+          "viseme": "L",
+          "start": 6.31,
+          "end": 6.37
+        },
+        {
+          "viseme": "U",
+          "start": 6.37,
+          "end": 6.52
+        },
+        {
+          "viseme": "L",
+          "start": 6.52,
+          "end": 6.67
+        },
+        {
+          "viseme": "O",
+          "start": 6.67,
+          "end": 6.86
+        },
+        {
+          "viseme": "L",
+          "start": 6.86,
+          "end": 7.05
+        }
+      ],
+      "prosody_ref": "audio/pf_01_wool_blanket_ice/prosody.json",
+      "skill_tokens": {
+        "enable_smear_frames": true,
+        "enable_speed_lines": true,
+        "enable_cel_shading": true,
+        "quarantined_token_sources": [
+          "ams-ai-video-and-splatting",
+          "animatediff",
+          "animeganv2",
+          "astraforge",
+          "astraforge-vfx",
+          "footage-music-video",
+          "magic-animate",
+          "text-to-3d",
+          "tooncrafter"
+        ],
+        "line_boil_fps": 8
+      },
+      "visual_blueprint": {},
+      "comedy_blueprint": {
+        "source": "rico_3d_toon_comedy_director",
+        "music_mood": "bright_comedy",
+        "niche_pack": "fable_twist_50s",
+        "lang": "en",
+        "primary_room": "living_room_couch",
+        "primary_prop": "phone",
+        "props_in_scene": [
+          "phone",
+          "sock"
+        ],
+        "is_first_scene": false,
+        "is_last_scene": true,
+        "scene_index": 4,
+        "total_scenes": 5,
+        "skill_tokens": {
+          "enable_smear_frames": true,
+          "enable_speed_lines": true,
+          "enable_cel_shading": true,
+          "quarantined_token_sources": [
+            "ams-ai-video-and-splatting",
+            "animatediff",
+            "animeganv2",
+            "astraforge",
+            "astraforge-vfx",
+            "footage-music-video",
+            "magic-animate",
+            "text-to-3d",
+            "tooncrafter"
+          ],
+          "line_boil_fps": 8
+        },
+        "beats": [
+          {
+            "beat_idx": 0,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "Grinning through red ears, Brant paid the",
+            "display_text": "Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Mara pointed to her sign: SOLD OUT, COLD.",
+            "start_frac": 0.0,
+            "end_frac": 0.262,
+            "duration_sec": 2.019,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone",
+              "sock"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "focused",
+            "mood_right": "smug",
+            "speaker_mood": "smug",
+            "listener_mood": "focused",
+            "camera_mode": "worms_eye_twist",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "bass_sting",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "GRINNING THROUGH RED",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 1,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "wager\u2014then begged to buy her blanket. Mara",
+            "display_text": "wager\u2014then begged to buy her blanket. Mara",
+            "start_frac": 0.262,
+            "end_frac": 0.538,
+            "duration_sec": 2.127,
+            "room": "laundry_bedroom",
+            "lighting": "morning_gold",
+            "prop": "sock",
+            "exact_props": [
+              "sock"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone",
+              "sock"
+            ],
+            "action": "wave_panic",
+            "action_choreography": "wave_panic",
+            "mood_left": "confused",
+            "mood_right": "laugh_tears",
+            "speaker_mood": "laugh_tears",
+            "listener_mood": "confused",
+            "camera_mode": "dutch_chaos",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "boing",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "other_speaker",
+            "speech_text": "WAGER BEGGED BUY",
+            "reaction_tag": "SNAP!",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          },
+          {
+            "beat_idx": 2,
+            "beat_role": "worms_eye_payoff",
+            "line_text": "pointed to her sign: SOLD OUT, COLD.",
+            "display_text": "pointed to her sign: SOLD OUT, COLD.",
+            "start_frac": 0.676,
+            "end_frac": 1.0,
+            "duration_sec": 2.497,
+            "room": "living_room_couch",
+            "lighting": "cozy_lamp",
+            "prop": "phone",
+            "exact_props": [
+              "phone"
+            ],
+            "prop_state": null,
+            "props_in_scene": [
+              "phone",
+              "sock"
+            ],
+            "action": "drop_bounce",
+            "action_choreography": "drop_bounce",
+            "mood_left": "facepalm_cringe",
+            "mood_right": "deadpan",
+            "speaker_mood": "deadpan",
+            "listener_mood": "facepalm_cringe",
+            "camera_mode": "snap_reaction_cu",
+            "camera_vantage": "",
+            "vocal_emotion": "",
+            "alarm_time": "",
+            "choreography_id": "",
+            "furniture_parent": "",
+            "allow_dust_fight": true,
+            "explicit_camera_mode": null,
+            "silhouette": false,
+            "pause_after_sec": 0.0,
+            "dead_silence_s": 0.0,
+            "is_silent_beat": false,
+            "category": "thermodynamics",
+            "sfx": "snap_pop",
+            "has_second_char": true,
+            "speaker": "right",
+            "speaker_id": "narrator_roast",
+            "listener_id": "sam_sarcastic",
+            "gaze_target": "active_prop",
+            "speech_text": "POINTED HER SIGN",
+            "reaction_tag": "WAIT...",
+            "left_accessories": [
+              "backward_cap",
+              "hoodie_collar",
+              "scarf"
+            ],
+            "right_accessories": [],
+            "left_color": "#3B5B6E",
+            "right_color": "#334155",
+            "left_tie": null,
+            "right_tie": null,
+            "cutaway": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      "visual_prompt": "Photorealistic 35mm documentary cinema still, 9:16 vertical documentary cinema frame, tracking dolly shot on a 35mm prime lens at f/2.8 (smooth lateral parallax separating midground subject from textured background planes). Subject context: Why the Ice Seller Wrapped His Ice in Winter Blankets in July (5/5) \u2014 Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Setting: wind-carved basalt coastal cliffs with white Atlantic sea spray, wet lichen-covered rock, and overcast horizon, grounded in visual context of Why the Ice Seller Wrapped His Ice in Winter Blankets in July (5/5) \u2014 Grinning through red ears, Brant paid the wager\u2014then begged to buy her blanket. Subjects: Field Geographer wearing weathered olive waxed-canvas field jacket, woven wool scarf, mud-dusted leather boots (sun-weathered natural skin pores, windblown hair, authentic unposed documentary look, sketching terrain strata into a rain-speckled waterproof field journal). Lighting & atmosphere: soft overcast atmospheric daylight producing rich midtones and physically accurate contact shadows, visible airborne dust motes, physically accurate contact shadows, natural skin pores, candid expression, tactile fabric weave and weathered material grain. Camera movement: Fluid mechanical dolly track gliding laterally alongside the subject and workbench.",
+      "negative_constraints": [
+        "synthetic glossy surfaces",
+        "airbrushed or waxy skin textures",
+        "flat unshaded illustration or ink outlines",
+        "exaggerated proportions or stylized line art",
+        "artificial neon bloom or game-engine lighting",
+        "oversharpened digital artifacts or temporal smearing",
+        "modern anachronistic props in historical scenes"
+      ]
+    }
+  ]
+}
