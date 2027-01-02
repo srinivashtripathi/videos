@@ -1,0 +1,676 @@
+{
+  "video_id": "mech_bicycle_chain_gears_20270102",
+  "scene_id": "scene_1",
+  "scene_number": 1,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_bicycle_chain_gears_20270102/scene_1.wav",
+  "start_sec": 0.0,
+  "end_sec": 8.07,
+  "duration_sec": 8.07,
+  "narration": "Big ring at the front, tiny cog at the back, and suddenly you're flying. Your bike's gears are just a ratio of teeth.",
+  "tagged_text": "Big ring at the front, tiny cog at the back, and suddenly you're flying. Your bike's gears are just a ratio of teeth.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "MBP",
+      "start": 0.0,
+      "end": 0.04
+    },
+    {
+      "viseme": "E",
+      "start": 0.04,
+      "end": 0.13
+    },
+    {
+      "viseme": "L",
+      "start": 0.13,
+      "end": 0.217
+    },
+    {
+      "viseme": "E",
+      "start": 0.217,
+      "end": 0.303
+    },
+    {
+      "viseme": "L",
+      "start": 0.303,
+      "end": 0.39
+    },
+    {
+      "viseme": "AI",
+      "start": 0.39,
+      "end": 0.51
+    },
+    {
+      "viseme": "L",
+      "start": 0.51,
+      "end": 0.63
+    },
+    {
+      "viseme": "L",
+      "start": 0.63,
+      "end": 0.68
+    },
+    {
+      "viseme": "E",
+      "start": 0.68,
+      "end": 0.73
+    },
+    {
+      "viseme": "FV",
+      "start": 0.73,
+      "end": 0.805
+    },
+    {
+      "viseme": "L",
+      "start": 0.805,
+      "end": 0.88
+    },
+    {
+      "viseme": "O",
+      "start": 0.88,
+      "end": 0.955
+    },
+    {
+      "viseme": "L",
+      "start": 0.955,
+      "end": 1.03
+    },
+    {
+      "viseme": "L",
+      "start": 1.43,
+      "end": 1.505
+    },
+    {
+      "viseme": "E",
+      "start": 1.505,
+      "end": 1.58
+    },
+    {
+      "viseme": "L",
+      "start": 1.58,
+      "end": 1.655
+    },
+    {
+      "viseme": "E",
+      "start": 1.655,
+      "end": 1.73
+    },
+    {
+      "viseme": "O",
+      "start": 1.73,
+      "end": 2.09
+    },
+    {
+      "viseme": "AI",
+      "start": 2.09,
+      "end": 2.2
+    },
+    {
+      "viseme": "L",
+      "start": 2.2,
+      "end": 2.31
+    },
+    {
+      "viseme": "L",
+      "start": 2.31,
+      "end": 2.35
+    },
+    {
+      "viseme": "E",
+      "start": 2.35,
+      "end": 2.39
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.39,
+      "end": 2.52
+    },
+    {
+      "viseme": "AI",
+      "start": 2.52,
+      "end": 2.65
+    },
+    {
+      "viseme": "AI",
+      "start": 2.99,
+      "end": 3.08
+    },
+    {
+      "viseme": "L",
+      "start": 3.08,
+      "end": 3.17
+    },
+    {
+      "viseme": "U",
+      "start": 3.17,
+      "end": 3.238
+    },
+    {
+      "viseme": "L",
+      "start": 3.238,
+      "end": 3.306
+    },
+    {
+      "viseme": "E",
+      "start": 3.306,
+      "end": 3.374
+    },
+    {
+      "viseme": "L",
+      "start": 3.374,
+      "end": 3.442
+    },
+    {
+      "viseme": "E",
+      "start": 3.442,
+      "end": 3.51
+    },
+    {
+      "viseme": "E",
+      "start": 3.51,
+      "end": 3.61
+    },
+    {
+      "viseme": "U",
+      "start": 3.61,
+      "end": 3.71
+    },
+    {
+      "viseme": "L",
+      "start": 3.71,
+      "end": 3.81
+    },
+    {
+      "viseme": "E",
+      "start": 3.81,
+      "end": 3.91
+    },
+    {
+      "viseme": "FV",
+      "start": 3.91,
+      "end": 3.98
+    },
+    {
+      "viseme": "L",
+      "start": 3.98,
+      "end": 4.05
+    },
+    {
+      "viseme": "E",
+      "start": 4.05,
+      "end": 4.12
+    },
+    {
+      "viseme": "L",
+      "start": 4.12,
+      "end": 4.19
+    },
+    {
+      "viseme": "E",
+      "start": 5.07,
+      "end": 5.103
+    },
+    {
+      "viseme": "U",
+      "start": 5.103,
+      "end": 5.137
+    },
+    {
+      "viseme": "L",
+      "start": 5.137,
+      "end": 5.17
+    },
+    {
+      "viseme": "MBP",
+      "start": 5.17,
+      "end": 5.38
+    },
+    {
+      "viseme": "E",
+      "start": 5.38,
+      "end": 5.59
+    },
+    {
+      "viseme": "E",
+      "start": 5.59,
+      "end": 5.68
+    },
+    {
+      "viseme": "L",
+      "start": 5.68,
+      "end": 5.77
+    },
+    {
+      "viseme": "AI",
+      "start": 5.77,
+      "end": 5.877
+    },
+    {
+      "viseme": "L",
+      "start": 5.877,
+      "end": 5.983
+    },
+    {
+      "viseme": "E",
+      "start": 5.983,
+      "end": 6.09
+    },
+    {
+      "viseme": "U",
+      "start": 6.09,
+      "end": 6.22
+    },
+    {
+      "viseme": "L",
+      "start": 6.22,
+      "end": 6.35
+    },
+    {
+      "viseme": "AI",
+      "start": 6.35,
+      "end": 6.47
+    },
+    {
+      "viseme": "L",
+      "start": 6.47,
+      "end": 6.554
+    },
+    {
+      "viseme": "AI",
+      "start": 6.554,
+      "end": 6.638
+    },
+    {
+      "viseme": "L",
+      "start": 6.638,
+      "end": 6.722
+    },
+    {
+      "viseme": "E",
+      "start": 6.722,
+      "end": 6.806
+    },
+    {
+      "viseme": "O",
+      "start": 6.806,
+      "end": 6.89
+    },
+    {
+      "viseme": "O",
+      "start": 6.89,
+      "end": 7.03
+    },
+    {
+      "viseme": "FV",
+      "start": 7.03,
+      "end": 7.17
+    },
+    {
+      "viseme": "L",
+      "start": 7.17,
+      "end": 7.25
+    },
+    {
+      "viseme": "E",
+      "start": 7.25,
+      "end": 7.33
+    },
+    {
+      "viseme": "L",
+      "start": 7.33,
+      "end": 7.41
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.01,
+      "value": "X"
+    },
+    {
+      "start": 0.01,
+      "end": 0.05,
+      "value": "A"
+    },
+    {
+      "start": 0.05,
+      "end": 0.5,
+      "value": "B"
+    },
+    {
+      "start": 0.5,
+      "end": 0.64,
+      "value": "C"
+    },
+    {
+      "start": 0.64,
+      "end": 0.78,
+      "value": "B"
+    },
+    {
+      "start": 0.78,
+      "end": 0.99,
+      "value": "G"
+    },
+    {
+      "start": 0.99,
+      "end": 1.13,
+      "value": "C"
+    },
+    {
+      "start": 1.13,
+      "end": 1.27,
+      "value": "B"
+    },
+    {
+      "start": 1.27,
+      "end": 1.45,
+      "value": "X"
+    },
+    {
+      "start": 1.45,
+      "end": 1.56,
+      "value": "B"
+    },
+    {
+      "start": 1.56,
+      "end": 1.7,
+      "value": "C"
+    },
+    {
+      "start": 1.7,
+      "end": 1.91,
+      "value": "B"
+    },
+    {
+      "start": 1.91,
+      "end": 2.26,
+      "value": "E"
+    },
+    {
+      "start": 2.26,
+      "end": 2.33,
+      "value": "C"
+    },
+    {
+      "start": 2.33,
+      "end": 2.4,
+      "value": "B"
+    },
+    {
+      "start": 2.4,
+      "end": 2.48,
+      "value": "A"
+    },
+    {
+      "start": 2.48,
+      "end": 2.74,
+      "value": "C"
+    },
+    {
+      "start": 2.74,
+      "end": 2.88,
+      "value": "B"
+    },
+    {
+      "start": 2.88,
+      "end": 3.16,
+      "value": "C"
+    },
+    {
+      "start": 3.16,
+      "end": 3.44,
+      "value": "B"
+    },
+    {
+      "start": 3.44,
+      "end": 3.51,
+      "value": "C"
+    },
+    {
+      "start": 3.51,
+      "end": 3.79,
+      "value": "B"
+    },
+    {
+      "start": 3.79,
+      "end": 4.0,
+      "value": "F"
+    },
+    {
+      "start": 4.0,
+      "end": 4.14,
+      "value": "G"
+    },
+    {
+      "start": 4.14,
+      "end": 4.21,
+      "value": "H"
+    },
+    {
+      "start": 4.21,
+      "end": 4.28,
+      "value": "C"
+    },
+    {
+      "start": 4.28,
+      "end": 4.63,
+      "value": "B"
+    },
+    {
+      "start": 4.63,
+      "end": 5.16,
+      "value": "X"
+    },
+    {
+      "start": 5.16,
+      "end": 5.2,
+      "value": "F"
+    },
+    {
+      "start": 5.2,
+      "end": 5.28,
+      "value": "A"
+    },
+    {
+      "start": 5.28,
+      "end": 5.54,
+      "value": "C"
+    },
+    {
+      "start": 5.54,
+      "end": 6.31,
+      "value": "B"
+    },
+    {
+      "start": 6.31,
+      "end": 6.38,
+      "value": "C"
+    },
+    {
+      "start": 6.38,
+      "end": 6.45,
+      "value": "B"
+    },
+    {
+      "start": 6.45,
+      "end": 6.59,
+      "value": "C"
+    },
+    {
+      "start": 6.59,
+      "end": 7.01,
+      "value": "B"
+    },
+    {
+      "start": 7.01,
+      "end": 7.08,
+      "value": "E"
+    },
+    {
+      "start": 7.08,
+      "end": 7.15,
+      "value": "F"
+    },
+    {
+      "start": 7.15,
+      "end": 7.22,
+      "value": "B"
+    },
+    {
+      "start": 7.22,
+      "end": 7.29,
+      "value": "G"
+    },
+    {
+      "start": 7.29,
+      "end": 7.78,
+      "value": "B"
+    },
+    {
+      "start": 7.78,
+      "end": 8.07,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "Big ring at the front, tiny cog at the back, and suddenly you're flying.",
+      "start": 0.0,
+      "end": 4.24
+    },
+    {
+      "text": "Your bike's gears are just a ratio of teeth.",
+      "start": 5.12,
+      "end": 7.46
+    }
+  ],
+  "words": [
+    {
+      "word": "Big",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "word": "ring",
+      "start": 0.18,
+      "end": 0.44
+    },
+    {
+      "word": "at",
+      "start": 0.44,
+      "end": 0.68
+    },
+    {
+      "word": "the",
+      "start": 0.68,
+      "end": 0.78
+    },
+    {
+      "word": "front,",
+      "start": 0.78,
+      "end": 1.08
+    },
+    {
+      "word": "tiny",
+      "start": 1.48,
+      "end": 1.78
+    },
+    {
+      "word": "cog",
+      "start": 1.78,
+      "end": 2.14
+    },
+    {
+      "word": "at",
+      "start": 2.14,
+      "end": 2.36
+    },
+    {
+      "word": "the",
+      "start": 2.36,
+      "end": 2.44
+    },
+    {
+      "word": "back,",
+      "start": 2.44,
+      "end": 2.7
+    },
+    {
+      "word": "and",
+      "start": 3.04,
+      "end": 3.22
+    },
+    {
+      "word": "suddenly",
+      "start": 3.22,
+      "end": 3.56
+    },
+    {
+      "word": "you're",
+      "start": 3.56,
+      "end": 3.96
+    },
+    {
+      "word": "flying.",
+      "start": 3.96,
+      "end": 4.24
+    },
+    {
+      "word": "Your",
+      "start": 5.12,
+      "end": 5.22
+    },
+    {
+      "word": "bike's",
+      "start": 5.22,
+      "end": 5.64
+    },
+    {
+      "word": "gears",
+      "start": 5.64,
+      "end": 5.82
+    },
+    {
+      "word": "are",
+      "start": 5.82,
+      "end": 6.14
+    },
+    {
+      "word": "just",
+      "start": 6.14,
+      "end": 6.4
+    },
+    {
+      "word": "a",
+      "start": 6.4,
+      "end": 6.52
+    },
+    {
+      "word": "ratio",
+      "start": 6.52,
+      "end": 6.94
+    },
+    {
+      "word": "of",
+      "start": 6.94,
+      "end": 7.22
+    },
+    {
+      "word": "teeth.",
+      "start": 7.22,
+      "end": 7.46
+    }
+  ]
+}

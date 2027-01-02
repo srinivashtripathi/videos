@@ -1,0 +1,646 @@
+{
+  "video_id": "mech_bicycle_chain_gears_20270102",
+  "scene_id": "scene_3",
+  "scene_number": 3,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_bicycle_chain_gears_20270102/scene_3.wav",
+  "start_sec": 25.804,
+  "end_sec": 33.916,
+  "duration_sec": 8.112,
+  "narration": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+  "tagged_text": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.03
+    },
+    {
+      "viseme": "L",
+      "start": 0.03,
+      "end": 0.09
+    },
+    {
+      "viseme": "AI",
+      "start": 0.09,
+      "end": 0.15
+    },
+    {
+      "viseme": "E",
+      "start": 0.15,
+      "end": 0.21
+    },
+    {
+      "viseme": "L",
+      "start": 0.21,
+      "end": 0.27
+    },
+    {
+      "viseme": "L",
+      "start": 0.27,
+      "end": 0.357
+    },
+    {
+      "viseme": "E",
+      "start": 0.357,
+      "end": 0.443
+    },
+    {
+      "viseme": "L",
+      "start": 0.443,
+      "end": 0.53
+    },
+    {
+      "viseme": "E",
+      "start": 0.53,
+      "end": 0.75
+    },
+    {
+      "viseme": "L",
+      "start": 0.75,
+      "end": 0.82
+    },
+    {
+      "viseme": "E",
+      "start": 0.82,
+      "end": 0.89
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.89,
+      "end": 1.05
+    },
+    {
+      "viseme": "E",
+      "start": 1.05,
+      "end": 1.21
+    },
+    {
+      "viseme": "L",
+      "start": 1.21,
+      "end": 1.263
+    },
+    {
+      "viseme": "U",
+      "start": 1.263,
+      "end": 1.317
+    },
+    {
+      "viseme": "L",
+      "start": 1.317,
+      "end": 1.37
+    },
+    {
+      "viseme": "L",
+      "start": 1.37,
+      "end": 1.61
+    },
+    {
+      "viseme": "E",
+      "start": 1.61,
+      "end": 1.85
+    },
+    {
+      "viseme": "O",
+      "start": 1.85,
+      "end": 1.99
+    },
+    {
+      "viseme": "L",
+      "start": 1.99,
+      "end": 2.13
+    },
+    {
+      "viseme": "L",
+      "start": 2.13,
+      "end": 2.18
+    },
+    {
+      "viseme": "E",
+      "start": 2.18,
+      "end": 2.23
+    },
+    {
+      "viseme": "L",
+      "start": 2.23,
+      "end": 2.37
+    },
+    {
+      "viseme": "AI",
+      "start": 2.37,
+      "end": 2.51
+    },
+    {
+      "viseme": "L",
+      "start": 2.51,
+      "end": 2.65
+    },
+    {
+      "viseme": "WQ",
+      "start": 3.31,
+      "end": 3.33
+    },
+    {
+      "viseme": "E",
+      "start": 3.323,
+      "end": 3.343
+    },
+    {
+      "viseme": "L",
+      "start": 3.337,
+      "end": 3.357
+    },
+    {
+      "viseme": "Rest",
+      "start": 3.35,
+      "end": 3.57
+    },
+    {
+      "viseme": "L",
+      "start": 3.57,
+      "end": 3.75
+    },
+    {
+      "viseme": "E",
+      "start": 3.75,
+      "end": 3.93
+    },
+    {
+      "viseme": "L",
+      "start": 3.93,
+      "end": 4.11
+    },
+    {
+      "viseme": "O",
+      "start": 4.61,
+      "end": 4.67
+    },
+    {
+      "viseme": "L",
+      "start": 4.67,
+      "end": 4.73
+    },
+    {
+      "viseme": "E",
+      "start": 4.73,
+      "end": 4.79
+    },
+    {
+      "viseme": "MBP",
+      "start": 4.79,
+      "end": 4.858
+    },
+    {
+      "viseme": "E",
+      "start": 4.858,
+      "end": 4.926
+    },
+    {
+      "viseme": "L",
+      "start": 4.926,
+      "end": 4.994
+    },
+    {
+      "viseme": "AI",
+      "start": 4.994,
+      "end": 5.062
+    },
+    {
+      "viseme": "L",
+      "start": 5.062,
+      "end": 5.13
+    },
+    {
+      "viseme": "L",
+      "start": 5.13,
+      "end": 5.257
+    },
+    {
+      "viseme": "U",
+      "start": 5.257,
+      "end": 5.383
+    },
+    {
+      "viseme": "L",
+      "start": 5.383,
+      "end": 5.51
+    },
+    {
+      "viseme": "FV",
+      "start": 5.51,
+      "end": 5.617
+    },
+    {
+      "viseme": "E",
+      "start": 5.617,
+      "end": 5.723
+    },
+    {
+      "viseme": "L",
+      "start": 5.723,
+      "end": 5.83
+    },
+    {
+      "viseme": "Rest",
+      "start": 5.83,
+      "end": 6.25
+    },
+    {
+      "viseme": "L",
+      "start": 6.25,
+      "end": 6.385
+    },
+    {
+      "viseme": "AI",
+      "start": 6.385,
+      "end": 6.52
+    },
+    {
+      "viseme": "E",
+      "start": 6.52,
+      "end": 6.655
+    },
+    {
+      "viseme": "L",
+      "start": 6.655,
+      "end": 6.79
+    },
+    {
+      "viseme": "L",
+      "start": 6.79,
+      "end": 6.87
+    },
+    {
+      "viseme": "E",
+      "start": 6.87,
+      "end": 6.95
+    },
+    {
+      "viseme": "L",
+      "start": 6.95,
+      "end": 7.03
+    },
+    {
+      "viseme": "FV",
+      "start": 7.03,
+      "end": 7.118
+    },
+    {
+      "viseme": "O",
+      "start": 7.118,
+      "end": 7.206
+    },
+    {
+      "viseme": "L",
+      "start": 7.206,
+      "end": 7.294
+    },
+    {
+      "viseme": "WQ",
+      "start": 7.294,
+      "end": 7.382
+    },
+    {
+      "viseme": "AI",
+      "start": 7.382,
+      "end": 7.47
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.03,
+      "value": "X"
+    },
+    {
+      "start": 0.03,
+      "end": 0.26,
+      "value": "B"
+    },
+    {
+      "start": 0.26,
+      "end": 0.33,
+      "value": "C"
+    },
+    {
+      "start": 0.33,
+      "end": 0.89,
+      "value": "B"
+    },
+    {
+      "start": 0.89,
+      "end": 0.97,
+      "value": "A"
+    },
+    {
+      "start": 0.97,
+      "end": 1.31,
+      "value": "B"
+    },
+    {
+      "start": 1.31,
+      "end": 1.59,
+      "value": "F"
+    },
+    {
+      "start": 1.59,
+      "end": 2.01,
+      "value": "B"
+    },
+    {
+      "start": 2.01,
+      "end": 2.15,
+      "value": "E"
+    },
+    {
+      "start": 2.15,
+      "end": 2.22,
+      "value": "C"
+    },
+    {
+      "start": 2.22,
+      "end": 2.5,
+      "value": "B"
+    },
+    {
+      "start": 2.5,
+      "end": 2.64,
+      "value": "C"
+    },
+    {
+      "start": 2.64,
+      "end": 3.2,
+      "value": "B"
+    },
+    {
+      "start": 3.2,
+      "end": 3.38,
+      "value": "F"
+    },
+    {
+      "start": 3.38,
+      "end": 3.45,
+      "value": "B"
+    },
+    {
+      "start": 3.45,
+      "end": 3.59,
+      "value": "G"
+    },
+    {
+      "start": 3.59,
+      "end": 3.87,
+      "value": "B"
+    },
+    {
+      "start": 3.87,
+      "end": 4.22,
+      "value": "C"
+    },
+    {
+      "start": 4.22,
+      "end": 4.71,
+      "value": "B"
+    },
+    {
+      "start": 4.71,
+      "end": 4.78,
+      "value": "F"
+    },
+    {
+      "start": 4.78,
+      "end": 4.92,
+      "value": "C"
+    },
+    {
+      "start": 4.92,
+      "end": 5.0,
+      "value": "A"
+    },
+    {
+      "start": 5.0,
+      "end": 5.14,
+      "value": "C"
+    },
+    {
+      "start": 5.14,
+      "end": 5.35,
+      "value": "B"
+    },
+    {
+      "start": 5.35,
+      "end": 5.63,
+      "value": "E"
+    },
+    {
+      "start": 5.63,
+      "end": 5.77,
+      "value": "C"
+    },
+    {
+      "start": 5.77,
+      "end": 5.84,
+      "value": "G"
+    },
+    {
+      "start": 5.84,
+      "end": 6.12,
+      "value": "B"
+    },
+    {
+      "start": 6.12,
+      "end": 6.19,
+      "value": "G"
+    },
+    {
+      "start": 6.19,
+      "end": 6.26,
+      "value": "B"
+    },
+    {
+      "start": 6.26,
+      "end": 6.33,
+      "value": "G"
+    },
+    {
+      "start": 6.33,
+      "end": 6.68,
+      "value": "B"
+    },
+    {
+      "start": 6.68,
+      "end": 6.82,
+      "value": "C"
+    },
+    {
+      "start": 6.82,
+      "end": 7.24,
+      "value": "B"
+    },
+    {
+      "start": 7.24,
+      "end": 7.38,
+      "value": "G"
+    },
+    {
+      "start": 7.38,
+      "end": 7.52,
+      "value": "E"
+    },
+    {
+      "start": 7.52,
+      "end": 7.66,
+      "value": "F"
+    },
+    {
+      "start": 7.66,
+      "end": 7.8,
+      "value": "B"
+    },
+    {
+      "start": 7.8,
+      "end": 8.11,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "The chain ring is the big tooth disc on the cranks.",
+      "start": 0.0,
+      "end": 2.7
+    },
+    {
+      "text": "With 50 teeth, one pedal turn feeds 50 chain links forward.",
+      "start": 3.36,
+      "end": 7.52
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "chain",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "word": "ring",
+      "start": 0.32,
+      "end": 0.58
+    },
+    {
+      "word": "is",
+      "start": 0.58,
+      "end": 0.8
+    },
+    {
+      "word": "the",
+      "start": 0.8,
+      "end": 0.94
+    },
+    {
+      "word": "big",
+      "start": 0.94,
+      "end": 1.26
+    },
+    {
+      "word": "tooth",
+      "start": 1.26,
+      "end": 1.42
+    },
+    {
+      "word": "disc",
+      "start": 1.42,
+      "end": 1.9
+    },
+    {
+      "word": "on",
+      "start": 1.9,
+      "end": 2.18
+    },
+    {
+      "word": "the",
+      "start": 2.18,
+      "end": 2.28
+    },
+    {
+      "word": "cranks.",
+      "start": 2.28,
+      "end": 2.7
+    },
+    {
+      "word": "With",
+      "start": 3.36,
+      "end": 3.4
+    },
+    {
+      "word": "50",
+      "start": 3.4,
+      "end": 3.62
+    },
+    {
+      "word": "teeth,",
+      "start": 3.62,
+      "end": 4.16
+    },
+    {
+      "word": "one",
+      "start": 4.66,
+      "end": 4.84
+    },
+    {
+      "word": "pedal",
+      "start": 4.84,
+      "end": 5.18
+    },
+    {
+      "word": "turn",
+      "start": 5.18,
+      "end": 5.56
+    },
+    {
+      "word": "feeds",
+      "start": 5.56,
+      "end": 5.88
+    },
+    {
+      "word": "50",
+      "start": 5.88,
+      "end": 6.3
+    },
+    {
+      "word": "chain",
+      "start": 6.3,
+      "end": 6.84
+    },
+    {
+      "word": "links",
+      "start": 6.84,
+      "end": 7.08
+    },
+    {
+      "word": "forward.",
+      "start": 7.08,
+      "end": 7.52
+    }
+  ]
+}

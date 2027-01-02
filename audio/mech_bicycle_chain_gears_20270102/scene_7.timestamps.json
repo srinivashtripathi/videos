@@ -1,0 +1,866 @@
+{
+  "video_id": "mech_bicycle_chain_gears_20270102",
+  "scene_id": "scene_7",
+  "scene_number": 7,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_bicycle_chain_gears_20270102/scene_7.wav",
+  "start_sec": 64.205,
+  "end_sec": 74.088,
+  "duration_sec": 9.883,
+  "narration": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+  "tagged_text": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.03
+    },
+    {
+      "viseme": "L",
+      "start": 0.03,
+      "end": 0.122
+    },
+    {
+      "viseme": "E",
+      "start": 0.122,
+      "end": 0.214
+    },
+    {
+      "viseme": "U",
+      "start": 0.214,
+      "end": 0.306
+    },
+    {
+      "viseme": "L",
+      "start": 0.306,
+      "end": 0.398
+    },
+    {
+      "viseme": "E",
+      "start": 0.398,
+      "end": 0.49
+    },
+    {
+      "viseme": "L",
+      "start": 0.49,
+      "end": 0.515
+    },
+    {
+      "viseme": "U",
+      "start": 0.515,
+      "end": 0.54
+    },
+    {
+      "viseme": "L",
+      "start": 0.54,
+      "end": 0.565
+    },
+    {
+      "viseme": "E",
+      "start": 0.565,
+      "end": 0.59
+    },
+    {
+      "viseme": "E",
+      "start": 0.59,
+      "end": 1.05
+    },
+    {
+      "viseme": "AI",
+      "start": 1.05,
+      "end": 1.13
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.13,
+      "end": 1.195
+    },
+    {
+      "viseme": "L",
+      "start": 1.195,
+      "end": 1.26
+    },
+    {
+      "viseme": "E",
+      "start": 1.26,
+      "end": 1.325
+    },
+    {
+      "viseme": "L",
+      "start": 1.325,
+      "end": 1.39
+    },
+    {
+      "viseme": "L",
+      "start": 1.39,
+      "end": 1.478
+    },
+    {
+      "viseme": "O",
+      "start": 1.478,
+      "end": 1.566
+    },
+    {
+      "viseme": "AI",
+      "start": 1.566,
+      "end": 1.654
+    },
+    {
+      "viseme": "L",
+      "start": 1.654,
+      "end": 1.742
+    },
+    {
+      "viseme": "E",
+      "start": 1.742,
+      "end": 1.83
+    },
+    {
+      "viseme": "AI",
+      "start": 1.83,
+      "end": 1.98
+    },
+    {
+      "viseme": "E",
+      "start": 1.98,
+      "end": 2.13
+    },
+    {
+      "viseme": "L",
+      "start": 2.13,
+      "end": 2.43
+    },
+    {
+      "viseme": "AI",
+      "start": 2.43,
+      "end": 2.73
+    },
+    {
+      "viseme": "L",
+      "start": 2.73,
+      "end": 3.03
+    },
+    {
+      "viseme": "L",
+      "start": 3.03,
+      "end": 3.13
+    },
+    {
+      "viseme": "U",
+      "start": 3.13,
+      "end": 3.23
+    },
+    {
+      "viseme": "L",
+      "start": 3.23,
+      "end": 3.33
+    },
+    {
+      "viseme": "E",
+      "start": 3.33,
+      "end": 3.43
+    },
+    {
+      "viseme": "L",
+      "start": 3.43,
+      "end": 3.52
+    },
+    {
+      "viseme": "E",
+      "start": 3.52,
+      "end": 3.61
+    },
+    {
+      "viseme": "L",
+      "start": 3.61,
+      "end": 3.69
+    },
+    {
+      "viseme": "AI",
+      "start": 3.69,
+      "end": 3.77
+    },
+    {
+      "viseme": "E",
+      "start": 3.77,
+      "end": 3.85
+    },
+    {
+      "viseme": "L",
+      "start": 3.85,
+      "end": 3.93
+    },
+    {
+      "viseme": "E",
+      "start": 3.93,
+      "end": 4.014
+    },
+    {
+      "viseme": "L",
+      "start": 4.014,
+      "end": 4.098
+    },
+    {
+      "viseme": "E",
+      "start": 4.098,
+      "end": 4.182
+    },
+    {
+      "viseme": "WQ",
+      "start": 4.182,
+      "end": 4.266
+    },
+    {
+      "viseme": "AI",
+      "start": 4.266,
+      "end": 4.35
+    },
+    {
+      "viseme": "O",
+      "start": 4.35,
+      "end": 4.543
+    },
+    {
+      "viseme": "L",
+      "start": 4.543,
+      "end": 4.737
+    },
+    {
+      "viseme": "O",
+      "start": 4.737,
+      "end": 4.93
+    },
+    {
+      "viseme": "AI",
+      "start": 4.93,
+      "end": 5.15
+    },
+    {
+      "viseme": "L",
+      "start": 5.15,
+      "end": 5.19
+    },
+    {
+      "viseme": "E",
+      "start": 5.19,
+      "end": 5.23
+    },
+    {
+      "viseme": "FV",
+      "start": 5.23,
+      "end": 5.27
+    },
+    {
+      "viseme": "E",
+      "start": 5.27,
+      "end": 5.31
+    },
+    {
+      "viseme": "L",
+      "start": 5.31,
+      "end": 5.35
+    },
+    {
+      "viseme": "O",
+      "start": 5.35,
+      "end": 5.73
+    },
+    {
+      "viseme": "AI",
+      "start": 5.73,
+      "end": 6.12
+    },
+    {
+      "viseme": "L",
+      "start": 6.12,
+      "end": 6.51
+    },
+    {
+      "viseme": "L",
+      "start": 6.51,
+      "end": 6.577
+    },
+    {
+      "viseme": "AI",
+      "start": 6.577,
+      "end": 6.643
+    },
+    {
+      "viseme": "E",
+      "start": 6.643,
+      "end": 6.71
+    },
+    {
+      "viseme": "U",
+      "start": 6.71,
+      "end": 6.83
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.83,
+      "end": 6.95
+    },
+    {
+      "viseme": "L",
+      "start": 6.95,
+      "end": 7.02
+    },
+    {
+      "viseme": "E",
+      "start": 7.02,
+      "end": 7.09
+    },
+    {
+      "viseme": "L",
+      "start": 7.09,
+      "end": 7.26
+    },
+    {
+      "viseme": "AI",
+      "start": 7.26,
+      "end": 7.43
+    },
+    {
+      "viseme": "AI",
+      "start": 7.43,
+      "end": 7.89
+    },
+    {
+      "viseme": "L",
+      "start": 7.89,
+      "end": 7.96
+    },
+    {
+      "viseme": "E",
+      "start": 7.96,
+      "end": 8.03
+    },
+    {
+      "viseme": "L",
+      "start": 8.03,
+      "end": 8.12
+    },
+    {
+      "viseme": "AI",
+      "start": 8.12,
+      "end": 8.21
+    },
+    {
+      "viseme": "E",
+      "start": 8.21,
+      "end": 8.3
+    },
+    {
+      "viseme": "L",
+      "start": 8.3,
+      "end": 8.39
+    },
+    {
+      "viseme": "L",
+      "start": 8.39,
+      "end": 8.49
+    },
+    {
+      "viseme": "E",
+      "start": 8.49,
+      "end": 8.59
+    },
+    {
+      "viseme": "L",
+      "start": 8.59,
+      "end": 8.69
+    },
+    {
+      "viseme": "L",
+      "start": 8.69,
+      "end": 8.815
+    },
+    {
+      "viseme": "AI",
+      "start": 8.815,
+      "end": 8.94
+    },
+    {
+      "viseme": "L",
+      "start": 8.94,
+      "end": 9.065
+    },
+    {
+      "viseme": "E",
+      "start": 9.065,
+      "end": 9.19
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.03,
+      "value": "X"
+    },
+    {
+      "start": 0.03,
+      "end": 0.36,
+      "value": "B"
+    },
+    {
+      "start": 0.36,
+      "end": 0.43,
+      "value": "C"
+    },
+    {
+      "start": 0.43,
+      "end": 0.5,
+      "value": "F"
+    },
+    {
+      "start": 0.5,
+      "end": 0.58,
+      "value": "A"
+    },
+    {
+      "start": 0.58,
+      "end": 0.89,
+      "value": "E"
+    },
+    {
+      "start": 0.89,
+      "end": 1.03,
+      "value": "C"
+    },
+    {
+      "start": 1.03,
+      "end": 1.11,
+      "value": "B"
+    },
+    {
+      "start": 1.11,
+      "end": 1.18,
+      "value": "C"
+    },
+    {
+      "start": 1.18,
+      "end": 1.25,
+      "value": "B"
+    },
+    {
+      "start": 1.25,
+      "end": 1.33,
+      "value": "A"
+    },
+    {
+      "start": 1.33,
+      "end": 1.51,
+      "value": "B"
+    },
+    {
+      "start": 1.51,
+      "end": 1.79,
+      "value": "E"
+    },
+    {
+      "start": 1.79,
+      "end": 1.93,
+      "value": "B"
+    },
+    {
+      "start": 1.93,
+      "end": 2.35,
+      "value": "C"
+    },
+    {
+      "start": 2.35,
+      "end": 2.7,
+      "value": "B"
+    },
+    {
+      "start": 2.7,
+      "end": 2.98,
+      "value": "C"
+    },
+    {
+      "start": 2.98,
+      "end": 3.05,
+      "value": "B"
+    },
+    {
+      "start": 3.05,
+      "end": 3.33,
+      "value": "C"
+    },
+    {
+      "start": 3.33,
+      "end": 3.61,
+      "value": "B"
+    },
+    {
+      "start": 3.61,
+      "end": 3.68,
+      "value": "C"
+    },
+    {
+      "start": 3.68,
+      "end": 3.89,
+      "value": "B"
+    },
+    {
+      "start": 3.89,
+      "end": 3.96,
+      "value": "C"
+    },
+    {
+      "start": 3.96,
+      "end": 4.31,
+      "value": "B"
+    },
+    {
+      "start": 4.31,
+      "end": 4.38,
+      "value": "C"
+    },
+    {
+      "start": 4.38,
+      "end": 4.52,
+      "value": "B"
+    },
+    {
+      "start": 4.52,
+      "end": 4.66,
+      "value": "F"
+    },
+    {
+      "start": 4.66,
+      "end": 4.8,
+      "value": "B"
+    },
+    {
+      "start": 4.8,
+      "end": 4.94,
+      "value": "D"
+    },
+    {
+      "start": 4.94,
+      "end": 5.15,
+      "value": "F"
+    },
+    {
+      "start": 5.15,
+      "end": 5.36,
+      "value": "B"
+    },
+    {
+      "start": 5.36,
+      "end": 5.43,
+      "value": "G"
+    },
+    {
+      "start": 5.43,
+      "end": 5.5,
+      "value": "B"
+    },
+    {
+      "start": 5.5,
+      "end": 5.99,
+      "value": "E"
+    },
+    {
+      "start": 5.99,
+      "end": 6.06,
+      "value": "C"
+    },
+    {
+      "start": 6.06,
+      "end": 6.26,
+      "value": "X"
+    },
+    {
+      "start": 6.26,
+      "end": 6.41,
+      "value": "B"
+    },
+    {
+      "start": 6.41,
+      "end": 6.55,
+      "value": "C"
+    },
+    {
+      "start": 6.55,
+      "end": 6.62,
+      "value": "B"
+    },
+    {
+      "start": 6.62,
+      "end": 6.83,
+      "value": "C"
+    },
+    {
+      "start": 6.83,
+      "end": 6.9,
+      "value": "B"
+    },
+    {
+      "start": 6.9,
+      "end": 6.97,
+      "value": "C"
+    },
+    {
+      "start": 6.97,
+      "end": 7.05,
+      "value": "A"
+    },
+    {
+      "start": 7.05,
+      "end": 7.35,
+      "value": "B"
+    },
+    {
+      "start": 7.35,
+      "end": 7.42,
+      "value": "H"
+    },
+    {
+      "start": 7.42,
+      "end": 7.56,
+      "value": "C"
+    },
+    {
+      "start": 7.56,
+      "end": 7.88,
+      "value": "B"
+    },
+    {
+      "start": 7.88,
+      "end": 7.93,
+      "value": "C"
+    },
+    {
+      "start": 7.93,
+      "end": 8.04,
+      "value": "B"
+    },
+    {
+      "start": 8.04,
+      "end": 8.11,
+      "value": "C"
+    },
+    {
+      "start": 8.11,
+      "end": 8.32,
+      "value": "B"
+    },
+    {
+      "start": 8.32,
+      "end": 8.39,
+      "value": "C"
+    },
+    {
+      "start": 8.39,
+      "end": 8.53,
+      "value": "B"
+    },
+    {
+      "start": 8.53,
+      "end": 8.67,
+      "value": "H"
+    },
+    {
+      "start": 8.67,
+      "end": 8.81,
+      "value": "C"
+    },
+    {
+      "start": 8.81,
+      "end": 9.02,
+      "value": "B"
+    },
+    {
+      "start": 9.02,
+      "end": 9.09,
+      "value": "C"
+    },
+    {
+      "start": 9.09,
+      "end": 9.3,
+      "value": "B"
+    },
+    {
+      "start": 9.3,
+      "end": 9.44,
+      "value": "C"
+    },
+    {
+      "start": 9.44,
+      "end": 9.58,
+      "value": "B"
+    },
+    {
+      "start": 9.58,
+      "end": 9.88,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "The deuree lure is a spring-loaded cage that nudges the chain sideways onto a different",
+      "start": 0.0,
+      "end": 5.4
+    },
+    {
+      "text": "cog and takes up the slack as the chain length changes.",
+      "start": 5.4,
+      "end": 9.24
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "deuree",
+      "start": 0.08,
+      "end": 0.54
+    },
+    {
+      "word": "lure",
+      "start": 0.54,
+      "end": 0.64
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 1.1
+    },
+    {
+      "word": "a",
+      "start": 1.1,
+      "end": 1.18
+    },
+    {
+      "word": "spring",
+      "start": 1.18,
+      "end": 1.44
+    },
+    {
+      "word": "-loaded",
+      "start": 1.44,
+      "end": 1.88
+    },
+    {
+      "word": "cage",
+      "start": 1.88,
+      "end": 2.18
+    },
+    {
+      "word": "that",
+      "start": 2.18,
+      "end": 3.08
+    },
+    {
+      "word": "nudges",
+      "start": 3.08,
+      "end": 3.48
+    },
+    {
+      "word": "the",
+      "start": 3.48,
+      "end": 3.66
+    },
+    {
+      "word": "chain",
+      "start": 3.66,
+      "end": 3.98
+    },
+    {
+      "word": "sideways",
+      "start": 3.98,
+      "end": 4.4
+    },
+    {
+      "word": "onto",
+      "start": 4.4,
+      "end": 4.98
+    },
+    {
+      "word": "a",
+      "start": 4.98,
+      "end": 5.2
+    },
+    {
+      "word": "different",
+      "start": 5.2,
+      "end": 5.4
+    },
+    {
+      "word": "cog",
+      "start": 5.4,
+      "end": 5.78
+    },
+    {
+      "word": "and",
+      "start": 5.78,
+      "end": 6.56
+    },
+    {
+      "word": "takes",
+      "start": 6.56,
+      "end": 6.76
+    },
+    {
+      "word": "up",
+      "start": 6.76,
+      "end": 7.0
+    },
+    {
+      "word": "the",
+      "start": 7.0,
+      "end": 7.14
+    },
+    {
+      "word": "slack",
+      "start": 7.14,
+      "end": 7.48
+    },
+    {
+      "word": "as",
+      "start": 7.48,
+      "end": 7.94
+    },
+    {
+      "word": "the",
+      "start": 7.94,
+      "end": 8.08
+    },
+    {
+      "word": "chain",
+      "start": 8.08,
+      "end": 8.44
+    },
+    {
+      "word": "length",
+      "start": 8.44,
+      "end": 8.74
+    },
+    {
+      "word": "changes.",
+      "start": 8.74,
+      "end": 9.24
+    }
+  ]
+}

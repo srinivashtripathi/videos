@@ -1,12 +1,13 @@
 {
-  "last_category": "complex_systems",
-  "last_rig": "differential_gear",
+  "last_category": "transport_mechanics",
+  "last_rig": "belt_drive",
   "used_ids": [
     "mech_zipper_slider_wedge",
     "mech_four_stroke_engine",
     "mech_transistor_mosfet_switch",
     "mech_pin_tumbler_lock_key",
-    "mech_car_differential_gear"
+    "mech_car_differential_gear",
+    "mech_bicycle_chain_gears"
   ],
   "history": [
     {
@@ -47,6 +48,14 @@
       "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
       "video_id": "mech_car_differential_gear_20270102",
       "used_at": "2027-01-02T09:25:04.538Z"
+    },
+    {
+      "id": "mech_bicycle_chain_gears",
+      "category": "transport_mechanics",
+      "rig": "belt_drive",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "video_id": "mech_bicycle_chain_gears_20270102",
+      "used_at": "2027-01-02T12:00:47.405Z"
     }
   ]
 }

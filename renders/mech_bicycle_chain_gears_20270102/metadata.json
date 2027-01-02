@@ -1,0 +1,144 @@
+{
+  "video_id": "mech_bicycle_chain_gears_20270102",
+  "topic_id": "mech_bicycle_chain_gears",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+  "category": "transport_mechanics",
+  "category_label": "TRANSPORT",
+  "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+  "sources": [
+    "https://www.sheldonbrown.com/gears.html",
+    "https://www.exploratorium.edu/cycling/gears.html"
+  ],
+  "mechanism": {
+    "id": "mech_bicycle_chain_gears",
+    "rig": "belt_drive",
+    "mode": "chain",
+    "palette": "mint"
+  },
+  "channel_handle": "@sri1994-x5r",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 95,
+  "generation_source": "mechanism_bank",
+  "created_at": "2027-01-02T12:00:47.405Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": false,
+  "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+  "description": "Big ring at the front, tiny cog at the back. Why does that make you fly?\n\nHow it works: Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.\n2:1 \u2014 50T \u00f7 25T ratio\nSame mechanism in: Motorbikes, Conveyors, Engine timing chains\n\nSources:\n- https://www.sheldonbrown.com/gears.html\n- https://www.exploratorium.edu/cycling/gears.html\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+  "tags": [
+    "how it works",
+    "mechanics",
+    "mechanism explained",
+    "engineering animation",
+    "exploded view",
+    "cross section",
+    "how things work",
+    "Shorts",
+    "transport mechanics",
+    "belt drive"
+  ],
+  "hashtags": [
+    "#HowItWorks",
+    "#Mechanics",
+    "#Engineering",
+    "#Mechanism",
+    "#STEM",
+    "#Shorts",
+    "#Shifting"
+  ],
+  "categoryId": "28",
+  "verification_summary": {
+    "total_scenes": 10,
+    "verified_count": 10,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "music_mood": "bright_curiosity",
+  "updated_at": "2027-01-02T12:19:02Z",
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/mech_bicycle_chain_gears_20270102/qc_report.json",
+    "checked_at": "2027-01-02T12:19:02Z",
+    "duration_sec": 109.8743,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "burn_captions": false
+  },
+  "seo": {
+    "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+    "description": "Big ring at the front, tiny cog at the back. Why does that make you fly?\n\nHow it works: Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.\n2:1 \u2014 50T \u00f7 25T ratio\nSame mechanism in: Motorbikes, Conveyors, Engine timing chains\n\nSources:\n- https://www.sheldonbrown.com/gears.html\n- https://www.exploratorium.edu/cycling/gears.html\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+    "hashtags": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts",
+      "#Shifting"
+    ],
+    "tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "exploded view",
+      "cross section",
+      "how things work",
+      "Shorts",
+      "stickman comedy",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "stickman animation",
+      "comedy shorts",
+      "why shifting to a smaller cog makes your bike faster no",
+      "shifting smaller bike",
+      "shifting smaller comedy"
+    ],
+    "categoryId": "28",
+    "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+    "thumbnail_hook": "SHIFTING TO A SMALLER",
+    "retention_audit": {
+      "score": 75,
+      "has_hook": false,
+      "has_rehook": true,
+      "has_cta": true,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Mid-video pattern-interrupt/re-hook present",
+        "Subscribe/comment CTA detected in finale"
+      ]
+    }
+  },
+  "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+  "retention_audit": {
+    "score": 75,
+    "has_hook": false,
+    "has_rehook": true,
+    "has_cta": true,
+    "notes": [
+      "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+      "Mid-video pattern-interrupt/re-hook present",
+      "Subscribe/comment CTA detected in finale"
+    ]
+  },
+  "paths": {
+    "script": "scripts/mech_bicycle_chain_gears_20270102.json",
+    "script_json": "scripts/mech_bicycle_chain_gears_20270102.json",
+    "metadata_json": "renders/mech_bicycle_chain_gears_20270102/metadata.json",
+    "timestamps": "audio/mech_bicycle_chain_gears_20270102/timestamps.json",
+    "shots": "shots/mech_bicycle_chain_gears_20270102/shots.json",
+    "raw_dir": "renders/mech_bicycle_chain_gears_20270102/raw",
+    "graded_dir": "renders/mech_bicycle_chain_gears_20270102/graded",
+    "final_mp4": "renders/mech_bicycle_chain_gears_20270102/final.mp4",
+    "captions_srt": "renders/mech_bicycle_chain_gears_20270102/captions.srt",
+    "thumbnail_png": "renders/mech_bicycle_chain_gears_20270102/thumbnail.png",
+    "qc_report": "renders/mech_bicycle_chain_gears_20270102/qc_report.json"
+  },
+  "approved_by": "auto_qc_gate"
+}

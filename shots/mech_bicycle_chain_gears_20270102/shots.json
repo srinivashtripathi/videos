@@ -1,0 +1,2558 @@
+{
+  "video_id": "mech_bicycle_chain_gears_20270102",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "mechanism_bank_director",
+  "mechanism_id": "mech_bicycle_chain_gears",
+  "rig": "belt_drive",
+  "mode": "chain",
+  "palette": "mint",
+  "photorealism_validated": true,
+  "continuity_validated": true,
+  "cutaway_count": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "role": "hook",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 8.07,
+      "scene_start_sec": 0.0,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Big ring at the front, tiny cog at the back, and suddenly you're flying. Your bike's gears are just a ratio of teeth.",
+      "words": [
+        {
+          "word": "Big",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "ring",
+          "start": 0.18,
+          "end": 0.44
+        },
+        {
+          "word": "at",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "word": "the",
+          "start": 0.68,
+          "end": 0.78
+        },
+        {
+          "word": "front,",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "word": "tiny",
+          "start": 1.48,
+          "end": 1.78
+        },
+        {
+          "word": "cog",
+          "start": 1.78,
+          "end": 2.14
+        },
+        {
+          "word": "at",
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "word": "the",
+          "start": 2.36,
+          "end": 2.44
+        },
+        {
+          "word": "back,",
+          "start": 2.44,
+          "end": 2.7
+        },
+        {
+          "word": "and",
+          "start": 3.04,
+          "end": 3.22
+        },
+        {
+          "word": "suddenly",
+          "start": 3.22,
+          "end": 3.56
+        },
+        {
+          "word": "you're",
+          "start": 3.56,
+          "end": 3.96
+        },
+        {
+          "word": "flying.",
+          "start": 3.96,
+          "end": 4.24
+        },
+        {
+          "word": "Your",
+          "start": 5.12,
+          "end": 5.22
+        },
+        {
+          "word": "bike's",
+          "start": 5.22,
+          "end": 5.64
+        },
+        {
+          "word": "gears",
+          "start": 5.64,
+          "end": 5.82
+        },
+        {
+          "word": "are",
+          "start": 5.82,
+          "end": 6.14
+        },
+        {
+          "word": "just",
+          "start": 6.14,
+          "end": 6.4
+        },
+        {
+          "word": "a",
+          "start": 6.4,
+          "end": 6.52
+        },
+        {
+          "word": "ratio",
+          "start": 6.52,
+          "end": 6.94
+        },
+        {
+          "word": "of",
+          "start": 6.94,
+          "end": 7.22
+        },
+        {
+          "word": "teeth.",
+          "start": 7.22,
+          "end": 7.46
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "slow_push_in_hero",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "hook beat of an animated belt drive mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: hook view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "hook",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 0.0,
+        "scene_index": 0,
+        "scene_count": 10,
+        "sfx_cues": [],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "role": "disassemble",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 17.734,
+      "scene_start_sec": 8.07,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Let's take it apart. 5 parts: Chainring (50T), Chain, Rear Cog (25T), Crank Arm and Derailleur. Pedals turn a chainring, the chain wraps around it, and a cassette of cogs on the rear wheel receives that pull. Each link grabs one tooth.",
+      "words": [
+        {
+          "word": "Let's",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "take",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "word": "it",
+          "start": 0.36,
+          "end": 0.5
+        },
+        {
+          "word": "apart.",
+          "start": 0.5,
+          "end": 0.72
+        },
+        {
+          "word": "Five",
+          "start": 1.78,
+          "end": 1.79
+        },
+        {
+          "word": "parts,",
+          "start": 1.78,
+          "end": 2.02
+        },
+        {
+          "word": "chain",
+          "start": 2.82,
+          "end": 2.88
+        },
+        {
+          "word": "ring",
+          "start": 2.88,
+          "end": 3.08
+        },
+        {
+          "word": "50T,",
+          "start": 3.08,
+          "end": 3.74
+        },
+        {
+          "word": "chain",
+          "start": 4.2,
+          "end": 4.54
+        },
+        {
+          "word": "rear",
+          "start": 4.54,
+          "end": 4.9
+        },
+        {
+          "word": "cog",
+          "start": 4.9,
+          "end": 5.24
+        },
+        {
+          "word": "25T,",
+          "start": 5.24,
+          "end": 6.3
+        },
+        {
+          "word": "crank",
+          "start": 6.7,
+          "end": 6.82
+        },
+        {
+          "word": "arm",
+          "start": 6.82,
+          "end": 7.26
+        },
+        {
+          "word": "and",
+          "start": 7.26,
+          "end": 7.52
+        },
+        {
+          "word": "de",
+          "start": 7.52,
+          "end": 7.68
+        },
+        {
+          "word": "re",
+          "start": 7.68,
+          "end": 7.84
+        },
+        {
+          "word": "lure.",
+          "start": 7.84,
+          "end": 8.26
+        },
+        {
+          "word": "Pedals",
+          "start": 8.94,
+          "end": 9.18
+        },
+        {
+          "word": "turn",
+          "start": 9.18,
+          "end": 9.42
+        },
+        {
+          "word": "a",
+          "start": 9.42,
+          "end": 9.62
+        },
+        {
+          "word": "chain",
+          "start": 9.62,
+          "end": 9.86
+        },
+        {
+          "word": "ring,",
+          "start": 9.86,
+          "end": 10.14
+        },
+        {
+          "word": "the",
+          "start": 10.32,
+          "end": 10.36
+        },
+        {
+          "word": "chain",
+          "start": 10.36,
+          "end": 10.62
+        },
+        {
+          "word": "wraps",
+          "start": 10.62,
+          "end": 10.98
+        },
+        {
+          "word": "around",
+          "start": 10.98,
+          "end": 11.44
+        },
+        {
+          "word": "it,",
+          "start": 11.44,
+          "end": 11.6
+        },
+        {
+          "word": "and",
+          "start": 11.92,
+          "end": 11.96
+        },
+        {
+          "word": "a",
+          "start": 11.96,
+          "end": 12.04
+        },
+        {
+          "word": "cassette",
+          "start": 12.04,
+          "end": 12.24
+        },
+        {
+          "word": "of",
+          "start": 12.24,
+          "end": 12.46
+        },
+        {
+          "word": "cogs",
+          "start": 12.46,
+          "end": 12.9
+        },
+        {
+          "word": "on",
+          "start": 12.9,
+          "end": 13.12
+        },
+        {
+          "word": "the",
+          "start": 13.12,
+          "end": 13.24
+        },
+        {
+          "word": "rear",
+          "start": 13.24,
+          "end": 13.4
+        },
+        {
+          "word": "wheel",
+          "start": 13.4,
+          "end": 13.8
+        },
+        {
+          "word": "receives",
+          "start": 13.8,
+          "end": 14.22
+        },
+        {
+          "word": "that",
+          "start": 14.22,
+          "end": 14.66
+        },
+        {
+          "word": "pull.",
+          "start": 14.66,
+          "end": 14.92
+        },
+        {
+          "word": "Each",
+          "start": 15.8,
+          "end": 15.81
+        },
+        {
+          "word": "link",
+          "start": 15.8,
+          "end": 16.04
+        },
+        {
+          "word": "grabs",
+          "start": 16.04,
+          "end": 16.36
+        },
+        {
+          "word": "one",
+          "start": 16.36,
+          "end": 16.8
+        },
+        {
+          "word": "tooth.",
+          "start": 16.8,
+          "end": 17.1
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "exploded_view_pullback",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "disassemble beat of an animated belt drive mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: disassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Chainring (50T)",
+        "Chain",
+        "Rear Cog (25T)",
+        "Crank Arm",
+        "Derailleur"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 5.32,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "disassemble",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "chainring",
+            "text": "Chainring (50T)"
+          },
+          {
+            "part": "chain",
+            "text": "Chain"
+          },
+          {
+            "part": "cog",
+            "text": "Rear Cog (25T)"
+          },
+          {
+            "part": "crank_arm",
+            "text": "Crank Arm"
+          },
+          {
+            "part": "derailleur",
+            "text": "Derailleur"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 8.07,
+        "scene_index": 1,
+        "scene_count": 10,
+        "sfx_cues": [
+          5.32
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "role": "part_focus",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 8.112,
+      "scene_start_sec": 25.804,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "chain",
+          "start": 0.08,
+          "end": 0.32
+        },
+        {
+          "word": "ring",
+          "start": 0.32,
+          "end": 0.58
+        },
+        {
+          "word": "is",
+          "start": 0.58,
+          "end": 0.8
+        },
+        {
+          "word": "the",
+          "start": 0.8,
+          "end": 0.94
+        },
+        {
+          "word": "big",
+          "start": 0.94,
+          "end": 1.26
+        },
+        {
+          "word": "tooth",
+          "start": 1.26,
+          "end": 1.42
+        },
+        {
+          "word": "disc",
+          "start": 1.42,
+          "end": 1.9
+        },
+        {
+          "word": "on",
+          "start": 1.9,
+          "end": 2.18
+        },
+        {
+          "word": "the",
+          "start": 2.18,
+          "end": 2.28
+        },
+        {
+          "word": "cranks.",
+          "start": 2.28,
+          "end": 2.7
+        },
+        {
+          "word": "With",
+          "start": 3.36,
+          "end": 3.4
+        },
+        {
+          "word": "50",
+          "start": 3.4,
+          "end": 3.62
+        },
+        {
+          "word": "teeth,",
+          "start": 3.62,
+          "end": 4.16
+        },
+        {
+          "word": "one",
+          "start": 4.66,
+          "end": 4.84
+        },
+        {
+          "word": "pedal",
+          "start": 4.84,
+          "end": 5.18
+        },
+        {
+          "word": "turn",
+          "start": 5.18,
+          "end": 5.56
+        },
+        {
+          "word": "feeds",
+          "start": 5.56,
+          "end": 5.88
+        },
+        {
+          "word": "50",
+          "start": 5.88,
+          "end": 6.3
+        },
+        {
+          "word": "chain",
+          "start": 6.3,
+          "end": 6.84
+        },
+        {
+          "word": "links",
+          "start": 6.84,
+          "end": 7.08
+        },
+        {
+          "word": "forward.",
+          "start": 7.08,
+          "end": 7.52
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated belt drive mechanism diagram, isolating the Chainring (50T)",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Chainring (50T)"
+      ],
+      "focus_part": "chainring",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.406,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "part_focus",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": "chainring",
+        "part_index": 1,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "chainring",
+            "text": "Chainring (50T)"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 25.804,
+        "scene_index": 2,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.406
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "role": "part_focus",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 10.267,
+      "scene_start_sec": 33.916,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "word": "chain",
+          "start": 0.1,
+          "end": 0.38
+        },
+        {
+          "word": "is",
+          "start": 0.38,
+          "end": 0.72
+        },
+        {
+          "word": "a",
+          "start": 0.72,
+          "end": 0.8
+        },
+        {
+          "word": "loop",
+          "start": 0.8,
+          "end": 1.02
+        },
+        {
+          "word": "of",
+          "start": 1.02,
+          "end": 1.2
+        },
+        {
+          "word": "pins",
+          "start": 1.2,
+          "end": 1.52
+        },
+        {
+          "word": "and",
+          "start": 1.52,
+          "end": 1.82
+        },
+        {
+          "word": "rollers,",
+          "start": 1.82,
+          "end": 2.34
+        },
+        {
+          "word": "half",
+          "start": 2.72,
+          "end": 3.0
+        },
+        {
+          "word": "an",
+          "start": 3.0,
+          "end": 3.16
+        },
+        {
+          "word": "inch",
+          "start": 3.16,
+          "end": 3.3
+        },
+        {
+          "word": "apart.",
+          "start": 3.3,
+          "end": 3.66
+        },
+        {
+          "word": "Every",
+          "start": 4.46,
+          "end": 4.58
+        },
+        {
+          "word": "roller",
+          "start": 4.58,
+          "end": 4.94
+        },
+        {
+          "word": "sits",
+          "start": 4.94,
+          "end": 5.4
+        },
+        {
+          "word": "in",
+          "start": 5.4,
+          "end": 5.64
+        },
+        {
+          "word": "a",
+          "start": 5.64,
+          "end": 5.72
+        },
+        {
+          "word": "tooth",
+          "start": 5.72,
+          "end": 5.86
+        },
+        {
+          "word": "gap,",
+          "start": 5.86,
+          "end": 6.22
+        },
+        {
+          "word": "so",
+          "start": 6.62,
+          "end": 6.72
+        },
+        {
+          "word": "it",
+          "start": 6.72,
+          "end": 6.82
+        },
+        {
+          "word": "transmits",
+          "start": 6.82,
+          "end": 7.32
+        },
+        {
+          "word": "force",
+          "start": 7.32,
+          "end": 7.62
+        },
+        {
+          "word": "without",
+          "start": 7.62,
+          "end": 8.02
+        },
+        {
+          "word": "slipping,",
+          "start": 8.02,
+          "end": 8.5
+        },
+        {
+          "word": "unlike",
+          "start": 8.96,
+          "end": 9.26
+        },
+        {
+          "word": "a",
+          "start": 9.26,
+          "end": 9.46
+        },
+        {
+          "word": "belt.",
+          "start": 9.46,
+          "end": 9.68
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated belt drive mechanism diagram, isolating the Chain",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Chain"
+      ],
+      "focus_part": "chain",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.513,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "part_focus",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": "chain",
+        "part_index": 2,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "chain",
+            "text": "Chain"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 33.916,
+        "scene_index": 3,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.513
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "role": "part_focus",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 9.584,
+      "scene_start_sec": 44.183,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "rear",
+          "start": 0.08,
+          "end": 0.2
+        },
+        {
+          "word": "cog",
+          "start": 0.2,
+          "end": 0.5
+        },
+        {
+          "word": "has",
+          "start": 0.5,
+          "end": 0.92
+        },
+        {
+          "word": "25",
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "word": "teeth,",
+          "start": 1.24,
+          "end": 1.88
+        },
+        {
+          "word": "50",
+          "start": 2.92,
+          "end": 2.93
+        },
+        {
+          "word": "links",
+          "start": 2.92,
+          "end": 3.22
+        },
+        {
+          "word": "in",
+          "start": 3.22,
+          "end": 3.48
+        },
+        {
+          "word": "means",
+          "start": 3.48,
+          "end": 3.66
+        },
+        {
+          "word": "it",
+          "start": 3.66,
+          "end": 4.0
+        },
+        {
+          "word": "turns",
+          "start": 4.0,
+          "end": 4.28
+        },
+        {
+          "word": "twice",
+          "start": 4.28,
+          "end": 4.74
+        },
+        {
+          "word": "per",
+          "start": 4.74,
+          "end": 5.1
+        },
+        {
+          "word": "pedal",
+          "start": 5.1,
+          "end": 5.38
+        },
+        {
+          "word": "stroke,",
+          "start": 5.38,
+          "end": 5.8
+        },
+        {
+          "word": "so",
+          "start": 6.5,
+          "end": 6.56
+        },
+        {
+          "word": "the",
+          "start": 6.56,
+          "end": 6.68
+        },
+        {
+          "word": "wheel",
+          "start": 6.68,
+          "end": 6.86
+        },
+        {
+          "word": "spins",
+          "start": 6.86,
+          "end": 7.3
+        },
+        {
+          "word": "twice",
+          "start": 7.3,
+          "end": 7.74
+        },
+        {
+          "word": "as",
+          "start": 7.74,
+          "end": 8.1
+        },
+        {
+          "word": "fast",
+          "start": 8.1,
+          "end": 8.36
+        },
+        {
+          "word": "as",
+          "start": 8.36,
+          "end": 8.66
+        },
+        {
+          "word": "your",
+          "start": 8.66,
+          "end": 8.78
+        },
+        {
+          "word": "feet.",
+          "start": 8.78,
+          "end": 9.04
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated belt drive mechanism diagram, isolating the Rear Cog (25T)",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Rear Cog (25T)"
+      ],
+      "focus_part": "cog",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.479,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "part_focus",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": "cog",
+        "part_index": 3,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "cog",
+            "text": "Rear Cog (25T)"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 44.183,
+        "scene_index": 4,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.479
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "role": "part_focus",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 10.438,
+      "scene_start_sec": 53.767,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "crank",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "word": "arm",
+          "start": 0.22,
+          "end": 0.54
+        },
+        {
+          "word": "is",
+          "start": 0.54,
+          "end": 0.8
+        },
+        {
+          "word": "a",
+          "start": 0.8,
+          "end": 0.9
+        },
+        {
+          "word": "lever",
+          "start": 0.9,
+          "end": 1.16
+        },
+        {
+          "word": "about",
+          "start": 1.16,
+          "end": 1.58
+        },
+        {
+          "word": "170",
+          "start": 1.58,
+          "end": 2.28
+        },
+        {
+          "word": "millimeters",
+          "start": 2.28,
+          "end": 3.2
+        },
+        {
+          "word": "long.",
+          "start": 3.2,
+          "end": 3.52
+        },
+        {
+          "word": "Your",
+          "start": 4.42,
+          "end": 4.44
+        },
+        {
+          "word": "foot",
+          "start": 4.44,
+          "end": 4.74
+        },
+        {
+          "word": "pushes",
+          "start": 4.74,
+          "end": 5.18
+        },
+        {
+          "word": "at",
+          "start": 5.18,
+          "end": 5.46
+        },
+        {
+          "word": "its",
+          "start": 5.46,
+          "end": 5.58
+        },
+        {
+          "word": "tip,",
+          "start": 5.58,
+          "end": 5.9
+        },
+        {
+          "word": "multiplying",
+          "start": 6.36,
+          "end": 6.88
+        },
+        {
+          "word": "force",
+          "start": 6.88,
+          "end": 7.54
+        },
+        {
+          "word": "onto",
+          "start": 7.54,
+          "end": 7.94
+        },
+        {
+          "word": "the",
+          "start": 7.94,
+          "end": 8.16
+        },
+        {
+          "word": "chain",
+          "start": 8.16,
+          "end": 8.46
+        },
+        {
+          "word": "ring's",
+          "start": 8.46,
+          "end": 8.88
+        },
+        {
+          "word": "smaller",
+          "start": 8.88,
+          "end": 9.24
+        },
+        {
+          "word": "radius.",
+          "start": 9.24,
+          "end": 9.78
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated belt drive mechanism diagram, isolating the Crank Arm",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Crank Arm"
+      ],
+      "focus_part": "crank_arm",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.522,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "part_focus",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": "crank_arm",
+        "part_index": 4,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "crank_arm",
+            "text": "Crank Arm"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 53.767,
+        "scene_index": 5,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.522
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "role": "part_focus",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 9.883,
+      "scene_start_sec": 64.205,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "deuree",
+          "start": 0.08,
+          "end": 0.54
+        },
+        {
+          "word": "lure",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "word": "is",
+          "start": 0.64,
+          "end": 1.1
+        },
+        {
+          "word": "a",
+          "start": 1.1,
+          "end": 1.18
+        },
+        {
+          "word": "spring",
+          "start": 1.18,
+          "end": 1.44
+        },
+        {
+          "word": "-loaded",
+          "start": 1.44,
+          "end": 1.88
+        },
+        {
+          "word": "cage",
+          "start": 1.88,
+          "end": 2.18
+        },
+        {
+          "word": "that",
+          "start": 2.18,
+          "end": 3.08
+        },
+        {
+          "word": "nudges",
+          "start": 3.08,
+          "end": 3.48
+        },
+        {
+          "word": "the",
+          "start": 3.48,
+          "end": 3.66
+        },
+        {
+          "word": "chain",
+          "start": 3.66,
+          "end": 3.98
+        },
+        {
+          "word": "sideways",
+          "start": 3.98,
+          "end": 4.4
+        },
+        {
+          "word": "onto",
+          "start": 4.4,
+          "end": 4.98
+        },
+        {
+          "word": "a",
+          "start": 4.98,
+          "end": 5.2
+        },
+        {
+          "word": "different",
+          "start": 5.2,
+          "end": 5.4
+        },
+        {
+          "word": "cog",
+          "start": 5.4,
+          "end": 5.78
+        },
+        {
+          "word": "and",
+          "start": 5.78,
+          "end": 6.56
+        },
+        {
+          "word": "takes",
+          "start": 6.56,
+          "end": 6.76
+        },
+        {
+          "word": "up",
+          "start": 6.76,
+          "end": 7.0
+        },
+        {
+          "word": "the",
+          "start": 7.0,
+          "end": 7.14
+        },
+        {
+          "word": "slack",
+          "start": 7.14,
+          "end": 7.48
+        },
+        {
+          "word": "as",
+          "start": 7.48,
+          "end": 7.94
+        },
+        {
+          "word": "the",
+          "start": 7.94,
+          "end": 8.08
+        },
+        {
+          "word": "chain",
+          "start": 8.08,
+          "end": 8.44
+        },
+        {
+          "word": "length",
+          "start": 8.44,
+          "end": 8.74
+        },
+        {
+          "word": "changes.",
+          "start": 8.74,
+          "end": 9.24
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated belt drive mechanism diagram, isolating the Derailleur",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Derailleur"
+      ],
+      "focus_part": "derailleur",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.494,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "part_focus",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": "derailleur",
+        "part_index": 5,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "derailleur",
+            "text": "Derailleur"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 64.205,
+        "scene_index": 6,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.494
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "role": "reassemble",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 11.163,
+      "scene_start_sec": 74.088,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Reassembled, it does this. If the chainring has fifty teeth and the cog has twenty-five, one pedal turn pulls fifty links through, spinning the rear cog twice.",
+      "words": [
+        {
+          "word": "Reassembled,",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "it",
+          "start": 0.98,
+          "end": 1.06
+        },
+        {
+          "word": "does",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "word": "this.",
+          "start": 1.24,
+          "end": 1.5
+        },
+        {
+          "word": "If",
+          "start": 2.26,
+          "end": 2.32
+        },
+        {
+          "word": "the",
+          "start": 2.32,
+          "end": 2.46
+        },
+        {
+          "word": "chainring",
+          "start": 2.46,
+          "end": 2.92
+        },
+        {
+          "word": "has",
+          "start": 2.92,
+          "end": 3.14
+        },
+        {
+          "word": "50",
+          "start": 3.14,
+          "end": 3.38
+        },
+        {
+          "word": "teeth",
+          "start": 3.38,
+          "end": 3.84
+        },
+        {
+          "word": "and",
+          "start": 3.84,
+          "end": 4.08
+        },
+        {
+          "word": "the",
+          "start": 4.08,
+          "end": 4.18
+        },
+        {
+          "word": "cog",
+          "start": 4.18,
+          "end": 4.42
+        },
+        {
+          "word": "has",
+          "start": 4.42,
+          "end": 4.74
+        },
+        {
+          "word": "25,",
+          "start": 4.74,
+          "end": 5.24
+        },
+        {
+          "word": "one",
+          "start": 6.0,
+          "end": 6.22
+        },
+        {
+          "word": "pedal",
+          "start": 6.22,
+          "end": 6.58
+        },
+        {
+          "word": "turn",
+          "start": 6.58,
+          "end": 6.98
+        },
+        {
+          "word": "pulls",
+          "start": 6.98,
+          "end": 7.36
+        },
+        {
+          "word": "50",
+          "start": 7.36,
+          "end": 7.86
+        },
+        {
+          "word": "links",
+          "start": 7.86,
+          "end": 8.08
+        },
+        {
+          "word": "through,",
+          "start": 8.08,
+          "end": 8.5
+        },
+        {
+          "word": "spinning",
+          "start": 9.0,
+          "end": 9.2
+        },
+        {
+          "word": "the",
+          "start": 9.2,
+          "end": 9.52
+        },
+        {
+          "word": "rear",
+          "start": 9.52,
+          "end": 9.68
+        },
+        {
+          "word": "cog",
+          "start": 9.68,
+          "end": 10.06
+        },
+        {
+          "word": "twice.",
+          "start": 10.06,
+          "end": 10.52
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "reassembly_tracking_loop",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "reassemble beat of an animated belt drive mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: reassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "1 link = 1 tooth",
+        "Spins 2\u00d7 per pedal turn"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 4.465,
+          "kind": "squeak"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "reassemble",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "chain",
+            "text": "1 link = 1 tooth"
+          },
+          {
+            "part": "cog",
+            "text": "Spins 2\u00d7 per pedal turn"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 74.088,
+        "scene_index": 7,
+        "scene_count": 10,
+        "sfx_cues": [
+          4.465
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "role": "section",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 10.758,
+      "scene_start_sec": 85.251,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "That's a two-to-one ratio: the wheel turns twice per pedal stroke, so you cover more ground but need more leg force. A bigger cog flips it: easier, slower.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "a",
+          "start": 0.22,
+          "end": 0.28
+        },
+        {
+          "word": "two",
+          "start": 0.28,
+          "end": 0.44
+        },
+        {
+          "word": "-to",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "word": "-one",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "word": "ratio.",
+          "start": 0.76,
+          "end": 1.16
+        },
+        {
+          "word": "The",
+          "start": 1.9,
+          "end": 1.92
+        },
+        {
+          "word": "wheel",
+          "start": 1.92,
+          "end": 2.06
+        },
+        {
+          "word": "turns",
+          "start": 2.06,
+          "end": 2.5
+        },
+        {
+          "word": "twice",
+          "start": 2.5,
+          "end": 2.86
+        },
+        {
+          "word": "per",
+          "start": 2.86,
+          "end": 3.2
+        },
+        {
+          "word": "pedal",
+          "start": 3.2,
+          "end": 3.46
+        },
+        {
+          "word": "stroke,",
+          "start": 3.46,
+          "end": 3.84
+        },
+        {
+          "word": "so",
+          "start": 4.34,
+          "end": 4.48
+        },
+        {
+          "word": "you",
+          "start": 4.48,
+          "end": 4.6
+        },
+        {
+          "word": "cover",
+          "start": 4.6,
+          "end": 4.84
+        },
+        {
+          "word": "more",
+          "start": 4.84,
+          "end": 5.1
+        },
+        {
+          "word": "ground",
+          "start": 5.1,
+          "end": 5.4
+        },
+        {
+          "word": "but",
+          "start": 5.4,
+          "end": 5.78
+        },
+        {
+          "word": "need",
+          "start": 5.78,
+          "end": 5.96
+        },
+        {
+          "word": "more",
+          "start": 5.96,
+          "end": 6.26
+        },
+        {
+          "word": "leg",
+          "start": 6.26,
+          "end": 6.46
+        },
+        {
+          "word": "force.",
+          "start": 6.46,
+          "end": 6.72
+        },
+        {
+          "word": "A",
+          "start": 7.62,
+          "end": 7.64
+        },
+        {
+          "word": "bigger",
+          "start": 7.64,
+          "end": 7.84
+        },
+        {
+          "word": "cog",
+          "start": 7.84,
+          "end": 8.16
+        },
+        {
+          "word": "flips",
+          "start": 8.16,
+          "end": 8.56
+        },
+        {
+          "word": "it,",
+          "start": 8.56,
+          "end": 8.84
+        },
+        {
+          "word": "easier,",
+          "start": 9.18,
+          "end": 9.58
+        },
+        {
+          "word": "slower.",
+          "start": 9.82,
+          "end": 10.1
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "cross_section_wipe",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "section beat of an animated belt drive mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: section view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Shifts chain sideways"
+      ],
+      "focus_part": null,
+      "citations": [
+        {
+          "claim": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+          "source": "https://www.sheldonbrown.com/gears.html",
+          "date_or_metric": "2:1"
+        },
+        {
+          "claim": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+          "source": "https://www.exploratorium.edu/cycling/gears.html",
+          "date_or_metric": "2:1"
+        }
+      ],
+      "sfx": [
+        {
+          "t": 6.455,
+          "kind": "snap_pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "section",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "derailleur",
+            "text": "Shifts chain sideways"
+          }
+        ],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 85.251,
+        "scene_index": 8,
+        "scene_count": 10,
+        "sfx_cues": [
+          6.455
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "role": "payoff",
+      "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+      "category_label": "TRANSPORT",
+      "duration_sec": 13.638,
+      "scene_start_sec": 96.009,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "A derailleur simply nudges the chain sideways onto a different cog. Same chain-and-sprocket logic drives motorbikes, conveyor belts and timing chains. Follow for a new mechanism every day.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "derei",
+          "start": 0.08,
+          "end": 0.48
+        },
+        {
+          "word": "lure",
+          "start": 0.48,
+          "end": 0.68
+        },
+        {
+          "word": "simply",
+          "start": 0.68,
+          "end": 1.2
+        },
+        {
+          "word": "nudges",
+          "start": 1.2,
+          "end": 1.64
+        },
+        {
+          "word": "the",
+          "start": 1.64,
+          "end": 1.84
+        },
+        {
+          "word": "chain",
+          "start": 1.84,
+          "end": 2.18
+        },
+        {
+          "word": "sideways",
+          "start": 2.18,
+          "end": 2.6
+        },
+        {
+          "word": "onto",
+          "start": 2.6,
+          "end": 3.2
+        },
+        {
+          "word": "a",
+          "start": 3.2,
+          "end": 3.42
+        },
+        {
+          "word": "different",
+          "start": 3.42,
+          "end": 3.68
+        },
+        {
+          "word": "cog.",
+          "start": 3.68,
+          "end": 4.06
+        },
+        {
+          "word": "Same",
+          "start": 5.12,
+          "end": 5.13
+        },
+        {
+          "word": "chain",
+          "start": 5.12,
+          "end": 5.54
+        },
+        {
+          "word": "and",
+          "start": 5.54,
+          "end": 5.7
+        },
+        {
+          "word": "sprocket",
+          "start": 5.7,
+          "end": 6.1
+        },
+        {
+          "word": "logic",
+          "start": 6.1,
+          "end": 6.56
+        },
+        {
+          "word": "drives",
+          "start": 6.56,
+          "end": 7.04
+        },
+        {
+          "word": "motorbikes,",
+          "start": 7.04,
+          "end": 7.94
+        },
+        {
+          "word": "conveyor",
+          "start": 8.58,
+          "end": 8.88
+        },
+        {
+          "word": "belts",
+          "start": 8.88,
+          "end": 9.1
+        },
+        {
+          "word": "and",
+          "start": 9.1,
+          "end": 9.52
+        },
+        {
+          "word": "timing",
+          "start": 9.52,
+          "end": 9.84
+        },
+        {
+          "word": "chains.",
+          "start": 9.84,
+          "end": 10.22
+        },
+        {
+          "word": "Follow",
+          "start": 11.2,
+          "end": 11.36
+        },
+        {
+          "word": "for",
+          "start": 11.36,
+          "end": 11.64
+        },
+        {
+          "word": "a",
+          "start": 11.64,
+          "end": 11.76
+        },
+        {
+          "word": "new",
+          "start": 11.76,
+          "end": 11.9
+        },
+        {
+          "word": "mechanism",
+          "start": 11.9,
+          "end": 12.28
+        },
+        {
+          "word": "every",
+          "start": 12.28,
+          "end": 12.8
+        },
+        {
+          "word": "day.",
+          "start": 12.8,
+          "end": 13.14
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "belt_drive",
+      "camera_angle": "wide_settle_end_card",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "payoff beat of an animated belt drive mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier: payoff view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 1.364,
+          "kind": "whoosh"
+        }
+      ],
+      "mechanism": {
+        "rig": "belt_drive",
+        "mode": "chain",
+        "palette": "mint",
+        "role": "payoff",
+        "title": "Why Shifting to a Smaller Cog Makes Your Bike Faster, Not Easier",
+        "parts": [
+          {
+            "id": "chainring",
+            "label": "Chainring (50T)",
+            "detail": "The chainring is the big toothed disc on the cranks. With fifty teeth, one pedal turn feeds fifty chain links forward.",
+            "fact": "50 teeth per turn"
+          },
+          {
+            "id": "chain",
+            "label": "Chain",
+            "detail": "The chain is a loop of pins and rollers, half an inch apart. Every roller sits in a tooth gap, so it transmits force without slipping, unlike a belt.",
+            "fact": "\u00bd-inch pitch, no slip"
+          },
+          {
+            "id": "cog",
+            "label": "Rear Cog (25T)",
+            "detail": "The rear cog has twenty-five teeth. Fifty links in means it turns twice per pedal stroke, so the wheel spins twice as fast as your feet.",
+            "fact": "25 teeth \u2192 2\u00d7 speed"
+          },
+          {
+            "id": "crank_arm",
+            "label": "Crank Arm",
+            "detail": "The crank arm is a lever about 170 millimetres long. Your foot pushes at its tip, multiplying force onto the chainring's smaller radius.",
+            "fact": "170 mm lever"
+          },
+          {
+            "id": "derailleur",
+            "label": "Derailleur",
+            "detail": "The derailleur is a spring-loaded cage that nudges the chain sideways onto a different cog, and takes up the slack as the chain length changes.",
+            "fact": "Shifts and keeps tension"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "Gear ratio equals chainring teeth divided by cog teeth; a higher ratio spins the wheel more per pedal turn at the cost of higher pedal force.",
+        "stat": {
+          "value": "2:1",
+          "label": "50T \u00f7 25T ratio"
+        },
+        "everywhere": [
+          "Motorbikes",
+          "Conveyors",
+          "Engine timing chains"
+        ],
+        "category_label": "TRANSPORT",
+        "scene_start_sec": 96.009,
+        "scene_index": 9,
+        "scene_count": 10,
+        "sfx_cues": [
+          1.364
+        ],
+        "is_final": true
+      },
+      "is_final_scene": true
+    }
+  ]
+}
