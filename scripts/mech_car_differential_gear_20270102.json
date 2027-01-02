@@ -1,0 +1,456 @@
+{
+  "video_id": "mech_car_differential_gear_20270102",
+  "topic_id": "mech_car_differential_gear",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+  "category": "complex_systems",
+  "category_label": "COMPLEX MACHINES",
+  "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+  "sources": [
+    "https://www.britannica.com/technology/differential-gear",
+    "https://en.wikipedia.org/wiki/Differential_(mechanical_device)"
+  ],
+  "mechanism": {
+    "bank_id": "mechanism_bank",
+    "mechanism_id": "mech_car_differential_gear",
+    "rig": "differential_gear",
+    "mode": "default",
+    "palette": "amber",
+    "category": "complex_systems",
+    "category_label": "COMPLEX MACHINES",
+    "hook": "Every time a car turns a corner, the outside wheel has to travel farther than the inside wheel. One brilliant cage of gears solves it silently.",
+    "parts": [
+      {
+        "id": "pinion_gear",
+        "label": "Pinion Gear",
+        "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+        "fact": "Turns power 90°"
+      },
+      {
+        "id": "ring_gear",
+        "label": "Ring Gear",
+        "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+        "fact": "Final drive ratio"
+      },
+      {
+        "id": "spider_gears",
+        "label": "Spider Gears",
+        "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+        "fact": "Splits wheel speed"
+      },
+      {
+        "id": "left_axle",
+        "label": "Left Axle Gear",
+        "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+        "fact": "Inner turn wheel"
+      },
+      {
+        "id": "right_axle",
+        "label": "Right Axle Gear",
+        "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel—keeping average speed locked to the ring gear.",
+        "fact": "L + R = 2 × cage"
+      }
+    ],
+    "callouts": {
+      "parts": [
+        "pinion_gear",
+        "ring_gear",
+        "spider_gears",
+        "left_axle",
+        "right_axle"
+      ],
+      "motion": [
+        {
+          "part": "spider_gears",
+          "text": "Roll to split speed"
+        },
+        {
+          "part": "right_axle",
+          "text": "Outer wheel speeds up"
+        }
+      ],
+      "section": [
+        {
+          "part": "ring_gear",
+          "text": "Cage averages L & R"
+        }
+      ]
+    },
+    "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+    "stat": {
+      "value": "1937",
+      "label": "Famous Jam Handy demo popularized it"
+    },
+    "everywhere": [
+      "Cars & trucks",
+      "SUVs",
+      "Tractors",
+      "RC buggies"
+    ],
+    "sources": [
+      "https://www.britannica.com/technology/differential-gear",
+      "https://en.wikipedia.org/wiki/Differential_(mechanical_device)"
+    ],
+    "sfx": [
+      {
+        "scene": 1,
+        "t_frac": 0.12,
+        "kind": "whoosh"
+      },
+      {
+        "scene": 3,
+        "t_frac": 0.35,
+        "kind": "pop"
+      },
+      {
+        "scene": 3,
+        "t_frac": 0.72,
+        "kind": "pop"
+      },
+      {
+        "scene": 5,
+        "t_frac": 0.25,
+        "kind": "clang"
+      }
+    ],
+    "scene_grammar": [
+      "hook",
+      "disassemble",
+      "part_focus",
+      "part_focus",
+      "part_focus",
+      "part_focus",
+      "part_focus",
+      "reassemble",
+      "section",
+      "payoff"
+    ]
+  },
+  "target_duration_sec": 95,
+  "created_at": "2027-01-02T09:25:04.538Z",
+  "neutrality_required": false,
+  "verification_summary": {
+    "total_scenes": 10,
+    "verified_count": 10,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "character_cast": [
+    "Workshop Narrator"
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "hook",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "If two car wheels shared a single solid axle, turning a corner would force one tire to skid and hop across the asphalt.",
+      "spoken_text": "If two car wheels shared a single solid axle, turning a corner would force one tire to skid and hop across the asphalt.",
+      "tagged_text": "If two car wheels shared a single solid axle, turning a corner would force one tire to skid and hop across the asphalt.",
+      "display_text": "If two car wheels shared a single solid axle, turning a corner would force one tire to skid and hop across the asphalt.",
+      "target_duration_sec": 9,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [],
+      "sfx": [
+        {
+          "t_frac": 0.12,
+          "kind": "whoosh"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "disassemble",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Time to open it up. 5 parts: Pinion Gear, Ring Gear, Spider Gears, Left Axle Gear and Right Axle Gear. A car differential splits the power using a driveshaft pinion gear, a giant crown ring gear, orbiting spider gears, and separate left and right axle gears.",
+      "spoken_text": "Time to open it up. 5 parts: Pinion Gear, Ring Gear, Spider Gears, Left Axle Gear and Right Axle Gear. A car differential splits the power using a driveshaft pinion gear, a giant crown ring gear, orbiting spider gears, and separate left and right axle gears.",
+      "tagged_text": "Time to open it up. 5 parts: Pinion Gear, Ring Gear, Spider Gears, Left Axle Gear and Right Axle Gear. A car differential splits the power using a driveshaft pinion gear, a giant crown ring gear, orbiting spider gears, and separate left and right axle gears.",
+      "display_text": "Time to open it up. 5 parts: Pinion Gear, Ring Gear, Spider Gears, Left Axle Gear and Right Axle Gear. A car differential splits the power using a driveshaft pinion gear, a giant crown ring gear, orbiting spider gears, and separate left and right axle gears.",
+      "target_duration_sec": 17,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "pinion_gear",
+          "text": "Pinion Gear"
+        },
+        {
+          "part": "ring_gear",
+          "text": "Ring Gear"
+        },
+        {
+          "part": "spider_gears",
+          "text": "Spider Gears"
+        },
+        {
+          "part": "left_axle",
+          "text": "Left Axle Gear"
+        },
+        {
+          "part": "right_axle",
+          "text": "Right Axle Gear"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "part_focus",
+      "focus_part": "pinion_gear",
+      "part_index": 1,
+      "part_total": 5,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+      "spoken_text": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+      "tagged_text": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+      "display_text": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+      "target_duration_sec": 7,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "pinion_gear",
+          "text": "Pinion Gear"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "part_focus",
+      "focus_part": "ring_gear",
+      "part_index": 2,
+      "part_total": 5,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+      "spoken_text": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+      "tagged_text": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+      "display_text": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+      "target_duration_sec": 7,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "ring_gear",
+          "text": "Ring Gear"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "part_focus",
+      "focus_part": "spider_gears",
+      "part_index": 3,
+      "part_total": 5,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+      "spoken_text": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+      "tagged_text": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+      "display_text": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+      "target_duration_sec": 10,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "spider_gears",
+          "text": "Spider Gears"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "part_focus",
+      "focus_part": "left_axle",
+      "part_index": 4,
+      "part_total": 5,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+      "spoken_text": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+      "tagged_text": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+      "display_text": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+      "target_duration_sec": 7,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "left_axle",
+          "text": "Left Axle Gear"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "part_focus",
+      "focus_part": "right_axle",
+      "part_index": 5,
+      "part_total": 5,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel—keeping average speed locked to the ring gear.",
+      "spoken_text": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel—keeping average speed locked to the ring gear.",
+      "tagged_text": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel—keeping average speed locked to the ring gear.",
+      "display_text": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel—keeping average speed locked to the ring gear.",
+      "target_duration_sec": 8,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "right_axle",
+          "text": "Right Axle Gear"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "reassemble",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "Now, back together. Driving straight, the ring gear spins the whole cage together and the spider gears lock up, turning both wheels identically.",
+      "spoken_text": "Now, back together. Driving straight, the ring gear spins the whole cage together and the spider gears lock up, turning both wheels identically.",
+      "tagged_text": "Now, back together. Driving straight, the ring gear spins the whole cage together and the spider gears lock up, turning both wheels identically.",
+      "display_text": "Now, back together. Driving straight, the ring gear spins the whole cage together and the spider gears lock up, turning both wheels identically.",
+      "target_duration_sec": 9,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [
+        {
+          "part": "spider_gears",
+          "text": "Roll to split speed"
+        },
+        {
+          "part": "right_axle",
+          "text": "Outer wheel speeds up"
+        }
+      ],
+      "sfx": [
+        {
+          "t_frac": 0.35,
+          "kind": "pop"
+        },
+        {
+          "t_frac": 0.72,
+          "kind": "pop"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "section",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "In a turn, the slower inside tire resists rotation, causing the little spider gears to roll smoothly on their own pin and speed up the outer wheel by the exact difference.",
+      "spoken_text": "In a turn, the slower inside tire resists rotation, causing the little spider gears to roll smoothly on their own pin and speed up the outer wheel by the exact difference.",
+      "tagged_text": "In a turn, the slower inside tire resists rotation, causing the little spider gears to roll smoothly on their own pin and speed up the outer wheel by the exact difference.",
+      "display_text": "In a turn, the slower inside tire resists rotation, causing the little spider gears to roll smoothly on their own pin and speed up the outer wheel by the exact difference.",
+      "target_duration_sec": 12,
+      "verification_status": "verified",
+      "citations": [
+        {
+          "claim": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+          "source": "https://www.britannica.com/technology/differential-gear",
+          "date_or_metric": "1937"
+        },
+        {
+          "claim": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+          "source": "https://en.wikipedia.org/wiki/Differential_(mechanical_device)",
+          "date_or_metric": "1937"
+        }
+      ],
+      "mechanism_callouts": [
+        {
+          "part": "ring_gear",
+          "text": "Cage averages L & R"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "role": "payoff",
+      "focus_part": null,
+      "part_index": null,
+      "part_total": null,
+      "speaker": "narrator_mechanic",
+      "speaker_id": "narrator_mechanic",
+      "voice_id": "am_michael",
+      "lang": "en",
+      "narration": "That self-balancing geometry is why every rear-wheel and front-wheel drive car corners smoothly without shredding its tires. Comment which machine I should take apart next.",
+      "spoken_text": "That self-balancing geometry is why every rear-wheel and front-wheel drive car corners smoothly without shredding its tires. Comment which machine I should take apart next.",
+      "tagged_text": "That self-balancing geometry is why every rear-wheel and front-wheel drive car corners smoothly without shredding its tires. Comment which machine I should take apart next.",
+      "display_text": "That self-balancing geometry is why every rear-wheel and front-wheel drive car corners smoothly without shredding its tires. Comment which machine I should take apart next.",
+      "target_duration_sec": 9,
+      "verification_status": "verified",
+      "citations": [],
+      "mechanism_callouts": [],
+      "sfx": [
+        {
+          "t_frac": 0.25,
+          "kind": "clang"
+        }
+      ]
+    }
+  ]
+}

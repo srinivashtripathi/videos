@@ -1,0 +1,786 @@
+{
+  "video_id": "mech_car_differential_gear_20270102",
+  "scene_id": "scene_7",
+  "scene_number": 7,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_car_differential_gear_20270102/scene_7.wav",
+  "start_sec": 59.767,
+  "end_sec": 68.882,
+  "duration_sec": 9.115,
+  "narration": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+  "tagged_text": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.03
+    },
+    {
+      "viseme": "L",
+      "start": 0.03,
+      "end": 0.08
+    },
+    {
+      "viseme": "WQ",
+      "start": 0.08,
+      "end": 0.13
+    },
+    {
+      "viseme": "E",
+      "start": 0.13,
+      "end": 0.18
+    },
+    {
+      "viseme": "L",
+      "start": 0.18,
+      "end": 0.23
+    },
+    {
+      "viseme": "L",
+      "start": 0.23,
+      "end": 0.357
+    },
+    {
+      "viseme": "E",
+      "start": 0.357,
+      "end": 0.483
+    },
+    {
+      "viseme": "L",
+      "start": 0.483,
+      "end": 0.61
+    },
+    {
+      "viseme": "E",
+      "start": 0.61,
+      "end": 0.73
+    },
+    {
+      "viseme": "L",
+      "start": 0.73,
+      "end": 0.85
+    },
+    {
+      "viseme": "E",
+      "start": 0.85,
+      "end": 0.97
+    },
+    {
+      "viseme": "E",
+      "start": 0.97,
+      "end": 1.17
+    },
+    {
+      "viseme": "L",
+      "start": 1.17,
+      "end": 1.37
+    },
+    {
+      "viseme": "L",
+      "start": 1.37,
+      "end": 1.563
+    },
+    {
+      "viseme": "AI",
+      "start": 1.563,
+      "end": 1.757
+    },
+    {
+      "viseme": "E",
+      "start": 1.757,
+      "end": 1.95
+    },
+    {
+      "viseme": "E",
+      "start": 1.95,
+      "end": 2.018
+    },
+    {
+      "viseme": "FV",
+      "start": 2.018,
+      "end": 2.086
+    },
+    {
+      "viseme": "E",
+      "start": 2.086,
+      "end": 2.154
+    },
+    {
+      "viseme": "L",
+      "start": 2.154,
+      "end": 2.222
+    },
+    {
+      "viseme": "E",
+      "start": 2.222,
+      "end": 2.29
+    },
+    {
+      "viseme": "E",
+      "start": 2.29,
+      "end": 2.41
+    },
+    {
+      "viseme": "L",
+      "start": 2.41,
+      "end": 2.53
+    },
+    {
+      "viseme": "AI",
+      "start": 2.53,
+      "end": 2.65
+    },
+    {
+      "viseme": "L",
+      "start": 2.65,
+      "end": 2.775
+    },
+    {
+      "viseme": "E",
+      "start": 2.775,
+      "end": 2.9
+    },
+    {
+      "viseme": "L",
+      "start": 2.9,
+      "end": 3.025
+    },
+    {
+      "viseme": "E",
+      "start": 3.025,
+      "end": 3.15
+    },
+    {
+      "viseme": "O",
+      "start": 3.15,
+      "end": 3.21
+    },
+    {
+      "viseme": "FV",
+      "start": 3.21,
+      "end": 3.27
+    },
+    {
+      "viseme": "L",
+      "start": 3.27,
+      "end": 3.358
+    },
+    {
+      "viseme": "O",
+      "start": 3.358,
+      "end": 3.446
+    },
+    {
+      "viseme": "L",
+      "start": 3.446,
+      "end": 3.534
+    },
+    {
+      "viseme": "AI",
+      "start": 3.534,
+      "end": 3.622
+    },
+    {
+      "viseme": "L",
+      "start": 3.622,
+      "end": 3.71
+    },
+    {
+      "viseme": "L",
+      "start": 3.71,
+      "end": 3.937
+    },
+    {
+      "viseme": "E",
+      "start": 3.937,
+      "end": 4.163
+    },
+    {
+      "viseme": "L",
+      "start": 4.163,
+      "end": 4.39
+    },
+    {
+      "viseme": "MBP",
+      "start": 4.39,
+      "end": 4.51
+    },
+    {
+      "viseme": "E",
+      "start": 4.51,
+      "end": 4.63
+    },
+    {
+      "viseme": "L",
+      "start": 4.63,
+      "end": 4.7
+    },
+    {
+      "viseme": "E",
+      "start": 4.7,
+      "end": 4.77
+    },
+    {
+      "viseme": "L",
+      "start": 4.77,
+      "end": 4.835
+    },
+    {
+      "viseme": "U",
+      "start": 4.835,
+      "end": 4.9
+    },
+    {
+      "viseme": "E",
+      "start": 4.9,
+      "end": 4.965
+    },
+    {
+      "viseme": "L",
+      "start": 4.965,
+      "end": 5.03
+    },
+    {
+      "viseme": "WQ",
+      "start": 5.03,
+      "end": 5.183
+    },
+    {
+      "viseme": "E",
+      "start": 5.183,
+      "end": 5.337
+    },
+    {
+      "viseme": "L",
+      "start": 5.337,
+      "end": 5.49
+    },
+    {
+      "viseme": "E",
+      "start": 5.95,
+      "end": 6.04
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.04,
+      "end": 6.13
+    },
+    {
+      "viseme": "E",
+      "start": 6.13,
+      "end": 6.22
+    },
+    {
+      "viseme": "L",
+      "start": 6.22,
+      "end": 6.31
+    },
+    {
+      "viseme": "AI",
+      "start": 6.31,
+      "end": 6.386
+    },
+    {
+      "viseme": "FV",
+      "start": 6.386,
+      "end": 6.462
+    },
+    {
+      "viseme": "E",
+      "start": 6.462,
+      "end": 6.538
+    },
+    {
+      "viseme": "L",
+      "start": 6.538,
+      "end": 6.614
+    },
+    {
+      "viseme": "AI",
+      "start": 6.614,
+      "end": 6.69
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.69,
+      "end": 6.877
+    },
+    {
+      "viseme": "E",
+      "start": 6.877,
+      "end": 7.063
+    },
+    {
+      "viseme": "L",
+      "start": 7.063,
+      "end": 7.25
+    },
+    {
+      "viseme": "L",
+      "start": 7.25,
+      "end": 7.36
+    },
+    {
+      "viseme": "O",
+      "start": 7.36,
+      "end": 7.47
+    },
+    {
+      "viseme": "E",
+      "start": 7.47,
+      "end": 7.58
+    },
+    {
+      "viseme": "L",
+      "start": 7.58,
+      "end": 7.69
+    },
+    {
+      "viseme": "L",
+      "start": 7.69,
+      "end": 7.85
+    },
+    {
+      "viseme": "O",
+      "start": 7.85,
+      "end": 8.01
+    },
+    {
+      "viseme": "L",
+      "start": 8.01,
+      "end": 8.06
+    },
+    {
+      "viseme": "E",
+      "start": 8.06,
+      "end": 8.11
+    },
+    {
+      "viseme": "L",
+      "start": 8.11,
+      "end": 8.157
+    },
+    {
+      "viseme": "E",
+      "start": 8.157,
+      "end": 8.203
+    },
+    {
+      "viseme": "L",
+      "start": 8.203,
+      "end": 8.25
+    },
+    {
+      "viseme": "E",
+      "start": 8.25,
+      "end": 8.43
+    },
+    {
+      "viseme": "L",
+      "start": 8.43,
+      "end": 8.61
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.03,
+      "value": "X"
+    },
+    {
+      "start": 0.03,
+      "end": 0.21,
+      "value": "B"
+    },
+    {
+      "start": 0.21,
+      "end": 0.28,
+      "value": "F"
+    },
+    {
+      "start": 0.28,
+      "end": 0.63,
+      "value": "B"
+    },
+    {
+      "start": 0.63,
+      "end": 0.7,
+      "value": "C"
+    },
+    {
+      "start": 0.7,
+      "end": 0.98,
+      "value": "B"
+    },
+    {
+      "start": 0.98,
+      "end": 1.05,
+      "value": "C"
+    },
+    {
+      "start": 1.05,
+      "end": 1.61,
+      "value": "B"
+    },
+    {
+      "start": 1.61,
+      "end": 1.75,
+      "value": "C"
+    },
+    {
+      "start": 1.75,
+      "end": 1.82,
+      "value": "B"
+    },
+    {
+      "start": 1.82,
+      "end": 2.03,
+      "value": "C"
+    },
+    {
+      "start": 2.03,
+      "end": 2.17,
+      "value": "B"
+    },
+    {
+      "start": 2.17,
+      "end": 2.31,
+      "value": "C"
+    },
+    {
+      "start": 2.31,
+      "end": 2.38,
+      "value": "G"
+    },
+    {
+      "start": 2.38,
+      "end": 2.59,
+      "value": "B"
+    },
+    {
+      "start": 2.59,
+      "end": 2.66,
+      "value": "C"
+    },
+    {
+      "start": 2.66,
+      "end": 3.29,
+      "value": "B"
+    },
+    {
+      "start": 3.29,
+      "end": 3.36,
+      "value": "G"
+    },
+    {
+      "start": 3.36,
+      "end": 3.5,
+      "value": "E"
+    },
+    {
+      "start": 3.5,
+      "end": 3.57,
+      "value": "B"
+    },
+    {
+      "start": 3.57,
+      "end": 3.78,
+      "value": "C"
+    },
+    {
+      "start": 3.78,
+      "end": 3.92,
+      "value": "B"
+    },
+    {
+      "start": 3.92,
+      "end": 4.22,
+      "value": "C"
+    },
+    {
+      "start": 4.22,
+      "end": 4.36,
+      "value": "B"
+    },
+    {
+      "start": 4.36,
+      "end": 4.43,
+      "value": "C"
+    },
+    {
+      "start": 4.43,
+      "end": 4.5,
+      "value": "B"
+    },
+    {
+      "start": 4.5,
+      "end": 4.58,
+      "value": "A"
+    },
+    {
+      "start": 4.58,
+      "end": 4.72,
+      "value": "C"
+    },
+    {
+      "start": 4.72,
+      "end": 5.0,
+      "value": "B"
+    },
+    {
+      "start": 5.0,
+      "end": 5.14,
+      "value": "E"
+    },
+    {
+      "start": 5.14,
+      "end": 5.21,
+      "value": "F"
+    },
+    {
+      "start": 5.21,
+      "end": 5.35,
+      "value": "E"
+    },
+    {
+      "start": 5.35,
+      "end": 5.42,
+      "value": "F"
+    },
+    {
+      "start": 5.42,
+      "end": 5.7,
+      "value": "B"
+    },
+    {
+      "start": 5.7,
+      "end": 6.02,
+      "value": "X"
+    },
+    {
+      "start": 6.02,
+      "end": 6.26,
+      "value": "B"
+    },
+    {
+      "start": 6.26,
+      "end": 6.34,
+      "value": "A"
+    },
+    {
+      "start": 6.34,
+      "end": 6.47,
+      "value": "B"
+    },
+    {
+      "start": 6.47,
+      "end": 6.75,
+      "value": "C"
+    },
+    {
+      "start": 6.75,
+      "end": 6.82,
+      "value": "G"
+    },
+    {
+      "start": 6.82,
+      "end": 7.03,
+      "value": "B"
+    },
+    {
+      "start": 7.03,
+      "end": 7.11,
+      "value": "A"
+    },
+    {
+      "start": 7.11,
+      "end": 7.55,
+      "value": "B"
+    },
+    {
+      "start": 7.55,
+      "end": 7.69,
+      "value": "H"
+    },
+    {
+      "start": 7.69,
+      "end": 7.76,
+      "value": "D"
+    },
+    {
+      "start": 7.76,
+      "end": 7.83,
+      "value": "C"
+    },
+    {
+      "start": 7.83,
+      "end": 8.11,
+      "value": "F"
+    },
+    {
+      "start": 8.11,
+      "end": 8.18,
+      "value": "C"
+    },
+    {
+      "start": 8.18,
+      "end": 8.81,
+      "value": "B"
+    },
+    {
+      "start": 8.81,
+      "end": 9.11,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "The twin right side gear takes every extra degree of rotation shed by the slower wheel,",
+      "start": 0.0,
+      "end": 5.54
+    },
+    {
+      "text": "keeping average speed locked to the ring gear.",
+      "start": 6.0,
+      "end": 8.66
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": "twin",
+      "start": 0.08,
+      "end": 0.28
+    },
+    {
+      "word": "right",
+      "start": 0.28,
+      "end": 0.66
+    },
+    {
+      "word": "side",
+      "start": 0.66,
+      "end": 1.02
+    },
+    {
+      "word": "gear",
+      "start": 1.02,
+      "end": 1.42
+    },
+    {
+      "word": "takes",
+      "start": 1.42,
+      "end": 2.0
+    },
+    {
+      "word": "every",
+      "start": 2.0,
+      "end": 2.34
+    },
+    {
+      "word": "extra",
+      "start": 2.34,
+      "end": 2.7
+    },
+    {
+      "word": "degree",
+      "start": 2.7,
+      "end": 3.2
+    },
+    {
+      "word": "of",
+      "start": 3.2,
+      "end": 3.32
+    },
+    {
+      "word": "rotation",
+      "start": 3.32,
+      "end": 3.76
+    },
+    {
+      "word": "shed",
+      "start": 3.76,
+      "end": 4.44
+    },
+    {
+      "word": "by",
+      "start": 4.44,
+      "end": 4.68
+    },
+    {
+      "word": "the",
+      "start": 4.68,
+      "end": 4.82
+    },
+    {
+      "word": "slower",
+      "start": 4.82,
+      "end": 5.08
+    },
+    {
+      "word": "wheel,",
+      "start": 5.08,
+      "end": 5.54
+    },
+    {
+      "word": "keeping",
+      "start": 6.0,
+      "end": 6.36
+    },
+    {
+      "word": "average",
+      "start": 6.36,
+      "end": 6.74
+    },
+    {
+      "word": "speed",
+      "start": 6.74,
+      "end": 7.3
+    },
+    {
+      "word": "locked",
+      "start": 7.3,
+      "end": 7.74
+    },
+    {
+      "word": "to",
+      "start": 7.74,
+      "end": 8.06
+    },
+    {
+      "word": "the",
+      "start": 8.06,
+      "end": 8.16
+    },
+    {
+      "word": "ring",
+      "start": 8.16,
+      "end": 8.3
+    },
+    {
+      "word": "gear.",
+      "start": 8.3,
+      "end": 8.66
+    }
+  ]
+}

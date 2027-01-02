@@ -1,0 +1,144 @@
+{
+  "video_id": "mech_car_differential_gear_20270102",
+  "topic_id": "mech_car_differential_gear",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+  "category": "complex_systems",
+  "category_label": "COMPLEX MACHINES",
+  "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+  "sources": [
+    "https://www.britannica.com/technology/differential-gear",
+    "https://en.wikipedia.org/wiki/Differential_(mechanical_device)"
+  ],
+  "mechanism": {
+    "id": "mech_car_differential_gear",
+    "rig": "differential_gear",
+    "mode": "default",
+    "palette": "amber"
+  },
+  "channel_handle": "@sri1994-x5r",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 95,
+  "generation_source": "mechanism_bank",
+  "created_at": "2027-01-02T09:25:04.538Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": false,
+  "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+  "description": "Every time a car turns a corner, the outside wheel has to travel farther than the inside wheel. One brilliant cage of gears solves it silently.\n\nHow it works: Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.\n1937 \u2014 Famous Jam Handy demo popularized it\nSame mechanism in: Cars & trucks, SUVs, Tractors, RC buggies\n\nSources:\n- https://www.britannica.com/technology/differential-gear\n- https://en.wikipedia.org/wiki/Differential_(mechanical_device)\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+  "tags": [
+    "how it works",
+    "mechanics",
+    "mechanism explained",
+    "engineering animation",
+    "exploded view",
+    "cross section",
+    "how things work",
+    "Shorts",
+    "complex systems",
+    "differential gear"
+  ],
+  "hashtags": [
+    "#HowItWorks",
+    "#Mechanics",
+    "#Engineering",
+    "#Mechanism",
+    "#STEM",
+    "#Shorts",
+    "#Differential"
+  ],
+  "categoryId": "28",
+  "verification_summary": {
+    "total_scenes": 10,
+    "verified_count": 10,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "music_mood": "bright_curiosity",
+  "updated_at": "2027-01-02T09:48:41Z",
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/mech_car_differential_gear_20270102/qc_report.json",
+    "checked_at": "2027-01-02T09:48:41Z",
+    "duration_sec": 102.833,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "burn_captions": false
+  },
+  "seo": {
+    "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+    "description": "Every time a car turns a corner, the outside wheel has to travel farther than the inside wheel. One brilliant cage of gears solves it silently.\n\nHow it works: Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.\n1937 \u2014 Famous Jam Handy demo popularized it\nSame mechanism in: Cars & trucks, SUVs, Tractors, RC buggies\n\nSources:\n- https://www.britannica.com/technology/differential-gear\n- https://en.wikipedia.org/wiki/Differential_(mechanical_device)\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+    "hashtags": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts",
+      "#Differential"
+    ],
+    "tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "exploded view",
+      "cross section",
+      "how things work",
+      "Shorts",
+      "stickman comedy",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "stickman animation",
+      "comedy shorts",
+      "how a car differential lets two wheels spin at differen",
+      "differential lets wheels",
+      "differential lets comedy"
+    ],
+    "categoryId": "28",
+    "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+    "thumbnail_hook": "CAR DIFFERENTIAL LETS",
+    "retention_audit": {
+      "score": 55,
+      "has_hook": false,
+      "has_rehook": false,
+      "has_cta": true,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Subscribe/comment CTA detected in finale"
+      ]
+    }
+  },
+  "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+  "retention_audit": {
+    "score": 55,
+    "has_hook": false,
+    "has_rehook": false,
+    "has_cta": true,
+    "notes": [
+      "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+      "Add a mid-video twist phrase ('Here is the wild part')",
+      "Subscribe/comment CTA detected in finale"
+    ]
+  },
+  "paths": {
+    "script": "scripts/mech_car_differential_gear_20270102.json",
+    "script_json": "scripts/mech_car_differential_gear_20270102.json",
+    "metadata_json": "renders/mech_car_differential_gear_20270102/metadata.json",
+    "timestamps": "audio/mech_car_differential_gear_20270102/timestamps.json",
+    "shots": "shots/mech_car_differential_gear_20270102/shots.json",
+    "raw_dir": "renders/mech_car_differential_gear_20270102/raw",
+    "graded_dir": "renders/mech_car_differential_gear_20270102/graded",
+    "final_mp4": "renders/mech_car_differential_gear_20270102/final.mp4",
+    "captions_srt": "renders/mech_car_differential_gear_20270102/captions.srt",
+    "thumbnail_png": "renders/mech_car_differential_gear_20270102/thumbnail.png",
+    "qc_report": "renders/mech_car_differential_gear_20270102/qc_report.json"
+  },
+  "approved_by": "auto_qc_gate"
+}

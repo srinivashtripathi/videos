@@ -1,0 +1,2458 @@
+{
+  "video_id": "mech_car_differential_gear_20270102",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "mechanism_bank_director",
+  "mechanism_id": "mech_car_differential_gear",
+  "rig": "differential_gear",
+  "mode": "default",
+  "palette": "amber",
+  "photorealism_validated": true,
+  "continuity_validated": true,
+  "cutaway_count": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "role": "hook",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 8.368,
+      "scene_start_sec": 0.0,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "If two car wheels shared a single solid axle, turning a corner would force one tire to skid and hop across the asphalt.",
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "word": "two",
+          "start": 0.12,
+          "end": 0.28
+        },
+        {
+          "word": "car",
+          "start": 0.28,
+          "end": 0.58
+        },
+        {
+          "word": "wheels",
+          "start": 0.58,
+          "end": 0.9
+        },
+        {
+          "word": "shared",
+          "start": 0.9,
+          "end": 1.36
+        },
+        {
+          "word": "a",
+          "start": 1.36,
+          "end": 1.56
+        },
+        {
+          "word": "single",
+          "start": 1.56,
+          "end": 1.84
+        },
+        {
+          "word": "solid",
+          "start": 1.84,
+          "end": 2.32
+        },
+        {
+          "word": "axle,",
+          "start": 2.32,
+          "end": 2.84
+        },
+        {
+          "word": "turning",
+          "start": 3.48,
+          "end": 3.7
+        },
+        {
+          "word": "a",
+          "start": 3.7,
+          "end": 3.88
+        },
+        {
+          "word": "corner",
+          "start": 3.88,
+          "end": 4.2
+        },
+        {
+          "word": "would",
+          "start": 4.2,
+          "end": 4.5
+        },
+        {
+          "word": "force",
+          "start": 4.5,
+          "end": 4.8
+        },
+        {
+          "word": "one",
+          "start": 4.8,
+          "end": 5.14
+        },
+        {
+          "word": "tire",
+          "start": 5.14,
+          "end": 5.44
+        },
+        {
+          "word": "to",
+          "start": 5.44,
+          "end": 5.78
+        },
+        {
+          "word": "skid",
+          "start": 5.78,
+          "end": 6.22
+        },
+        {
+          "word": "and",
+          "start": 6.22,
+          "end": 6.56
+        },
+        {
+          "word": "hop",
+          "start": 6.56,
+          "end": 6.8
+        },
+        {
+          "word": "across",
+          "start": 6.8,
+          "end": 7.16
+        },
+        {
+          "word": "the",
+          "start": 7.16,
+          "end": 7.38
+        },
+        {
+          "word": "asphalt.",
+          "start": 7.38,
+          "end": 7.6
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "slow_push_in_hero",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "hook beat of an animated differential gear mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: hook view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 1.004,
+          "kind": "whoosh"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "hook",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 0.0,
+        "scene_index": 0,
+        "scene_count": 10,
+        "sfx_cues": [
+          1.004
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "role": "disassemble",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 18.758,
+      "scene_start_sec": 8.368,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Time to open it up. 5 parts: Pinion Gear, Ring Gear, Spider Gears, Left Axle Gear and Right Axle Gear. A car differential splits the power using a driveshaft pinion gear, a giant crown ring gear, orbiting spider gears, and separate left and right axle gears.",
+      "words": [
+        {
+          "word": "Time",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "to",
+          "start": 0.24,
+          "end": 0.42
+        },
+        {
+          "word": "open",
+          "start": 0.42,
+          "end": 0.68
+        },
+        {
+          "word": "it",
+          "start": 0.68,
+          "end": 0.9
+        },
+        {
+          "word": "up.",
+          "start": 0.9,
+          "end": 1.06
+        },
+        {
+          "word": "Five",
+          "start": 1.88,
+          "end": 1.89
+        },
+        {
+          "word": "parts.",
+          "start": 1.88,
+          "end": 2.18
+        },
+        {
+          "word": "Pinion",
+          "start": 3.0,
+          "end": 3.18
+        },
+        {
+          "word": "gear,",
+          "start": 3.18,
+          "end": 3.42
+        },
+        {
+          "word": "ring",
+          "start": 3.9,
+          "end": 3.94
+        },
+        {
+          "word": "gear,",
+          "start": 3.94,
+          "end": 4.28
+        },
+        {
+          "word": "spider",
+          "start": 4.6,
+          "end": 4.82
+        },
+        {
+          "word": "gears,",
+          "start": 4.82,
+          "end": 5.26
+        },
+        {
+          "word": "left",
+          "start": 5.66,
+          "end": 5.76
+        },
+        {
+          "word": "axle",
+          "start": 5.76,
+          "end": 6.1
+        },
+        {
+          "word": "gear,",
+          "start": 6.1,
+          "end": 6.48
+        },
+        {
+          "word": "and",
+          "start": 6.64,
+          "end": 6.68
+        },
+        {
+          "word": "right",
+          "start": 6.68,
+          "end": 6.88
+        },
+        {
+          "word": "axle",
+          "start": 6.88,
+          "end": 7.32
+        },
+        {
+          "word": "gear.",
+          "start": 7.32,
+          "end": 7.62
+        },
+        {
+          "word": "A",
+          "start": 8.3,
+          "end": 8.38
+        },
+        {
+          "word": "car",
+          "start": 8.38,
+          "end": 8.6
+        },
+        {
+          "word": "differential",
+          "start": 8.6,
+          "end": 8.98
+        },
+        {
+          "word": "splits",
+          "start": 8.98,
+          "end": 9.54
+        },
+        {
+          "word": "the",
+          "start": 9.54,
+          "end": 9.82
+        },
+        {
+          "word": "power",
+          "start": 9.82,
+          "end": 10.2
+        },
+        {
+          "word": "using",
+          "start": 10.2,
+          "end": 10.56
+        },
+        {
+          "word": "a",
+          "start": 10.56,
+          "end": 10.72
+        },
+        {
+          "word": "drive",
+          "start": 10.72,
+          "end": 10.92
+        },
+        {
+          "word": "shaft",
+          "start": 10.92,
+          "end": 11.26
+        },
+        {
+          "word": "pinion",
+          "start": 11.26,
+          "end": 11.8
+        },
+        {
+          "word": "gear,",
+          "start": 11.8,
+          "end": 12.12
+        },
+        {
+          "word": "a",
+          "start": 12.66,
+          "end": 12.76
+        },
+        {
+          "word": "giant",
+          "start": 12.76,
+          "end": 13.06
+        },
+        {
+          "word": "crown",
+          "start": 13.06,
+          "end": 13.42
+        },
+        {
+          "word": "ring",
+          "start": 13.42,
+          "end": 13.8
+        },
+        {
+          "word": "gear,",
+          "start": 13.8,
+          "end": 14.2
+        },
+        {
+          "word": "orbiting",
+          "start": 14.54,
+          "end": 14.78
+        },
+        {
+          "word": "spider",
+          "start": 14.78,
+          "end": 15.16
+        },
+        {
+          "word": "gears,",
+          "start": 15.16,
+          "end": 15.62
+        },
+        {
+          "word": "and",
+          "start": 16.12,
+          "end": 16.16
+        },
+        {
+          "word": "separate",
+          "start": 16.16,
+          "end": 16.54
+        },
+        {
+          "word": "left",
+          "start": 16.54,
+          "end": 16.86
+        },
+        {
+          "word": "and",
+          "start": 16.86,
+          "end": 17.14
+        },
+        {
+          "word": "right",
+          "start": 17.14,
+          "end": 17.34
+        },
+        {
+          "word": "axle",
+          "start": 17.34,
+          "end": 17.82
+        },
+        {
+          "word": "gears.",
+          "start": 17.82,
+          "end": 18.12
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "exploded_view_pullback",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "disassemble beat of an animated differential gear mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: disassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Pinion Gear",
+        "Ring Gear",
+        "Spider Gears",
+        "Left Axle Gear",
+        "Right Axle Gear"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 1.125,
+          "kind": "whoosh"
+        },
+        {
+          "t": 7.878,
+          "kind": "plastic_snap"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "disassemble",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "pinion_gear",
+            "text": "Pinion Gear"
+          },
+          {
+            "part": "ring_gear",
+            "text": "Ring Gear"
+          },
+          {
+            "part": "spider_gears",
+            "text": "Spider Gears"
+          },
+          {
+            "part": "left_axle",
+            "text": "Left Axle Gear"
+          },
+          {
+            "part": "right_axle",
+            "text": "Right Axle Gear"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 8.368,
+        "scene_index": 1,
+        "scene_count": 10,
+        "sfx_cues": [
+          1.125,
+          7.878
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "role": "part_focus",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 8.283,
+      "scene_start_sec": 27.126,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "word": "engine's",
+          "start": 0.1,
+          "end": 0.66
+        },
+        {
+          "word": "drive",
+          "start": 0.66,
+          "end": 0.9
+        },
+        {
+          "word": "shaft",
+          "start": 0.9,
+          "end": 1.2
+        },
+        {
+          "word": "ends",
+          "start": 1.2,
+          "end": 1.74
+        },
+        {
+          "word": "in",
+          "start": 1.74,
+          "end": 2.0
+        },
+        {
+          "word": "this",
+          "start": 2.0,
+          "end": 2.14
+        },
+        {
+          "word": "small",
+          "start": 2.14,
+          "end": 2.48
+        },
+        {
+          "word": "bevel",
+          "start": 2.48,
+          "end": 2.88
+        },
+        {
+          "word": "pinion,",
+          "start": 2.88,
+          "end": 3.44
+        },
+        {
+          "word": "turning",
+          "start": 3.96,
+          "end": 4.22
+        },
+        {
+          "word": "rotation",
+          "start": 4.22,
+          "end": 4.6
+        },
+        {
+          "word": "90",
+          "start": 4.6,
+          "end": 5.24
+        },
+        {
+          "word": "degrees",
+          "start": 5.24,
+          "end": 5.66
+        },
+        {
+          "word": "to",
+          "start": 5.66,
+          "end": 6.24
+        },
+        {
+          "word": "drive",
+          "start": 6.24,
+          "end": 6.46
+        },
+        {
+          "word": "the",
+          "start": 6.46,
+          "end": 6.86
+        },
+        {
+          "word": "giant",
+          "start": 6.86,
+          "end": 7.16
+        },
+        {
+          "word": "ring",
+          "start": 7.16,
+          "end": 7.46
+        },
+        {
+          "word": "gear.",
+          "start": 7.46,
+          "end": 7.78
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated differential gear mechanism diagram, isolating the Pinion Gear",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Pinion Gear"
+      ],
+      "focus_part": "pinion_gear",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.414,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "part_focus",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": "pinion_gear",
+        "part_index": 1,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "pinion_gear",
+            "text": "Pinion Gear"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 27.126,
+        "scene_index": 2,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.414
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "role": "part_focus",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 7.579,
+      "scene_start_sec": 35.409,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "word": "heavy",
+          "start": 0.12,
+          "end": 0.32
+        },
+        {
+          "word": "crown",
+          "start": 0.32,
+          "end": 0.72
+        },
+        {
+          "word": "gear",
+          "start": 0.72,
+          "end": 1.14
+        },
+        {
+          "word": "reduces",
+          "start": 1.14,
+          "end": 1.9
+        },
+        {
+          "word": "speed",
+          "start": 1.9,
+          "end": 2.38
+        },
+        {
+          "word": "for",
+          "start": 2.38,
+          "end": 2.74
+        },
+        {
+          "word": "extra",
+          "start": 2.74,
+          "end": 2.96
+        },
+        {
+          "word": "torque",
+          "start": 2.96,
+          "end": 3.56
+        },
+        {
+          "word": "and",
+          "start": 3.56,
+          "end": 4.18
+        },
+        {
+          "word": "carries",
+          "start": 4.18,
+          "end": 4.54
+        },
+        {
+          "word": "the",
+          "start": 4.54,
+          "end": 4.78
+        },
+        {
+          "word": "entire",
+          "start": 4.78,
+          "end": 4.96
+        },
+        {
+          "word": "spider",
+          "start": 4.96,
+          "end": 5.56
+        },
+        {
+          "word": "gear",
+          "start": 5.56,
+          "end": 5.94
+        },
+        {
+          "word": "cage",
+          "start": 5.94,
+          "end": 6.32
+        },
+        {
+          "word": "around",
+          "start": 6.32,
+          "end": 6.8
+        },
+        {
+          "word": "with",
+          "start": 6.8,
+          "end": 7.08
+        },
+        {
+          "word": "it.",
+          "start": 7.08,
+          "end": 7.22
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated differential gear mechanism diagram, isolating the Ring Gear",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Ring Gear"
+      ],
+      "focus_part": "ring_gear",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.379,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "part_focus",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": "ring_gear",
+        "part_index": 2,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "ring_gear",
+            "text": "Ring Gear"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 35.409,
+        "scene_index": 3,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.379
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "role": "part_focus",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 9.904,
+      "scene_start_sec": 42.988,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+      "words": [
+        {
+          "word": "Mounted",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "on",
+          "start": 0.3,
+          "end": 0.42
+        },
+        {
+          "word": "a",
+          "start": 0.42,
+          "end": 0.5
+        },
+        {
+          "word": "cross",
+          "start": 0.5,
+          "end": 0.76
+        },
+        {
+          "word": "bin",
+          "start": 0.76,
+          "end": 1.12
+        },
+        {
+          "word": "inside",
+          "start": 1.12,
+          "end": 1.48
+        },
+        {
+          "word": "the",
+          "start": 1.48,
+          "end": 1.74
+        },
+        {
+          "word": "spinning",
+          "start": 1.74,
+          "end": 1.96
+        },
+        {
+          "word": "cage,",
+          "start": 1.96,
+          "end": 2.36
+        },
+        {
+          "word": "these",
+          "start": 2.98,
+          "end": 3.14
+        },
+        {
+          "word": "clever",
+          "start": 3.14,
+          "end": 3.42
+        },
+        {
+          "word": "bevel",
+          "start": 3.42,
+          "end": 3.9
+        },
+        {
+          "word": "gears",
+          "start": 3.9,
+          "end": 4.18
+        },
+        {
+          "word": "sit",
+          "start": 4.18,
+          "end": 4.64
+        },
+        {
+          "word": "still",
+          "start": 4.64,
+          "end": 4.96
+        },
+        {
+          "word": "on",
+          "start": 4.96,
+          "end": 5.12
+        },
+        {
+          "word": "straights",
+          "start": 5.12,
+          "end": 5.68
+        },
+        {
+          "word": "and",
+          "start": 5.68,
+          "end": 5.98
+        },
+        {
+          "word": "spin",
+          "start": 5.98,
+          "end": 6.24
+        },
+        {
+          "word": "on",
+          "start": 6.24,
+          "end": 6.42
+        },
+        {
+          "word": "their",
+          "start": 6.42,
+          "end": 6.54
+        },
+        {
+          "word": "own",
+          "start": 6.54,
+          "end": 6.74
+        },
+        {
+          "word": "pin",
+          "start": 6.74,
+          "end": 7.08
+        },
+        {
+          "word": "whenever",
+          "start": 7.08,
+          "end": 7.74
+        },
+        {
+          "word": "one",
+          "start": 7.74,
+          "end": 8.16
+        },
+        {
+          "word": "wheel",
+          "start": 8.16,
+          "end": 8.5
+        },
+        {
+          "word": "slows",
+          "start": 8.5,
+          "end": 8.84
+        },
+        {
+          "word": "down.",
+          "start": 8.84,
+          "end": 9.4
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated differential gear mechanism diagram, isolating the Spider Gears",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Spider Gears"
+      ],
+      "focus_part": "spider_gears",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.495,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "part_focus",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": "spider_gears",
+        "part_index": 3,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "spider_gears",
+            "text": "Spider Gears"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 42.988,
+        "scene_index": 4,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.495
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "role": "part_focus",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 6.875,
+      "scene_start_sec": 52.892,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+      "words": [
+        {
+          "word": "Splined",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "directly",
+          "start": 0.42,
+          "end": 0.76
+        },
+        {
+          "word": "to",
+          "start": 0.76,
+          "end": 1.14
+        },
+        {
+          "word": "the",
+          "start": 1.14,
+          "end": 1.26
+        },
+        {
+          "word": "left",
+          "start": 1.26,
+          "end": 1.44
+        },
+        {
+          "word": "wheel",
+          "start": 1.44,
+          "end": 1.68
+        },
+        {
+          "word": "shaft,",
+          "start": 1.68,
+          "end": 2.04
+        },
+        {
+          "word": "this",
+          "start": 2.72,
+          "end": 2.84
+        },
+        {
+          "word": "side",
+          "start": 2.84,
+          "end": 3.14
+        },
+        {
+          "word": "gear",
+          "start": 3.14,
+          "end": 3.5
+        },
+        {
+          "word": "meshes",
+          "start": 3.5,
+          "end": 3.82
+        },
+        {
+          "word": "cleanly",
+          "start": 3.82,
+          "end": 4.54
+        },
+        {
+          "word": "with",
+          "start": 4.54,
+          "end": 4.76
+        },
+        {
+          "word": "both",
+          "start": 4.76,
+          "end": 4.98
+        },
+        {
+          "word": "spider",
+          "start": 4.98,
+          "end": 5.36
+        },
+        {
+          "word": "gears",
+          "start": 5.36,
+          "end": 5.72
+        },
+        {
+          "word": "at",
+          "start": 5.72,
+          "end": 6.02
+        },
+        {
+          "word": "once.",
+          "start": 6.02,
+          "end": 6.28
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated differential gear mechanism diagram, isolating the Left Axle Gear",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Left Axle Gear"
+      ],
+      "focus_part": "left_axle",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.344,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "part_focus",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": "left_axle",
+        "part_index": 4,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "left_axle",
+            "text": "Left Axle Gear"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 52.892,
+        "scene_index": 5,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.344
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "role": "part_focus",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 9.115,
+      "scene_start_sec": 59.767,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "twin",
+          "start": 0.08,
+          "end": 0.28
+        },
+        {
+          "word": "right",
+          "start": 0.28,
+          "end": 0.66
+        },
+        {
+          "word": "side",
+          "start": 0.66,
+          "end": 1.02
+        },
+        {
+          "word": "gear",
+          "start": 1.02,
+          "end": 1.42
+        },
+        {
+          "word": "takes",
+          "start": 1.42,
+          "end": 2.0
+        },
+        {
+          "word": "every",
+          "start": 2.0,
+          "end": 2.34
+        },
+        {
+          "word": "extra",
+          "start": 2.34,
+          "end": 2.7
+        },
+        {
+          "word": "degree",
+          "start": 2.7,
+          "end": 3.2
+        },
+        {
+          "word": "of",
+          "start": 3.2,
+          "end": 3.32
+        },
+        {
+          "word": "rotation",
+          "start": 3.32,
+          "end": 3.76
+        },
+        {
+          "word": "shed",
+          "start": 3.76,
+          "end": 4.44
+        },
+        {
+          "word": "by",
+          "start": 4.44,
+          "end": 4.68
+        },
+        {
+          "word": "the",
+          "start": 4.68,
+          "end": 4.82
+        },
+        {
+          "word": "slower",
+          "start": 4.82,
+          "end": 5.08
+        },
+        {
+          "word": "wheel,",
+          "start": 5.08,
+          "end": 5.54
+        },
+        {
+          "word": "keeping",
+          "start": 6.0,
+          "end": 6.36
+        },
+        {
+          "word": "average",
+          "start": 6.36,
+          "end": 6.74
+        },
+        {
+          "word": "speed",
+          "start": 6.74,
+          "end": 7.3
+        },
+        {
+          "word": "locked",
+          "start": 7.3,
+          "end": 7.74
+        },
+        {
+          "word": "to",
+          "start": 7.74,
+          "end": 8.06
+        },
+        {
+          "word": "the",
+          "start": 8.06,
+          "end": 8.16
+        },
+        {
+          "word": "ring",
+          "start": 8.16,
+          "end": 8.3
+        },
+        {
+          "word": "gear.",
+          "start": 8.3,
+          "end": 8.66
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated differential gear mechanism diagram, isolating the Right Axle Gear",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Right Axle Gear"
+      ],
+      "focus_part": "right_axle",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.456,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "part_focus",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": "right_axle",
+        "part_index": 5,
+        "part_total": 5,
+        "callouts": [
+          {
+            "part": "right_axle",
+            "text": "Right Axle Gear"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 59.767,
+        "scene_index": 6,
+        "scene_count": 10,
+        "sfx_cues": [
+          0.456
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "role": "reassemble",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 9.734,
+      "scene_start_sec": 68.882,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Now, back together. Driving straight, the ring gear spins the whole cage together and the spider gears lock up, turning both wheels identically.",
+      "words": [
+        {
+          "word": "Now",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "back",
+          "start": 0.18,
+          "end": 0.5
+        },
+        {
+          "word": "together.",
+          "start": 0.5,
+          "end": 0.86
+        },
+        {
+          "word": "Driving",
+          "start": 1.86,
+          "end": 1.87
+        },
+        {
+          "word": "straight,",
+          "start": 1.86,
+          "end": 2.46
+        },
+        {
+          "word": "the",
+          "start": 2.9,
+          "end": 3.02
+        },
+        {
+          "word": "ring",
+          "start": 3.02,
+          "end": 3.16
+        },
+        {
+          "word": "gear",
+          "start": 3.16,
+          "end": 3.46
+        },
+        {
+          "word": "spins",
+          "start": 3.46,
+          "end": 3.82
+        },
+        {
+          "word": "the",
+          "start": 3.82,
+          "end": 4.14
+        },
+        {
+          "word": "whole",
+          "start": 4.14,
+          "end": 4.28
+        },
+        {
+          "word": "cage",
+          "start": 4.28,
+          "end": 4.66
+        },
+        {
+          "word": "together",
+          "start": 4.66,
+          "end": 5.14
+        },
+        {
+          "word": "and",
+          "start": 5.14,
+          "end": 5.62
+        },
+        {
+          "word": "the",
+          "start": 5.62,
+          "end": 5.7
+        },
+        {
+          "word": "spider",
+          "start": 5.7,
+          "end": 5.94
+        },
+        {
+          "word": "gears",
+          "start": 5.94,
+          "end": 6.38
+        },
+        {
+          "word": "lock",
+          "start": 6.38,
+          "end": 6.68
+        },
+        {
+          "word": "up,",
+          "start": 6.68,
+          "end": 7.06
+        },
+        {
+          "word": "turning",
+          "start": 7.36,
+          "end": 7.74
+        },
+        {
+          "word": "both",
+          "start": 7.74,
+          "end": 8.02
+        },
+        {
+          "word": "wheels",
+          "start": 8.02,
+          "end": 8.36
+        },
+        {
+          "word": "identically.",
+          "start": 8.36,
+          "end": 9.28
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "reassembly_tracking_loop",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "reassemble beat of an animated differential gear mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: reassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Roll to split speed",
+        "Outer wheel speeds up"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 3.407,
+          "kind": "pop"
+        },
+        {
+          "t": 7.008,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "reassemble",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "spider_gears",
+            "text": "Roll to split speed"
+          },
+          {
+            "part": "right_axle",
+            "text": "Outer wheel speeds up"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 68.882,
+        "scene_index": 7,
+        "scene_count": 10,
+        "sfx_cues": [
+          3.407,
+          7.008
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "role": "section",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 11.974,
+      "scene_start_sec": 78.616,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "In a turn, the slower inside tire resists rotation, causing the little spider gears to roll smoothly on their own pin and speed up the outer wheel by the exact difference.",
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "word": "a",
+          "start": 0.1,
+          "end": 0.16
+        },
+        {
+          "word": "turn,",
+          "start": 0.16,
+          "end": 0.44
+        },
+        {
+          "word": "the",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "word": "slower",
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "word": "inside",
+          "start": 1.24,
+          "end": 1.54
+        },
+        {
+          "word": "tire",
+          "start": 1.54,
+          "end": 2.24
+        },
+        {
+          "word": "resists",
+          "start": 2.24,
+          "end": 2.86
+        },
+        {
+          "word": "rotation,",
+          "start": 2.86,
+          "end": 3.52
+        },
+        {
+          "word": "causing",
+          "start": 4.4,
+          "end": 4.62
+        },
+        {
+          "word": "the",
+          "start": 4.62,
+          "end": 4.88
+        },
+        {
+          "word": "little",
+          "start": 4.88,
+          "end": 5.06
+        },
+        {
+          "word": "spider",
+          "start": 5.06,
+          "end": 5.42
+        },
+        {
+          "word": "gears",
+          "start": 5.42,
+          "end": 5.78
+        },
+        {
+          "word": "to",
+          "start": 5.78,
+          "end": 6.14
+        },
+        {
+          "word": "roll",
+          "start": 6.14,
+          "end": 6.32
+        },
+        {
+          "word": "smoothly",
+          "start": 6.32,
+          "end": 6.76
+        },
+        {
+          "word": "on",
+          "start": 6.76,
+          "end": 7.24
+        },
+        {
+          "word": "their",
+          "start": 7.24,
+          "end": 7.4
+        },
+        {
+          "word": "own",
+          "start": 7.4,
+          "end": 7.64
+        },
+        {
+          "word": "pin",
+          "start": 7.64,
+          "end": 7.96
+        },
+        {
+          "word": "and",
+          "start": 7.96,
+          "end": 8.64
+        },
+        {
+          "word": "speed",
+          "start": 8.64,
+          "end": 8.92
+        },
+        {
+          "word": "up",
+          "start": 8.92,
+          "end": 9.2
+        },
+        {
+          "word": "the",
+          "start": 9.2,
+          "end": 9.34
+        },
+        {
+          "word": "outer",
+          "start": 9.34,
+          "end": 9.56
+        },
+        {
+          "word": "wheel",
+          "start": 9.56,
+          "end": 9.96
+        },
+        {
+          "word": "by",
+          "start": 9.96,
+          "end": 10.38
+        },
+        {
+          "word": "the",
+          "start": 10.38,
+          "end": 10.52
+        },
+        {
+          "word": "exact",
+          "start": 10.52,
+          "end": 10.82
+        },
+        {
+          "word": "difference.",
+          "start": 10.82,
+          "end": 11.4
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "cross_section_wipe",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "section beat of an animated differential gear mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: section view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Cage averages L & R"
+      ],
+      "focus_part": null,
+      "citations": [
+        {
+          "claim": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+          "source": "https://www.britannica.com/technology/differential-gear",
+          "date_or_metric": "1937"
+        },
+        {
+          "claim": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+          "source": "https://en.wikipedia.org/wiki/Differential_(mechanical_device)",
+          "date_or_metric": "1937"
+        }
+      ],
+      "sfx": [],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "section",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "ring_gear",
+            "text": "Cage averages L & R"
+          }
+        ],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 78.616,
+        "scene_index": 8,
+        "scene_count": 10,
+        "sfx_cues": [],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "role": "payoff",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "category_label": "COMPLEX MACHINES",
+      "duration_sec": 12.102,
+      "scene_start_sec": 90.59,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "That self-balancing geometry is why every rear-wheel and front-wheel drive car corners smoothly without shredding its tires. Comment which machine I should take apart next.",
+      "words": [
+        {
+          "word": "That",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "word": "self",
+          "start": 0.1,
+          "end": 0.32
+        },
+        {
+          "word": "-balancing",
+          "start": 0.32,
+          "end": 0.9
+        },
+        {
+          "word": "geometry",
+          "start": 0.9,
+          "end": 1.28
+        },
+        {
+          "word": "is",
+          "start": 1.28,
+          "end": 2.18
+        },
+        {
+          "word": "why",
+          "start": 2.18,
+          "end": 2.36
+        },
+        {
+          "word": "every",
+          "start": 2.36,
+          "end": 2.72
+        },
+        {
+          "word": "rear",
+          "start": 2.72,
+          "end": 3.1
+        },
+        {
+          "word": "wheel",
+          "start": 3.1,
+          "end": 3.44
+        },
+        {
+          "word": "and",
+          "start": 3.44,
+          "end": 3.74
+        },
+        {
+          "word": "front",
+          "start": 3.74,
+          "end": 3.98
+        },
+        {
+          "word": "wheel",
+          "start": 3.98,
+          "end": 4.26
+        },
+        {
+          "word": "drive",
+          "start": 4.26,
+          "end": 4.68
+        },
+        {
+          "word": "car",
+          "start": 4.68,
+          "end": 5.02
+        },
+        {
+          "word": "corners",
+          "start": 5.02,
+          "end": 5.64
+        },
+        {
+          "word": "smoothly",
+          "start": 5.64,
+          "end": 6.1
+        },
+        {
+          "word": "without",
+          "start": 6.1,
+          "end": 6.92
+        },
+        {
+          "word": "shredding",
+          "start": 6.92,
+          "end": 7.46
+        },
+        {
+          "word": "its",
+          "start": 7.46,
+          "end": 7.6
+        },
+        {
+          "word": "tires.",
+          "start": 7.6,
+          "end": 8.02
+        },
+        {
+          "word": "Comment",
+          "start": 9.28,
+          "end": 9.29
+        },
+        {
+          "word": "which",
+          "start": 9.28,
+          "end": 9.54
+        },
+        {
+          "word": "machine",
+          "start": 9.54,
+          "end": 10.06
+        },
+        {
+          "word": "I",
+          "start": 10.06,
+          "end": 10.38
+        },
+        {
+          "word": "should",
+          "start": 10.38,
+          "end": 10.56
+        },
+        {
+          "word": "take",
+          "start": 10.56,
+          "end": 10.76
+        },
+        {
+          "word": "apart",
+          "start": 10.76,
+          "end": 11.1
+        },
+        {
+          "word": "next.",
+          "start": 11.1,
+          "end": 11.5
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "differential_gear",
+      "camera_angle": "wide_settle_end_card",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "payoff beat of an animated differential gear mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of How a Car Differential Lets Two Wheels Spin at Different Speeds: payoff view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 3.026,
+          "kind": "clang"
+        }
+      ],
+      "mechanism": {
+        "rig": "differential_gear",
+        "mode": "default",
+        "palette": "amber",
+        "role": "payoff",
+        "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+        "parts": [
+          {
+            "id": "pinion_gear",
+            "label": "Pinion Gear",
+            "detail": "The engine's driveshaft ends in this small bevel pinion, turning rotation ninety degrees to drive the giant ring gear.",
+            "fact": "Turns power 90\u00b0"
+          },
+          {
+            "id": "ring_gear",
+            "label": "Ring Gear",
+            "detail": "This heavy crown gear reduces speed for extra torque and carries the entire spider-gear cage around with it.",
+            "fact": "Final drive ratio"
+          },
+          {
+            "id": "spider_gears",
+            "label": "Spider Gears",
+            "detail": "Mounted on a cross-pin inside the spinning cage, these clever bevel gears sit still on straights and spin on their own pin whenever one wheel slows down.",
+            "fact": "Splits wheel speed"
+          },
+          {
+            "id": "left_axle",
+            "label": "Left Axle Gear",
+            "detail": "Splined directly to the left wheel shaft, this side gear meshes cleanly with both spider gears at once.",
+            "fact": "Inner turn wheel"
+          },
+          {
+            "id": "right_axle",
+            "label": "Right Axle Gear",
+            "detail": "The twin right-side gear takes every extra degree of rotation shed by the slower wheel\u2014keeping average speed locked to the ring gear.",
+            "fact": "L + R = 2 \u00d7 cage"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "Epicyclic bevel gears add speed to the outer wheel equal to the exact speed subtracted from the inner wheel.",
+        "stat": {
+          "value": "1937",
+          "label": "Famous Jam Handy demo popularized it"
+        },
+        "everywhere": [
+          "Cars & trucks",
+          "SUVs",
+          "Tractors",
+          "RC buggies"
+        ],
+        "category_label": "COMPLEX MACHINES",
+        "scene_start_sec": 90.59,
+        "scene_index": 9,
+        "scene_count": 10,
+        "sfx_cues": [
+          3.026
+        ],
+        "is_final": true
+      },
+      "is_final_scene": true
+    }
+  ]
+}

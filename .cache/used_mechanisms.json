@@ -1,11 +1,12 @@
 {
-  "last_category": "home_systems",
-  "last_rig": "pin_tumbler",
+  "last_category": "complex_systems",
+  "last_rig": "differential_gear",
   "used_ids": [
     "mech_zipper_slider_wedge",
     "mech_four_stroke_engine",
     "mech_transistor_mosfet_switch",
-    "mech_pin_tumbler_lock_key"
+    "mech_pin_tumbler_lock_key",
+    "mech_car_differential_gear"
   ],
   "history": [
     {
@@ -38,6 +39,14 @@
       "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
       "video_id": "mech_pin_tumbler_lock_key_20270102",
       "used_at": "2027-01-02T00:42:57.999Z"
+    },
+    {
+      "id": "mech_car_differential_gear",
+      "category": "complex_systems",
+      "rig": "differential_gear",
+      "title": "How a Car Differential Lets Two Wheels Spin at Different Speeds",
+      "video_id": "mech_car_differential_gear_20270102",
+      "used_at": "2027-01-02T09:25:04.538Z"
     }
   ]
 }
