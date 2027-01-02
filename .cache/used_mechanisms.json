@@ -1,10 +1,11 @@
 {
-  "last_category": "electronic_machines",
-  "last_rig": "transistor_switch",
+  "last_category": "home_systems",
+  "last_rig": "pin_tumbler",
   "used_ids": [
     "mech_zipper_slider_wedge",
     "mech_four_stroke_engine",
-    "mech_transistor_mosfet_switch"
+    "mech_transistor_mosfet_switch",
+    "mech_pin_tumbler_lock_key"
   ],
   "history": [
     {
@@ -29,6 +30,14 @@
       "title": "How One Tiny Transistor Switches Billions of Times a Second",
       "video_id": "mech_transistor_mosfet_switch_20270101",
       "used_at": "2027-01-01T22:38:46.274Z"
+    },
+    {
+      "id": "mech_pin_tumbler_lock_key",
+      "category": "home_systems",
+      "rig": "pin_tumbler",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "video_id": "mech_pin_tumbler_lock_key_20270102",
+      "used_at": "2027-01-02T00:42:57.999Z"
     }
   ]
 }

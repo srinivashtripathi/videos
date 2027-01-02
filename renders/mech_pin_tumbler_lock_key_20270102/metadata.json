@@ -1,0 +1,148 @@
+{
+  "video_id": "mech_pin_tumbler_lock_key_20270102",
+  "topic_id": "mech_pin_tumbler_lock_key",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "topic": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+  "category": "home_systems",
+  "category_label": "HOME SYSTEMS",
+  "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+  "sources": [
+    "https://www.britannica.com/technology/lock-security",
+    "https://patents.google.com/patent/US48475A/en"
+  ],
+  "mechanism": {
+    "id": "mech_pin_tumbler_lock_key",
+    "rig": "pin_tumbler",
+    "mode": "default",
+    "palette": "cyan"
+  },
+  "channel_handle": "@sri1994-x5r",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 95,
+  "generation_source": "mechanism_bank",
+  "created_at": "2027-01-02T00:42:57.999Z",
+  "approval_status": "approved",
+  "ready_for_upload": true,
+  "published": true,
+  "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick #Shorts",
+  "description": "Millions of keys, millions of locks. One tiny line decides which key turns.\n\nHow it works: A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.\n1848 \u2014 Linus Yale Sr. patents the pin tumbler\nSame mechanism in: Front doors, Padlocks, Mailboxes\n\nSources:\n- https://www.britannica.com/technology/lock-security\n- https://patents.google.com/patent/US48475A/en\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+  "tags": [
+    "how it works",
+    "mechanics",
+    "mechanism explained",
+    "engineering animation",
+    "exploded view",
+    "cross section",
+    "how things work",
+    "Shorts",
+    "home systems",
+    "pin tumbler"
+  ],
+  "hashtags": [
+    "#HowItWorks",
+    "#Mechanics",
+    "#Engineering",
+    "#Mechanism",
+    "#STEM",
+    "#Shorts",
+    "#Opens"
+  ],
+  "categoryId": "28",
+  "verification_summary": {
+    "total_scenes": 11,
+    "verified_count": 11,
+    "flagged_count": 0,
+    "requires_human_review": false
+  },
+  "music_mood": "bright_curiosity",
+  "updated_at": "2027-01-02T00:57:57Z",
+  "qc_passed": true,
+  "qc_summary": {
+    "passed": true,
+    "qc_report_path": "renders/mech_pin_tumbler_lock_key_20270102/qc_report.json",
+    "checked_at": "2027-01-02T00:57:57Z",
+    "duration_sec": 124.083,
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "burn_captions": false
+  },
+  "seo": {
+    "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick #Shorts",
+    "description": "Millions of keys, millions of locks. One tiny line decides which key turns.\n\nHow it works: A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.\n1848 \u2014 Linus Yale Sr. patents the pin tumbler\nSame mechanism in: Front doors, Padlocks, Mailboxes\n\nSources:\n- https://www.britannica.com/technology/lock-security\n- https://patents.google.com/patent/US48475A/en\n\nAnimated cutaway explainer | @sri1994-x5r\n#HowItWorks #Mechanics #Engineering #Mechanism #STEM #Shorts",
+    "hashtags": [
+      "#HowItWorks",
+      "#Mechanics",
+      "#Engineering",
+      "#Mechanism",
+      "#STEM",
+      "#Shorts",
+      "#Opens"
+    ],
+    "tags": [
+      "how it works",
+      "mechanics",
+      "mechanism explained",
+      "engineering animation",
+      "exploded view",
+      "cross section",
+      "how things work",
+      "Shorts",
+      "stickman comedy",
+      "stick figure animation",
+      "funny shorts",
+      "relatable comedy",
+      "stickman animation",
+      "comedy shorts",
+      "why your key opens only your lock the shear line trick",
+      "opens lock shear",
+      "opens lock comedy"
+    ],
+    "categoryId": "28",
+    "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+    "thumbnail_hook": "KEY OPENS ONLY YOUR",
+    "retention_audit": {
+      "score": 55,
+      "has_hook": false,
+      "has_rehook": false,
+      "has_cta": true,
+      "notes": [
+        "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+        "Add a mid-video twist phrase ('Here is the wild part')",
+        "Subscribe/comment CTA detected in finale"
+      ]
+    }
+  },
+  "pinned_comment": "Which everyday machine should we take apart next? Drop it below \ud83d\udd27",
+  "retention_audit": {
+    "score": 55,
+    "has_hook": false,
+    "has_rehook": false,
+    "has_cta": true,
+    "notes": [
+      "Add a stronger 0-2s curiosity hook or stat in Scene 1",
+      "Add a mid-video twist phrase ('Here is the wild part')",
+      "Subscribe/comment CTA detected in finale"
+    ]
+  },
+  "paths": {
+    "script": "scripts/mech_pin_tumbler_lock_key_20270102.json",
+    "script_json": "scripts/mech_pin_tumbler_lock_key_20270102.json",
+    "metadata_json": "renders/mech_pin_tumbler_lock_key_20270102/metadata.json",
+    "timestamps": "audio/mech_pin_tumbler_lock_key_20270102/timestamps.json",
+    "shots": "shots/mech_pin_tumbler_lock_key_20270102/shots.json",
+    "raw_dir": "renders/mech_pin_tumbler_lock_key_20270102/raw",
+    "graded_dir": "renders/mech_pin_tumbler_lock_key_20270102/graded",
+    "final_mp4": "renders/mech_pin_tumbler_lock_key_20270102/final.mp4",
+    "captions_srt": "renders/mech_pin_tumbler_lock_key_20270102/captions.srt",
+    "thumbnail_png": "renders/mech_pin_tumbler_lock_key_20270102/thumbnail.png",
+    "qc_report": "renders/mech_pin_tumbler_lock_key_20270102/qc_report.json"
+  },
+  "approved_by": "auto_qc_gate",
+  "youtube_video_id": "bWVkRIBLzNo",
+  "youtube_url": "https://www.youtube.com/watch?v=bWVkRIBLzNo",
+  "published_at": "2027-01-02T00:58:04Z",
+  "auto_approved_by_qc": true
+}

@@ -1,0 +1,941 @@
+{
+  "video_id": "mech_pin_tumbler_lock_key_20270102",
+  "scene_id": "scene_8",
+  "scene_number": 8,
+  "lang": "en",
+  "tts_backend": "kokoro",
+  "speaker": "narrator_mechanic",
+  "speaker_id": "narrator_mechanic",
+  "listener_id": "",
+  "voice": "blend(am_michael:0.70+bm_george:0.30)",
+  "speed": 1.0,
+  "pitch_shift_semitones": 0.0,
+  "sample_rate": 24000,
+  "wav_path": "audio/mech_pin_tumbler_lock_key_20270102/scene_8.wav",
+  "start_sec": 76.498,
+  "end_sec": 88.173,
+  "duration_sec": 11.675,
+  "narration": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+  "tagged_text": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+  "inline_cues": [],
+  "visemes": [
+    {
+      "viseme": "L",
+      "start": 0.0,
+      "end": 0.02
+    },
+    {
+      "viseme": "E",
+      "start": 0.0,
+      "end": 0.05
+    },
+    {
+      "viseme": "E",
+      "start": 0.05,
+      "end": 0.43
+    },
+    {
+      "viseme": "MBP",
+      "start": 0.43,
+      "end": 0.47
+    },
+    {
+      "viseme": "E",
+      "start": 0.47,
+      "end": 0.51
+    },
+    {
+      "viseme": "L",
+      "start": 0.51,
+      "end": 0.55
+    },
+    {
+      "viseme": "E",
+      "start": 0.55,
+      "end": 0.59
+    },
+    {
+      "viseme": "L",
+      "start": 0.59,
+      "end": 0.63
+    },
+    {
+      "viseme": "E",
+      "start": 0.63,
+      "end": 0.97
+    },
+    {
+      "viseme": "AI",
+      "start": 0.97,
+      "end": 1.09
+    },
+    {
+      "viseme": "L",
+      "start": 1.09,
+      "end": 1.2
+    },
+    {
+      "viseme": "U",
+      "start": 1.2,
+      "end": 1.31
+    },
+    {
+      "viseme": "O",
+      "start": 1.31,
+      "end": 1.42
+    },
+    {
+      "viseme": "FV",
+      "start": 1.42,
+      "end": 1.53
+    },
+    {
+      "viseme": "MBP",
+      "start": 1.53,
+      "end": 1.663
+    },
+    {
+      "viseme": "L",
+      "start": 1.663,
+      "end": 1.797
+    },
+    {
+      "viseme": "E",
+      "start": 1.797,
+      "end": 1.93
+    },
+    {
+      "viseme": "U",
+      "start": 1.93,
+      "end": 2.13
+    },
+    {
+      "viseme": "L",
+      "start": 2.13,
+      "end": 2.33
+    },
+    {
+      "viseme": "L",
+      "start": 2.33,
+      "end": 2.4
+    },
+    {
+      "viseme": "E",
+      "start": 2.4,
+      "end": 2.47
+    },
+    {
+      "viseme": "MBP",
+      "start": 2.47,
+      "end": 2.54
+    },
+    {
+      "viseme": "L",
+      "start": 2.54,
+      "end": 2.61
+    },
+    {
+      "viseme": "O",
+      "start": 3.25,
+      "end": 3.33
+    },
+    {
+      "viseme": "L",
+      "start": 3.33,
+      "end": 3.41
+    },
+    {
+      "viseme": "E",
+      "start": 3.41,
+      "end": 3.49
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.49,
+      "end": 3.583
+    },
+    {
+      "viseme": "E",
+      "start": 3.583,
+      "end": 3.677
+    },
+    {
+      "viseme": "L",
+      "start": 3.677,
+      "end": 3.77
+    },
+    {
+      "viseme": "MBP",
+      "start": 3.77,
+      "end": 3.857
+    },
+    {
+      "viseme": "E",
+      "start": 3.857,
+      "end": 3.943
+    },
+    {
+      "viseme": "L",
+      "start": 3.943,
+      "end": 4.03
+    },
+    {
+      "viseme": "L",
+      "start": 4.03,
+      "end": 4.23
+    },
+    {
+      "viseme": "AI",
+      "start": 4.23,
+      "end": 4.43
+    },
+    {
+      "viseme": "E",
+      "start": 5.23,
+      "end": 5.27
+    },
+    {
+      "viseme": "L",
+      "start": 5.27,
+      "end": 5.31
+    },
+    {
+      "viseme": "U",
+      "start": 5.31,
+      "end": 5.46
+    },
+    {
+      "viseme": "L",
+      "start": 5.46,
+      "end": 5.61
+    },
+    {
+      "viseme": "L",
+      "start": 5.61,
+      "end": 5.68
+    },
+    {
+      "viseme": "E",
+      "start": 5.68,
+      "end": 5.75
+    },
+    {
+      "viseme": "FV",
+      "start": 5.75,
+      "end": 5.82
+    },
+    {
+      "viseme": "L",
+      "start": 5.82,
+      "end": 5.89
+    },
+    {
+      "viseme": "E",
+      "start": 5.89,
+      "end": 6.02
+    },
+    {
+      "viseme": "L",
+      "start": 6.02,
+      "end": 6.15
+    },
+    {
+      "viseme": "E",
+      "start": 6.15,
+      "end": 6.41
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.41,
+      "end": 6.51
+    },
+    {
+      "viseme": "E",
+      "start": 6.51,
+      "end": 6.61
+    },
+    {
+      "viseme": "L",
+      "start": 6.61,
+      "end": 6.71
+    },
+    {
+      "viseme": "MBP",
+      "start": 6.71,
+      "end": 6.87
+    },
+    {
+      "viseme": "E",
+      "start": 6.87,
+      "end": 7.03
+    },
+    {
+      "viseme": "E",
+      "start": 7.03,
+      "end": 7.135
+    },
+    {
+      "viseme": "AI",
+      "start": 7.135,
+      "end": 7.24
+    },
+    {
+      "viseme": "L",
+      "start": 7.24,
+      "end": 7.345
+    },
+    {
+      "viseme": "E",
+      "start": 7.345,
+      "end": 7.45
+    },
+    {
+      "viseme": "L",
+      "start": 7.45,
+      "end": 7.62
+    },
+    {
+      "viseme": "E",
+      "start": 7.62,
+      "end": 7.79
+    },
+    {
+      "viseme": "L",
+      "start": 7.79,
+      "end": 7.857
+    },
+    {
+      "viseme": "E",
+      "start": 7.857,
+      "end": 7.923
+    },
+    {
+      "viseme": "L",
+      "start": 7.923,
+      "end": 7.99
+    },
+    {
+      "viseme": "AI",
+      "start": 7.99,
+      "end": 8.07
+    },
+    {
+      "viseme": "MBP",
+      "start": 8.07,
+      "end": 8.15
+    },
+    {
+      "viseme": "U",
+      "start": 8.15,
+      "end": 8.23
+    },
+    {
+      "viseme": "L",
+      "start": 8.23,
+      "end": 8.31
+    },
+    {
+      "viseme": "L",
+      "start": 8.91,
+      "end": 8.97
+    },
+    {
+      "viseme": "E",
+      "start": 8.97,
+      "end": 9.03
+    },
+    {
+      "viseme": "MBP",
+      "start": 9.03,
+      "end": 9.09
+    },
+    {
+      "viseme": "E",
+      "start": 9.09,
+      "end": 9.15
+    },
+    {
+      "viseme": "AI",
+      "start": 9.15,
+      "end": 9.21
+    },
+    {
+      "viseme": "E",
+      "start": 9.21,
+      "end": 9.35
+    },
+    {
+      "viseme": "L",
+      "start": 9.35,
+      "end": 9.49
+    },
+    {
+      "viseme": "L",
+      "start": 9.49,
+      "end": 9.603
+    },
+    {
+      "viseme": "E",
+      "start": 9.603,
+      "end": 9.717
+    },
+    {
+      "viseme": "MBP",
+      "start": 9.717,
+      "end": 9.83
+    },
+    {
+      "viseme": "O",
+      "start": 9.83,
+      "end": 9.97
+    },
+    {
+      "viseme": "FV",
+      "start": 9.97,
+      "end": 10.11
+    },
+    {
+      "viseme": "AI",
+      "start": 10.11,
+      "end": 10.17
+    },
+    {
+      "viseme": "WQ",
+      "start": 10.17,
+      "end": 10.226
+    },
+    {
+      "viseme": "U",
+      "start": 10.226,
+      "end": 10.282
+    },
+    {
+      "viseme": "AI",
+      "start": 10.282,
+      "end": 10.338
+    },
+    {
+      "viseme": "L",
+      "start": 10.338,
+      "end": 10.394
+    },
+    {
+      "viseme": "E",
+      "start": 10.394,
+      "end": 10.45
+    },
+    {
+      "viseme": "MBP",
+      "start": 10.45,
+      "end": 10.586
+    },
+    {
+      "viseme": "E",
+      "start": 10.586,
+      "end": 10.722
+    },
+    {
+      "viseme": "L",
+      "start": 10.722,
+      "end": 10.858
+    },
+    {
+      "viseme": "E",
+      "start": 10.858,
+      "end": 10.994
+    },
+    {
+      "viseme": "MBP",
+      "start": 10.994,
+      "end": 11.13
+    }
+  ],
+  "lipsync_engine": "rhubarb:1.14.0",
+  "rhubarb_cues": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.44,
+      "value": "B"
+    },
+    {
+      "start": 0.44,
+      "end": 0.52,
+      "value": "A"
+    },
+    {
+      "start": 0.52,
+      "end": 1.09,
+      "value": "B"
+    },
+    {
+      "start": 1.09,
+      "end": 1.16,
+      "value": "C"
+    },
+    {
+      "start": 1.16,
+      "end": 1.44,
+      "value": "E"
+    },
+    {
+      "start": 1.44,
+      "end": 1.51,
+      "value": "F"
+    },
+    {
+      "start": 1.51,
+      "end": 1.58,
+      "value": "G"
+    },
+    {
+      "start": 1.58,
+      "end": 1.66,
+      "value": "A"
+    },
+    {
+      "start": 1.66,
+      "end": 1.94,
+      "value": "B"
+    },
+    {
+      "start": 1.94,
+      "end": 2.01,
+      "value": "C"
+    },
+    {
+      "start": 2.01,
+      "end": 2.15,
+      "value": "B"
+    },
+    {
+      "start": 2.15,
+      "end": 2.36,
+      "value": "C"
+    },
+    {
+      "start": 2.36,
+      "end": 2.5,
+      "value": "B"
+    },
+    {
+      "start": 2.5,
+      "end": 2.64,
+      "value": "C"
+    },
+    {
+      "start": 2.64,
+      "end": 2.77,
+      "value": "A"
+    },
+    {
+      "start": 2.77,
+      "end": 2.98,
+      "value": "B"
+    },
+    {
+      "start": 2.98,
+      "end": 3.35,
+      "value": "X"
+    },
+    {
+      "start": 3.35,
+      "end": 3.48,
+      "value": "F"
+    },
+    {
+      "start": 3.48,
+      "end": 3.62,
+      "value": "C"
+    },
+    {
+      "start": 3.62,
+      "end": 3.7,
+      "value": "A"
+    },
+    {
+      "start": 3.7,
+      "end": 3.82,
+      "value": "E"
+    },
+    {
+      "start": 3.82,
+      "end": 3.9,
+      "value": "A"
+    },
+    {
+      "start": 3.9,
+      "end": 4.3,
+      "value": "B"
+    },
+    {
+      "start": 4.3,
+      "end": 4.58,
+      "value": "C"
+    },
+    {
+      "start": 4.58,
+      "end": 4.72,
+      "value": "B"
+    },
+    {
+      "start": 4.72,
+      "end": 5.26,
+      "value": "X"
+    },
+    {
+      "start": 5.26,
+      "end": 5.46,
+      "value": "B"
+    },
+    {
+      "start": 5.46,
+      "end": 5.67,
+      "value": "C"
+    },
+    {
+      "start": 5.67,
+      "end": 6.51,
+      "value": "B"
+    },
+    {
+      "start": 6.51,
+      "end": 6.59,
+      "value": "A"
+    },
+    {
+      "start": 6.59,
+      "end": 6.9,
+      "value": "B"
+    },
+    {
+      "start": 6.9,
+      "end": 6.98,
+      "value": "A"
+    },
+    {
+      "start": 6.98,
+      "end": 7.11,
+      "value": "C"
+    },
+    {
+      "start": 7.11,
+      "end": 7.39,
+      "value": "B"
+    },
+    {
+      "start": 7.39,
+      "end": 7.53,
+      "value": "C"
+    },
+    {
+      "start": 7.53,
+      "end": 7.81,
+      "value": "B"
+    },
+    {
+      "start": 7.81,
+      "end": 7.88,
+      "value": "C"
+    },
+    {
+      "start": 7.88,
+      "end": 8.02,
+      "value": "B"
+    },
+    {
+      "start": 8.02,
+      "end": 8.09,
+      "value": "C"
+    },
+    {
+      "start": 8.09,
+      "end": 8.23,
+      "value": "B"
+    },
+    {
+      "start": 8.23,
+      "end": 8.32,
+      "value": "A"
+    },
+    {
+      "start": 8.32,
+      "end": 8.47,
+      "value": "C"
+    },
+    {
+      "start": 8.47,
+      "end": 8.54,
+      "value": "E"
+    },
+    {
+      "start": 8.54,
+      "end": 9.1,
+      "value": "B"
+    },
+    {
+      "start": 9.1,
+      "end": 9.2,
+      "value": "A"
+    },
+    {
+      "start": 9.2,
+      "end": 9.74,
+      "value": "B"
+    },
+    {
+      "start": 9.74,
+      "end": 9.88,
+      "value": "C"
+    },
+    {
+      "start": 9.88,
+      "end": 10.02,
+      "value": "A"
+    },
+    {
+      "start": 10.02,
+      "end": 10.14,
+      "value": "B"
+    },
+    {
+      "start": 10.14,
+      "end": 10.21,
+      "value": "G"
+    },
+    {
+      "start": 10.21,
+      "end": 10.28,
+      "value": "C"
+    },
+    {
+      "start": 10.28,
+      "end": 10.35,
+      "value": "B"
+    },
+    {
+      "start": 10.35,
+      "end": 10.42,
+      "value": "F"
+    },
+    {
+      "start": 10.42,
+      "end": 10.56,
+      "value": "E"
+    },
+    {
+      "start": 10.56,
+      "end": 10.7,
+      "value": "B"
+    },
+    {
+      "start": 10.7,
+      "end": 10.79,
+      "value": "A"
+    },
+    {
+      "start": 10.79,
+      "end": 10.95,
+      "value": "B"
+    },
+    {
+      "start": 10.95,
+      "end": 11.03,
+      "value": "A"
+    },
+    {
+      "start": 11.03,
+      "end": 11.16,
+      "value": "B"
+    },
+    {
+      "start": 11.16,
+      "end": 11.37,
+      "value": "E"
+    },
+    {
+      "start": 11.37,
+      "end": 11.67,
+      "value": "X"
+    }
+  ],
+  "alignment_skipped": false,
+  "segments": [
+    {
+      "text": "The key's bidding is a row of precise cut depths, one per pin stack.",
+      "start": 0.0,
+      "end": 4.48
+    },
+    {
+      "text": "Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimeter.",
+      "start": 5.28,
+      "end": 11.18
+    }
+  ],
+  "words": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "word": "key's",
+      "start": 0.1,
+      "end": 0.48
+    },
+    {
+      "word": "bidding",
+      "start": 0.48,
+      "end": 0.68
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 1.02
+    },
+    {
+      "word": "a",
+      "start": 1.02,
+      "end": 1.14
+    },
+    {
+      "word": "row",
+      "start": 1.14,
+      "end": 1.36
+    },
+    {
+      "word": "of",
+      "start": 1.36,
+      "end": 1.58
+    },
+    {
+      "word": "precise",
+      "start": 1.58,
+      "end": 1.98
+    },
+    {
+      "word": "cut",
+      "start": 1.98,
+      "end": 2.38
+    },
+    {
+      "word": "depths,",
+      "start": 2.38,
+      "end": 2.66
+    },
+    {
+      "word": "one",
+      "start": 3.3,
+      "end": 3.54
+    },
+    {
+      "word": "per",
+      "start": 3.54,
+      "end": 3.82
+    },
+    {
+      "word": "pin",
+      "start": 3.82,
+      "end": 4.08
+    },
+    {
+      "word": "stack.",
+      "start": 4.08,
+      "end": 4.48
+    },
+    {
+      "word": "Each",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "word": "cut",
+      "start": 5.36,
+      "end": 5.66
+    },
+    {
+      "word": "lifts",
+      "start": 5.66,
+      "end": 5.94
+    },
+    {
+      "word": "its",
+      "start": 5.94,
+      "end": 6.2
+    },
+    {
+      "word": "key",
+      "start": 6.2,
+      "end": 6.46
+    },
+    {
+      "word": "pin",
+      "start": 6.46,
+      "end": 6.76
+    },
+    {
+      "word": "by",
+      "start": 6.76,
+      "end": 7.08
+    },
+    {
+      "word": "exactly",
+      "start": 7.08,
+      "end": 7.5
+    },
+    {
+      "word": "the",
+      "start": 7.5,
+      "end": 7.84
+    },
+    {
+      "word": "right",
+      "start": 7.84,
+      "end": 8.04
+    },
+    {
+      "word": "amount,",
+      "start": 8.04,
+      "end": 8.36
+    },
+    {
+      "word": "typically",
+      "start": 8.96,
+      "end": 9.26
+    },
+    {
+      "word": "in",
+      "start": 9.26,
+      "end": 9.54
+    },
+    {
+      "word": "steps",
+      "start": 9.54,
+      "end": 9.88
+    },
+    {
+      "word": "of",
+      "start": 9.88,
+      "end": 10.16
+    },
+    {
+      "word": "a",
+      "start": 10.16,
+      "end": 10.22
+    },
+    {
+      "word": "quarter",
+      "start": 10.22,
+      "end": 10.5
+    },
+    {
+      "word": "millimeter.",
+      "start": 10.5,
+      "end": 11.18
+    }
+  ]
+}

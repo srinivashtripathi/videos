@@ -1,0 +1,3036 @@
+{
+  "video_id": "mech_pin_tumbler_lock_key_20270102",
+  "niche_pack": "mechanics_of_everything",
+  "style_profile": "mechanism_motion",
+  "renderer_backend": "remotion_mechanism",
+  "lang": "en",
+  "aspect_ratio": "9:16",
+  "generator": "mechanism_bank_director",
+  "mechanism_id": "mech_pin_tumbler_lock_key",
+  "rig": "pin_tumbler",
+  "mode": "default",
+  "palette": "cyan",
+  "photorealism_validated": true,
+  "continuity_validated": true,
+  "cutaway_count": 1,
+  "shots": [
+    {
+      "scene_id": "scene_1",
+      "scene_number": 1,
+      "role": "hook",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 8.219,
+      "scene_start_sec": 0.0,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Millions of keys and millions of locks. Yet one invisible line, thinner than a hair, decides which key gets to turn.",
+      "words": [
+        {
+          "word": "millions",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "word": "of",
+          "start": 0.28,
+          "end": 0.54
+        },
+        {
+          "word": "keys",
+          "start": 0.54,
+          "end": 0.76
+        },
+        {
+          "word": "and",
+          "start": 0.76,
+          "end": 1.18
+        },
+        {
+          "word": "millions",
+          "start": 1.18,
+          "end": 1.56
+        },
+        {
+          "word": "of",
+          "start": 1.56,
+          "end": 1.8
+        },
+        {
+          "word": "locks.",
+          "start": 1.8,
+          "end": 2.06
+        },
+        {
+          "word": "Yet",
+          "start": 2.92,
+          "end": 3.0
+        },
+        {
+          "word": "one",
+          "start": 3.0,
+          "end": 3.26
+        },
+        {
+          "word": "invisible",
+          "start": 3.26,
+          "end": 3.6
+        },
+        {
+          "word": "line,",
+          "start": 3.6,
+          "end": 4.3
+        },
+        {
+          "word": "thinner",
+          "start": 4.52,
+          "end": 4.76
+        },
+        {
+          "word": "than",
+          "start": 4.76,
+          "end": 5.04
+        },
+        {
+          "word": "a",
+          "start": 5.04,
+          "end": 5.12
+        },
+        {
+          "word": "hair,",
+          "start": 5.12,
+          "end": 5.48
+        },
+        {
+          "word": "decides",
+          "start": 5.8,
+          "end": 6.16
+        },
+        {
+          "word": "which",
+          "start": 6.16,
+          "end": 6.6
+        },
+        {
+          "word": "key",
+          "start": 6.6,
+          "end": 6.9
+        },
+        {
+          "word": "gets",
+          "start": 6.9,
+          "end": 7.14
+        },
+        {
+          "word": "to",
+          "start": 7.14,
+          "end": 7.36
+        },
+        {
+          "word": "turn.",
+          "start": 7.36,
+          "end": 7.7
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "slow_push_in_hero",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "hook beat of an animated pin tumbler mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: hook view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.822,
+          "kind": "whoosh"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "hook",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 0.0,
+        "scene_index": 0,
+        "scene_count": 11,
+        "sfx_cues": [
+          0.822
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_number": 2,
+      "role": "disassemble",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 17.456,
+      "scene_start_sec": 8.219,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Let's take it apart. 6 parts: Plug, Housing, Key Pins, Driver Pins, Springs and Key. Inside a pin tumbler lock sits a rotating plug inside a fixed housing. Five spring-loaded pin stacks push down through both, pinning the plug in place.",
+      "words": [
+        {
+          "word": "Let's",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "take",
+          "start": 0.22,
+          "end": 0.38
+        },
+        {
+          "word": "it",
+          "start": 0.38,
+          "end": 0.52
+        },
+        {
+          "word": "apart.",
+          "start": 0.52,
+          "end": 0.74
+        },
+        {
+          "word": "Six",
+          "start": 1.66,
+          "end": 1.67
+        },
+        {
+          "word": "parts,",
+          "start": 1.66,
+          "end": 1.98
+        },
+        {
+          "word": "plug,",
+          "start": 2.6,
+          "end": 2.8
+        },
+        {
+          "word": "housing,",
+          "start": 3.12,
+          "end": 3.58
+        },
+        {
+          "word": "key",
+          "start": 3.84,
+          "end": 3.92
+        },
+        {
+          "word": "pins,",
+          "start": 3.92,
+          "end": 4.26
+        },
+        {
+          "word": "driver",
+          "start": 4.54,
+          "end": 4.72
+        },
+        {
+          "word": "pins,",
+          "start": 4.72,
+          "end": 5.12
+        },
+        {
+          "word": "springs",
+          "start": 5.42,
+          "end": 5.6
+        },
+        {
+          "word": "and",
+          "start": 5.6,
+          "end": 6.04
+        },
+        {
+          "word": "key.",
+          "start": 6.04,
+          "end": 6.24
+        },
+        {
+          "word": "Inside",
+          "start": 7.18,
+          "end": 7.34
+        },
+        {
+          "word": "a",
+          "start": 7.34,
+          "end": 7.66
+        },
+        {
+          "word": "pin",
+          "start": 7.66,
+          "end": 7.86
+        },
+        {
+          "word": "tumbler",
+          "start": 7.86,
+          "end": 8.42
+        },
+        {
+          "word": "lock",
+          "start": 8.42,
+          "end": 8.64
+        },
+        {
+          "word": "sits",
+          "start": 8.64,
+          "end": 8.98
+        },
+        {
+          "word": "a",
+          "start": 8.98,
+          "end": 9.18
+        },
+        {
+          "word": "rotating",
+          "start": 9.18,
+          "end": 9.44
+        },
+        {
+          "word": "plug",
+          "start": 9.44,
+          "end": 10.08
+        },
+        {
+          "word": "inside",
+          "start": 10.08,
+          "end": 10.46
+        },
+        {
+          "word": "a",
+          "start": 10.46,
+          "end": 10.76
+        },
+        {
+          "word": "fixed",
+          "start": 10.76,
+          "end": 10.96
+        },
+        {
+          "word": "housing.",
+          "start": 10.96,
+          "end": 11.34
+        },
+        {
+          "word": "Five",
+          "start": 12.34,
+          "end": 12.5
+        },
+        {
+          "word": "spring",
+          "start": 12.5,
+          "end": 12.86
+        },
+        {
+          "word": "loaded",
+          "start": 12.86,
+          "end": 13.2
+        },
+        {
+          "word": "pins",
+          "start": 13.2,
+          "end": 13.62
+        },
+        {
+          "word": "stacks",
+          "start": 13.62,
+          "end": 14.06
+        },
+        {
+          "word": "pushed",
+          "start": 14.06,
+          "end": 14.44
+        },
+        {
+          "word": "down",
+          "start": 14.44,
+          "end": 14.74
+        },
+        {
+          "word": "through",
+          "start": 14.74,
+          "end": 15.02
+        },
+        {
+          "word": "both,",
+          "start": 15.02,
+          "end": 15.52
+        },
+        {
+          "word": "pinning",
+          "start": 15.92,
+          "end": 16.12
+        },
+        {
+          "word": "the",
+          "start": 16.12,
+          "end": 16.24
+        },
+        {
+          "word": "plug",
+          "start": 16.24,
+          "end": 16.42
+        },
+        {
+          "word": "in",
+          "start": 16.42,
+          "end": 16.6
+        },
+        {
+          "word": "place.",
+          "start": 16.6,
+          "end": 16.88
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "exploded_view_pullback",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "disassemble beat of an animated pin tumbler mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: disassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Plug",
+        "Housing",
+        "Key Pins",
+        "Driver Pins",
+        "Springs",
+        "Key"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 1.047,
+          "kind": "whoosh"
+        },
+        {
+          "t": 7.332,
+          "kind": "plastic_snap"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "disassemble",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "plug",
+            "text": "Plug"
+          },
+          {
+            "part": "housing",
+            "text": "Housing"
+          },
+          {
+            "part": "key_pins",
+            "text": "Key Pins"
+          },
+          {
+            "part": "driver_pins",
+            "text": "Driver Pins"
+          },
+          {
+            "part": "springs",
+            "text": "Springs"
+          },
+          {
+            "part": "key",
+            "text": "Key"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 8.219,
+        "scene_index": 1,
+        "scene_count": 11,
+        "sfx_cues": [
+          1.047,
+          7.332
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_number": 3,
+      "role": "part_focus",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 9.392,
+      "scene_start_sec": 25.675,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "plug",
+          "start": 0.08,
+          "end": 0.32
+        },
+        {
+          "word": "is",
+          "start": 0.32,
+          "end": 0.74
+        },
+        {
+          "word": "the",
+          "start": 0.74,
+          "end": 0.9
+        },
+        {
+          "word": "cylinder",
+          "start": 0.9,
+          "end": 1.28
+        },
+        {
+          "word": "you",
+          "start": 1.28,
+          "end": 1.66
+        },
+        {
+          "word": "put",
+          "start": 1.66,
+          "end": 1.82
+        },
+        {
+          "word": "the",
+          "start": 1.82,
+          "end": 1.98
+        },
+        {
+          "word": "key",
+          "start": 1.98,
+          "end": 2.16
+        },
+        {
+          "word": "into.",
+          "start": 2.16,
+          "end": 2.52
+        },
+        {
+          "word": "It's",
+          "start": 3.22,
+          "end": 3.32
+        },
+        {
+          "word": "the",
+          "start": 3.32,
+          "end": 3.44
+        },
+        {
+          "word": "only",
+          "start": 3.44,
+          "end": 3.66
+        },
+        {
+          "word": "part",
+          "start": 3.66,
+          "end": 4.08
+        },
+        {
+          "word": "meant",
+          "start": 4.08,
+          "end": 4.38
+        },
+        {
+          "word": "to",
+          "start": 4.38,
+          "end": 4.58
+        },
+        {
+          "word": "rotate",
+          "start": 4.58,
+          "end": 4.96
+        },
+        {
+          "word": "and",
+          "start": 5.42,
+          "end": 5.66
+        },
+        {
+          "word": "turning",
+          "start": 5.66,
+          "end": 5.94
+        },
+        {
+          "word": "it",
+          "start": 5.94,
+          "end": 6.18
+        },
+        {
+          "word": "drives",
+          "start": 6.18,
+          "end": 6.42
+        },
+        {
+          "word": "the",
+          "start": 6.42,
+          "end": 6.84
+        },
+        {
+          "word": "cam",
+          "start": 6.84,
+          "end": 7.08
+        },
+        {
+          "word": "at",
+          "start": 7.08,
+          "end": 7.32
+        },
+        {
+          "word": "the",
+          "start": 7.32,
+          "end": 7.4
+        },
+        {
+          "word": "back",
+          "start": 7.4,
+          "end": 7.68
+        },
+        {
+          "word": "that",
+          "start": 7.68,
+          "end": 7.92
+        },
+        {
+          "word": "throws",
+          "start": 7.92,
+          "end": 8.2
+        },
+        {
+          "word": "the",
+          "start": 8.2,
+          "end": 8.56
+        },
+        {
+          "word": "bolt.",
+          "start": 8.56,
+          "end": 8.8
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated pin tumbler mechanism diagram, isolating the Plug",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Plug"
+      ],
+      "focus_part": "plug",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.47,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": "plug",
+        "part_index": 1,
+        "part_total": 6,
+        "callouts": [
+          {
+            "part": "plug",
+            "text": "Plug"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 25.675,
+        "scene_index": 2,
+        "scene_count": 11,
+        "sfx_cues": [
+          0.47
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_number": 4,
+      "role": "part_focus",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 10.95,
+      "scene_start_sec": 35.067,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "housing",
+          "start": 0.08,
+          "end": 0.38
+        },
+        {
+          "word": "is",
+          "start": 0.38,
+          "end": 0.84
+        },
+        {
+          "word": "the",
+          "start": 0.84,
+          "end": 0.98
+        },
+        {
+          "word": "fixed",
+          "start": 0.98,
+          "end": 1.32
+        },
+        {
+          "word": "outer",
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "word": "shell",
+          "start": 1.54,
+          "end": 2.04
+        },
+        {
+          "word": "bolted",
+          "start": 2.04,
+          "end": 2.44
+        },
+        {
+          "word": "to",
+          "start": 2.44,
+          "end": 2.86
+        },
+        {
+          "word": "the",
+          "start": 2.86,
+          "end": 2.98
+        },
+        {
+          "word": "door.",
+          "start": 2.98,
+          "end": 3.26
+        },
+        {
+          "word": "Its",
+          "start": 4.08,
+          "end": 4.14
+        },
+        {
+          "word": "pin",
+          "start": 4.14,
+          "end": 4.36
+        },
+        {
+          "word": "chambers",
+          "start": 4.36,
+          "end": 4.92
+        },
+        {
+          "word": "line",
+          "start": 4.92,
+          "end": 5.24
+        },
+        {
+          "word": "up",
+          "start": 5.24,
+          "end": 5.52
+        },
+        {
+          "word": "exactly",
+          "start": 5.52,
+          "end": 5.86
+        },
+        {
+          "word": "with",
+          "start": 5.86,
+          "end": 6.36
+        },
+        {
+          "word": "the",
+          "start": 6.36,
+          "end": 6.44
+        },
+        {
+          "word": "plug's",
+          "start": 6.44,
+          "end": 6.88
+        },
+        {
+          "word": "chambers",
+          "start": 6.88,
+          "end": 7.16
+        },
+        {
+          "word": "at",
+          "start": 7.16,
+          "end": 7.54
+        },
+        {
+          "word": "the",
+          "start": 7.54,
+          "end": 7.64
+        },
+        {
+          "word": "shear",
+          "start": 7.64,
+          "end": 7.96
+        },
+        {
+          "word": "line,",
+          "start": 7.96,
+          "end": 8.2
+        },
+        {
+          "word": "the",
+          "start": 8.76,
+          "end": 8.9
+        },
+        {
+          "word": "hairline",
+          "start": 8.9,
+          "end": 9.32
+        },
+        {
+          "word": "gap",
+          "start": 9.32,
+          "end": 9.6
+        },
+        {
+          "word": "between",
+          "start": 9.6,
+          "end": 10.04
+        },
+        {
+          "word": "the",
+          "start": 10.04,
+          "end": 10.22
+        },
+        {
+          "word": "two.",
+          "start": 10.22,
+          "end": 10.44
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated pin tumbler mechanism diagram, isolating the Housing",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Housing"
+      ],
+      "focus_part": "housing",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.547,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": "housing",
+        "part_index": 2,
+        "part_total": 6,
+        "callouts": [
+          {
+            "part": "housing",
+            "text": "Housing"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 35.067,
+        "scene_index": 3,
+        "scene_count": 11,
+        "sfx_cues": [
+          0.547
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_number": 5,
+      "role": "part_focus",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 8.176,
+      "scene_start_sec": 46.017,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+      "words": [
+        {
+          "word": "Key",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "pins",
+          "start": 0.18,
+          "end": 0.44
+        },
+        {
+          "word": "sit",
+          "start": 0.44,
+          "end": 0.86
+        },
+        {
+          "word": "at",
+          "start": 0.86,
+          "end": 0.96
+        },
+        {
+          "word": "the",
+          "start": 0.96,
+          "end": 1.04
+        },
+        {
+          "word": "bottom",
+          "start": 1.04,
+          "end": 1.32
+        },
+        {
+          "word": "of",
+          "start": 1.32,
+          "end": 1.46
+        },
+        {
+          "word": "each",
+          "start": 1.46,
+          "end": 1.66
+        },
+        {
+          "word": "stack",
+          "start": 1.66,
+          "end": 2.04
+        },
+        {
+          "word": "and",
+          "start": 2.04,
+          "end": 2.3
+        },
+        {
+          "word": "touch",
+          "start": 2.3,
+          "end": 2.52
+        },
+        {
+          "word": "the",
+          "start": 2.52,
+          "end": 2.76
+        },
+        {
+          "word": "key.",
+          "start": 2.76,
+          "end": 2.92
+        },
+        {
+          "word": "They",
+          "start": 3.8,
+          "end": 3.82
+        },
+        {
+          "word": "come",
+          "start": 3.82,
+          "end": 4.02
+        },
+        {
+          "word": "in",
+          "start": 4.02,
+          "end": 4.18
+        },
+        {
+          "word": "different",
+          "start": 4.18,
+          "end": 4.42
+        },
+        {
+          "word": "lengths,",
+          "start": 4.42,
+          "end": 4.74
+        },
+        {
+          "word": "and",
+          "start": 5.28,
+          "end": 5.42
+        },
+        {
+          "word": "their",
+          "start": 5.42,
+          "end": 5.52
+        },
+        {
+          "word": "lengths",
+          "start": 5.52,
+          "end": 5.78
+        },
+        {
+          "word": "are",
+          "start": 5.78,
+          "end": 6.26
+        },
+        {
+          "word": "the",
+          "start": 6.26,
+          "end": 6.38
+        },
+        {
+          "word": "lock's",
+          "start": 6.38,
+          "end": 6.88
+        },
+        {
+          "word": "secret",
+          "start": 6.88,
+          "end": 7.2
+        },
+        {
+          "word": "code.",
+          "start": 7.2,
+          "end": 7.52
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated pin tumbler mechanism diagram, isolating the Key Pins",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Key Pins"
+      ],
+      "focus_part": "key_pins",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.409,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": "key_pins",
+        "part_index": 3,
+        "part_total": 6,
+        "callouts": [
+          {
+            "part": "key_pins",
+            "text": "Key Pins"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 46.017,
+        "scene_index": 4,
+        "scene_count": 11,
+        "sfx_cues": [
+          0.409
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_6",
+      "scene_number": 6,
+      "role": "part_focus",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 11.547,
+      "scene_start_sec": 54.193,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+      "words": [
+        {
+          "word": "Driver",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "pins",
+          "start": 0.2,
+          "end": 0.56
+        },
+        {
+          "word": "sit",
+          "start": 0.56,
+          "end": 0.98
+        },
+        {
+          "word": "above",
+          "start": 0.98,
+          "end": 1.24
+        },
+        {
+          "word": "the",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "word": "key",
+          "start": 1.4,
+          "end": 1.6
+        },
+        {
+          "word": "pins.",
+          "start": 1.6,
+          "end": 1.88
+        },
+        {
+          "word": "With",
+          "start": 2.76,
+          "end": 2.8
+        },
+        {
+          "word": "no",
+          "start": 2.8,
+          "end": 3.0
+        },
+        {
+          "word": "key",
+          "start": 3.0,
+          "end": 3.26
+        },
+        {
+          "word": "in,",
+          "start": 3.26,
+          "end": 3.56
+        },
+        {
+          "word": "they",
+          "start": 3.86,
+          "end": 4.0
+        },
+        {
+          "word": "straddle",
+          "start": 4.0,
+          "end": 4.46
+        },
+        {
+          "word": "the",
+          "start": 4.46,
+          "end": 4.62
+        },
+        {
+          "word": "shear",
+          "start": 4.62,
+          "end": 4.94
+        },
+        {
+          "word": "line",
+          "start": 4.94,
+          "end": 5.12
+        },
+        {
+          "word": "and",
+          "start": 5.12,
+          "end": 5.42
+        },
+        {
+          "word": "block",
+          "start": 5.42,
+          "end": 5.64
+        },
+        {
+          "word": "the",
+          "start": 5.64,
+          "end": 5.88
+        },
+        {
+          "word": "plug.",
+          "start": 5.88,
+          "end": 6.16
+        },
+        {
+          "word": "The",
+          "start": 6.94,
+          "end": 6.98
+        },
+        {
+          "word": "right",
+          "start": 6.98,
+          "end": 7.22
+        },
+        {
+          "word": "key",
+          "start": 7.22,
+          "end": 7.5
+        },
+        {
+          "word": "lifts",
+          "start": 7.5,
+          "end": 7.78
+        },
+        {
+          "word": "each",
+          "start": 7.78,
+          "end": 8.12
+        },
+        {
+          "word": "stack",
+          "start": 8.12,
+          "end": 8.56
+        },
+        {
+          "word": "so",
+          "start": 8.56,
+          "end": 9.04
+        },
+        {
+          "word": "the",
+          "start": 9.04,
+          "end": 9.16
+        },
+        {
+          "word": "split",
+          "start": 9.16,
+          "end": 9.4
+        },
+        {
+          "word": "lands",
+          "start": 9.4,
+          "end": 9.74
+        },
+        {
+          "word": "exactly",
+          "start": 9.74,
+          "end": 10.26
+        },
+        {
+          "word": "on",
+          "start": 10.26,
+          "end": 10.62
+        },
+        {
+          "word": "the",
+          "start": 10.62,
+          "end": 10.74
+        },
+        {
+          "word": "line.",
+          "start": 10.74,
+          "end": 11.02
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated pin tumbler mechanism diagram, isolating the Driver Pins",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Driver Pins"
+      ],
+      "focus_part": "driver_pins",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.577,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": "driver_pins",
+        "part_index": 4,
+        "part_total": 6,
+        "callouts": [
+          {
+            "part": "driver_pins",
+            "text": "Driver Pins"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 54.193,
+        "scene_index": 5,
+        "scene_count": 11,
+        "sfx_cues": [
+          0.577
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_7",
+      "scene_number": 7,
+      "role": "part_focus",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 10.758,
+      "scene_start_sec": 65.74,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "coil",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "word": "spring",
+          "start": 0.3,
+          "end": 0.64
+        },
+        {
+          "word": "tops",
+          "start": 0.64,
+          "end": 0.98
+        },
+        {
+          "word": "each",
+          "start": 0.98,
+          "end": 1.4
+        },
+        {
+          "word": "chamber,",
+          "start": 1.4,
+          "end": 1.8
+        },
+        {
+          "word": "pressing",
+          "start": 2.34,
+          "end": 2.48
+        },
+        {
+          "word": "the",
+          "start": 2.48,
+          "end": 2.76
+        },
+        {
+          "word": "stack",
+          "start": 2.76,
+          "end": 2.96
+        },
+        {
+          "word": "down.",
+          "start": 2.96,
+          "end": 3.38
+        },
+        {
+          "word": "They",
+          "start": 4.14,
+          "end": 4.26
+        },
+        {
+          "word": "reset",
+          "start": 4.26,
+          "end": 4.4
+        },
+        {
+          "word": "the",
+          "start": 4.4,
+          "end": 4.78
+        },
+        {
+          "word": "pins",
+          "start": 4.78,
+          "end": 5.06
+        },
+        {
+          "word": "the",
+          "start": 5.06,
+          "end": 5.36
+        },
+        {
+          "word": "instant",
+          "start": 5.36,
+          "end": 5.74
+        },
+        {
+          "word": "the",
+          "start": 5.74,
+          "end": 6.08
+        },
+        {
+          "word": "key",
+          "start": 6.08,
+          "end": 6.24
+        },
+        {
+          "word": "leaves",
+          "start": 6.24,
+          "end": 6.62
+        },
+        {
+          "word": "and",
+          "start": 6.62,
+          "end": 7.34
+        },
+        {
+          "word": "give",
+          "start": 7.34,
+          "end": 7.52
+        },
+        {
+          "word": "the",
+          "start": 7.52,
+          "end": 7.74
+        },
+        {
+          "word": "lock",
+          "start": 7.74,
+          "end": 8.0
+        },
+        {
+          "word": "its",
+          "start": 8.0,
+          "end": 8.28
+        },
+        {
+          "word": "gritty",
+          "start": 8.28,
+          "end": 8.52
+        },
+        {
+          "word": "feel",
+          "start": 8.52,
+          "end": 8.88
+        },
+        {
+          "word": "as",
+          "start": 8.88,
+          "end": 9.24
+        },
+        {
+          "word": "the",
+          "start": 9.24,
+          "end": 9.4
+        },
+        {
+          "word": "ridges",
+          "start": 9.4,
+          "end": 9.74
+        },
+        {
+          "word": "pass.",
+          "start": 9.74,
+          "end": 10.1
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated pin tumbler mechanism diagram, isolating the Springs",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Springs"
+      ],
+      "focus_part": "springs",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.538,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": "springs",
+        "part_index": 5,
+        "part_total": 6,
+        "callouts": [
+          {
+            "part": "springs",
+            "text": "Springs"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 65.74,
+        "scene_index": 6,
+        "scene_count": 11,
+        "sfx_cues": [
+          0.538
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_8",
+      "scene_number": 8,
+      "role": "part_focus",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 11.675,
+      "scene_start_sec": 76.498,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "word": "key's",
+          "start": 0.1,
+          "end": 0.48
+        },
+        {
+          "word": "bidding",
+          "start": 0.48,
+          "end": 0.68
+        },
+        {
+          "word": "is",
+          "start": 0.68,
+          "end": 1.02
+        },
+        {
+          "word": "a",
+          "start": 1.02,
+          "end": 1.14
+        },
+        {
+          "word": "row",
+          "start": 1.14,
+          "end": 1.36
+        },
+        {
+          "word": "of",
+          "start": 1.36,
+          "end": 1.58
+        },
+        {
+          "word": "precise",
+          "start": 1.58,
+          "end": 1.98
+        },
+        {
+          "word": "cut",
+          "start": 1.98,
+          "end": 2.38
+        },
+        {
+          "word": "depths,",
+          "start": 2.38,
+          "end": 2.66
+        },
+        {
+          "word": "one",
+          "start": 3.3,
+          "end": 3.54
+        },
+        {
+          "word": "per",
+          "start": 3.54,
+          "end": 3.82
+        },
+        {
+          "word": "pin",
+          "start": 3.82,
+          "end": 4.08
+        },
+        {
+          "word": "stack.",
+          "start": 4.08,
+          "end": 4.48
+        },
+        {
+          "word": "Each",
+          "start": 5.28,
+          "end": 5.36
+        },
+        {
+          "word": "cut",
+          "start": 5.36,
+          "end": 5.66
+        },
+        {
+          "word": "lifts",
+          "start": 5.66,
+          "end": 5.94
+        },
+        {
+          "word": "its",
+          "start": 5.94,
+          "end": 6.2
+        },
+        {
+          "word": "key",
+          "start": 6.2,
+          "end": 6.46
+        },
+        {
+          "word": "pin",
+          "start": 6.46,
+          "end": 6.76
+        },
+        {
+          "word": "by",
+          "start": 6.76,
+          "end": 7.08
+        },
+        {
+          "word": "exactly",
+          "start": 7.08,
+          "end": 7.5
+        },
+        {
+          "word": "the",
+          "start": 7.5,
+          "end": 7.84
+        },
+        {
+          "word": "right",
+          "start": 7.84,
+          "end": 8.04
+        },
+        {
+          "word": "amount,",
+          "start": 8.04,
+          "end": 8.36
+        },
+        {
+          "word": "typically",
+          "start": 8.96,
+          "end": 9.26
+        },
+        {
+          "word": "in",
+          "start": 9.26,
+          "end": 9.54
+        },
+        {
+          "word": "steps",
+          "start": 9.54,
+          "end": 9.88
+        },
+        {
+          "word": "of",
+          "start": 9.88,
+          "end": 10.16
+        },
+        {
+          "word": "a",
+          "start": 10.16,
+          "end": 10.22
+        },
+        {
+          "word": "quarter",
+          "start": 10.22,
+          "end": 10.5
+        },
+        {
+          "word": "millimeter.",
+          "start": 10.5,
+          "end": 11.18
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "isolated_part_push_in",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "part focus beat of an animated pin tumbler mechanism diagram, isolating the Key",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: part_focus view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Key"
+      ],
+      "focus_part": "key",
+      "citations": [],
+      "sfx": [
+        {
+          "t": 0.584,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "part_focus",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": "key",
+        "part_index": 6,
+        "part_total": 6,
+        "callouts": [
+          {
+            "part": "key",
+            "text": "Key"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 76.498,
+        "scene_index": 7,
+        "scene_count": 11,
+        "sfx_cues": [
+          0.584
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_9",
+      "scene_number": 9,
+      "role": "reassemble",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 12.059,
+      "scene_start_sec": 88.173,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Watch it come back together. Each stack has a key pin and a driver pin. Slide the wrong key in and some drivers still cross the gap between plug and housing, blocking rotation.",
+      "words": [
+        {
+          "word": "Watch",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "it",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "word": "come",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "word": "back",
+          "start": 0.52,
+          "end": 0.78
+        },
+        {
+          "word": "together.",
+          "start": 0.78,
+          "end": 1.12
+        },
+        {
+          "word": "Each",
+          "start": 1.92,
+          "end": 1.93
+        },
+        {
+          "word": "stack",
+          "start": 1.92,
+          "end": 2.24
+        },
+        {
+          "word": "has",
+          "start": 2.24,
+          "end": 2.54
+        },
+        {
+          "word": "a",
+          "start": 2.54,
+          "end": 2.62
+        },
+        {
+          "word": "key",
+          "start": 2.62,
+          "end": 2.8
+        },
+        {
+          "word": "pin",
+          "start": 2.8,
+          "end": 3.14
+        },
+        {
+          "word": "and",
+          "start": 3.14,
+          "end": 3.4
+        },
+        {
+          "word": "a",
+          "start": 3.4,
+          "end": 3.52
+        },
+        {
+          "word": "driver",
+          "start": 3.52,
+          "end": 3.72
+        },
+        {
+          "word": "pin.",
+          "start": 3.72,
+          "end": 4.12
+        },
+        {
+          "word": "Slide",
+          "start": 4.78,
+          "end": 5.06
+        },
+        {
+          "word": "the",
+          "start": 5.06,
+          "end": 5.38
+        },
+        {
+          "word": "wrong",
+          "start": 5.38,
+          "end": 5.56
+        },
+        {
+          "word": "key",
+          "start": 5.56,
+          "end": 6.0
+        },
+        {
+          "word": "in",
+          "start": 6.0,
+          "end": 6.34
+        },
+        {
+          "word": "and",
+          "start": 6.34,
+          "end": 6.66
+        },
+        {
+          "word": "some",
+          "start": 6.66,
+          "end": 6.9
+        },
+        {
+          "word": "drivers",
+          "start": 6.9,
+          "end": 7.22
+        },
+        {
+          "word": "still",
+          "start": 7.22,
+          "end": 7.72
+        },
+        {
+          "word": "cross",
+          "start": 7.72,
+          "end": 8.0
+        },
+        {
+          "word": "the",
+          "start": 8.0,
+          "end": 8.24
+        },
+        {
+          "word": "gap",
+          "start": 8.24,
+          "end": 8.48
+        },
+        {
+          "word": "between",
+          "start": 8.48,
+          "end": 8.84
+        },
+        {
+          "word": "plug",
+          "start": 8.84,
+          "end": 9.18
+        },
+        {
+          "word": "and",
+          "start": 9.18,
+          "end": 9.52
+        },
+        {
+          "word": "housing,",
+          "start": 9.52,
+          "end": 10.12
+        },
+        {
+          "word": "blocking",
+          "start": 10.38,
+          "end": 10.8
+        },
+        {
+          "word": "rotation.",
+          "start": 10.8,
+          "end": 11.34
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "reassembly_tracking_loop",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "reassemble beat of an animated pin tumbler mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: reassemble view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Key ridges lift pins",
+        "Drivers block plug"
+      ],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 3.015,
+          "kind": "pop"
+        },
+        {
+          "t": 6.029,
+          "kind": "pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "reassemble",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "key",
+            "text": "Key ridges lift pins"
+          },
+          {
+            "part": "driver_pins",
+            "text": "Drivers block plug"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 88.173,
+        "scene_index": 8,
+        "scene_count": 11,
+        "sfx_cues": [
+          3.015,
+          6.029
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "role": "section",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 9.392,
+      "scene_start_sec": 100.232,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "The right key lifts every pin stack to exactly the right height. All the splits line up at the shear line, so nothing crosses the gap anymore.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "right",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "word": "key",
+          "start": 0.26,
+          "end": 0.56
+        },
+        {
+          "word": "lifts",
+          "start": 0.56,
+          "end": 1.1
+        },
+        {
+          "word": "every",
+          "start": 1.1,
+          "end": 1.52
+        },
+        {
+          "word": "pin",
+          "start": 1.52,
+          "end": 1.88
+        },
+        {
+          "word": "stacked",
+          "start": 1.88,
+          "end": 2.18
+        },
+        {
+          "word": "to",
+          "start": 2.18,
+          "end": 2.52
+        },
+        {
+          "word": "exactly",
+          "start": 2.52,
+          "end": 2.9
+        },
+        {
+          "word": "the",
+          "start": 2.9,
+          "end": 3.26
+        },
+        {
+          "word": "right",
+          "start": 3.26,
+          "end": 3.46
+        },
+        {
+          "word": "height.",
+          "start": 3.46,
+          "end": 3.82
+        },
+        {
+          "word": "All",
+          "start": 4.64,
+          "end": 4.72
+        },
+        {
+          "word": "the",
+          "start": 4.72,
+          "end": 4.94
+        },
+        {
+          "word": "splits",
+          "start": 4.94,
+          "end": 5.18
+        },
+        {
+          "word": "line",
+          "start": 5.18,
+          "end": 5.56
+        },
+        {
+          "word": "up",
+          "start": 5.56,
+          "end": 5.82
+        },
+        {
+          "word": "at",
+          "start": 5.82,
+          "end": 5.92
+        },
+        {
+          "word": "the",
+          "start": 5.92,
+          "end": 6.0
+        },
+        {
+          "word": "shear",
+          "start": 6.0,
+          "end": 6.32
+        },
+        {
+          "word": "line,",
+          "start": 6.32,
+          "end": 6.56
+        },
+        {
+          "word": "so",
+          "start": 7.02,
+          "end": 7.24
+        },
+        {
+          "word": "nothing",
+          "start": 7.24,
+          "end": 7.56
+        },
+        {
+          "word": "crosses",
+          "start": 7.56,
+          "end": 7.86
+        },
+        {
+          "word": "the",
+          "start": 7.86,
+          "end": 8.22
+        },
+        {
+          "word": "gap",
+          "start": 8.22,
+          "end": 8.44
+        },
+        {
+          "word": "anymore.",
+          "start": 8.44,
+          "end": 8.66
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "cross_section_wipe",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "section beat of an animated pin tumbler mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: section view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [
+        "Shear line aligned"
+      ],
+      "focus_part": null,
+      "citations": [
+        {
+          "claim": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+          "source": "https://www.britannica.com/technology/lock-security",
+          "date_or_metric": "1848"
+        },
+        {
+          "claim": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+          "source": "https://patents.google.com/patent/US48475A/en",
+          "date_or_metric": "1848"
+        }
+      ],
+      "sfx": [
+        {
+          "t": 6.574,
+          "kind": "clang"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "section",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [
+          {
+            "part": "plug",
+            "text": "Shear line aligned"
+          }
+        ],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 100.232,
+        "scene_index": 9,
+        "scene_count": 11,
+        "sfx_cues": [
+          6.574
+        ],
+        "is_final": false
+      },
+      "is_final_scene": false
+    },
+    {
+      "scene_id": "scene_11",
+      "scene_number": 11,
+      "role": "payoff",
+      "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+      "category_label": "HOME SYSTEMS",
+      "duration_sec": 14.192,
+      "scene_start_sec": 109.624,
+      "aspect_ratio": "9:16",
+      "lang": "en",
+      "narration": "Turn the key, the plug rotates freely, and a cam pulls the bolt back. Same idea protects front doors, padlocks and mailboxes worldwide. Next time you use one, you'll see the mechanism. Follow for more.",
+      "words": [
+        {
+          "word": "Turn",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "word": "the",
+          "start": 0.16,
+          "end": 0.3
+        },
+        {
+          "word": "key,",
+          "start": 0.3,
+          "end": 0.5
+        },
+        {
+          "word": "the",
+          "start": 0.68,
+          "end": 0.78
+        },
+        {
+          "word": "plug",
+          "start": 0.78,
+          "end": 1.06
+        },
+        {
+          "word": "rotates",
+          "start": 1.06,
+          "end": 1.56
+        },
+        {
+          "word": "freely,",
+          "start": 1.56,
+          "end": 1.9
+        },
+        {
+          "word": "and",
+          "start": 2.6,
+          "end": 2.64
+        },
+        {
+          "word": "a",
+          "start": 2.64,
+          "end": 2.7
+        },
+        {
+          "word": "cam",
+          "start": 2.7,
+          "end": 3.0
+        },
+        {
+          "word": "pulls",
+          "start": 3.0,
+          "end": 3.4
+        },
+        {
+          "word": "the",
+          "start": 3.4,
+          "end": 3.64
+        },
+        {
+          "word": "bolt",
+          "start": 3.64,
+          "end": 3.8
+        },
+        {
+          "word": "back.",
+          "start": 3.8,
+          "end": 4.18
+        },
+        {
+          "word": "Same",
+          "start": 5.08,
+          "end": 5.09
+        },
+        {
+          "word": "idea",
+          "start": 5.08,
+          "end": 5.52
+        },
+        {
+          "word": "protects",
+          "start": 5.52,
+          "end": 5.88
+        },
+        {
+          "word": "front",
+          "start": 5.88,
+          "end": 6.44
+        },
+        {
+          "word": "doors,",
+          "start": 6.44,
+          "end": 6.74
+        },
+        {
+          "word": "padlocks,",
+          "start": 7.2,
+          "end": 7.62
+        },
+        {
+          "word": "and",
+          "start": 7.84,
+          "end": 7.92
+        },
+        {
+          "word": "mailboxes",
+          "start": 7.92,
+          "end": 8.4
+        },
+        {
+          "word": "worldwide.",
+          "start": 8.4,
+          "end": 8.88
+        },
+        {
+          "word": "Next",
+          "start": 9.94,
+          "end": 10.02
+        },
+        {
+          "word": "time",
+          "start": 10.02,
+          "end": 10.38
+        },
+        {
+          "word": "you",
+          "start": 10.38,
+          "end": 10.58
+        },
+        {
+          "word": "use",
+          "start": 10.58,
+          "end": 10.82
+        },
+        {
+          "word": "one,",
+          "start": 10.82,
+          "end": 11.12
+        },
+        {
+          "word": "you'll",
+          "start": 11.44,
+          "end": 11.54
+        },
+        {
+          "word": "see",
+          "start": 11.54,
+          "end": 11.72
+        },
+        {
+          "word": "the",
+          "start": 11.72,
+          "end": 11.86
+        },
+        {
+          "word": "mechanism.",
+          "start": 11.86,
+          "end": 12.14
+        },
+        {
+          "word": "Follow",
+          "start": 13.2,
+          "end": 13.21
+        },
+        {
+          "word": "for",
+          "start": 13.2,
+          "end": 13.46
+        },
+        {
+          "word": "more.",
+          "start": 13.46,
+          "end": 13.7
+        }
+      ],
+      "style_profile": "mechanism_motion",
+      "renderer_backend": "remotion_mechanism",
+      "render_full_res": true,
+      "rig_type": "pin_tumbler",
+      "camera_angle": "wide_settle_end_card",
+      "lens_mm": 50,
+      "lighting": "clean studio blueprint lighting with soft accent glow",
+      "environment": "graphite engineering stage with blueprint grid",
+      "motion_prompt": "payoff beat of an animated pin tumbler mechanism diagram",
+      "visual_prompt": "Animated engineering cutaway of Why Your Key Opens Only Your Lock: The Shear Line Trick: payoff view with labelled parts",
+      "character_cast": [
+        "Workshop Narrator (voice only)"
+      ],
+      "negative_constraints": [
+        "no on-screen people",
+        "no photographic textures",
+        "no third-party logos"
+      ],
+      "key_labels": [],
+      "focus_part": null,
+      "citations": [],
+      "sfx": [
+        {
+          "t": 2.129,
+          "kind": "snap_pop"
+        }
+      ],
+      "mechanism": {
+        "rig": "pin_tumbler",
+        "mode": "default",
+        "palette": "cyan",
+        "role": "payoff",
+        "title": "Why Your Key Opens Only Your Lock: The Shear Line Trick",
+        "parts": [
+          {
+            "id": "plug",
+            "label": "Plug",
+            "detail": "The plug is the cylinder you put the key into. It's the only part meant to rotate, and turning it drives the cam at the back that throws the bolt.",
+            "fact": "Rotates to throw the bolt"
+          },
+          {
+            "id": "housing",
+            "label": "Housing",
+            "detail": "The housing is the fixed outer shell bolted to the door. Its pin chambers line up exactly with the plug's chambers at the shear line, the hairline gap between the two.",
+            "fact": "Holds the shear line"
+          },
+          {
+            "id": "key_pins",
+            "label": "Key Pins",
+            "detail": "Key pins sit at the bottom of each stack and touch the key. They come in different lengths, and their lengths are the lock's secret code.",
+            "fact": "Different lengths = the code"
+          },
+          {
+            "id": "driver_pins",
+            "label": "Driver Pins",
+            "detail": "Driver pins sit above the key pins. With no key in, they straddle the shear line and block the plug. The right key lifts each stack so the split lands exactly on the line.",
+            "fact": "Block the plug until lifted"
+          },
+          {
+            "id": "springs",
+            "label": "Springs",
+            "detail": "A coil spring tops each chamber, pressing the stack down. They reset the pins the instant the key leaves, and give the lock its gritty feel as the ridges pass.",
+            "fact": "Reset every stack"
+          },
+          {
+            "id": "key",
+            "label": "Key",
+            "detail": "The key's bitting is a row of precise cut depths, one per pin stack. Each cut lifts its key pin by exactly the right amount, typically in steps of a quarter millimetre.",
+            "fact": "Cuts in ~0.25 mm steps"
+          }
+        ],
+        "focus_part": null,
+        "part_index": null,
+        "part_total": null,
+        "callouts": [],
+        "principle": "A key lifts each pin stack so the gap between key pin and driver pin sits exactly at the shear line, freeing the plug to rotate.",
+        "stat": {
+          "value": "1848",
+          "label": "Linus Yale Sr. patents the pin tumbler"
+        },
+        "everywhere": [
+          "Front doors",
+          "Padlocks",
+          "Mailboxes"
+        ],
+        "category_label": "HOME SYSTEMS",
+        "scene_start_sec": 109.624,
+        "scene_index": 10,
+        "scene_count": 11,
+        "sfx_cues": [
+          2.129
+        ],
+        "is_final": true
+      },
+      "is_final_scene": true
+    }
+  ]
+}
